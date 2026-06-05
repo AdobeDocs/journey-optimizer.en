@@ -59,6 +59,8 @@ In this page, you will find the list of Adobe Journey Optimizer datasets and rel
 
 * [Email Tracking Experience Event Dataset](#email-tracking-experience-event-dataset)
 * [Message Feedback Event Dataset](#message-feedback-event-dataset)
+   * [Identify quarantined addresses after an ISP outage](#isp-outage-query)
+   * [Troubleshoot malformedNotification errors in push notifications](#malformed-notification-push)
 * [Push Tracking Experience Event Dataset](#push-tracking-experience-event-dataset)
 * [Journey Step Event](#journey-step-event)
 * [Decisioning Event Dataset](#ode-decisionevents)
@@ -292,6 +294,53 @@ Once identified, remove those addresses from the Journey Optimizer suppression l
 >When referencing the identityMap in the Message Feedback Event Dataset, please note that it only reflects the identity used at runtime. For push notifications, a 'sent' event would rely only on the ECID linked to the push token used to send this notification while an 'exclusion' event could rely on a custom identity. For instance, if a profile was excluded because no push token was found, the identity used at the journey or action campaign level will be selected to register this event. If you need additional namespaces (e.g., custom IDs), join these feedback records with a profile-related dataset (eg: profile_snapshot ones) to retrieve the full identity list.
 
 
+### Troubleshoot malformedNotification errors in push notifications {#malformed-notification-push}
+
+A `malformedNotification` feedback status in the Message Feedback Event Dataset indicates that the push notification payload sent to FCM (Firebase Cloud Messaging) or APNs (Apple Push Notification service) was rejected due to a missing or invalid field. This error appears **before** the notification reaches the device and is logged by Journey Optimizer's push delivery infrastructure.
+
+The table below lists all known causes for this error:
+
+| Cause | Internal error message |
+|---|---|
+| `imsOrg` field is null | `Notification is malformed - missing imsOrg` |
+| `pushTokenDetail.token` is empty | `Notification is malformed` |
+| `pushProviderPayload` is null | `Notification is malformed` |
+| `pushTokenDetail.appID` is null or empty | `Notification is malformed` |
+| `platform` is null or empty | `Notification is malformed` |
+| `pushProviderPayload` contains invalid JSON | `Invalid payload` |
+
+**Query to identify malformedNotification errors for push**
+
+Use the following query to retrieve all `malformedNotification` events in the feedback dataset for a given time range. The query returns the execution ID, platform, and failure reason for each affected delivery:
+
+```sql
+SELECT
+    _experience.customerJourneyManagement.messageExecution.messageExecutionID AS messageExecutionID,
+    _experience.customerJourneyManagement.pushChannelContext.platform AS platform,
+    _experience.customerJourneyManagement.messageDeliveryfeedback.feedbackStatus AS feedbackStatus,
+    _experience.customerJourneyManagement.messageDeliveryfeedback.messageFailure.reason AS failureReason,
+    timestamp
+FROM ajo_message_feedback_event_dataset
+WHERE
+    _experience.customerJourneyManagement.messageDeliveryfeedback.feedbackStatus = 'malformedNotification'
+    AND TIMESTAMP >= now() - INTERVAL '7' DAY
+ORDER BY timestamp DESC;
+```
+
+**Resolution steps**
+
+To resolve `malformedNotification` errors, check the following areas in your push channel configuration and journey/campaign setup:
+
+1. **Missing IMS Org** — Verify that the push action is tied to the correct sandbox and that the `imsOrg` value is propagated correctly at execution time.
+1. **Empty push token** — Confirm that profiles targeted by the journey or campaign have a valid, non-empty push token registered in their profile. Profiles without a token should be excluded by a pre-journey filter or an audience condition.
+1. **Missing or null push provider payload** — Ensure that the message template defines a non-empty notification body. Empty templates or templates that render to null (e.g., due to a failed personalization lookup) produce a null `pushProviderPayload`.
+1. **Missing App ID** — Verify that the mobile app surface used in the campaign or journey is correctly configured with a valid App ID in **[!UICONTROL Administration > Channels > Push settings]**.
+1. **Missing platform** — Confirm the push surface targets a defined platform (iOS or Android). Surfaces with no platform selected will trigger this error.
+1. **Invalid payload JSON** — If you use custom payload fields or advanced JSON personalization, validate the resulting JSON structure. Invalid escaping or unclosed brackets produce an unparseable payload.
+
+>[!TIP]
+>
+>To investigate a specific live campaign, filter by `messageExecutionID` and join with the Entity Dataset to correlate the failure with the campaign name and message template. Cross-referencing with the Journey Step Event dataset can also help identify which profiles entered the push action node and whether they had a valid token at that point.
 
 
 ## Push tracking Experience event dataset {#push-tracking-experience-event-dataset}
