@@ -296,12 +296,16 @@ Once identified, remove those addresses from the Journey Optimizer suppression l
 
 ### Troubleshoot malformedNotification errors in push notifications {#malformed-notification-push}
 
-A `malformedNotification` feedback status in the Message Feedback Event Dataset indicates that the push notification payload sent to FCM (Firebase Cloud Messaging) or APNs (Apple Push Notification service) was rejected due to a missing or invalid field. This error appears **before** the notification reaches the device and is logged by Journey Optimizer's push delivery infrastructure.
+When a push notification payload sent to FCM (Firebase Cloud Messaging) or APNs (Apple Push Notification service) is rejected because of a missing or invalid field, the failure is recorded in the Message Feedback Event Dataset with a `feedbackStatus` of `error` and a `messageFailure.reason` of `malformedNotification`. This error occurs **before** the notification reaches the device.
 
-The table below lists all known causes for this error:
+>[!IMPORTANT]
+>
+>The `messageFailure.reason` field only identifies the failure category (`malformedNotification`). The specific field that triggered the error is **not** exposed in the dataset: the detailed messages below are recorded in Journey Optimizer's internal server-side logs only and are not available through Query Service. Use the resolution steps to check each possible cause.
 
-| Cause | Internal error message |
-|---|---|
+The table below lists all known causes for this error, along with the corresponding internal (server-side) log message:
+
+| Cause | Internal log message (server-side only) |
+| --- | --- |
 | `imsOrg` field is null | `Notification is malformed - missing imsOrg` |
 | `pushTokenDetail.token` is empty | `Notification is malformed` |
 | `pushProviderPayload` is null | `Notification is malformed` |
@@ -311,7 +315,7 @@ The table below lists all known causes for this error:
 
 **Query to identify malformedNotification errors for push**
 
-Use the following query to retrieve all `malformedNotification` events in the feedback dataset for a given time range. The query returns the execution ID, platform, and failure reason for each affected delivery:
+Use the following query to retrieve all `malformedNotification` events in the feedback dataset for a given time range. The query returns the execution ID and platform for each affected delivery:
 
 ```sql
 SELECT
@@ -322,7 +326,8 @@ SELECT
     timestamp
 FROM ajo_message_feedback_event_dataset
 WHERE
-    _experience.customerJourneyManagement.messageDeliveryfeedback.feedbackStatus = 'malformedNotification'
+    _experience.customerJourneyManagement.messageDeliveryfeedback.feedbackStatus = 'error'
+    AND _experience.customerJourneyManagement.messageDeliveryfeedback.messageFailure.reason = 'malformedNotification'
     AND TIMESTAMP >= now() - INTERVAL '7' DAY
 ORDER BY timestamp DESC;
 ```
