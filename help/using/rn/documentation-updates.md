@@ -31,6 +31,12 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 * A new **Use Image settings mode** section has been added to the generative content documentation. It explains the **Balanced**, **DAM**, and **Creative** modes available under **[!UICONTROL Image settings]**, which control whether AI-generated content sources images from your Digital Asset Management library, generates them with AI, or blends both. [Read more](../content-management/generative-uc.md#image-mode)
 
+* The **Get started with datasets** and **Query examples** pages have been updated to clarify that dataset status events (such as `sent`, `delivered`, and `bounce`) are recorded as separate, append-only records rather than updates to an existing record. [Read more](../data/get-started-datasets.md#system-datasets)
+
+* The **AJO Entity Dataset** has been added to the system datasets list, and its reference in **Query examples** now documents write timing (journey publication with at least one Action activity that sends a message), duplicate-record behavior after a journey rename, and fields that are unpopulated by design. [Read more](../data/datasets-query-examples.md#entity-dataset)
+
+* A new **Event routing by channel** table has been added to the **Get started with datasets** page, showing which dataset receives each event type per channel — including WhatsApp quick-reply and Flow responses (routed to the Channel Tracking Event Dataset, not Message Feedback) and Infobip inbound keyword/consent events (routed to the Message Feedback Event Dataset by default). [Read more](../data/get-started-datasets.md#event-routing)
+
 ## July 2026 {#july-2026} 
 
 * A new **Delivery settings** section has been added to the documentation navigation. It groups delivery-related features that apply across journeys, campaigns, and orchestrated campaigns: **Send using waves**, **Send-Time optimization**, and **Channel optimization** have all been moved there from the Journeys section.
