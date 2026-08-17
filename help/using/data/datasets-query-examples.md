@@ -246,7 +246,12 @@ The related schema is Journey Step Event schema for Journey Orchestration.
 
 >[!NOTE]
 >
->For reaction-activity records, the `profileID` and `nodeID` fields can be empty by design. That correlated detail is not required for journey progression at the reaction step, so its absence does not indicate missing or broken data.
+>For certain reaction-activity records, the following fields can be empty by design:
+>
+>* `_experience.journeyOrchestration.stepEvents.profileID`
+>* `_experience.journeyOrchestration.stepEvents.nodeID`
+>
+>These reaction records do not require the full correlated details for subsequent journey progression. Empty values in these fields do not necessarily indicate missing or corrupted data.
 
 This query shows the breakdown of action success counts by action label for a given journey:
 
@@ -428,9 +433,9 @@ The related schema is AJO Entity Schema.
 
 >[!NOTE]
 >
->The Entity Dataset is a **metadata reference table**, not a send or delivery log. It does not record delivery status or interaction timestamps — use the Message Feedback Event Dataset or the Experience Event Tracking datasets for that.
+>The Entity Dataset is a **metadata dataset**, not a send or delivery log. It is not the source for delivery status or interaction-event timestamps. Use the Message Feedback Event Dataset or the applicable Tracking Experience Event Dataset for delivery and interaction analysis.
 
-This dataset gives you access to marketer defined metadata which allows you to get better reporting insights when Journey Optimizer datasets are exported out for reporting visualization in external tools. This is achieved using the messageID attribute which helps stitch various datasets such as Message Feedback Dataset and Experience Event Tracking Datasets to get details of a message delivery from sending to tracking at a profile level.
+This dataset gives you access to marketer defined metadata which allows you to get better reporting insights when Journey Optimizer datasets are exported out for reporting visualization in external tools. Use `messageID` together with the other technical identifiers available in the relevant schemas to correlate Entity Dataset records with Message Feedback and Tracking Experience Event records. Do not assume that `messageID` alone defines a unique message grain.
 
 **Important notes**
 
