@@ -35,7 +35,9 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 * The **AJO Entity Dataset** has been added to the system datasets list, and its reference in **Query examples** now documents write timing (journey publication with at least one Action activity that sends a message), duplicate-record behavior after a journey rename, and fields that are unpopulated by design. [Read more](../data/datasets-query-examples.md#entity-dataset)
 
-* A new **Event routing by channel** table has been added to the **Get started with datasets** page, showing which dataset receives each event type per channel — including WhatsApp quick-reply and Flow responses (routed to the Channel Tracking Event Dataset, not Message Feedback) and Infobip inbound keyword/consent events (routed to the Message Feedback Event Dataset by default). [Read more](../data/get-started-datasets.md#event-routing)
+* A new **Event routing by channel** table has been added to the **Get started with datasets** page, showing which dataset receives each event type per channel — including WhatsApp quick-reply interactions (Email Tracking Experience Event Dataset) versus WhatsApp Flow template submissions (Channel Tracking Event Dataset, not Message Feedback), and SMS (Infobip) inbound keyword events (Email Tracking Experience Event Dataset by default). [Read more](../data/get-started-datasets.md#event-routing)
+
+* The **Query examples** page has been updated to clarify that, for **Journey Step Events** reaction-activity records, the `profileID` and `nodeID` fields can be empty by design, since that correlated detail is not required for journey progression at the reaction step. [Read more](../data/datasets-query-examples.md#journey-step-event)
 
 ## July 2026 {#july-2026} 
 

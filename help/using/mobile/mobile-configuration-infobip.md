@@ -79,7 +79,7 @@ To configure Infobip with Journey Optimizer, follow these steps:
 
     >[!NOTE]
     >
-    >* By default (without a custom dataset selected), inbound SMS feedback and consent-keyword events (for example opt-out replies) are routed to the **AJO Message Feedback Event Dataset** — a custom dataset is not required unless you need to capture additional inbound data beyond feedback and consent handling.
+    >* SMS delivery feedback events are routed to the **AJO Message Feedback Event Dataset**. By default, inbound SMS keyword events (for example opt-out replies) are stored in the **AJO Email Tracking Experience Event Dataset** instead — a custom dataset is not required unless you need to capture additional inbound data.
     >* If you select a custom dataset, its schema must be **[!UICONTROL XDM ExperienceEvent]** and include at least these field groups:
     >    * Adobe CJM ExperienceEvent - Message interaction details
     >    * Adobe CJM ExperienceEvent - Message Execution Details

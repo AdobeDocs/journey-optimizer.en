@@ -90,7 +90,7 @@ This sections lists system datasets used by [!DNL Journey Optimizer]. To view th
 
 >[!NOTE]
 >
->Status events for a message (for example `sent`, `delivered`, `bounce`) are **appended as separate records** — Journey Optimizer never updates an existing record in place. If a message appears to have several rows, this is expected: each status change creates a new record rather than modifying the previous one.
+>For event datasets, AJO can append multiple records as delivery or interaction events are received. A later event does not update or replace an earlier event in place. The events and raw status values available depend on the channel, provider, and event type. Therefore, a message can have multiple records, but not every message produces every status.
 
     * _Reporting - Message Feedback Event Dataset_: Message delivery logs. Information on all message delivery from Journey Optimizer for reporting and audience creation purposes. Feedback from Email ISPs on bounces is also recorded in this dataset. **This dataset uses batch ingestion — expect a data latency of up to 2 hours.**
     * _Reporting - Email Tracking Experience Event Dataset_: Interaction logs for the Email channel, and WhatsApp channel context data under the `whatsAppChannelContext` field group. Used for reporting and audience creation. Information stored includes actions performed by the end-user on email (opens, clicks, etc.) and WhatsApp interactions.
@@ -130,10 +130,11 @@ Use this table to see which dataset receives each type of event, per channel —
 | Email | Delivery status (`sent`, `delivered`, `bounce`) | AJO Message Feedback Event Dataset |
 | Email | Interactions (opens, clicks) | AJO Email Tracking Experience Event Dataset |
 | SMS / RCS / MMS | Delivery status | AJO Message Feedback Event Dataset |
-| SMS (Infobip) | Inbound keyword / consent events | AJO Message Feedback Event Dataset by default — routed to a custom dataset only if [explicitly configured](../mobile/custom-dataset-inbound-keywords.md) |
+| SMS (Infobip) | Inbound keyword events | AJO Email Tracking Experience Event Dataset by default — routed to a custom dataset only if [explicitly configured](../mobile/custom-dataset-inbound-keywords.md) |
 | Push | Delivery status and interactions | AJO Push Tracking Experience Event Dataset |
 | WhatsApp | Delivery feedback | AJO Message Feedback Event Dataset |
-| WhatsApp | Inbound replies, including quick replies and WhatsApp Flow responses | AJO Channel Tracking Event Dataset — **not** the Message Feedback Event Dataset |
+| WhatsApp | Quick-reply and other button-tap interactions | AJO Email Tracking Experience Event Dataset (`whatsAppChannelContext` field group) |
+| WhatsApp | Flow template submissions | AJO Channel Tracking Event Dataset — **not** the Message Feedback Event Dataset |
 | Direct Mail | Delivery status | AJO Message Feedback Event Dataset |
 | Web & in-app | Inbound activity (requires at least one prior sent message) | AJO Inbound Activity Event Dataset |
 

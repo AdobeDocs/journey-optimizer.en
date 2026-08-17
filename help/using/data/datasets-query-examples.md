@@ -114,7 +114,7 @@ The related schema is AJO Message Feedback Event Schema.
 >[!NOTE]
 >
 >* This dataset uses batch ingestion. Expect a data latency of up to 2 hours when querying this dataset or using it for reporting purposes.
->* Each status change (`sent`, `delivered`, `bounce`, etc.) is captured as a **new, separate record**, not an update to an existing one. Expect multiple rows per message as its status evolves. [Learn more](get-started-datasets.md#system-datasets)
+>* For this dataset, AJO can append multiple records as delivery events are received for a message — a later event does not update or replace an earlier one in place. The raw status values available (`sent`, `delivered`, `bounce`, etc.) depend on the channel and provider, so a message can have multiple records, but not every message produces every status. [Learn more](get-started-datasets.md#system-datasets)
 
 This query shows the counts of different email feedback status (sent, bounce, etc) for a given message:
 
@@ -243,6 +243,10 @@ _Internal name: Journey Step Events (system dataset)_
 Dataset for ingesting step events in the journey.     
 
 The related schema is Journey Step Event schema for Journey Orchestration.
+
+>[!NOTE]
+>
+>For reaction-activity records, the `profileID` and `nodeID` fields can be empty by design. That correlated detail is not required for journey progression at the reaction step, so its absence does not indicate missing or broken data.
 
 This query shows the breakdown of action success counts by action label for a given journey:
 
@@ -434,8 +438,7 @@ This dataset gives you access to marketer defined metadata which allows you to g
 
 >[!NOTE]
 >
->* For the time being, there are two entries for each message publication in the entity dataset for future compatibility reasons. This does not impact your ability to use join queries as needed across datasets to fetch the desired information.
->* Some Entity Dataset fields are reserved for future use and are not populated by design in the current release. Refer to the [Journey Optimizer schema dictionary](https://experienceleague.adobe.com/tools/ajo-schemas/schema-dictionary.html){target="_blank"} for the current field-level population status.
+>For the time being, there are two entries for each message publication in the entity dataset for future compatibility reasons. This does not impact your ability to use join queries as needed across datasets to fetch the desired information.
 
 If you want to sort, in your reports, the emails sent by a specific journey according to the action that sent them. you can join the Message Feedback dataset with the Entity dataset. The fields to use are: `_experience.decisioning.propositions.scopeDetails.correlationID` and `_id field in entity dataset`.
 
