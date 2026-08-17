@@ -33,7 +33,7 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 * The **Get started with datasets** and **Query examples** pages have been updated to clarify that dataset status events (such as `sent`, `delivered`, and `bounce`) are recorded as separate, append-only records rather than updates to an existing record. [Read more](../data/get-started-datasets.md#system-datasets)
 
-* The **AJO Entity Dataset** has been added to the system datasets list, and its reference in **Query examples** now documents write timing (journey publication with at least one Action activity that sends a message) and duplicate-record behavior after a journey rename. [Read more](../data/datasets-query-examples.md#entity-dataset)
+* The **AJO Entity Dataset** has been added to the system datasets list. Its reference in **Query examples** now explains write timing and why metadata records created before a journey rename can retain the earlier journey name. [Read more](../data/datasets-query-examples.md#entity-dataset)
 
 * A new **Event routing by channel** table has been added to the **Get started with datasets** page, showing which dataset receives each event type per channel — including WhatsApp quick-reply interactions (Email Tracking Experience Event Dataset) versus WhatsApp Flow template submissions (Channel Tracking Event Dataset, not Message Feedback), and SMS (Infobip) inbound keyword events (Email Tracking Experience Event Dataset by default). [Read more](../data/get-started-datasets.md#event-routing)
 
