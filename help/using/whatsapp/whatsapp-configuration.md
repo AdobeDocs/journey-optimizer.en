@@ -144,7 +144,7 @@ Once your WhatsApp API credentials have been successfully created, you can now c
 >
 >A profile must have at least one message sent from [!DNL Journey Optimizer] before incoming messages are captured. [Learn more](../data/get-started-datasets.md#system-datasets)
 
-For WhatsApp delivery analysis, use the normalized `messageDeliveryFeedback.feedbackStatus` field in the AJO Message Feedback Event Dataset. Depending on the provider and event, this field can contain values such as `sent`, `delivered`, `read`, or `error`.
+For WhatsApp delivery analysis, use the normalized `messageDeliveryfeedback.feedbackStatus` field in the AJO Message Feedback Event Dataset. Depending on the provider and event, this field can contain values such as `sent`, `delivered`, `read`, or `error`.
 
 The WhatsApp-specific `whatsAppChannelContext.status.feedbackStatus` field represents send-level status and does not include `read`. Provider-specific values such as `read` can be available in `whatsAppChannelContext.status.providerFeedbackStatus`.
 
