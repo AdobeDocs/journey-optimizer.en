@@ -426,6 +426,10 @@ Dataset to store entity metadata for messages sent to the end user.
 
 The related schema is AJO Entity Schema.
 
+>[!NOTE]
+>
+>The Entity Dataset is a **metadata reference table**, not a send or delivery log. It does not record delivery status or interaction timestamps — use the Message Feedback Event Dataset or the Experience Event Tracking datasets for that.
+
 This dataset gives you access to marketer defined metadata which allows you to get better reporting insights when Journey Optimizer datasets are exported out for reporting visualization in external tools. This is achieved using the messageID attribute which helps stitch various datasets such as Message Feedback Dataset and Experience Event Tracking Datasets to get details of a message delivery from sending to tracking at a profile level.
 
 **Important notes**

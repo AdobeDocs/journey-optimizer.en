@@ -99,7 +99,7 @@ This sections lists system datasets used by [!DNL Journey Optimizer]. To view th
     * _Reporting - Journeys_: Metadata dataset housing information of each step in a journey.
     * _Reporting - BCC_: Feedback Event Dataset which stores the delivery logs for BCC emails. To be used for reporting purposes.
     * _AJO Entity Dataset_: Stores marketer-defined metadata for messages sent to the end user. Used to join and enrich reporting across the Message Feedback and Experience Event Tracking datasets. [Learn more](datasets-query-examples.md#entity-dataset)
-    * _AJO Channel Tracking Event Dataset_: Captures all inbound WhatsApp responses, including those submitted through WhatsApp Flow templates.
+    * _AJO Channel Tracking Event Dataset_: Captures WhatsApp Flow template submissions, stored as raw JSON payloads. Quick-reply and other button-tap interactions are tracked separately in the AJO Email Tracking Experience Event Dataset.
 
 * Consent
 
