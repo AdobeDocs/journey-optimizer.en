@@ -18,6 +18,7 @@ For complete understanding, this information should be combined with the documen
 * Configure authentication, including certificate-based custom authentication and mutual TLS
 * Define request, response, and failure response payload parameters as constants or variables
 * Understand the capping, throughput, and endpoint constraints that apply to custom actions
+* Use typed JSON samples and map variable parameters, collections, and Journey Properties in a journey
 
 **Glossary:**
 
@@ -26,6 +27,7 @@ For complete understanding, this information should be combined with the documen
 * **Constant parameter**: A parameter whose value is set in the action configuration by a technical persona and is always the same across journeys; the marketer cannot see it *(product-specific)*
 * **Variable parameter**: A parameter whose value can vary and that marketers fill or map when using the custom action in a journey *(product-specific)*
 * **Allow NULL values**: An option that keeps Null values in the external call *(product-specific)*
+* **Is optional**: An option that lets journey practitioners choose whether to fill a parameter when authoring the custom action in a journey *(product-specific)*
 * **Certificate-Based Custom Authentication**: An authentication type enabled by setting "subType": "certificateCredential" in the custom authorization payload, where Journey Optimizer signs a JWT client assertion with Adobe's managed certificate and exchanges it for an access token *(product-specific)*
 * **Slow custom action service**: A dedicated service through which calls are routed when an endpoint has a response time greater than 0.75 seconds *(product-specific)*
 
@@ -42,6 +44,9 @@ For complete understanding, this information should be combined with the documen
 * Field names in the payload cannot contain a dot character, nor start with a dollar character.
 * When a custom action is used in a journey, most parameters are read-only; only the Name, Description, URL fields and the Authentication section can be modified.
 * You should not target public endpoints with custom actions.
+* JSON samples define payload structure and field types; expression placeholders in sample JSON are not evaluated automatically. Variable parameters are mapped in the journey.
+* Unfilled optional parameters are sent as Null when [!UICONTROL Allow NULL values] is enabled. Null entries in simple arrays are removed even when this option is enabled, and a null simple array is sent as an empty array.
+* In an object collection, the first sample object defines the fields. Setting the collection to [!UICONTROL Variable] also sets its object fields to variables.
 
 **Terminology:**
 
@@ -49,6 +54,7 @@ For complete understanding, this information should be combined with the documen
 * Synonyms: "URL Configuration" = "Endpoint Configuration"
 * Do not confuse: "Constant" (value fixed in the action configuration, hidden from the marketer) ≠ "Variable" (value that marketers pass or map in the journey)
 * Do not confuse: "TLS" (transport layer security, with fallback from TLS 1.3 to TLS 1.2) ≠ "mTLS" (mutual TLS, which also verifies the client certificate)
+* Do not confuse: Sample JSON values (define structure and field types) ≠ journey mappings (supply runtime values for variable parameters)
 
 **FAQ:**
 
@@ -57,7 +63,8 @@ For complete understanding, this information should be combined with the documen
 * **Q: What is the capping limit for custom actions?** — 300,000 calls over one minute per host and per sandbox at the domain level; endpoints slower than 0.75 seconds instead use a limit of 150,000 calls per 30 seconds.
 * **Q: How is mutual TLS activated?** — No additional configuration is required in the custom action or journey; mTLS occurs automatically when an mTLS-enabled endpoint is detected.
 * **Q: Why is a custom action call routed to a different service?** — When an endpoint has a response time greater than 0.75 seconds, its calls are routed through a dedicated slow custom action service instead of the default service.
+* **Q: How do I include journey metadata in a custom action?** — Set the metadata parameters to [!UICONTROL Variable] and select the [!UICONTROL Journey Properties] fields in the journey. The examples map journeyUID, journeyVersionName, instanceUID, currentNodeId, and sandboxName.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 6a18f80f -->
+<!-- ai-section-version: 2 | source-hash: c3921f38 -->
