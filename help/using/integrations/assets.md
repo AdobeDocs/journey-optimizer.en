@@ -116,7 +116,7 @@ To import files to **[!DNL Assets Essentials]** or **[!DNL Assets as a Cloud Ser
 
 You need the regional egress values only when **all of the following are true**:
 
-* Youy use an Adobe Experience Manager Assets repository from Journey Optimizer.
+* You use an Adobe Experience Manager Assets repository from Journey Optimizer.
 * The Adobe Experience Manager endpoint restricts inbound traffic by source IP through a firewall, web application firewall (WAF), or IP allowlist.
 * Adobe has enabled the Adobe Experience Manager asset egress route for the relevant IMS organization or sandbox.
 
