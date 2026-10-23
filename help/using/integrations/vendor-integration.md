@@ -1380,9 +1380,9 @@ Use the procedures below to distribute passes, then configure pass updates and w
 
 **Create and distribute passes**
 
-1. In Vibes Wallet Manager, create a wallet campaign. Configure the pass templates and personalized fields, then publish the templates.
+1. In Vibes Wallet Manager, create a wallet campaign, configure the pass templates and personalized fields, and publish the templates.
 
-1. Add the campaign's SmartLink to a Journey Optimizer email, SMS, or other supported message. Include the Vibes-supported parameters that identify the recipient and set the initial pass values.
+1. Add the campaign's SmartLink to an Email, SMS, or other supported message in Journey Optimizer. Include the Vibes parameters that identify the recipient and set the initial pass values.
 
 1. Send a proof, open the SmartLink on a test device, and install the pass. Verify that the pass appears in the wallet and that Vibes records the installation.
 
@@ -1390,13 +1390,13 @@ Use the procedures below to distribute passes, then configure pass updates and w
 
 1. [Create a custom channel](../custom-channel/create-custom-channel.md) for pass updates and another for wallet messaging. Use the POST endpoints and payloads that Vibes supports for your environment.
 
-1. Configure your Vibes API credentials and the JSON content type. Set timeout, retry, and throttling values that suit the Vibes service.
+1. Add your Vibes API credentials and set the content type to JSON. Choose timeout, retry, and throttling values that suit the Vibes service.
 
 1. For pass updates, map each recipient to the ID of their installed wallet item. You can get these IDs from Vibes passholder data and store the mapping in your customer data. The wallet campaign ID is the campaign's SmartLink token.
 
-1. Activate the channels, [create a channel configuration](../custom-channel/custom-channel-configuration.md) for each, and select them in your journey or campaign actions. Use profile or contextual data to personalize pass tokens and message content.
+1. Activate the channels and [create a channel configuration](../custom-channel/custom-channel-configuration.md) for each. Then select them in your journey or campaign actions, and use profile or contextual data to personalize pass tokens and message content.
 
-1. Run a controlled test. Check that Journey Optimizer sent the expected request, that the API response and Vibes state are correct, and that the installed pass shows the intended result. Test Apple Wallet and Google Wallet separately.
+1. Run a controlled test on Apple Wallet and Google Wallet separately. Check that Journey Optimizer sent the expected request, that the API response and Vibes state are correct, and that the installed pass shows the intended result.
 
 The table below lists example values for this integration request.
 
