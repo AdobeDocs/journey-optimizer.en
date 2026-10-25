@@ -49,6 +49,8 @@ You will find below guardrails and limitations when using Orchestrated campaigns
 
 * **Relational data model** - Relational data is the primary model supported for ingestion, data modeling, and segmentation use cases.
 
+* **Time-series schemas** - Relational time-series schemas are not supported in Orchestrated campaigns.
+
 * **Identity field** - Schemas used for targeting must contain at least one identity field of type `String`, mapped to a defined identity namespace.
 
 * **Attributes per schema** - The average number of attributes per schema should not exceed 50 columns to maintain manageability and performance.
