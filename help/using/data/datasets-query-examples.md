@@ -145,6 +145,8 @@ The AJO Message Feedback Event Dataset stores message delivery feedback generate
 
 The related schema is `AJO Message Feedback Event` Schema.
 
+To join this dataset with the AJO Email Tracking Experience Event Dataset, use `messageExecutionID` as the primary join key. You can add `journeyActionID` and `journeyVersionID` as additional constraints. Do not ingest customer data into system datasets such as this one.
+
 >[!NOTE]
 >
 >* In Adobe Journey Optimizer, `sent` is the value used for successful message delivery outcomes; `delivered` is not used in Message Feedback Event datasets. 
