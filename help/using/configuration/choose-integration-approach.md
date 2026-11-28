@@ -6,6 +6,7 @@ description: Compare custom actions, external data sources, events, APIs, source
 feature: Integrations
 role: Developer
 level: Intermediate
+hide: true
 keywords: integration, custom action, external data source, API, source connector
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79

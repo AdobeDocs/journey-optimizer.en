@@ -27,16 +27,6 @@ Set up authentication, make your first API call, find the API for your task, and
 :::
 
 :::
-![icon](https://cdn.experienceleague.adobe.com/icons/scale-balanced.svg)
-
-Choose an integration approach
-
-Compare custom actions, external data sources, events, APIs, and source connectors.
-
-[Compare the approaches](../using/configuration/choose-integration-approach.md)
-:::
-
-:::
 ![icon](https://cdn.experienceleague.adobe.com/icons/exchange-alt.svg)
 
 Call external systems from journeys

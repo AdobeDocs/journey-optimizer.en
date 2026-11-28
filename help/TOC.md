@@ -1029,7 +1029,6 @@ nudge: yes
 + Connect your systems and environments {#connect-systems}
   + [Connect your systems and environments](/help/rp_landing_pages/connect-systems-landing-page.md)
   + [Integrate with other solutions](using/integrations/ajo-integrations.md)
-  + [Choose an integration approach](using/configuration/choose-integration-approach.md)
   + Journey Optimizer APIs {#apis}
     + [Journey Optimizer APIs](/help/rp_landing_pages/apis-landing-page.md)
     + [Work with Journey Optimizer APIs](using/configuration/ajo-apis.md)

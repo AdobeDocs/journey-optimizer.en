@@ -55,8 +55,6 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-To compare sources with custom actions, events, and APIs, see [Choose an integration approach](../configuration/choose-integration-approach.md).
-
 ## What is a source? {#what-is-source}
 
 A **source** is a connector that brings external data into Adobe Journey Optimizer. Sources allow you to import customer information from systems you already use, such as CRM platforms, cloud storage, or databases, and make that data available for creating personalized customer journeys.

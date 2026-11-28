@@ -49,7 +49,7 @@ subfeature_v2:
 
 >[!ENDSHADEBOX]
 
-Each section below describes one integration and links to its setup guide. To compare custom actions, external data sources, events, APIs, and source connectors, see [Choose an integration approach](../configuration/choose-integration-approach.md).
+Each section below describes one integration and links to its setup guide.
 
 >[!NOTE]
 >
