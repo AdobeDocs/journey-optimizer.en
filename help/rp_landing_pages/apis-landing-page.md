@@ -55,3 +55,22 @@ Control the rate of events sent to external systems, and handle throttling error
 :::
 
 ::::
+
+## API references
+
+For the task each API covers and the matching user guide, see [Find an API by task](../using/configuration/ajo-apis.md#apis-by-task).
+
+* [Interactive Message Execution API](https://developer.adobe.com/journey-optimizer-apis/references/messaging){target="_blank"}
+* [Campaigns API](https://developer.adobe.com/journey-optimizer-apis/references/campaigns-retrieve){target="_blank"}
+* [Simulations API](https://developer.adobe.com/journey-optimizer-apis/references/simulations){target="_blank"}
+* [Journeys API](https://developer.adobe.com/journey-optimizer-apis/references/journeys-retrieve){target="_blank"}
+* [Capping and throttling API](https://developer.adobe.com/journey-optimizer-apis/references/journeys-throttling){target="_blank"}
+* [Content API](https://developer.adobe.com/journey-optimizer-apis/references/content){target="_blank"}
+* [Suppression API](https://developer.adobe.com/journey-optimizer-apis/references/suppression){target="_blank"}
+* [Orchestrated campaigns dataset validation API](https://developer.adobe.com/journey-optimizer-apis/references/orchestrated-campaign-dataset){target="_blank"}
+* [Orchestrated campaigns API](https://developer.adobe.com/journey-optimizer-apis/references/orchestrated-campaigns){target="_blank"}
+* [Loyalty challenges API](https://developer.adobe.com/journey-optimizer-apis/references/loyalty-challenges){target="_blank"}
+* [Loyalty challenges State API](https://developer.adobe.com/journey-optimizer-apis/references/loyalty-challenges-state){target="_blank"}
+* [Decisioning API](../using/experience-decisioning/api-reference/getting-started.md)
+* [Decisioning migration API](../using/experience-decisioning/decisioning-migration-api.md)
+* [Offer Library API (Decision Management, legacy)](api-reference-landing-page.md)
