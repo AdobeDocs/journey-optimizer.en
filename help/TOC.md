@@ -1029,11 +1029,13 @@ nudge: yes
 + Connect your systems and environments {#connect-systems}
   + [Connect your systems and environments](/help/rp_landing_pages/connect-systems-landing-page.md)
   + [Integrate with other solutions](using/integrations/ajo-integrations.md)
-  + [Work with Journey Optimizer APIs](using/configuration/ajo-apis.md)
-  + [Make your first API call](using/configuration/first-api-call.md)
   + [Choose an integration approach](using/configuration/choose-integration-approach.md)
-  + [Capping API](using/configuration/capping.md)
-  + [Throttling API](using/configuration/throttling.md)
+  + Journey Optimizer APIs {#apis}
+    + [Journey Optimizer APIs](/help/rp_landing_pages/apis-landing-page.md)
+    + [Work with Journey Optimizer APIs](using/configuration/ajo-apis.md)
+    + [Make your first API call](using/configuration/first-api-call.md)
+    + [Capping API](using/configuration/capping.md)
+    + [Throttling API](using/configuration/throttling.md)
   + Integrate your journeys with external systems {#external-systems}
     + [Integrate your journeys with external systems](/help/rp_landing_pages/external-systems-landing-page.md)
     + [Journey integration with external systems](using/configuration/external-systems.md)

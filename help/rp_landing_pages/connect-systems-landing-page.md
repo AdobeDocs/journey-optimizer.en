@@ -21,9 +21,9 @@ Connect Adobe Journey Optimizer to your applications, external systems, other Ad
 
 Get started with the APIs
 
-Set up authentication, make your first API call, and find the Journey Optimizer API for your task.
+Set up authentication, make your first API call, find the API for your task, and protect external systems with the Capping and Throttling APIs.
 
-[Work with the APIs](../using/configuration/ajo-apis.md)
+[Explore the APIs](apis-landing-page.md)
 :::
 
 :::
