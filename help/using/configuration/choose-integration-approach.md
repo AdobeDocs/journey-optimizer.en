@@ -7,7 +7,6 @@ feature: Integrations
 role: Developer
 level: Intermediate
 keywords: integration, custom action, external data source, API, source connector
-exl-id: e7d9150b-aca0-4c7e-b724-8bd565dac5c9
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer

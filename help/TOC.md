@@ -1032,19 +1032,16 @@ nudge: yes
   + [Work with Journey Optimizer APIs](using/configuration/ajo-apis.md)
   + [Make your first API call](using/configuration/first-api-call.md)
   + [Choose an integration approach](using/configuration/choose-integration-approach.md)
+  + [Capping API](using/configuration/capping.md)
+  + [Throttling API](using/configuration/throttling.md)
   + Integrate your journeys with external systems {#external-systems}
     + [Integrate your journeys with external systems](/help/rp_landing_pages/external-systems-landing-page.md)
     + [Journey integration with external systems](using/configuration/external-systems.md)
-    + [Capping API](using/configuration/capping.md)
-    + [Throttling API](using/configuration/throttling.md)
   + Send with Adobe solutions {#adobe-solutions}
     + [Send with Adobe solutions](/help/rp_landing_pages/adobe-solutions-landing-page.md)
     + [Campaign Standard action in journeys](using/action/acs-action.md)
     + [Campaign v7/v8 action in journeys](using/action/acc-action.md)
     + [Marketo Engage action in journeys](using/action/marketo-engage.md)
-  + Sandboxes management {#sandbox}
-    + [Use and assign sandboxes](using/administration/sandboxes.md)
-    + [Export objects to another sandbox](using/configuration/copy-objects-to-sandbox.md)
 + Access control {#access-control}
   + [Access control](/help/rp_landing_pages/access-control-landing-page.md)
   + [Get started with access control](using/administration/permissions-overview.md)
@@ -1054,6 +1051,9 @@ nudge: yes
   + [Permission levels](using/administration/high-low-permissions.md)
   + [Attribute-based access control](using/administration/attribute-based-access.md)
   + [Object-level access control](using/administration/object-based-access.md)
+  + Sandboxes management {#sandbox}
+    + [Use and assign sandboxes](using/administration/sandboxes.md)
+    + [Export objects to another sandbox](using/configuration/copy-objects-to-sandbox.md)
 + Privacy {#privacy}
   + [Privacy](/help/rp_landing_pages/privacy-landing-page.md)
   + [Get started with privacy](using/privacy/get-started-privacy.md)
