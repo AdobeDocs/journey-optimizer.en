@@ -47,6 +47,8 @@ level_v2:
 >[!NOTE]
 >
 >Use a custom action rather than an external data source when you need data from an external API. Custom actions now support responses, so they are the recommended option for external API use cases. To choose between calling an API at runtime and ingesting the data first, see [Choose your data access strategy](../datasource/about-data-sources.md#data-access-strategy).
+>
+>Only streamed events can trigger a journey. To use batch-ingested data, build an audience and use a **Read Audience** activity instead. See [Journey guardrails - Events](../start/guardrails.md#events-g).
 
 ## Protect the systems you call {#protect}
 
