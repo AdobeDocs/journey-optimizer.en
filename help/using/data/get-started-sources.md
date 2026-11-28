@@ -1,11 +1,11 @@
 ---
 solution: Journey Optimizer
 product: journey optimizer
-title: Get Started with Sources connectors in Journey Optimizer
+title: Get started with sources connectors
 description: Learn how to ingest data from external sources in Adobe Journey Optimizer
 feature: Integrations, Data Ingestion
-role: User
-level: Beginner
+role: Admin, Developer
+level: Intermediate
 exl-id: 359ea3c6-7746-469e-8a24-624f9726f2d8
 TQID: 'https://experienceleague.adobe.com/vlCiIs-yHeTzHxkij1OTVljHm07GI-jLtS-RKFV5nKs'
 product_v2:
@@ -28,11 +28,13 @@ subfeature_v2:
   - id: cf3fbcd7-c075-4ae4-8de5-96e736ab2ea3
     internal-label: Data ingestions
 role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 level_v2:
-  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
-    internal-label: Beginner
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
@@ -52,6 +54,8 @@ topic_v2:
 **On this page:** Understand what source connectors are and how they bring data from your CRM, cloud storage, and databases into Adobe Journey Optimizer, so you can power personalized, data-driven customer journeys.
 
 >[!ENDSHADEBOX]
+
+To compare sources with custom actions, events, and APIs, see [Choose an integration approach](../configuration/choose-integration-approach.md).
 
 ## What is a source? {#what-is-source}
 
@@ -160,6 +164,6 @@ Now that you understand what sources are and why they're important:
 * Learn how to [create a source connection](https://experienceleague.adobe.com/en/docs/experience-platform/sources/home){target="_blank"}
 * Understand [data mapping and transformation](https://experienceleague.adobe.com/en/docs/experience-platform/sources/home){target="_blank"}
 * See how to [use imported data in journeys](../building-journeys/journey-gs.md)
-* Review the [Get started with data management](../data/gs-data.md) overview to understand how sources fit into the full data setup for Journey Optimizer
+* Review the [Get started with data management](gs-data.md) overview to understand how sources fit into the full data setup for Journey Optimizer
 
 {{$include /help/_includes/do-not-localize/start/ai-augmented-get-started-sources.md}}

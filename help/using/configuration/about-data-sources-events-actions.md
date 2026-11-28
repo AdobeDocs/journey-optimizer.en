@@ -238,7 +238,7 @@ Events are Experience Events ingested into Adobe Experience Platform through Str
 
 In the **Events** configuration, you define **how [!DNL Journey Optimizer] interprets those events** (schema, identity, and conditions) so that they can trigger journeys.
 
-Learn more about sources: [Get started with source connectors](../start/get-started-sources.md)
+Learn more about sources: [Get started with source connectors](../data/get-started-sources.md)
 
 +++
 

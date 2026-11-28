@@ -951,6 +951,7 @@ nudge: yes
 + Data management {#data-management}
   + [Data management](/help/rp_landing_pages/data-management-landing-page.md)
   + [Get started with data management](using/data/gs-data.md)
+  + [Configure the Sources connector](using/data/get-started-sources.md)
   + [Work with schemas](using/data/get-started-schemas.md)
   + Journey Optimizer datasets {#datasets}
     + [Journey Optimizer datasets](/help/rp_landing_pages/datasets-landing-page.md)
@@ -1030,6 +1031,7 @@ nudge: yes
   + [Integrate with other solutions](using/integrations/ajo-integrations.md)
   + [Work with Journey Optimizer APIs](using/configuration/ajo-apis.md)
   + [Make your first API call](using/configuration/first-api-call.md)
+  + [Choose an integration approach](using/configuration/choose-integration-approach.md)
   + Integrate your journeys with external systems {#external-systems}
     + [Integrate your journeys with external systems](/help/rp_landing_pages/external-systems-landing-page.md)
     + [Journey integration with external systems](using/configuration/external-systems.md)
@@ -1043,7 +1045,6 @@ nudge: yes
   + Sandboxes management {#sandbox}
     + [Use and assign sandboxes](using/administration/sandboxes.md)
     + [Export objects to another sandbox](using/configuration/copy-objects-to-sandbox.md)
-  + [Configure the Sources connector](using/start/get-started-sources.md)
 + Access control {#access-control}
   + [Access control](/help/rp_landing_pages/access-control-landing-page.md)
   + [Get started with access control](using/administration/permissions-overview.md)

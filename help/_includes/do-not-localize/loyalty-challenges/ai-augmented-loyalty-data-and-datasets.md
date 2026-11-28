@@ -51,7 +51,7 @@ For complete understanding, this information should be combined with the documen
 **Related pages:**
 
 * For configuring loyalty challenges and event mappings: Learn how to configure loyalty challenges (loyalty-challenges/loyalty-admin.md)
-* For connector onboarding and end-to-end setup: Get started with sources connectors (start/get-started-sources.md)
+* For connector onboarding and end-to-end setup: Get started with sources connectors (data/get-started-sources.md)
 * For selecting audiences when configuring challenge eligibility: audiences (audience/about-audiences.md)
 * For exploring loyalty performance dashboards: Explore Loyalty performance (loyalty-challenges/loyalty-performance.md)
 * For dataset retention guardrails: Datasets Time-to-live (TTL) guardrails in Journey Optimizer (data/datasets-ttl.md)
