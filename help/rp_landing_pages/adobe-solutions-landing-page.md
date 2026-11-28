@@ -21,7 +21,7 @@ If you have Adobe Campaign Standard, Adobe Campaign v7/v8, or Marketo Engage, yo
 
 Integrate with Adobe Campaign Standard
 
-Send transactional email, push, and SMS messages through Campaign Standard.
+Send transactional emails, push notifications, and mobile messages through Campaign Standard.
 
 [Integrate with Campaign Standard](../using/action/acs-action.md)
 :::
@@ -31,7 +31,7 @@ Send transactional email, push, and SMS messages through Campaign Standard.
 
 Integrate with Adobe Campaign v7/v8
 
-Send transactional email, push, and SMS messages through Campaign v7/v8.
+Send transactional emails, push notifications, and mobile messages through Campaign v7/v8.
 
 [Integrate with Campaign v7/v8](../using/action/acc-action.md)
 :::

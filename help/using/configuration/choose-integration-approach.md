@@ -41,8 +41,8 @@ level_v2:
 | Start a journey when something happens in my application | [Event](../event/about-events.md) sent through streaming ingestion | Your system to Journey Optimizer | Journey Optimizer and Experience Platform |
 | Trigger a message or manage content and configuration from my own system | [Journey Optimizer API](../configuration/ajo-apis.md) | Your system to Journey Optimizer | Adobe Developer Console |
 | Load customer data from a CRM, cloud storage, or database, and keep it available for audiences and profiles | [Source connector](../data/get-started-sources.md) | Your system to Experience Platform | Experience Platform |
-| Send transactional messages through Adobe Campaign or sync data to Marketo Engage from a journey | [Adobe solution integration](../../rp_landing_pages/adobe-solutions-landing-page.md) | Both, depending on the solution | Journey Optimizer, by a technical user |
-| Use Adobe solutions such as Customer Journey Analytics, Experience Manager, or Workfront with Journey Optimizer | [Integrations with other solutions](../integrations/ajo-integrations.md) | Depends on the solution | Depends on the solution |
+| Send transactional messages through Adobe Campaign or sync data to Marketo Engage from a journey | [Adobe solution integration](../../rp_landing_pages/adobe-solutions-landing-page.md) | Journey Optimizer to the solution | Journey Optimizer |
+| Use Adobe solutions such as Customer Journey Analytics, Experience Manager, or Workfront with Journey Optimizer | [Integrate with other solutions](../integrations/ajo-integrations.md) | Depends on the solution | Depends on the solution |
 
 >[!NOTE]
 >
