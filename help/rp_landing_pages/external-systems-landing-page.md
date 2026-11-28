@@ -11,7 +11,7 @@ product_v2:
 ---
 # Integrate your journeys with external systems{#section-overview}
 
-Journeys can send a high volume of calls to external systems. Use the guardrails, the Capping API, and the Throttling API to control the rate of those calls and protect your systems. These topics are for developers and administrators.
+Journeys can send a high volume of calls to external systems. Use the guardrails, the [Capping API](../using/configuration/capping.md), and the [Throttling API](../using/configuration/throttling.md) to control the rate of those calls and protect your systems. These topics are for developers and administrators.
 
 ## Explore the topics
 
@@ -24,26 +24,6 @@ Best practices for external system integration
 Review the guardrails for timeouts, retries, and capacity when journeys call external systems.
 
 [Review the best practices](../using/configuration/external-systems.md)
-:::
-
-:::
-![icon](https://cdn.experienceleague.adobe.com/icons/code-branch.svg)
-
-Capping API
-
-Create and manage capping settings that limit the number of calls sent to an external system.
-
-[Work with the Capping API](../using/configuration/capping.md)
-:::
-
-:::
-![icon](https://cdn.experienceleague.adobe.com/icons/clock.svg)
-
-Throttling API
-
-Control the rate of events sent to external systems, and handle throttling errors.
-
-[Work with the Throttling API](../using/configuration/throttling.md)
 :::
 
 ::::
