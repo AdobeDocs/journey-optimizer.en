@@ -33,6 +33,12 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## November 2026 {#november-2026}
 
+* The **Connect your systems and environments** landing page and its child landing pages now group the topics by task, for developers and administrators. A new **Choose an integration approach** page compares custom actions, external data sources, events, APIs, source connectors, and Adobe solution integrations. [Read more](../configuration/choose-integration-approach.md)
+
+* The **Get started with sources connectors** page moved to the Data management section. [Read more](../data/get-started-sources.md)
+
+* The **Integrate with other solutions** page now includes Marketo Engage and points to the Send with Adobe solutions pages for Campaign. The **Use and assign sandboxes** page now explains how sandboxes apply to API calls. [Read more](../integrations/ajo-integrations.md)
+
 * The **Use Journey Optimizer APIs** page now lists the Journey Optimizer APIs by task, with a link to each API reference and user guide, and links to the troubleshooting pages. [Read more](../configuration/ajo-apis.md)
 
 * A new **Make your first Journey Optimizer API call** page explains how to get credentials and an access token, and how to send a first request to the Journeys API. [Read more](../configuration/first-api-call.md)
