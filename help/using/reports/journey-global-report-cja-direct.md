@@ -90,7 +90,7 @@ The **[!UICONTROL Delivery status]** graph provides a comprehensive view of data
 
 * **[!UICONTROL Delivered]**: Number of direct mail messages successfully sent, in relation to the total number of sent direct mail messages.
 
-* **[!UICONTROL Outbound errors]**: Total number of errors that occurred during a the sending process preventing your direct mail messages from being sent to profiles.
+* **[!UICONTROL Outbound errors]**: Total number of errors that occurred during the sending process preventing your direct mail messages from being sent to profiles.
 
 * **[!UICONTROL Outbound exclusions]**: Number of profiles which have been excluded by Adobe Journey Optimizer.
 
@@ -102,7 +102,7 @@ The **[!UICONTROL Error Reasons]** table allows you to identify the specific err
 
 ## Excluded reasons {#exclude-reasons-directmail}
 
-[](assets/cja-direct-excluded.png)
+![](assets/cja-direct-excluded.png)
 
 The **[!UICONTROL Exclude Reasons]** table visually depicts the diverse factors that led to the exclusion of user profiles from the targeted audience, preventing them from receiving your direct mail messages.
 

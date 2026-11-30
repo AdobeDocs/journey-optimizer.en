@@ -315,7 +315,7 @@ For more information on bounces, refer to the [Suppression list](../reports/supp
 
 * **[!UICONTROL Hard bounce]**: The total number of permanent errors, such as a wrong email address. This involves an error message that explicitly states that the address is invalid, such as Unknown user.
 
-* **[!UICONTROL Soft bounce]**: The total number of temporary errors, such as a a full inbox.
+* **[!UICONTROL Soft bounce]**: The total number of temporary errors, such as a full inbox.
 
 * **[!UICONTROL Ignored]**: The total number of temporary, such as Out of office, or a technical error, for example if the sender type is postmaster.
 
@@ -356,7 +356,7 @@ Refer to [this page](exclusion-list.md) for the comprehensive list of exclusion 
 
 The **[!UICONTROL Email - Best recipient domain]** graph and table offer a detailed breakdown of the domains that profiles most frequently use to open your emails within the last 24 hours. This provides valuable insights into profile behavior, helping you understand preferred platforms.
 
-### Email- Offers {#email-offers}
+### Email - Offers {#email-offers}
 
 >[!CONTEXTUALHELP]
 >id="ajo_journey_email_offers_live"
@@ -545,7 +545,7 @@ The **[!UICONTROL SMS - Statistics]** table provides a concise summary of essent
 
 * **[!UICONTROL Clicks]**: Number of times a content was clicked on in your Mobile messages.
 
-* **[!UICONTROL Bounces]**: Total of errors cumulated during the sending process the sending process and automatic return processing.
+* **[!UICONTROL Bounces]**: Total of errors cumulated during the sending process and automatic return processing.
 
 * **[!UICONTROL Errors]**: Total number of errors that occurred during the sending process preventing it from being sent to profiles.
 
@@ -640,7 +640,7 @@ The **[!UICONTROL In-app performance]** KPIs provide essential insights into you
     > 
     >Due to the second criterion, there may be notable variations between the number of targeted profiles and the count of unique impressions.
 
-* **[!UICONTROL Interactions]**:  total number of engagements with your In-app message. This includes any actions taken by the users, such as clicks, dismissals, or any other interactions.
+* **[!UICONTROL Interactions]**: total number of engagements with your In-app message. This includes any actions taken by the users, such as clicks, dismissals, or any other interactions.
 
 +++
 
@@ -680,4 +680,4 @@ The **[!UICONTROL In-app summary]** graph illustrates the progression of your In
 
 ![](assets/journey_live_inapp_interactions.png)
 
-The **[!UICONTROL Interactions by type]** graphs and table details how users interacted with your In-app message by tracking any click, dismiss, or interaction.
+The **[!UICONTROL Interactions by type]** graphs and table detail how users interacted with your In-app message by tracking any click, dismiss, or interaction.

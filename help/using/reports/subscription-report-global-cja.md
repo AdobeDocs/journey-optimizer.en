@@ -112,7 +112,7 @@ The **[!UICONTROL Campaigns]** table offers valuable insights into your profiles
 
 ![](assets/cja-sub-channels.png)
 
-The **[!UICONTROL Channel]** table displays the number of profiles subscriptions and unsubscriptions categorized by each channel.
+The **[!UICONTROL Channel]** table displays the number of profiles' subscriptions and unsubscriptions categorized by each channel.
 
 * **[!UICONTROL Subscription list adds]**: Total number of subscriptions for the concerned period.
 

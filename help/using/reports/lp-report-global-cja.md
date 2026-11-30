@@ -92,7 +92,7 @@ The **[!UICONTROL Unique Landing page Views]** KPI allows you to measure the imp
 
 ![](assets/cja-lp-performance-overtime.png)
 
-The **[!UICONTROL Landing page performance over time]** graph measures your landing pages success and impact on your targeted audience.
+The **[!UICONTROL Landing page performance over time]** graph measures your landing pages' success and impact on your targeted audience.
 
 * **[!UICONTROL Landing page Views]**: Total number of visits to your landing page coming from journeys and external sources, including multiple visits of one profile.
 
@@ -102,7 +102,7 @@ The **[!UICONTROL Landing page performance over time]** graph measures your land
 
 ![](assets/cja-lp-performance.png)
 
-The **[!UICONTROL Landing page performance]** table serve as a comprehensive dashboard, offering a detailed breakdown of key metrics related to your landing page.
+The **[!UICONTROL Landing page performance]** table serves as a comprehensive dashboard, offering a detailed breakdown of key metrics related to your landing page.
 
 * **[!UICONTROL Landing page Conversion rate]**: Number of persons who interacted with the landing page, e.g. subscribed to a form, in relation to the total number of visits.
 
@@ -144,4 +144,4 @@ The **[!UICONTROL Channel]** table displays the number of visits to your landing
 
 The **[!UICONTROL Top Clicked Links]** table provides insights into how visitors interact with the delivery, highlighting which links receive the most engagement and attention from your audience.
 
-* **[!UICONTROL Landing page Clicks]**: Number of times a content was clicked on in the landing page.
+* **[!UICONTROL Landing page Clicks]**: Number of times content was clicked on in the landing page.

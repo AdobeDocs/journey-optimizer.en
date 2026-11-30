@@ -49,7 +49,7 @@ In addition, to optimize the deliverability of your [!DNL Journey Optimizer] exp
 
 ## Types of reports {#reporting-types}
 
-* **Last 24-hours live reports** - Use the **[!UICONTROL Live report]** to measure and visualize in real-time the impact and performances of your journeys and your messages in a built-in dashboard. Data are available in the **[!UICONTROL Live report]** as soon as your delivery is sent or your journey is executed from the **[!UICONTROL Last 24hrs]** tab. Learn more about live reports [in this section](live-report.md).
+* **Last 24-hour live reports** - Use the **[!UICONTROL Live report]** to measure and visualize in real-time the impact and performances of your journeys and your messages in a built-in dashboard. Data are available in the **[!UICONTROL Live report]** as soon as your delivery is sent or your journey is executed from the **[!UICONTROL Last 24hrs]** tab. Learn more about live reports [in this section](live-report.md).
 
     ![](assets/report_journey.png)
 
@@ -61,9 +61,9 @@ In addition, to optimize the deliverability of your [!DNL Journey Optimizer] exp
     If you own an Adobe Customer Journey Analytics license, you can analyze your Journey Optimizer reports into Customer Journey Analytics. This powerful option seamlessly redirects you to your Customer Journey Analytics environment, empowering you to personalize your reports extensively. You can enrich your widgets with specialized Customer Journey Analytics metrics, taking your insights to a whole new level. [Learn more](report-cja-manage.md)
 
 
-## Let's dive deeper
+## Let us dive deeper
 
-Now that you have an understanding of the types of reports in **[!DNL Journey Optimizer]**, it's time to dive deeper into these documentation sections to learn how to access and understand reporting capabilities.
+Now that you have an understanding of the types of reports in **[!DNL Journey Optimizer]**, it is time to dive deeper into these documentation sections to learn how to access and understand reporting capabilities.
 
 
 <table style="table-layout:fixed"><tr style="border: 0;">
@@ -129,7 +129,7 @@ Now that you have an understanding of the types of reports in **[!DNL Journey Op
 </tr></table>
 
 
-All time global reports are available for all your channels. Select the report for the channel you need to get more details.
+All-time global reports are available for all your channels. Select the report for the channel you need to get more details.
 
 ### Reports for outbound channels
 

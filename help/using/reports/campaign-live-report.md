@@ -188,7 +188,7 @@ For more information on bounces, refer to the [Suppression list](../reports/supp
 
 * **[!UICONTROL Hard bounce]**: The total number of permanent errors, such as a wrong email address. This involves an error message that explicitly states that the address is invalid, such as Unknown user.
 
-* **[!UICONTROL Soft bounce]**: The total number of temporary errors, such as a a full inbox.
+* **[!UICONTROL Soft bounce]**: The total number of temporary errors, such as a full inbox.
 
 * **[!UICONTROL Ignored]**: The total number of temporary, such as Out of office, or a technical error, for example if the sender type is postmaster.
 
@@ -260,7 +260,7 @@ Refer to [this page](exclusion-list.md) for the comprehensive list of exclusion 
 
 The **[!UICONTROL Email - Best recipient domain]** graph and table provide a thorough breakdown of the domains most frequently used by profiles to open your emails in the last 24 hours. This provides valuable insights into profile behavior, helping you understand preferred platforms.
 
-### Email- Offers {#email-offers}
+### Email - Offers {#email-offers}
 
 >[!NOTE]
 >
@@ -431,7 +431,7 @@ The **[!UICONTROL Error Reasons]** table and graphs provide you with the capabil
 >title="Push notification - Breakdown by platform"
 >abstract="The Breakdown by Platform graphs and table provide a breakdown of the success of your push notifications in the last 24 hours based on the recipient's operating system."
 
-The **[!UICONTROL Push notification - Breakdown by platform]** graph and table provide a detailed analysis of the success of your push notifications in the last 24 hors, offering insights based on your profile's operating system. This breakdown enhances your understanding of how well your push notifications perform across different platforms.
+The **[!UICONTROL Push notification - Breakdown by platform]** graph and table provide a detailed analysis of the success of your push notifications in the last 24 hours, offering insights based on your profile's operating system. This breakdown enhances your understanding of how well your push notifications perform across different platforms.
 
 +++ Learn more about Push notification - Breakdown by platform metrics
 

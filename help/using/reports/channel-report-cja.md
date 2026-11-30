@@ -170,7 +170,7 @@ The **[!UICONTROL Outbound errors]** table empowers you to pinpoint the precise 
 
 ![](assets/cja-channels-outbound-excluded.png)
 
-The **[!UICONTROL Outbound exclusions]** table present a comprehensive view of the different factors that resulted in the exclusion of user profiles from the targeted audience, resulting in the message not being received.
+The **[!UICONTROL Outbound exclusions]** table presents a comprehensive view of the different factors that resulted in the exclusion of user profiles from the targeted audience, resulting in the message not being received.
 
 ## Journey capping and conflicts {#rule-sets}
 
@@ -180,7 +180,7 @@ The **[!UICONTROL Journey Capping and Conflicts]** table provides insights into 
 
 The **[!UICONTROL Journey Entries by Rule Set]** column shows the number of profiles that entered the journey. There are three types of entrances:
 
-* ****[!UICONTROL No conflict]****: The profile entered the journey without any rule set conflicts. No active rule sets prevented this entry, and the journey entry occurred regardless of arbitration rules.
+* **[!UICONTROL No conflict]**: The profile entered the journey without any rule set conflicts. No active rule sets prevented this entry, and the journey entry occurred regardless of arbitration rules.
 
 * **Higher priority**: The profile entered the journey due to its higher priority than other competing journeys. Even though there was a conflict (the profile qualified for multiple journeys), this journey was selected due to its higher priority score.
 

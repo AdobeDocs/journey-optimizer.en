@@ -56,7 +56,7 @@ You can access your Push notification campaign report by clicking the **[!UICONT
 
 ![](assets/cja-campaign-push-sending-stat.png)
 
-The **[!UICONTROL Sending Statistics]** table provides a comprehensive summary of essential data regarding your push notification campaigns. It details key metrics such as the size of the targeted audience and number of push notification successfully delivered, offering valuable insights into the effectiveness and reach of your push notification.
+The **[!UICONTROL Sending Statistics]** table provides a comprehensive summary of essential data regarding your push notification campaigns. It details key metrics such as the size of the targeted audience and number of push notifications successfully delivered, offering valuable insights into the effectiveness and reach of your push notification.
 
 +++ Learn more about Sending Statistics metrics
 
@@ -66,7 +66,7 @@ The **[!UICONTROL Sending Statistics]** table provides a comprehensive summary o
 
 * **[!UICONTROL Delivered]**: Number of push notifications successfully sent, in relation to the total number of sent push notifications.
 
-* **[!UICONTROL Unique delivered]**:  Number of profiles who successfully received at least one push notification.
+* **[!UICONTROL Unique delivered]**: Number of profiles who successfully received at least one push notification.
 
 * **[!UICONTROL Outbound errors]**: Total number of errors that occurred preventing it from being sent to profiles.
 
@@ -78,7 +78,7 @@ The **[!UICONTROL Sending Statistics]** table provides a comprehensive summary o
 
 ![](assets/cja-campaign-push-track-stat.png)
 
-The **[!UICONTROL Tracking statistics]** table offers a detailed snapshot of profile activity tied to your push notifications, providing essential insights into engagement and push notifications effectiveness.
+The **[!UICONTROL Tracking statistics]** table offers a detailed snapshot of profile activity tied to your push notifications, providing essential insights into engagement and push notification effectiveness.
 
 +++ Learn more about Tracking statistics metrics
 
@@ -110,7 +110,7 @@ The **[!UICONTROL Tracked link labels]** table offers a comprehensive overview o
 
 ![](assets/cja-campaign-push-link-urls.png)
 
-The **[!UICONTROL Tracked link URLs]** table provide a comprehensive overview of the URLs within your push notifications that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your push notifications.
+The **[!UICONTROL Tracked link URLs]** table provides a comprehensive overview of the URLs within your push notifications that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your push notifications.
 
 +++ Learn more about Tracked link URLs metrics
 
@@ -122,7 +122,7 @@ The **[!UICONTROL Tracked link URLs]** table provide a comprehensive overview of
 
 ## Bounce reasons {#bounce-reasons-push}
 
-The **[!UICONTROL Bounces Reasons]** table provides a comprehensive overview of data related to bounced push notifications, delivering valuable insights into the specific reasons behind instances of push notifications bounces.
+The **[!UICONTROL Bounces Reasons]** table provides a comprehensive overview of data related to bounced push notifications, delivering valuable insights into the specific reasons behind instances of push notification bounces.
 
 ## Error reasons {#error-reasons-push}
 

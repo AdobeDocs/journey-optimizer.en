@@ -77,14 +77,14 @@ This field group is used in the journey schema (in relation with journeyStepEven
 
 ## profile {#profile-field}
 
-This field group is specific to journeyStepEvent: this event is in relation with journey, and doesn't have the identityMap, describing the profile identity, if any.
+This field group is specific to journeyStepEvent: this event is in relation with journey, and does not have the identityMap, describing the profile identity, if any.
 
 For journeyStepEvent, we need also to add fields related to the identity:
 
 |Field name|Type|Description|
 |---|---|------------|
-|ID|String|Profile identifier identifies the profile sent/used in a journey. E.g: foo@adobe.com.|
-|namespace|String|This field describes the Namespace referenced by the Profile used in the Journey. E.g: Email, ECID|
+|ID|String|Profile identifier identifies the profile sent/used in a journey. E.g., foo@adobe.com.|
+|namespace|String|This field describes the Namespace referenced by the Profile used in the Journey. E.g., Email, ECID|
 
 ## serviceEvents {#servicevents-field}
 
@@ -96,7 +96,7 @@ This mixin contains all fields corresponding to a profile export job. These even
 |status|String|The status of audience export job: queued, started, finished|
 |exportCountTotal|Integer|The max possible value of audience export job|
 |exportCountRealized|Integer|The actual number of audiences exported through the job|
-|exportCountFailed|Integer|The number of audiences failed while exporting through the job|
+|exportCountFailed|Integer|The number of audiences that failed while exporting through the job|
 |exportSegmentID|String|The identifier of the audience being exported|
 |eventType|String|The event type indicating whether it is an error event or info event: Info, Error|
 |eventCode|String|The error code indicating the reason for corresponding eventType|
@@ -108,7 +108,7 @@ Learn more about eventTypes [in this section](#discarded-events).
 This category contains the original step event fields. Refer to this [section](../reports/sharing-legacy-fields.md).
 
 
-## Troubleshoot discarded event types in Journey step events  {#discarded-events}
+## Troubleshoot discarded event types in Journey step events {#discarded-events}
 
 When querying journey step events for records with `eventCode = 'discard'`, you may encounter several eventTypes. 
 
@@ -142,7 +142,7 @@ Below are definitions, common causes, and troubleshooting steps for the most fre
 
     **Troubleshooting**: Check whether the profile entered the same journey ID within the last 91 days, including through another version. See [Re-entrance across journey versions](../building-journeys/entry-management.md#reentrance-versions).
 
-* **EVENT_WITH_NO_JOURNEY**: An event was received but no active journey is configured to respond to it
+* **EVENT_WITH_NO_JOURNEY**: An event was received but no active journey is configured to respond to it.
 
     **Common causes**: Event name/ID mismatch, journey not published, wrong sandbox/organization, test mode/profile mismatch.
     

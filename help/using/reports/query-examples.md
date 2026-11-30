@@ -42,7 +42,7 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
 ---
-# Examples of queries{#query-examples}
+# Examples of queries {#query-examples}
 
 >[!BEGINSHADEBOX]
 
@@ -50,7 +50,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-This section provides commonly used examples to query Journey Step Events in Data Lake. Before diving into specific use cases, it's important to understand the key identifiers used in journey event data.
+This section provides commonly used examples to query Journey Step Events in Data Lake. Before diving into specific use cases, it is important to understand the key identifiers used in journey event data.
 
 ## Prerequisites {#prerequisites}
 
@@ -83,10 +83,10 @@ Make sure that the fields used in your queries have associated values in the cor
 
 ## Understanding key identifiers {#key-identifiers}
 
-+++What's the difference between id, instanceID and profileID
++++What is the difference between id, instanceID and profileID
 
 * id: unique for all the step event entries. Two different step events cannot have the same id.
-* instanceID: instanceID is the same for all the step events associated to a profile within a journey execution. If a profile reenters the journey, a different instanceID will be used. This new instanceID will be same for all the step events of the reentered instance (from start to end).
+* instanceID: instanceID is the same for all the step events associated to a profile within a journey execution. If a profile reenters the journey, a different instanceID will be used. This new instanceID will be the same for all the step events of the reentered instance (from start to end).
 * profileID: the profile's identity corresponding to the journey namespace.
 
 >[!NOTE]
@@ -623,7 +623,7 @@ _experience.journeyOrchestration.journey.versionID = '<journey-version-id>' AND
 _experience.journeyOrchestration.serviceEvents.segmentExportJob.status = 'finished')) AS export_job_runtime;
 ```
 
-The query returns the time difference, in minutes, between when time the audience export job was queued and when it finally ended.
+The query returns the time difference, in minutes, between when the audience export job was queued and when it finally ended.
 
 +++
 
@@ -672,7 +672,7 @@ The query returns all the profile Ids that were discarded by the journey because
 
 +++
 
-+++Number of profiles that got discarded by the journey because the journey was in test node and the profile was not a test profile
++++Number of profiles that got discarded by the journey because the journey was in test mode and the profile was not a test profile
 
 This query identifies profiles that were discarded when the journey was running in test mode but the profile did not have the testProfile attribute set to true.
 
@@ -740,7 +740,7 @@ We can also detect issues such as:
 IMPORTANT: if there is no event returned by this query, it may be due to one of the following reasons:
 
 * the journey version has not reached the schedule
-* if the journey version is supposed to have trigger the export job by calling the orchestrator, something went wrong on the upstream flow: issue on journey deployment, business event or issue with scheduler.
+* if the journey version is supposed to have triggered the export job by calling the orchestrator, something went wrong on the upstream flow: issue on journey deployment, business event or issue with scheduler.
 
 +++
 
@@ -808,7 +808,7 @@ If no record is returned, that means that either:
 
 +++
 
-+++Get metrics on exported profiles, including discards and export job metrics for each export jobs
++++Get metrics on exported profiles, including discards and export job metrics for each export job
 
 This query combines discarded profile counts with export job metrics to provide a complete view of audience export performance for each individual export job.
 
@@ -935,7 +935,7 @@ WHERE T1.JOURNEYVERSION_ID = T2.JOURNEYVERSION_ID
 
 This query is different than the previous one. 
 
-It returns the overall metrics for a given journey version, regardless the jobs which can have run for it (in case of recurring journeys, business events triggered ones leveraging topic reuse).
+It returns the overall metrics for a given journey version, regardless of the jobs which can have run for it (in case of recurring journeys, business events triggered ones leveraging topic reuse).
 
 +++
 
@@ -1144,7 +1144,7 @@ These queries help you monitor and analyze your Engageable Profiles count. An En
 **Best practices for querying Engageable Profiles:**
 
 * Ensure each non-aggregate field is included in the `GROUP BY` clause
-* Avoid referencing datasets that don't exist in your sandbox - confirm dataset names in the Platform UI
+* Avoid referencing datasets that do not exist in your sandbox - confirm dataset names in the Platform UI
 * Use `distinct` when counting unique profiles so that the same `profileID` is counted only once. It does not merge the identifiers of one person across identity namespaces.
 * When using `LIMIT`, place it at the end of the query after `ORDER BY` clauses
 
@@ -1315,7 +1315,7 @@ The query returns, for the defined period, the count of unique journeys that tri
 
 ## Queries on journey instances {#journey-instances-queries}
 
-+++Number of profiles in a specific state a specific time
++++Number of profiles in a specific state at a specific time
 
 This query uses Common Table Expressions (CTEs) to identify profiles that are currently waiting at a specific node in a journey by finding profiles that passed through the node but have not yet proceeded to the next nodes.
 

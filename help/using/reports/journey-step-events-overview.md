@@ -108,7 +108,7 @@ Journey step events provide critical value for organizations using Adobe Journey
 
 ### Real-time analytics and monitoring {#real-time-analytics}
 
-- **Journey performance tracking**: Monitor how profiles flow through your journeys in real-time using [live reports](live-report.md)
+- **Journey performance tracking**: Monitor how profiles flow through your journeys in real time using [live reports](live-report.md)
 - **Conversion analysis**: Understand drop-off points and successful conversion paths with [journey analytics](journey-global-report-cja.md)
 - **Error detection**: Identify and troubleshoot issues as they occur through [monitoring and alerts](alerts.md)
 
@@ -210,7 +210,7 @@ This query reports execution details on the Journey Optimizer side only. A succe
 - Identify where profiles most commonly exit the journey
 - Measure time spent in different journey phases
 
-Learn more [query techniques for funnel analysis](query-examples.md#common-queries).
+Learn more about [query techniques for funnel analysis](query-examples.md#common-queries).
 
 ## Samples and resources {#samples-resources}
 

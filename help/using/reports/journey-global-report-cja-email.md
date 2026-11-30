@@ -54,7 +54,7 @@ topic_v2:
 
 >[!INFO]
 >
->Since Apple introduced new privacy protection features for its native Mail app, including Mail Privacy Protection, senders are no longer able to use tracking pixels to collect data on profiles who have enabled Apple's Mail Privacy Protection. Consequently, Adobe Journey Optimizer ability to track email opens using tracking pixels may be impacted. 
+>Since Apple introduced new privacy protection features for its native Mail app, including Mail Privacy Protection, senders are no longer able to use tracking pixels to collect data on profiles who have enabled Apple's Mail Privacy Protection. Consequently, Adobe Journey Optimizer's ability to track email opens using tracking pixels may be impacted. 
 > [Learn more](https://experienceleaguecommunities.adobe.com/t5/adobe-campaign-classic-blogs/the-impact-of-apple-ios-privacy-changes-on-email-marketing-and/ba-p/699780) on the impact of Apple iOS privacy changes on Email marketing.
 > 
 > We recommend focusing on clicks and conversion metrics instead of open rates for more accurate insights.
@@ -93,7 +93,7 @@ The **[!UICONTROL Delivery status]** graph lets you see how your emails are perf
 
 * **[!UICONTROL Bounces for outbound channels]**: Total of errors cumulated during the sending process and automatic return processing in relation to the total number of sent messages.
 
-* **[!UICONTROL Outbound errors]**: Total number of errors that occurred during a the sending process preventing it from being sent to profiles.
+* **[!UICONTROL Outbound errors]**: Total number of errors that occurred during the sending process preventing it from being sent to profiles.
 
 * **[!UICONTROL Excluded]**: Number of profiles which have been excluded by Adobe Journey Optimizer.
 
@@ -196,7 +196,7 @@ The **[!UICONTROL Tracked labels]** table offers a comprehensive overview of the
 
 ![](assets/cja-journey-tracked-link-urls.png)
 
-The **[!UICONTROL Tracked link URLs]** table provide a comprehensive overview of the URLs within your email that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your emails.
+The **[!UICONTROL Tracked link URLs]** table provides a comprehensive overview of the URLs within your email that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your emails.
 
 +++ Learn more about Tracked link URLs metrics
 
@@ -212,7 +212,7 @@ The **[!UICONTROL Tracked link URLs]** table provide a comprehensive overview of
 
 ![](assets/cja-email-subject.png)
 
-The **[!UICONTROL Email subjects]**  table presents a thorough overview of email subjects that have attracted the highest visitor traffic. This resource offers valuable insights into audience engagement dynamics.
+The **[!UICONTROL Email subjects]** table presents a thorough overview of email subjects that have attracted the highest visitor traffic. This resource offers valuable insights into audience engagement dynamics.
 
 +++ Learn more about Email subjects metrics
 

@@ -82,7 +82,7 @@ The **[!UICONTROL Sending Statistics]** table helps you understand how your push
 
 ![](assets/cja-campaign-push-track-stat.png)
 
-The **[!UICONTROL Tracking statistics]** table offers a detailed snapshot of profile activity tied to your push notifications, providing essential insights into engagement and push notifications effectiveness.
+The **[!UICONTROL Tracking statistics]** table offers a detailed snapshot of profile activity tied to your push notifications, providing essential insights into engagement and push notification effectiveness.
 
 +++ Learn more about Tracking statistics metrics
 
@@ -115,7 +115,7 @@ The **[!UICONTROL Tracked link labels]** table offers a comprehensive overview o
 
 ![](assets/cja-campaign-push-link-urls.png)
 
-The **[!UICONTROL Tracked link URLs]** table provide a comprehensive overview of the URLs within your push notifications that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your push notifications.
+The **[!UICONTROL Tracked link URLs]** table provides a comprehensive overview of the URLs within your push notifications that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your push notifications.
 
 +++ Learn more about Tracked link URLs metrics
 
@@ -127,7 +127,7 @@ The **[!UICONTROL Tracked link URLs]** table provide a comprehensive overview of
 
 ## Bounce reasons {#bounce-reasons-push}
 
-The **[!UICONTROL Bounces Reasons]** table provides a comprehensive overview of data related to bounced push notifications, delivering valuable insights into the specific reasons behind instances of push notifications bounces.
+The **[!UICONTROL Bounces Reasons]** table provides a comprehensive overview of data related to bounced push notifications, delivering valuable insights into the specific reasons behind instances of push notification bounces.
 
 ## Error reasons {#error-reasons-push}
 

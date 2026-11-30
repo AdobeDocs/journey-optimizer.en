@@ -82,7 +82,7 @@ The **[!UICONTROL Display & Click]** graphs present a detailed analysis of your 
 
 ![](assets/code-based-tracking-data-campaign.png)
 
-The **[!UICONTROL Tracking data]** table offers a detailed snapshot of profile activity tied to your Code-based experiences, providing essential insights into engagement and experiences effectiveness.
+The **[!UICONTROL Tracking data]** table offers a detailed snapshot of profile activity tied to your Code-based experiences, providing essential insights into engagement and experience effectiveness.
 
 +++ Learn more about Tracking data metrics
 

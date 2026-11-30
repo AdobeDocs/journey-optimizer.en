@@ -64,7 +64,7 @@ The **[!UICONTROL Journey]** report gives you a clear view of the most important
 
 ![](assets/cja-journey-kpis.png)
 
-The **[!UICONTROL Journey]** Key Performance Indicators (KPIs) function as an all-encompassing dashboard, delivering an analysis of essential metrics associated with your journey. This encompasses details such as the count of entered profile and instances of failed individual journeys, offering a comprehensive insight into your journey's effectiveness and level of engagement.
+The **[!UICONTROL Journey]** Key Performance Indicators (KPIs) function as an all-encompassing dashboard, delivering an analysis of essential metrics associated with your journey. This encompasses details such as the count of entered profiles and instances of failed individual journeys, offering a comprehensive insight into your journey's effectiveness and level of engagement.
 
 +++ Learn more about Journey KPIs metrics
 
@@ -143,7 +143,7 @@ The **[!UICONTROL Performance Over time]** graph allows you to identify and anal
 
 ![](assets/cja-journey-action-overview.png)
 
-The **[!UICONTROL Action overview]** table serves as a comprehensive dashboard, offering an analysis of key metrics related to the actions in your journey. This includes crucial details such as the number of interactions and the click-through rate
+The **[!UICONTROL Action overview]** table serves as a comprehensive dashboard, offering an analysis of key metrics related to the actions in your journey. This includes crucial details such as the number of interactions and the click-through rate.
 
 +++ Learn more about Action overview metrics
 
@@ -159,7 +159,7 @@ The **[!UICONTROL Action overview]** table serves as a comprehensive dashboard, 
 
 * **[!UICONTROL Estimated CTR]** (Click-through rate): Calculated as estimated clicks relative to the total number of delivered messages.
 
-* **[!UICONTROL Delivered]**:  Number of actions successfully sent, in relation to the total number of sent actions.
+* **[!UICONTROL Delivered]**: Number of actions successfully sent, in relation to the total number of sent actions.
 
 +++
 

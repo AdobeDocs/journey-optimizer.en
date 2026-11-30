@@ -84,7 +84,7 @@ The `actionExecutionTime` field represents the total time (in milliseconds) take
 
 The `Timestamp` field indicates the end time of the action execution. To determine when the profile entered the custom action node, subtract `actionExecutionTime` from `Timestamp`.
 
-For example if `Timestamp` is "2025-02-04 09:39:03 UTC" and `actionExecutionTime` is 1,813,227 ms (~31 minutes), the profile entered the node at approximately "2025-02-04 09:08:32 UTC".
+For example, if `Timestamp` is "2025-02-04 09:39:03 UTC" and `actionExecutionTime` is 1,813,227 ms (~31 minutes), the profile entered the node at approximately "2025-02-04 09:08:32 UTC".
 
 
 ## actionExecutionError {#actionexecutionerror-field}
@@ -108,7 +108,7 @@ Type: string
 
 ## actionExecutionOriginError {#actionexecutionoriginerror-field}
 
-A timeout can occur, in two cases:
+A timeout can occur in two cases:
 
 * at the first attempt an action is executed. In this case, the execution is not finished, so there is no underlying error
 * on a retry: in this case, the actionExecOrigError/actionExecOrigErrorCode describes the error encountered on the attempt before the retry.

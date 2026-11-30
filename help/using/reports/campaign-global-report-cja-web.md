@@ -99,7 +99,7 @@ The **[!UICONTROL Displays]** graph helps you understand both the overall reach 
 
 ![](assets/cja-web-tracking-data.png)
 
-The **[!UICONTROL Tracking data]** table offers a detailed snapshot of profile activity tied to your Web pages, providing essential insights into engagement and Web pages effectiveness.
+The **[!UICONTROL Tracking data]** table offers a detailed snapshot of profile activity tied to your Web pages, providing essential insights into engagement and Web page effectiveness.
 
 +++ Learn more about Tracking data metrics
 
@@ -139,7 +139,7 @@ The **[!UICONTROL Tracked link labels]** table offers a comprehensive overview o
 
 ![](assets/cja-web-tracked-link-urls.png)
 
-The **[!UICONTROL Tracked link URLs]** table provide a comprehensive overview of the URLs within your Web pages that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your Web pages.
+The **[!UICONTROL Tracked link URLs]** table provides a comprehensive overview of the URLs within your Web pages that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your Web pages.
 
 +++ Learn more about Tracked link URLs metrics
 

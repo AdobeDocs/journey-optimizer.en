@@ -95,7 +95,7 @@ Before being able to add a dataset to the reporting configuration, you must crea
 
 >[!NOTE]
 >
->Learn more about XDM schemas and fields groups in the [XDM System overview documentation](https://experienceleague.adobe.com/docs/experience-platform/xdm/home.html){target="_blank"}.
+>Learn more about XDM schemas and field groups in the [XDM System overview documentation](https://experienceleague.adobe.com/docs/experience-platform/xdm/home.html){target="_blank"}.
 
 <!--
 ## Objectives corresponding to each field group {#objective-list}
@@ -115,7 +115,7 @@ The table below shows which metrics will be added to the **[!UICONTROL Objective
 >
 >Any newly created datasets will be only available in Customer Journey Analytics reports.
 
-1. From the **[!UICONTROL Administration]** menu, select **[!UICONTROL Configurations]**. In the  **[!UICONTROL Reporting]** section, click **[!UICONTROL Manage]**.
+1. From the **[!UICONTROL Administration]** menu, select **[!UICONTROL Configurations]**. In the **[!UICONTROL Reporting]** section, click **[!UICONTROL Manage]**.
 
     ![](assets/reporting-config-menu.png)
 

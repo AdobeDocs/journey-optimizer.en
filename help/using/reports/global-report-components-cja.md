@@ -271,7 +271,7 @@ The tables below give you the list of metrics used in reports and their definiti
     </tr>
     <tr> 
       <td>Unique Clicks</td> 
-      <td>Number of unique recipients who clicked on a link in an Mobile message.</td> 
+      <td>Number of unique recipients who clicked on a link in a Mobile message.</td> 
     </tr>
     <tr> 
       <td>Displays</td> 
@@ -283,7 +283,7 @@ The tables below give you the list of metrics used in reports and their definiti
     </tr>
     <tr> 
       <td>People</td> 
-      <td>Number of unique user profiles who received or interacted with an Mobile message.</td> 
+      <td>Number of unique user profiles who received or interacted with a Mobile message.</td> 
     </tr>
   </tbody> 
 </table>
