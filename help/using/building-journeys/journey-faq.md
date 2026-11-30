@@ -454,7 +454,7 @@ When you publish a journey:
 * The journey becomes **Live** and ready to accept new profiles
 * Profiles can enter based on the entry criteria (event or audience)
 * Messages and actions start executing for profiles moving through the journey
-* You can only edit limited things on a published journey (you must create a new version if you want to edit more)
+* The journey cannot be edited anymore (you must create a new version to make changes)
 
 Learn more about [publishing journeys](publish-journey.md).
 
@@ -462,21 +462,7 @@ Learn more about [publishing journeys](publish-journey.md).
 
 +++ Can I modify a journey that is already published?
 
-Yes, but with limitations. You can edit certain elements of a Live journey:
-
-**What you can edit**:
-
-* Journey properties (name, description)
-* Message content within existing message activities
-* Some journey settings
-
-**What you cannot edit**:
-
-* Journey structure (adding/removing activities)
-* Entry conditions
-* Journey canvas logic
-
-**To make structural changes**:
+No. A Live journey cannot be edited. To make changes, create a new version of the journey:
 
 1. **Create a new version**: Duplicate the published journey to create a draft version
 2. **Make your changes**: Edit the draft version as needed
