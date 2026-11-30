@@ -261,3 +261,4 @@ Before enabling production configurations, make sure that:
 * merged profiles contain the expected values, and
 * the channel configuration has **[!UICONTROL Honor open tracking consent]** turned on, with a newly created campaign used for the first test.
 
+{{$include /help/_includes/do-not-localize/email/ai-augmented-open-tracking-consent.md}}

@@ -169,3 +169,4 @@ Learn more about datasets in [this section](../data/get-started-datasets.md).
 
 You can use these datasets to export the data for downstream reporting, or to build audiences based on the metadata of the journeys and campaigns that profiles received.
 
+{{$include /help/_includes/do-not-localize/administration/ai-augmented-custom-metadata.md}}
