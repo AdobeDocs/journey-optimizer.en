@@ -281,3 +281,5 @@ To optimize a rule:
 Learn how to create, duplicate, and apply reusable **targeting rules** in Adobe Journey Optimizer to efficiently personalize campaigns based on customer attributes like region, language, and behavior—saving time while enhancing audience precision.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3476127/?quality=12)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-rules.md}}

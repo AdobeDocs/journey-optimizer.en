@@ -72,3 +72,5 @@ To create a placement, follow these steps:
 Once the placement is created, it displays in the placements list when adding a decision policy into an email. You can select it to display its properties and edit it. [Learn how to create decision policies](../experience-decisioning/create-decision.md)
 
 ![](assets/placement-list.png)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-placements.md}}

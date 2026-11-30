@@ -141,3 +141,4 @@ Once an AI model has been created, you can use it in a selection strategy. If mu
 >
 >Currently the [Lift Measurement](ranking/auto-optimization-model.md#lift) report is only available for the [Personalized optimization](ranking/personalized-optimization-model.md) AI model.
 
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-selection-strategies.md}}

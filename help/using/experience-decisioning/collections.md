@@ -84,3 +84,5 @@ To create a collection, follow these steps:
 >[!NOTE]
 >
 >Each item collection can contain up to 500 offer items. [Learn more about Decisioning guardrails & limitations](decisioning-guardrails.md#item-collections)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-collections.md}}
