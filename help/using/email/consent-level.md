@@ -46,3 +46,5 @@ Alice has one profile with two email addresses: **alice@personalmail.com** and *
 >[!NOTE]
 >
 >The consent level only applies to unsubscribe actions, such as List-Unsubscribe and one-click opt-out. It does not apply to spam complaints, which are handled by a separate mechanism.
+
+{{$include /help/_includes/do-not-localize/email/ai-augmented-consent-level.md}}

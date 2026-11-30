@@ -124,3 +124,5 @@ After configuring the Destinations action, complete the remaining configuration 
 ## Monitor Destinations reporting {#reporting}
 
 Journey Optimizer reports show the number of profiles processed by the Destination action. Facebook-specific reporting, such as delivery or audience performance in Facebook, is not available in Journey Optimizer reports. To view Facebook-specific metrics, use Facebook reporting.
+
+{{$include /help/_includes/do-not-localize/destinations/ai-augmented-destinations.md}}

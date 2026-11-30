@@ -86,3 +86,5 @@ To enter simulation mode:
     | ![More actions button](assets/simulation-action-more.png) | Open additional options to **[!UICONTROL Open assurance session]** or **[!UICONTROL New assurance session]** and continue troubleshooting in the Assurance user interface. |
 
 1. You can leave simulation mode at any time by clicking **[!UICONTROL Stop simulation]** in the campaign action bar, for example if you need to go back and edit the campaign.
+
+{{$include /help/_includes/do-not-localize/test-approve/ai-augmented-simulate-inbound-experiences.md}}

@@ -59,4 +59,4 @@ When a dataflow shows failures, open the related details to identify the affecte
 
 ➡️ For complete monitoring guidance, refer to the [Monitor Orchestrated Campaign ingestion](https://experienceleague.adobe.com/en/docs/experience-platform/dataflows/ui/monitor-orchestrated-campaign) documentation.
 
-
+{{$include /help/_includes/do-not-localize/data/ai-augmented-monitor-data-ingestion.md}}

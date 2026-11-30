@@ -119,3 +119,5 @@ Select the **[!UICONTROL Calendar settings]** icon to configure the display of:
 These settings control what appears in your Calendar view and do not change the underlying journey or campaign configuration.
 
 ![](assets/calendar-settings.png)
+
+{{$include /help/_includes/do-not-localize/start/ai-augmented-calendar.md}}
