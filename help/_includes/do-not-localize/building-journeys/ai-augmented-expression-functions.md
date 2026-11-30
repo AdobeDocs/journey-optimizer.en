@@ -50,4 +50,14 @@ For complete understanding, this information should be combined with the documen
 * **Q: Can a function return different types depending on how it is called?** — A function has a specific return type per signature, but a single function name can have multiple signatures with different parameter sets and return types.
 * **Q: What is the difference between `count` and `countWithNull`?** — `count` counts only non-null elements; `countWithNull` counts all elements including nulls.
 
+**Personas:**
+
+* **developer:** Can use over 60 functions in journey expressions, such as `inAudience` to check if an individual belongs to a specific audience. Can pass 0-N expressions as ordered parameters to a function. Can calculate the difference between two dates or date-times with `dateDiff`, and count non-null elements with `count`. The page states that a function can have different signatures, and each function has a specific returned type. Where: "Functions by category".
+
+**Onboarding:**
+
+* **Level:** Experienced
+* **First minimal step:** Browse the functions organized by their primary purpose in the Functions by category section.
+* **Next:** To learn how to build complex expressions using the advanced editor: Advanced expression editor (building-journeys/expression/expressionadvanced.md); For the syntax rules for writing journey expressions: Expression syntax (building-journeys/expression/generalities.md)
+
 +++

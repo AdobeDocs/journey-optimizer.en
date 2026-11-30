@@ -63,4 +63,14 @@ For complete understanding, this information should be combined with the documen
 * **Q: My Audience Qualification journey is not triggering in real time. Why?** — Audience Qualification journeys require a streaming-evaluated audience. Using a batch-evaluated audience is deprecated and will be blocked from August 2026. [See the migration guide](../../../using/building-journeys/aq-batch-audiences-migration.md)
 * **Q: What is the throughput difference between Unitary event and Read Audience journeys?** — Unitary event journeys share a 5,000 TPS limit with Audience Qualification journeys at the organization level. Read Audience journeys support up to 20,000 TPS per sandbox, making them better suited for large-scale batch campaigns.
 
+**Personas:**
+
+* **marketer:** Can choose a Unitary event journey when a customer does something specific, such as abandoning a cart, signing up or making a purchase. Can choose a Read Audience journey to reach an audience on a schedule, such as a monthly newsletter or a seasonal campaign. Can choose an Audience Qualification journey to respond the moment a customer reaches a milestone, such as joining a loyalty tier. Can choose a Business event journey when a business change, such as a stock level drop or a price change, affects multiple customers at once. Can use path experiments (A/B testing) in all journey types except Business event journeys. The page states that, starting August 2026, journeys using a batch audience in an Audience Qualification activity cannot be published. Where: "Which type should you use?".
+
+**Onboarding:**
+
+* **Level:** Beginner
+* **First minimal step:** Identify what starts the journey, then find your goal in the table to see the recommended journey type.
+* **Next:** After choosing a journey type, to follow a step-by-step guide from entry to publish: Create your first journey (building-journeys/journey-gs.md); After choosing a journey type, to review entry rules, re-entrance and throughput by type: Profile entrance in journeys (building-journeys/entry-management.md)
+
 +++

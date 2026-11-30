@@ -43,4 +43,15 @@ For complete understanding, this information should be combined with the documen
 * **Q: Should I always use email address override when targeting subscribers?** — No; email address override is for specific use cases only. In most journeys, the primary address defined in Execution fields should be used.
 * **Q: What does the `firstEntryKey` function do in this context?** — It retrieves the first email address key from the `subscribers` map associated with a specific subscription list.
 
+**Personas:**
+
+* **marketer:** Can create a journey that starts with a Read activity and add an Action activity with the Email channel selected. Can replace the default email address (`PersonalEmail.adress`) in the Email parameters section with the email address of the list subscribers. Can select the Enable parameter override icon at the right of the Address field, then select the Edit icon. The page states that email address override should only be used for specific use cases. Where: "Send a message to the subscribers of a list".
+* **developer:** Can find the Consent and Preference Details field group by selecting Schemas in the Data Management menu, then searching the Field groups tab. Can enter an expression that retrieves the subscribers' email addresses through references to map fields, such as `#{ExperiencePlatform.Subscriptions.profile.consents.marketing.email.subscriptions.entry('daily-email').subscribers.firstEntryKey()}`. Can use the `entry` function to refer to a map element according to the selected namespace, such as a specific subscription list. Can use the `firstEntryKey` function to retrieve the first entry key of a map, such as the first email address of subscribers. Can retrieve the email addresses defined as keys in the `subscribers` map, which is linked to the subscription list map. Where: "Glossary".
+
+**Onboarding:**
+
+* **Level:** Intermediate, Experienced
+* **First minimal step:** Create a journey that starts with a Read activity.
+* **Next:** When adding the Action activity with the Email channel selected, to learn how to work with channel actions: Work with channel actions (building-journeys/journey-action.md); When writing the expression that retrieves the subscribers' email addresses, to read more about references to fields in expressions: references to fields (building-journeys/expression/field-references.md)
+
 +++
