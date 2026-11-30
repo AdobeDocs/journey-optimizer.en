@@ -1,5 +1,5 @@
 ---
-title: Simulate inbound actions
+title: Simulate inbound experiences
 description: Learn how to simulate inbound experiences in Action campaigns before activation.
 feature: Campaigns, Preview
 topic: Content Management
@@ -31,7 +31,7 @@ level_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Validate inbound Action campaign experiences with simulated users before going live, including link and QR preview, simulation behavior, and key limitations.
+**On this page:** Validate inbound Action campaign experiences with simulated users before going live, including link and QR code preview and simulation behavior.
 
 >[!ENDSHADEBOX]
 
@@ -69,7 +69,7 @@ To enter simulation mode:
 
     ![](assets/simulation-mode-users.png)
 
-1. To generate the simulated output for each user, click the **[!UICONTROL Generate link]** button. This generates:
+1. To generate the simulated output for each user, select **[!UICONTROL Generate link]**. This generates:
 
    * A shareable URL to preview the rendered inbound experience for the selected user.
    * A QR code for mobile preview scenarios.
@@ -85,6 +85,6 @@ To enter simulation mode:
     | ![QR code button](assets/simulation-action-qr.png) | Open the QR code (if available for the channel), select **[!UICONTROL iOS]** or **[!UICONTROL Android]**, scan the code with your device camera, and enter the displayed code when prompted. |
     | ![More actions button](assets/simulation-action-more.png) | Open additional options to **[!UICONTROL Open assurance session]** or **[!UICONTROL New assurance session]** and continue troubleshooting in the Assurance user interface. [Assurance](https://experienceleague.adobe.com/en/docs/experience-platform/assurance/tutorials/using-assurance){target="_blank"} is an Adobe Experience Platform tool to inspect and validate how you collect data or serve experiences in your mobile app. To use Assurance, see [Implement Assurance](https://experienceleague.adobe.com/en/docs/experience-platform/assurance/tutorials/implement-assurance){target="_blank"}. |
 
-1. You can leave simulation mode at any time by clicking **[!UICONTROL Stop simulation]** in the campaign action bar, for example if you need to go back and edit the campaign.
+1. You can leave simulation mode at any time by selecting **[!UICONTROL Stop simulation]** in the campaign action bar, for example if you need to go back and edit the campaign.
 
 {{$include /help/_includes/do-not-localize/test-approve/ai-augmented-simulate-inbound-experiences.md}}
