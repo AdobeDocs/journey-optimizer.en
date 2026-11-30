@@ -17,7 +17,7 @@ For complete understanding, this information should be combined with the documen
 * Check which audience types are supported in Read Audience journeys, Audience Qualification journeys and Condition activities.
 * Build common journeys such as a cart abandonment journey, a resend with a Reaction event and a timeout, or a business event journey triggered when inventory is low.
 * Test a journey with Journey Simulation, Test mode or Dry run mode before publishing it.
-* Modify a published journey, close it to new entrances, stop it or pause it.
+* Create a new version of a published journey, close it to new entrances, stop it or pause it.
 * Troubleshoot why a profile did not enter a journey or why messages are not being sent in a journey.
 
 **Glossary:**
@@ -28,7 +28,7 @@ For complete understanding, this information should be combined with the documen
 * **Audience Qualification journeys:** Journeys triggered when profiles qualify for (or exit from) a specific audience segment; profiles enter the journey as they meet the audience criteria. *(product-specific)*
 * **Business event journeys:** Journeys triggered by business events (for example stock updates or weather alerts) that affect multiple profiles simultaneously. *(product-specific)*
 * **Streaming audiences:** Audiences that evaluate in real-time as profile data changes, with continuous evaluation when profile attributes or events match segment criteria.
-* **Batch audiences:** Audiences evaluated on a scheduled basis (typically daily), processed in batch jobs at scheduled intervals.
+* **Batch audiences:** Audiences evaluated on a scheduled basis and processed in batch jobs.
 * **Upload audiences (Custom upload):** Audiences created by uploading CSV files with profile identifiers; a static list updated only when new files are uploaded.
 * **Federated Audience Composition (FAC) audiences:** Audiences created using federated data, allowing you to query and compose audiences from external data warehouses without copying data into Adobe Experience Platform; the static composition is updated when the federated audience composition is executed. *(product-specific)*
 * **Journey Fragments:** Reusable sets of journey nodes that you build once and insert into any journey across your sandbox, available as an orchestration activity in the journey canvas. *(product-specific)*
@@ -45,13 +45,12 @@ For complete understanding, this information should be combined with the documen
 **Guardrails:**
 
 * Journeys are limited to a maximum of 50 activities (hard limit).
-* Journey Fragments are sandbox-scoped and support a maximum of 20 nodes (hard limit) and 200 active fragments per sandbox (hard limit).
+* Journey Fragments support a maximum of 20 nodes (hard limit) and 200 active fragments per sandbox (hard limit).
 * Only Active fragments can be inserted into a journey.
 * Jump activities are not allowed inside a Journey Fragment.
 * Inserting a Journey Fragment creates a static copy of its nodes: updates to the original fragment are not propagated to journeys that already use it.
 * Reaction events must be placed immediately after channel actions; do not place Wait activities between the channel action and the Reaction activity.
-* In a Live journey, you can edit journey properties (name, description), message content within existing message activities, and some journey settings.
-* In a Live journey, you cannot edit the journey structure (adding or removing activities), entry conditions, or journey canvas logic; you must create a new version if you want to edit more.
+* A Live journey cannot be edited: to make changes, create a new version of the journey.
 * Upload audiences (Custom upload) and Federated Audience Composition (FAC) audiences are not supported in Audience Qualification journeys.
 * Batch audiences have limited support in Audience Qualification journeys.
 * Customer Journey Analytics (CJA) audiences are not directly supported in journeys; as a workaround, wrapping a CJA audience in a segmentation rule creates a batch UPS (Unified Profile Service) audience that references the CJA audience, making it available for use in journeys as a batch audience type.
@@ -90,7 +89,7 @@ For complete understanding, this information should be combined with the documen
 
 * **How do I choose between a unitary journey and a read audience journey?** Use unitary journeys when you need to react to individual customer actions in real-time (for example cart abandonment or new member onboarding), when each customer should progress at their own pace, and when you want to trigger based on specific events. Use read audience journeys when you are sending batch communications to a group (for example a monthly newsletter), when all customers should receive the message around the same time, and when you are targeting a pre-defined audience segment.
 * **How do I test my journey before publishing it?** First select Validate in the journey header, resolve any errors in the Alerts panel and validate again before continuing; if you edit the journey, validate it again before testing or publishing. After configuration validation passes, choose from three testing methods: Journey Simulation, Test mode, and Dry run mode.
-* **Can I modify a journey that is already published?** Yes, but with limitations. To make structural changes, create a new version by duplicating the published journey to create a draft version; publishing the new version automatically closes the previous version and activates the new one. Profiles already in the journey will complete the original version, while new profiles will enter the new version.
+* **Can I modify a journey that is already published?** No. A Live journey cannot be edited. To make changes, create a new version by duplicating the published journey to create a draft version; publishing the new version automatically closes the previous version and activates the new one. Profiles already in the journey will complete the original version, while new profiles will enter the new version.
 * **How do I stop a journey?** Close to new entrances stops new profiles from entering while allowing existing profiles to complete their journey; Stop immediately ends the journey and exits all profiles currently in it; Pause temporarily halts the journey so that you can resume it later.
 * **Can profiles enter the same journey multiple times?** Yes, depending on the re-entrance settings: Allow re-entrance (profiles can enter the journey multiple times after completing it), Re-entrance wait period (a minimum time between journey entries, for example 7 days), Force re-entrance on event (a new journey instance even if the profile is already in the journey), and Supplemental identifier (re-entry for different entities, such as different orders, bookings, or transactions, even while the profile is already in the journey).
 * **What are merge policies and how do they affect journeys?** Journeys use the merge policy associated with the audience or event to determine which profile data is available: in Read audience or audience qualification journeys, the merge policy from the audience is used; in Unitary event journeys, the default merge policy is used; in Business event journeys, the merge policy from the targeted audience in the following Read audience activity is used. The merge policy affects which attributes are accessible in journey conditions, personalization, and actions.
@@ -153,9 +152,9 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner, Intermediate
 * **First minimal step:** Navigate to the Journeys menu and select Create Journey.
 * **Success check:** The journey becomes Live and ready to accept new profiles, and the Journey Live Report shows the number of profiles currently in the journey.
-* **Previous:** Before building a journey, to learn more about journey configuration: events, data sources and custom actions: journey configuration (configuration/about-data-sources-events-actions.md)
+* **Previous:** Before building a journey, to configure events, data sources and custom actions: journey configuration (configuration/about-data-sources-events-actions.md)
 * **Next:** To build a first journey step by step: Create your first journey (building-journeys/journey-gs.md); For a full comparison of the journey testing methods: Choose a validation method (building-journeys/choose-validation-method.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 81a2c692 -->
+<!-- ai-section-version: 1 | source-hash: 75c9a01b -->
