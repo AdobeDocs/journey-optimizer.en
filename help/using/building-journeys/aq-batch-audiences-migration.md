@@ -1,8 +1,8 @@
 ---
 solution: Journey Optimizer
 product: journey optimizer
-title: Migrate batch audiences from Audience Qualification journeys
-description: Learn how to migrate journeys that use batch audiences in an Audience Qualification node before the enforcement date.
+title: Migrate batch audiences from Audience Qualification journeys and Exit criteria
+description: Learn how to migrate journeys that use batch audiences in an Audience Qualification node or in Exit criteria before the enforcement date.
 feature: Journeys, Activities, Audiences
 topic: Content Management
 role: User
@@ -24,11 +24,11 @@ subfeature_v2: []
 
 # Migrate batch audiences from Audience Qualification journeys and Exit criteria {#aq-batch-migration}
 
-Starting September 2026, Journey Optimizer will block publication for journeys that use a batch audience in an Audience Qualification node or in Exit Criteria. Identify your use case below and follow the recommended migration path. 
+Starting September 2026, Journey Optimizer will block publication for journeys that use a batch audience in an Audience Qualification node or in Exit criteria. Identify your use case below and follow the recommended migration path. 
 
 >[!CAUTION]
 >
->**Enforcement date: September 2026.** New, draft, and duplicated journeys using a batch audience in an Audience Qualification node or in Exit Criteria cannot be published after this date. A validation warning is already surfaced in the journey canvas since the June 2026 release.
+>**Enforcement date: September 2026.** New, draft, and duplicated journeys using a batch audience in an Audience Qualification node or in Exit criteria cannot be published after this date. A validation warning has been surfaced in the journey canvas since the June 2026 release.
 
 ## Why this change {#why}
 
@@ -48,16 +48,16 @@ A live journey that uses a batch audience in an Audience Qualification node or E
 | Journey status | Impact after September 2026 |
 | --- | --- |
 | **Live journeys** | Not impacted. Existing live journeys continue to run. No automatic stopping. |
-| **New journeys** | Blocked from publication until the batch audience is replaced. |
-| **Draft journeys** | Blocked from publication until the batch audience is replaced. |
-| **Duplicated journeys** | Blocked from publication until the batch audience is replaced. |
+| **New journeys** | Blocked from publication until the configuration is updated. |
+| **Draft journeys** | Blocked from publication until the configuration is updated. |
+| **Duplicated journeys** | Blocked from publication until the configuration is updated. |
 
 
 ## Migration guide {#migration-paths}
 
 If you are using a batch audience in an Audience Qualification node, identify your use case below and follow the recommended migration path.
 
-### Use case 1 — Audience built on AJO message tracking events {#use-case-1}
+### Use case 1 — Audience built on Journey Optimizer message tracking events {#use-case-1}
 
 **What it looks like:** Your Audience Qualification audience uses conditions based on email sends, opens, or clicks from Journey Optimizer's internal tracking datasets — for example, *"profile received an email"* or *"profile opened an email."*
 
@@ -109,3 +109,5 @@ If your use case cannot be solved using any of the migration paths above, contac
 * [Journey entry and exit criteria](entry-exit-criteria-guide.md) — understand real-time vs batch entry patterns with real-world examples
 * [Send multi-channel messages](journeys-uc.md#send-multi-channel-messages) — end-to-end use case combining Read Audience, Reaction events, email, and push
 * [Send a message to subscribers](message-to-subscribers-uc.md) — end-to-end use case for bulk audience activation with Read Audience
+
+{{$include /help/_includes/do-not-localize/building-journeys/ai-augmented-aq-batch-audiences-migration.md}}
