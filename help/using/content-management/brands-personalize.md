@@ -376,3 +376,5 @@ To personalize your **[!UICONTROL Colors]**:
 
 You can now further personalize your brand or [publish your brand](brands.md#create-brand-kit).
 -->
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-brands-personalize.md}}

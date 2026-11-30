@@ -268,3 +268,5 @@ Journey Optimizer allows you to copy a fragment from one sandbox to another. For
 The copy process is carried out via a **package export and import** between the source and target sandboxes. Detailed information on how to export objects and import them into a target sandbox is available in this section: [Copy objects to another sandbox](../configuration/copy-objects-to-sandbox.md).
 
 If a fragment returns an error code, see [Fragments and AEM content errors](fragments-errors.md).
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-manage-fragments.md}}

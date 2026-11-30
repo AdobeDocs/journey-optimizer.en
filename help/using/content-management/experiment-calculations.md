@@ -102,3 +102,5 @@ Every time you view the experimentation report, Adobe analyzes the data that has
 At this point, the treatment which is performing the best (based on the conversion rate, or profile-normalized metric value) will be highlighted at the top of the report screen, and indicated with a star in the tabular report. Only treatments that have a confidence greater than 95%, along with the baseline are considered in this determination.
 
 When there are more than two treatments, the Bonferroni correction link is used to correct for multiple comparison problems, and controls the family-wise error rate. In this scenario, it is also possible that there are multiple treatments whose confidence is greater than 95%, and whose confidence intervals overlap. In this case, Adobe Journey Optimizer will declare the one with the highest conversion rate (or profile-normalized metric value) to be the best performer.
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-experiment-calculations.md}}

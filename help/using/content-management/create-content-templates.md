@@ -149,3 +149,4 @@ You can now use this template when building any content within [!DNL Journey Opt
 >
 >Any change to the new template is not propagated to the content it originates from. Similarly, when the original content is edited, the new template is not modified.
 
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-create-content-templates.md}}

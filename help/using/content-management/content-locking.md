@@ -224,3 +224,5 @@ Here are some examples of email editions and the associated content locking conf
 Learn how to lock content in email templates.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3451591?quality=12)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-content-locking.md}}

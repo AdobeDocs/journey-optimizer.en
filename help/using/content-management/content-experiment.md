@@ -341,3 +341,4 @@ To manually scale the winner of your experiments:
 
 Note that scaling the treatment may take up to one hour. You will receive a notification once the manual scaling process is finished.
 
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-content-experiment.md}}

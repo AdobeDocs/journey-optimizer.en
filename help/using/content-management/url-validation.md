@@ -135,3 +135,4 @@ Content is scanned for URLs wherever they appear, not only in clickable links. A
 | A link with a `{{ }}` personalization token is flagged as invalid | The token was resolved without a real Adobe Experience Platform profile, so the resulting URL may not exist. See [Caveats](#caveats). | Simulate again with a real Adobe Experience Platform profile to check whether the link actually works. |
 | A flagged URL actually works fine and is not personalized | False positive — see [Caveats](#caveats) | It is likely a namespace URL, a CDN resource, or content in comments/metadata — safe to ignore if it is not user-facing. |
 
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-url-validation.md}}

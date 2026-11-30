@@ -85,3 +85,5 @@ You can also check the message's alerts for warnings on potential risk of spam d
 
     ![](assets/spam-report-alert.png)
 -->
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-spam-report.md}}

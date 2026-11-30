@@ -67,3 +67,5 @@ Before using test profiles to test your content, you first need to select them. 
 >[!NOTE]
 >
 >In addition to test profiles, [!DNL Journey Optimizer] also allows you to test different variants of your content by previewing it and sending proofs using sample input data uploaded from a CSV / JSON file, or added manually. [Learn how to simulate content variations](../test-approve/simulate-sample-input.md)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-test-profiles.md}}

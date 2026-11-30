@@ -166,3 +166,5 @@ The video below shows how to create and customize your own brands to clearly def
 >[!VIDEO](https://video.tv.adobe.com/v/3470544/?learn=on)
 
 +++
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-brands-score.md}}

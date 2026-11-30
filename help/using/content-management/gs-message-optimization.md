@@ -157,3 +157,5 @@ Learn how to use action groups to combine email, push, and SMS, then optimize ch
 * [Create a campaign](../campaigns/create-campaign.md)
 * [Create a journey](../building-journeys/journey-gs.md)
 * [Content experiment](../content-management/get-started-experiment.md)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-gs-message-optimization.md}}

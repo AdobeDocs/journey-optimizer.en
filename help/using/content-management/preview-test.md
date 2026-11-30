@@ -99,3 +99,5 @@ If a preview or test returns an error code, see [Proof and simulation errors](pr
 Learn how to use test profiles to test email rendering across inboxes, preview your personalized emails against test profiles, and send proofs.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3425026?quality=12)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-preview-test.md}}

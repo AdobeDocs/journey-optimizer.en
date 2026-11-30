@@ -125,3 +125,5 @@ Default content:
 
 * If default content is not enabled, passthrough behavior ensures lower-priority campaigns are evaluated.
 -->
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-optimization-targeting.md}}

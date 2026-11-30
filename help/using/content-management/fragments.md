@@ -104,3 +104,5 @@ Learn how to manage, author, and use **visual fragments** in [!DNL Journey Optim
 Learn how to manage, author, and use **expression fragments** in [!DNL Journey Optimizer].
 
 >[!VIDEO](https://video.tv.adobe.com/v/3424587/?quality=12)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-fragments.md}}

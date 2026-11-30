@@ -265,3 +265,5 @@ When you have defined your content, audience and schedule, you are ready to prep
 Learn how to use Generate Content in Journey Optimizer to generate full content experiences.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3433552)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-generative-full-content.md}}

@@ -193,3 +193,4 @@ Journey Optimizer allows you to copy a content template from one sandbox to anot
 
 The copy process is carried out via a **package export and import** between the source and target sandboxes. Detailed information on how to export objects and import them into a target sandbox is available in this section: [Copy objects to another sandbox](../configuration/copy-objects-to-sandbox.md)
 
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-access-content-templates.md}}

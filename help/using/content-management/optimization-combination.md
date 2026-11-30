@@ -76,3 +76,5 @@ Once the journey/campaign is live, users from each targeted group are randomly a
 
 E.g. explaining how a marketer can look at the report to determine which treatment (e.g. which message content) is performing the best for the targeting audience
 -->
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-optimization-combination.md}}

@@ -162,3 +162,4 @@ To set a default brand, go to your **[!UICONTROL Brands]** dashboard. Open the a
 
 ![](assets/brands-9.png)
 
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-brands.md}}

@@ -217,3 +217,5 @@ The following guardrails apply to [Generate content for personalization expressi
 
 * **[Generate content use cases](generative-uc.md)** - Learn through use cases how to use Generate Content
 * **[Generate content tutorials](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/introduction-to-journey-optimizer/ai-assistant){target="_blank"}** - Explore step-by-step video tutorials on Generate Content features and best practices.
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-gs-generative.md}}

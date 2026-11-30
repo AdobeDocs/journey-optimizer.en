@@ -233,3 +233,5 @@ After running your Experiment, there are several possible follow up actions:
 * **[Experiment accelerator](experiment-accelerator-gs.md)** - Discover how to speed up experimentation with AI-powered optimization.
 * **[Experiment report calculations](experiment-report-calculations.md)** - Learn how to interpret experiment results and statistical significance.
 * **[Experimentation tutorials](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/content-management/experimentation-overview){target="_blank"}** - Explore step-by-step video tutorials on content experimentation and best practices.
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-get-started-experiment.md}}

@@ -253,3 +253,5 @@ If multilingual content returns an error code, see [Multilingual content errors]
 1. From your delivery action, click Edit content.
 1. Click Add languages.
 -->
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-multilingual-manual.md}}

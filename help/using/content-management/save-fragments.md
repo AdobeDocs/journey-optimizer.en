@@ -118,3 +118,5 @@ To save content as an expression fragment, follow the steps below.
 1. The fragment is added to the [fragment list](#access-manage-fragments) with the **Draft** status. It becomes a standalone fragment that can be used as any other expression fragment from that list. 
 
 1. In order to be able to use the fragment in your journeys and campaigns, you need to make it live. [Learn how to preview and publish a fragment](../content-management/create-fragments.md#publish)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-save-fragments.md}}

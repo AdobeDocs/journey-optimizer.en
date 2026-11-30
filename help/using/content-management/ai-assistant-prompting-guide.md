@@ -425,3 +425,5 @@ Once content is generated, use the **Refine** feature to iterate and enhance it 
 </tr>
 </tbody>
 </table>
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-ai-assistant-prompting-guide.md}}

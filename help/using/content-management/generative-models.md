@@ -128,3 +128,5 @@ By creating custom Firefly model providers, you can expand your AI capabilities 
 Once configured, you can select any of your custom generative models when creating images in your content. [Learn more about generating images](generative-image.md).
 
 ![](assets/gen-model-manage-9.png){zoomable="yes"}
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-generative-models.md}}

@@ -273,3 +273,5 @@ This video shows how to make HTML components within a fragment editable, allowin
 
 >[!VIDEO](https://video.tv.adobe.com/v/3464363/?learn=on&#x26;enablevpops)
 -->
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-customizable-fragments.md}}

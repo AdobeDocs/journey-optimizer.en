@@ -125,3 +125,5 @@ For the Multilingual content, the following settings must be defined:
 Learn how to create content in multiple languages within a single campaign or journey. 
 
 >[!VIDEO](https://video.tv.adobe.com/v/3430921/)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-multilingual-gs.md}}

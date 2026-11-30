@@ -204,3 +204,5 @@ After generating image variations for your push notifications, you can fine-tune
 1. Click **[!UICONTROL Select]** once you found the appropriate content.
 
 When you have defined your content, audience and schedule, you are ready to prepare your push campaign. [Learn more](../campaigns/review-activate-campaign.md)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-generative-image.md}}

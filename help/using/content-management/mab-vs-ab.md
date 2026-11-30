@@ -157,3 +157,5 @@ The main limitations of Multi-armed bandit methods are:
 | You have limited traffic and want to optimize Return on Investment quickly | Multi-Armed Bandit |
 | You have high traffic and can afford slower learning | A/B |
 | Stakeholders need clear decision points | A/B |
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-mab-vs-ab.md}}

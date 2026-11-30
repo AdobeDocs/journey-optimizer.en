@@ -147,3 +147,4 @@ Your Agentic provider is now configured. To edit it, open the **[!UICONTROL Prov
 
 ![](assets/provider_agentic_7.png)
 
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-multilingual-provider.md}}

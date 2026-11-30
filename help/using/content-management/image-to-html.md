@@ -311,3 +311,5 @@ Yes! The image to HTML converter is ideal for migrating from other email marketi
 * [Use email templates](../email/use-email-templates.md)
 * [Leverage email themes](../email/apply-email-themes.md)
 * [Get started with email design](../email/get-started-email-design.md)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-image-to-html.md}}
