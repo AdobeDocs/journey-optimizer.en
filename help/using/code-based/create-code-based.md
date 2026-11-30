@@ -174,7 +174,9 @@ To edit the content of your code-based experience, follow the steps below.
 
     From the journey or campaign edition screen, you can also directly add a decision policy without opening the personalization editor. Use the dedicated icon on the right rail to display the **[!UICONTROL Decisioning]** section.
 
-    <!--![](assets/code-based-campaign-show-decisioning.png)-->
+    ![Decisioning section displayed in the right rail of a code-based experience campaign.](assets/code-based-campaign-show-decisioning.png)
+
+    If a decision policy is already associated with your code-based experience, for example through a content template, the **[!UICONTROL Decisioning]** section displays it. You can then change or edit it from there, without opening the code editor. [Learn more](code-based-form-fields.md#edit-form-fields)
 
     The detailed steps to create a decision policy are presented in [this section](../experience-decisioning/create-decision.md#create-decision).
 
