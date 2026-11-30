@@ -2,75 +2,88 @@
 solution: Journey Optimizer
 product: Journey Optimizer
 title: Connect your systems and environments
-description: Connect your systems and environments
+description: Find the developer and administrator topics to connect Journey Optimizer to your applications, external systems, Adobe solutions, data sources, and sandboxes.
 redpen-status: CREATED_||_2025-08-11_21-18-12
 exl-id: fe784f79-f8a2-4091-a5f0-3e44a1838c1c
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 ---
 # Connect your systems and environments{#section-overview}
 
-Adobe Journey Optimizer empowers you to seamlessly connect your systems and environments, ensuring your customer journeys are enriched with the right data and tools at every step. Whether you’re integrating with other Adobe solutions, third-party platforms, or leveraging APIs, you’ll discover how to unify workflows, personalize experiences, and streamline processes. Dive into topics like using sandboxes to manage environments, linking external systems for data enrichment, or activating AI-driven insights for smarter marketing. Each section is designed to help you unlock new possibilities, making it easier to create cohesive, impactful customer experiences across your connected ecosystem.
+Connect Adobe Journey Optimizer to your applications, external systems, other Adobe solutions, and data sources, and manage the sandboxes where you build and test. This section is for developers and administrators who set up the APIs, custom actions, and connections that marketers then use in journeys.
 
-## Connect your systems and environments
+## Find a topic by task
 
 :::: landing-cards-container
 :::
-![icon](https://cdn.experienceleague.adobe.com/icons/puzzle-piece.svg)
-
-Integrate Adobe Journey Optimizer with Other Solutions
-
-Understand how Adobe Journey Optimizer connects with other Adobe and third-party solutions for enhanced workflows and personalized experiences.
-
-[Learn more about integrations](../using/integrations/ajo-integrations.md)
-:::
-
-:::
 ![icon](https://cdn.experienceleague.adobe.com/icons/code-branch.svg)
 
-Work with Adobe Journey Optimizer APIs
+Get started with the APIs
 
-Discover how to use APIs to deliver personalized experiences across channels, integrating with Adobe Experience Platform.
+Set up authentication, make your first API call, find the API for your task, and protect external systems with the Capping and Throttling APIs.
 
-[Explore API documentation](../using/configuration/ajo-apis.md)
+[Explore the APIs](apis-landing-page.md)
+:::
+
+:::
+![icon](https://cdn.experienceleague.adobe.com/icons/exchange-alt.svg)
+
+Call external systems from journeys
+
+Configure custom actions to call a REST API from a journey and use the response.
+
+[Get started with custom actions](../using/action/action.md)
+:::
+
+:::
+![icon](https://cdn.experienceleague.adobe.com/icons/shield-halved.svg)
+
+Protect external systems
+
+Apply guardrails, capping, and throttling to the calls that journeys send to external systems.
+
+[Integrate with external systems](external-systems-landing-page.md)
+:::
+
+:::
+![icon](https://cdn.experienceleague.adobe.com/icons/database.svg)
+
+Bring data in
+
+Ingest data from your CRM, cloud storage, and databases with Experience Platform source connectors.
+
+[Get started with sources connectors](../using/data/get-started-sources.md)
 :::
 
 :::
 ![icon](https://cdn.experienceleague.adobe.com/icons/puzzle-piece.svg)
 
-Integrate Your Journeys with External Systems
+Integrate with other solutions
 
-Learn best practices for integrating Adobe Journey Optimizer with external systems, including capping and throttling APIs.
+Use Customer Journey Analytics, Experience Manager, Stock, GenStudio, Workfront, and other solutions with Journey Optimizer.
 
-[Explore external systems integration](external-systems-landing-page.md)
+[Explore the integrations](../using/integrations/ajo-integrations.md)
 :::
 
 :::
-![icon](https://cdn.experienceleague.adobe.com/icons/puzzle-piece.svg)
+![icon](https://cdn.experienceleague.adobe.com/icons/paper-plane.svg)
 
-Send with Adobe Solutions
+Send with Adobe solutions
 
-Configure Adobe Journey Optimizer to integrate with Adobe Campaign, Marketo Engage, and other solutions for messaging and personalization.
+Send transactional messages through Campaign Standard and Campaign v7/v8, and sync data to Marketo Engage, from a journey.
 
-[Set up Adobe solutions integration](adobe-solutions-landing-page.md)
+[Send with Adobe solutions](adobe-solutions-landing-page.md)
 :::
 
 :::
-![icon](https://cdn.experienceleague.adobe.com/icons/gear.svg)
+![icon](https://cdn.experienceleague.adobe.com/icons/layer-group.svg)
 
-Sandboxes Management in Adobe Journey Optimizer
+Manage sandboxes
 
-Effectively manage virtual environments, roles, and workflows with sandboxes in Adobe Journey Optimizer.
+Assign sandboxes to roles, and export objects from one sandbox to another.
 
-[Manage your sandboxes](../using/administration/sandboxes.md)
-:::
-
-:::
-![icon](https://cdn.experienceleague.adobe.com/icons/circle-play.svg)
-
-Get Started with Sources Connectors
-
-Configure Sources connectors to ingest data from external sources into Adobe Journey Optimizer using Adobe Platform services.
-
-[Learn how to configure Sources connectors](../using/start/get-started-sources.md)
+[Use and assign sandboxes](../using/administration/sandboxes.md)
 :::
 
 ::::

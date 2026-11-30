@@ -48,7 +48,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to use the Action activity to deliver content from the journey canvas through a single unified activity that covers Email, Push, SMS, in-app, web, code-based experiences, and content cards.
+**On this page:** Learn how to use the Action activity to deliver content from the journey canvas through a single unified activity that covers Email, Push, Mobile message, In-app, Web, Code-based experiences, and Content cards.
 
 >[!ENDSHADEBOX]
 
@@ -59,12 +59,12 @@ topic_v2:
 
 The **Action** activity is the single entry point for delivering content to your customers from the journey canvas. Instead of choosing from a separate activity for each channel, you drag a single **[!UICONTROL Action]** activity onto the canvas and select the channel you want to use.
 
-It consolidates all legacy native built-in channels — Email, Push, SMS, In-app, Web, Code-based experience, and Content Card — into one unified activity type, replacing the individual channel activities used previously.
+It consolidates all legacy native built-in channels — Email, Push, Mobile message, In-app, Web, Code-based experience, and Content Card — into one unified activity type, replacing the individual channel activities used previously.
 
 Use the **Action** activity to:
 
 * Configure any built-in channel action from a single, streamlined interface.
-* Combine several inbound experiences into one [multi-action group](#multi-action).
+* Combine several inbound experiences into one [multi-action group](../delivery/multiple-inbound-actions.md).
 * Add multiple outbound channels to a single action and use [channel optimization](channel-optimization.md) to automatically select the best channel per customer (Limited Availability).
 * Apply [optimization](../content-management/gs-message-optimization.md), [multilingual content](../content-management/multilingual-gs.md), and channel-specific settings to any action.
 
@@ -74,7 +74,7 @@ Use the **Action** activity to:
 
 ## About legacy channel activities
 
-Legacy native channel activities (Email, Push, SMS, In-app, Web, Code-based experience, and Content Card) are **deprecated as of the March 2026 release**.
+Legacy native channel activities (Email, Push, Mobile message, In-app, Web, Code-based experience, and Content Card) are **deprecated as of the March 2026 release**.
 
 Existing journeys using these activities continue to work without any changes—no migration is required.
 
@@ -131,9 +131,9 @@ To add a built-in channel action to your journey using the **[!UICONTROL Action]
 
    ![Actions tab in Administration menu showing custom and Adobe actions](assets/journey-action-actions-tab.png)
 
-1. If you selected an inbound channel, you can add multiple actions. [Learn more](#multi-action)
+1. If you selected an inbound channel, you can add multiple actions. [Learn more](../delivery/multiple-inbound-actions.md)
 
-1. If you selected an outbound channel (Email, Push, SMS), you can add multiple channels and use channel optimization to automatically select the best channel per customer. [Learn more](channel-optimization.md)
+1. If you selected an outbound channel (Email, Push, Mobile message), you can add multiple channels and use channel optimization to automatically select the best channel per customer. [Learn more](channel-optimization.md)
 
     >[!AVAILABILITY]
     >
@@ -149,7 +149,8 @@ To add a built-in channel action to your journey using the **[!UICONTROL Action]
       <a href="../email/create-email.md">
       <img alt="Lead" src="../assets/do-not-localize/email.jpg">
       </a>
-      <div><a href="../email/create-email.md"><strong>Create emails</strong>
+      <div><a href="../email/create-email.md"><strong>Create emails</strong></a>
+
       </div>
       <p>
       </td>
@@ -236,7 +237,7 @@ To add a built-in channel action to your journey using the **[!UICONTROL Action]
 
 Additional settings are available depending on the selected communication channel. Expand the sections below for more information.
 
-+++**Apply capping rules** (Email, Push, SMS)
++++**Apply capping rules** (Email, Push, Mobile message)
 
 In the **[!UICONTROL Business rules]** drop-down list, select a rule set to apply capping rules to your journey action.
 
@@ -246,9 +247,29 @@ Leveraging channel rule sets allows you to set frequency capping by communicatio
 
 +++
 
-+++**Track engagement** (Email, SMS).
++++**Override email channel configuration** (Email)
 
-Use the **[!UICONTROL Action tracking]** section to track how your recipients react to your email or SMS deliveries.
+Use this option when a journey action needs email values that differ from the selected channel configuration, without creating another configuration. You can override only the fields needed for that action while keeping the rest of the configuration unchanged.
+
+[Learn how to override email channel configuration](../email/create-email.md#override-email-channel-configuration)
+
++++
+
++++**Include suppressed addresses** (Email)
+
+If you have a compliance requirement, you can deliver this email to the addresses on your suppression list with the **[!UICONTROL Include suppression list in email delivery]** option in the **[!UICONTROL Delivery]** section. The Adobe global suppression list, consent, and opt-out choices are still honored. This capability is available in Limited Availability.
+
+>[!CAUTION]
+>
+>This is not a recommended email practice, as it can damage your deliverability.
+
+[Learn how to include suppressed addresses in an email delivery](../reports/suppression-list.md#include-suppressed-addresses)
+
++++
+
++++**Track engagement** (Email, Mobile).
+
+Use the **[!UICONTROL Action tracking]** section to track how your recipients react to your email or Mobile deliveries.
 
 Tracking results are accessible from the journey report once the journey has been executed.
 
@@ -301,45 +322,9 @@ For in-app messages, you can use the **[!UICONTROL Edit triggers]** button to ch
 >title="Add multiple inbound actions"
 >abstract="A single journey can include several inbound actions. This capability enables you to deliver multiple Code-based experiences, In-app messages, Content Cards or Web actions to different locations at the same time, each action containing a specific content."
 
-To simplify your journey orchestration, you can define several inbound actions inside a single journey action.
+You can define several inbound actions inside a single journey action, to deliver multiple Code-based experiences, In-app messages, Content Cards, or Web actions to different locations at the same time. To configure a multi-action group, select **[!UICONTROL Multi action]** as the action type.
 
->[!NOTE]
->
->This capacity is available for inbound channels. For outbound channels (Email, Push, SMS), use [channel optimization](channel-optimization.md) to add multiple channels and automatically select the best channel per customer.
-
-This capacity enables you to deliver various Code-based experiences, In-app messages, Content Cards or Web actions to different locations at the same time, without the need to create multiple journey actions. It makes the deployment of your journey easier and allows for smoother reporting, with all the data consolidated into one single journey.
-
-For example, you can send a code-based experience to multiple endpoints with slightly different contents. To do this, create multiple code-based actions within the same journey action, each with a different endpoint configuration.
-
-To define several inbound actions in a single journey action node, follow the steps below.
-
-1. Start your journey with an [Event](general-events.md) or a [Read Audience](read-audience.md) activity.
-
-1. From the **[!UICONTROL Actions]** section of the palette, drag and drop an **[!UICONTROL Action]** activity into the canvas.
-
-1. Select **[!UICONTROL Multi action]** as the action type.
-
-   ![Multi-action activity in journey palette under Orchestration](assets/journey-multi-action.png)
-
-1. Add a label if needed and select **[!UICONTROL Configure action]**.
-
-   ![Multi-action configuration pane with label and description fields](assets/journey-multi-action-configure.png){width="60%"}
-
-1. You are directed to the **[!UICONTROL Actions]** tab of the journey action configuration screen.
-
-   ![Multi-action configuration showing list of actions to execute](assets/journey-multi-action-configuration.png){width="70%"}
-
-1. Select an inbound action (**Code-based experience**, **In-app message**, **Content Card** or **Web**) from the **[!UICONTROL Actions]** section.
-
-1. Select the channel configuration and define a specific content for that action.
-
-1. Use the **[!UICONTROL Add action]** button to select another inbound action from the drop-down list.
-
-    ![Add action button to include additional actions in multi-action activity](assets/journey-multi-action-add.png){width="80%"}
-
-1. Proceed similarly to add more actions. You can add up to 10 inbound actions in a journey action group.
-
-Once the journey is [live](publish-journey.md), all actions are activated simultaneously.
+[Learn how to add multiple inbound actions](../delivery/multiple-inbound-actions.md)
 
 ## Update a live content {#update-live-content}
 

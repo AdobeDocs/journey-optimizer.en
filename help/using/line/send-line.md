@@ -8,7 +8,7 @@ topic: Content Management
 role: User
 level: Beginner
 exl-id: fd8437c6-0052-4116-af60-5624569bda65
-TQID: https://experienceleague.adobe.com/Bfu4AL1axI4XUq0PKXuN0PnnxNvq4MB-O7Bzz66mtbU
+TQID: 'https://experienceleague.adobe.com/Bfu4AL1axI4XUq0PKXuN0PnnxNvq4MB-O7Bzz66mtbU'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -17,6 +17,8 @@ feature_v2:
     internal-label: Communication channels
   - id: dc22c819-3f29-4e91-8b7d-5c6719831141
     internal-label: Content management
+  - id: d556b755-390a-43f0-be32-a08cf6236126
+    internal-label: Configuration
 subfeature_v2:
   - id: b3a93754-a8b8-46eb-9421-7eccaeeb3dff
     internal-label: Best practices
@@ -72,11 +74,11 @@ Journey Optimizer displays two types of alerts:
 * **Warnings** are recommendations or best-practice suggestions. They do not prevent you from testing or sending the message.
 * **Errors** identify issues that must be resolved before you can test or activate the journey, or publish the campaign.
 
-Resolve all errors before continuing. Address warnings when they indicate that the message may not provide the intended customer experience.
+Resolve all errors before continuing. Address warnings when they indicate that the message may not provide the intended customer experience. In a journey, select **[!UICONTROL Validate]** to display errors and warnings in the Alerts panel. [Learn more](../building-journeys/publish-journey.md#validate)
 
 ## Request approval when required {#line-approval}
 
-If your campaign is subject to an approval policy, request approval before sending the message.
+If your campaign is subject to an approval policy, request approval before sending the message. An admin user creates the approval policies. If no policy applies, you can activate the campaign without approval.
 
 See [Learn how to request approval](../test-approve/gs-approval.md).
 

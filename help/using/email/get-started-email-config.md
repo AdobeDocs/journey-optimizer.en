@@ -9,7 +9,7 @@ feature: Channel Configuration, Email
 topic: Administration
 keywords: email, configuration, surface, subdomains
 exl-id: 1fc9a4f6-6c34-4414-b400-aac6bda9ee25
-TQID: https://experienceleague.adobe.com/mVdk2WGb0rL06j1cmNEh4fj0JC-hwuro8ku-0Yv02N8
+TQID: 'https://experienceleague.adobe.com/mVdk2WGb0rL06j1cmNEh4fj0JC-hwuro8ku-0Yv02N8'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -18,6 +18,8 @@ feature_v2:
     internal-label: Configuration
   - id: fe338112-e2ce-4876-8989-fc4d497613f1
     internal-label: Email
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
 subfeature_v2:
   - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
     internal-label: Get started
@@ -25,9 +27,14 @@ subfeature_v2:
     internal-label: Subdomains
   - id: fae48155-b23f-40d2-a252-a25bce350b4d
     internal-label: Email configuration
+  - id: 3c5473a1-8c61-58ed-83fe-e928ccbe0743
+    internal-label: Channel Configuration
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
@@ -70,6 +77,8 @@ To be able to send emails through journeys and campaigns in [!DNL Journey Optimi
     ![](assets/preset-header.png)
 
 1. Complete your email channel configuration by setting up other advanced parameters such as enabling BCC, defining URL tracking for analytics, or adding one-click unsubscribe links for user convenience. [Learn more](email-settings.md)
+
+    * **List-unsubscribe** adds an unsubscribe link to the email header so recipients can opt out in one click. It complements the opt-out link in the message content. [Learn more](list-unsubscribe.md) | Related: [Manage email opt-out](email-opt-out.md)
 
 1. Determine which **execution fields** to use in priority for your recipients when several addresses are available in Adobe Experience Platform. [Learn more](../configuration/primary-email-addresses.md)
 

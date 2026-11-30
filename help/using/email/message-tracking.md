@@ -9,7 +9,7 @@ role: User
 level: Beginner, Intermediate
 keywords: links, tracking, monitor, email
 exl-id: 689e630a-00ca-4893-8bf5-6d1ec60c52e7
-TQID: https://experienceleague.adobe.com/mY-h-cTs9mlZH5XJNS9Yv3pxGVoRn-pBTHAh8TlBi8I
+TQID: 'https://experienceleague.adobe.com/mY-h-cTs9mlZH5XJNS9Yv3pxGVoRn-pBTHAh8TlBi8I'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -20,9 +20,15 @@ feature_v2:
     internal-label: Content management
   - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
     internal-label: Track and monitor
+  - id: d998adac-2f81-400b-a669-d07bb196e4eb
+    internal-label: Journeys
 subfeature_v2:
   - id: d145add9-d5b9-481b-aa8a-e15e6bb7f813
     internal-label: Performance monitoring
+  - id: ee5bb250-0884-4d71-86eb-d8489e8bcadd
+    internal-label: Email design
+  - id: 9bb4b199-a2fd-5580-9021-eafbab678ff5
+    internal-label: Monitoring
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -55,7 +61,7 @@ Use [!DNL Journey Optimizer] to add links to your content and track the messages
 
 >[!NOTE]
 >
->When links are included in your content, they expire **25 months** after the message is sent, except links to a mirror page, which expire after **90 days**. Once that delay elapses, the links are no longer available.
+>When links are included in your content, they expire **761 days** (about 25 months) after the journey or campaign is published or activated, not after the message is sent. Links to a mirror page expire after **90 days**. Once a link expires, it cannot be restored. [Learn more](#link-expiration-best-practices)
 
 ## Enable tracking {#enable-tracking}
 
@@ -139,6 +145,8 @@ To insert links into your email content, follow the steps below:
     >
     >When tracked links or appended URL tracking parameters are used, leaving unsupported characters unencoded may lead to incorrect downstream URL handling after redirect. Encode any unsupported characters to help preserve the full destination URL.
 
+    If a link in the HTML is malformed, tracking cannot be added to it. Correct the link in the HTML and save again.
+
 1. You can personalize your links. [Learn more](url-personalization.md)
 
 1. Save your changes.
@@ -151,11 +159,19 @@ To insert links into your email content, follow the steps below:
 >
 >Marketing-type email messages must include an [opt-out link](../privacy/opt-out.md#opt-out-decision-management), which is not required for transactional messages. The message category (**[!UICONTROL Marketing]** or **[!UICONTROL Transactional]**) is defined in the [channel configuration](email-settings.md#email-type) when creating the message.
 
-Once the message is sent, the retention period for a link is **25 months**. After that delay, the link is no longer available.
+The retention period for a link starts when the journey or campaign is published, not when the message is sent. See the note at the top of this page.
 
 >[!CAUTION]
 >
 >When both the **label** and **URL** of a button are made editable in a [customizable fragment](../content-management/customizable-fragments.md), tracking reports show the URL instead of the button label.
+
+### Best practices for link expiration {#link-expiration-best-practices}
+
+The expiration delay starts at publication, for both journeys and campaigns. Follow these guidelines to keep your links working:
+
+* Publish or activate your journey or campaign close to the time you start sending. The longer you wait between publication and sending, the less time the links have left. A message sent late in the 761-day period contains links that stop working shortly after delivery.
+* For long-running journeys and recurring campaigns, republish before the 761-day delay elapses so that messages sent afterwards contain newly registered links.
+* Do not rely on links in messages that were already delivered. Their links keep their original expiration date, even if you republish.
 
 ## Link to a mirror page {#mirror-page}
 

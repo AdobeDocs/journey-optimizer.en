@@ -9,7 +9,7 @@ role: User
 level: Intermediate, Experienced
 keywords: code, HTML, editor
 exl-id: 5fb79300-08c6-4c06-a77c-d0420aafca31
-TQID: https://experienceleague.adobe.com/8CR92GEP0qQqj2h-JqzUdu9oq07Ahedcs1xh8rINvkY
+TQID: 'https://experienceleague.adobe.com/8CR92GEP0qQqj2h-JqzUdu9oq07Ahedcs1xh8rINvkY'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -31,6 +31,8 @@ role_v2:
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
@@ -42,6 +44,8 @@ topic_v2:
 **On this page:** Learn how to write or paste raw HTML in the Email Designer code editor to build email content, including how to add personalization and the available date and time functions.
 
 >[!ENDSHADEBOX]
+
+<!-- **When to use this approach:** When you need full control over markup and have HTML skills. You stay in the code editor and cannot switch to the visual editor. Compare all methods on the [Start creating content](../../rp_landing_pages/start-creating-content-landing-page.md#choose-method) page. -->
 
 **[!UICONTROL Code your own]** lets you write or paste raw HTML to build email content directly in the [!DNL Journey Optimizer] Email Designer. Use this mode when you need full control over markup or when importing existing HTML.
 
@@ -62,6 +66,10 @@ To create or edit email content using the code editor, follow these steps.
     ![](assets/code-your-own.png)
 
 1. Enter or paste your raw HTML code. 
+
+    >[!NOTE]
+    >
+    >Unlike when you design your email from scratch, the code editor does not offer a **[!UICONTROL Preheader]** field. To define a preheader, add the preheader text directly in your HTML code. [Learn more about email metadata](email-metadata.md)
 
 1. Use the left pane to leverage [!DNL Journey Optimizer] personalization capabilities. [Learn more](../personalization/personalize.md)
 

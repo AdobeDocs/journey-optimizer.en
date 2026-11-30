@@ -8,6 +8,9 @@ topic: Content Management
 role: User
 level: Beginner
 keywords: journey optimizer, use case, decision guide, which capability, get started, practitioner goals, tutorials
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: df64005d-8f9a-422e-ba4d-c6f6dc3454b4
     internal-label: Use cases
@@ -16,6 +19,12 @@ feature_v2:
 subfeature_v2:
   - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
     internal-label: Get started
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
 ---
 # Start from your goal {#ajo-use-case-guide}
 
@@ -47,7 +56,7 @@ For administrators and technical users who need to configure the environment bef
 
 | I want to... | Recommended capability | Start here |
 | --- | --- | --- |
-| Configure email, SMS, or push channels before sending | Channel configuration | [Get started with channel configuration](../configuration/get-started-configuration.md) |
+| Configure email, mobile, or push channels before sending | Channel configuration | [Get started with channel configuration](../configuration/get-started-configuration.md) |
 | Warm up a new IP address for email sending | IP warmup plan | [Get started with IP warmup](../configuration/ip-warmup-gs.md) |
 | Set up roles, permissions, and access control | Access control | [Get started with access control](../administration/permissions-overview.md) |
 | Work across multiple environments or regions | Sandboxes | [Work with sandboxes](../administration/sandboxes.md) |
@@ -85,7 +94,7 @@ For scenarios where you react to a customer action or event as it happens.
 
 >[!BEGINSHADEBOX]
 
-**Before you build:** you need (1) an [audience defined in Adobe Experience Platform](../audience/about-audiences.md) that identifies inactive profiles (e.g. no purchase or login in 60 days), (2) a decision on re-engagement channel (email, push, or SMS), and (3) a suppression rule or [frequency cap](../conflict-prioritization/channel-capping.md) to avoid contacting recently messaged profiles. Use a **Read Audience** journey entry — not an event — for this scenario.
+**Before you build:** you need (1) an [audience defined in Adobe Experience Platform](../audience/about-audiences.md) that identifies inactive profiles (e.g. no purchase or login in 60 days), (2) a decision on re-engagement channel (email, push, or mobile), and (3) a suppression rule or [frequency cap](../conflict-prioritization/channel-capping.md) to avoid contacting recently messaged profiles. Use a **Read Audience** journey entry — not an event — for this scenario. If you create the journey with [Coworker](../building-journeys/journeys-coworker-skills.md#journey-create), set the recurring schedule in Journey Optimizer afterward, as Coworker does not support schedule recurrence.
 
 >[!ENDSHADEBOX]
 
@@ -93,7 +102,7 @@ For scenarios where you react to a customer action or event as it happens.
 | --- | --- | --- |
 | Test a journey with real data before activating it | Journey dry run | [Test your journey with dry run](../building-journeys/journey-dry-run.md) |
 | Pause a live journey to make edits without stopping in-flight profiles | Journey pause & resume | [Pause and resume a journey](../building-journeys/journey-pause.md) |
-| Build or optimize a journey from a natural-language prompt | Journey Agent **(AI)** | [AI agents](ai-features.md#ai-agents) · [Journey Agent tutorial](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/journeys/journey-agent-overview){target="_blank"} |
+| Build or optimize a journey from a natural-language prompt | Coworker **(AI)** | [Coworker for journeys](../building-journeys/journeys-coworker-skills.md) · [Coworker skills for Journey Optimizer](ai-features.md#cx-coworker-skills) |
 
 ## Reach audiences at scale {#reach-at-scale}
 
@@ -197,6 +206,8 @@ Each starter flow below is a short, outcome-oriented set of steps: what you will
 1. Add a welcome [email](../email/get-started-email.md), then a wait step and a follow-up [push notification](../push/get-started-push.md) for profiles that have not engaged.
 1. [Personalize the content](../personalization/personalize.md) with profile attributes such as first name and stated interests.
 
+You can also build this journey with [Coworker](../building-journeys/journeys-coworker-skills.md#journey-create) by describing it in natural language.
+
 ➡️ [Start with journeys](../building-journeys/journey-gs.md)
 
 ### Recover abandoned carts {#flow-cart}
@@ -208,6 +219,8 @@ Each starter flow below is a short, outcome-oriented set of steps: what you will
 1. [Build a journey](../building-journeys/journey-gs.md) triggered by the abandonment event.
 1. Send a personalized reminder email; if there is no click within 24 hours, branch to a [push](../push/get-started-push.md) follow-up.
 1. [Personalize](../personalization/personalize.md) with the abandoned items and loyalty status.
+
+You can also build this journey with [Coworker](../building-journeys/journeys-coworker-skills.md#journey-create) by describing it in natural language.
 
 ➡️ [Start with journeys](../building-journeys/journey-gs.md)
 
@@ -274,7 +287,7 @@ Browse Journey Optimizer playbooks for common scenarios like:
 +++**Prerequisites**
 
 * Sandbox with appropriate permissions
-* Channel configurations for email, push, and/or SMS
+* Channel configurations for email, push, and/or mobile messages
 * User permissions to create journeys and messages
 
 +++
@@ -363,7 +376,6 @@ Browse curated video content by topic. Each tab links to the relevant tutorials 
 >[!TAB Journeys & campaigns]
 
 * [Introduction to building a journey](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/journeys/introduction-to-building-a-journey){target="_blank"} — Build your first event-triggered journey.
-* [Build journeys with Journey Agent](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/journeys/journey-agent-overview){target="_blank"} — Create journeys from a natural-language prompt.
 
 >[!TAB Personalization & intelligence]
 

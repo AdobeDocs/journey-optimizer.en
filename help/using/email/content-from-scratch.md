@@ -47,6 +47,8 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
+<!-- **When to use this approach:** To build a responsive email visually, by adding structure and content components in the Email Designer. Compare all methods on the [Start creating content](../../rp_landing_pages/start-creating-content-landing-page.md#choose-method) page. -->
+
 >[!CONTEXTUALHELP]
 >id="ac_structure_components_email"
 >title="Add Structure components"
@@ -168,5 +170,9 @@ To start building your content, follow the steps below:
 1. You can also validate your content quality to assess readability, effectiveness, and content cohesiveness. [Learn more about content quality validation](../content-management/brands-score.md#validate-quality)
 
 1. When your content is ready, click **[!UICONTROL Save]**.
+
+    >[!NOTE]
+    >
+    >With auto save, your changes are automatically saved in the Email Designer after about 10 seconds of inactivity. This capability is in Limited Availability. Contact your Adobe representative to gain access.
 
 {{$include /help/_includes/do-not-localize/email/ai-augmented-content-from-scratch.md}}

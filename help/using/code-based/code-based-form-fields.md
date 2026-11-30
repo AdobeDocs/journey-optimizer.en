@@ -6,7 +6,7 @@ topic: Content Management
 role: User
 level: Experienced
 exl-id: 5dd46ea8-acba-4c42-a65a-c18e45cba2cd
-TQID: https://experienceleague.adobe.com/4VLqDy1BM5TnpvvuQb-fmATJ35hMzTjPCOwtiIIXir0
+TQID: 'https://experienceleague.adobe.com/4VLqDy1BM5TnpvvuQb-fmATJ35hMzTjPCOwtiIIXir0'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -17,6 +17,8 @@ feature_v2:
     internal-label: APIs and SDKs
   - id: dc22c819-3f29-4e91-8b7d-5c6719831141
     internal-label: Content management
+  - id: 1210f62b-45d9-5d36-8d8d-0f9049ffa368
+    internal-label: Code-based Experiences
 subfeature_v2:
   - id: d595a60b-bcf5-4a63-a189-66a0be755cc7
     internal-label: Templates
@@ -25,6 +27,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
@@ -264,7 +269,7 @@ You will be able to easily edit the form fields from a code-based experience jou
     >
     >In both cases, you can only edit one field at a time, and you cannot edit the rest of the code-based experience content.
 
-1. If a [decision policy was added](#decision-policy-in-form-fields) to the content template, it comes with all the attributes available in the [offers catalog schema](../experience-decisioning/catalogs.md). You can edit the decision item inline or using the expression editor.
+1. If a [decision policy was added](#decision-policy-in-form-fields) to the content template, it comes with all the attributes available in the [offers catalog schema](../experience-decisioning/catalogs.md). You can edit the decision item inline or using the expression editor. You can also change or edit the decision policy from the **[!UICONTROL Decisioning]** section in the right rail, without opening the code editor. [Learn more](create-code-based.md#edit-code)
 
 1. To edit the rest of the code, click the **[!UICONTROL Edit code]** button and update your full code-based experience content, including the editable form fields. [Learn more](create-code-based.md#edit-code)
 

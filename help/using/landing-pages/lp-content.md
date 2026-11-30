@@ -124,7 +124,7 @@ To define specific content that will enable users to select and submit their cho
 
     ![](assets/lp_designer-form-update-options.png)
 
-    * **[!UICONTROL Subscription list]**: You must select the subscription list that will be updated if the profile selects this checkbox. Learn more about [subscription lists](subscription-list.md).
+    * **[!UICONTROL Subscription list]**: You must select the subscription list that will be updated if the profile selects this checkbox. Learn more about [subscription lists](subscription-list.md). Each subscription list can be used only once on a primary page.
 
         <!--![](assets/lp_designer-form-subs-list.png)-->
 
@@ -172,6 +172,10 @@ To define specific content that will enable users to select and submit their cho
 1. If you want to make additional updates upon submitting the form, select **[!UICONTROL Opt in]** or **[!UICONTROL Opt out]**, and define if you want to update a subscription list, the channel or just the email address used.
 
     ![](assets/lp_designer-form-additionnal-update.png)
+
+    >[!NOTE]
+    >
+    >Each subscription list can be used only once in the form. If a checkbox already updates a subscription list, select a different list for the additional update, or the page returns a duplicate subscription list error. [Learn more about landing page errors](landing-page-errors.md)
 
 1. Save your content and click the arrow next to the page name to go back to the [landing page properties](create-lp.md#configure-primary-page).
 

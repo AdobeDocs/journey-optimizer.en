@@ -8,16 +8,20 @@ topic: Content Management
 role: User
 level: Beginner
 exl-id: 10d2de34-23c1-4a5e-b868-700b462312eb
-TQID: https://experienceleague.adobe.com/OL0VFfxegvbTbSLKeqFaUNTeZllmFtjMW6bmh1XDF00
+TQID: 'https://experienceleague.adobe.com/OL0VFfxegvbTbSLKeqFaUNTeZllmFtjMW6bmh1XDF00'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: baecb07f-ce89-4ebb-9cd9-0f7c053f944f
     internal-label: Journey management
+  - id: d2971708-e780-44bb-9e2a-72f139796afd
+    internal-label: Customer
 subfeature_v2:
   - id: b32bb433-f8c6-4931-8e52-e657230a3bf2
     internal-label: Audiences
+  - id: ef9a83ca-eefa-47cf-aa34-f1a34715583a
+    internal-label: Profiles
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -68,7 +72,7 @@ This documentation provides information on how to work with audiences within [!D
 
 ## Browse audiences {#browse}
 
-Audiences are available from the **[!UICONTROL Customer]** > **[!UICONTROL Audiences]** menu. 
+The Audience Portal is available from the **[!UICONTROL Customer]** > **[!UICONTROL Audiences]** menu.
 
 A dashboard visually shows overlaps between important audiences and supports exploring valuable audience trends. For example, audience size changes across a given time period or sudden spikes in audiences can highlight events or actions that caused an audience to shrink or grow, such as a successful offer.
 
@@ -82,7 +86,7 @@ For more information on how to work with audiences in the Audience Portal, refer
 
 Audiences can be generated using different methods:
 
-* **Segment definitions**: Create a new audience definition using Adobe Experience Platform Segmentation Service. Audiences are generated from segment definitions and refreshed at different times depending on their evaluation type:
+* **Segment definitions**: Create a new segment definition using Adobe Experience Platform Segmentation Service. Audiences are generated from segment definitions and refreshed at different times depending on their evaluation type:
 
     * Streaming Segmentation: Audiences are updated in real time as new data flows in, ensuring continuous relevance based on user activity.
     * Batch Segmentation: Audiences are refreshed every 24 hours, capturing a snapshot of profiles at a fixed interval. When used in journeys, newly qualified segment members may not appear until the next snapshot. [Learn more about timing](../building-journeys/audience-qualification-events.md#timing-segment-membership).
@@ -91,6 +95,8 @@ Audiences can be generated using different methods:
     [Learn how to build segment definitions](creating-a-segment-definition.md) 
 
 * **Custom upload**: Import an audience using a CSV file. [Learn how to create Custom Upload audiences](custom-upload.md)
+
+    Custom upload audiences are not supported for inbound channels (in-app messages, web and code-based experiences). [Learn more](target-audiences.md#guardrails)
 
 * **Audience composition**: Create a composition workflow to combine existing audiences into a visual canvas and apply actions such as rank, split, join to create new audiences. [Learn how to work with audience composition](get-started-audience-orchestration.md)
 

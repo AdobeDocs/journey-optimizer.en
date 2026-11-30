@@ -6,10 +6,20 @@ topic: Personalization
 role: Developer
 level: Experienced
 exl-id: b08dc0f8-c85f-4aca-85eb-92dc76b0e588
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: fda7be7c-b81e-42c0-95a9-616e5b893c03
     internal-label: Build expressions
-subfeature_v2: []
+  - id: e27fbada-1278-56f5-ac8f-e77b392cb15b
+    internal-label: Personalization
+role_v2:
+  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 ---
 # Helpers {#gs-helpers}
 
@@ -304,7 +314,7 @@ The `valueAtPath` helper assigns a value from a data path to a template variable
 
 ## Url {#url}
 
-The `url` helper is used to track links, shorten URLs and insert [deep links](../../email/deeplinks.md) in your SMS message content.
+The `url` helper is used to track links, shorten URLs and insert [deep links](../../email/deeplinks.md) in your mobile message content.
 
 **Syntax**
 
@@ -331,8 +341,6 @@ The `url` helper is used to track links, shorten URLs and insert [deep links](..
 >[!AVAILABILITY]
 >
 >This feature is currently available to all customers as a limited availability release.
->
->For now, the `datasetLookup` helper function can be used within expression fragments for a limited set of customers. To gain access, contact your Adobe representative.
 
 The `datasetLookup` helper retrieves data from Adobe Experience Platform record datasets during personalization so you can use field values that are not stored on the profile or in the event payload.
 
@@ -388,9 +396,7 @@ Upon runtime, the metadata value is added to the existing **[!UICONTROL Message 
 }
 ```
 
->[!NOTE]
->
->Learn more on datasets in [this section](../../data/get-started-datasets.md).
+Learn more on datasets in [this section](../../data/get-started-datasets.md).
 
 **Limitations**
 
@@ -412,6 +418,12 @@ In this example, assuming `profile.person.name.firstName` = "Alex", the resultin
   "value": "Alex"
 }
 ```
+
+>[!NOTE]
+>
+>In Orchestrated campaigns, you can also use execution metadata in queries and in personalization, for example to send a follow-up message to the recipients who received a message tagged with a given campaign ID. [Learn more](../../orchestrated/retarget.md#feedback-metadata)
+>
+>This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.
 
 ## Encrypt {#url-parameter-encryption-helper}
 

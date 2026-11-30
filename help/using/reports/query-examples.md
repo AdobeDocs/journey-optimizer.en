@@ -2,13 +2,13 @@
 solution: Journey Optimizer
 product: journey optimizer
 title: Examples of queries
-description: Examples of queries
+description: Learn how to query Journey Optimizer data in the Data Lake, with example queries for journeys, profiles, audiences, events, and message errors.
 feature: Reporting, Journeys
 topic: Content Management
 role: Developer, Admin
 level: Experienced
 exl-id: 26ad12c3-0a2b-4f47-8f04-d25a6f037350
-TQID: https://experienceleague.adobe.com/-JJssuHJ4-RPjn8TpxLWRANyjoOOyK6BZEb1ABO0Qps
+TQID: 'https://experienceleague.adobe.com/-JJssuHJ4-RPjn8TpxLWRANyjoOOyK6BZEb1ABO0Qps'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -17,6 +17,10 @@ feature_v2:
     internal-label: Track and monitor
   - id: df64005d-8f9a-422e-ba4d-c6f6dc3454b4
     internal-label: Use cases
+  - id: a9f73820-6899-47c2-a597-3fec28ab756a
+    internal-label: Reporting
+  - id: d998adac-2f81-400b-a669-d07bb196e4eb
+    internal-label: Journeys
 subfeature_v2:
   - id: d145add9-d5b9-481b-aa8a-e15e6bb7f813
     internal-label: Performance monitoring
@@ -29,6 +33,9 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
@@ -52,7 +59,7 @@ Before running any query on this page, ensure the following:
 * **Access to Adobe Experience Platform Query Service** — You must have access to [Query Service](https://experienceleague.adobe.com/docs/experience-platform/query/home.html){target="_blank"} in your Adobe Experience Platform sandbox.
 * **Dataset available** — Queries target the `journey_step_events` dataset. Verify the dataset exists and contains data in your sandbox via **Experience Platform > Datasets**.
 * **Correct journey version ID** — Most queries require a `journeyVersionID`. Find it in Journey Optimizer under **Journeys > [your journey] > Properties**, or use `journeyVersionName` to locate it in the dataset first.
-* **Schema field values** — Make sure that the fields used in your queries have associated values in the corresponding schema. Empty fields return no results without errors.
+* **Schema field values** — Make sure that the fields used in your queries have associated values in the corresponding schema. Empty fields return no results without errors. For the fields of the journey step events, see the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}.
 
 >[!TIP]
 >
@@ -1123,7 +1130,7 @@ _experience.journeyOrchestration.journey.versionID,
 _experience.journeyOrchestration.serviceEvents.stateMachine.eventCode 
 FROM journey_step_events
 where
-_experience.journeyOrchestration.serviceEvents.stateMachine.eventType = 'discard' AND _experience.journeyOrchestration.serviceEvents.stateMachine.eventCode='reentranceNotAllowed'
+_experience.journeyOrchestration.serviceEvents.stateMachine.eventCode = 'discard' AND _experience.journeyOrchestration.serviceEvents.stateMachine.eventType = 'reentranceNotAllowed'
 ```
 
 Learn how to [troubleshoot discarded event types in journey_step_events](../reports/sharing-field-list.md#discarded-events).
@@ -1132,13 +1139,13 @@ Learn how to [troubleshoot discarded event types in journey_step_events](../repo
 
 ## Queries for engageable profiles {#engageable-profiles-queries}
 
-These queries help you monitor and analyze your Engageable Profiles count. An Engageable Profile is a unique profile that has been engaged through journeys or campaigns in the past 12 months. Learn more about [Engageable Profiles and license usage](../audience/license-usage.md#what-is-engageable-profile).
+These queries help you monitor and analyze your Engageable Profiles count. An Engageable Profile is a unique profile that has been engaged through journeys or campaigns in the past 12 months. Learn more about [Engageable Profiles and license usage](../audience/get-started-profiles.md#engageable-profiles).
 
 **Best practices for querying Engageable Profiles:**
 
 * Ensure each non-aggregate field is included in the `GROUP BY` clause
 * Avoid referencing datasets that don't exist in your sandbox - confirm dataset names in the Platform UI
-* Use `distinct` when counting unique profiles to avoid duplicates across identity namespaces
+* Use `distinct` when counting unique profiles so that the same `profileID` is counted only once. It does not merge the identifiers of one person across identity namespaces.
 * When using `LIMIT`, place it at the end of the query after `ORDER BY` clauses
 
 +++Count unique profiles engaged by a specific journey
@@ -1271,6 +1278,8 @@ This single number represents the total count of unique identities that have bee
 >[!NOTE]
 >
 >This query counts distinct profile IDs in the journey step events dataset. The actual Engageable Profiles count shown in the [License Usage Dashboard](../audience/license-usage.md) may differ slightly, as it also includes profiles engaged through campaigns and other Journey Optimizer capabilities beyond journeys.
+>
+>This query counts distinct `profileID` values, which are the identities in the namespace that each journey uses. If the same person is engaged by journeys that use different namespaces (for example, ECID in one journey and a CRM ID in another), that person is counted once for each identifier. The result can therefore be higher than the number of distinct people.
 
 +++
 

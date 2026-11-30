@@ -7,12 +7,25 @@ feature: Get Started
 topic: Content Management
 role: User
 level: Intermediate
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: dc22c819-3f29-4e91-8b7d-5c6719831141
     internal-label: Content management
   - id: d998adac-2f81-400b-a669-d07bb196e4eb
     internal-label: Journeys
-subfeature_v2: []
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
+subfeature_v2:
+  - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
+    internal-label: Get started
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 ---
 # Migrate content and journeys {#migrate-content-and-journeys}
 
@@ -192,7 +205,7 @@ Recreate your journeys by importing a screenshot of the journey flow, or by conn
 
     * **[!UICONTROL Journey name]**: Set the journey name before migration.
     * **[!UICONTROL Content templates]**: Select the appropriate content template for journey actions that require one. Email templates are validated as they are selected, with any validation issues shown directly on the action item.
-    * **[!UICONTROL Channel configurations]**: Select the required configuration for channels such as email and SMS.
+    * **[!UICONTROL Channel configurations]**: Select the required configuration for channels such as email and mobile.
     * **[!UICONTROL Audience segments]**: Map source audiences to the appropriate [!DNL Journey Optimizer] audiences.
 
     ![Action items pane with resolved activities and the Apply changes button](assets/onboarding-hub-12.png)
@@ -208,6 +221,38 @@ Recreate your journeys by importing a screenshot of the journey flow, or by conn
 Your journey is now available in [!DNL Journey Optimizer], where you can review the canvas, make any final adjustments, and activate it when you are ready to go live. Select **[!UICONTROL View journey]** to open the migrated journey directly in [!DNL Journey Optimizer]. If a migration completes but some action items could not be applied, you are told exactly how many and pointed to [!DNL Journey Optimizer] to finish them.
 
 ➡️ [Learn more on Journey creation](../building-journeys/journey-gs.md)
+
+## Migrate transactional email campaign {#import-campaign-content}
+
+Import transactional email messages from your connected marketing platform to create API-triggered campaign drafts in [!DNL Journey Optimizer]. Each imported email is converted into a draft that you can review, complete, and migrate once it is ready.
+
+Before you start, make sure your source platform is connected to the workspace. Learn more in [Set up a connection](#set-up-a-connection).
+
+1. From the **[!UICONTROL Campaigns]** tab, select **[!UICONTROL Browse from connection]** to pick transactional emails directly from your connected marketing platform.
+
+    ![Campaigns tab of the migration workspace with the Browse from connection option](assets/migrate-campaign-1.png)
+
+1. Select one or more emails from the list, then select **[!UICONTROL Import]**. 
+
+    The imported emails appear in the workspace overview with the **[!UICONTROL Action required]** status until you complete the remaining steps.
+
+    ![List of transactional email messages to import, with one email selected and the Import button](assets/migrate-campaign-2.png)
+
+1. Open the imported email and select the **[!UICONTROL Configuration]** to apply to the email. Learn more about [configurations](../configuration/channel-surfaces.md).
+
+1. Select a template from the **[!UICONTROL Template]** list. Learn more about [Content template](../content-management/use-content-templates.md).
+
+    ![Imported campaign with the Template list highlighted in the Action items pane](assets/migrate-campaign-3.png)
+
+1. Review the tracking settings. You can track email opens, clicks on links and buttons, or both.
+
+1. Under **[!UICONTROL Audience]**, select the identity namespace to use. The namespace identifies the recipients of the email, for example an email address or a customer ID.
+
+    ![Tracking options and Identity namespace list in the Audience section of the Action items pane](assets/migrate-campaign-4.png)
+
+1. When the email is ready, select **[!UICONTROL Migrate]**, then select **[!UICONTROL View campaign]** to open the new campaign.
+
+Your transactional email is now available in [!DNL Journey Optimizer] as an API-triggered campaign. Review the campaign, then publish it when you are ready to start sending.
 
 ## Track migration {#track-migration-progress}
 
@@ -230,3 +275,4 @@ A set of filters lets you narrow down the list of imported content so you can fo
 ![Filter options for status, created date, and updated date in the workspace](assets/onboarding-hub-5.png)
 
 {{$include /help/_includes/do-not-localize/start/ai-augmented-migrate-content-and-journeys.md}}
+

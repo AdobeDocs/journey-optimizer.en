@@ -7,10 +7,23 @@ role: User, Admin, Developer
 level: Beginner
 redpen-status: CREATED_||_2025-08-11_20-05-24
 exl-id: fee218bf-8c60-442d-ac41-a3856fc71b70
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
+level_v2:
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
 ---
 # Get started with Adobe Journey Optimizer{#get-started}
 
-Whether you are new to Journey Optimizer or returning to explore a new capability, this page is your starting point. Choose the path that fits your role and goal.
+Whether you are new to Journey Optimizer or returning to explore a new capability, this page is your starting point. Choose the path that fits your role and goal. For a guided introduction with step-by-step instructions, use cases, and videos, see the [onboarding hub](../using/start/onboarding-hub.md).
 
 ## New to Journey Optimizer? {#essentials}
 
@@ -32,7 +45,7 @@ Discover core capabilities, use cases, and how Journey Optimizer delivers person
 
 Understanding How It Works
 
-Learn how Journey Optimizer integrates with Adobe Experience Platform and how its key functional areas work together.
+Learn the five core concepts (profiles, audiences, campaigns and journeys, channel configurations, sandboxes) and how Journey Optimizer works with Adobe Experience Platform.
 
 [Explore the architecture](../using/start/understanding-ajo.md)
 :::
@@ -160,6 +173,22 @@ Content management
 Reporting
 
 [Monitor performance with live reports](../using/reports/live-report.md)
+:::
+
+:::
+![icon](https://cdn.experienceleague.adobe.com/icons/users.svg)
+
+Audiences
+
+[Manage audiences, profiles, and identities](audiences-profiles-identities-landing-page.md)
+:::
+
+:::
+![icon](https://cdn.experienceleague.adobe.com/icons/bullseye.svg)
+
+Decisioning
+
+[Create and manage personalized offers](../using/experience-decisioning/gs-decision.md)
 :::
 
 ::::

@@ -7,7 +7,7 @@ feature: Line, Channel Configuration
 role: Admin
 level: Intermediate
 exl-id: 8ad0e57b-6bdc-43b0-9511-31e2ac1be1f9
-TQID: https://experienceleague.adobe.com/yDRCVzfdPGXisgxJ59UT8HYsdXI82H07Ol--YP7wmE0
+TQID: 'https://experienceleague.adobe.com/yDRCVzfdPGXisgxJ59UT8HYsdXI82H07Ol--YP7wmE0'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -21,6 +21,8 @@ subfeature_v2:
     internal-label: LINE channel
   - id: cf64c7f6-7428-4ae5-b158-8df9771f38f4
     internal-label: Channel configurations
+  - id: 3c5473a1-8c61-58ed-83fe-e928ccbe0743
+    internal-label: Channel Configuration
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -31,7 +33,7 @@ topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
 ---
-# Configure LINE channel in Journey Optimizer {#line-configuration}
+# Configure the LINE channel {#line-configuration}
 
 >[!BEGINSHADEBOX]
 
@@ -97,7 +99,7 @@ POST https://platform.adobe.io/journey/imp/config/channel-settings
 |Authorization| User token from your technical account|
 |x-api-key| Client ID from Adobe Developer Console|
 |x-gw-ims-org-id| Your IMS Organization ID|
-|x-sandbox-name| Sandbox name, e.g., prod|
+|x-sandbox-name| Name of the sandbox where the API operations take place, for example `prod`|
 |Content-Type| Must be application/json|
 
 

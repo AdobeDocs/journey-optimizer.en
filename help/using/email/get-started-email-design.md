@@ -9,7 +9,7 @@ role: User
 level: Beginner, Intermediate
 keywords: email, design, stock, assets
 exl-id: e4f91870-f06a-4cd3-98b7-4c413233e310
-TQID: https://experienceleague.adobe.com/fyUHQD4jpIUI2KdyrGbgktEhNNc4OWYRJ8AkgZhrIoQ
+TQID: 'https://experienceleague.adobe.com/fyUHQD4jpIUI2KdyrGbgktEhNNc4OWYRJ8AkgZhrIoQ'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -20,9 +20,9 @@ feature_v2:
     internal-label: Content management
   - id: fe338112-e2ce-4876-8989-fc4d497613f1
     internal-label: Email
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
 subfeature_v2:
-  - id: cc72dcf1-72e1-48cc-b434-e7c27d62d67c
-    internal-label: Accessibility
   - id: ee5bb250-0884-4d71-86eb-d8489e8bcadd
     internal-label: Email design
   - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
@@ -131,6 +131,13 @@ Refer to the table below for best practices for email design:
 
 Even well-structured emails can render differently depending on the client or environment where they are opened. The sections below document known limitations and client-specific behaviors to keep in mind when designing your emails.
 
+For guardrails specific to an Email Designer feature, refer to:
+
+* [Advanced HTML editor](email-expert-mode.md#guardrails)
+* [Dark mode](dark-mode.md#guardrails)
+* [Enhanced email authoring experience](apply-email-themes.md#themes-guardrails)
+* [Custom CSS with imported content](custom-css.md#guardrails-imported-content)
+
 ### Mobile web browser limitations {#mobile-web-limitations}
 
 Email rendering may differ when recipients open Gmail or Outlook **via a mobile web browser** (e.g., Chrome on a phone), rather than using a native mobile app or desktop client. This is a known limitation of mobile webmail environments and is not specific to Journey Optimizer.
@@ -156,11 +163,16 @@ Outlook has a number of rendering quirks that can affect your email layout if no
 * Use even numbers for padding, font sizes, and widths. Outlook converts pixels to points internally, which can introduce uneven spacing and unwanted white lines when odd numbers are used.
 * Set table widths in pixels, not percentages. Percentage-based widths can break the layout in Outlook. Apply width values directly in the style attribute of each table.
 * Always set image widths using the `width` attribute. Outlook ignores CSS `width` and `height` properties on images and falls back to the file's native dimensions if no HTML attribute is present.
+* Set the width of images with personalized URLs yourself, in the image properties. The Email Designer cannot measure an image that is resolved only at send time, so Outlook for Windows can display it much smaller than intended. To avoid repeating this step, save the image in a [visual fragment](use-visual-fragments.md).
 * Include Alt text on all images. This prevents display and security issues when images are blocked.
 * Apply borders to table cells, not to the table element itself. If a border is not rendering as expected, move it from the `<table>` to the `<td>`.
 * Avoid rounded corners. CSS `border-radius` is not reliably supported in Outlook — square corners are the safe default.
 
 For dark mode design considerations, including how to use media queries and Outlook.com-specific image swap techniques, refer to [this page](dark-mode.md).
+
+### Browser extensions {#browser-extensions}
+
+Browser extensions that modify web pages, such as Grammarly or WalkMe, can inject HTML, CSS, or JavaScript into the Email Designer. That content can be saved with the email and appear in the delivered message as duplicated content, invisible elements, or unexpected spacing. Author emails in a browser profile without such extensions, or disable them for experience.adobe.com.
 
 ## How-to videos {#video}
 

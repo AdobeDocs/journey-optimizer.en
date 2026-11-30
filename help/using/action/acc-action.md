@@ -9,7 +9,7 @@ role: Developer, Admin
 level: Intermediate
 keywords: campaign, acc, integration
 exl-id: 109ba212-f04b-425f-9447-708c8e0b3f51
-TQID: https://experienceleague.adobe.com/Ho00nWReUS7S4PnmCzle6RbPzwt0DlZN43IQoF2918k
+TQID: 'https://experienceleague.adobe.com/Ho00nWReUS7S4PnmCzle6RbPzwt0DlZN43IQoF2918k'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -20,11 +20,17 @@ feature_v2:
     internal-label: Configuration
   - id: d998adac-2f81-400b-a669-d07bb196e4eb
     internal-label: Journeys
+  - id: 2cb9b022-32b0-573b-a511-d091a4f355fb
+    internal-label: Actions
+  - id: b3538224-471e-4c63-a444-9b19d89ae29c
+    internal-label: Activities
 subfeature_v2:
   - id: c2beecbb-b93e-4ae3-baa9-72adcdc06781
     internal-label: Action configuration
   - id: fa683eda-48de-4558-af32-2673edcd44fe
     internal-label: Events
+  - id: cfba2953-2ce9-4b00-a00c-71cd338ae63f
+    internal-label: Custom actions
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -43,16 +49,16 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Connect Journey Optimizer to Adobe Campaign v7 or v8 so your journeys can send emails, push notifications, and SMS through Campaign transactional messaging.
+**On this page:** Connect Journey Optimizer to Adobe Campaign v7 or v8 so your journeys can send emails, push notifications, and mobile messages through Campaign transactional messaging.
 
 >[!ENDSHADEBOX]
 
 >[!CONTEXTUALHELP]
 >id="ajo_journey_action_acc"
 >title="Adobe Campaign v7/v8 actions"
->abstract="This integration is available for Adobe Campaign v7 and v8. It allows you to send emails, push notifications and SMS using Adobe Campaign Transactional Messaging capabilities. The connection between the Journey Optimizer and Campaign instances is setup by Adobe at provisioning time." 
+>abstract="This integration is available for Adobe Campaign v7 and v8. It allows you to send emails, push notifications and mobile messages using Adobe Campaign Transactional Messaging capabilities. The connection between the Journey Optimizer and Campaign instances is setup by Adobe at provisioning time." 
 
-If you have Adobe Campaign Classic v7 or Campaign v8, a specific custom action is available in your journeys to integrate Adobe Journey Optimizer and Adobe Campaign. This integration allows you to send emails, push notifications and SMS using Adobe Campaign Transactional Messaging capabilities. Learn more in this [end-to-end use case](../building-journeys/ajo-ac.md).
+If you have Adobe Campaign Classic v7 or Campaign v8, a specific custom action is available in your journeys to integrate Adobe Journey Optimizer and Adobe Campaign. This integration allows you to send emails, push notifications and mobile messages using Adobe Campaign Transactional Messaging capabilities. Learn more in this [end-to-end use case](../building-journeys/ajo-ac.md).
 
 For each action configured, a [Campaign action activity](../building-journeys/using-adobe-campaign-v7-v8.md) is available in the journey designer palette.
 
@@ -94,7 +100,7 @@ In Adobe Campaign, you must create and publish a transactional message and its a
 
 You can build your JSON payload corresponding to each message following the pattern below. You will then paste this payload when configuring the action in Journey Optimizer (see below).
 
-+++ Example
++++ Example - Email
 
 ```json
 {
@@ -107,11 +113,29 @@ You can build your JSON payload corresponding to each message following the patt
 }
 ```
 
-* **channel**: the channel defined for your Campaign transactional template
-* **eventType**: the internal name of your Campaign event
-* **ctx**: variable based on the personalization you have in your message
++++
+
++++ Example - SMS
+
+```json
+{
+    "channel": "sms",
+    "eventType": "Campaign transactional event internal name",
+    "mobilePhoneNumber": "Recipient phone number",
+    "ctx": {
+        "firstName": "First name"
+    }
+}
+```
 
 +++
+
+* **channel**: the channel defined for your Campaign transactional template, for example `email` or `sms`.
+* **eventType**: the internal name of your Campaign transactional event. This is the Campaign event name and is not the same as the journey entry event.
+* **Recipient field**: the recipient address expected by the channel. For email, use `email`. For SMS, the recipient number is read from `mobilePhoneNumber` (use this exact name, not `mobilePhone` or `phoneNumber`).
+* **ctx**: the personalization variables used in your message. The properties depend on the Campaign transactional message.
+
+An incomplete or incorrect payload, such as a missing or misspelled field, can return an HTTP 400 error.
 
 ## Configure the action {#configure-action}
 
