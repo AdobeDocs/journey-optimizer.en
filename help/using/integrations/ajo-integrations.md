@@ -124,14 +124,14 @@ Learn more about [Journey Optimizer + Adobe Express](../integrations/express.md)
 
 ## GenStudio for performance marketing
 
-Adobe GenStudio for Performance Marketing is a generative AI-first application that lets marketing teams create their own ads and emails to drive impactful, personalized marketing campaigns that adhere to your brand standards and complies with your enterprise policies. By leveraging Adobe AI technology, it provides a comprehensive suite of tools that simplify the complexities of content creation and management so that creatives can focus on innovation.
+Adobe GenStudio for Performance Marketing is a generative AI-first application that lets marketing teams create their own ads and emails to drive impactful, personalized marketing campaigns that adhere to your brand standards and comply with your enterprise policies. By leveraging Adobe AI technology, it provides a comprehensive suite of tools that simplify the complexities of content creation and management so that creatives can focus on innovation.
 
 Learn more about [Journey Optimizer + GenStudio for Performance Marketing](../integrations/genstudio.md).
 
 
 ## Adobe intelligent services {#integration-intelligent-service}
 
-Adobe Intelligent Services that are native to Real Time Customer Data Platform allows you to leverage the power of artificial intelligence and machine learning in customer experience use cases. This allows for marketing analysts to set up predictions specific to a company's needs using business-level configurations without the need for data science expertise.
+Adobe Intelligent Services that are native to Real Time Customer Data Platform allow you to leverage the power of artificial intelligence and machine learning in customer experience use cases. This allows marketing analysts to set up predictions specific to a company's needs using business-level configurations without the need for data science expertise.
 
 Customer AI allows brands to create churn or conversion machine learning based scores that will be available as profile attributes in Adobe Experience Platform and that can be used to personalize a journey.
 
@@ -154,7 +154,7 @@ Learn more about [Journey Optimizer + Marketo Engage](../action/marketo-engage.m
 
 Use the Adobe Journey Optimizer modules in Adobe Workfront to create, read, update, or delete records, or perform a custom API call to the Adobe Journey Optimizer API.
 
-An overview of the key step of this integration is available [in this blog post](https://experienceleaguecommunities.adobe.com/t5/journey-optimizer-blogs/accelerating-go-to-market-how-workfront-workfront-fusion-aep-and/ba-p/653685){target="_blank"}.
+An overview of the key steps of this integration is available [in this blog post](https://experienceleaguecommunities.adobe.com/t5/journey-optimizer-blogs/accelerating-go-to-market-how-workfront-workfront-fusion-aep-and/ba-p/653685){target="_blank"}.
 
 Learn more about Journey Optimizer + Adobe Workfront [in Adobe Workfront documentation](https://experienceleague.adobe.com/docs/workfront/using/adobe-workfront-fusion/fusion-apps-and-modules/adobe-journey-optimizer-modules.html){target="_blank"}.
 
@@ -179,3 +179,5 @@ Learn how to use external data sources to define a connection to a third-party s
 
 Learn more about [Journey Optimizer + MCP](../integrations/ajo-mcp.md).
 -->
+
+{{$include /help/_includes/do-not-localize/integrations/ai-augmented-ajo-integrations.md}}

@@ -59,7 +59,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-This page introduces Adobe Journey Optimizer: what it is, who it's for, its key capabilities, and how it fits into the Adobe Experience Platform architecture. It is the recommended starting point for new users.
+This page introduces Adobe Journey Optimizer: what it is, who it is for, its key capabilities, and how it fits into the Adobe Experience Platform architecture. It is the recommended starting point for new users.
 
 ## What is [!DNL Adobe Journey Optimizer]?{#about-ajo}
 
@@ -137,3 +137,5 @@ Journey Optimizer is built natively on Adobe Experience Platform, sharing its da
 | Explore use cases | [Journey Optimizer use cases overview](ajo-use-case-guide.md) |
 | Decide between Journeys and Campaigns | [Journeys vs Campaigns](journeys-vs-campaigns.md) |
 | See key terminology | [Terminology](terminology.md) |
+
+{{$include /help/_includes/do-not-localize/start/ai-augmented-get-started.md}}

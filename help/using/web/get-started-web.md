@@ -54,7 +54,7 @@ Through an intuitive visual interface, use the web channel to modify your web pr
  
 If you are already using outbound channels for message delivery, such as email, mobile messages or push notifications, you can leverage the inbound web channel to offer a truly personalized experience that spans across all channels.
 
-Once you created a journey or campaign, select **Web** as your action and define basic settings. For more information on how to configure your journey/campaign, refer to this [page](create-web.md#create-web-experience).
+Once you have created a journey or campaign, select **Web** as your action and define basic settings. For more information on how to configure your journey/campaign, refer to this [page](create-web.md#create-web-experience).
 
 >[!NOTE]
 >
@@ -65,15 +65,15 @@ Discover the detailed steps to create a web campaign in [this video](create-web.
 <table style="table-layout:fixed"><tr style="border: 0;">
 <td>
 <a href="web-prerequisites.md">
-<img alt="Lead" src="../assets/do-not-localize/web-prerequisites.jpg">
+<img alt="Prerequisites" src="../assets/do-not-localize/web-prerequisites.jpg">
 </a>
-<div><a href="web-prerequisites.md"><strong>Prerequisites</strong>
+<div><a href="web-prerequisites.md"><strong>Prerequisites</strong></a>
 </div>
 <p>
 </td>
 <td>
 <a href="create-web.md">
-<img alt="Infrequent" src="../assets/do-not-localize/web-create.jpg">
+<img alt="Create" src="../assets/do-not-localize/web-create.jpg">
 </a>
 <div>
 <a href="create-web.md"><strong>Create a web experience</strong></a>
@@ -81,7 +81,7 @@ Discover the detailed steps to create a web campaign in [this video](create-web.
 <p></td>
 <td>
 <a href="web-visual-editor.md">
-<img alt="Validation" src="../assets/do-not-localize/web-design.jpg">
+<img alt="Author" src="../assets/do-not-localize/web-design.jpg">
 </a>
 <div>
 <a href="web-visual-editor.md"><strong>Author web pages</strong></a>
@@ -90,7 +90,7 @@ Discover the detailed steps to create a web campaign in [this video](create-web.
 </td>
 <td>
 <a href="monitor-web-experiences.md">
-<img alt="Validation" src="../assets/do-not-localize/web-reporting.jpg">
+<img alt="Reporting" src="../assets/do-not-localize/web-reporting.jpg">
 </a>
 <div>
 <a href="monitor-web-experiences.md"><strong>Reporting</strong></a>
@@ -111,3 +111,4 @@ Discover the detailed steps to create a web campaign in [this video](create-web.
 * **[Web campaign tutorials](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/channels/web-channel/create-a-web-campaign){target="_blank"}** - Explore step-by-step video tutorials on web channel features and best practices.
 
 
+{{$include /help/_includes/do-not-localize/web/ai-augmented-get-started-web.md}}

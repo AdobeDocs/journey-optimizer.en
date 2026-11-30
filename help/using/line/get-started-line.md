@@ -50,25 +50,28 @@ Before creating your LINE message, configure your LINE channel with Journey Opti
 <table style="table-layout:fixed"><tr style="border: 0;">
 <td>
 <a href="create-line.md">
-<img alt="Lead" src="../assets/do-not-localize/sms-create.jpeg">
+<img alt="Create" src="../assets/do-not-localize/sms-create.jpeg">
 </a>
-<div><a href="create-line.md"><strong>Create your LINE message</strong>
+<div><a href="create-line.md"><strong>Create your LINE message</strong></a>
 </div>
 </td>
 <td>
 <a href="send-line.md">
-<img alt="Infrequent" src="../assets/do-not-localize/sms-sending.jpg">
+<img alt="Send" src="../assets/do-not-localize/sms-sending.jpg">
 </a>
 <div>
 <a href="send-line.md"><strong>Send a LINE message</strong></a>
 </div>
-<p></td>
+</td>
 <td>
 <a href="line-configuration.md">
-<img alt="Infrequent" src="../assets/do-not-localize/inapp-config.jpg">
+<img alt="Configure" src="../assets/do-not-localize/inapp-config.jpg">
+</a>
 <div>
 <a href="line-configuration.md"><strong>Configure LINE channel</strong>
 </a>
 </div>
 </td>
 </tr></table>
+
+{{$include /help/_includes/do-not-localize/line/ai-augmented-get-started-line.md}}

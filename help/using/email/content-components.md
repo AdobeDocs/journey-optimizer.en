@@ -153,7 +153,6 @@ Use the **[!UICONTROL Text]** component to insert text into your email, and adju
     * **[!UICONTROL Change font color]**: choose the color of your font.  
     * **[!UICONTROL Insert link]**: add any type of link to your content. 
     * **[!UICONTROL Edit image]**: add an image or an asset to your text component. [Learn more about asset management](../integrations/assets.md)
-    * **[!UICONTROL Change font color]**: choose the color of your font.  
     * **[!UICONTROL Add personalization]**: add personalization fields to customize the content from your profiles data. [Learn more about content personalization](../personalization/personalize.md)
     * **[!UICONTROL Show the source code]**: display the source code of your text. It cannot be modified.
     * **[!UICONTROL Enable conditional content]**: add conditional content to adapt the content of the component to the targeted profiles. [Learn more about dynamic content](../personalization/get-started-dynamic-content.md)
@@ -307,4 +306,6 @@ Use the **[!UICONTROL Table]** component to structure content in rows and column
 
     ![Contextual menu to add or delete rows and columns in a table](assets/email_designer_table_component_3.png)
 
-1. Adjust other styling attributes such as cell color, font size, text alignement, or font color from the **[!UICONTROL Styles]** tab.
+1. Adjust other styling attributes such as cell color, font size, text alignment, or font color from the **[!UICONTROL Styles]** tab.
+
+{{$include /help/_includes/do-not-localize/email/ai-augmented-content-components.md}}

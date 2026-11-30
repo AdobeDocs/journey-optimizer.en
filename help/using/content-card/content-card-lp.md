@@ -1,6 +1,6 @@
 ---
 title: Get started with content card
-description: Learn how to configure content cards support in Web SDK
+description: Learn how to configure content cards support in Mobile SDK
 topic: Content Management
 feature: Content Cards
 role: Admin, Developer
@@ -54,7 +54,7 @@ Refer to the following documentation pages to learn how to integrate content car
 <a href="https://developer.adobe.com/client-sdks/edge/adobe-journey-optimizer/content-card-ui/iOS/tutorial/displaying-content-cards">
 <img alt="Fetch" src="assets/do-not-localize/fetch.jpeg">
 </a>
-<div><a href="https://developer.adobe.com/client-sdks/edge/adobe-journey-optimizer/content-card-ui/iOS/tutorial/displaying-content-cards"><strong>Fetch and Display Content Cards</strong>
+<div><a href="https://developer.adobe.com/client-sdks/edge/adobe-journey-optimizer/content-card-ui/iOS/tutorial/displaying-content-cards"><strong>Fetch and Display Content Cards</strong></a>
 </div>
 <p>
 </td>
@@ -76,3 +76,5 @@ Refer to the following documentation pages to learn how to integrate content car
 <p>
 </td>
 </tr></table>
+
+{{$include /help/_includes/do-not-localize/content-card/ai-augmented-content-card-lp.md}}

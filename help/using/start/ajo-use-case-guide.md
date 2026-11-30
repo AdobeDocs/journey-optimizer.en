@@ -42,7 +42,7 @@ Use this page as a quick router — scan for your goal and jump straight to the 
 >
 >For step-by-step implementation samples, see the [Journey use cases library](../building-journeys/jo-use-cases.md).
 
-Where an end-to-end tutorial isn't available for a specific scenario, the link takes you to the best current starting point to learn the capability and begin.
+Where an end-to-end tutorial is not available for a specific scenario, the link takes you to the best current starting point to learn the capability and begin.
 
 AI is built into many of these capabilities — look for the **(AI)** tag in the tables below. The conversational [AI Assistant](ai-features.md#ai-assistant) can also answer product questions and surface operational insights about your journeys at any time. For the full set of intelligent features, see [Work with AI](ai-features.md).
 
@@ -404,3 +404,5 @@ For a detailed comparison with a decision tree and feature tables, see [Journeys
 If your goal maps to a term you are unfamiliar with, or you are unsure which capability the table points to, start with the [Journey Optimizer key terminology](terminology.md) page to clarify the concepts behind each capability.
 
 You can also build hands-on confidence with the end-to-end exercises in the [Journey Optimizer tutorials](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/overview){target="_blank"}.
+
+{{$include /help/_includes/do-not-localize/start/ai-augmented-ajo-use-case-guide.md}}
