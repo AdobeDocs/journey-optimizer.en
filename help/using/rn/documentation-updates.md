@@ -33,6 +33,8 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## November 2026 {#november-2026}
 
+* The **Audit actions on Journey Optimizer resources** page now lists all the [!DNL Journey Optimizer] audit log categories and their actions, grouped by area and named as in the audit logs filters. [Read more](../privacy/audit-logs.md#events)
+
 * The **Dataset query examples** page now includes a **Custom channel delivery data** section with the custom channel fields and sample queries to list custom channel messages, find failed deliveries, and join messages with their delivery feedback. [Read more](../data/datasets-query-examples.md#custom-channel-delivery-data)
 
 * The **Orchestrate campaign activities** page now explains that you can't start or publish an orchestrated campaign if an enabled activity needs data from a disabled activity, and that you can pause the activity instead. [Read more](../orchestrated/orchestrate-activities.md#manage)
