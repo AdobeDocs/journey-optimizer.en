@@ -72,6 +72,10 @@ When adding activities, action buttons are available in the properties pane, all
 
 ![Disable icon](assets/do-not-localize/activity-disable.svg) ![Enable icon](assets/do-not-localize/activity-enable.svg) Disable/Enable the activity. When the Orchestrated campaign is executed, disabled activities and the following activities on the same path are not executed and the Orchestrated campaign is stopped.
 
+>[!NOTE]
+>
+>A disabled activity produces no data, so you can't start or publish the campaign if an enabled activity needs this data, even with other activities in between. To stop the campaign at an activity, pause the activity instead.
+
 ![Pause icon](assets/do-not-localize/activity-pause.svg) ![Resume icon](assets/do-not-localize/activity-resume.svg) Pause/Resume the activity. When the Orchestrated campaign is executed, it pauses at the paused activity. The corresponding task as well as all those that follow it in the same path are not executed.
 
 You can use any activity in the canvas as a breaking point to pause the campaign execution. This means the campaign will run only until this activity, then pause execution. While pausing the execution, the segmentation engine keeps temporary data available for you to preview. You can select the inbound transition just before the paused activity to view the transpported data. Learn more on this section: [Visual flow monitoring](../orchestrated/start-monitor-campaigns.md#flow)
