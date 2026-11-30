@@ -22,12 +22,12 @@ For complete understanding, this information should be combined with the documen
 
 **Glossary:**
 
-* **Calendar**: The **[!UICONTROL Calendar]** menu under **[!UICONTROL Journey Management]**, a single view of scheduled activity across [!DNL Adobe Journey Optimizer] that brings journeys and campaigns into the same calendar workspace *(product-specific)*
+* **Calendar**: The **Calendar** menu under **Journey Management**, a single view of scheduled activity across Adobe Journey Optimizer that brings journeys and campaigns into the same calendar workspace *(product-specific)*
 * **Calendar item**: A scheduled block in the weekly grid; selecting it opens its details in the right rail
 * **Right rail**: The panel that shows the details of a selected item, which can include its status, description, schedule, audience, channels, version, and available actions to open the item and edit it, depending on the item type and your permissions
 * **Placeholder**: An item you add directly from the Calendar while planning work; it is shared with everyone in your organization and appears with a draft status and the same color as external calendar events *(product-specific)*
 * **External calendar**: A calendar you link by importing a CSV file; its events are shared with everyone in your organization *(product-specific)*
-* **Saved searches**: Named filter sets you save from the filters panel and select from the **[!UICONTROL Saved searches]** dropdown
+* **Saved searches**: Named filter sets you save from the filters panel and select from the **Saved searches** dropdown
 * **Calendar settings**: Settings that configure the display of long-running events and draft events
 
 **Guardrails:**
@@ -53,11 +53,11 @@ For complete understanding, this information should be combined with the documen
 
 **FAQ:**
 
-* **Q: Where do I open the Calendar?** — From the left navigation, open **[!UICONTROL Journey Management]** > **[!UICONTROL Calendar]**.
+* **Q: Where do I open the Calendar?** — From the left navigation, open **Journey Management** > **Calendar**.
 * **Q: Which journeys and campaigns does the Calendar grid show by default?** — All live and scheduled journeys and campaigns for the selected week. Use additional filters to show completed, stopped, and finished activations.
 * **Q: Why is my journey not displayed?** — Draft journeys and journeys in test mode are not displayed.
 * **Q: How many placeholders can I add, and who can see them?** — You can add up to 50 placeholders, and they are shared with everyone in your organization.
-* **Q: How do I add an external calendar?** — Select the **[!UICONTROL Manage external calendars]** icon, select **[!UICONTROL Upload CSV]**, and choose your file. You can link up to three external calendars.
+* **Q: How do I add an external calendar?** — Select the **Manage external calendars** icon, select **Upload CSV**, and choose your file. You can link up to three external calendars.
 * **Q: Where do journeys and campaigns spanning multiple days appear?** — At the top of the calendar grid.
 
 **Personas:**

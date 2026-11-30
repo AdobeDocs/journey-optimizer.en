@@ -9,21 +9,21 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to stop email open tracking for individual recipients who opted out, while keeping it active for everyone else, by recording the preference on the customer profile in Adobe Experience Platform and turning on **[!UICONTROL Honor open tracking consent]** in email channel configurations.
+* **TL;DR:** This page explains how to stop email open tracking for individual recipients who opted out, while keeping it active for everyone else, by recording the preference on the customer profile in Adobe Experience Platform and turning on **Honor open tracking consent** in email channel configurations.
 
 **Intents:**
 
 * Understand how channel-level and identity-level open tracking preferences are applied to a delivery
 * Populate open tracking preferences in the `consents` object of customer profiles
 * Verify that the merged profile contains the expected tracking values
-* Enable **[!UICONTROL Honor open tracking consent]** in an email channel configuration
+* Enable **Honor open tracking consent** in an email channel configuration
 * Apply the option to existing transactional messages, campaigns, and journeys
 * Validate the behavior with controlled test profiles before going live
 
 **Glossary:**
 
 * **Email open tracking consent**: A recipient-level preference that lets open tracking remain enabled for a campaign while being disabled for recipients who explicitly opted out. It does not affect the recipient's eligibility to receive the email *(product-specific)*
-* **[!UICONTROL Honor open tracking consent]**: An option in the **[!UICONTROL Open tracking]** section of an email channel configuration. It is off by default *(product-specific)*
+* **Honor open tracking consent**: An option in the **Open tracking** section of an email channel configuration. It is off by default *(product-specific)*
 * **Consents and Preferences field group**: The field group of the **XDM Individual Profile** class that holds the `consents` object, including `tracking.email.open`. Adobe defines and maintains the field, including `tracking.email.open`, so you do not need to create custom fields
 * **Channel-level preference**: A preference stored at `consents.tracking.email.open.val` that covers every email address on the profile
 * **Identity-level preference**: A preference stored under `consents.idSpecific[namespace][emailAddress].tracking.email.open.val` that applies to one email address. The first key is an identity namespace known to Experience Platform Identity Service, and the second key is the identity value, such as an email address
@@ -34,9 +34,9 @@ For complete understanding, this information should be combined with the documen
 
 **Guardrails:**
 
-* **[!UICONTROL Honor open tracking consent]** is off by default.
+* **Honor open tracking consent** is off by default.
 * The option is not available for high-throughput transactional email configurations, and high-throughput transactional messaging is excluded.
-* You need the **[!UICONTROL Manage messages presets]** permission to edit channel configurations.
+* You need the **Manage messages presets** permission to edit channel configurations.
 * Only an explicit lowercase `"n"` disables open tracking. A `"y"`, a missing value, or any other value, such as `"dn"`, `"p"`, or `"u"`, leaves the existing open tracking behavior of the message unchanged.
 * An explicit `"n"` at the channel level, or at the level of the identity selected for delivery, suppresses open tracking. An identity-level `"y"` never overrides a channel-level `"n"`.
 * While the option is off, the tracking preferences have no effect on existing open tracking behavior. Turning the option on never enables open tracking for a message that already has it disabled.
