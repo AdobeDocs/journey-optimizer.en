@@ -9,45 +9,90 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page provides a step-by-step use case for configuring a journey that sends emails only on weekdays by using a day-of-week condition and custom Wait formulas to delay weekend entries until Monday.
+* **TL;DR:** This use case shows how to configure a journey in Adobe Journey Optimizer that sends emails only on weekdays (Monday through Friday) and queues the emails of profiles that enter on weekends (Saturday or Sunday) for Monday delivery at a specified time.
 
 **Intents:**
 
-* Configure a Condition activity to branch a journey based on the day of the week (Saturday, Sunday, or weekday)
-* Write custom Wait expressions using `toDateTimeOnly(setHours(nowWithDelta(X, "days"), H))` to delay weekend profiles until Monday
-* Build a three-path journey that merges all paths into a single Action activity with the Email channel
-* Test the weekday-only email logic using test profiles with different simulated entry days
-* Send emails immediately for weekday entries (Monday to Friday) while queuing weekend entries for Monday delivery
+* Create the journey from Journey Management > Journeys by selecting Create Journey, configure the journey properties and choose Read Audience or Event as the journey entry point.
+* Check whether the current day is Saturday or Sunday with a Condition activity, with Time condition selected as the condition type and Day of the week selected as the time filtering option.
+* In the Condition activity, label the first path "Saturday" with Saturday only selected, select Add a path to create a second condition labeled "Sunday" with Day of the week and Sunday only selected, and check Show path for other cases than the one(s) above to create a path for weekday entries (Monday-Friday).
+* On the Saturday path and on the Sunday path, add a Wait activity after the condition, select Duration as the wait type and select Advanced mode to enter the custom formula that delays the email until Monday at your desired hour.
+* On the weekday path, proceed directly to add an Action activity with the Email channel selected; after the Wait activities on the Saturday and Sunday paths, all three paths (Saturday, Sunday and weekdays) should flow to this same Action activity, with an End activity added after the email.
+* Test the journey in test mode with test profiles that have simulated entry times on different days of the week, publish it once testing is complete, and monitor its performance with Journey reporting and live reports.
 
 **Glossary:**
 
-* **Time condition**: A condition activity type in Journey Optimizer that branches journey paths based on date/time criteria such as day of the week *(product-specific)*
-* **nowWithDelta**: A function used with a day offset of 2 for Saturday or 1 for Sunday in the example Wait formulas *(product-specific)*
-* **setHours**: An expression function that sets a specific hour on a given date/time value *(product-specific)*
-* **toDateTimeOnly**: A function used around `setHours(nowWithDelta(X, "days"), H)` in the example Wait formulas *(product-specific)*
+* **Read Audience** *(product-specific)*: journey entry point for batch campaigns targeting a specific audience.
+* **Event**: journey entry point for real-time triggered journeys based on customer behavior.
+* **Custom formula (Wait activity)**: the formula `toDateTimeOnly(setHours(nowWithDelta(X, "days"), H))` entered in Advanced mode of the Wait activity for weekend entries, where X is the number of days to wait (2 for Saturday and 1 for Sunday, to wait until Monday) and H is the hour you want to send (for example 9 for 9 AM).
 
 **Guardrails:**
 
-* Before testing, click **[!UICONTROL Validate]**, resolve any errors in the Alerts panel, and validate again before continuing.
-* The time zone used for day-of-week evaluation is the journey's configured timezone (set in journey properties), not the individual recipient's timezone.
-* An active Adobe Journey Optimizer instance with a configured email channel surface, and an audience or event to trigger the journey, are required to implement this use case.
-* Basic understanding of journey conditions and expressions is a prerequisite.
-* Always test the journey in test mode before publishing to verify the Wait formulas produce the correct Monday delivery time.
+* The time zone used for day of week evaluation is defined at the journey level in the journey properties, not at the condition level.
+* The journey timezone used in the formula is the journey's configured timezone, not the recipient's.
+
+**Prerequisites and permissions:**
+
+To implement this use case, you need:
+
+* An active Adobe Journey Optimizer instance with a configured email channel surface.
+* An audience or an event to trigger the journey.
+* A basic understanding of journey conditions and expressions.
 
 **Terminology:**
 
-* Canonical name: Send emails only on weekdays. UI terms: **[!UICONTROL Time condition]**, **[!UICONTROL Day of the week]**, **[!UICONTROL Wait]**.
-* Synonyms: "other cases" path = "Weekday path".
-* Do not confuse: journey timezone (used for day-of-week evaluation) ≠ recipient's local timezone
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO
+* Canonical name: business-to-business — Acronym: B2B
+* Canonical name: test mode — variants: Test Mode
+* Synonyms: "Weekday path" = "the 'other cases' path"
+* Synonyms: "weekdays" = "Monday through Friday" = "Monday-Friday"
 
 **FAQ:**
 
-* **Q: What formula delays a Saturday entry until Monday at 9 AM?** — Use `toDateTimeOnly(setHours(nowWithDelta(2, "days"), 9))` on the Saturday path (2 days forward lands on Monday).
-* **Q: What formula delays a Sunday entry until Monday at 9 AM?** — Use `toDateTimeOnly(setHours(nowWithDelta(1, "days"), 9))` on the Sunday path (1 day forward lands on Monday).
-* **Q: Which timezone is used when evaluating the day-of-week condition?** — The journey's configured timezone defined in journey properties; it is not the recipient's local timezone.
-* **Q: Do weekday entries need a Wait activity?** — No, profiles entering Monday through Friday proceed directly to the Action activity with the Email channel without any wait.
-* **Q: How do I test that weekend entries are correctly queued?** — In test mode, create test profiles with simulated Saturday and Sunday entry times and verify they follow the correct conditional path and receive the email on Monday at the configured hour.
+* **Which time zone is used to evaluate the day of the week?** The time zone defined at the journey level in the journey properties, not at the condition level. The journey timezone used in the formula is the journey's configured timezone, not the recipient's.
+* **Which value of X does the custom formula use for Saturday and for Sunday?** Use 2 for Saturday and 1 for Sunday, to wait until Monday.
+* **Is a Wait activity needed on the weekday path?** No. No Wait activity is needed for weekday entries: on the weekday path, proceed directly to add the Action activity with the Email channel selected.
+* **What do I verify in test mode for Saturday, Sunday and Monday-Friday entries?** For a Saturday entry, verify that the profile follows the Saturday path, waits, and receives the email on Monday at the specified hour. For a Sunday entry, verify that the profile follows the Sunday path, waits, and receives the email on Monday at the specified hour. For Monday-Friday entries, verify that emails are sent immediately without any wait. Also verify that the Wait formulas calculate the correct duration for your desired Monday delivery time.
+* **What do I do if I changed the journey after validation?** Make sure validation is current and passed: select Validate again and resolve any errors before publishing.
+* **Can the formula and conditions be enhanced for more complex business hours?** For more complex business hours, for example only sending between 9 AM and 5 PM on weekdays, you can further enhance the formula and conditions.
+
+**Examples:**
+
+* Custom formula on the Saturday path, to send on Monday at 9 AM in this example: `toDateTimeOnly(setHours(nowWithDelta(2, "days"), 9))`
+* Custom formula on the Sunday path, to send on Monday at 9 AM in this example: `toDateTimeOnly(setHours(nowWithDelta(1, "days"), 9))`
+* The weekday-only email approach of this use case is ideal for business-to-business (B2B) email campaigns, professional newsletters and communications, business-related announcements, work-related product updates, and any marketing campaign where weekend delivery is not desired.
+
+**Related pages:**
+
+* Email channel surface needed for this use case: email channel surface (configuration/channel-surfaces.md)
+* Create a new journey: create a new journey (building-journeys/journey-gs.md)
+* Configure the journey properties: journey properties (building-journeys/journey-properties.md)
+* Read Audience journey entry point: Read Audience (building-journeys/read-audience.md)
+* Create different paths in your journey: Optimize activities (building-journeys/optimize.md)
+* Detailed guide on journey conditions: Use conditions in a journey (building-journeys/conditions.md)
+* Journey timezone used in the formula: timezone (building-journeys/timezone-management.md)
+* Configure wait durations and formulas: Wait activity (building-journeys/wait-activity.md)
+* Reference for date and time functions: Date functions (building-journeys/functions/date-functions.md)
+* Build complex expressions: Expression editor (building-journeys/expression/expressionadvanced.md)
+* Validate the journey: Learn about journey validation (building-journeys/publish-journey.md)
+* Enable test mode: test mode (building-journeys/testing-the-journey.md)
+* Create test profiles with simulated entry times: test profiles (audience/creating-test-profiles.md)
+* Check for errors or warnings in the journey: errors or warnings (building-journeys/troubleshooting.md)
+* Monitor the journey performance: Journey reporting (building-journeys/report-journey.md)
+* Monitor the journey performance: live reports (reports/journey-live-report.md)
+
+**Personas:**
+
+* **marketer:** Can build a journey that sends emails only on weekdays and queues the emails of weekend entries for Monday delivery at a specified time. Can configure a Condition activity with Time condition and Day of the week to branch Saturday, Sunday and weekday entries. Can add Wait activities for weekend entries, with Duration as the wait type and the custom formula `toDateTimeOnly(setHours(nowWithDelta(X, "days"), H))` in Advanced mode. Can use 2 as X for Saturday and 1 for Sunday, and set H to the hour to send, for example 9 for 9 AM. Can add an Action activity with the Email channel selected directly on the weekday path, where no Wait activity is needed. Can test the journey in test mode with test profiles that have simulated entry times on different days of the week. Can publish the journey once testing is complete and monitor its performance with Journey reporting and live reports. The page states that the time zone for day of week evaluation is defined in the journey properties, not at the condition level. Where: "Implementation steps".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Navigate to Journey Management > Journeys and select Create Journey to create a new journey.
+* **Success check:** In test mode, a profile with a Saturday or Sunday entry follows that path, waits, and receives the email on Monday at the specified hour. Emails for Monday-Friday entries are sent immediately without any wait.
+* **Previous:** To implement this use case, you need a configured email channel surface: email channel surface (configuration/channel-surfaces.md); To implement this use case, you need a basic understanding of journey conditions: journey conditions (building-journeys/conditions.md)
+* **Next:** Monitor the journey performance once the journey is published: Journey reporting (building-journeys/report-journey.md); Monitor the journey performance once the journey is published: live reports (reports/journey-live-report.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 54257dfc -->
+<!-- ai-section-version: 1 | source-hash: 77931611 -->

@@ -42,4 +42,15 @@ For complete understanding, this information should be combined with the documen
 * **Q: Can Campaign v7/v8 actions be used with Read Audience or Audience Qualification activities?** — No, Campaign v7/v8 actions cannot be used with Read Audience or Audience Qualification activities.
 * **Q: How do I map journey data to the Campaign message payload?** — In the Action parameters, map each expected payload field to the corresponding field from the journey event or datasource, similar to custom actions.
 
+**Personas:**
+
+* **marketer:** Can use the integration available with Adobe Campaign v7 or v8 to send emails, push notifications and mobile messages using Adobe Campaign Transactional Messaging capabilities. Can configure the dedicated action that the Campaign v7/v8 integration needs to work. Can select a Campaign action in the Action section of the palette and add it to a journey that starts with an event. Can use Campaign v7/v8 actions alongside native channels of the Action activity in the same journey, but not with Read Audience or Audience Qualification activities. The page states that, in the Action parameters, each field expected in the message payload needs to be mapped with an event or data source field. Where: "Intents".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Design your journey, starting with an event.
+* **Success check:** In the Action parameters, all the fields expected in the message payload are displayed.
+* **Next:** When using Campaign v7/v8 actions alongside native channels of the Action activity in the same journey: Campaign activity guardrails (start/guardrails.md)
+
 +++
