@@ -124,7 +124,7 @@ You can easily export your different reports to PDF or CSV formats, which enable
 
 1. Locate the folder where you want to save your file, rename it if needed and click Save.
 
-Your report is now available to view or share in a pdf file.
+Your report is now available to view or share in a PDF file.
 
 >[!TAB Export your report as a CSV file]
 
@@ -139,3 +139,5 @@ Your report is now available to view or share in a pdf file.
     If you generated the file at the widget level, it specifically provides data for the selected widget.
 
 >[!ENDTABS]
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-channel-report-gs.md}}

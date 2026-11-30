@@ -67,7 +67,7 @@ The **[!UICONTROL Landing page performance]** widget details the main informatio
 
 * **[!UICONTROL Conversions]**: Number of persons who interacted with the landing page, e.g. subscribed to a form. 
 
-* **[!UICONTROL Bounces]**: Number of persons who didn't interact with the landing page and didn't complete the action of subscribing.
+* **[!UICONTROL Bounces]**: Number of persons who did not interact with the landing page and did not complete the action of subscribing.
 
 The **[!UICONTROL Visit sources]** widget represents how visitors are accessing your landing page:
 
@@ -77,7 +77,7 @@ The **[!UICONTROL Visit sources]** widget represents how visitors are accessing 
 
 The **[!UICONTROL Top clicked links]** identifies the visitors' interaction with the landing page:
 
-* **[!UICONTROL Clicks]**: Number of times a content was clicked on in the landing page.
+* **[!UICONTROL Clicks]**: Number of times content was clicked on in the landing page.
 
 The **[!UICONTROL Journey(s)]** widget represents the number of visits to your landing page from a journey.
 
@@ -89,3 +89,5 @@ The **[!UICONTROL Visits by channels]** / **[!UICONTROL Conversions by channels]
 +++
 
 For a detailed list of every metric available in Adobe Journey Optimizer, refer to [this page](live-report.md#live-report).
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-lp-report-live.md}}

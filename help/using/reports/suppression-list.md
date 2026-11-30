@@ -66,7 +66,7 @@ If you do not take their feedback (such as spam complaints, bounces, etc.) into 
 
 The recipients whose email addresses are suppressed are automatically excluded from message delivery. This will speed up deliveries, as the error rate has a significant effect on delivery speed.
 
-## What's on the suppression list? {#what-s-on-suppression-list}
+## What is on the suppression list? {#what-s-on-suppression-list}
 
 Addresses are added to the suppression list as follows:
 
@@ -105,7 +105,7 @@ If you continue sending to these addresses, it may affect your delivery rates, b
 
 ### Spam complaints {#spam-complaints}
 
-The suppression list collects email addresses that mark your message as spam. For example, if someone writes to a customer service requesting to never receive mail again from you, the email address of that person will be suppressed across your instance and you won't be able to deliver to that address anymore.
+The suppression list collects email addresses that mark your message as spam. For example, if someone writes to a customer service requesting to never receive mail again from you, the email address of that person will be suppressed across your instance and you will not be able to deliver to that address anymore.
 
 Sending to recipients after they submit a spam complaint may have a huge impact on your sending reputation, because it informs ISPs that you may send unwanted emails and may not listen to your recipients.
 
@@ -135,7 +135,7 @@ Possible reasons for a delivery failure are:
 | **[!UICONTROL Mailbox Full]** | The message bounced due to the mailbox of the recipient being full and unable to accept more messages. | Soft |
 | **[!UICONTROL Relaying Denied]** | The message was blocked by the receiver because relaying is not allowed. | Soft |
 | **[!UICONTROL Challenge-Response]** | The message is a challenge-response probe. | Soft |
-| **[!UICONTROL Spam Complaint]** | The message was blocked because marked as a spam by the recipient. | Hard |
+| **[!UICONTROL Spam Complaint]** | The message was blocked because it was marked as spam by the recipient. | Hard |
 
 ## Include suppressed addresses in an email delivery {#include-suppressed-addresses}
 
@@ -181,3 +181,5 @@ You can turn off the option at any time. No confirmation is required.
 >[!NOTE]
 >
 >This option is different from the **[!UICONTROL Send to suppressed email addresses]** option of the email channel configuration, which applies to transactional messages and to addresses suppressed due to spam complaint only. [Learn more](../email/email-settings.md#send-to-suppressed-email-addresses)
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-suppression-list.md}}

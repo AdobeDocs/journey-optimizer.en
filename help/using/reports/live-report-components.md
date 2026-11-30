@@ -206,7 +206,7 @@ The tables below give you the list of metrics used in reports and their definiti
  <tbody>
  <tr> 
   <td>Bounces<br/> </td> 
-   <td>Number of persons who didn't interact with the landing page and didn't complete the action of subscribing.<br/> </td> 
+   <td>Number of persons who did not interact with the landing page and did not complete the action of subscribing.<br/> </td> 
 </tr>
  <tr>
   <tr> 
@@ -314,3 +314,5 @@ The tables below give you the list of metrics used in reports and their definiti
  </tbody> 
 </table>
 -->
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-live-report-components.md}}

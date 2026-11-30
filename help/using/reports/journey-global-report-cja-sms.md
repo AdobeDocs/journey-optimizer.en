@@ -126,7 +126,7 @@ The **[!UICONTROL Tracked labels]** table offers a comprehensive overview of the
 
 ## Tracked link URLs {#track-link-url-sms}
 
-The **[!UICONTROL Tracked link URLs]** table provide a comprehensive overview of the URLs within your Mobile messages that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your Mobile messages.
+The **[!UICONTROL Tracked link URLs]** table provides a comprehensive overview of the URLs within your Mobile messages that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your Mobile messages.
 
 ![](assets/journey_sms_tracked_urls.png)
 
@@ -154,7 +154,7 @@ The **[!UICONTROL SMS inbound message]** table presents a thorough overview of w
 
 ## SMS Message type {#sms-message-type}
 
-The **[!UICONTROL SMS Message type]** table presents a thorough overview of which Mobile message type have attracted the highest visitor traffic. This resource offers valuable insights into audience engagement dynamics.
+The **[!UICONTROL SMS Message type]** table presents a thorough overview of which Mobile message type has attracted the highest visitor traffic. This resource offers valuable insights into audience engagement dynamics.
 
 +++ Learn more about SMS Message type metrics
 
@@ -185,3 +185,5 @@ The **[!UICONTROL Error Reasons]** table allows you to identify the specific err
 The **[!UICONTROL Exclude Reasons]** table visually depicts the diverse factors that led to the exclusion of user profiles from the targeted audience, preventing them from receiving your Mobile messages.
 
 Refer to [this page](exclusion-list.md) for the comprehensive list of exclusion reasons.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-journey-global-report-cja-sms.md}}

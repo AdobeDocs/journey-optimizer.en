@@ -128,7 +128,7 @@ All journey notifications available in the user interface are listed in this tab
 
 +++ Read Audience trigger unsuccessful
 
-This alert warns you if a **Read Audience** activity has not processed any profile 10 mins after scheduled time of execution. This failure can be caused by technical issues, or because the audience is empty. If this failure is caused by technical issues, be aware that retries can still happen, depending of the type of issue (eg: if the export job creation has failed, we will retry every 10mn for 1h max).
+This alert warns you if a **Read Audience** activity has not processed any profile 10 mins after scheduled time of execution. This failure can be caused by technical issues, or because the audience is empty. If this failure is caused by technical issues, be aware that retries can still happen, depending on the type of issue (e.g., if the export job creation has failed, we will retry every 10mn for 1h max).
 
 Alerts on **Read Audience** activities only apply to recurring journeys. **Read Audience** activities in live journeys that have a schedule to run **Once** or **As soon as possible** are ignored.
 
@@ -174,7 +174,7 @@ This alert warns you if the ratio of custom action errors to successful HTTP cal
 
 Click the name of the alert to check the alert details and configuration.
 
-Custom actions errors can happen for a variety of reasons. To troubleshoot these errors, you can:
+Custom action errors can happen for a variety of reasons. To troubleshoot these errors, you can:
 
 * Check your custom action using test mode on another journey.
 * Check your journey report to see error reasons on action.
@@ -213,7 +213,7 @@ To troubleshoot profile error, you can query the data in step events to understa
 
 This alert notifies you when a journey has been published by a practitioner in the journey canvas.
 
-This is an informational alert that helps you keep track of journey lifecycle events in your organization. There is no resolution criteria as this is a one-time notification.
+This is an informational alert that helps you keep track of journey lifecycle events in your organization. There are no resolution criteria as this is a one-time notification.
 
 ➡️ [Publish a journey](../building-journeys/publish-journey.md)
 
@@ -225,7 +225,7 @@ This is an informational alert that helps you keep track of journey lifecycle ev
 
 This alert notifies you when a journey has finished. The definition of "finished" varies depending on the journey type.
 
-This is an informational alert that helps you keep track of journey completion. There is no resolution criteria as this is a one-time notification.
+This is an informational alert that helps you keep track of journey completion. There are no resolution criteria as this is a one-time notification.
 
 ➡️ [Understand when a journey is finished](../building-journeys/end-journey.md#journey-finished-definition)
 
@@ -519,7 +519,7 @@ The **AJO Domain DNS record missing** alert is triggered when the system detects
    >
    >Make sure that all the records are properly created on your domain hosting solution before proceeding.
 
-1. If you are unsure of the correct values, you can create a new subdomain in [!DNL Journey Optimizer] with the same name as the impacted subdomain. [Learn how to set up a new a subdomain](../configuration/delegate-subdomain.md#set-up-subdomain)
+1. If you are unsure of the correct values, you can create a new subdomain in [!DNL Journey Optimizer] with the same name as the impacted subdomain. [Learn how to set up a new subdomain](../configuration/delegate-subdomain.md#set-up-subdomain)
 
 If the changes do not resolve the issue, the same alert will be triggered again the next day.
 
@@ -738,7 +738,7 @@ To change the threshold:
 
 ### Disable an alert
 
-By default, all alerts are enabled. To disable an alert, select the the **[!UICONTROL Disable alert]** option: all subscribers to this alert will no longer receive the related notifications.
+By default, all alerts are enabled. To disable an alert, select the **[!UICONTROL Disable alert]** option: all subscribers to this alert will no longer receive the related notifications.
 
 ### Alert statuses
 
@@ -774,3 +774,5 @@ To remove subscribers, delete their email address from the current subscribers, 
 * [Manage alerts in the UI](https://experienceleague.adobe.com/docs/experience-platform/observability/alerts/ui.html){target="_blank"} - View, subscribe, and manage alerts
 * [Subscribe to alerts via I/O Events](https://experienceleague.adobe.com/docs/experience-platform/observability/alerts/subscribe.html){target="_blank"} - Advanced integration options
 * [Standard alert rules](https://experienceleague.adobe.com/docs/experience-platform/observability/alerts/rules.html){target="_blank"} - Complete list of available Platform alerts
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-alerts.md}}

@@ -56,7 +56,7 @@ topic_v2:
 
 >[!INFO]
 >
->Since Apple introduced new privacy protection features for its native Mail app, including Mail Privacy Protection, senders are no longer able to use tracking pixels to collect data on profiles who have enabled Apple's Mail Privacy Protection. Consequently, Adobe Journey Optimizer ability to track email opens using tracking pixels may be impacted. 
+>Since Apple introduced new privacy protection features for its native Mail app, including Mail Privacy Protection, senders are no longer able to use tracking pixels to collect data on profiles who have enabled Apple's Mail Privacy Protection. Consequently, the Adobe Journey Optimizer ability to track email opens using tracking pixels may be impacted. 
 > [Learn more](https://experienceleaguecommunities.adobe.com/t5/adobe-campaign-classic-blogs/the-impact-of-apple-ios-privacy-changes-on-email-marketing-and/ba-p/699780) on the impact of Apple iOS privacy changes on Email marketing.
 > 
 > We recommend focusing on clicks and conversion metrics instead of open rates for more accurate insights.
@@ -293,7 +293,7 @@ The **[!UICONTROL Tracked labels]** table offers a comprehensive overview of the
 
 ![](assets/cja-journey-tracked-link-urls.png)
 
-The **[!UICONTROL Tracked link URLs]** table provide a comprehensive overview of the URLs within your email that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your emails.
+The **[!UICONTROL Tracked link URLs]** table provides a comprehensive overview of the URLs within your email that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your emails.
 
 +++ Learn more about Tracked link URLs metrics
 
@@ -344,3 +344,5 @@ For more information on bounces, refer to the [Suppression list](../reports/supp
 ![](assets/cja-email-error-reasons.png)
 
 The **[!UICONTROL Error Reasons]** table offers visibility into the specific errors that occurred during the sending process, providing valuable information on the nature and occurrence of errors.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-campaign-global-report-cja-email.md}}
