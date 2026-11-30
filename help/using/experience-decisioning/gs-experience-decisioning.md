@@ -48,7 +48,7 @@ topic_v2:
 >[!CONTEXTUALHELP]
 >id="ajo_email_enable_experience_decisioning"
 >title="What is decisioning?"
->abstract="Decisioning is a new tooling besides Decision management to pick the best items from decision engine and deliver to each individual. It requires additional setup in order to use it."
+>abstract="Decisioning, available alongside Decision management, picks the best items from the decision engine and delivers them to each individual. It requires additional setup in order to use it."
 
 Create your items. Define who qualifies and how items are ranked. Let the decision engine pick the best ones for each profile.
 
@@ -56,7 +56,7 @@ Create your items. Define who qualifies and how items are ranked. Let the decisi
 
 Decisioning simplifies personalization by offering a centralized catalog of marketing offers known as 'decision items' and a sophisticated decision engine. This engine leverages rules and ranking criteria to select and present the most relevant decision items to each individual.
 
-These decision items are seamlessly integrated into messages and experiences across [!DNL Adobe Journey Optimizer] channels: [code-based experience](../code-based/get-started-code-based.md), [web](../web/get-started-web.md), email, mobile messages, push notifications, [custom channels](../custom-channel/get-started-custom-channel.md), and [direct mail](batch-decisioning-direct-mail.md) for batch decisioning and personalized direct mail exports. Experience Decisioning support for direct mail is a new capability; previously, the Decisioning engine was not available for direct mail extraction files.
+These decision items are seamlessly integrated into messages and experiences across [!DNL Adobe Journey Optimizer] channels: [code-based experience](../code-based/get-started-code-based.md), [web](../web/get-started-web.md), email, mobile messages, push notifications, [custom channels](../custom-channel/get-started-custom-channel.md), and [direct mail](batch-decisioning-direct-mail.md) for batch decisioning and personalized direct mail exports.
 
 >[!IMPORTANT]
 >
@@ -124,9 +124,9 @@ The main steps to work with Decisioning are as follows:
 
 1. **Create selection strategies**: Build selection strategies that leverage collections, decision rules, and ranking methods to identify the decision items suitable for displaying to profiles.
 
-    ➡️ [Learn how to create selection strategies in the user interface](selection-strategies.md) in the user interface (and in the [API documentation](api-reference/selection-strategies/create.md))
+    ➡️ [Learn how to create selection strategies](selection-strategies.md) in the user interface (and in the [API documentation](api-reference/selection-strategies/create.md))
 
-1. **Create a decision policy and embed it into your journey or campaign** (code-based experience, email, mobile message, push, or custom channels): Decision policies combine multiple selection strategies to determine the eligible decision items to display to the intended audience. 
+1. **Create a decision policy and embed it into your journey or campaign** (code-based experience, web, email, mobile message, push, custom channels, or direct mail): Decision policies combine multiple selection strategies to determine the eligible decision items to display to the intended audience. 
     
     ➡️ [Learn how to work with decision policies](create-decision.md)
 
@@ -211,3 +211,5 @@ When you are ready, explore these topics.
 Learn about Decisioning capabilities in Adobe Journey Optimizer.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3451101?quality=12)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-gs-experience-decisioning.md}}
