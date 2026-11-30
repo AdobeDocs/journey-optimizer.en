@@ -72,6 +72,16 @@ For complete understanding, this information should be combined with the documen
 * **Q: Do I need to edit my email activities in journeys and campaigns after enabling the option?** — No. You do not need to edit the email activities. For transactional messages, republish them once. For marketing journeys with a read audience, republish the journey for future runs.
 * **Q: Does turning the option off enforce an opt-out?** — No. Turning the option off restores the previous open tracking behavior.
 
+**Personas:**
+
+* **admin:** Can turn on Honor open tracking consent in the Open tracking section of an email channel configuration, under Channels > General settings > Channel configurations. Editing channel configurations needs the Manage messages presets permission. The page states that the option is off by default and is not available for high-throughput transactional email configurations. Where: "Enable the option in email channel configurations".
+
+**Onboarding:**
+
+* **Level:** Experienced
+* **First minimal step:** Populate the open tracking preferences on customer profiles in Adobe Experience Platform, at the channel level with consents.tracking.email.open.val or at the identity level, through your existing consent data ingestion process.
+* **Success check:** Test profiles show the values at the new tracking paths, eligible messages are still delivered, and recipients who opted out have no active Journey Optimizer open tracking in the test messages.
+
 +++
 
 <!-- ai-section-version: 1 | source-hash: 98a74b53 -->

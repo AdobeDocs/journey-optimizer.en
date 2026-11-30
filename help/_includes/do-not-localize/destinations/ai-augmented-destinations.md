@@ -55,6 +55,18 @@ For complete understanding, this information should be combined with the documen
 * **Q: Why does the destination setup not include an Audience step?** — The audience is supplied later by the [!DNL Journey Optimizer] journey or campaign.
 * **Q: Where can I see Facebook-specific metrics?** — Use Facebook reporting. [!DNL Journey Optimizer] reports show the number of profiles processed by the Destination action.
 
+**Personas:**
+
+* **marketer:** Can add the Destination action to a journey or a campaign and choose Activate to add the profile into the destination or Remove to take the profile out of it. In a journey, start with an Event or a Read Audience activity, add an Action activity, and select Destination as the action type. In a campaign, open the Actions tab, add a Destination action, enter an Action name, and select the Destination channel configuration. Can also create a Destinations channel configuration under Administration / Channels and select Marketing actions to associate consent policies. The page states that the Destinations channel is available across journeys and campaigns, except Orchestrated campaigns. Where: "Add the destination to a journey or campaign".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Create and configure the Facebook Custom Audiences destination in Adobe Experience Platform by selecting the People lists option from the filters pane and selecting Configure new destination.
+* **Success check:** Journey Optimizer reports show the number of profiles processed by the Destination action. Facebook-specific metrics, such as delivery or audience performance, are not in these reports and are viewed in Facebook reporting.
+* **Previous:** Start your journey with an Event activity before adding the Action activity: Event (building-journeys/general-events.md); Start your journey with a Read Audience activity before adding the Action activity: Read Audience (building-journeys/read-audience.md)
+* **Next:** After configuring the Destinations action, complete the remaining configuration of your journey: journey (building-journeys/journey-gs.md); After configuring the Destinations action, complete the remaining configuration of your campaign: campaign (campaigns/create-campaign.md)
+
 +++
 
 <!-- ai-section-version: 1 | source-hash: e9dd594d -->

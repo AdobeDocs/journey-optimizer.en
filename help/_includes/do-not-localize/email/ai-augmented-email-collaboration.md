@@ -52,6 +52,16 @@ For complete understanding, this information should be combined with the documen
 * **Q: What is the difference between removing and deleting a comment?** — Removing decouples the comment from the design element and keeps it in the comment record; deleting permanently deletes it from the record.
 * **Q: How do I reopen a resolved comment?** — Click the **[!UICONTROL Unresolve]** icon on the resolved comment to remove the **[!UICONTROL Resolved]** designation.
 
+**Personas:**
+
+* **marketer:** Can invite collaborators and reviewers by tagging them with the @ symbol in the Collaboration panel of the Email Designer, so they receive email and in-product Pulse notifications. Can add a general comment on the email body or a comment on a structure or content component, reply with or without a quote, and resolve comments. Can place a comment on a design component, remove a comment, delete a comment, and display resolved comments by clearing the Hide resolved comments checkbox. The page states that deleting a comment permanently deletes it from the record, while removing a comment keeps it in the comment record. Where: "Invite collaborators and reviewers".
+
+**Onboarding:**
+
+* **Level:** Beginner, Intermediate
+* **First minimal step:** Select the body of the email, then select the Collaboration icon in the right navigation of the Email Designer to enter a general comment.
+* **Success check:** Each new comment starts a thread where collaborators can use Reply, and each comment associated with a design element is numbered so you can identify the element.
+
 +++
 
 <!-- ai-section-version: 1 | source-hash: 66bf5906 -->

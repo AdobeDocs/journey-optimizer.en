@@ -56,6 +56,17 @@ For complete understanding, this information should be combined with the documen
 * **Q: Where are the metadata values recorded?** — When a journey, Action campaign or Orchestrated campaign is activated, its metadata values are sent to the corresponding custom metadata dataset.
 * **Q: Can I use the same fields for journeys and campaigns?** — Yes. Add the same field group to the schemas of the other entity types.
 
+**Personas:**
+
+* **admin:** Can define custom metadata fields in a custom field group of the AJO Campaign, AJO Journey or AJO Orchestrated Campaign Custom Metadata Schema. Can set the field type to String and define a field as an enum to provide a list of values. Can select up to 10 fields per entity type in the Metadata configuration screen, reorder them and mark them as required. The page states that you need the Manage schemas permission, and that you do not mark fields as required in the schema. Where: "Guardrails".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** In Adobe Experience Platform, browse to Data Management > Schemas, then open one of the custom metadata schemas from the Browse tab.
+* **Success check:** The fields you selected appear in the Metadata fields section of the properties of each entity, in the order you specified.
+* **Next:** To find where to fill in the metadata fields for an Action campaign: Action campaign properties (campaigns/campaign-properties.md); To find where to fill in the metadata fields for a journey: Journey properties (building-journeys/journey-properties.md)
+
 +++
 
 <!-- ai-section-version: 1 | source-hash: ff0994e0 -->

@@ -49,6 +49,17 @@ For complete understanding, this information should be combined with the documen
 * **Q: When should I choose Identity?** — When profiles can carry several addresses collected over time, such as personal and work addresses, household members, or progressively collected data.
 * **Q: Does the consent level apply to spam complaints?** — No. It only applies to unsubscribe actions, such as List-Unsubscribe and one-click opt-out.
 
+**Personas:**
+
+* **marketer:** Can choose the Channel or Identity consent level for opt-outs. Channel records the opt-out for the email channel on the whole profile. It applies to every email address associated with that profile, whichever address received the message. Identity records the opt-out only for the email address that received the message. The page states that Identity is the default level if nothing else is configured. Where: "Channel and identity".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Choose Identity when profiles can carry several addresses collected over time, such as personal and work addresses.
+* **Success check:** With the Channel level, the opt-out applies to every email address on the profile. With the Identity level, the opt-out is recorded only for the email address that received the message.
+* **Next:** The Consent level setting is available when you configure the List-Unsubscribe header in an email channel configuration: List-Unsubscribe header (email/list-unsubscribe.md); The Consent level setting is available when you configure a one-click opt-out link in the email content: one-click opt-out link (email/email-opt-out.md)
+
 +++
 
 <!-- ai-section-version: 1 | source-hash: 28415b25 -->

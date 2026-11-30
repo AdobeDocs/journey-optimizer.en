@@ -47,6 +47,18 @@ For complete understanding, this information should be combined with the documen
 * **Q: What should I check when a dataflow shows failures?** — Open the related details to identify the affected source or dataset, then use the processing rate and failed dataflow run count to determine whether the issue is isolated or part of a broader ingestion problem.
 * **Q: What should I check first on the Journey Optimizer tab?** — Start with the trend graphs to check whether ingestion is continuing over the selected period, then use the detail table to compare records received with records ingested, updated, deleted, skipped, or failed.
 
+**Personas:**
+
+* **developer:** Can investigate ingestion activity by source, dataflow, or dataset. On the Campaign Orchestration tab, can review dataflow- and dataset-level details, including records received, ingested, updated, deleted, skipped, and failed. Can open the related details of a dataflow that shows failures to identify the affected source or dataset. Where: "Campaign Orchestration".
+* **admin:** Can use the summary cards for the Data Lake and Campaign Orchestration stages to compare the volume received with the volume processed at each stage. Can use the processing rate and failed dataflow run count to determine whether an issue is isolated or part of a broader ingestion problem. The page states that a difference between the stages does not necessarily indicate a failure. Where: "Guardrails".
+* **marketer:** Can use the Journey Optimizer tab to filter the monitoring results, change the time range, switch between dataflow and sources details, and inspect failed dataflow runs. Can start with the trend graphs, then use the detail table to compare records received with records ingested, updated, deleted, skipped, or failed. Where: "Journey Optimizer".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Start with the trend graphs on the Journey Optimizer tab to check whether ingestion is continuing over the selected period.
+* **Success check:** The trend graphs show whether ingestion is continuing over the selected period, and the detail table lets you compare records received with records ingested, updated, deleted, skipped, or failed.
+
 +++
 
 <!-- ai-section-version: 1 | source-hash: 8bf5f0aa -->

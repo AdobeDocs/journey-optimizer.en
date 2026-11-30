@@ -60,6 +60,16 @@ For complete understanding, this information should be combined with the documen
 * **Q: How do I add an external calendar?** — Select the **[!UICONTROL Manage external calendars]** icon, select **[!UICONTROL Upload CSV]**, and choose your file. You can link up to three external calendars.
 * **Q: Where do journeys and campaigns spanning multiple days appear?** — At the top of the calendar grid.
 
+**Personas:**
+
+* **marketer:** Can open Journey Management > Calendar, filter calendar items, and save up to 10 searches. Can use the Journeys and Campaigns toggles, select an item to view its details in the right rail, and add up to 50 placeholders. Can link up to three external calendars by importing CSV files and use Calendar settings to configure the display of long-running events and draft events. The page states that draft journeys and journeys in test mode are not displayed. Where: "Navigate the Calendar".
+
+**Onboarding:**
+
+* **Level:** Beginner
+* **First minimal step:** From the left navigation, open Journey Management > Calendar.
+* **Success check:** Calendar items appear as scheduled blocks in the weekly grid, and selecting an item opens its details in the right rail.
+
 +++
 
 <!-- ai-section-version: 1 | source-hash: abf25459 -->

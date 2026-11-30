@@ -58,6 +58,16 @@ For complete understanding, this information should be combined with the documen
 * **Q: How do I preview the experience on a mobile device?** — Click **[!UICONTROL Generate link]**, open the QR code (if available for the channel), select **[!UICONTROL iOS]** or **[!UICONTROL Android]**, scan the code with your device camera, and enter the displayed code when prompted.
 * **Q: How do I edit the campaign again?** — Click **[!UICONTROL Stop simulation]** in the campaign action bar.
 
+**Personas:**
+
+* **marketer:** Can validate inbound experiences of an Action campaign with simulated users before the campaign is live. In the Review to activate interface, select the Simulate actions tab. Select simulated users with Browse inventory, Create from form, or Create from JSON. Select Generate link to get a shareable URL and a QR code for each simulated user. Open or copy the generated link, or open the QR code and select iOS or Android. From the more actions button, select Open assurance session or New assurance session. Select Stop simulation in the campaign action bar to leave simulation mode. The page states that when simulation mode starts, the campaign enters the Simulation status and its content and configuration are locked for editing. Where: "Enter and run simulation mode".
+
+**Onboarding:**
+
+* **Level:** Beginner
+* **First minimal step:** In your Action campaign, access the Review to activate interface, then select the Simulate actions tab.
+* **Success check:** Selected or created simulated users appear in the center pane, and after you select Generate link each one gets a shareable URL and a QR code to preview the inbound experience.
+
 +++
 
 <!-- ai-section-version: 1 | source-hash: b73c812c -->
