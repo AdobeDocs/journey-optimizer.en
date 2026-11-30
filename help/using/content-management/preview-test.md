@@ -45,7 +45,7 @@ Once your content has been defined, you can preview its content before sending t
 
 You can also send test deliveries of your email messages to specific recipients or subscribers for testing and validation, and check their rendering in popular desktop, mobile and web-based clients. Additionally, you can evaluate general content quality aspects such as readability and effectiveness. [Learn more about content quality validation](brands-score.md#validate-quality)
 
-All these actions can be performed using the **[!UICONTROL Simulate content]** button, which is accessible from the edit content screen of your message, or from the email and web designers for the email and web channels. Click **[!UICONTROL Simulate content]** to test content variations using sample input data. To preview with test profiles, send proofs, or check email rendering, select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown.
+All these actions can be performed using the **[!UICONTROL Simulate content]** button, which is accessible from the edit content screen of your message, or from the email and web designers for the email and web channels. Click **[!UICONTROL Simulate content]** to test content variations using sample input data. To preview with test profiles, select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown. You can send proofs and check email rendering with either method.
 
 ![](../email/assets/email-preview-button.png)
 
@@ -55,25 +55,26 @@ All these actions can be performed using the **[!UICONTROL Simulate content]** b
 
 ## Testing using test profiles data or sample input data {#methods}
 
-Journey Optimizer provides two experiences to test your content:
+Journey Optimizer provides two ways to test your content:
 
-* **Testing content using test profiles data**
+* **Simulate content variations** (default)
 
-    You can use test profiles to preview your content, send email proofs and check email rendering. If you have added personalized fields, you can check how they are displayed using test profile data. For more information, refer to these sections:
+    Select **[!UICONTROL Simulate content]** to preview and send proofs for variants of your content. You create the variants from sample input data (entered manually or uploaded from a CSV / JSON file), with AI auto-generation, or from simulated users.
+
+    All the profiles attributes used in your content for personalization are automatically detected by the system and can be used for your tests to create multiple variants.
+
+    ➡️ [Simulate content variations](../test-approve/simulate-content-variations.md)
+    ➡️ [Simulate content variations (classic experience)](../test-approve/simulate-sample-input.md)
+
+* **Simulate content with test profiles**
+
+    Select **[!UICONTROL Simulate content]**, then select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown. You can use test profiles to preview your content, send email proofs and check email rendering. If you have added personalized fields, you can check how they are displayed using test profile data. For more information, refer to these sections:
 
     ➡️ [Select test profiles](test-profiles.md)
     ➡️ [Preview using test profiles](preview.md)
     ➡️ [Send email proofs](proofs.md)
     ➡️ [Check email rendering](rendering.md)
     ➡️ [Preview & proof your email (video)](#video-preview)
-
-* **Testing content variations using sample input data**
-    
-    [!DNL Journey optimizer] allows you to preview and send proofs for different variations of your content using sample input data uploaded from a CSV / JSON file, or added manually.
-    
-    All the profiles attributes used in your content for personalization are automatically detected by the system and can be used for your tests to create multiple variants.
-
-    ➡️ [Simulate content variations](../test-approve/simulate-sample-input.md)
 
 For API-triggered and Action (scheduled) campaigns, you can also send proofs programmatically using the [Simulations API](https://developer.adobe.com/journey-optimizer-apis/references/simulations){target="_blank"}. This is not supported for Orchestrated campaigns.
 
