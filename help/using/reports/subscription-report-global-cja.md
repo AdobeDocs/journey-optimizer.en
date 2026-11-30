@@ -117,3 +117,5 @@ The **[!UICONTROL Channel]** table displays the number of profiles' subscription
 * **[!UICONTROL Subscription list adds]**: Total number of subscriptions for the concerned period.
 
 * **[!UICONTROL Subscription list removes]**: Total number of unsubscriptions for the concerned period.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-subscription-report-global-cja.md}}

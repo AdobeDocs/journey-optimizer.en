@@ -229,3 +229,5 @@ In this case, you can choose to have your emails relayed to SMTP servers hosted 
 >[!AVAILABILITY]
 >
 >The SMTP relay capacity is available on demand - contact your Adobe representative.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-deliverability.md}}

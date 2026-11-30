@@ -96,3 +96,5 @@ Using [!DNL Journey Optimizer] with [!DNL Customer Journey Analytics] might lead
 * **A dataset was recently added to the reporting connection.** 
 
     The automatic historical backfill for a newly added dataset can take a couple of days to complete. Until it finishes, historical reporting for that dataset may show as incomplete or zero, even though new data is already flowing in correctly. Note that this is expected behavior, not data loss.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-cja-ajo.md}}

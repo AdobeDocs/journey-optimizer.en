@@ -157,3 +157,5 @@ The **[!UICONTROL Error Reasons]** table allows you to identify the specific err
 ![](assets/excluded-activity.png)
 
 The **[!UICONTROL Excluded Reasons]** table visually depicts the diverse factors that led to the exclusion of user profiles from the targeted audience, preventing them from receiving your Live activity.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-campaign-global-report-cja-activity.md}}

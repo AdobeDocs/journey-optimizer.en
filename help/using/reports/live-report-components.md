@@ -314,3 +314,5 @@ The tables below give you the list of metrics used in reports and their definiti
  </tbody> 
 </table>
 -->
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-live-report-components.md}}

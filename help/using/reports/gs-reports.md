@@ -172,3 +172,5 @@ Learn how to effectively use the All-Time Report in Adobe Journey Optimizer.
 +++
 
 Explore more video tutorials on reporting and analytics in [Reporting tutorials](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/report-and-monitor/report-and-monitor){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-gs-reports.md}}

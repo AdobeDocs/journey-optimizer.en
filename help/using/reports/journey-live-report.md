@@ -681,3 +681,5 @@ The **[!UICONTROL In-app summary]** graph illustrates the progression of your In
 ![](assets/journey_live_inapp_interactions.png)
 
 The **[!UICONTROL Interactions by type]** graphs and table detail how users interacted with your In-app message by tracking any click, dismiss, or interaction.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-journey-live-report.md}}

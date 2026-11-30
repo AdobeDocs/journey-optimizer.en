@@ -223,3 +223,5 @@ Type: boolean
 Count of scheduler notification requests sent to the scheduler service during the step processing.
 
 Type: long
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-sharing-execution-fields.md}}

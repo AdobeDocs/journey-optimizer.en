@@ -645,3 +645,5 @@ Refer to [this page](exclusion-list.md) for the comprehensive list of exclusion 
 * [Create API-triggered campaigns](../campaigns/api-triggered-campaigns.md)
 * [Modify or stop a campaign](../campaigns/manage-campaigns.md)
 * [Campaign report](campaign-global-report-cja.md)
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-campaign-live-report.md}}

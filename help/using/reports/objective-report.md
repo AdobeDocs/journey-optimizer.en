@@ -116,3 +116,5 @@ The **[!UICONTROL Confidence interval]** graph measures uncertainty around impro
 +++
 
 For a deep-dive in these results and how to interpret them, refer to [this page](../content-management/get-started-experiment.md#interpret-results).
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-objective-report.md}}

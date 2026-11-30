@@ -737,3 +737,5 @@ The tables below give you the list of metrics used in reports and their definiti
 </tr>
  </tbody> 
 </table>
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-global-report-components-cja.md}}

@@ -1971,3 +1971,4 @@ ORDER BY
 
 +++
 
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-query-examples.md}}

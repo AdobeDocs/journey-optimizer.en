@@ -157,3 +157,5 @@ The **[!UICONTROL Tracked link URLs]** table provides a comprehensive overview o
 * **[!UICONTROL Unique displays]**: Number of times the message was opened, multiple interactions of one profile are not taken into account.
 
 +++
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-journey-global-report-cja-web.md}}

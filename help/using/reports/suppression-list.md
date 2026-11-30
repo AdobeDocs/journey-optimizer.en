@@ -181,3 +181,5 @@ You can turn off the option at any time. No confirmation is required.
 >[!NOTE]
 >
 >This option is different from the **[!UICONTROL Send to suppressed email addresses]** option of the email channel configuration, which applies to transactional messages and to addresses suppressed due to spam complaint only. [Learn more](../email/email-settings.md#send-to-suppressed-email-addresses)
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-suppression-list.md}}

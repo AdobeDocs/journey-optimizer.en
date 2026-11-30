@@ -162,3 +162,5 @@ The **[!UICONTROL Tracked link URLs]** table provides a comprehensive overview o
 * **[!UICONTROL Clicks]**: Number of times the user interacted with the In-app messages.
 
 +++
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-campaign-global-report-cja-inapp.md}}

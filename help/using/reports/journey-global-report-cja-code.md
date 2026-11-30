@@ -117,3 +117,5 @@ The **[!UICONTROL Tracked link labels]** table offers a comprehensive overview o
 * **[!UICONTROL Unique displays]**: Number of times the experience was opened, multiple interactions of one profile are not taken into account.
 
 +++
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-journey-global-report-cja-code.md}}

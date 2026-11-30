@@ -213,3 +213,5 @@ The **[!UICONTROL Conversion rate for Holdout and Model Driven traffic]** graph 
 >[!CAUTION]
 >
 >When using an AI model incorporated into a [ranking formula](../experience-decisioning/ranking/ranking-formulas.md), data are not reflected in the Conversion rate report.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-campaign-global-report-cja-code.md}}

@@ -142,3 +142,5 @@ Refer to [this section](campaign-global-report-cja-push.md#error-reasons-push) f
 The **[!UICONTROL Exclude Reasons]** table visually depicts the diverse factors that led to the exclusion of user profiles from the targeted audience, preventing them from receiving your push notifications.
 
 Refer to [this page](exclusion-list.md) for the comprehensive list of exclusion reasons.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-journey-global-report-cja-push.md}}

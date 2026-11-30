@@ -263,3 +263,5 @@ Type: string
 Name of the exitCriteria.
 
 Type: string
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-sharing-common-fields.md}}

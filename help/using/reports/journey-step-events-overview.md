@@ -281,3 +281,5 @@ Learn how to [configure Customer Journey Analytics](report-gs-cja.md) for Journe
 - Start with [creating your first journey reports](sharing-overview.md)
 - Explore [query examples](query-examples.md) for specific use cases  
 - Learn about [journey management best practices](../building-journeys/journey.md)
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-journey-step-events-overview.md}}

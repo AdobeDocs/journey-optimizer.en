@@ -90,3 +90,5 @@ Access to these reporting capabilities depends on the context and product areas:
 The video below shows how to use the enhanced Journey Optimizer reporting with Customer Journey Analytics.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3430413)
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-report-gs-cja.md}}

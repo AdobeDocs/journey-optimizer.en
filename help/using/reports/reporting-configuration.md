@@ -178,3 +178,5 @@ Understand how to configure Experience Platform reporting data sources.
 
 >[!VIDEO]()
 -->
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-reporting-configuration.md}}

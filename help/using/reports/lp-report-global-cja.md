@@ -145,3 +145,5 @@ The **[!UICONTROL Channel]** table displays the number of visits to your landing
 The **[!UICONTROL Top Clicked Links]** table provides insights into how visitors interact with the delivery, highlighting which links receive the most engagement and attention from your audience.
 
 * **[!UICONTROL Landing page Clicks]**: Number of times content was clicked on in the landing page.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-lp-report-global-cja.md}}

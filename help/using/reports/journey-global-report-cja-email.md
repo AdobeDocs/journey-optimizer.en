@@ -240,3 +240,5 @@ Refer to [this page](exclusion-list.md) for the comprehensive list of exclusion 
 ## Error reasons {#email-errors}
 
 The **[!UICONTROL Error Reasons]** table offers visibility into the specific errors that occurred during the sending process, providing valuable information on the nature and occurrence of errors.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-journey-global-report-cja-email.md}}

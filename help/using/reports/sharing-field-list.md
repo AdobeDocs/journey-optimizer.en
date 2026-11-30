@@ -162,3 +162,4 @@ Below are definitions, common causes, and troubleshooting steps for the most fre
 * [Examples of queries - Business rules queries](query-examples.md#business-rules-queries).
 * [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}
 
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-sharing-field-list.md}}

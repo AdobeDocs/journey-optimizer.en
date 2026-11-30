@@ -141,3 +141,5 @@ Type: long
 How many times the custom data is fetched from external systems.
 
 Type: long
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-sharing-fetch-fields.md}}

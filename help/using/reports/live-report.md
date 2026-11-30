@@ -127,3 +127,5 @@ Your report is now available to view or share in a PDF file.
     If you generated the file at the widget level, it specifically provides data for the selected widget.
 
 >[!ENDTABS]
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-live-report.md}}

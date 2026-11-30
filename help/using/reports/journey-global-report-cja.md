@@ -200,3 +200,5 @@ If you set up **[!UICONTROL Targeting rules]** for your content, the **[!UICONTR
 * **[!UICONTROL Unique click rate]**: Percentage of targeted profiles who clicked at least once.
 
 +++
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-journey-global-report-cja.md}}

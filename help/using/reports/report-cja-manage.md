@@ -285,3 +285,5 @@ To create a template, follow the steps below:
    ![](assets/cja_template_4.png)
 
 To directly create a template from your Journey Optimizer report, simply access your campaign or journey report, select **[!UICONTROL Analyze in CJA]** and customize the default template by following the steps outlined above.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-report-cja-manage.md}}

@@ -344,3 +344,5 @@ For more information on bounces, refer to the [Suppression list](../reports/supp
 ![](assets/cja-email-error-reasons.png)
 
 The **[!UICONTROL Error Reasons]** table offers visibility into the specific errors that occurred during the sending process, providing valuable information on the nature and occurrence of errors.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-campaign-global-report-cja-email.md}}

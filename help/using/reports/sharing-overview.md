@@ -109,3 +109,5 @@ The general workflow is:
 * To use this dataset in [!DNL Customer Journey Analytics], for cross-channel journey analysis, refer to [Customer Journey Analytics documentation](https://experienceleague.adobe.com/docs/analytics-platform/using/cja-usecases/cross-channel.html){target="_blank"}.
 
 ➡️ [Work with Customer Journey Analytics](cja-ajo.md){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-sharing-overview.md}}

@@ -107,3 +107,5 @@ The exclusion reason is stored in the `messageExclusion.reason` field of the mes
 | SMSNoMessageFoundForTreatment | 050155 | SMS | An exclusion event is generated when the experiment is enabled for the message and no message is found for the qualified treatment. |
 | WebNoVariantDefined | 050041 | Web | An exclusion event is generated when no variant is defined for a web message. |
 | WebNoMessageFoundForTreatment | 050042 | Web | An exclusion event is generated when the experiment is enabled for the message and no message is found for the qualified treatment. |
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-exclusion-list.md}}

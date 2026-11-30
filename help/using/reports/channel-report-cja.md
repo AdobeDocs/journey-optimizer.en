@@ -219,3 +219,5 @@ Note that metrics in this report, including **[!UICONTROL Lift]** and **[!UICONT
 * **[!UICONTROL Confidence]**: Statistical strength of evidence that the Send-Time Optimized variant's open or click rate differs from the Control variant (send time assigned at random). It is computed with a two-proportion Z-test.
 
 +++
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-channel-report-cja.md}}

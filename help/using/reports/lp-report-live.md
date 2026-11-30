@@ -89,3 +89,5 @@ The **[!UICONTROL Visits by channels]** / **[!UICONTROL Conversions by channels]
 +++
 
 For a detailed list of every metric available in Adobe Journey Optimizer, refer to [this page](live-report.md#live-report).
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-lp-report-live.md}}
