@@ -9,65 +9,67 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to validate personalized inbound experiences of an **Action campaign** with simulated users before the campaign is live, by generating a shareable link and a QR code per simulated user from the **Simulate actions** tab.
+* **TL;DR:** The page explains how to validate personalized inbound experiences for an Action campaign with simulated users before the campaign is live, how to preview them with a generated link and a QR code (if available for the channel), and how to continue troubleshooting in Assurance.
 
 **Intents:**
 
-* Enter simulation mode from the **Review to activate** interface of an Action campaign
-* Select simulated users with **Browse inventory**, **Create from form**, or **Create from JSON**
-* Generate a shareable URL and a QR code for each simulated user with **Generate link**
-* Preview the inbound experience by opening the generated link in a browser or scanning the QR code with a device camera, and copy the generated link to share it or paste it into another browser or device
-* Continue troubleshooting in the Assurance user interface with **Open assurance session** or **New assurance session**
-* Leave simulation mode with **Stop simulation**
+* Enter simulation mode from the Simulate actions tab of the Review to activate interface of an Action campaign.
+* Select or create simulated users with Browse inventory, Create from form or Create from JSON, then view details, update the user information or remove a user from the simulation list in the center pane.
+* Select Generate link to get, for each simulated user, a shareable URL to preview the rendered inbound experience and a QR code for mobile preview scenarios.
+* Open or copy the generated link, or open the QR code (if available for the channel), select iOS or Android, scan the code with your device camera and enter the displayed code when prompted.
+* Open the additional options to select Open assurance session or New assurance session and continue troubleshooting in the Assurance user interface.
+* Leave simulation mode at any time by selecting Stop simulation in the campaign action bar, for example to go back and edit the campaign.
 
 **Glossary:**
 
-* **Inbound experience simulation**: Lets you validate personalized inbound experiences for an Action campaign with simulated users before the campaign is live, to verify targeting, decisioning, and rendered content, and to troubleshoot behavior across web and mobile preview paths. *(product-specific)*
-* **Simulation**: The campaign status that applies when simulation mode starts. *(product-specific)*
-* **Simulate actions**: The tab in the **Review to activate** interface where you run the simulation. *(product-specific)*
-* **Simulated users**: The users you select or create to run the simulation; each simulated user gets a generated link and, where available, a QR code. *(product-specific)*
-* **Browse inventory**: Select previously created simulated users. *(product-specific)*
-* **Create from form**: Create a simulated user field by field. *(product-specific)*
-* **Create from JSON**: Import a JSON file simulated user profile payload. *(product-specific)*
-* **Generate link**: Generates a shareable URL to preview the rendered inbound experience for the selected user and a QR code for mobile preview scenarios. *(product-specific)*
-* **Stop simulation**: A button in the campaign action bar that leaves simulation mode. *(product-specific)*
+* **Inbound experience simulation** *(product-specific)*: Lets you validate personalized inbound experiences for an Action campaign with simulated users before the campaign is live, to verify targeting, decisioning, rendered content, and troubleshoot behavior across web and mobile preview paths. Simulated experiences are not exposed to your production audience.
+* **Simulated users** *(product-specific)*: Temporary profile-like entities you define for the simulation.
+* **Simulation** *(product-specific)*: The status the campaign enters when simulation mode starts. You can navigate away and return later while simulation remains active.
+* **Simulate actions** *(product-specific)*: The tab of the Review to activate interface of an Action campaign where you enter simulation mode.
+* **Browse inventory**: Select previously created simulated users.
+* **Create from form**: Create a simulated user field by field.
+* **Create from JSON**: Import a JSON file simulated user profile payload.
+* **Generate link** *(product-specific)*: Generates the simulated output for each user: a shareable URL to preview the rendered inbound experience for the selected user, and a QR code for mobile preview scenarios.
+* **Assurance**: An Adobe Experience Platform tool to inspect and validate how you collect data or serve experiences in your mobile app.
 
 **Guardrails:**
 
-* Inbound experience simulation applies to an **Action campaign**.
-* When simulation mode starts, the campaign enters the **Simulation** status, and campaign content and configuration are locked for editing (similar to a published state).
-* Simulated experiences are not exposed to your production audience.
-* You can navigate away and return later while simulation remains active.
-* You can leave simulation mode at any time with **Stop simulation**, for example if you need to go back and edit the campaign.
-* The QR code is opened from its button "if available for the channel".
-* The capability is in Private Beta; to request access, contact your Adobe representative.
+* While simulation mode is active, campaign content and configuration are locked for editing (similar to a published state).
+
+**Prerequisites and permissions:**
+
+* Inbound experience simulation is currently in Private Beta. To request access, contact your Adobe representative.
 
 **Terminology:**
 
-* Canonical name: Inbound experience simulation — variants: simulate inbound experiences, simulation mode
-* Do not confuse: "Simulate actions" (tab used to run the simulation) ≠ "Simulation" (campaign status when simulation mode starts)
-* Do not confuse: "Open assurance session" ≠ "New assurance session" (two separate options under the more actions button)
-* Do not confuse: "Browse inventory" (select previously created simulated users) ≠ "Create from form" (create a simulated user field by field) ≠ "Create from JSON" (import a JSON file simulated user profile payload)
+* Canonical name: Inbound experience simulation. Variants: simulation mode, simulate inbound experiences.
+* Canonical name: Adobe Experience Platform. Acronym: AEP. Variant: Platform.
+* Do not confuse: "simulation mode" (what you enter and leave) ≠ "Simulation" (the status the campaign enters when simulation mode starts).
 
 **FAQ:**
 
-* **Q: Which campaigns can use inbound experience simulation?** — Action campaigns.
-* **Q: How do I enter simulation mode?** — In your Action campaign, access the **Review to activate** interface, then select the **Simulate actions** tab.
-* **Q: What happens to the campaign when simulation starts?** — The campaign enters the **Simulation** status, and its content and configuration are locked for editing (similar to a published state).
-* **Q: Are simulated experiences shown to my production audience?** — No. Simulated experiences are not exposed to your production audience.
-* **Q: How do I preview the experience on a mobile device?** — Click **Generate link**, open the QR code (if available for the channel), select **iOS** or **Android**, scan the code with your device camera, and enter the displayed code when prompted.
-* **Q: How do I edit the campaign again?** — Click **Stop simulation** in the campaign action bar.
+* **Can I edit the campaign during the simulation?** No. Campaign content and configuration are locked for editing. You can leave simulation mode at any time by selecting Stop simulation in the campaign action bar, for example to go back and edit the campaign.
+* **Can I leave the campaign while the simulation runs?** Yes. You can navigate away and return later while simulation remains active.
+* **Are simulated experiences shown to my production audience?** No. Simulated experiences are not exposed to your production audience.
+* **How do I add simulated users to the simulation?** Use Browse inventory, Create from form or Create from JSON.
+* **How do I preview the experience on a mobile device?** Open the QR code (if available for the channel), select iOS or Android, scan the code with your device camera, and enter the displayed code when prompted.
+* **How do I continue troubleshooting?** Open the additional options to select Open assurance session or New assurance session and continue troubleshooting in the Assurance user interface.
+
+**Related pages:**
+
+* For the full campaign review flow, including content preview and simulation context: Review and activate an Action campaign (campaigns/review-activate-campaign.md)
+* For more details on creating and managing simulated users: Create and manage simulated users (building-journeys/simulate-journey.md)
 
 **Personas:**
 
-* **marketer:** Can validate inbound experiences of an Action campaign with simulated users before the campaign is live. In the Review to activate interface, select the Simulate actions tab. Select simulated users with Browse inventory, Create from form, or Create from JSON. Select Generate link to get a shareable URL and a QR code for each simulated user. Open or copy the generated link, or open the QR code and select iOS or Android. From the more actions button, select Open assurance session or New assurance session. Select Stop simulation in the campaign action bar to leave simulation mode. The page states that when simulation mode starts, the campaign enters the Simulation status and its content and configuration are locked for editing. Where: "Enter and run simulation mode".
+* **marketer:** Can enter simulation mode from the Simulate actions tab of the Review to activate interface of an Action campaign. Can add simulated users with Browse inventory, Create from form or Create from JSON, then view details, update or remove each user. Can select Generate link to get a shareable URL and a QR code for each simulated user. Can open the generated link in a browser, or copy it to share it or paste it into another browser or device. Can open the QR code (if available for the channel), select iOS or Android, scan the code and enter the displayed code when prompted. Can open additional options to select Open assurance session or New assurance session and continue troubleshooting in the Assurance user interface. Can select Stop simulation in the campaign action bar to leave simulation mode at any time. The page states that campaign content and configuration are locked for editing while simulation remains active. Where: "Enter and run simulation mode".
 
 **Onboarding:**
 
 * **Level:** Beginner
 * **First minimal step:** In your Action campaign, access the Review to activate interface, then select the Simulate actions tab.
-* **Success check:** Selected or created simulated users appear in the center pane, and after you select Generate link each one gets a shareable URL and a QR code to preview the inbound experience.
+* **Success check:** The campaign enters the Simulation status when simulation mode starts.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: b73c812c -->
+<!-- ai-section-version: 1 | source-hash: 8e7ed85b -->
