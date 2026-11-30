@@ -73,3 +73,5 @@ Before creating your LINE message, configure your LINE channel with Journey Opti
 </div>
 </td>
 </tr></table>
+
+{{$include /help/_includes/do-not-localize/line/ai-augmented-get-started-line.md}}

@@ -307,3 +307,5 @@ Use the **[!UICONTROL Table]** component to structure content in rows and column
     ![Contextual menu to add or delete rows and columns in a table](assets/email_designer_table_component_3.png)
 
 1. Adjust other styling attributes such as cell color, font size, text alignment, or font color from the **[!UICONTROL Styles]** tab.
+
+{{$include /help/_includes/do-not-localize/email/ai-augmented-content-components.md}}

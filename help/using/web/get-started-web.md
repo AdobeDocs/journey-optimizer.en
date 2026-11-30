@@ -111,3 +111,4 @@ Discover the detailed steps to create a web campaign in [this video](create-web.
 * **[Web campaign tutorials](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/channels/web-channel/create-a-web-campaign){target="_blank"}** - Explore step-by-step video tutorials on web channel features and best practices.
 
 
+{{$include /help/_includes/do-not-localize/web/ai-augmented-get-started-web.md}}

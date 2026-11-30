@@ -147,3 +147,5 @@ Email deliveries can be created:
 * **[Email personalization and styling](get-started-email-style.md)** - Master styling techniques including custom CSS, alignment, padding, and dark mode support.
 * **[Track and monitor emails](message-tracking.md)** - Learn how to track message opens, clicks, and manage URL tracking for performance analysis.
 * **[Email channel tutorials](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/channels/email-channel){target="_blank"}** - Explore step-by-step video tutorials on email features and best practices.
+
+{{$include /help/_includes/do-not-localize/email/ai-augmented-get-started-email.md}}

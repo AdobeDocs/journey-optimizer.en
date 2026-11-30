@@ -137,3 +137,5 @@ Journey Optimizer is built natively on Adobe Experience Platform, sharing its da
 | Explore use cases | [Journey Optimizer use cases overview](ajo-use-case-guide.md) |
 | Decide between Journeys and Campaigns | [Journeys vs Campaigns](journeys-vs-campaigns.md) |
 | See key terminology | [Terminology](terminology.md) |
+
+{{$include /help/_includes/do-not-localize/start/ai-augmented-get-started.md}}

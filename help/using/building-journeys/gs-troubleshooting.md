@@ -82,3 +82,4 @@ Explore the pages below to dive into specific troubleshooting topics:
     </tr>
 </table>
 
+{{$include /help/_includes/do-not-localize/building-journeys/ai-augmented-gs-troubleshooting.md}}

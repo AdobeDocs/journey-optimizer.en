@@ -174,3 +174,5 @@ For a full overview of how these roles work together, see [Roles and responsibil
 * [Key terminology](terminology.md) — Clarify the concepts behind each capability.
 * [Work with AI](ai-features.md) — Explore AI Assistant, send-time optimization, and content generation.
 * [Get started with data management](../data/gs-data.md) — How data is ingested, unified, and activated.
+
+{{$include /help/_includes/do-not-localize/start/ai-augmented-onboarding-hub.md}}

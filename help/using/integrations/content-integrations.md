@@ -118,3 +118,5 @@ Adobe GenStudio for Performance Marketing is a generative AI-first application t
 To enhance marketing efficiency and to maintain brand consistency, you can seamlessly integrate [!DNL **GenStudio for Performance Marketing**] experiences with [!DNL **Adobe Journey Optimizer**]. This enables you to leverage [!DNL GenStudio]'s AI-powered content creation alongside [!DNL Journey Optimizer]'s advanced orchestration capabilities.
 
 Learn more about [Journey Optimizer + GenStudio for Performance Marketing](../integrations/genstudio.md).
+
+{{$include /help/_includes/do-not-localize/integrations/ai-augmented-content-integrations.md}}

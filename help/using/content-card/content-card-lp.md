@@ -76,3 +76,5 @@ Refer to the following documentation pages to learn how to integrate content car
 <p>
 </td>
 </tr></table>
+
+{{$include /help/_includes/do-not-localize/content-card/ai-augmented-content-card-lp.md}}

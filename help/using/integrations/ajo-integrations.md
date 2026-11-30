@@ -179,3 +179,5 @@ Learn how to use external data sources to define a connection to a third-party s
 
 Learn more about [Journey Optimizer + MCP](../integrations/ajo-mcp.md).
 -->
+
+{{$include /help/_includes/do-not-localize/integrations/ai-augmented-ajo-integrations.md}}

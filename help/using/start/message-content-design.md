@@ -144,3 +144,5 @@ Create reusable content with templates, save content blocks as visual and expres
 - **[Asset Management](../integrations/assets.md)** - Leverage Adobe Experience Manager Assets Essentials to enrich your messages, manage brand assets, and maintain a centralized content library.
 - **[Adobe Stock Integration](../integrations/stock.md)** - Access millions of royalty-free photos, videos, and illustrations directly within Journey Optimizer to enhance your content design.
 - **[Multilingual Content](../content-management/multilingual-gs.md)** - Create and manage multilingual campaigns and journeys to reach audiences in multiple languages with localized content variations.
+
+{{$include /help/_includes/do-not-localize/start/ai-augmented-message-content-design.md}}

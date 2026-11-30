@@ -197,3 +197,4 @@ Each queued message also carries a validity window (TTL). If processing falls be
 * [Integrations troubleshooting FAQ](vendor-integration-faq.md#troubleshooting)
 * [Monitoring & Troubleshooting](../../rp_landing_pages/troubleshoot-journey-landing-page.md)
 
+{{$include /help/_includes/do-not-localize/integrations/ai-augmented-integrations-create.md}}

@@ -231,3 +231,5 @@ A fragment can encapsulate an Action activity with the Email channel selected, f
 **If I update a Journey Fragment, do existing journeys update too?**
 
 No. Journey fragments use a **copy behavior**: inserting a fragment creates a static copy of its nodes. Any updates made to the original fragment are not reflected in journeys that have already used it.
+
+{{$include /help/_includes/do-not-localize/building-journeys/ai-augmented-journey-fragments.md}}

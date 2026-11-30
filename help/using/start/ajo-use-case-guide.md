@@ -404,3 +404,5 @@ For a detailed comparison with a decision tree and feature tables, see [Journeys
 If your goal maps to a term you are unfamiliar with, or you are unsure which capability the table points to, start with the [Journey Optimizer key terminology](terminology.md) page to clarify the concepts behind each capability.
 
 You can also build hands-on confidence with the end-to-end exercises in the [Journey Optimizer tutorials](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/overview){target="_blank"}.
+
+{{$include /help/_includes/do-not-localize/start/ai-augmented-ajo-use-case-guide.md}}
