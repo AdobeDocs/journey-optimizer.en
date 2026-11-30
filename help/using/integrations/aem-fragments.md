@@ -80,6 +80,8 @@ Journey Optimizer displays a Content Fragment in the Content Fragment selector o
 
 Assign a tag whose ID follows `ajo-enabled:{AJO-OrgId}/{AJO-SandboxName}`, using your Journey Optimizer organization ID and sandbox name in place of the placeholders, for example, `ajo-enabled:123A12A123A123A12A@AdobeOrg/prod`.
 
+Apply the tag to every Content Fragment that you use, including the child fragments referenced inside a parent fragment. Journey Optimizer ignores the publication events of untagged fragments, so publishing an untagged child fragment does not refresh the parent fragment, which keeps displaying the previous child content.
+
 To create the tag in Experience Manager:
 
 1. Go to **Tools** > **Tagging**.
