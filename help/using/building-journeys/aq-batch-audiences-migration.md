@@ -48,9 +48,9 @@ A live journey that uses a batch audience in an Audience Qualification node or E
 | Journey status | Impact after September 2026 |
 | --- | --- |
 | **Live journeys** | Not impacted. Existing live journeys continue to run. No automatic stopping. |
-| **New journeys** | Blocked from publication until the configuration is updated. |
-| **Draft journeys** | Blocked from publication until the configuration is updated. |
-| **Duplicated journeys** | Blocked from publication until the configuration is updated. |
+| **New journeys** | Blocked from publication until the batch audience is replaced. |
+| **Draft journeys** | Blocked from publication until the batch audience is replaced. |
+| **Duplicated journeys** | Blocked from publication until the batch audience is replaced. |
 
 
 ## Migration guide {#migration-paths}
