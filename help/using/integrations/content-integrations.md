@@ -66,7 +66,7 @@ Assets Essentials connects to Adobe Express and Adobe Photoshop Express in Adobe
 **[!DNL Adobe Experience Manager Assets]** offers two collaborative and centralized asset workspaces that extend your creative system and unify digital assets for experience delivery: 
 
 * **[!DNL Assets as a Cloud Service]** offers an easy-to-use cloud solution for efficient Digital Asset Management and Dynamic Media operations.
-* **[!DNL Assets Essentials]** is Assets as a Cloud Service lightweight solution for unified asset management and collaboration.
+* **[!DNL Assets Essentials]** is the Assets as a Cloud Service lightweight solution for unified asset management and collaboration.
 
 Learn more about [Journey Optimizer + Adobe Experience Manager Assets](../integrations/assets.md).
 
@@ -95,9 +95,9 @@ Learn more about [Journey Optimizer + Adobe Experience Manager Dynamic Media](..
 
 ## Adobe Stock {#integration-stock}
 
-The [!DNL Adobe Stock] and [!DNL Adobe Journey Optimizer] Email Designer integration plugin provides customers an easy way to navigate, license, and save imagery for use in message authoring.
+The [!DNL Adobe Stock] and [!DNL Adobe Journey Optimizer] Email Designer integration plugin provides customers with an easy way to navigate, license, and save imagery for use in message authoring.
 
-With [!DNL Adobe Journey Optimizer], you can upload images to your emails directly from [!DNL Adobe Stock] and add it to your **[!UICONTROL Assets]** folder using the **[!UICONTROL Find Adobe Stock photos]** option. In addition, the **[!UICONTROL Find Similar Stock photos]** option helps you find images that match the content, color, and composition of the asset used in your delivery.
+With [!DNL Adobe Journey Optimizer], you can upload images to your emails directly from [!DNL Adobe Stock] and add them to your **[!UICONTROL Assets]** folder using the **[!UICONTROL Find Adobe Stock photos]** option. In addition, the **[!UICONTROL Find Similar Stock photos]** option helps you find images that match the content, color, and composition of the asset used in your delivery.
 
 Learn more about [Journey Optimizer + Stock](../integrations/stock.md).
 
@@ -113,8 +113,8 @@ Learn more about [Journey Optimizer + Adobe Express](../integrations/express.md)
 
 ## GenStudio for performance marketing
 
-Adobe GenStudio for Performance Marketing is a generative AI-first application that lets marketing teams create their own ads and emails to drive impactful, personalized marketing campaigns that adhere to your brand standards and complies with your enterprise policies. By leveraging Adobe AI technology, it provides a comprehensive suite of tools that simplify the complexities of content creation and management so that creatives can focus on innovation.
+Adobe GenStudio for Performance Marketing is a generative AI-first application that lets marketing teams create their own ads and emails to drive impactful, personalized marketing campaigns that adhere to your brand standards and comply with your enterprise policies. By leveraging Adobe AI technology, it provides a comprehensive suite of tools that simplify the complexities of content creation and management so that creatives can focus on innovation.
 
-To enhance marketing efficiciency and to maintain brand consistency, you can seamlessly integrate [!DNL **GenStudio for Performance Marketing**] experiences with [!DNL **Adobe Journey Optimizer**]. This enable you to leverage [!DNL GenStudio]'s AI-power content creation alongside [!DNL Journey Optimizer]'s advanced orchestration capabilities.
+To enhance marketing efficiency and to maintain brand consistency, you can seamlessly integrate [!DNL **GenStudio for Performance Marketing**] experiences with [!DNL **Adobe Journey Optimizer**]. This enables you to leverage [!DNL GenStudio]'s AI-powered content creation alongside [!DNL Journey Optimizer]'s advanced orchestration capabilities.
 
 Learn more about [Journey Optimizer + GenStudio for Performance Marketing](../integrations/genstudio.md).

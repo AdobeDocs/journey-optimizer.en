@@ -42,7 +42,7 @@ Use this page as a quick router — scan for your goal and jump straight to the 
 >
 >For step-by-step implementation samples, see the [Journey use cases library](../building-journeys/jo-use-cases.md).
 
-Where an end-to-end tutorial isn't available for a specific scenario, the link takes you to the best current starting point to learn the capability and begin.
+Where an end-to-end tutorial is not available for a specific scenario, the link takes you to the best current starting point to learn the capability and begin.
 
 AI is built into many of these capabilities — look for the **(AI)** tag in the tables below. The conversational [AI Assistant](ai-features.md#ai-assistant) can also answer product questions and surface operational insights about your journeys at any time. For the full set of intelligent features, see [Work with AI](ai-features.md).
 

@@ -1,7 +1,7 @@
 ---
 solution: Journey Optimizer
 product: journey optimizer
-title: Troubleshoot your journey
+title: Troubleshoot your journeys
 description: Learn how to troubleshoot your journey
 feature: Journeys, Monitoring
 topic: Content Management
@@ -63,10 +63,10 @@ Explore the pages below to dive into specific troubleshooting topics:
     </td>
     <td>
     <a href="../building-journeys/troubleshooting-execution.md"><img src="../assets/do-not-localize/ao-audiences.jpeg"></a>
-    <div><strong>Troubleshoot journey execution</strong><br/> Understand how to troubleshoot journey events, check if profiles entered your journey, how they navigate through it, and if messsages are sent.</div>
+    <div><strong>Troubleshoot journey execution</strong><br/> Understand how to troubleshoot journey events, check if profiles entered your journey, how they navigate through it, and if messages are sent.</div>
     </td>
     <td>
-    <a href="../building-journeys/troubleshooting-inbound.md""><img src="../assets/do-not-localize/in-app.jpg"></a>
+    <a href="../building-journeys/troubleshooting-inbound.md"><img src="../assets/do-not-localize/in-app.jpg"></a>
     <div><strong>Troubleshoot inbound actions</strong><br/>Learn how to debug issues related to inbound actions in a journey, in order to help you identify and resolve them on your own.</div>
     </td>
     <td>

@@ -101,7 +101,7 @@ After defining the request, configure how it authenticates and behaves, and shap
 
     * **[!UICONTROL No Authentication]**: For open APIs that do not require any credentials.
 
-    * **[!UICONTROL API key]**: Authenticate requests using a static API key. Enter your **[!UICONTROL API Key Name ​]**, **[!UICONTROL API Key Value ​]** and specify your **[!UICONTROL Location]**.
+    * **[!UICONTROL API key]**: Authenticate requests using a static API key. Enter your **[!UICONTROL API Key Name]**, **[!UICONTROL API Key Value]** and specify your **[!UICONTROL Location]**.
 
     * **[!UICONTROL Basic Auth]**: Use standard HTTP Basic Authentication. Enter **[!UICONTROL Username]** and **[!UICONTROL Password]**.
 
@@ -127,7 +127,7 @@ After defining the request, configure how it authenticates and behaves, and shap
 
 1. Choose the **[!UICONTROL Response type]** between **JSON** and **HTML**.
 
-1. With the **[!UICONTROL Response payload]** field, you can decide which fields of the sample output needs to be used for message personalization. 
+1. With the **[!UICONTROL Response payload]** field, you can decide which fields of the sample output need to be used for message personalization. 
 
     Click the ![edit](assets/do-not-localize/Smock_Edit_18_N.svg) icon and paste a sample JSON response payload to automatically detect data types.
 
@@ -189,7 +189,7 @@ At send time, responses from the external API may be up to **4 MB** by default. 
 
 Calls honor the **throttling** rate you configured: Journey Optimizer schedules attempts up to that limit even when the external system is down or returning errors. If **cache** is enabled, only **successful** responses are stored and reused until the cache **TTL** you defined expires; failed responses are never cached.
 
-Each queued message also carries a validity window (TTL). If processing falls behind and a message sits past that window, the system **discards** it and emits a **`MessageValidityExclusion`** event so stale work clears from the queue and resources stay available..
+Each queued message also carries a validity window (TTL). If processing falls behind and a message sits past that window, the system **discards** it and emits a **`MessageValidityExclusion`** event so stale work clears from the queue and resources stay available.
 
 **See also**
 

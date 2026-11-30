@@ -59,7 +59,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-This page introduces Adobe Journey Optimizer: what it is, who it's for, its key capabilities, and how it fits into the Adobe Experience Platform architecture. It is the recommended starting point for new users.
+This page introduces Adobe Journey Optimizer: what it is, who it is for, its key capabilities, and how it fits into the Adobe Experience Platform architecture. It is the recommended starting point for new users.
 
 ## What is [!DNL Adobe Journey Optimizer]?{#about-ajo}
 
