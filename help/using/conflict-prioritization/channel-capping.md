@@ -88,7 +88,7 @@ To create a channel rule set, follow these steps :
 
    The expiry of the counter for each period is as follows:
 
-   * **[!UICONTROL Hourly]** - The frequency cap is valid for the selected number of hours. The counter automatically resets at the beginning of each time window. For a 1-hour frequency cap, it resets every hour, coinciding with the end of a UTC hour.
+   * **[!UICONTROL Hourly]** - The frequency cap is valid for the selected number of hours. The counter automatically resets at the beginning of each time window. For a 1-hour frequency cap, it resets every hour, coinciding with the end of a UTC hour. For caps of several hours, the time windows are fixed and start at the hour (UTC) when the rule was created. For example, with a 6-hour cap on a rule created at 22:21 UTC, the windows are 22:00-04:00, 04:00-10:00, 10:00-16:00 and 16:00-22:00 UTC, so two emails sent at 14:25 and 16:45 UTC can both be delivered.
    * **[!UICONTROL Daily]** - The daily frequency cap is valid for the day until 23:59:59 UTC and resets to 0 at the start of the next day.
    * **[!UICONTROL Weekly]** - The frequency cap is valid until Saturday 23:59:59 UTC of that week. The expiry date applies regardless of when the rule was created. For example, if the rule is created on Thursday, this rule is valid until Saturday at 23:59:59.
    * **[!UICONTROL Monthly]** - The frequency cap is valid until the last day of the month at 23:59:59 UTC. For example, the monthly expiration for January is 01-31 23:59:59 UTC.
