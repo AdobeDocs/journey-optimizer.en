@@ -41,7 +41,7 @@ level_v2:
 
 ## Overview {#inbound-simulation-overview}
 
-Inbound experience simulation lets you validate personalized inbound experiences for an **Action campaign** with simulated users before the campaign is live. Use it to verify targeting, decisioning, rendered content, and troubleshoot behavior across web and mobile preview paths.
+Inbound experience simulation lets you validate personalized inbound experiences for an **Action campaign** with simulated users (temporary profile-like entities you define for the simulation) before the campaign is live. Use it to verify targeting, decisioning, rendered content, and troubleshoot behavior across web and mobile preview paths.
 
 When simulation mode starts, the campaign enters the **[!UICONTROL Simulation]** status. You can navigate away and return later while simulation remains active, and campaign content and configuration are locked for editing (similar to a published state). Simulated experiences are not exposed to your production audience.
 
@@ -83,6 +83,6 @@ To enter simulation mode:
     | ![Open link button](assets/simulation-action-open.png) | Open the generated link in a browser to preview the inbound experience for that simulated user. |
     | ![Copy link button](assets/simulation-action-copy.png) | Copy the generated link so you can share it or paste it into another browser or device. |
     | ![QR code button](assets/simulation-action-qr.png) | Open the QR code (if available for the channel), select **[!UICONTROL iOS]** or **[!UICONTROL Android]**, scan the code with your device camera, and enter the displayed code when prompted. |
-    | ![More actions button](assets/simulation-action-more.png) | Open additional options to **[!UICONTROL Open assurance session]** or **[!UICONTROL New assurance session]** and continue troubleshooting in the Assurance user interface. |
+    | ![More actions button](assets/simulation-action-more.png) | Open additional options to **[!UICONTROL Open assurance session]** or **[!UICONTROL New assurance session]** and continue troubleshooting in the Assurance user interface. [Assurance](https://experienceleague.adobe.com/en/docs/experience-platform/assurance/tutorials/using-assurance){target="_blank"} is an Adobe Experience Platform tool to inspect and validate how experiences are delivered. Your app must first be set up for Assurance. See [Implement Assurance](https://experienceleague.adobe.com/en/docs/experience-platform/assurance/tutorials/implement-assurance){target="_blank"}. |
 
 1. You can leave simulation mode at any time by clicking **[!UICONTROL Stop simulation]** in the campaign action bar, for example if you need to go back and edit the campaign.
