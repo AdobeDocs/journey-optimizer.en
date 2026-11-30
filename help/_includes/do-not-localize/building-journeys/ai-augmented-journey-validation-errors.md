@@ -112,6 +112,17 @@ Note the error code, the message, the request ID, and the campaign, journey, or 
 * Support options when an error persists: Getting support (building-journeys/error-codes-reference.md#getting-support)
 * Contacting Adobe Support: Support ticket guidelines (start/user-interface.md#support-ticket-guidelines)
 
+**Personas:**
+
+* **marketer:** Can select Validate in the journey header, or try to test or publish a journey, and see any errors listed in the Alerts panel. Can select the activity concerned on the canvas and fix its configuration, since most messages name that activity. Can add an Event, Business event, Read audience, or Audience qualification activity as the first activity of the journey to fix AJOJAS-1000-400. Can fix AJOJAS-4002-403 on a live journey by creating a new version, editing it, and publishing it. The page states that only activity labels and descriptions, and the journey name and description, can be changed on a live journey. Where: "FAQ".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Select Validate in the journey header to check the journey and list any errors in the Alerts panel.
+* **Success check:** The Alerts panel lists any errors, and most messages name the activity concerned.
+* **Next:** For the other error code prefixes: error codes reference (building-journeys/error-codes-reference.md); If the error persists after the listed steps, contact your administrator for a permission or access error, or Adobe Support with the noted details: contact Adobe Support (start/user-interface.md)
+
 +++
 
 <!-- ai-section-version: 1 | source-hash: 2967f3a6 -->

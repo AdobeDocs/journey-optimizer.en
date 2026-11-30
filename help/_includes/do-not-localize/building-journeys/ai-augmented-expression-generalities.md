@@ -45,4 +45,15 @@ For complete understanding, this information should be combined with the documen
 * **Q: What type must a condition expression return?** — A boolean.
 * **Q: What return type is required for a custom Wait activity timer expression?** — `dateTimeOnly`.
 
+**Personas:**
+
+* **developer:** Can write Advanced expression editor expressions that are evaluated from left to right, with multiplications and divisions taking priority over additions and subtractions. Can use parentheses to make a complex expression more readable and to define the evaluation order and associativity. Can write all operators in lowercase, as they should be: `<expression1>` and `<expression2>` is valid, whereas `<expression1>` AND `<expression2>` is not. Can use function names, which are all case sensitive: `inAudience()` is valid, whereas `INAUDIENCE()` is not. Can author field references and constant values, which are case sensitive and are not built-in elements of the language. Can match the returned expression type to the editor usage: boolean for a condition, dateTimeOnly for a custom timer, Any for action parameters mapping. The page states that parentheses must be added to delimit the operations to impose a specific order: `(4 + 2) * 10` evaluates to 60, whereas `4 + 2 * 10` evaluates to 24. Where: "Advanced expression editor syntax".
+
+**Onboarding:**
+
+* **Level:** Experienced
+* **First minimal step:** Add parentheses to delimit the operations to impose a specific order, for example `(4 + 2) * 10`.
+* **Success check:** The expression `(4 + 2) * 10` evaluates to 60 because the parentheses change the priority, whereas `4 + 2 * 10` evaluates to 24.
+* **Next:** When using the Advanced expression editor, to which the syntax basics of this page apply: Advanced expression editor (building-journeys/expression/expressionadvanced.md)
+
 +++

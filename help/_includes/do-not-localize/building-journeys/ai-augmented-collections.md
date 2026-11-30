@@ -43,4 +43,16 @@ For complete understanding, this information should be combined with the documen
 * **Q: How do I test a collection in journey test mode?** — Use code view mode in the test interface. Note that business events do not support code view, so only single-element collections can be tested in that context.
 * **Q: What field types are supported for collections?** — listString, listInteger, listDecimal, listBoolean, listDateTime, listDateTimeOnly, listDateOnly, and listObject are all supported.
 
+**Personas:**
+
+* **developer:** Can pass simple collections or object collections in custom action parameters that are dynamically populated at runtime. Can paste a JSON payload example in the Action parameters section and adjust field types such as listString, listInteger or listObject. Can set an array such as `products` as a variable to pass objects dynamically. Can define the array parameter in a journey with the advanced expression editor, and manipulate its data with functions such as filter and intersect. Can type the corresponding field name from the source XDM schema for each object field, which is not needed if the names are identical. The page states that nested arrays in request payloads are only supported when they contain a fixed number of items. Where: "General procedure".
+
+**Onboarding:**
+
+* **Level:** Experienced
+* **First minimal step:** In the Action parameters section of your custom action, paste the JSON example.
+* **Success check:** When `products` is set as a variable, all the object fields included in the object are set to variables automatically.
+* **Previous:** To create and configure a custom action: Configure your custom actions (action/about-custom-action-configuration.md)
+* **Next:** To use custom actions in your journeys: Use custom actions (building-journeys/using-custom-actions.md)
+
 +++

@@ -64,13 +64,13 @@ You can pause your live journeys, perform all changes needed, and resume them ag
 
 Pause and resume journeys give journey practitioners greater control and flexibility by allowing live journeys to be temporarily suspended without disrupting customer experience. When paused, no communications are sent, and profiles remain in a suspended state until the journey is resumed.
 
-This capability reduces the risk of sending unintended messages during errors or updates (eg: change on message content), supports safer journey management, and increases practitioner confidence. Visibility into paused journeys and their status directly in the UI further enhances transparency and operational agility.
+This capability reduces the risk of sending unintended messages during errors or updates (e.g., change on message content), supports safer journey management, and increases practitioner confidence. Visibility into paused journeys and their status directly in the UI further enhances transparency and operational agility.
 
 >[!CAUTION]
 >
 >* Permissions to pause and resume journeys are restricted to users with the **[!DNL Publish journeys]** high-level permission. Learn more about managing [!DNL Journey Optimizer] users' access rights in [this section](../administration/permissions-overview.md).
 >
->* Before starting using the pause/resume capability, [read out the Guardrails and limitations](#journey-pause-guardrails).
+>* Before you start using the pause/resume capability, [read out the Guardrails and limitations](#journey-pause-guardrails).
 
 
 ## How to pause a journey {#journey-pause-steps}
@@ -109,14 +109,14 @@ From the list of your journeys, you can pause one or several **Live** journeys. 
 
 When a journey is paused, fresh entrances are always discarded, irrespective of Hold / Discard mode.
 
-When a journey is paused, profile management and activity execution depends on the activity. Behaviors are detailed below. For a complete understanding, see also this [End to end sample](#journey-pause-sample).
+When a journey is paused, profile management and activity execution depend on the activity. Behaviors are detailed below. For a complete understanding, see also this [End to end sample](#journey-pause-sample).
 
 
 | Journey Activity          | When the journey is in pause                        |
 |-------------------------|--------------------------------------------------|
 | [Audience Qualification](audience-qualification-events.md)        | <ul> <li>At the first node in the canvas: Any profile qualification to the audience is discarded </li><li>In other nodes: Same behavior as in a live journey, however if the audience qualification is after an <strong>Action</strong> activity and the user is paused on that action, the audience qualification is discarded. </li></ul>                |
 | [Unitary Event](general-events.md)      | <ul> <li>At the first node in the canvas: The event is discarded</li><li>In other nodes: Same behavior as in a live journey, however if the event is after an <strong>Action</strong> activity and the user is paused on that action, the event is discarded. </li></ul>|
-| [Read Audience](read-audience.md)     |   Same behavior as in a live journey, with a few specificities: <ol> <li> If <strong>Pause</strong> was pressed after the <strong>Read audience</strong> activity had started, profiles which have entered the journey will continue (until the next <strong>Action</strong> activity). As journey reads audiences at a certain speed, if the complete audience has not entered yet, remaining profiles in the queue will be discarded.</li><li> For single executions: No error will be shown at resume time if the scheduled date was before the resume date. That schedule would be ignored.</li><li>For incremental journeys: <ul><li>If pause happens before the first occurence then on resume the complete audience would be played. </li><li>If pause happens, for instance, on the 4th day of a daily recurrence and journey remains paused until the 9th day then on resume all the profiles that have entered from 4th-9th would be included  </li></ul></ol>|
+| [Read Audience](read-audience.md)     |   Same behavior as in a live journey, with a few specificities: <ol> <li> If <strong>Pause</strong> was pressed after the <strong>Read audience</strong> activity had started, profiles which have entered the journey will continue (until the next <strong>Action</strong> activity). As the journey reads audiences at a certain speed, if the complete audience has not entered yet, remaining profiles in the queue will be discarded.</li><li> For single executions: No error will be shown at resume time if the scheduled date was before the resume date. That schedule would be ignored.</li><li>For incremental journeys: <ul><li>If pause happens before the first occurrence then on resume the complete audience would be played. </li><li>If pause happens, for instance, on the 4th day of a daily recurrence and journey remains paused until the 9th day then on resume all the profiles that have entered from 4th-9th would be included  </li></ul></li></ol>|
 | [Reaction](reaction-events.md)      | Same behavior as in a live journey, however if the reaction is after an <strong>Action</strong> activity and the user is paused on that action, the reaction event is discarded.    |
 | [Wait](wait-activity.md)             | Same behavior as in a live journey |
 | [Optimize](optimize.md)  | Same behavior as in a live journey |
@@ -137,7 +137,7 @@ Learn how to troubleshoot discards in [this section](#discards-troubleshoot).
 >title="Resume your journey"
 >abstract="Resuming a paused journey allows new profiles to enter again. If profiles were waiting during the pause, they will continue their journey. Ideal for safely restarting journeys after updates or pauses."
 
-Paused journeys are automatically resumed at the end of the maximum pause period of 14 days. They can be resumed manually at any time. Resume a paused journey allows new profiles to enter again. If profiles were waiting during the pause, they will continue their journey. Ideal for safely restarting journeys after updates or pauses.
+Paused journeys are automatically resumed at the end of the maximum pause period of 14 days. They can be resumed manually at any time. Resuming a paused journey allows new profiles to enter again. If profiles were waiting during the pause, they will continue their journey. Ideal for safely restarting journeys after updates or pauses.
 
 To resume a paused journey, and start listening to journey events again, follow these steps:
 
@@ -181,7 +181,7 @@ This information is useful for troubleshooting, auditing, or sharing with suppor
 
 ## Apply an exit criteria in a paused journey {#journey-exit-criteria}
 
-When a journey is paused, you can apply an exit criteria based on profile attributes. This filter enables the exclusion of profiles that match the defined expression at resume time. Once the Profile Attribute-based exit criteria is set, it will be enforced on action nodes, even for new profiles entrance. Existing profiles matching the criteria and new profiles entering the journey will be excluded from the journey **on the next action node** they encounter. 
+When a journey is paused, you can apply an exit criteria based on profile attributes. This filter enables the exclusion of profiles that match the defined expression at resume time. Once the Profile Attribute-based exit criteria is set, it will be enforced on action nodes, even for new profile entrances. Existing profiles matching the criteria and new profiles entering the journey will be excluded from the journey **on the next action node** they encounter. 
 
 For example, to exclude all French customers from a paused journey, follow these steps:
 
@@ -201,7 +201,7 @@ For example, to exclude all French customers from a paused journey, follow these
 
 1. [Resume the journey](#journey-resume-steps).
     
-    At resume time, all profiles with the country attribute set to France will automatically be excluded from the journey at the next action node. Any new profiles with the country attribute set to France trying to enter the journey is also blocked at the next action node.
+    At resume time, all profiles with the country attribute set to France will automatically be excluded from the journey at the next action node. Any new profiles with the country attribute set to France trying to enter the journey are also blocked at the next action node.
 
 Be aware that profile exclusions for profiles currently in the journey and for new profiles will only occur **when they reach an action node**.
 
@@ -224,15 +224,15 @@ Be aware that profile exclusions for profiles currently in the journey and for n
 * For journeys that include [inbound activities](../channels/gs-channels.md#inbound-channels) (e.g., in-app, web, etc.), pausing the journey does not interrupt communications that have already been triggered. If a profile has qualified for an inbound activity before the pause, the corresponding message will still be delivered. To fully stop all inbound communications, you must stop the journey.
 * Pausing a journey does not cancel a Custom Action request that has already been dispatched for execution. Profiles that have not yet reached the next Action node are held or discarded there, according to the pause option selected. For example, a Custom Action request already sent to an external endpoint may still be processed and may trigger a push notification after the pause. To halt further journey processing, stop the journey. Stopping terminates profiles' progression through the journey; it should not be understood to recall requests already dispatched to an external endpoint.
 * Paused journeys are counted towards live journey quota
-* Profiles that had entered journey but were discarded during the pause would still be counted as engageable profiles
+* Profiles that had entered the journey but were discarded during the pause would still be counted as engageable profiles
 * Paused journeys are considered in all business rules, in the same way as if they were live
-* Journey global timeout still applies for paused journeys. For instance, if a profile was in a journey for 90 days and the journey is paused, this profile will still exit the journey on the 91th day
+* Journey global timeout still applies for paused journeys. For instance, if a profile was in a journey for 90 days and the journey is paused, this profile will still exit the journey on the 91st day
 * Profiles are **discarded** in a paused journey when they reach an action activity. If they stay on a wait during the time a journey is paused and exit that wait after it has resumed, they will continue the journey and not be discarded. [See the end-to-end sample](#journey-pause-sample)
 * Resume events triggered when a journey is resumed are technical events. They are counted toward the technical events quota of 5,000 events per second, which is independent from the quota of the other event types. [Learn more about event throughput limits](../event/about-events.md#event-throughput)
 * When profiles hold in a paused journey, at resume time, profile attributes are refreshed
 * Conditions are still executed in paused journeys so if a journey has been paused because of data quality issues, any condition prior to an action node can be evaluated with wrong data
 * Profiles that have already passed through an **Optimize** activity before the journey was paused keep the path assignment made at that time. This assignment is not re-evaluated retroactively, even if the underlying audience or criteria definition changes during the pause. Only profiles that reach the activity after the journey resumes are evaluated against the latest definition.
-* For incremental audience based **Read audience** journeys, paused duration is taken into consideration. This is not the case for audience qualification or event-based journeys (if an audience qualification or an event are received during a pause, and they are the first activity in the journey, those events are discarded)
+* For incremental audience based **Read audience** journeys, paused duration is taken into consideration. This is not the case for audience qualification or event-based journeys (if an audience qualification or an event is received during a pause, and they are the first activity in the journey, those events are discarded)
 * If profiles are held in a journey and this journey automatically resumes after a few days, profiles continue the journey and are not dropped. If you want to drop them, you must stop the journey
 * In paused journeys, alerts do not fire for [batch segment alerting](../reports/alerts.md#alert-read-audiences)
 * There are no audit logs in the system when after 14 days pause state of the journey is terminated
@@ -245,13 +245,13 @@ Be aware that profile exclusions for profiles currently in the journey and for n
 
 ## End-to-end sample {#journey-pause-sample}
 
-Let's take the example of the journey below:
+Let us take the example of the journey below:
 
 ![Sample of a journey](assets/pause-journey-sample.png){zoomable="yes"}
 
 When pausing this journey, you select if profiles are **Discarded** or **Hold**, and then profile management is the following:
 
-1. **AddToCart** activity:  all new profiles entrances are blocked. If a profile has already entered the journey before a pause, they continue up to the next action node.
+1. **AddToCart** activity:  all new profile entrances are blocked. If a profile has already entered the journey before a pause, they continue up to the next action node.
 1. **Wait** activity: profiles continue to wait normally on the node and will exit it, even if the journey is in pause.
 1. **Optimize (Condition)**: profiles continue to go through conditions and move to the right branch, based on the expression defined on the condition.
 1. **Push**/**Email** activities: during a paused journey, profiles start waiting or get discarded (based on the choice made by the user at the time of pause) on the next action node. So profiles will start waiting or get discarded there.

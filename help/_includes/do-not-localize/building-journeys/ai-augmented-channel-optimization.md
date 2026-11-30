@@ -9,39 +9,82 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how channel optimization selects an outbound channel for each customer in a journey or campaign using manual priority, profile preferences, or AI propensity scores.
+* **TL;DR:** Channel optimization lets you add multiple outbound channels (Email, Push, Mobile message) to a single journey or campaign action and have Journey Optimizer automatically select the best one for each customer at send time, using manual ranking, profile preferences, or AI-powered propensity scores.
 
 **Intents:**
-* Configure multiple outbound channels in a journey or campaign action
-* Select a channel optimization method
-* Define channel priority and understand fallback behavior
-* Validate and test a journey before publication
+
+* Use channel optimization in a journey or a campaign.
+* Set the channel optimization method in the Channel optimization section: Manual priority, Customer profile attribute, or AI optimized.
+* Set the fallback channel order for the manual ranking and customer preference methods by dragging and dropping the channels into the desired order.
+* Understand when a channel is considered unavailable and which channel Journey Optimizer falls back to in each mode.
+* Check the guardrails and limitations of channel optimization, such as supported channels, quiet hours, Send-Time Optimization and reaction events.
 
 **Glossary:**
-* **Channel optimization**: Selects the best outbound channel for each customer at send time *(product-specific)*
-* **[!UICONTROL Manual priority]**: The default mode; selects the first opted-in channel that is not frequency-capped from the configured channel order *(product-specific)*
-* **[!UICONTROL Customer profile attribute]**: Selects a channel using the profile's declared preference in the `preferred` attribute; supported values are `email`, `push`, and `sms` *(product-specific)*
-* **[!UICONTROL AI optimized]**: Selects the channel with the highest predicted propensity based on historical engagement; scores are stored in the customer profile *(product-specific)*
+
+* **Channel optimization** *(product-specific)*: Instead of choosing one channel upfront or messaging customers across all channels at once, the system picks the highest-ranked channel each customer is opted into and falls back gracefully when that channel is unavailable.
+* **Manual priority** *(product-specific)*: The default channel optimization mode. You define the preferred channel order directly in the action, and Journey Optimizer delivers through the first channel in your list that the customer is opted into and is not frequency-capped.
+* **Customer profile attribute** *(product-specific)*: The mode in which Journey Optimizer reads the customer's declared preferred channel from their profile, using the `preferred` attribute in the Consents and Preferences XDM field group. Supported values are `email`, `push`, and `sms`.
+* **AI optimized** *(product-specific)*: The mode in which Journey Optimizer uses a machine learning model that computes a per-channel propensity score for each customer based on their historical engagement (opens, clicks). Scores are stored in the customer's profile and the channel with the highest predicted propensity is selected at send time. When a customer has insufficient engagement history, the system falls back to a randomly available channel.
+* **Fallback** *(product-specific)*: Regardless of the optimization mode, Journey Optimizer falls back to the next available channel when the top-ranked channel cannot be used. A channel is considered unavailable when any of the following conditions apply: the customer is not opted into the channel, the channel is not configured in the action, the channel has reached its frequency cap, or the customer's profile preference or AI model score for that channel is not populated. Under the Manual priority and Customer profile attribute modes, fallback follows the marketer's configured channel priority list. Under AI optimized, fallback selects a random available channel.
 
 **Guardrails:**
-* Channel optimization is in Limited Availability; access requires contacting an Adobe representative.
-* Only native Email, Push, and Mobile message channels are supported; execution through custom actions is not supported.
-* A single journey action or campaign supports up to three outbound channels (hard limit), with only one action per channel type.
-* AI ranking optimizes for engagement clicks, not orders or revenue, and requires click tracking for all configured channels.
-* Quiet hours priority is Mobile messaging, then Push, then Email. Separate journey actions are required for different quiet hours settings per channel.
-* Send-Time Optimization and channel optimization cannot be enabled together on the same action.
-* Reaction events currently reference only the first channel in a multi-channel action.
-* For journeys, validation and error resolution precede testing; publication requires completed testing and current, passed validation.
+
+* **Supported channels:** Only native Email, Push, and Mobile message channels are supported. Other outbound channels such as WhatsApp are not supported. Channel optimization requires the use of Journey Optimizer's native email, push, and mobile messaging capabilities; execution through custom actions is not supported.
+* You can add up to three outbound channels (Email, Push, Mobile message) to a single journey action or campaign.
+* Only one action per channel type is supported in a single multi-channel action. For example, you cannot add two separate actions for the Email channel with different configurations.
+* **AI optimization metric:** The AI model optimizes for engagement (clicks) only. It does not optimize for orders, revenue, or other business metrics. If optimization for orders or revenue is required, a custom model can be trained offline by your data science team and applied via the customer profile attribute feature.
+* **Click tracking required for AI ranking:** When using AI model-based ranking, click tracking must be enabled for all configured channels. The model relies on click data to compute propensity scores; if tracking is disabled, the AI ranking mode cannot function correctly.
+* **Quiet hours:** When multiple channels are combined in a single action, quiet hours are applied based on channel priority: Mobile messaging takes precedence, followed by Push, then Email. To use different quiet hours settings per channel, create separate journey actions rather than combining channels in a single action. Support for per-channel quiet hours settings is planned for the General Availability release.
+* **Send-Time Optimization incompatibility:** Currently Send-Time Optimization and channel optimization cannot be used together; choose one or the other. The UI prevents enabling both features simultaneously on the same action.
+* **Reaction events:** Reaction events on the journey canvas currently reference only the first channel in a multi-channel action. Support for selecting any valid reaction event when multiple channels are present is planned for the General Availability release.
+
+**Prerequisites and permissions:**
+
+* Channel optimization is currently available to a limited set of organizations (Limited Availability). To gain access, contact your Adobe representative.
 
 **Terminology:**
-* Do not confuse: **[!UICONTROL Manual priority]** and **[!UICONTROL Customer profile attribute]** use the configured priority list for fallback; **[!UICONTROL AI optimized]** selects a random available fallback channel.
-* A channel is unavailable when the customer is not opted in, the channel is not configured, its frequency cap is reached, or the profile preference or AI model score is not populated.
+
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
+* Canonical name: Send-Time Optimization — Acronym: STO
+* Canonical name: Experience Data Model — Acronym: XDM
+* Canonical name: Mobile message — variants: Mobile messaging, SMS
+* Canonical name: Manual priority — variants: Manual ranking
+* Canonical name: Customer profile attribute — variants: Customer preference
+* Canonical name: AI optimized — variants: AI model-based ranking, AI ranking
 
 **FAQ:**
-* **Q: What happens when the preferred channel is unavailable?** - Journey Optimizer uses the configured fallback list for **[!UICONTROL Customer profile attribute]**.
-* **Q: What happens when there is insufficient engagement history for AI ranking?** - The system falls back to a randomly available channel.
-* **Q: Can I optimize for revenue using the AI model?** - The AI model optimizes for clicks only. A custom model can be trained offline and applied through the customer profile attribute feature.
+
+* **Which channels can I combine with channel optimization?** Only native Email, Push, and Mobile message channels are supported. Other outbound channels such as WhatsApp are not supported, and execution through custom actions is not supported.
+* **Which channel optimization method should I use?** Use Manual priority when you have a clear, consistent channel preference and do not need per-profile personalization. Use Customer profile attribute when customers have explicitly stated their preferred communication channel. Use AI optimized to let AI infer the most effective channel for each customer without any manual configuration.
+* **What happens if the preferred channel is unavailable with Customer profile attribute selected?** If the preferred channel is unavailable (not configured, not opted-in, or frequency-capped), Journey Optimizer falls back to the next channel in your configured fallback list.
+* **Can the AI model optimize for orders or revenue?** No. The AI model optimizes for engagement (clicks) only. If optimization for orders or revenue is required, a custom model can be trained offline by your data science team and applied via the customer profile attribute feature.
+* **Can I use Send-Time Optimization and channel optimization together?** No. Currently they cannot be used together, and the UI prevents enabling both features simultaneously on the same action.
+* **How are quiet hours applied when multiple channels are combined in a single action?** Quiet hours are applied based on channel priority: Mobile messaging takes precedence, followed by Push, then Email. To use different quiet hours settings per channel, create separate journey actions.
+
+**Related pages:**
+
+* To enable click tracking in email for AI model-based ranking: Learn how to enable click tracking in email (email/message-tracking.md)
+* For Send-Time Optimization: Send-Time Optimization (building-journeys/send-time-optimization.md)
+* To start a journey with an event: Event (building-journeys/general-events.md)
+* To start a journey with a Read Audience activity: Read Audience (building-journeys/read-audience.md)
+* To create an Action campaign: Create an Action campaign (campaigns/create-campaign.md)
+* To test a journey before publishing it: testing (building-journeys/choose-validation-method.md)
+* To publish the journey: publish the journey (building-journeys/publish-journey.md)
+* For journey validation: Learn about journey validation (building-journeys/publish-journey.md)
+* To review and activate a campaign: review and activate (campaigns/review-activate-campaign.md)
+
+**Personas:**
+
+* **marketer:** Can add up to three outbound channels (Email, Push, Mobile message) to a single journey action or campaign. Can set the channel optimization method to Manual priority, Customer profile attribute, or AI optimized in the Channel optimization section. Can set the fallback channel order for the manual ranking and customer preference methods by dragging and dropping the channels. Can select Customer profile attribute so Journey Optimizer reads the `preferred` attribute, with supported values `email`, `push`, and `sms`. The page states that Send-Time Optimization and channel optimization currently cannot be used together. Where: "Use channel optimization in a journey or a campaign".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Start your journey with an Event or a Read Audience activity, or create an Action campaign.
+* **Success check:** For a journey, validation is current and passed after selecting Validate in the journey header and resolving any errors.
+* **Previous:** To start a journey with an Event activity before adding the Action activity: Event (building-journeys/general-events.md); To create an Action campaign before navigating to its Actions tab: Create an Action campaign (campaigns/create-campaign.md)
+* **Next:** When testing is complete and validation is current and passed for the journey: publish the journey (building-journeys/publish-journey.md); For a campaign, to review and activate it after the channel optimization steps: review and activate (campaigns/review-activate-campaign.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: c06ee19a -->
+<!-- ai-section-version: 1 | source-hash: a0e9a42c -->

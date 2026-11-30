@@ -72,7 +72,7 @@ topic_v2:
 >additional-url="https://experienceleague.adobe.com/en/docs/journey-optimizer/using/orchestrate-journeys/create-journey/journey-gs" text="Create your first journey"
 
 
-[!DNL Adobe Journey Optimizer] empowers you to create personalized, multistep customer journeys that adapt in real-time to your audience's behavior and needs. Using an intuitive drag-and-drop canvas, you can orchestrate messages and actions across multiple channels, leveraging contextual data and audience targeting for maximum impact.
+[!DNL Adobe Journey Optimizer] empowers you to create personalized, multistep customer journeys that adapt in real time to your audience's behavior and needs. Using an intuitive drag-and-drop canvas, you can orchestrate messages and actions across multiple channels, leveraging contextual data and audience targeting for maximum impact.
 
 This guide provides a clear roadmap to help you understand journey fundamentals, choose the right journey type for your use case, and confidently design journeys that deliver meaningful, timely customer experiences.
 
@@ -424,7 +424,7 @@ Get a visual introduction to journey components and learn the basics of building
 
 * **Orchestrated campaigns**: Multi-step batch workflows with complex segmentation using relational data (profiles + products/stores/bookings). All profiles processed together with exact pre-send counts. Best for seasonal promotions, product launches, campaigns requiring multi-entity data.
 
-**Key difference**: Journeys maintain individual customer state for real-time actions; Action and API-triggered campaigns deliver simple messages in batch; Orchestrated campaigns provide batch workflow canvas with multi-entity segmentation capabilities.
+**Key difference**: Journeys maintain individual customer state for real-time actions; Action and API-triggered campaigns deliver simple messages in batch; Orchestrated campaigns provide a batch workflow canvas with multi-entity segmentation capabilities.
 
 <!-- waiting for DOCAC-13912 - [See detailed comparison](#journeys-vs-campaigns) -->
 [Learn about Orchestrated campaigns](../orchestrated/gs-orchestrated-campaigns.md)
@@ -440,7 +440,7 @@ Use the [decision guide](journey-types-selection.md#decision-guide) or [comparis
 
 +++ Can I edit a live journey?
 
-You can edit limited elements (name, message content), but structural changes require creating a new version. [Learn about journey versions](publish-journey.md#journey-versions)
+No. A live journey cannot be edited. To make changes, create a new version of the journey. [Learn about journey versions](publish-journey.md#journey-versions)
 
 +++
 

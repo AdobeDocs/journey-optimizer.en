@@ -58,6 +58,18 @@ For complete understanding, this information should be combined with the documen
 * **Q: What should I do if an offer decision used in the journey changes?** — Unpublish the journey and republish it to incorporate the updated offer decision.
 * **Q: Is approval required before publishing?** — Only if your journey is subject to an approval policy; in that case, publishing submits the journey for approval instead of publishing it right away, and it is published automatically once an approver signs off.
 
+**Personas:**
+
+* **marketer:** Can select Validate in the journey header to check the journey configuration, including every message, then review errors and warnings in the Alerts panel. Can test the journey with Simulation, Test mode, or Dry run before selecting Publish, which moves the journey to the Live status. Can select Publish on a journey subject to an approval policy to submit it for approval; it is published automatically once an approver signs off. Can modify only the activity labels and descriptions, the journey name, and the journey description once a journey is published. Can select Create a new version in the latest version of a live journey to modify it. The page states that a journey with errors cannot be published. Where: "Publish your journey".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Select Validate in the journey header before testing, publishing, or requesting approval.
+* **Success check:** The journey moves to the Live status, becomes available for new profiles to enter, and switches to read-only mode.
+* **Previous:** Before publishing, to test the journey with persistent AEP test profiles: Test your journey (building-journeys/testing-the-journey.md); Before publishing, to test the journey with temporary simulated users: Journey simulation (building-journeys/simulate-journey-gs.md)
+* **Next:** For the exact definition of when a journey is considered finished: How journeys end (building-journeys/end-journey.md); To compare journey versions with AI in Coworker: Journey Version Comparison (building-journeys/journeys-coworker-skills.md)
+
 +++
 
 <!-- ai-section-version: 1 | source-hash: 324dbfe7 -->

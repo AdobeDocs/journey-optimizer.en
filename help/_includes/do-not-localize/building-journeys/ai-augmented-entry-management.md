@@ -56,4 +56,15 @@ For complete understanding, this information should be combined with the documen
 * **Q: What happens to throughput after a Wait activity with a fixed time?** — Multiple profiles may exit the wait simultaneously, potentially exceeding 20,000 TPS; relative-time Wait activities are recommended to avoid this.
 * **Q: Can a profile appear in a Business journey multiple times at the same time?** — Yes, but only in the context of different business events.
 
+**Personas:**
+
+* **marketer:** Can enable or disable reentrance in Unitary event and Audience qualification journeys. Can define the time to wait before a profile enters again in the Reentrance wait period field, displayed when Allow reentrance is activated. Can add a condition testing if the profile entered already, using profile or audience data, to fully disable reentrance after the reentrance period. Can allow multiple business event executions in a Business journey by activating the corresponding option in the Execution section of the journey properties. The page states that the Reentrance wait period is set to 5 minutes by default, with a maximum duration of 90 days. Where: "Unitary event and Audience qualification journeys".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Enable or disable reentrance in a Unitary event or Audience qualification journey, and define the Reentrance wait period if Allow reentrance is activated.
+* **Success check:** The Reentrance wait period field is displayed when the Allow reentrance option is activated.
+* **Next:** For practical guidance with real-world examples, such as welcome campaigns, abandoned cart recovery and loyalty programs, with complete entry and exit configuration examples: Journey entry and exit criteria guide (building-journeys/entry-exit-criteria-guide.md); For the options available for recurring Read audience journeys: Use an audience in a journey (building-journeys/read-audience.md)
+
 +++

@@ -9,47 +9,109 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page is the getting-started hub for Adobe Journey Optimizer journeys, explaining what journeys are, the four journey types, the six-step creation workflow, real-world use cases, and links to advanced capabilities.
+* **TL;DR:** This page introduces journeys in Adobe Journey Optimizer: how they compare with campaigns, the four journey types, the journey designer, the journey creation workflow, real-world use cases, journey capabilities, and where to get help.
 
 **Intents:**
 
-* Understand what journeys are and how they differ from campaigns and orchestrated campaigns
-* Choose the right journey type (Unitary, Read Audience, Audience Qualification, or Business event) for a use case
-* Follow the six-step journey creation workflow: Plan, Design, Validate and test, Publish, Monitor, Optimize
-* Use Simulation, Test mode, or Dry run to validate a journey before going live
-* Publish a journey and monitor performance through reports and alerts
-* Explore advanced capabilities such as expressions, timezone management, copy to sandbox, and throughput control
+* Decide when to use Journeys, Action and API-triggered campaigns, or Orchestrated campaigns.
+* Choose a journey type among Unitary, Read Audience, Audience Qualification, and Business event journeys, each designed for different entry mechanisms and business scenarios.
+* Build a journey in the journey designer: define entry points (through an event, audience segment, or audience qualification), send messages (email, push, SMS/RCS/MMS, in-app, web, and more, all designed in Journey Optimizer), add logic and conditions, use contextual data, connect external systems with custom actions, and add orchestration activities.
+* Follow the journey creation workflow: Plan, Design, Validate and test, Publish, Monitor, and Optimize.
+* Validate a journey (select **Validate** in the journey header, resolve any errors in the Alerts panel and validate again), then, after validation passes, test it with Journey Simulation, test mode, or dry run.
+* Monitor a journey (view journey reports and analytics; monitor entry, completion, and error rates; set up alerts for critical issues) and optimize it (analyze engagement metrics and conversion rates, test send-time optimization, create new journey versions with improvements, use AI-powered recommendations).
 
 **Glossary:**
 
-* **Journey**: An automated, multistep customer experience that orchestrates personalized interactions across channels in response to customer behavior, business events, or scheduled campaigns. *(product-specific)*
-* **Journey designer**: The visual drag-and-drop canvas in Adobe Journey Optimizer used to build and configure journey flows without writing code. *(product-specific)*
-* **Test mode**: A way to walk real, designated test profiles through the journey step by step. *(product-specific)*
-* **Dry run**: A way to execute the journey against real production data without sending communications or updating profiles. *(product-specific)*
-* **Journey Simulation**: A way to test journeys for fast iteration with temporary simulated users, with no test profiles needed. *(product-specific)*
-* **Orchestrated campaigns**: Multi-step batch workflows in Adobe Journey Optimizer that use relational data (profiles + products/stores/bookings) and process all profiles together with exact pre-send counts. *(product-specific)*
+* **Journeys** *(product-specific)*: Automated, multistep customer experiences that orchestrate personalized interactions across channels in response to customer behavior, business events, or scheduled campaigns, with 1:1 real-time orchestration where each profile travels through steps at their own pace.
+* **Action and API-triggered campaigns** *(product-specific)*: Simple message delivery to audiences, executing simultaneously to all profiles either on schedule or via API trigger.
+* **Orchestrated campaigns** *(product-specific)*: Multi-step batch workflows with complex segmentation using relational data (profiles + products/stores/bookings), where all profiles are processed together with exact pre-send counts.
+* **Unitary journeys** *(product-specific)*: A journey type for real-time, event-triggered experiences (for example cart abandonment recovery, welcome emails).
+* **Read Audience journeys** *(product-specific)*: A journey type for scheduled batch communications to audience segments (for example newsletters, promotional campaigns).
+* **Audience Qualification journeys** *(product-specific)*: A journey type for real-time responses to audience membership changes (for example VIP upgrades, re-engagement).
+* **Business event journeys** *(product-specific)*: A journey type for business conditions affecting multiple customers (for example inventory alerts, flash sales).
+* **Journey designer** *(product-specific)*: The visual canvas for creating customer experiences, with a drag-and-drop interface to orchestrate every step of a journey without writing code.
+* **Custom actions** *(product-specific)*: Actions you create to integrate third-party systems for sending messages or triggering workflows.
+* **Journey Simulation** *(product-specific)*: Used to test a journey for fast iteration with temporary simulated users, with no test profiles needed.
+* **test mode** *(product-specific)*: Used to walk real (but designated test) profiles through the journey step by step.
+* **dry run** *(product-specific)*: Used to execute the journey against real production data without sending communications or updating profiles.
+* **Journey alerts** *(product-specific)*: Alerts you set up to receive real-time notifications when journeys encounter errors or unusual patterns.
+* **AI Recommendations cards** *(product-specific)*: Cards on the home page that the Journey Anomaly Detected and Custom action error rate exceeded alerts can also trigger. Select a card to open Coworker and review the analysis and recommended next steps already prepared (Limited Availability).
 
 **Guardrails:**
-* Configuration validation must pass before testing. Errors in the Alerts panel must be resolved and validation rerun before continuing. Publication requires current, passed validation; edits after validation require **[!UICONTROL Validate]** again.
 
-* Live journeys cannot be structurally edited; changes require creating a new version
-* After validation passes, test before publishing using Journey Simulation, test mode, or dry run
+* A live journey can be stopped but cannot be edited: to make changes, create a new version of the journey.
 
 **Terminology:**
 
-* Canonical name: Journey — variant: customer journey
-* Synonyms: "journey designer" = "canvas"
-* Do not confuse: "Journey" ≠ "Campaign" — Journeys maintain individual customer state for real-time, multi-step behavior-driven experiences; Campaigns deliver messages in batch to audiences on a schedule or via API trigger
-* Do not confuse: "Journey Simulation" uses temporary simulated users; "test mode" uses real, designated test profiles; "dry run" executes against real production data without sending communications or updating profiles
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
+* Canonical name: Adobe Experience Platform — Acronym: AEP — variants: Platform
+* Canonical name: Action and API-triggered campaigns — variants: Campaigns (Action & API-triggered)
 
 **FAQ:**
 
-* **Q: What is the difference between a journey and a campaign in Journey Optimizer?** — Journeys provide 1:1 real-time orchestration where each profile progresses at its own pace through conditional logic; Campaigns deliver messages simultaneously to an audience on a schedule or via API trigger; Orchestrated campaigns are batch canvas workflows for complex multi-entity segmentation.
-* **Q: Can I edit a live journey?** — Limited elements such as name and message content can be edited; structural changes require creating a new version of the journey.
-* **Q: What are the steps to build a journey?** — The six-step workflow is: Plan, Design, Validate and test, Publish, Monitor, and Optimize.
-* **Q: How do I test a journey without sending communications or updating profiles?** — First Validate and resolve any errors, then use dry run to execute the journey against real production data without sending communications or updating profiles.
-* **Q: What journey type should I use for a welcome email triggered by a subscription?** — Use a Unitary journey, which is triggered by a specific individual event such as a subscription sign-up.
+* **What is the difference between a journey and a campaign?** Journeys maintain individual customer state for real-time actions; Action and API-triggered campaigns deliver simple messages in batch; Orchestrated campaigns provide a batch workflow canvas with multi-entity segmentation capabilities.
+* **Which journey type should I use?** Use the decision guide or the comparison table in "Journey types: choose the right one" to choose between Unitary, Read Audience, Audience Qualification, and Business Event journeys based on your trigger mechanism and use case.
+* **Can I edit a live journey?** No. A live journey cannot be edited. To make changes, create a new version of the journey.
+* **What should I do before publishing if I changed the journey after validation?** Make sure validation is current and passed: select **Validate** again and resolve any errors before continuing.
+* **Can I test a journey without test profiles?** Yes. Journey Simulation is for fast iteration with temporary simulated users, with no test profiles needed.
+
+**Examples:**
+
+* Use case Welcome new subscribers: when a customer subscribes to your service, trigger a welcome journey that encourages them to complete onboarding steps.
+* Use case Send-time optimization: use AI to deliver emails when each customer is most likely to engage, maximizing open and click rates.
+* Use case Ramp up deliveries: gradually increase message volume to warm up your sending reputation and avoid deliverability issues.
+* Use case Target by weekday: send different content based on the day of the week customers enter your journey, for better relevance.
+* Use case Multi-channel campaigns: orchestrate seamless experiences across email, push, mobile message, and web channels in a single journey.
+
+**Related pages:**
+
+* For a step-by-step guide for beginners: Create your first journey (building-journeys/journey-gs.md)
+* To choose a journey type: Journey types: choose the right one (building-journeys/journey-types-selection.md)
+* To use the journey designer: Learn to use the journey designer (building-journeys/using-the-journey-designer.md)
+* To define how customers enter a journey: Learn about entry management (building-journeys/entry-management.md)
+* To send messages in a journey: Send messages in journeys (building-journeys/journey-action.md)
+* To branch a journey based on profile attributes, audience membership, or real-time events: Use conditions (building-journeys/conditions.md)
+* To use contextual data from events, Adobe Experience Platform, or third-party API services: Work with data sources (datasource/about-data-sources.md)
+* To integrate third-party systems with custom actions: Configure custom actions (action/about-custom-action-configuration.md)
+* To explore all journey activities: Explore all activities (building-journeys/about-journey-activities.md)
+* For end-to-end use cases: explore end-to-end use cases (building-journeys/jo-use-cases.md)
+* To validate a journey: Learn about journey validation (building-journeys/publish-journey.md)
+* To choose a validation method: Choose a validation method (building-journeys/choose-validation-method.md)
+* To test a journey before going live: Test your journey (building-journeys/testing-the-journey.md)
+* For dry run: Learn about dry run (building-journeys/journey-dry-run.md)
+* To publish a journey: Publish your journey (building-journeys/publish-journey.md)
+* For journey versions: Learn about journey versions (building-journeys/publish-journey.md)
+* To monitor journey performance: Monitor and report (building-journeys/report-journey.md)
+* To set up journey alerts: Set up alerts (reports/alerts.md)
+* To optimize journeys: Optimize your journeys (building-journeys/optimize.md)
+* For send-time optimization: Send-time optimization (building-journeys/send-time-optimization.md)
+* For the Welcome new subscribers use case: Send a message to subscribers (building-journeys/message-to-subscribers-uc.md)
+* For the Ramp up deliveries use case: Ramp up your deliveries (building-journeys/ramp-up-deliveries-uc.md)
+* For the Target by weekday use case: Send emails only on weekdays (building-journeys/weekday-email-uc.md)
+* For the Multi-channel campaigns use case: Journeys use cases (building-journeys/journeys-uc.md)
+* For time zone management: Manage time zones (building-journeys/timezone-management.md)
+* To duplicate journeys across sandboxes: Copy journeys (configuration/copy-objects-to-sandbox.md)
+* To categorize and filter journeys with tags: Organize with tags (building-journeys/tags.md)
+* To limit message throughput: Control throughput (building-journeys/limit-throughput.md)
+* For Orchestrated campaigns: Learn about Orchestrated campaigns (orchestrated/gs-orchestrated-campaigns.md)
+* For more journey questions: Journey FAQ (building-journeys/journey-faq.md)
+* To understand error messages: Error codes reference (building-journeys/error-codes-reference.md)
+* For technical boundaries and best practices: Guardrails & limitations (start/guardrails.md)
+* For AI Recommendations cards on the home page: AI Recommendations (start/user-interface.md)
+* To debug journey execution problems: Troubleshooting execution issues (building-journeys/troubleshooting-execution.md)
+* To fix entry and qualification issues: Troubleshooting inbound activities (building-journeys/troubleshooting-inbound.md)
+
+**Personas:**
+
+* **marketer:** Can choose among four journey types: Unitary, Read Audience, Audience Qualification, and Business event journeys. Can build a journey in the journey designer, a drag-and-drop canvas, and define entry points through an event, audience segment, or audience qualification. Can send messages through email, push, SMS/RCS/MMS, in-app, web, and more, all designed in Journey Optimizer. Can branch a journey based on profile attributes, audience membership, or real-time events. Can add orchestration activities, using wait times, jumps, profile updates, and audience management to create sophisticated flows. Can use contextual data from events, Adobe Experience Platform, or third-party API services, and create custom actions to integrate third-party systems. Can select Validate in the journey header, resolve any errors in the Alerts panel, and validate again before continuing. Can test a journey after validation passes with Journey Simulation, test mode, or dry run. Can publish a journey to activate it for real customers after making sure validation is current and passed. Can view journey reports and analytics, monitor entry, completion, and error rates, and set up alerts for critical issues. Can test send-time optimization, create new journey versions with improvements, and use AI-powered recommendations. Can select an AI Recommendations card, which the Journey Anomaly Detected and Custom action error rate exceeded alerts can trigger, to open Coworker (Limited Availability). The page states that dry run executes the journey against real production data without sending communications or updating profiles. Where: "Your journey creation workflow".
+
+**Onboarding:**
+
+* **Level:** Beginner, Intermediate
+* **First minimal step:** Before opening the designer, clarify the goal, the audience, the journey type that fits, and the channels to use.
+* **Success check:** Validation passes after any errors in the Alerts panel are resolved and the journey is validated again.
+* **Next:** When ready to start building, for a step-by-step guide for beginners: Create your first journey (building-journeys/journey-gs.md); To choose a journey type with a detailed comparison, decision guide, and feature compatibility matrix: Journey types: choose the right one (building-journeys/journey-types-selection.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: c0a7eb89 -->
+<!-- ai-section-version: 1 | source-hash: 21ea515d -->

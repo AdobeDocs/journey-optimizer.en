@@ -71,6 +71,16 @@ For complete understanding, this information should be combined with the documen
 * Journey questions: Journey FAQs (building-journeys/journey-faq.md)
 * Limits and constraints: Guardrails and limitations (start/guardrails.md)
 
+**Personas:**
+
+* **marketer:** Can use test mode to identify issues before publishing a journey and dry run to validate audience reach and branch logic before going live. Can ensure all referenced audiences, events, data sources, and custom actions are properly configured before journey activation. Can add unsubscribe links to all email variants and test all dynamic content with sample profiles when creating messages. Can understand approval requirements before attempting to activate a campaign, and allow sufficient time for DNS propagation when updating domains. The page states that overly complex templates may cause rendering issues. Where: "Best practices to avoid common errors".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** When an error occurs, note the complete error code and any accompanying request ID.
+* **Next:** For errors returned when validating, testing, or publishing a journey: Journey validation errors (building-journeys/journey-validation-errors.md); If the error persists after following the resolution steps: contact Adobe Support (start/user-interface.md)
+
 +++
 
 <!-- ai-section-version: 1 | source-hash: c1efba35 -->

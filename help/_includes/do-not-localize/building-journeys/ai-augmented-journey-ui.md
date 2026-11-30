@@ -52,4 +52,15 @@ For complete understanding, this information should be combined with the documen
 * **Q: Why does the calendar show a journey as 1 hour even though it runs longer?** — The calendar displays all journeys as 1-hour timespans for visual consistency; this does not reflect actual send or completion time.
 * **Q: What bulk operations can I perform on multiple journeys at once?** — Besides pause and resume, you can select multiple journeys and add them to a package, move them to a folder, edit their tags, manage their access, or delete them, using the bulk action bar at the bottom of the journeys list.
 
+**Personas:**
+
+* **marketer:** Can view Profiles processed, Live journeys, Error rate and Discard rate over the last 24 hours on the Overview tab. Can search journeys on the Browse tab and filter them by status, type, version and tags from the Status and version filters. Can also use the Creation filters, Activity filters, Data filters and Publication filters, and select Custom in the Published drop-down list for a date range. Can duplicate a journey from the Browse tab by selecting the More actions icon, then Duplicate; the default name is `[JOURNEY-NAME]_copy`. Can apply Add to package, Move to folder, Edit tags, Manage access or Delete to multiple selected journeys from the bulk action bar. Can pause selected Live journeys or resume selected Paused journeys from the bulk action bar, up to 10 journeys per operation. The page states that Pause is only available when Live journeys are selected, and Resume only when Paused journeys are selected. Where: "Browse & filter your journeys".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** In the JOURNEY MANAGEMENT menu section, select Journeys.
+* **Success check:** The Overview tab displays a dashboard with key metrics related to journeys, and the Browse tab shows the list of existing journeys.
+* **Next:** To learn more about pausing and resuming journeys: Learn more about Pause/Resume journeys (building-journeys/journey-pause.md); To learn how to use the unified Calendar menu, which shows journey schedules with campaign schedules: Learn how to use the Calendar (start/calendar.md)
+
 +++

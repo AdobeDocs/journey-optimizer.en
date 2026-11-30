@@ -54,7 +54,7 @@ This use case explains all the steps required to send an email using the integra
 >
 >In order to use this integration, you must have Campaign v7/v8 build 9125 or higher.
 
-First, create a transactional email template in Campaign. Then, in Journey Optimizer, create the event, action, and design the journey.
+First, create a transactional email template in Campaign. Then, in Journey Optimizer, create the event and the action, and design the journey.
 
 To learn more about the Campaign integration, refer to these pages:
 

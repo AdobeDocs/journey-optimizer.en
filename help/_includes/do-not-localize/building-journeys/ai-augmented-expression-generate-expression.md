@@ -45,4 +45,16 @@ For complete understanding, this information should be combined with the documen
 * **Q: What happens if AI cannot generate a valid expression?** — An error message appears; you should revise your prompt to use field names and data sources that exist in your journey configuration.
 * **Q: How do I insert a generated expression into the editor?** — Click the **Apply** button in the assistant panel to insert it directly at the current cursor position in the advanced expression editor.
 * **Q: Can Generate expressions with AI create `dateTimeOnly` expressions for Wait activities?** — Yes; for example prompting "30 days from now at 10 PM as date time only" generates the appropriate `dateTimeOnly` expression.
+**Personas:**
+
+* **marketer:** Can open the Advanced expression editor, for example from a branching condition, an Optimize activity, or a Wait activity with a custom date. Can describe the expression in plain language in the text field, select Generate, and review the result in the panel. Can select the Preview icon to review the output before applying, and select Apply to insert the generated expression into the advanced expression editor. Can use the copy control to copy the suggested expression text and paste it elsewhere. The page states that if the assistant cannot generate a valid expression, an error message appears. Can revise the prompt to use field names and data sources available in the journey configuration, then generate again. Where: "Generate an expression".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Open the Advanced expression editor in your journey, for example from a branching condition, an Optimize activity, or a Wait activity with a custom date.
+* **Success check:** When the expression is ready, the result is available for review in the panel, and Apply inserts the generated expression into the advanced expression editor.
+* **Previous:** Before using this capability, read the guardrails and limitations that apply to generative AI features in Journey Optimizer: Guardrails and Limitations (content-management/gs-generative.md)
+* **Next:** For how to configure custom waits and the applicable limits: Custom wait (building-journeys/wait-activity.md); For an overview of the expression editor interface and supported syntax: Work with the advanced expression editor (building-journeys/expression/expressionadvanced.md)
+
 +++

@@ -41,4 +41,16 @@ For complete understanding, this information should be combined with the documen
 * **Q: How do I increase the cap over time?** — Edit the Limit field in the Condition activity settings and gradually raise it up to your total subscriber count.
 * **Q: When can I remove the profile cap condition?** — After your IP has warmed up, you can remove this condition.
 
+**Personas:**
+
+* **marketer:** Can create a journey to ramp up email deliveries and add an Optimize activity to it. Can add an Action activity with the Email channel selected to the nominal path after the Condition activity. Can complete the journey with the activities of their choice and remove the condition after the IP has warmed up. Where: "Intents".
+* **developer:** Can select the Conditions method in the Optimize activity settings and set the Type field to Profile cap. Can set the Limit field to the maximum number of recipients for the delivery and gradually increase it up to the total number of subscribers. The page states that when this limit is reached, the entering profiles take the alternate path. Where: "FAQ".
+
+**Onboarding:**
+
+* **Level:** Intermediate, Experienced
+* **First minimal step:** Create a journey to ramp up your email deliveries.
+* **Success check:** When the journey runs, the message is sent to the entering profiles up to the maximum number of profiles specified. When this limit is reached, the entering profiles take the alternate path.
+* **Next:** To read more about optimizing deliverability in Journey Optimizer: optimizing deliverability in Journey Optimizer (reports/deliverability.md)
+
 +++

@@ -50,4 +50,15 @@ For complete understanding, this information should be combined with the documen
 * **Q: How do I get the second item in a collection?** — Use `at(1)` because index 0 is the first element.
 * **Q: Why does `last()` return the oldest experience event?** — Experience events are stored in reverse chronological order, so the last position in the collection corresponds to the oldest event.
 
+**Personas:**
+
+* **developer:** Can define a filter on a given collection by using a boolean expression with `<listExpression>.all(<condition>)`, which returns the filtered list of matching items. Can check in a Data Source Condition activity if the result of the `all` function is null or not. Can leave the filtering condition of the `all()` function empty to return all the elements in the list. Can count the number of elements of a collection with the `count` function, for which the `all` function is not required. Can return the first or last element of the list that meets a filter with `<listExpression>.first(<condition>)` or `<listExpression>.last(<condition>)`. Can reference a specific element in a collection according to an index with `<listExpression>.at(<index>)`, where index 0 is the first index of the collection. Can use `currentEventField` only when manipulating event collections, `currentDataPackField` only when manipulating data source collections and `currentActionField` only when manipulating custom action response collections. The page states that using experience events in journey expressions/conditions is not supported. Where: "Intents".
+
+**Onboarding:**
+
+* **Level:** Experienced
+* **First minimal step:** Define a filter on a given collection by using a boolean expression with `<listExpression>.all(<condition>)`.
+* **Success check:** With the LobbyBeacon payload, the result of `count(@event{LobbyBeacon._experience.campaign.message.profile.pushNotificationTokens.all(currentEventField.application.version == "1.0").token}) > 0` is true.
+* **Next:** For more information when checking in a Data Source Condition activity if the result of the `all` function is null or not: Data Source Condition activity (building-journeys/conditions.md)
+
 +++
