@@ -9,26 +9,27 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** Learn how to migrate journeys that use a batch audience in an Audience Qualification activity or in Exit criteria, by identifying your use case and following the recommended migration path.
+* **TL;DR:** This page explains how journeys that use a batch audience in an Audience Qualification activity or in Exit criteria are affected, and how to identify your use case and follow the recommended migration path.
 
 **Intents:**
 
-* Understand how a journey that uses a batch audience in an Audience Qualification activity or in Exit criteria is affected, by journey status.
-* Identify your use case and follow the recommended migration path for a batch audience used in an Audience Qualification activity.
-* Contact your Adobe representative when your use case cannot be solved using any of the migration paths.
+* Check the impact after September 2026, for each journey status (Live journeys, New journeys, Draft journeys, Duplicated journeys), on journeys that use a batch audience in an Audience Qualification activity or in Exit criteria.
+* Match a journey that uses a batch audience in an Audience Qualification activity to Use case 1 (Audience built on Journey Optimizer message tracking events), Use case 2 (Journey waiting for fresh batch segmentation data) or Use case 3 (Large periodic batch audience activation).
+* Find out which audience to use when configuring Exit Criteria.
+* Find out what to do if none of the alternatives work for your use case.
 
 **Glossary:**
 
-* **Audience Qualification activity** *(product-specific)*: Activity designed to react in near-real time as individual profiles enter or exit an audience, with qualification events arriving continuously, one by one. It is intended for streaming audiences. When a batch audience is used with an Audience Qualification activity, all qualification events arrive simultaneously during the ingestion window. This can trigger tens of thousands or millions of journey entries at the same instant, causing severe system strain and unpredictable behavior in downstream systems.
-* **Read Audience activity** *(product-specific)*: The right tool for batch-based use cases. It is built to handle scheduled, bulk processing in a controlled and predictable way.
-* **Reaction event activity** *(product-specific)*: Activity purpose-built to respond to opens and clicks from a message sent within that same journey, without requiring a separate audience.
-* **Trigger after batch audience evaluation** *(product-specific)*: Read Audience option that holds journey execution until the segmentation job completes, then starts immediately when fresh data is available, without requiring an Audience Qualification activity.
+* **Audience Qualification activity** *(product-specific)*: Designed to react in near-real time as individual profiles enter or exit an audience; qualification events arrive continuously, one by one. It is intended for streaming audiences. When a batch audience is used with an Audience Qualification activity instead, all qualification events arrive simultaneously during the ingestion window. This can trigger tens of thousands or millions of journey entries at the same instant, causing severe system strain and unpredictable behavior in downstream systems. This is not the intended design of the Audience Qualification activity. Exit criteria relies on the same Audience Qualification mechanism as the entry activity, so it is subject to the same limitations.
+* **Read Audience activity** *(product-specific)*: The right tool for batch-based use cases; it is built to handle scheduled, bulk processing in a controlled and predictable way.
+* **Trigger after batch audience evaluation** *(product-specific)*: Option of a Read Audience journey. This built-in feature holds journey execution until the segmentation job completes, then starts immediately when fresh data is available, without requiring an Audience Qualification activity.
 
 **Guardrails:**
 
-* Enforcement date: September 2026. After this date, new, draft, and duplicated journeys that use a batch audience in an Audience Qualification activity or in Exit criteria are blocked from publication until the batch audience is replaced.
-* A live journey that uses a batch audience in an Audience Qualification activity or Exit criteria continues to run after September 2026, with no automatic stopping. If you stop, duplicate, or republish the journey, it will be blocked until the configuration is updated.
-* Exit criteria relies on the same Audience Qualification mechanism as the entry activity, so it is subject to the same limitations. Going forward, use a streaming audience when configuring Exit criteria.
+* Enforcement date: September 2026. After this date, new, draft, and duplicated journeys using a batch audience in an Audience Qualification activity or in Exit criteria cannot be published: they are blocked from publication until the batch audience is replaced.
+* Live journeys are not impacted after September 2026: a live journey that uses a batch audience in an Audience Qualification activity or Exit criteria continues to run, with no automatic stopping.
+* The page also states that if you stop, duplicate, or republish a live journey that uses a batch audience in an Audience Qualification activity or Exit criteria, it will be blocked until the configuration is updated.
+* Going forward, use a streaming audience when configuring Exit Criteria.
 
 **Terminology:**
 
@@ -38,45 +39,47 @@ For complete understanding, this information should be combined with the documen
 **FAQ:**
 
 * **Why are audiences based on send and open events from Journey Optimizer tracking datasets evaluated in batch mode?** Since November 2024, streaming segmentation no longer supports send and open events from Journey Optimizer tracking datasets. Audiences based on these events are now evaluated in batch mode.
-* **Can a new, draft, or duplicated journey that uses a batch audience in an Audience Qualification activity or in Exit criteria be published after September 2026?** No. It is blocked from publication until the batch audience is replaced.
-* **What happens to a live journey that uses a batch audience in an Audience Qualification activity or Exit criteria after September 2026?** It continues to run. If you stop, duplicate, or republish the journey, it will be blocked until the configuration is updated.
-* **Is there a warning in the journey canvas?** Yes. A validation warning has been surfaced in the journey canvas since the June 2026 release.
-* **What if none of the alternatives work for your use case?** Contact your Adobe representative. Cases that cannot be addressed with existing alternatives will be reviewed individually.
+* **Is a validation warning surfaced in the journey canvas for journeys that use a batch audience in an Audience Qualification activity or in Exit criteria?** Yes. A validation warning has been surfaced in the journey canvas since the June 2026 release.
+* **Does a live journey that uses a batch audience in an Audience Qualification activity or Exit criteria continue to run after September 2026?** Yes. It continues to run after September 2026. However, if you stop, duplicate, or republish the journey, it will be blocked until the configuration is updated.
+* **Which audience should be used when configuring Exit Criteria?** Going forward, use a streaming audience when configuring Exit Criteria. Exit criteria relies on the same Audience Qualification mechanism as the entry activity, so it is subject to the same limitations.
+* **How can a journey wait for fresh batch segmentation data without an Audience Qualification activity?** Use a Read Audience journey with the Trigger after batch audience evaluation option enabled. This built-in feature holds journey execution until the segmentation job completes, then starts immediately when fresh data is available.
+* **What if none of the alternatives work for your use case?** If your use case cannot be solved using any of the migration paths, contact your Adobe representative. Cases that cannot be addressed with existing alternatives will be reviewed individually.
 
 **Examples:**
 
-* Use case 1 — Audience built on Journey Optimizer message tracking events: your Audience Qualification audience uses conditions based on email sends, opens, or clicks from Journey Optimizer's internal tracking datasets, for example "profile received an email" or "profile opened an email."
-* Use case 1, reacting to opens or clicks within the same journey: use the Reaction event activity.
-* Use case 1, cross-journey click targeting: build a streaming audience from click events and use the Audience Qualification activity with that streaming audience instead.
-* Use case 1, bounce-based suppression: use Journey Optimizer's native suppression list rather than modeling bounce behavior as an audience condition.
-* Use case 1, any remaining send/open logic: switch to a Read Audience journey on a scheduled run to process the batch audience safely.
-* Use case 2 — Journey waiting for fresh batch segmentation data: you schedule a journey to run after a daily segmentation job, and use an Audience Qualification activity to ensure the journey only fires once the latest audience data is available. Recommended alternative: use a Read Audience journey with the Trigger after batch audience evaluation option enabled.
-* Use case 3 — Large periodic batch audience activation: you activate or refresh a large audience (potentially millions of profiles) on a periodic basis, and the Audience Qualification journey fires for all newly qualified profiles at once. Recommended alternative: use a Read Audience journey, which handles profiles in controlled batches and delivers more predictable, reliable journey execution at scale.
+* **Use case 1 — Audience built on Journey Optimizer message tracking events:** The Audience Qualification audience uses conditions based on email sends, opens, or clicks from Journey Optimizer's internal tracking datasets, for example "profile received an email" or "profile opened an email".
+* **Use case 1, recommended alternative for reacting to opens or clicks within the same journey:** Use the Reaction event activity. It is purpose-built to respond to opens and clicks from a message sent within that same journey, without requiring a separate audience.
+* **Use case 1, recommended alternative for cross-journey click targeting:** Build a streaming audience from click events and use the Audience Qualification activity with that streaming audience instead.
+* **Use case 1, recommended alternative for bounce-based suppression:** Use Journey Optimizer's native suppression list rather than modeling bounce behavior as an audience condition.
+* **Use case 1, recommended alternative for any remaining send/open logic:** Switch to a Read Audience journey on a scheduled run to process the batch audience safely.
+* **Use case 2 — Journey waiting for fresh batch segmentation data:** You schedule a journey to run after a daily segmentation job, and use an Audience Qualification activity to ensure the journey only fires once the latest audience data is available. Recommended alternative: use a Read Audience journey with the Trigger after batch audience evaluation option enabled.
+* **Use case 3 — Large periodic batch audience activation:** You activate or refresh a large audience (potentially millions of profiles) on a periodic basis, and the Audience Qualification journey fires for all newly qualified profiles at once. Recommended alternative: use a Read Audience journey. It is purpose-built for processing large audiences in bulk, handling profiles in controlled batches and delivering more predictable, reliable journey execution at scale.
 
 **Related pages:**
 
-* For Audience Qualification events: Audience Qualification events (building-journeys/audience-qualification-events.md)
-* For the Read Audience activity: Read Audience activity (building-journeys/read-audience.md)
-* For Reaction events: Reaction events (building-journeys/reaction-events.md)
+* For the full configuration guide and guardrails of the Audience Qualification activity: Audience Qualification events (building-journeys/audience-qualification-events.md)
+* To configure scheduled batch audience entry: Read Audience activity (building-journeys/read-audience.md)
+* To configure the Trigger after batch audience evaluation option: Use an audience in a journey (building-journeys/read-audience.md)
+* To react to opens and clicks within the same journey: Reaction events (building-journeys/reaction-events.md)
+* To understand batch, streaming, and edge segmentation: Audience evaluation methods (audience/creating-a-segment-definition.md)
+* For audience types and how they are built in Journey Optimizer: About audiences (audience/about-audiences.md)
+* To access and configure bounce suppression: Manage the suppression list (configuration/manage-suppression-list.md)
+* For journey guardrails and limitations: Journey guardrails and limitations (building-journeys/limitations.md)
 * For Exit criteria: Exit criteria (building-journeys/journey-properties.md)
-* For audience evaluation methods: Audience evaluation methods (audience/creating-a-segment-definition.md)
-* For audience types: About audiences (audience/about-audiences.md)
-* For the suppression list: Manage the suppression list (configuration/manage-suppression-list.md)
-* For journey guardrails: Journey guardrails and limitations (building-journeys/limitations.md)
-* For entry and exit patterns: Journey entry and exit criteria (building-journeys/entry-exit-criteria-guide.md)
-* For an end-to-end example with Read Audience and Reaction events: Send multi-channel messages (building-journeys/journeys-uc.md)
-* For an end-to-end example of bulk audience activation: Send a message to subscribers (building-journeys/message-to-subscribers-uc.md)
+* For real-time versus batch entry patterns with real-world examples: Journey entry and exit criteria (building-journeys/entry-exit-criteria-guide.md)
+* For an end-to-end use case combining Read Audience, Reaction events, email, and push: Send multi-channel messages (building-journeys/journeys-uc.md)
+* For an end-to-end use case for bulk audience activation with Read Audience: Send a message to subscribers (building-journeys/message-to-subscribers-uc.md)
 
 **Personas:**
 
-* **marketer:** Can migrate a journey that uses a batch audience in an Audience Qualification activity by identifying its use case and following the recommended migration path. The page states that new, draft, and duplicated journeys of this kind are blocked from publication after September 2026 until the batch audience is replaced. Can use a Read Audience journey with the Trigger after batch audience evaluation option enabled for a journey waiting for fresh batch segmentation data. Where: "Migration guide".
+* **marketer:** Can identify the use case of a journey that uses a batch audience in an Audience Qualification activity and follow the recommended migration path. Can use the Reaction event activity to respond to opens and clicks from a message sent within that same journey. Can build a streaming audience from click events and use the Audience Qualification activity with that streaming audience for cross-journey click targeting. Can use the native suppression list for bounce-based suppression rather than modeling bounce behavior as an audience condition. Can switch any remaining send/open logic to a Read Audience journey on a scheduled run to process the batch audience safely. Can use a Read Audience journey with the Trigger after batch audience evaluation option enabled, which holds journey execution until the segmentation job completes. Can use a Read Audience journey for large periodic batch audience activation, handling profiles in controlled batches. Can use a streaming audience when configuring Exit Criteria. The page states that a validation warning has been surfaced in the journey canvas since the June 2026 release. Where: "Migration guide".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** Identify your use case and follow the recommended migration path.
-* **Previous:** Batch, streaming, and edge segmentation explained: Audience evaluation methods (audience/creating-a-segment-definition.md)
-* **Next:** In Use case 1, reacting to opens or clicks within the same journey: Reaction event (building-journeys/reaction-events.md); How to configure scheduled batch audience entry: Read Audience activity (building-journeys/read-audience.md)
+* **First minimal step:** If you are using a batch audience in an Audience Qualification activity, identify your use case and follow the recommended migration path.
+* **Previous:** To understand batch, streaming, and edge segmentation: Audience evaluation methods (audience/creating-a-segment-definition.md); For the full configuration guide and guardrails of the Audience Qualification activity: Audience Qualification events (building-journeys/audience-qualification-events.md)
+* **Next:** To configure scheduled batch audience entry: Read Audience activity (building-journeys/read-audience.md); To react to opens and clicks within the same journey: Reaction events (building-journeys/reaction-events.md)
 
 +++
 
