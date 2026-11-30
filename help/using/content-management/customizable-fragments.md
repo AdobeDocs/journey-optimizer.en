@@ -62,7 +62,7 @@ To make portions of a visual fragment editable, follow these steps:
 
 >[!NOTE]
 >
->Editable fields can be added to **image**, **text** and **button** components. For **HTML** components, editable fields are added using the personalization editor, similar to expression fragments. [Learn how to add editable field in HTML components and expression fragments](#expression)
+>Editable fields can be added to **image**, **text** and **button** components. For **HTML** components, editable fields are added using the personalization editor, similar to expression fragments. [Learn how to add editable fields in HTML components and expression fragments](#expression)
 
 1. Open the fragment content edition screen.
 
@@ -121,7 +121,7 @@ However, if you created fragments and defined editable fields before the rich-te
 
     To unlock rich-text mode for these editable fields when using the fragment in an email, click the **Enable** button and save the fragment.
 
-* Once you added the fragment to an email, a compatibility warning is also displayed when selecting the fragment in the Email Designer.
+* Once you have added the fragment to an email, a compatibility warning is also displayed when selecting the fragment in the Email Designer.
 
     ![](assets/email-fragment-custom-compatibility.png)
 
@@ -146,8 +146,8 @@ For HTML components, only specific elements can become editable fields. Expand t
 The elements below can become editable fields in an HTML component: 
 
 * A portion of text 
-* A full URL for link or image (doesn't work with portion of a URL) 
-* Entire CSS property (doesn't work with partial property) 
+* A full URL for link or image (does not work with portion of a URL) 
+* Entire CSS property (does not work with partial property) 
 
 For example, in the code below, each element highlighted in red can become a property:
 
@@ -180,7 +180,7 @@ To declare a variable and use it in your fragment, follow these steps:
     |Declare an editable field with a **default value**. When adding the fragment to your content, this default value will be used if you do not customize it.|Add the default value between the inline tags.|`{{#inline "editableFieldID"}}default_value{{/inline}}`|
     |Define a **label** for the editable field. This label will display in the Email Designer when editing the fragment's fields.|`name="title"`|`{{#inline "editableFieldID" name="title"}}default_value{{/inline}}`|
     |Declare an editable field containing an **Image source** that needs to be published.|`assetType="image"`|`{{#inline "editableFieldID" assetType="image"}}default_value{{/inline}}`|
-    |Declare an editable field containing an **URL** that needs to be tracked.<br/>Note that out-of-the-box "Mirror page URL" and "Unsubscribe link" predefined blocks cannot become editable fields.|`assetType="url"`|`{{#inline "editableFieldID" assetType="url"}}default_value{{/inline}}`|
+    |Declare an editable field containing a **URL** that needs to be tracked.<br/>Note that out-of-the-box "Mirror page URL" and "Unsubscribe link" predefined blocks cannot become editable fields.|`assetType="url"`|`{{#inline "editableFieldID" assetType="url"}}default_value{{/inline}}`|
 
 1. Use the `{{{name}}}` syntax in your code at every place where you want to display the value of the editable field. Replace `name` with the unique ID of the field defined earlier.
 
@@ -190,13 +190,13 @@ To declare a variable and use it in your fragment, follow these steps:
 
 When adding the fragment to their email content, users can now override the variables' default values with their chosen values:
 
-* For expression fragments, a specific syntax is used to override variables values. [Learn how to customize editable fields in an expression fragment](../personalization/use-expression-fragments.md#customize-fields)
+* For expression fragments, a specific syntax is used to override variable values. [Learn how to customize editable fields in an expression fragment](../personalization/use-expression-fragments.md#customize-fields)
 
 * For HTML components, the variable displays in the list of editable fields in the Email Designer. [Learn how to customize editable fields in a visual fragment](../email/use-visual-fragments.md#customize-fields)
 
 ### Example: customizable expression fragment {#example}
 
-In the example below, we are creating an expression fragment presenting new sports collections. By default, the fragment  displays this content: *Looking for more? Don't miss our latest sports collection!*
+In the example below, we are creating an expression fragment presenting new sports collections. By default, the fragment displays this content: *Looking for more? Don't miss our latest sports collection!*
 
 We want to allow users to replace "sports" in this content with the sport of their choice. For example: *Looking for more? Don't miss our latest yoga collection!*
 

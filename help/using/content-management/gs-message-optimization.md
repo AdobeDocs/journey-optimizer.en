@@ -131,7 +131,7 @@ To start optimizing your content:
 
 ## How it works {#how-it-works}
 
-Once your journey or campaign is live, profiles are evaluated against the criteria you've defined. Based on these evaluations, each profile receives the most appropriate content version:
+Once your journey or campaign is live, profiles are evaluated against the criteria you have defined. Based on these evaluations, each profile receives the most appropriate content version:
 
 1. **Profile evaluation** - When a profile enters your campaign or journey, Journey Optimizer evaluates their attributes and context.
 
@@ -144,7 +144,7 @@ Once your journey or campaign is live, profiles are evaluated against the criter
 
 ## How-to video {#video}
 
-Learn how to leverage content optimization in action or API triggered campaigns. You'll see how to target sub-audiences, create message variations by location, enable fallback content, and run multiple experiments within a single campaign. This tutorial also covers how to manage multi-channel campaigns while maintaining message consistency.
+Learn how to leverage content optimization in action or API triggered campaigns. You will see how to target sub-audiences, create message variations by location, enable fallback content, and run multiple experiments within a single campaign. This tutorial also covers how to manage multi-channel campaigns while maintaining message consistency.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3470368?quality=12)
 

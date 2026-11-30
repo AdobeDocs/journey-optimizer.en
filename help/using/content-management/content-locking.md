@@ -172,7 +172,7 @@ To lock a specific component within a structure:
 
     ![](assets/template-lock-component.png)
     
-    * **[!UICONTROL Editable content only]**: Lock the component's styles but allows content editing.
+    * **[!UICONTROL Editable content only]**: Lock the component's styles but allow content editing.
     * **[!UICONTROL Locked]**: Fully lock both the content and styles of the component.
 
     >[!NOTE]

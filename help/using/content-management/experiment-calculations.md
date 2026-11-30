@@ -45,7 +45,7 @@ This article describes the statistical calculations used when you run Experiment
 
 Experimentation uses [advanced statistical methods](../content-management/assets/confidence_sequence_technical_details.pdf) to calculate **Confidence sequences** and **Confidence**, which allow you to run your experiments for as long as needed, and to monitor your results continuously.
 
-This article describes how the Experimentation works, and provides an intuitive introduction to Adobe's **Any Time Valid Confidence Sequences**. 
+This article describes how Experimentation works, and provides an intuitive introduction to Adobe's **Any Time Valid Confidence Sequences**. 
 
 For expert users, the technical details and references are detailed on [this page](../content-management/assets/confidence_sequence_technical_details.pdf).
 
@@ -53,23 +53,23 @@ For expert users, the technical details and references are detailed on [this pag
 
 When you run an experiment you are trying to determine if there is a difference between two populations and the likelihood that difference is due to chance. 
 
-Generally there are two hypothesis:
+Generally there are two hypotheses:
 
 * the **Null Hypothesis** meaning that there is no effect to the treatment.
 * the **Alternative Hypothesis** meaning there is an effect to the treatment. 
 
 In statistical significance, the goal is to try assessing the strength of the evidence to reject the null hypothesis. One important point to note is that statistical significance is used to judge how likely the treatments are to be different, not how likely they are to be successful. This is why statistical significance is used in combination with **Lift**. 
 
-Effective experimentation requires to take into account different types of errors that could cause incorrect inferences.
+Effective experimentation requires taking into account different types of errors that could cause incorrect inferences.
 
 ![](assets/technote_1.png)
 
 The table above illustrates the different types of errors:
 
 * **False Positives (Type-I errors)**: are an incorrect rejection of the null hypothesis, when in fact it is true. In the context of online Experiments, this means that we falsely conclude that the outcome metric is different between each treatment, though it was the same.
-</br>Before we run the experiment, we typically pick a threshold `\alpha`. After the experiment has run, the `p-value` is computed, and we reject the `null if p < \alpha`.Choosing an `/alpha` is based on the consequences of getting the wrong answer for example in a clinical trial where someone's life could be affected you might decide to have an `\alpha = 0.005`. A commonly used threshold in online experimentation is `\alpha = 0.05`, which means that in the long run, we expect 5 out of every 100 experiments to be false positives.
+<br>Before we run the experiment, we typically pick a threshold `\alpha`. After the experiment has run, the `p-value` is computed, and we reject the `null if p < \alpha`. Choosing an `\alpha` is based on the consequences of getting the wrong answer for example in a clinical trial where someone's life could be affected you might decide to have an `\alpha = 0.005`. A commonly used threshold in online experimentation is `\alpha = 0.05`, which means that in the long run, we expect 5 out of every 100 experiments to be false positives.
 
-* **False Negatives (Type-II Errors)**: means that we fail to reject the null hypothesis though it is false. For Experimentations, this means that we do not reject the null hypothesis, when in fact it is different. To control this type of error, we generally need to have enough users in our experiment to guarantee a certain Power, defined as `1 - \beta`(i.e. one minus the probability of a type-II error).
+* **False Negatives (Type-II Errors)**: means that we fail to reject the null hypothesis though it is false. For Experimentations, this means that we do not reject the null hypothesis, when in fact it is different. To control this type of error, we generally need to have enough users in our experiment to guarantee a certain Power, defined as `1 - \beta` (i.e. one minus the probability of a type-II error).
 
 Most statistical inferencing techniques will require you to fix your sample size ahead of time, based on the effect size you wish to determine, as well as your error tolerance (`\alpha` and `\beta`) ahead of time. However Adobe Journey Optimizer's methodology is designed to allow you to continuously look at your results, for any sample size.
 
@@ -89,7 +89,7 @@ The theoretical foundations of **Confidence Sequences** come from the study of s
 
 >[!NOTE]
 >
->Confidence sequences can be interpreted as safe sequential analogs of confidence intervals. With confidence intervals you can only interpret the experiment once you have reached the predetermined sample size. However, with confidence sequences you can look at and interpret data in your Experiments any time you want, and safely stop, or continue experiments. The corresponding Any Time Valid Confidence, or `p-value`, is also safe to interpret at anytime.
+>Confidence sequences can be interpreted as safe sequential analogs of confidence intervals. With confidence intervals you can only interpret the experiment once you have reached the predetermined sample size. However, with confidence sequences you can look at and interpret data in your Experiments any time you want, and safely stop, or continue experiments. The corresponding Any Time Valid Confidence, or `p-value`, is also safe to interpret at any time.
 
 It is important to note that since confidence sequences are "any time valid", they will be more conservative than a fixed horizon methodology used at the same sample size. The confidence sequence's bounds are generally wider than a confidence interval calculation, while the any time valid confidence will be smaller than a fixed horizon confidence calculation. The benefit of this conservatism is that you can safely interpret your results at all times.
 
@@ -101,4 +101,4 @@ Every time you view the experimentation report, Adobe analyzes the data that has
 
 At this point, the treatment which is performing the best (based on the conversion rate, or profile-normalized metric value) will be highlighted at the top of the report screen, and indicated with a star in the tabular report. Only treatments that have a confidence greater than 95%, along with the baseline are considered in this determination.
 
-When there are more than two treatments, the Bonferroni correction link is used to correct for multiple comparison problems, and controls the family wise error rate. In this scenario, it is also possible that there are multiple treatments whose confidence is greater than 95%, and whose confidence intervals overlap. In this case, Adobe Journey Optimizer will declare the one with the highest conversion rate (or profile-normalized metric value) to be the best performer.
+When there are more than two treatments, the Bonferroni correction link is used to correct for multiple comparison problems, and controls the family-wise error rate. In this scenario, it is also possible that there are multiple treatments whose confidence is greater than 95%, and whose confidence intervals overlap. In this case, Adobe Journey Optimizer will declare the one with the highest conversion rate (or profile-normalized metric value) to be the best performer.

@@ -65,7 +65,7 @@ Content experiments allow you to optimize content for the actions in your Campai
 
 Experiments are a set of randomized trials, which in the context of online testing, means that some randomly selected users are exposed to a given variation of a message and another randomly selected set of users to another treatment. After sending the message, you can then measure the outcome metrics you are interested in e.g., opens of emails or clicks.
 
-➡️ An end-to-end use case showing how to use content experiments to compare decisions with the code-based experience channel is presentend in [this section](../experience-decisioning/experience-decisioning-uc.md).
+➡️ An end-to-end use case showing how to use content experiments to compare decisions with the code-based experience channel is presented in [this section](../experience-decisioning/experience-decisioning-uc.md).
 
 ## Why run Experiments?
 
@@ -86,7 +86,7 @@ For Content Experiments in Adobe Journey Optimizer, you can test ideas such as:
 
 Content experimentation in Adobe Journey Optimizer uses a pseudo-random hash of the visitor identity to perform random assignment of users in your target audience to one of the treatments that you have defined. The hashing mechanism ensures that in scenarios where the visitor enters a campaign multiple times, they will deterministically receive the same treatment. 
 
-In detail, the MumurHash3 32-bit algorithm is used to hash the user identity string into one of 10,000 buckets. In a content experiment with 50% of traffic assigned to each treatment, users falling in buckets 1– 5,000 will receive the first treatment, while users in the buckets 5,001 to 10,000 will receive the second treatment. Since pseudo-random hashing is used, the visitor splits you observe may not be exactly 50-50; nevertheless, the split will be statistically equivalent to your target split percentage.  
+In detail, the MurmurHash3 32-bit algorithm is used to hash the user identity string into one of 10,000 buckets. In a content experiment with 50% of traffic assigned to each treatment, users falling in buckets 1–5,000 will receive the first treatment, while users in the buckets 5,001 to 10,000 will receive the second treatment. Since pseudo-random hashing is used, the visitor splits you observe may not be exactly 50-50; nevertheless, the split will be statistically equivalent to your target split percentage.  
 
 Note that as part of configuring every campaign with a content experiment, you must choose an identity namespace from which the userId will be selected for the randomization algorithm. This is independent of the [execution addresses](../configuration/primary-email-addresses.md).
 
@@ -99,7 +99,7 @@ At the time of assignment i.e., when the message is sent in outbound channels, o
 Objective metrics can be grouped into two main classes:
 
 * Direct metrics, where the user directly reacts to the treatment e.g., opening an email, or clicking on a link.
-* Indirect or "bottom of funnel" metrics, which happens after the user has been exposed to the treatment. 
+* Indirect or "bottom of funnel" metrics, which happen after the user has been exposed to the treatment. 
 
 For direct objective metrics where Adobe Journey Optimizer tracks your messages, the response events of end users are automatically tagged with the campaign and treatment identifiers, allowing direct association of the response metric with a treatment. [Learn more about tracking](../email/message-tracking.md).
 
@@ -134,7 +134,7 @@ For example, changing content of the message body is unlikely to affect email op
 
 +++Run your test on the right audience size, or for long enough
 
-If you run your tests for longer, you will be able to detect smaller differences in the goal metric between treatments. However, if the baseline value of your goal metric is small, then you'll need larger sample sizes. 
+If you run your tests for longer, you will be able to detect smaller differences in the goal metric between treatments. However, if the baseline value of your goal metric is small, then you will need larger sample sizes. 
 The number of users that must be included in your experiment depends on the effect size you wish to detect, the variance or spread of your goal metric, as well as your tolerance for false positive and false negative errors. In classical Experiments, you can use a [sample size calculator](https://experienceleague.adobe.com/tools/calculator/testcalculator.html){_blank} to determine how long you must run your test.
 +++ 
 
@@ -207,7 +207,7 @@ After running your Experiment, there are several possible follow up actions:
 * **Deploy winning ideas**
     
     With an unambiguous result, you can deploy this winning idea, either by pushing the best performing treatment to all your customers, or by creating new campaigns where the structure of the best performing treatment is replicated. 
-    </br>Note that in a dynamic environment, what works well at one time, may not work well later on.
+    <br/>Note that in a dynamic environment, what works well at one time, may not work well later on.
 
 * **Run follow-up tests**
 
@@ -217,7 +217,7 @@ After running your Experiment, there are several possible follow up actions:
 
 * **Do deeper dive analyses** 
 
-    The treatment that works well for one audience may sometimes not be the best treatment for another audience. Doing deeper analyses on how treatments behaved for different audiences help generate ideas for new tests. 
+    The treatment that works well for one audience may sometimes not be the best treatment for another audience. Doing deeper analyses on how treatments behaved for different audiences helps generate ideas for new tests. 
     
     Similarly, studying the performance of each treatment with different metrics may also give a more comprehensive view of your Experiments. 
     

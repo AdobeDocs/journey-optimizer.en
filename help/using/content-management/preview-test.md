@@ -43,7 +43,7 @@ level_v2:
 
 Once your content has been defined, you can preview its content before sending the message. This is a crucial step to ensure that it is accurate but also free of errors both in content and personalization settings.
 
-You can also send test deliveries of your email messages to specific recipients or subscribers for testing and validation, and check their rendering in popular desktop, mobile and web-based clients. Additionally, you can evaluate general content quality aspects such as readability and effectiveness. [Learn more about content quality validation](brands-score.md#validate-quality)
+You can also send test deliveries of your email messages to specific recipients or subscribers for testing and validation, and check their rendering in popular desktop, mobile and web-based clients. Additionally, you can evaluate general content quality aspects such as readability and effectiveness. [Learn more about content quality validation](brands-score.md#validate-quality).
 
 All these actions can be performed using the **[!UICONTROL Simulate content]** button, which is accessible from the edit content screen of your message, or from the email and web designers for the email and web channels. Click **[!UICONTROL Simulate content]** to test content variations using sample input data. To preview with test profiles, select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown. You can send proofs and check email rendering with either method.
 
@@ -53,7 +53,7 @@ All these actions can be performed using the **[!UICONTROL Simulate content]** b
 >
 >If you use **[!UICONTROL Simulate Content]** from an **Orchestrated campaign** channel activity, see [Check and test your content](../orchestrated/activities/channels.md#simulate-content-test-profiles) for more information and important notes.
 
-## Testing using test profiles data or sample input data {#methods}
+## Testing using test profile data or sample input data {#methods}
 
 Journey Optimizer provides two ways to test your content:
 
@@ -61,7 +61,7 @@ Journey Optimizer provides two ways to test your content:
 
     Select **[!UICONTROL Simulate content]** to preview and send proofs for variants of your content. You create the variants from sample input data (entered manually or uploaded from a CSV / JSON file), with AI auto-generation, or from simulated users.
 
-    All the profiles attributes used in your content for personalization are automatically detected by the system and can be used for your tests to create multiple variants.
+    All the profile attributes used in your content for personalization are automatically detected by the system and can be used for your tests to create multiple variants.
 
     ➡️ [Simulate content variations](../test-approve/simulate-content-variations.md)
     ➡️ [Simulate content variations (classic experience)](../test-approve/simulate-sample-input.md)
@@ -84,7 +84,7 @@ For API-triggered and Action (scheduled) campaigns, you can also send proofs pro
 
     To send proofs, you must have **Approve and publish** permissions for the specific resource (campaign or journey) associated with the email. In addition, to send proofs in a journey, the **Publish journey** permission is also required. [Learn more about permissions](../administration/ootb-permissions.md).
 
-    Sending a proof from a standalone content template currently also requires the **[!DNL Manage Messages Preview and Test]** permission. [Learn more on permissions](../administration/ootb-permissions.md)
+    Sending a proof from a standalone content template currently also requires the **[!DNL Manage Messages Preview and Test]** permission. [Learn more on permissions](../administration/ootb-permissions.md).
 
 * **Personalization with context data** - When previewing a message or sending proofs, only profile personalization data is displayed. Personalization based on context data, such as event information, can only be tested in the context of a journey. Learn how in [this use case](../personalization/personalization-use-case.md).
 

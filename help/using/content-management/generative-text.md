@@ -54,12 +54,12 @@ topic_v2:
 
 >[!IMPORTANT]
 >
->Before starting using this capability, read out related [Guardrails and Limitations](gs-generative.md#generative-guardrails).
-></br>
+>Before you start using this capability, read the related [Guardrails and Limitations](gs-generative.md#generative-guardrails).
+><br/>
 >
 >You must agree to a [user agreement](https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html) before you can use Generate Content in Journey Optimizer. For more information, contact your Adobe representative.
 
-Use AI to generate engaging text content that resonates with your audience. Whether you need to enhance email copy, create compelling web content, craft persuasive landing page text, write push notification messages, or compose  messages, Generate Content helps you deliver impactful text.
+Use AI to generate engaging text content that resonates with your audience. Whether you need to enhance email copy, create compelling web content, craft persuasive landing page text, write push notification messages, or compose mobile messages, Generate Content helps you deliver impactful text.
 
 ## For Email and Web Channels {#email-web-channels}
 
@@ -145,7 +145,7 @@ Learn how to review the generated text, make refinements, and apply personalizat
 
 1. Review and activate your content:
    * **Email**: When you have defined your content, audience and schedule, you are ready to prepare your email campaign. [Learn more](../campaigns/review-activate-campaign.md)
-   * **Web**: Once you defined your web campaign settings and edited your content as desired, you can review and activate your web campaign. [Learn more](../web/create-web.md#activate-web-campaign)
+   * **Web**: Once you have defined your web campaign settings and edited your content as desired, you can review and activate your web campaign. [Learn more](../web/create-web.md#activate-web-campaign)
    * **Landing Page**: Once your landing page is ready, you can publish it to make it available for use in a message. [Learn more](../landing-pages/create-lp.md#publish-landing-page)
 
 ## For mobile channels {#mobile-channels}

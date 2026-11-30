@@ -78,7 +78,7 @@ To assign permissions for brands, follow these steps:
 
 1. Add the **AI Assistant** resource, then select **Manage brand kit** or **[!UICONTROL Enable AI assistant]** from the drop-down menu. 
 
-    Note that **[!UICONTROL Enable Ai assistant]** permission only provides read-only access to the **[!UICONTROL Brands]** menu.
+    Note that **[!UICONTROL Enable AI assistant]** permission only provides read-only access to the **[!UICONTROL Brands]** menu.
 
     ![](assets/brands-permission.png){zoomable="yes"}
 
@@ -90,7 +90,7 @@ To assign permissions for brands, follow these steps:
 
 1. Enter the user's name, email address, or choose from the list, then click **Save**.
 
-1. If the user was not previously created, refer to the [this documentation](https://experienceleague.adobe.com/en/docs/experience-platform/access-control/abac/permissions-ui/users).
+1. If the user was not previously created, refer to [this documentation](https://experienceleague.adobe.com/en/docs/experience-platform/access-control/abac/permissions-ui/users).
 
 +++
 
@@ -158,7 +158,7 @@ Your brand guidelines are now accessible from the **[!UICONTROL Brand]** drop-do
 
 You can designate a default brand to be automatically applied when generating content and calculating alignment scores during campaign creation.
 
-To set a default brand, go to your **[!UICONTROL Brands]** dashboard. Open the advanced menu by clicking the by clicking the ![](assets/do-not-localize/Smock_More_18_N.svg) icon and select **[!UICONTROL Mark as default brand]**.
+To set a default brand, go to your **[!UICONTROL Brands]** dashboard. Open the advanced menu by clicking the ![](assets/do-not-localize/Smock_More_18_N.svg) icon and select **[!UICONTROL Mark as default brand]**.
 
 ![](assets/brands-9.png)
 

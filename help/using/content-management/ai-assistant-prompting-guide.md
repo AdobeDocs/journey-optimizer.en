@@ -108,7 +108,7 @@ For best results with Generate Content, organize your prompts using the CO-STAR 
 <thead style="border: 0; background-color: #FFFFFF;">
 <tr>
 <th>Do</th>
-<th>Don't</th>
+<th>Do not</th>
 </tr>
 </thead>
 <tbody>
@@ -170,7 +170,7 @@ These requests are not supported and should be handled through other tools:
 <ul>
 <li>Background changes</li>
 <li>Adding text overlays or logos</li>
-<li>Images cropping or resizing</li>
+<li>Image cropping or resizing</li>
 <li>Color adjustments</li>
 <li>Image replacement</li>
 </ul>
@@ -189,7 +189,7 @@ Before generating content, ensure the following:
 
 &check; **Content type alignment**: Objective matches the selected channel or format.
 
-&check; **Dropdown selections configured**: Tone, strategy, and locale are chosen, do not include them in the prompt.
+&check; **Dropdown selections configured**: Tone, strategy, and locale are chosen; do not include them in the prompt.
 
 &check; **Document focus specified**: Highlights which content or sections to reference.
 
@@ -264,7 +264,7 @@ Apply this strategy when you are launching marketing campaigns, unveiling new pr
 
 >[!TIP]
 >
->For standard modifications such as elaborate, summarize, or simplify, use the **Refine** feature instead of writing custom prompts. [Learn more](generative-uc.md##refine)
+>For standard modifications such as elaborate, summarize, or simplify, use the **Refine** feature instead of writing custom prompts. [Learn more](generative-uc.md#refine)
 
 Apply this when you need to update, refresh, or adapt your current marketing campaigns. This method supports incremental improvements, ensuring your messaging stays relevant without starting from scratch.
 

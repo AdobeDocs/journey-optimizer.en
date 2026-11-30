@@ -68,7 +68,7 @@ Use the **[!UICONTROL About the brand]** tab to establish the core identity of y
 
       ![](assets/brands-about-2.png)
 
-1. From the **[!UICONTROL Core brand values]** category, click ![Dive image alt text](assets/do-not-localize/Smock_Add_18_N.svg "Add icon") to add brand's core values and fill in the details:
+1. From the **[!UICONTROL Core brand values]** category, click ![Add icon](assets/do-not-localize/Smock_Add_18_N.svg "Add icon") to add your brand's core values and fill in the details:
 
     * **[!UICONTROL Value]**: Name a core brand value.
 
@@ -80,7 +80,7 @@ Use the **[!UICONTROL About the brand]** tab to establish the core identity of y
 
       ![](assets/brands-12.png)
 
-1. If needed, click the ![Dive image alt text](assets/do-not-localize/Smock_Edit_18_N.svg "Edit")icon to update or delete one of your core brand value.
+1. If needed, click the ![Edit icon](assets/do-not-localize/Smock_Edit_18_N.svg "Edit") icon to update or delete one of your core brand values.
 
     ![](assets/brands-10.png)
 
@@ -95,7 +95,7 @@ You can now further personalize your brand or [publish your brand](brands.md#cre
 
 The **[!UICONTROL Writing style]** section outlines the standards for writing content, detailing how language, formatting, and structure should be used to maintain clarity, coherence, and consistency across all materials.
 
-+++ Available category and examples
++++ Available categories and examples
 
 <table>
   <thead>
@@ -196,7 +196,7 @@ To personalize your **[!UICONTROL Writing Style]**:
 
 1. If needed, select one of your guideline or exclusion to update or delete.
 
-1. Click the ![Dive image alt text](assets/do-not-localize/Smock_Edit_18_N.svg "Edit") to edit your example or the ![Dive image alt text](assets/do-not-localize/Smock_Delete_18_N.svg "Delete")icon to delete it. 
+1. Click the ![Edit icon](assets/do-not-localize/Smock_Edit_18_N.svg "Edit") icon to edit your example or the ![Delete icon](assets/do-not-localize/Smock_Delete_18_N.svg "Delete") icon to delete it. 
 
     ![](assets/brands-11.png)
 
@@ -272,7 +272,7 @@ To personalize your **[!UICONTROL Visual content]**:
 
 1. If needed, select one of your guideline or exclusion to update or delete.
 
-1. Select one your example to update it, replace the image or click the ![Dive image alt text](assets/do-not-localize/Smock_Delete_18_N.svg "Delete")icon to delete it. 
+1. Select one of your examples to update it, replace the image or click the ![Delete icon](assets/do-not-localize/Smock_Delete_18_N.svg "Delete") icon to delete it. 
 
     ![](assets/brands-14.png)
 

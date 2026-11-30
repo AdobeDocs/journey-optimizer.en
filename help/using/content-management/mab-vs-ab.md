@@ -55,11 +55,11 @@ This page provides a detailed comparison of **A/B** and **Multi-Armed Bandit** e
 
 ## A/B {#ab-test}
 
-Traditional A/B experiment involves splitting traffic equally across treatments and maintaining this allocation until the experiment concludes. Once statistical significance is reached, the winning treatment is identified and subsequently scaled.
+A traditional A/B experiment involves splitting traffic equally across treatments and maintaining this allocation until the experiment concludes. Once statistical significance is reached, the winning treatment is identified and subsequently scaled.
 
 ### Advantages
 
-The key strengths of traditional A/B experiment are:
+The key strengths of a traditional A/B experiment are:
 
 * **Statistical Rigor**
 
@@ -87,7 +87,7 @@ The key strengths of traditional A/B experiment are:
 
 ### Limitations
 
-The main limitations of traditional A/B experiment are:
+The main limitations of a traditional A/B experiment are:
 
 * **Opportunity Cost**
 
@@ -154,6 +154,6 @@ The main limitations of Multi-armed bandit methods are:
 | You want to maximize conversions during the test | Multi-Armed Bandit |
 | You want clear, confident insights | A/B |
 | You need to adapt quickly, e.g. seasonal shifts | Multi-Armed Bandit |
-| You have limited traffic and want to optimize Return on Investement quickly | Multi-Armed Bandit |
+| You have limited traffic and want to optimize Return on Investment quickly | Multi-Armed Bandit |
 | You have high traffic and can afford slower learning | A/B |
 | Stakeholders need clear decision points | A/B |

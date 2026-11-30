@@ -50,9 +50,9 @@ Unlike experimentation, which is a random assignment of a message's content, tar
 
 With targeting, specific rules can be defined based on:
 
-* **User profile attributes** such as location (eg. geo-targeting), age, or preferences. For example, users in the US see a "Golden Gate" promotion, while users in France see an "Eiffel Tower" promotion.
+* **User profile attributes** such as location (e.g. geo-targeting), age, or preferences. For example, users in the US see a "Golden Gate" promotion, while users in France see an "Eiffel Tower" promotion.
 
-* **Contextual data** such as device type (eg. device-targeting), time of day, or session details. For example, desktop users receive desktop-optimized content, while mobile users receive mobile-optimized content.
+* **Contextual data** such as device type (e.g. device-targeting), time of day, or session details. For example, desktop users receive desktop-optimized content, while mobile users receive mobile-optimized content.
 
 * **Audiences** which can be used to include or exclude profiles that have a particular audience membership.
 
@@ -90,7 +90,7 @@ To set up targeting, follow the steps below.
     >
     >This capacity will be progressively rolled out to all customers. In the meantime, contact your Adobe representative to gain access.
 
-1. After you added a rule, you can still modify it. Choose **[!UICONTROL Edit inline]** to update it on the go using the rule builder, or **[!UICONTROL Select rule]** to pick up another existing rule.
+1. After you have added a rule, you can still modify it. Choose **[!UICONTROL Edit inline]** to update it on the go using the rule builder, or **[!UICONTROL Select rule]** to pick up another existing rule.
 
     ![](../campaigns/assets/msg-optimization-modify-rule.png){width=100%}
 
@@ -98,7 +98,7 @@ To set up targeting, follow the steps below.
     >
     >Editing a rule inline does not affect the existing rule it originates from.
 
-1. Select the **[!UICONTROL Enable fallback content]** option as needed. Fallback content allows your audience to receive a default content when no targeting rules are qualified.
+1. Select the **[!UICONTROL Enable fallback content]** option as needed. Fallback content allows your audience to receive default content when no targeting rules are qualified.
 
     >[!NOTE]
     >

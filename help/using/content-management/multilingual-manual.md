@@ -63,7 +63,7 @@ Follow these steps to create multilingual content using manual translation:
 
 ## Create language settings {#language-settings}
 
-In this section, you can set your different locales for managing your multilingual content. You can also choose the attribute that you want to use to look up information related to profile language
+In this section, you can set your different locales for managing your multilingual content. You can also choose the attribute that you want to use to look up information related to profile language.
 
 1. From the **[!UICONTROL Administration]** menu, access **[!UICONTROL Channel]** > **[!UICONTROL General settings]**.
 
@@ -71,9 +71,9 @@ In this section, you can set your different locales for managing your multilingu
 
     ![](assets/language_settings_1.png)
 
-1. Type-in the name of your **[!UICONTROL Language settings]** and choose **[!UICONTROL Manual Translation]**.
+1. Type in the name of your **[!UICONTROL Language settings]** and choose **[!UICONTROL Manual Translation]**.
    
-1. Select the **[!UICONTROL Locales]** associated to this settings. You can add a maximum of 50 locales. A language setting needs at least two locales.
+1. Select the **[!UICONTROL Locales]** associated to this setting. You can add a maximum of 50 locales. A language setting needs at least two locales.
 
     If a **[!UICONTROL Locale]** is missing, you can manually create it beforehand from the **[!UICONTROL Translation]** menu or by API. Refer to [Create a new Locale](multilingual-locale.md).
 

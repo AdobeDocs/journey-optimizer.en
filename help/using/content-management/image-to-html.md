@@ -51,7 +51,7 @@ This no-code capability enables marketers to transform visual assets from graphi
 
 >[!IMPORTANT]
 >
->Before starting to use this feature, read out related [Guardrails and recommendations](#limitations).
+>Before starting to use this feature, read our related [Guardrails and recommendations](#limitations).
 
 The main key benefits are as follows:
 
@@ -201,7 +201,7 @@ To achieve optimal results when converting images to email content templates, fo
 +++Before you start
 
 * **Save existing content**: Converting an image replaces all existing content in your email template. Always save your current work before using this feature.
-* **Plan your workflow**: Use this feature at the beginning of your email creation process, or ensure you're ready to replace all current content.
+* **Plan your workflow**: Use this feature at the beginning of your email creation process, or ensure you are ready to replace all current content.
 
 +++
 
@@ -252,7 +252,7 @@ Use the dedicated section to share your thoughts and suggestions with Adobe to h
 
 +++What happens to my existing email content when I convert an image to a content template?
 
-All existing content in your email will be deleted and replaced with the newly generated template when you upload an image for conversion. Make sure to save any important content before using this feature. It's best to this capability at the beginning of your email creation process.
+All existing content in your email will be deleted and replaced with the newly generated template when you upload an image for conversion. Make sure to save any important content before using this feature. It is best to use this capability at the beginning of your email creation process.
 
 +++
 
@@ -274,7 +274,7 @@ Yes! The generated content template opens in the Email Designer with full editin
 
 +++
 
-+++What happens if the conversion doesn't match my design exactly?
++++What happens if the conversion does not match my design exactly?
 
 The AI does its best to accurately interpret your design, but some manual refinement may be needed. Use the Email Designer to adjust any elements that need fine-tuning.
 

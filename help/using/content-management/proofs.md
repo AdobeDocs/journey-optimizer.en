@@ -76,7 +76,7 @@ To send email proofs using test profiles data, you must first select [test profi
 
     ![Select test profiles and send the proof](../email/assets/send-proof-select.png)
 
-1. Back in the **[!UICONTROL Simulate]** screen, click the  **[!UICONTROL View proofs]** button to check status.
+1. Back in the **[!UICONTROL Simulate]** screen, click the **[!UICONTROL View proofs]** button to check status.
 
     ![View proofs button to check delivery status](../email/assets/send-proof-view.png)
 
