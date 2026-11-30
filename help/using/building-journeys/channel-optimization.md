@@ -103,7 +103,7 @@ Once an outbound action is selected in the **[!UICONTROL Actions]** tab, continu
 
 1. Select a channel configuration and click **[!UICONTROL Add action]** to select another outbound channel.
 
-    ![Add another outbound channel to a journey action](assets/journey-channel-optimization-add-outbound-action.png){width="1000%"}
+    ![Add another outbound channel to a journey action](assets/journey-channel-optimization-add-outbound-action.png){width="100%"}
 
     >[!NOTE]
     >

@@ -420,7 +420,7 @@ Learn more about [wait activities](wait-activity.md) and [journey capping](../co
 
 * Inserting a fragment creates a **static copy** of its nodes — updates to the original fragment are **not** propagated to journeys that already use it
 * Only **Active** fragments can be inserted into a journey
-* Fragments are sandox-scoped and support a maximum of 20 nodes and 200 active fragments per sandbox
+* Fragments are sandbox-scoped and support a maximum of 20 nodes and 200 active fragments per sandbox
 * [Jump](jump.md) activities are not allowed inside a fragment
 
 **Difference from the Jump activity**: The [Jump activity](jump.md) redirects profiles to another live journey at runtime. Journey Fragments copy nodes into the current journey at design time — they are a build-time reuse mechanism, not a runtime routing mechanism.
@@ -536,7 +536,7 @@ Learn more about [journey reporting](report-journey.md).
 
 +++
 
-+++ Why did not a profile enter my journey?
++++ Why did a profile not enter my journey?
 
 Common reasons profiles may not enter a journey:
 
@@ -659,7 +659,7 @@ You can personalize messages using the **personalization editor**:
 **Example personalization**:
 
 * "Hi `{{profile.firstName}}`, thanks for your purchase of `{{event.productName}}`"
-* "Based on your loyalty tier (`{{profile.loyaltyTier}}`), here's a special offer"
+* "Based on your loyalty tier (`{{profile.loyaltyTier}}`), here is a special offer"
 * Dynamic content blocks that change based on customer preferences
 
 Learn more about [personalization](../personalization/personalize.md).
@@ -674,7 +674,7 @@ Yes. Use an **[Optimize activity](conditions.md)** to route profiles based on th
 2. Create a path for each channel by checking the preferred channel profile attribute (e.g., `profile.preferredChannel`)
 3. Configure channel-specific paths:
    * **Email path**: Add an [email action](../email/create-email.md) with email-optimized content
-   * **Mobile path**: Add an [Mobile message action](../mobile/create-mobile-message.md) with concise messaging
+   * **Mobile path**: Add a [Mobile message action](../mobile/create-mobile-message.md) with concise messaging
    * **Push path**: Add a [push notification action](../push/create-push.md) with short, actionable content
    * **In-app path**: Add an [in-app message action](../in-app/create-in-app.md) for engaged app users
 4. Add a default path for profiles without a preference, routing them to your primary channel
@@ -1005,7 +1005,7 @@ Learn more about [journey design](using-the-journey-designer.md) and [guardrails
 * Track [journey metrics](report-journey.md) regularly
 * Monitor API performance for [custom actions](using-custom-actions.md)
 * Review error rates and timeout occurrences using [troubleshooting tools](troubleshooting.md)
-* Subscribe to [journey alerts](../reports/alerts.md) critical journey failures, and enable [AI Recommendations](../start/user-interface.md#cx-enterprise-coworker) (Limited Availability) to get an AI analysis of the Journey Anomaly Detected and Custom action error rate exceeded alerts
+* Subscribe to [journey alerts](../reports/alerts.md) for critical journey failures, and enable [AI Recommendations](../start/user-interface.md#cx-enterprise-coworker) (Limited Availability) to get an AI analysis of the Journey Anomaly Detected and Custom action error rate exceeded alerts
 
 **Optimization**:
 

@@ -57,7 +57,7 @@ topic_v2:
 
 Journeys in [!DNL Adobe Journey Optimizer] empower you to create personalized, multistep customer journeys that adapt in real-time to your audience's behavior and needs. Using an intuitive drag-and-drop canvas, you can orchestrate messages and actions across multiple channels, leveraging contextual data and audience targeting for maximum impact.
 
-Whether you're exploring real-time triggers, managing journey properties, or using advanced tools like custom actions and expressions, this guide provides a clear roadmap to confidently design and refine journeys that deliver meaningful, timely customer experiences.
+Whether you are exploring real-time triggers, managing journey properties, or using advanced tools like custom actions and expressions, this guide provides a clear roadmap to confidently design and refine journeys that deliver meaningful, timely customer experiences.
 
 ## What are journeys?
 
@@ -109,7 +109,7 @@ Use **built-in channel actions** to send messages designed in [!DNL Journey Opti
 
 **Custom actions**
 
-Create **custom actions** if you're using a third-party system to send your messages or connect to external APIs.
+Create **custom actions** if you are using a third-party system to send your messages or connect to external APIs.
 
 [Configure custom actions](../action/about-custom-action-configuration.md)
 :::
