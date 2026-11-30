@@ -33,6 +33,8 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## November 2026 {#november-2026}
 
+* The **Add a channel activity in a multistep campaign** page now clarifies that the target audience of a channel activity is not available to the activities that follow it, and that a **Build audience** or **Read audience** activity must precede each channel activity. It also notes how this differs from Adobe Campaign workflows. [Read more](../orchestrated/activities/channels.md#channel-guardrails)
+
 * The **Create code-based experiences** and **Use editable form fields in code-based experiences** pages now explain that you can change or edit a decision policy from the **Decisioning** section in the right rail, without opening the code editor. [Read more](../code-based/create-code-based.md#edit-code)
 
 * The **Connect your systems and environments** landing page and its child landing pages now group the topics by task, for developers and administrators. [Read more](../../rp_landing_pages/connect-systems-landing-page.md)

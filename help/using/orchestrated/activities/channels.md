@@ -97,6 +97,10 @@ By using channel activities, you can create comprehensive and personalized campa
 
 * **Supported channels** - Only Mobile message, Push, Email and Direct mail channels are supported in Orchestrated campaigns.
 
+* **Audience after a channel activity** - The target audience of a channel activity is not available to the activities that follow it. Each channel activity must be preceded by a **[!UICONTROL Build audience]** or **[!UICONTROL Read audience]** activity that defines the audience it sends to.
+
+    If you are migrating from Adobe Campaign, note that this behavior differs from Adobe Campaign workflows, where several messages can be chained in a single workflow.
+
 * **Channel activities limit** - An Orchestrated campaign supports a maximum of 10 channel activities (Email, Mobile message, Push, or Direct mail). Only channel activities count toward this limit, targeting and flow control activities do not.
 
     If you exceed the limit when saving or publishing, the operation fails. To stay within the limit, reduce the number of channel activities or split message delivery across multiple Orchestrated campaigns.

@@ -38,6 +38,7 @@ For complete understanding, this information should be combined with the documen
 **Guardrails:**
 
 * Supported channels in Orchestrated campaigns: only Mobile message, Push, Email, and Direct mail channels are supported (hard limit). Note: the page's contextual help also describes a Line activity and a Custom channel activity for Orchestrated campaigns, so this guardrail and that description are in conflict in the source page.
+* The target audience of a channel activity is not available to the activities that follow it, so each channel activity must be preceded by a Build audience or Read audience activity that defines the audience it sends to. This differs from Adobe Campaign workflows, where several messages can be chained in a single workflow.
 * Channel activities limit: an Orchestrated campaign supports a maximum of 10 channel activities (Email, Mobile message, Push, or Direct mail) (hard limit). Only channel activities count toward this limit; targeting and flow control activities do not.
 * Exceeding the channel activities limit when saving or publishing causes the operation to fail.
 * Transactional messages bypass business rules and do not require opt-in.
@@ -70,6 +71,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Q: Which channels are supported in Orchestrated campaigns?** — The Guardrails and limitations section states that only Mobile message, Push, Email, and Direct mail are supported; the page's contextual help also documents Line and Custom channel activities for Orchestrated campaigns.
 * **Q: How many channel activities can an Orchestrated campaign contain?** — A maximum of 10 channel activities (Email, Mobile message, Push, or Direct mail); targeting and flow control activities do not count toward this limit.
+* **Q: Can I add a channel activity right after another channel activity?** — Not directly. The target audience of a channel activity is not available to the activities that follow it, so add a Build audience or Read audience activity before each channel activity.
 * **Q: What is the difference between Marketing and Transactional categories?** — Marketing requires opt-in and applies business rules; Transactional does not require opt-in and bypasses business rules.
 * **Q: What is the difference between Simulate content and Simulate content (AEP profiles)?** — Simulate content tests content variations with sample input data or AI auto-generation; Simulate content (AEP profiles) previews and tests content with test profiles.
 * **Q: Why can I not simulate content for some channel activities using test profiles?** — In test mode, the workflow pauses at the channel activity, so a channel activity located after another channel activity is never reached, and the selected test profile must belong to the audience targeted by that channel activity.
