@@ -118,13 +118,13 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For step-by-step simulation tasks: Simulate your journey (building-journeys/simulate-journey.md)
-* To test with persistent profiles flagged as test profiles: Journey Test mode (building-journeys/testing-the-journey.md)
-* To create test profiles: Learn how to create test profiles (audience/creating-test-profiles.md)
-* To run the journey against real production audience and segmentation data: Journey Dry run (building-journeys/journey-dry-run.md)
-* To decide whether Simulation is the right method: Compare all three validation options (building-journeys/choose-validation-method.md)
-* For the Simulation permissions: Manage users and roles (administration/permissions.md)
-* To validate the journey before switching to Simulation: Learn about journey validation (building-journeys/publish-journey.md)
+* For step-by-step simulation tasks: [Simulate your journey](/help/using/building-journeys/simulate-journey.md)
+* To test with persistent profiles flagged as test profiles: [Journey Test mode](/help/using/building-journeys/testing-the-journey.md)
+* To create test profiles: [Learn how to create test profiles](/help/using/audience/creating-test-profiles.md)
+* To run the journey against real production audience and segmentation data: [Journey Dry run](/help/using/building-journeys/journey-dry-run.md)
+* To decide whether Simulation is the right method: [Compare all three validation options](/help/using/building-journeys/choose-validation-method.md)
+* For the Simulation permissions: [Manage users and roles](/help/using/administration/permissions.md)
+* To validate the journey before switching to Simulation: [Learn about journey validation](/help/using/building-journeys/publish-journey.md)
 
 **Personas:**
 
@@ -135,8 +135,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Select Validate in the journey header.
 * **Success check:** The controls in the panel, disabled while the journey switches to Simulation, re-enable automatically once activation finishes.
-* **Previous:** To validate the journey and resolve any errors before switching it to Simulation: Learn about journey validation (building-journeys/publish-journey.md)
-* **Next:** For the step-by-step tasks to simulate your journey: Simulate your journey (building-journeys/simulate-journey.md); If you are not sure Simulation is the right method for you: Compare all three validation options (building-journeys/choose-validation-method.md)
+* **Previous:** To validate the journey and resolve any errors before switching it to Simulation: [Learn about journey validation](/help/using/building-journeys/publish-journey.md)
+* **Next:** For the step-by-step tasks to simulate your journey: [Simulate your journey](/help/using/building-journeys/simulate-journey.md); If you are not sure Simulation is the right method for you: [Compare all three validation options](/help/using/building-journeys/choose-validation-method.md)
 
 +++
 

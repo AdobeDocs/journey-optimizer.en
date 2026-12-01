@@ -54,6 +54,6 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** In the configuration pane of the Custom action activity, specify the path in the Path field if the URL includes a dynamic path.
-* **Next:** For more information on applying data governance policies to custom actions: Data governance (action/action-privacy.md); For more information on applying consent policies to custom actions: Consent (action/consent.md)
+* **Next:** For more information on applying data governance policies to custom actions: [Data governance](/help/using/action/action-privacy.md); For more information on applying consent policies to custom actions: [Consent](/help/using/action/consent.md)
 
 +++

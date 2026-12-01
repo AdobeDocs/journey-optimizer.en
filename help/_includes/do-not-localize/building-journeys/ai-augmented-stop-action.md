@@ -60,8 +60,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To halt all profiles progressing through a journey: stopping a journey (building-journeys/end-journey.md)
-* To start designing a journey: Create your first journey (building-journeys/journey-gs.md)
+* To halt all profiles progressing through a journey: [stopping a journey](/help/using/building-journeys/end-journey.md)
+* To start designing a journey: [Create your first journey](/help/using/building-journeys/journey-gs.md)
 
 **Personas:**
 
@@ -72,7 +72,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Select the plus (+) icon downstream of the inbound activity on the same journey path and select Stop action from the list.
 * **Success check:** When a profile reaches the Stop action activity, it is removed from the selected inbound experiences and continues progressing in the journey.
-* **Previous:** To start designing your journey: Create your first journey (building-journeys/journey-gs.md)
+* **Previous:** To start designing your journey: [Create your first journey](/help/using/building-journeys/journey-gs.md)
 
 +++
 

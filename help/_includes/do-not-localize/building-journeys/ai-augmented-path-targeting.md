@@ -56,13 +56,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For targeting rules created from the Rules menu: Build rules (experience-decisioning/rules.md)
-* To create targeting rules from the dedicated Journey Optimizer menu: Creating targeting rules (experience-decisioning/rules.md)
-* To define an alternate action if issues occur (Add an alternative path in case of a timeout or an error): Design your journey (building-journeys/using-the-journey-designer.md)
-* To test the journey after resolving validation errors: testing the journey (building-journeys/choose-validation-method.md)
-* For journey validation (Validate in the journey header): Learn about journey validation (building-journeys/publish-journey.md)
-* To publish the journey when testing is complete and validation is current and passed: publish (building-journeys/publish-journey.md)
-* To follow the success of the journey: Journey report (reports/journey-global-report-cja.md)
+* For targeting rules created from the Rules menu: [Build rules](/help/using/experience-decisioning/rules.md)
+* To define an alternate action if issues occur (Add an alternative path in case of a timeout or an error): [Design your journey](/help/using/building-journeys/using-the-journey-designer.md)
+* To test the journey after resolving validation errors: [testing the journey](/help/using/building-journeys/choose-validation-method.md)
+* For journey validation (Validate in the journey header): [Learn about journey validation](/help/using/building-journeys/publish-journey.md)
+* To follow the success of the journey: [Journey report](/help/using/reports/journey-global-report-cja.md)
 
 **Personas:**
 
@@ -73,7 +71,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** From the Orchestration section, drag and drop the Optimize activity into the journey canvas.
 * **Success check:** Once the journey is live, the path that is specified for each segment is processed. In the example, Gold members enter the path with the email offers, and the other members enter the path with the Mobile message reminder.
-* **Next:** After selecting Validate in the journey header and resolving any errors, to test the journey: testing the journey (building-journeys/choose-validation-method.md); When testing is complete and validation is current and passed, to publish the journey: publish (building-journeys/publish-journey.md)
+* **Next:** After selecting Validate in the journey header and resolving any errors, to test the journey: [testing the journey](/help/using/building-journeys/choose-validation-method.md); When testing is complete and validation is current and passed, to publish the journey: [publish](/help/using/building-journeys/publish-journey.md)
 
 +++
 

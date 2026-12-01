@@ -101,14 +101,14 @@ Note the error code, the message, the request ID, and the campaign, journey, or 
 
 **Related pages:**
 
-* Other error code prefixes and best practices to avoid common errors: Error codes reference (building-journeys/error-codes-reference.md)
-* Validating and publishing a journey: Validate and publish a journey (building-journeys/publish-journey.md)
-* Test mode: Test your journey (building-journeys/testing-the-journey.md)
-* Canvas and activity errors: Troubleshoot journey errors (building-journeys/troubleshooting.md)
-* Execution issues: Troubleshoot journey execution (building-journeys/troubleshooting-execution.md)
-* Common questions: Journey FAQs (building-journeys/journey-faq.md)
-* Limits and guardrails: Guardrails and limitations (start/guardrails.md)
-* Fragment guardrails and statuses: Fragment guardrails and limitations (building-journeys/journey-fragments.md)
+* Other error code prefixes and best practices to avoid common errors: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
+* Validating and publishing a journey: [Validate and publish a journey](/help/using/building-journeys/publish-journey.md)
+* Test mode: [Test your journey](/help/using/building-journeys/testing-the-journey.md)
+* Canvas and activity errors: [Troubleshoot journey errors](/help/using/building-journeys/troubleshooting.md)
+* Execution issues: [Troubleshoot journey execution](/help/using/building-journeys/troubleshooting-execution.md)
+* Common questions: [Journey FAQs](/help/using/building-journeys/journey-faq.md)
+* Limits and guardrails: [Guardrails and limitations](/help/using/start/guardrails.md)
+* Fragment guardrails and statuses: [Fragment guardrails and limitations](/help/using/building-journeys/journey-fragments.md)
 * Support options when an error persists: Getting support (building-journeys/error-codes-reference.md#getting-support)
 * Contacting Adobe Support: Support ticket guidelines (start/user-interface.md#support-ticket-guidelines)
 
@@ -121,7 +121,7 @@ Note the error code, the message, the request ID, and the campaign, journey, or 
 * **Level:** Intermediate
 * **First minimal step:** Select Validate in the journey header to check the journey and list any errors in the Alerts panel.
 * **Success check:** The Alerts panel lists any errors, and most messages name the activity concerned.
-* **Next:** For the other error code prefixes: error codes reference (building-journeys/error-codes-reference.md); If the error persists after the listed steps, contact your administrator for a permission or access error, or Adobe Support with the noted details: contact Adobe Support (start/user-interface.md)
+* **Next:** For the other error code prefixes: [error codes reference](/help/using/building-journeys/error-codes-reference.md); If the error persists after the listed steps, contact your administrator for a permission or access error, or Adobe Support with the noted details: [contact Adobe Support](/help/using/start/user-interface.md)
 
 +++
 

@@ -52,7 +52,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** In the Action parameters section of your custom action, paste the JSON example.
 * **Success check:** When `products` is set as a variable, all the object fields included in the object are set to variables automatically.
-* **Previous:** To create and configure a custom action: Configure your custom actions (action/about-custom-action-configuration.md)
-* **Next:** To use custom actions in your journeys: Use custom actions (building-journeys/using-custom-actions.md)
+* **Previous:** To create and configure a custom action: [Configure your custom actions](/help/using/action/about-custom-action-configuration.md)
+* **Next:** To use custom actions in your journeys: [Use custom actions](/help/using/building-journeys/using-custom-actions.md)
 
 +++

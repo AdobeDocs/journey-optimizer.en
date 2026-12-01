@@ -57,6 +57,6 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** When you create a data source condition, select Advanced mode to access the advanced expression editor.
 * **Success check:** The autocompletion mechanism displays contextual suggestions, and the syntax validation mechanism displays errors on top of the editor.
-* **Next:** To generate Journey expressions using natural language prompts (public beta): Generate expressions with AI (building-journeys/expression/generate-expression.md); To create advanced conditions on data sources and event information: advanced conditions (building-journeys/conditions.md)
+* **Next:** To generate Journey expressions using natural language prompts (public beta): [Generate expressions with AI](/help/using/building-journeys/expression/generate-expression.md); To create advanced conditions on data sources and event information: [advanced conditions](/help/using/building-journeys/conditions.md)
 
 +++

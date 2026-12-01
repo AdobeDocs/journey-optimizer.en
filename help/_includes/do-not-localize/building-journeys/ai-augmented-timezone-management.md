@@ -49,6 +49,6 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Select the pencil icon in the top-right of the screen to access the journey properties.
-* **Next:** To define a time zone in the properties of your journey: Define your journey's properties (building-journeys/journey-properties.md); To read about the time condition, an activity that uses the journey time zone: Time condition (building-journeys/conditions.md)
+* **Next:** To define a time zone in the properties of your journey: [Define your journey's properties](/help/using/building-journeys/journey-properties.md); To read about the time condition, an activity that uses the journey time zone: [Time condition](/help/using/building-journeys/conditions.md)
 
 +++

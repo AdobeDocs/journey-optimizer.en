@@ -52,6 +52,6 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate, Experienced
 * **First minimal step:** Create a journey that starts with a Read activity.
-* **Next:** When adding the Action activity with the Email channel selected, to learn how to work with channel actions: Work with channel actions (building-journeys/journey-action.md); When writing the expression that retrieves the subscribers' email addresses, to read more about references to fields in expressions: references to fields (building-journeys/expression/field-references.md)
+* **Next:** When adding the Action activity with the Email channel selected, to learn how to work with channel actions: [Work with channel actions](/help/using/building-journeys/journey-action.md); When writing the expression that retrieves the subscribers' email addresses, to read more about references to fields in expressions: [references to fields](/help/using/building-journeys/expression/field-references.md)
 
 +++

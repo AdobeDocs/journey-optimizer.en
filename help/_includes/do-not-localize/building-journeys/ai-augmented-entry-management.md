@@ -65,6 +65,6 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Enable or disable reentrance in a Unitary event or Audience qualification journey, and define the Reentrance wait period if Allow reentrance is activated.
 * **Success check:** The Reentrance wait period field is displayed when the Allow reentrance option is activated.
-* **Next:** For practical guidance with real-world examples, such as welcome campaigns, abandoned cart recovery and loyalty programs, with complete entry and exit configuration examples: Journey entry and exit criteria guide (building-journeys/entry-exit-criteria-guide.md); For the options available for recurring Read audience journeys: Use an audience in a journey (building-journeys/read-audience.md)
+* **Next:** For practical guidance with real-world examples, such as welcome campaigns, abandoned cart recovery and loyalty programs, with complete entry and exit configuration examples: [Journey entry and exit criteria guide](/help/using/building-journeys/entry-exit-criteria-guide.md); For the options available for recurring Read audience journeys: [Use an audience in a journey](/help/using/building-journeys/read-audience.md)
 
 +++

@@ -56,6 +56,6 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Access the Journey Properties category in the simple or advanced expression editor, below the Event and Data source categories.
 * **Success check:** The Journey Properties category contains technical fields related to the journey for a given profile, such as the journey ID or the specific errors encountered.
-* **Next:** To read about the simple expression editor, in which you can access the Journey Properties category: simple expression editor (building-journeys/conditions.md); To read about the advanced expression editor, in which you can access the Journey Properties category: advanced expression editor (building-journeys/expression/expressionadvanced.md)
+* **Next:** To read about the simple expression editor, in which you can access the Journey Properties category: [simple expression editor](/help/using/building-journeys/conditions.md); To read about the advanced expression editor, in which you can access the Journey Properties category: [advanced expression editor](/help/using/building-journeys/expression/expressionadvanced.md)
 
 +++

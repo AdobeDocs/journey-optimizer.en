@@ -72,31 +72,30 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For details on the journey user interface: Browse and filter your journeys (building-journeys/journey-ui.md)
-* To see the channels supported by message actions: See supported channels (building-journeys/journey-action.md)
-* To create an audience in Adobe Experience Platform for an audience-based entry: Create an audience (audience/about-audiences.md)
-* To configure an event for an event-based entry: Configure an event (event/about-events.md)
-* When unsure which entry point to use: Journey type selection matrix (building-journeys/journey-types-selection.md)
-* For the Read Audience entry point: Read Audience (building-journeys/read-audience.md)
-* For the Audience Qualification entry point: Audience Qualification (building-journeys/audience-qualification-events.md)
-* For the Business event entry point: Business event (event/about-creating-business.md)
-* To set up a data source: data source (datasource/about-data-sources.md)
-* To configure a custom action: custom action (action/action.md)
-* For data engineers responsible for the technical setup (events, data sources, and actions): Configure journeys – Data Sources, Events, and Actions (configuration/about-data-sources-events-actions.md)
-* For journey guardrails and limitations: Journey Optimizer guardrails and limitations (start/guardrails.md)
-* To set the journey's properties: Define your journey's properties (building-journeys/journey-properties.md)
-* To understand all journey types and how profiles enter, re-enter, and flow through journeys: Journey types and profile entry (building-journeys/entry-management.md)
-* For a full overview of the canvas and its controls: Journey designer overview (building-journeys/using-the-journey-designer.md)
-* To break a journey into smaller sub-journeys connected with the Jump activity: Design strategy: bite-sized sub-journeys (building-journeys/jump.md)
-* For journey validation: Learn about journey validation (building-journeys/publish-journey.md)
-* For the journey publication process and how to manage live journeys: Publishing journeys (building-journeys/publish-journey.md)
-* To test a journey using test mode before publishing to production: Testing journeys (building-journeys/testing-the-journey.md)
-* To publish a journey in Dry run mode: Journey Dry run (building-journeys/journey-dry-run.md)
-* For more about journey reports: Live report (reports/live-report.md)
-* For the Re-engagement scenario: Learn through use cases (building-journeys/jo-use-cases.md)
-* To discover all available activities, including events, actions, and orchestration components: Journey activities (building-journeys/about-journey-activities.md)
-* To track and analyze journey performance: Journey reporting (building-journeys/report-journey.md)
-* For solutions to common journey issues: Troubleshooting journeys (building-journeys/troubleshooting.md)
+* For details on the journey user interface: [Browse and filter your journeys](/help/using/building-journeys/journey-ui.md)
+* To see the channels supported by message actions: [See supported channels](/help/using/building-journeys/journey-action.md)
+* To create an audience in Adobe Experience Platform for an audience-based entry: [Create an audience](/help/using/audience/about-audiences.md)
+* To configure an event for an event-based entry: [Configure an event](/help/using/event/about-events.md)
+* When unsure which entry point to use: [Journey type selection matrix](/help/using/building-journeys/journey-types-selection.md)
+* For the Read Audience entry point: [Read Audience](/help/using/building-journeys/read-audience.md)
+* For the Audience Qualification entry point: [Audience Qualification](/help/using/building-journeys/audience-qualification-events.md)
+* For the Business event entry point: [Business event](/help/using/event/about-creating-business.md)
+* To set up a data source: [data source](/help/using/datasource/about-data-sources.md)
+* To configure a custom action: [custom action](/help/using/action/action.md)
+* For data engineers responsible for the technical setup (events, data sources, and actions): [Configure journeys – Data Sources, Events, and Actions](/help/using/configuration/about-data-sources-events-actions.md)
+* For journey guardrails and limitations: [Journey Optimizer guardrails and limitations](/help/using/start/guardrails.md)
+* To set the journey's properties: [Define your journey's properties](/help/using/building-journeys/journey-properties.md)
+* To understand all journey types and how profiles enter, re-enter, and flow through journeys: [Journey types and profile entry](/help/using/building-journeys/entry-management.md)
+* For a full overview of the canvas and its controls: [Journey designer overview](/help/using/building-journeys/using-the-journey-designer.md)
+* To break a journey into smaller sub-journeys connected with the Jump activity: [Design strategy: bite-sized sub-journeys](/help/using/building-journeys/jump.md)
+* For journey validation: [Learn about journey validation](/help/using/building-journeys/publish-journey.md)
+* To test a journey using test mode before publishing to production: [Testing journeys](/help/using/building-journeys/testing-the-journey.md)
+* To publish a journey in Dry run mode: [Journey Dry run](/help/using/building-journeys/journey-dry-run.md)
+* For more about journey reports: [Live report](/help/using/reports/live-report.md)
+* For the Re-engagement scenario: [Learn through use cases](/help/using/building-journeys/jo-use-cases.md)
+* To discover all available activities, including events, actions, and orchestration components: [Journey activities](/help/using/building-journeys/about-journey-activities.md)
+* To track and analyze journey performance: [Journey reporting](/help/using/building-journeys/report-journey.md)
+* For solutions to common journey issues: [Troubleshooting journeys](/help/using/building-journeys/troubleshooting.md)
 
 **Personas:**
 
@@ -107,8 +106,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** In the JOURNEY MANAGEMENT menu section, select Journeys, then select the Create Journey button to create a new journey.
 * **Success check:** Once published, the journey is activated and available for new profiles to enter, and you can monitor it with the dedicated reporting tools.
-* **Previous:** For an audience-based entry, create an audience in Adobe Experience Platform before building your journey: Create an audience (audience/about-audiences.md); For an event-based entry, configure an event first to define the trigger and the data it carries: Configure an event (event/about-events.md)
-* **Next:** To learn how to test your journeys using test mode before publishing to production: Testing journeys (building-journeys/testing-the-journey.md); To understand the journey publication process and how to manage live journeys: Publishing journeys (building-journeys/publish-journey.md)
+* **Previous:** For an audience-based entry, create an audience in Adobe Experience Platform before building your journey: [Create an audience](/help/using/audience/about-audiences.md); For an event-based entry, configure an event first to define the trigger and the data it carries: [Configure an event](/help/using/event/about-events.md)
+* **Next:** To learn how to test your journeys using test mode before publishing to production: [Testing journeys](/help/using/building-journeys/testing-the-journey.md); To understand the journey publication process and how to manage live journeys: [Publishing journeys](/help/using/building-journeys/publish-journey.md)
 
 +++
 

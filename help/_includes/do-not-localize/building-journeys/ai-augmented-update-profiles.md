@@ -60,7 +60,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** In the Action section of the palette, drop the Update Profile activity into the canvas.
 * **Success check:** In test mode, profile updates take effect immediately on the test profile and are not simulated.
-* **Previous:** Start designing the journey before configuring the Update Profile activity: Create your first journey (building-journeys/journey-gs.md)
-* **Next:** Define a specific value or leverage advanced functions for the field value: Advanced mode (building-journeys/expression/expressionadvanced.md); Test the profile update in test mode, where updates take effect immediately on the test profile: test mode (building-journeys/testing-the-journey.md)
+* **Previous:** Start designing the journey before configuring the Update Profile activity: [Create your first journey](/help/using/building-journeys/journey-gs.md)
+* **Next:** Define a specific value or leverage advanced functions for the field value: [Advanced mode](/help/using/building-journeys/expression/expressionadvanced.md); Test the profile update in test mode, where updates take effect immediately on the test profile: [test mode](/help/using/building-journeys/testing-the-journey.md)
 
 +++

@@ -53,6 +53,6 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Write a condition expression such as `inAudience("Premium Customers") == true`, with the audience name as a string constant.
 * **Success check:** The function returns `true` when the individual is a member of the audience (realized status) and `false` when not (exited status).
-* **Next:** For more information on merge policy behavior when using multiple audiences with the `inAudience` function: Journey properties (building-journeys/journey-properties.md); To create conditional journey paths based on audience membership: Using audiences in conditions (building-journeys/conditions.md)
+* **Next:** For more information on merge policy behavior when using multiple audiences with the `inAudience` function: [Journey properties](/help/using/building-journeys/journey-properties.md); To create conditional journey paths based on audience membership: [Using audiences in conditions](/help/using/building-journeys/conditions.md)
 
 +++

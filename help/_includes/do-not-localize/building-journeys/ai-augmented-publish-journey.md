@@ -67,8 +67,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Select Validate in the journey header before testing, publishing, or requesting approval.
 * **Success check:** The journey moves to the Live status, becomes available for new profiles to enter, and switches to read-only mode.
-* **Previous:** Before publishing, to test the journey with persistent AEP test profiles: Test your journey (building-journeys/testing-the-journey.md); Before publishing, to test the journey with temporary simulated users: Journey simulation (building-journeys/simulate-journey-gs.md)
-* **Next:** For the exact definition of when a journey is considered finished: How journeys end (building-journeys/end-journey.md); To compare journey versions with AI in Coworker: Journey Version Comparison (building-journeys/journeys-coworker-skills.md)
+* **Previous:** Before publishing, to test the journey with persistent AEP test profiles: [Test your journey](/help/using/building-journeys/testing-the-journey.md); Before publishing, to test the journey with temporary simulated users: [Journey simulation](/help/using/building-journeys/simulate-journey-gs.md)
+* **Next:** For the exact definition of when a journey is considered finished: [How journeys end](/help/using/building-journeys/end-journey.md); To compare journey versions with AI in Coworker: [Journey Version Comparison](/help/using/building-journeys/journeys-coworker-skills.md)
 
 +++
 

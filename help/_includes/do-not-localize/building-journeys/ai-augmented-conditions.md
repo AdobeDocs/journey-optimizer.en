@@ -56,7 +56,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Drop the Optimize activity into the journey canvas.
 * **Success check:** For each condition, a new path is added in the canvas after the activity.
-* **Previous:** The Optimize activity is the vehicle for creating conditional paths in journeys and replaces the former Condition activity: Optimize (building-journeys/optimize.md)
-* **Next:** See time and day-of-week conditions used in practice to send emails only on weekdays: send emails only on weekdays (building-journeys/weekday-email-uc.md); For audience validation guardrails, including the 5,000-audience cache limitation and the workaround: inAudience function (building-journeys/functions/functioninaudience.md)
+* **Previous:** The Optimize activity is the vehicle for creating conditional paths in journeys and replaces the former Condition activity: [Optimize](/help/using/building-journeys/optimize.md)
+* **Next:** See time and day-of-week conditions used in practice to send emails only on weekdays: [send emails only on weekdays](/help/using/building-journeys/weekday-email-uc.md); For audience validation guardrails, including the 5,000-audience cache limitation and the workaround: [inAudience function](/help/using/building-journeys/functions/functioninaudience.md)
 
 +++

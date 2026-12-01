@@ -47,7 +47,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate, Experienced
 * **First minimal step:** Use this library as a reference point when designing journeys, modeling data, or building activation logic.
-* **Previous:** If you are new to journey entry and exit criteria, start with this guide: comprehensive guide to journey entry and exit criteria (building-journeys/entry-exit-criteria-guide.md)
-* **Next:** For a business use case about sending multi-channel messages: Send multi-channel messages (building-journeys/journeys-uc.md); For several commonly used examples to query Journey Step Events: examples to query Journey Step Events (reports/query-examples.md)
+* **Previous:** If you are new to journey entry and exit criteria, start with this guide: [comprehensive guide to journey entry and exit criteria](/help/using/building-journeys/entry-exit-criteria-guide.md)
+* **Next:** For a business use case about sending multi-channel messages: [Send multi-channel messages](/help/using/building-journeys/journeys-uc.md); For several commonly used examples to query Journey Step Events: [examples to query Journey Step Events](/help/using/reports/query-examples.md)
 
 +++

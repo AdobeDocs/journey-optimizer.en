@@ -57,18 +57,17 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the full configuration guide and guardrails of the Audience Qualification activity: Audience Qualification events (building-journeys/audience-qualification-events.md)
-* To configure scheduled batch audience entry: Read Audience activity (building-journeys/read-audience.md)
-* To configure the Trigger after batch audience evaluation option: Use an audience in a journey (building-journeys/read-audience.md)
-* To react to opens and clicks within the same journey: Reaction events (building-journeys/reaction-events.md)
-* To understand batch, streaming, and edge segmentation: Audience evaluation methods (audience/creating-a-segment-definition.md)
-* For audience types and how they are built in Journey Optimizer: About audiences (audience/about-audiences.md)
-* To access and configure bounce suppression: Manage the suppression list (configuration/manage-suppression-list.md)
-* For journey guardrails and limitations: Journey guardrails and limitations (building-journeys/limitations.md)
-* For Exit criteria: Exit criteria (building-journeys/journey-properties.md)
-* For real-time versus batch entry patterns with real-world examples: Journey entry and exit criteria (building-journeys/entry-exit-criteria-guide.md)
-* For an end-to-end use case combining Read Audience, Reaction events, email, and push: Send multi-channel messages (building-journeys/journeys-uc.md)
-* For an end-to-end use case for bulk audience activation with Read Audience: Send a message to subscribers (building-journeys/message-to-subscribers-uc.md)
+* For the full configuration guide and guardrails of the Audience Qualification activity: [Audience Qualification events](/help/using/building-journeys/audience-qualification-events.md)
+* To configure scheduled batch audience entry: [Read Audience activity](/help/using/building-journeys/read-audience.md)
+* To react to opens and clicks within the same journey: [Reaction events](/help/using/building-journeys/reaction-events.md)
+* To understand batch, streaming, and edge segmentation: [Audience evaluation methods](/help/using/audience/creating-a-segment-definition.md)
+* For audience types and how they are built in Journey Optimizer: [About audiences](/help/using/audience/about-audiences.md)
+* To access and configure bounce suppression: [Manage the suppression list](/help/using/configuration/manage-suppression-list.md)
+* For journey guardrails and limitations: [Journey guardrails and limitations](/help/using/building-journeys/limitations.md)
+* For Exit criteria: [Exit criteria](/help/using/building-journeys/journey-properties.md)
+* For real-time versus batch entry patterns with real-world examples: [Journey entry and exit criteria](/help/using/building-journeys/entry-exit-criteria-guide.md)
+* For an end-to-end use case combining Read Audience, Reaction events, email, and push: [Send multi-channel messages](/help/using/building-journeys/journeys-uc.md)
+* For an end-to-end use case for bulk audience activation with Read Audience: [Send a message to subscribers](/help/using/building-journeys/message-to-subscribers-uc.md)
 
 **Personas:**
 
@@ -78,8 +77,8 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** If you are using a batch audience in an Audience Qualification activity, identify your use case and follow the recommended migration path.
-* **Previous:** To understand batch, streaming, and edge segmentation: Audience evaluation methods (audience/creating-a-segment-definition.md); For the full configuration guide and guardrails of the Audience Qualification activity: Audience Qualification events (building-journeys/audience-qualification-events.md)
-* **Next:** To configure scheduled batch audience entry: Read Audience activity (building-journeys/read-audience.md); To react to opens and clicks within the same journey: Reaction events (building-journeys/reaction-events.md)
+* **Previous:** To understand batch, streaming, and edge segmentation: [Audience evaluation methods](/help/using/audience/creating-a-segment-definition.md); For the full configuration guide and guardrails of the Audience Qualification activity: [Audience Qualification events](/help/using/building-journeys/audience-qualification-events.md)
+* **Next:** To configure scheduled batch audience entry: [Read Audience activity](/help/using/building-journeys/read-audience.md); To react to opens and clicks within the same journey: [Reaction events](/help/using/building-journeys/reaction-events.md)
 
 +++
 

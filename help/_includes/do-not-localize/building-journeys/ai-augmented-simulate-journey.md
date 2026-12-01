@@ -61,8 +61,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Before entering Simulation, select Validate in the journey header.
 * **Success check:** The message "Simulated users have entered the journey successfully." appears when the simulated users successfully enter the journey.
-* **Previous:** Validating the journey before entering Simulation: Learn about journey validation (building-journeys/publish-journey.md)
-* **Next:** Testing is complete and validation is current and passed: publish your journey (building-journeys/publish-journey.md); Previewing content on the canvas during a simulation: Learn how to preview content in the canvas (building-journeys/using-the-journey-designer.md)
+* **Previous:** Validating the journey before entering Simulation: [Learn about journey validation](/help/using/building-journeys/publish-journey.md)
+* **Next:** Testing is complete and validation is current and passed: [publish your journey](/help/using/building-journeys/publish-journey.md); Previewing content on the canvas during a simulation: [Learn how to preview content in the canvas](/help/using/building-journeys/using-the-journey-designer.md)
 
 +++
 

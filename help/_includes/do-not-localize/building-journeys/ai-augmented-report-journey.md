@@ -53,7 +53,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** For a journey in Live or Dry run mode, check the Entered profiles, Exited profiles, Profiles in error and Discarded profiles in the journey canvas.
 * **Success check:** Live Reporting provides metrics from the last 24 hours directly within the journey canvas, with events typically displayed within five minutes.
-* **Previous:** Before using Live Reporting on a journey in Dry run mode: Dry run mode (building-journeys/journey-dry-run.md)
-* **Next:** To learn more about permissions when you see no data in your journey reports: Learn more about permissions (administration/permissions.md); If issues with missing reporting data persist after verifying the troubleshooting items: Adobe support (start/user-interface.md)
+* **Previous:** Before using Live Reporting on a journey in Dry run mode: [Dry run mode](/help/using/building-journeys/journey-dry-run.md)
+* **Next:** To learn more about permissions when you see no data in your journey reports: [Learn more about permissions](/help/using/administration/permissions.md); If issues with missing reporting data persist after verifying the troubleshooting items: [Adobe support](/help/using/start/user-interface.md)
 
 +++

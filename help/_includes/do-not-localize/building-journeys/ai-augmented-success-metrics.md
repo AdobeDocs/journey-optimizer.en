@@ -67,11 +67,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To add datasets for journey metrics: Add datasets (reports/reporting-configuration.md)
-* To set the properties of the journey: Set your journey properties (building-journeys/journey-properties.md)
-* To learn about journey validation: Learn about journey validation (building-journeys/publish-journey.md)
-* To test the journey: Test (building-journeys/choose-validation-method.md)
-* To publish the journey: publish (building-journeys/publish-journey.md)
+* To add datasets for journey metrics: [Add datasets](/help/using/reports/reporting-configuration.md)
+* To set the properties of the journey: [Set your journey properties](/help/using/building-journeys/journey-properties.md)
+* To learn about journey validation: [Learn about journey validation](/help/using/building-journeys/publish-journey.md)
+* To test the journey: [Test](/help/using/building-journeys/choose-validation-method.md)
 
 **Personas:**
 
@@ -82,8 +81,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** From your Journeys menu, select Create Journey.
 * **Success check:** The chosen metrics are displayed in the journey report's KPIs and Journey Stats table.
-* **Previous:** To add a dataset that includes the Commerce Details, Web and Mobile field groups before using journey metrics: Add datasets (reports/reporting-configuration.md)
-* **Next:** To test your journey: Test (building-journeys/choose-validation-method.md); To publish your journey: publish (building-journeys/publish-journey.md)
+* **Previous:** To add a dataset that includes the Commerce Details, Web and Mobile field groups before using journey metrics: [Add datasets](/help/using/reports/reporting-configuration.md)
+* **Next:** To test your journey: [Test](/help/using/building-journeys/choose-validation-method.md); To publish your journey: [publish](/help/using/building-journeys/publish-journey.md)
 
 +++
 

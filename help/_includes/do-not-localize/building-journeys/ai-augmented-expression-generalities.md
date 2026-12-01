@@ -54,6 +54,6 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Add parentheses to delimit the operations to impose a specific order, for example `(4 + 2) * 10`.
 * **Success check:** The expression `(4 + 2) * 10` evaluates to 60 because the parentheses change the priority, whereas `4 + 2 * 10` evaluates to 24.
-* **Next:** When using the Advanced expression editor, to which the syntax basics of this page apply: Advanced expression editor (building-journeys/expression/expressionadvanced.md)
+* **Next:** When using the Advanced expression editor, to which the syntax basics of this page apply: [Advanced expression editor](/help/using/building-journeys/expression/expressionadvanced.md)
 
 +++

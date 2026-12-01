@@ -76,6 +76,6 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** For an existing journey, select the pencil icon next to the journey's name to open its properties in the right rail.
 * **Success check:** Configured start and end dates appear in the journey header, next to the status badge, without opening the properties panel.
-* **Next:** To configure and track the success metrics selected for the journey: Learn how to configure and track your journey success metrics (building-journeys/success-metrics.md); For practical guidance and real-world use cases with both entry and exit configurations, and best practices: Journey entry and exit criteria guide (building-journeys/entry-exit-criteria-guide.md)
+* **Next:** To configure and track the success metrics selected for the journey: [Learn how to configure and track your journey success metrics](/help/using/building-journeys/success-metrics.md); For practical guidance and real-world use cases with both entry and exit configurations, and best practices: [Journey entry and exit criteria guide](/help/using/building-journeys/entry-exit-criteria-guide.md)
 
 +++

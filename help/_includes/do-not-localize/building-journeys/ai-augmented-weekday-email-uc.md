@@ -64,22 +64,22 @@ To implement this use case, you need:
 
 **Related pages:**
 
-* Email channel surface needed for this use case: email channel surface (configuration/channel-surfaces.md)
-* Create a new journey: create a new journey (building-journeys/journey-gs.md)
-* Configure the journey properties: journey properties (building-journeys/journey-properties.md)
-* Read Audience journey entry point: Read Audience (building-journeys/read-audience.md)
-* Create different paths in your journey: Optimize activities (building-journeys/optimize.md)
-* Detailed guide on journey conditions: Use conditions in a journey (building-journeys/conditions.md)
-* Journey timezone used in the formula: timezone (building-journeys/timezone-management.md)
-* Configure wait durations and formulas: Wait activity (building-journeys/wait-activity.md)
-* Reference for date and time functions: Date functions (building-journeys/functions/date-functions.md)
-* Build complex expressions: Expression editor (building-journeys/expression/expressionadvanced.md)
-* Validate the journey: Learn about journey validation (building-journeys/publish-journey.md)
-* Enable test mode: test mode (building-journeys/testing-the-journey.md)
-* Create test profiles with simulated entry times: test profiles (audience/creating-test-profiles.md)
-* Check for errors or warnings in the journey: errors or warnings (building-journeys/troubleshooting.md)
-* Monitor the journey performance: Journey reporting (building-journeys/report-journey.md)
-* Monitor the journey performance: live reports (reports/journey-live-report.md)
+* Email channel surface needed for this use case: [email channel surface](/help/using/configuration/channel-surfaces.md)
+* Create a new journey: [create a new journey](/help/using/building-journeys/journey-gs.md)
+* Configure the journey properties: [journey properties](/help/using/building-journeys/journey-properties.md)
+* Read Audience journey entry point: [Read Audience](/help/using/building-journeys/read-audience.md)
+* Create different paths in your journey: [Optimize activities](/help/using/building-journeys/optimize.md)
+* Detailed guide on journey conditions: [Use conditions in a journey](/help/using/building-journeys/conditions.md)
+* Journey timezone used in the formula: [timezone](/help/using/building-journeys/timezone-management.md)
+* Configure wait durations and formulas: [Wait activity](/help/using/building-journeys/wait-activity.md)
+* Reference for date and time functions: [Date functions](/help/using/building-journeys/functions/date-functions.md)
+* Build complex expressions: [Expression editor](/help/using/building-journeys/expression/expressionadvanced.md)
+* Validate the journey: [Learn about journey validation](/help/using/building-journeys/publish-journey.md)
+* Enable test mode: [test mode](/help/using/building-journeys/testing-the-journey.md)
+* Create test profiles with simulated entry times: [test profiles](/help/using/audience/creating-test-profiles.md)
+* Check for errors or warnings in the journey: [errors or warnings](/help/using/building-journeys/troubleshooting.md)
+* Monitor the journey performance: [Journey reporting](/help/using/building-journeys/report-journey.md)
+* Monitor the journey performance: [live reports](/help/using/reports/journey-live-report.md)
 
 **Personas:**
 
@@ -90,8 +90,8 @@ To implement this use case, you need:
 * **Level:** Intermediate
 * **First minimal step:** Navigate to Journey Management > Journeys and select Create Journey to create a new journey.
 * **Success check:** In test mode, a profile with a Saturday or Sunday entry follows that path, waits, and receives the email on Monday at the specified hour. Emails for Monday-Friday entries are sent immediately without any wait.
-* **Previous:** To implement this use case, you need a configured email channel surface: email channel surface (configuration/channel-surfaces.md); To implement this use case, you need a basic understanding of journey conditions: journey conditions (building-journeys/conditions.md)
-* **Next:** Monitor the journey performance once the journey is published: Journey reporting (building-journeys/report-journey.md); Monitor the journey performance once the journey is published: live reports (reports/journey-live-report.md)
+* **Previous:** To implement this use case, you need a configured email channel surface: [email channel surface](/help/using/configuration/channel-surfaces.md); To implement this use case, you need a basic understanding of journey conditions: [journey conditions](/help/using/building-journeys/conditions.md)
+* **Next:** Monitor the journey performance once the journey is published: [Journey reporting](/help/using/building-journeys/report-journey.md); Monitor the journey performance once the journey is published: [live reports](/help/using/reports/journey-live-report.md)
 
 +++
 

@@ -54,7 +54,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** From the Actions section of the palette, drag and drop an Action activity into the canvas.
 * **Success check:** After you select Configure action, you are directed to the Actions tab of the journey action configuration screen.
-* **Previous:** To start the journey with an Event activity before adding an Action activity: Event (building-journeys/general-events.md); To start the journey with a Read Audience activity before adding an Action activity: Read Audience (building-journeys/read-audience.md)
-* **Next:** To define several inbound actions inside a single journey action: Learn how to add multiple inbound actions (delivery/multiple-inbound-actions.md); For the detailed steps to create an outbound action with the Email channel selected: Create emails (email/create-email.md)
+* **Previous:** To start the journey with an Event activity before adding an Action activity: [Event](/help/using/building-journeys/general-events.md); To start the journey with a Read Audience activity before adding an Action activity: [Read Audience](/help/using/building-journeys/read-audience.md)
+* **Next:** To define several inbound actions inside a single journey action: [Learn how to add multiple inbound actions](/help/using/delivery/multiple-inbound-actions.md); For the detailed steps to create an outbound action with the Email channel selected: [Create emails](/help/using/email/create-email.md)
 
 +++

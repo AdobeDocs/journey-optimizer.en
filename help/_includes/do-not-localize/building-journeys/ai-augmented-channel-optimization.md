@@ -63,15 +63,14 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To enable click tracking in email for AI model-based ranking: Learn how to enable click tracking in email (email/message-tracking.md)
-* For Send-Time Optimization: Send-Time Optimization (building-journeys/send-time-optimization.md)
-* To start a journey with an event: Event (building-journeys/general-events.md)
-* To start a journey with a Read Audience activity: Read Audience (building-journeys/read-audience.md)
-* To create an Action campaign: Create an Action campaign (campaigns/create-campaign.md)
-* To test a journey before publishing it: testing (building-journeys/choose-validation-method.md)
-* To publish the journey: publish the journey (building-journeys/publish-journey.md)
-* For journey validation: Learn about journey validation (building-journeys/publish-journey.md)
-* To review and activate a campaign: review and activate (campaigns/review-activate-campaign.md)
+* To enable click tracking in email for AI model-based ranking: [Learn how to enable click tracking in email](/help/using/email/message-tracking.md)
+* For Send-Time Optimization: [Send-Time Optimization](/help/using/building-journeys/send-time-optimization.md)
+* To start a journey with an event: [Event](/help/using/building-journeys/general-events.md)
+* To start a journey with a Read Audience activity: [Read Audience](/help/using/building-journeys/read-audience.md)
+* To create an Action campaign: [Create an Action campaign](/help/using/campaigns/create-campaign.md)
+* To test a journey before publishing it: [testing](/help/using/building-journeys/choose-validation-method.md)
+* To publish the journey: [publish the journey](/help/using/building-journeys/publish-journey.md)
+* To review and activate a campaign: [review and activate](/help/using/campaigns/review-activate-campaign.md)
 
 **Personas:**
 
@@ -82,8 +81,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Start your journey with an Event or a Read Audience activity, or create an Action campaign.
 * **Success check:** For a journey, validation is current and passed after selecting Validate in the journey header and resolving any errors.
-* **Previous:** To start a journey with an Event activity before adding the Action activity: Event (building-journeys/general-events.md); To create an Action campaign before navigating to its Actions tab: Create an Action campaign (campaigns/create-campaign.md)
-* **Next:** When testing is complete and validation is current and passed for the journey: publish the journey (building-journeys/publish-journey.md); For a campaign, to review and activate it after the channel optimization steps: review and activate (campaigns/review-activate-campaign.md)
+* **Previous:** To start a journey with an Event activity before adding the Action activity: [Event](/help/using/building-journeys/general-events.md); To create an Action campaign before navigating to its Actions tab: [Create an Action campaign](/help/using/campaigns/create-campaign.md)
+* **Next:** When testing is complete and validation is current and passed for the journey: [publish the journey](/help/using/building-journeys/publish-journey.md); For a campaign, to review and activate it after the channel optimization steps: [review and activate](/help/using/campaigns/review-activate-campaign.md)
 
 +++
 

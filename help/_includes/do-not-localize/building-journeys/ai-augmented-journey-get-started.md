@@ -55,27 +55,27 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create and design a first journey: Create your first journey (building-journeys/journey-gs.md)
-* To learn about journey entry: Learn about journey entry (building-journeys/entry-management.md)
-* To work with data sources: Work with data sources (datasource/about-data-sources.md)
-* To send messages with built-in channel actions: Send messages in journeys (building-journeys/journey-action.md)
-* To configure custom actions: Configure custom actions (action/about-custom-action-configuration.md)
-* To integrate third-party systems into journeys from the journey designer: custom actions (building-journeys/using-custom-actions.md)
-* To understand the journey canvas and palette: Learn the designer (building-journeys/using-the-journey-designer.md)
-* To reuse a set of journey activities across journeys: Learn about Journey Fragments (building-journeys/journey-fragments.md)
-* To validate a journey configuration: Validate your journey configuration (building-journeys/publish-journey.md)
-* To test and publish journeys: Test and publish journeys (building-journeys/testing-the-journey.md)
-* For end-to-end journey use cases: Discover all use cases (building-journeys/jo-use-cases.md)
-* To trigger a welcome email when a customer subscribes to a service: trigger a welcome email (building-journeys/message-to-subscribers-uc.md)
-* To optimize email send times: Send time optimization (building-journeys/send-time-optimization.md)
-* To ramp up deliveries: Ramp up your deliveries (building-journeys/ramp-up-deliveries-uc.md)
-* To target by weekday: Send emails only on weekdays (building-journeys/weekday-email-uc.md)
-* For frequently asked questions about journey building, troubleshooting, and best practices: View FAQ (building-journeys/journey-faq.md)
-* For journey workflow steps: Journey workflow steps (building-journeys/journey.md)
-* For journey error codes and troubleshooting steps: Error codes reference (building-journeys/error-codes-reference.md)
-* To set up alerts for journey monitoring: Alerts (reports/alerts.md)
-* For common journey issues and solutions: Troubleshooting (building-journeys/troubleshooting.md)
-* To check guardrails and limitations: Journey guardrails & limitations (start/guardrails.md)
+* To create and design a first journey: [Create your first journey](/help/using/building-journeys/journey-gs.md)
+* To learn about journey entry: [Learn about journey entry](/help/using/building-journeys/entry-management.md)
+* To work with data sources: [Work with data sources](/help/using/datasource/about-data-sources.md)
+* To send messages with built-in channel actions: [Send messages in journeys](/help/using/building-journeys/journey-action.md)
+* To configure custom actions: [Configure custom actions](/help/using/action/about-custom-action-configuration.md)
+* To integrate third-party systems into journeys from the journey designer: [custom actions](/help/using/building-journeys/using-custom-actions.md)
+* To understand the journey canvas and palette: [Learn the designer](/help/using/building-journeys/using-the-journey-designer.md)
+* To reuse a set of journey activities across journeys: [Learn about Journey Fragments](/help/using/building-journeys/journey-fragments.md)
+* To validate a journey configuration: [Validate your journey configuration](/help/using/building-journeys/publish-journey.md)
+* To test and publish journeys: [Test and publish journeys](/help/using/building-journeys/testing-the-journey.md)
+* For end-to-end journey use cases: [Discover all use cases](/help/using/building-journeys/jo-use-cases.md)
+* To trigger a welcome email when a customer subscribes to a service: [trigger a welcome email](/help/using/building-journeys/message-to-subscribers-uc.md)
+* To optimize email send times: [Send time optimization](/help/using/building-journeys/send-time-optimization.md)
+* To ramp up deliveries: [Ramp up your deliveries](/help/using/building-journeys/ramp-up-deliveries-uc.md)
+* To target by weekday: [Send emails only on weekdays](/help/using/building-journeys/weekday-email-uc.md)
+* For frequently asked questions about journey building, troubleshooting, and best practices: [View FAQ](/help/using/building-journeys/journey-faq.md)
+* For journey workflow steps: [Journey workflow steps](/help/using/building-journeys/journey.md)
+* For journey error codes and troubleshooting steps: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
+* To set up alerts for journey monitoring: [Alerts](/help/using/reports/alerts.md)
+* For common journey issues and solutions: [Troubleshooting](/help/using/building-journeys/troubleshooting.md)
+* To check guardrails and limitations: [Journey guardrails & limitations](/help/using/start/guardrails.md)
 
 **Personas:**
 
@@ -85,7 +85,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner, Intermediate
 * **First minimal step:** In the journey designer, drag and drop an entry event or a read audience activity.
-* **Next:** To understand the journey canvas, palette, and how to design customer journeys using the visual interface: Learn the designer (building-journeys/using-the-journey-designer.md); To test a journey before publishing it: Test and publish journeys (building-journeys/testing-the-journey.md)
+* **Next:** To understand the journey canvas, palette, and how to design customer journeys using the visual interface: [Learn the designer](/help/using/building-journeys/using-the-journey-designer.md); To test a journey before publishing it: [Test and publish journeys](/help/using/building-journeys/testing-the-journey.md)
 
 +++
 

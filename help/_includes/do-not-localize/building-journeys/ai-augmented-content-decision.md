@@ -55,6 +55,6 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Unfold the Orchestration category and drop a Content decision activity into your canvas.
 * **Success check:** When a content decision activity is executed in a journey, decisioning data, including an array of propositions, is made available in the journey step events.
-* **Next:** For more condition types and options: Conditions (building-journeys/conditions.md); When adding custom actions to the journey to target audiences with the personalized offers: custom actions (action/about-custom-action-configuration.md)
+* **Next:** For more condition types and options: [Conditions](/help/using/building-journeys/conditions.md); When adding custom actions to the journey to target audiences with the personalized offers: [custom actions](/help/using/action/about-custom-action-configuration.md)
 
 +++

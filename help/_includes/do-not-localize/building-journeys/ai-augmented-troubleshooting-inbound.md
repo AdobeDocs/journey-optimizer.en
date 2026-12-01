@@ -66,9 +66,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Troubleshooting errors before testing or publishing a journey: Troubleshoot errors before testing or publishing your journey (building-journeys/troubleshooting.md)
-* Troubleshooting a live journey execution: Troubleshoot your live journey execution (building-journeys/troubleshooting-execution.md)
-* Journey error codes: Error codes reference (building-journeys/error-codes-reference.md)
+* Troubleshooting errors before testing or publishing a journey: [Troubleshoot errors before testing or publishing your journey](/help/using/building-journeys/troubleshooting.md)
+* Troubleshooting a live journey execution: [Troubleshoot your live journey execution](/help/using/building-journeys/troubleshooting-execution.md)
+* Journey error codes: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
 
 **Personas:**
 
@@ -79,7 +79,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Set up an Assurance session.
 * **Success check:** The Edge activity of the inbound action is listed in the Qualified Activities section, so the profile qualified and the content should be returned.
-* **Next:** To learn more about Real-time Customer Profiles when browsing to a profile using namespace and ID: Real-time Customer Profiles (audience/get-started-profiles.md)
+* **Next:** To learn more about Real-time Customer Profiles when browsing to a profile using namespace and ID: [Real-time Customer Profiles](/help/using/audience/get-started-profiles.md)
 
 +++
 

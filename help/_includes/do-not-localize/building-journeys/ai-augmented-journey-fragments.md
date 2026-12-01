@@ -91,19 +91,19 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the permissions needed to work with journey fragments: permissions (administration/permissions.md)
-* To test or simulate a journey before saving its nodes as a fragment: test or simulate your journey (building-journeys/testing-the-journey.md)
-* For the Jump activity, which is not allowed inside a fragment: Jump (building-journeys/jump.md)
-* To find fragments with the search bar: Unified Search (start/search-filter-categorize.md)
-* For tags, which are supported on fragments: Tags (building-journeys/tags.md)
-* For audit logs, which are supported for journey fragments: Audit Logs (privacy/audit-logs.md)
-* To package and export fragments to another sandbox: Sandbox tooling (configuration/copy-objects-to-sandbox.md)
-* For the Read Audience node used in the eligibility check example: Read Audience (building-journeys/read-audience.md)
-* For the Optimize activity used in the use case examples: Optimize (building-journeys/optimize.md)
-* For the Wait activities used in the welcome sequence example: Wait (building-journeys/wait-activity.md)
-* For the Reaction used in the reminder example: Reaction (building-journeys/reaction-events.md)
-* For reusable content components used inside emails: Fragments (content-management/fragments.md)
-* For content authored in Adobe Experience Manager and reused in messages: AEM Content Fragments (integrations/aem-fragments.md)
+* For the permissions needed to work with journey fragments: [permissions](/help/using/administration/permissions.md)
+* To test or simulate a journey before saving its nodes as a fragment: [test or simulate your journey](/help/using/building-journeys/testing-the-journey.md)
+* For the Jump activity, which is not allowed inside a fragment: [Jump](/help/using/building-journeys/jump.md)
+* To find fragments with the search bar: [Unified Search](/help/using/start/search-filter-categorize.md)
+* For tags, which are supported on fragments: [Tags](/help/using/building-journeys/tags.md)
+* For audit logs, which are supported for journey fragments: [Audit Logs](/help/using/privacy/audit-logs.md)
+* To package and export fragments to another sandbox: [Sandbox tooling](/help/using/configuration/copy-objects-to-sandbox.md)
+* For the Read Audience node used in the eligibility check example: [Read Audience](/help/using/building-journeys/read-audience.md)
+* For the Optimize activity used in the use case examples: [Optimize](/help/using/building-journeys/optimize.md)
+* For the Wait activities used in the welcome sequence example: [Wait](/help/using/building-journeys/wait-activity.md)
+* For the Reaction used in the reminder example: [Reaction](/help/using/building-journeys/reaction-events.md)
+* For reusable content components used inside emails: [Fragments](/help/using/content-management/fragments.md)
+* For content authored in Adobe Experience Manager and reused in messages: [AEM Content Fragments](/help/using/integrations/aem-fragments.md)
 
 **Personas:**
 
@@ -114,7 +114,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Open a journey, select one or more connected nodes on the canvas, and select the Save as Fragment icon in the toolbar.
 * **Success check:** The fragment is saved as a draft.
-* **Previous:** To check the permissions needed to work with journey fragments: permissions (administration/permissions.md); To test or simulate your journey before saving the fragment, to ensure the selected nodes behave as expected: test or simulate your journey (building-journeys/testing-the-journey.md)
+* **Previous:** To check the permissions needed to work with journey fragments: [permissions](/help/using/administration/permissions.md); To test or simulate your journey before saving the fragment, to ensure the selected nodes behave as expected: [test or simulate your journey](/help/using/building-journeys/testing-the-journey.md)
 
 +++
 

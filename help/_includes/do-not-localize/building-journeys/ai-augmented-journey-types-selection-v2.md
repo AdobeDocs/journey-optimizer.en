@@ -71,6 +71,6 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** Identify what starts the journey, then find your goal in the table to see the recommended journey type.
-* **Next:** After choosing a journey type, to follow a step-by-step guide from entry to publish: Create your first journey (building-journeys/journey-gs.md); After choosing a journey type, to review entry rules, re-entrance and throughput by type: Profile entrance in journeys (building-journeys/entry-management.md)
+* **Next:** After choosing a journey type, to follow a step-by-step guide from entry to publish: [Create your first journey](/help/using/building-journeys/journey-gs.md); After choosing a journey type, to review entry rules, re-entrance and throughput by type: [Profile entrance in journeys](/help/using/building-journeys/entry-management.md)
 
 +++
