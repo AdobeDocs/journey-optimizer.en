@@ -72,12 +72,12 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For a full view of the dataset structure and all available fields: AJO Message Export schema (configuration/message-export-schema.md)
-* For a comparison of the archiving options in Journey Optimizer: Get started with message archiving (configuration/archiving-overview.md)
-* For detailed steps, supported cloud destinations and required permissions to set up the export dataflow: Export datasets to cloud storage locations (data/export-datasets.md)
-* To edit or create the Email or Mobile channel configuration: channel configuration (configuration/channel-surfaces.md)
-* For more about datasets: Get Started with datasets (data/get-started-datasets.md)
-* For mirror pages: Track your messages, Link to a mirror page section (email/message-tracking.md)
+* For a full view of the dataset structure and all available fields: [AJO Message Export schema](/help/using/configuration/message-export-schema.md)
+* For a comparison of the archiving options in Journey Optimizer: [Get started with message archiving](/help/using/configuration/archiving-overview.md)
+* For detailed steps, supported cloud destinations and required permissions to set up the export dataflow: [Export datasets to cloud storage locations](/help/using/data/export-datasets.md)
+* To edit or create the Email or Mobile channel configuration: [channel configuration](/help/using/configuration/channel-surfaces.md)
+* For more about datasets: [Get Started with datasets](/help/using/data/get-started-datasets.md)
+* For mirror pages: [Track your messages, Link to a mirror page section](/help/using/email/message-tracking.md)
 
 **Personas:**
 

@@ -70,10 +70,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the subdomains used for public landing pages, which are not supported: public landing pages (landing-pages/lp-anonymous.md)
-* For the View Allowed IPs and Manage Allowed IPs permissions: Built-in Roles (administration/ootb-permissions.md)
-* To learn more on subdomains: Subdomain delegation in Journey Optimizer (configuration/about-subdomain-delegation.md)
-* For the subdomains listed in the Subdomain drop-down list: delegated subdomains (configuration/delegate-subdomain.md)
+* For the subdomains used for public landing pages, which are not supported: [public landing pages](/help/using/landing-pages/lp-anonymous.md)
+* For the View Allowed IPs and Manage Allowed IPs permissions: [Built-in Roles](/help/using/administration/ootb-permissions.md)
+* To learn more on subdomains: [Subdomain delegation in Journey Optimizer](/help/using/configuration/about-subdomain-delegation.md)
+* For the subdomains listed in the Subdomain drop-down list: [delegated subdomains](/help/using/configuration/delegate-subdomain.md)
 
 **Personas:**
 

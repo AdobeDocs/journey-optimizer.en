@@ -100,18 +100,18 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For subdomain delegation and the different methods available: Subdomain delegation in Journey Optimizer (configuration/about-subdomain-delegation.md)
-* To delegate a custom subdomain: Delegate a custom subdomain (configuration/delegate-custom-subdomain.md)
-* To verify a subdomain with a Google site verification TXT record: Add a Google TXT record to a subdomain (configuration/google-txt.md)
-* To set up the DMARC record of the subdomain: DMARC record (configuration/dmarc-record.md)
-* For PTR records and how to edit them: PTR records (configuration/ptr-records.md)
-* To deactivate the channel configurations associated with a subdomain before undelegation: Set up channel configurations (configuration/channel-surfaces.md)
-* To undelegate landing page subdomains: Configure landing page subdomains (landing-pages/lp-subdomains.md)
-* To undelegate SMS subdomains: Configure subdomains for Mobile message (mobile/mobile-subdomains.md)
-* To undelegate web subdomains: Configure web subdomains (web/web-delegated-subdomains.md)
-* To stop active campaigns associated with a subdomain: Access & manage campaigns (campaigns/manage-campaigns.md)
-* To stop active journeys associated with a subdomain: Journey ending (building-journeys/end-journey.md)
-* If subdomain delegation returns an error code: Subdomain delegation and DNS errors (configuration/subdomain-delegation-errors.md)
+* For subdomain delegation and the different methods available: [Subdomain delegation in Journey Optimizer](/help/using/configuration/about-subdomain-delegation.md)
+* To delegate a custom subdomain: [Delegate a custom subdomain](/help/using/configuration/delegate-custom-subdomain.md)
+* To verify a subdomain with a Google site verification TXT record: [Add a Google TXT record to a subdomain](/help/using/configuration/google-txt.md)
+* To set up the DMARC record of the subdomain: [DMARC record](/help/using/configuration/dmarc-record.md)
+* For PTR records and how to edit them: [PTR records](/help/using/configuration/ptr-records.md)
+* To deactivate the channel configurations associated with a subdomain before undelegation: [Set up channel configurations](/help/using/configuration/channel-surfaces.md)
+* To undelegate landing page subdomains: [Configure landing page subdomains](/help/using/landing-pages/lp-subdomains.md)
+* To undelegate SMS subdomains: [Configure subdomains for Mobile message](/help/using/mobile/mobile-subdomains.md)
+* To undelegate web subdomains: [Configure web subdomains](/help/using/web/web-delegated-subdomains.md)
+* To stop active campaigns associated with a subdomain: [Access & manage campaigns](/help/using/campaigns/manage-campaigns.md)
+* To stop active journeys associated with a subdomain: [Journey ending](/help/using/building-journeys/end-journey.md)
+* If subdomain delegation returns an error code: [Subdomain delegation and DNS errors](/help/using/configuration/subdomain-delegation-errors.md)
 
 **Personas:**
 

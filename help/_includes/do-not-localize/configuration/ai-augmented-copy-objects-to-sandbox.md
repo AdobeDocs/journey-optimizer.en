@@ -112,11 +112,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the permissions this feature requires: Built-in Roles (administration/ootb-permissions.md)
-* For migrating Decision management objects to Decisioning: Decisioning Migration API (experience-decisioning/decisioning-migration-api.md)
-* For landing pages to reference in the target sandbox: Create and publish landing pages (landing-pages/create-lp.md)
-* For custom channels: Custom channels (custom-channel/get-started-custom-channel.md)
-* For journey fragments: Journey Fragments (building-journeys/journey-fragments.md)
+* For the permissions this feature requires: [Built-in Roles](/help/using/administration/ootb-permissions.md)
+* For migrating Decision management objects to Decisioning: [Decisioning Migration API](/help/using/experience-decisioning/decisioning-migration-api.md)
+* For landing pages to reference in the target sandbox: [Create and publish landing pages](/help/using/landing-pages/create-lp.md)
+* For custom channels: [Custom channels](/help/using/custom-channel/get-started-custom-channel.md)
+* For journey fragments: [Journey Fragments](/help/using/building-journeys/journey-fragments.md)
 
 **Personas:**
 

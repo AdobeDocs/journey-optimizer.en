@@ -76,16 +76,14 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For channel configurations, where the CC field is configured: channel configuration (configuration/channel-surfaces.md)
-* For copies where the address must not be visible to the recipient: BCC (configuration/archiving-support.md)
-* To configure the CC field: email channel configuration (email/email-settings.md)
-* For attachments sent to the primary recipient and the CC address: attachment (email/pdf-attachments.md)
-* To add or change the CC field in an existing configuration: edit an email configuration (configuration/channel-surfaces.md)
-* For profile attributes that cannot be added when editing: profile attributes (personalization/personalization-build-expressions.md)
-* To add new profile attributes to the CC email field: new channel configuration (configuration/channel-surfaces.md)
-* For original messages that may have bounced: Suppression list (reports/suppression-list.md)
-* For report miscalculations caused by CC opens and clicks: Get started with all time report (reports/report-gs-cja.md)
-* To limit the deliverability impact of CC: deliverability best practices (reports/deliverability.md)
+* For channel configurations, where the CC field is configured: [channel configuration](/help/using/configuration/channel-surfaces.md)
+* For copies where the address must not be visible to the recipient: [BCC](/help/using/configuration/archiving-support.md)
+* To configure the CC field: [email channel configuration](/help/using/email/email-settings.md)
+* For attachments sent to the primary recipient and the CC address: [attachment](/help/using/email/pdf-attachments.md)
+* For profile attributes that cannot be added when editing: [profile attributes](/help/using/personalization/personalization-build-expressions.md)
+* For original messages that may have bounced: [Suppression list](/help/using/reports/suppression-list.md)
+* For report miscalculations caused by CC opens and clicks: [Get started with all time report](/help/using/reports/report-gs-cja.md)
+* To limit the deliverability impact of CC: [deliverability best practices](/help/using/reports/deliverability.md)
 
 **Personas:**
 

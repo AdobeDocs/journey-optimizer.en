@@ -87,10 +87,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Before creating an IP warmup plan, to create campaigns with a dedicated configuration: IP warmup campaigns (configuration/ip-warmup-campaign.md)
-* To select the configuration to warm up: configuration (configuration/channel-surfaces.md)
-* For the email type of a configuration: Learn more about email type (email/email-settings.md)
-* For the plan statuses, to define and activate runs, mark a plan as completed and execute the plan: Execute the IP warmup plan (configuration/ip-warmup-execution.md)
+* Before creating an IP warmup plan, to create campaigns with a dedicated configuration: [IP warmup campaigns](/help/using/configuration/ip-warmup-campaign.md)
+* To select the configuration to warm up: [configuration](/help/using/configuration/channel-surfaces.md)
+* For the email type of a configuration: [Learn more about email type](/help/using/email/email-settings.md)
+* For the plan statuses, to define and activate runs, mark a plan as completed and execute the plan: [Execute the IP warmup plan](/help/using/configuration/ip-warmup-execution.md)
 
 **Personas:**
 
@@ -101,7 +101,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Fill in the Excel IP warmup plan template with all the data that will feed your plan.
 * **Success check:** All the phases, runs, columns and their content defined in the file you uploaded are automatically displayed in the Journey Optimizer interface.
-* **Previous:** Before creating the plan, create one or more IP warmup campaigns with a dedicated configuration and the corresponding option enabled: IP warmup campaigns (configuration/ip-warmup-campaign.md)
+* **Previous:** Before creating the plan, create one or more IP warmup campaigns with a dedicated configuration and the corresponding option enabled: [IP warmup campaigns](/help/using/configuration/ip-warmup-campaign.md)
 
 +++
 

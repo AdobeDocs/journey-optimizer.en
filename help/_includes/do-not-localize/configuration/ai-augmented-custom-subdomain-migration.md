@@ -79,11 +79,9 @@ If errors occur while trying to submit your custom subdomain:
 
 **Related pages:**
 
-* For subdomains currently set up with CNAMEs: CNAMEs (configuration/about-subdomain-delegation.md)
-* For more on custom subdomains and for the feedback loop steps: Set up a custom subdomain (configuration/delegate-custom-subdomain.md)
-* For the CNAME method of subdomain setup: CNAME method (configuration/delegate-subdomain.md)
-* For the checks Adobe performs after a subdomain is submitted: Delegate a subdomain (configuration/delegate-subdomain.md)
-* For the subdomain delegation methods: Subdomain delegation methods (configuration/about-subdomain-delegation.md)
+* For subdomains currently set up with CNAMEs: [CNAMEs](/help/using/configuration/about-subdomain-delegation.md)
+* For more on custom subdomains and for the feedback loop steps: [Set up a custom subdomain](/help/using/configuration/delegate-custom-subdomain.md)
+* For the CNAME method of subdomain setup: [CNAME method](/help/using/configuration/delegate-subdomain.md)
 
 **Personas:**
 

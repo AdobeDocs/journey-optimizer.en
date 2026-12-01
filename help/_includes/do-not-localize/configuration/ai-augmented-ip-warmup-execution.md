@@ -98,15 +98,13 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create the IP warmup plan and upload its file: created an IP warmup plan (configuration/ip-warmup-plan.md)
-* To add a custom domain group before excluding it: IP warmup plan template (configuration/ip-warmup-plan.md)
-* For the execution address used by the IP warmup campaign: execution address (email/email-settings.md)
-* For the email channel configuration used in the IP warmup campaign: configuration (configuration/channel-surfaces.md)
-* To check the performance of IP warmup campaigns: live report (reports/campaign-live-report.md)
-* To check the performance of IP warmup campaigns: Customer Journey Analytics report (reports/campaign-global-report-cja-email.md)
-* To access the reports of the campaigns used by the plan: Campaigns menu (campaigns/manage-campaigns.md)
-* To view the campaigns in a calendar: View in calendar (campaigns/manage-campaigns.md)
-* If an IP warmup plan returns an error code: IP warmup plan errors (configuration/ip-warmup-plan-errors.md)
+* To create the IP warmup plan and upload its file: [created an IP warmup plan](/help/using/configuration/ip-warmup-plan.md)
+* For the execution address used by the IP warmup campaign: [execution address](/help/using/email/email-settings.md)
+* For the email channel configuration used in the IP warmup campaign: [configuration](/help/using/configuration/channel-surfaces.md)
+* To check the performance of IP warmup campaigns: [live report](/help/using/reports/campaign-live-report.md)
+* To check the performance of IP warmup campaigns: [Customer Journey Analytics report](/help/using/reports/campaign-global-report-cja-email.md)
+* To access the reports of the campaigns used by the plan: [Campaigns menu](/help/using/campaigns/manage-campaigns.md)
+* If an IP warmup plan returns an error code: [IP warmup plan errors](/help/using/configuration/ip-warmup-plan-errors.md)
 
 **Personas:**
 
@@ -117,7 +115,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Select the campaign you want to associate with the first phase of the IP warmup plan.
 * **Success check:** The status of the run changes to Live, meaning that the system has accepted the request to schedule the run.
-* **Previous:** Before defining the phases and runs, an IP warmup plan is created and the file prepared with your deliverability consultant is uploaded: created an IP warmup plan (configuration/ip-warmup-plan.md)
+* **Previous:** Before defining the phases and runs, an IP warmup plan is created and the file prepared with your deliverability consultant is uploaded: [created an IP warmup plan](/help/using/configuration/ip-warmup-plan.md)
 
 +++
 

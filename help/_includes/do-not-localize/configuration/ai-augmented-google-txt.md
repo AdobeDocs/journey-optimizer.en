@@ -41,7 +41,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For more on subdomains' statuses: Delegate a subdomain (configuration/delegate-subdomain.md)
+* For more on subdomains' statuses: [Delegate a subdomain](/help/using/configuration/delegate-subdomain.md)
 
 **Personas:**
 

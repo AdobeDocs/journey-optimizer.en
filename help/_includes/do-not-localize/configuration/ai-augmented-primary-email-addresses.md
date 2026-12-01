@@ -55,9 +55,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the use case of sending a message to the subscribers of a list: Send a message to subscribers (building-journeys/message-to-subscribers-uc.md)
-* For channel configurations: channel configuration (configuration/channel-surfaces.md)
-* For the WhatsApp channel configuration: WhatsApp channel (whatsapp/whatsapp-configuration.md)
+* For the use case of sending a message to the subscribers of a list: [Send a message to subscribers](/help/using/building-journeys/message-to-subscribers-uc.md)
+* For channel configurations: [channel configuration](/help/using/configuration/channel-surfaces.md)
+* For the WhatsApp channel configuration: [WhatsApp channel](/help/using/whatsapp/whatsapp-configuration.md)
 
 **Personas:**
 

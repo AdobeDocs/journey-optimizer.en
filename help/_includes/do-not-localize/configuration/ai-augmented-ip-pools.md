@@ -63,11 +63,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To learn about PTR records: Learn more about PTR records (configuration/ptr-records.md)
-* For the add-on required by the Enable high-throughput option: High throughput transactional messaging (campaigns/api-triggered-high-throughput.md)
-* For the channel configurations that can use a high throughput IP pool: High throughput channel configurations (campaigns/api-triggered-high-throughput.md)
-* To associate a channel configuration with an IP pool: Set up channel configurations (configuration/channel-surfaces.md)
-* For creating a channel configuration with an IP pool: creating a channel configuration (configuration/channel-surfaces.md)
+* To learn about PTR records: [Learn more about PTR records](/help/using/configuration/ptr-records.md)
+* For the add-on required by the Enable high-throughput option: [High throughput transactional messaging](/help/using/campaigns/api-triggered-high-throughput.md)
+* To associate a channel configuration with an IP pool: [Set up channel configurations](/help/using/configuration/channel-surfaces.md)
 
 **Personas:**
 

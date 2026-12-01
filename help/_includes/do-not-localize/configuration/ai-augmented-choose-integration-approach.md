@@ -54,21 +54,19 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To call a REST API from a journey or send a message through a third-party system: Custom action (action/action.md)
-* To retrieve data from a REST API at journey runtime with a custom action: Custom action with a response (action/action-response.md)
-* To retrieve data from a REST API at journey runtime with an external data source: external data source (datasource/external-data-sources.md)
-* To start a journey when something happens in your application: Event (event/about-events.md)
-* To trigger a message or manage content and configuration from your own system: Journey Optimizer API (configuration/ajo-apis.md)
-* To load customer data from a CRM, cloud storage, or database: Source connector (data/get-started-sources.md)
-* To use Adobe solutions such as Customer Journey Analytics, Experience Manager, or Workfront with Journey Optimizer: Integrate with other solutions (integrations/ajo-integrations.md)
-* To choose between calling an API at runtime and ingesting the data first: Choose your data access strategy (datasource/about-data-sources.md)
-* For the event constraints of journeys: Journey guardrails - Events (start/guardrails.md)
-* Before you go live with journeys that call external systems: guardrails for external systems (configuration/external-systems.md)
-* To set limits on calls to external systems: Capping API (configuration/capping.md)
-* To set limits on calls to external systems: Throttling API (configuration/throttling.md)
-* Next step: Work with Journey Optimizer APIs (configuration/ajo-apis.md)
-* Next step: Get started with custom actions (action/action.md)
-* Next step: Use and assign sandboxes (administration/sandboxes.md)
+* To call a REST API from a journey or send a message through a third-party system: [Custom action](/help/using/action/action.md)
+* To retrieve data from a REST API at journey runtime with a custom action: [Custom action with a response](/help/using/action/action-response.md)
+* To retrieve data from a REST API at journey runtime with an external data source: [external data source](/help/using/datasource/external-data-sources.md)
+* To start a journey when something happens in your application: [Event](/help/using/event/about-events.md)
+* To trigger a message or manage content and configuration from your own system: [Journey Optimizer API](/help/using/configuration/ajo-apis.md)
+* To load customer data from a CRM, cloud storage, or database: [Source connector](/help/using/data/get-started-sources.md)
+* To use Adobe solutions such as Customer Journey Analytics, Experience Manager, or Workfront with Journey Optimizer: [Integrate with other solutions](/help/using/integrations/ajo-integrations.md)
+* To choose between calling an API at runtime and ingesting the data first: [Choose your data access strategy](/help/using/datasource/about-data-sources.md)
+* For the event constraints of journeys: [Journey guardrails - Events](/help/using/start/guardrails.md)
+* Before you go live with journeys that call external systems: [guardrails for external systems](/help/using/configuration/external-systems.md)
+* To set limits on calls to external systems: [Capping API](/help/using/configuration/capping.md)
+* To set limits on calls to external systems: [Throttling API](/help/using/configuration/throttling.md)
+* Next step: [Use and assign sandboxes](/help/using/administration/sandboxes.md)
 
 **Personas:**
 
@@ -78,7 +76,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Find what you need to do in the I want to column of the comparison table, then pick the matching approach.
-* **Next:** Before you go live with journeys that call external systems: guardrails for external systems (configuration/external-systems.md); As a next step, to work with the Journey Optimizer APIs: Work with Journey Optimizer APIs (configuration/ajo-apis.md)
+* **Next:** Before you go live with journeys that call external systems: [guardrails for external systems](/help/using/configuration/external-systems.md); As a next step, to work with the Journey Optimizer APIs: [Work with Journey Optimizer APIs](/help/using/configuration/ajo-apis.md)
 
 +++
 

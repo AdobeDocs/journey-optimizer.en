@@ -70,14 +70,14 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the sandbox level at which the allowed list is defined: sandbox (administration/sandboxes.md)
-* For the Journey Administrators who can view, export and manage the allowed list: Journey Administrators (administration/ootb-product-profiles.md)
-* To learn more about managing Journey Optimizer users' access rights: User management overview (administration/permissions-overview.md)
-* For testing messages with proofs while the allowed list is active: proofs (content-management/proofs.md)
-* For testing journeys while the allowed list is active: test mode (building-journeys/testing-the-journey.md)
-* For entities that are also on the suppression list: suppression list (reports/suppression-list.md)
-* For the journey activities that Not allowed profiles move through: Read Audience (building-journeys/read-audience.md), message activities (building-journeys/journey-action.md)
-* To learn more about the reports: Live Report (reports/live-report.md), Customer Journey Analytics report (reports/report-gs-cja.md)
+* For the sandbox level at which the allowed list is defined: [sandbox](/help/using/administration/sandboxes.md)
+* For the Journey Administrators who can view, export and manage the allowed list: [Journey Administrators](/help/using/administration/ootb-product-profiles.md)
+* To learn more about managing Journey Optimizer users' access rights: [User management overview](/help/using/administration/permissions-overview.md)
+* For testing messages with proofs while the allowed list is active: [proofs](/help/using/content-management/proofs.md)
+* For testing journeys while the allowed list is active: [test mode](/help/using/building-journeys/testing-the-journey.md)
+* For entities that are also on the suppression list: [suppression list](/help/using/reports/suppression-list.md)
+* For the journey activities that Not allowed profiles move through: [Read Audience (building-journeys/read-audience.md), message activities](/help/using/building-journeys/journey-action.md)
+* To learn more about the reports: [Live Report (reports/live-report.md), Customer Journey Analytics report](/help/using/reports/report-gs-cja.md)
 
 **Personas:**
 

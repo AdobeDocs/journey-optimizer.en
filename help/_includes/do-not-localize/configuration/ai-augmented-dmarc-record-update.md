@@ -47,10 +47,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For sending subdomains fully delegated to Adobe: fully delegated (configuration/delegate-subdomain.md)
-* For sending subdomains set up with CNAME: CNAME (configuration/delegate-subdomain.md)
-* To set up DMARC on delegated subdomains in the Journey Optimizer configuration user interface: DMARC record (configuration/dmarc-record.md)
-* For the update your IT department performs in your hosting solution with a CNAME setup: DMARC record (configuration/dmarc-record.md)
+* For sending subdomains fully delegated to Adobe: [fully delegated](/help/using/configuration/delegate-subdomain.md)
+* To set up DMARC on delegated subdomains in the Journey Optimizer configuration user interface: [DMARC record](/help/using/configuration/dmarc-record.md)
 
 **Personas:**
 

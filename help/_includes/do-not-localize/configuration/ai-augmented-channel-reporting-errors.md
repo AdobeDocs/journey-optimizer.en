@@ -57,15 +57,15 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Custom channel credentials: Manage API credentials for custom channels (custom-channel/custom-channel-api-credentials.md)
-* Activating a custom channel: Get started with custom channels (custom-channel/get-started-custom-channel.md)
-* Inbound actions: Troubleshoot inbound actions (building-journeys/troubleshooting-inbound.md)
-* Inbound action limits: Guardrails and limitations (start/guardrails.md)
-* Reporting datasets: Reporting and experimentation prerequisites (reports/reporting-configuration.md)
-* Edge audiences: Define the Action campaign audience (campaigns/campaign-audience.md)
-* Merge policy for inbound actions: Code-based experience prerequisites (code-based/code-based-prerequisites.md)
-* Decision policies: Create decisions policies (experience-decisioning/create-decision-policy.md)
-* Other error code prefixes: Error codes reference (building-journeys/error-codes-reference.md)
+* Custom channel credentials: [Manage API credentials for custom channels](/help/using/custom-channel/custom-channel-api-credentials.md)
+* Activating a custom channel: [Get started with custom channels](/help/using/custom-channel/get-started-custom-channel.md)
+* Inbound actions: [Troubleshoot inbound actions](/help/using/building-journeys/troubleshooting-inbound.md)
+* Inbound action limits: [Guardrails and limitations](/help/using/start/guardrails.md)
+* Reporting datasets: [Reporting and experimentation prerequisites](/help/using/reports/reporting-configuration.md)
+* Edge audiences: [Define the Action campaign audience](/help/using/campaigns/campaign-audience.md)
+* Merge policy for inbound actions: [Code-based experience prerequisites](/help/using/code-based/code-based-prerequisites.md)
+* Decision policies: [Create decisions policies](/help/using/experience-decisioning/create-decision-policy.md)
+* Other error code prefixes: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
 * Support options when an error persists: Getting support (building-journeys/error-codes-reference.md#getting-support)
 * Contacting Adobe Support: Support ticket guidelines (start/user-interface.md#support-ticket-guidelines)
 
@@ -78,7 +78,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Select or create a dataset that includes the Experience Event - Proposition Interactions field group, plus Application Details, Commerce Details, or Web Details.
 * **Success check:** Open the list of datasets in Administration, Configurations, Reporting, Manage to confirm the dataset has been added.
-* **Previous:** Before adding datasets to the reporting configuration: Configure Journey Optimizer reporting for experimentation (reports/reporting-configuration.md)
+* **Previous:** Before adding datasets to the reporting configuration: [Configure Journey Optimizer reporting for experimentation](/help/using/reports/reporting-configuration.md)
 
 +++
 

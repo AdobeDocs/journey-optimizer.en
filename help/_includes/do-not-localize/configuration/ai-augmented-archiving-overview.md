@@ -70,10 +70,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To archive emails using BCC: Learn how to archive emails using BCC (configuration/archiving-support.md)
-* To export message content: Learn how to export message content (configuration/message-export.md)
-* For mirror pages: Learn more about mirror pages (email/message-tracking.md)
-* For the Entity Dataset: Learn more about the Entity Dataset (data/datasets-query-examples.md)
+* To archive emails using BCC: [Learn how to archive emails using BCC](/help/using/configuration/archiving-support.md)
+* To export message content: [Learn how to export message content](/help/using/configuration/message-export.md)
+* For mirror pages: [Learn more about mirror pages](/help/using/email/message-tracking.md)
+* For the Entity Dataset: [Learn more about the Entity Dataset](/help/using/data/datasets-query-examples.md)
 
 **Personas:**
 

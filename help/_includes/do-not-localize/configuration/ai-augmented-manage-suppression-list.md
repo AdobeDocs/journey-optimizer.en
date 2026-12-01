@@ -70,14 +70,12 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the suppression list concept and usage: Suppression list (reports/suppression-list.md)
-* For suppression categories and failure reasons: Suppression list, section Suppression categories and failure reasons (reports/suppression-list.md)
-* To include suppressed addresses in a specific email delivery for a compliance requirement: Suppression list, section Include suppressed addresses in an email delivery (reports/suppression-list.md)
-* For the Journey Administrators who hold the suppression list permissions: Journey Administrators (administration/ootb-product-profiles.md)
-* For managing Journey Optimizer users' access rights: Get started with access control (administration/permissions-overview.md)
-* For retries and the retry threshold: Learn more about retries (configuration/retries.md)
-* For deliverability: Get started with deliverability (reports/deliverability.md)
-* To retrieve the addresses affected by an ISP outage with a query: Query examples, section Identify quarantined addresses after an ISP outage (data/datasets-query-examples.md)
+* For the suppression list concept and usage: [Suppression list](/help/using/reports/suppression-list.md)
+* For the Journey Administrators who hold the suppression list permissions: [Journey Administrators](/help/using/administration/ootb-product-profiles.md)
+* For managing Journey Optimizer users' access rights: [Get started with access control](/help/using/administration/permissions-overview.md)
+* For retries and the retry threshold: [Learn more about retries](/help/using/configuration/retries.md)
+* For deliverability: [Get started with deliverability](/help/using/reports/deliverability.md)
+* To retrieve the addresses affected by an ISP outage with a query: [Query examples, section Identify quarantined addresses after an ISP outage](/help/using/data/datasets-query-examples.md)
 
 **Personas:**
 

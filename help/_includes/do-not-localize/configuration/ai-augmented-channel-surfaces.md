@@ -90,22 +90,22 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the permission required to create, edit and delete channel configurations: Manage messages presets (administration/high-low-permissions.md)
-* To perform the email configuration steps before creating channel configurations: Email configuration (email/get-started-email-config.md)
-* To perform the push configuration steps before creating channel configurations: Push configuration (push/push-configuration.md)
-* To perform the mobile configuration steps before creating channel configurations: Mobile configuration (mobile/mobile-configuration.md)
-* To perform the in-app configuration steps before creating channel configurations: In-app configuration (in-app/inapp-configuration.md)
-* To perform the code-based configuration steps before creating channel configurations: Code-based configuration (code-based/code-based-configuration.md)
-* To perform the web configuration steps before creating channel configurations: Web configuration (web/web-configuration.md)
-* To perform the direct mail configuration steps before creating channel configurations: Direct mail configuration (direct-mail/direct-mail-configuration.md)
-* To use the guided channel setup: Set up mobile and web (configuration/set-mobile-config.md)
-* To assign custom or core data usage labels with Manage access: Learn more about Object Level Access Control (OLAC) (administration/object-based-access.md)
-* To associate consent policies with marketing actions: Work with consent policies (action/consent.md)
-* For an IP pool under edition (Processing status) that blocks email configuration creation: Create IP pools, Edit an IP pool section (configuration/ip-pools.md)
-* To view, list, and inspect channel configurations in Coworker: Channel Operation skill (channels/channels-coworker-skills.md)
-* For the profile attributes that cannot be added to header parameters: profile attributes (personalization/personalization-build-expressions.md)
-* To close or stop live journeys before deactivating a channel configuration: Learn how to end a journey (building-journeys/end-journey.md)
-* To categorize channel configurations with tags and filter them on tags: Learn how to work with Unified Tags (start/search-filter-categorize.md)
+* For the permission required to create, edit and delete channel configurations: [Manage messages presets](/help/using/administration/high-low-permissions.md)
+* To perform the email configuration steps before creating channel configurations: [Email configuration](/help/using/email/get-started-email-config.md)
+* To perform the push configuration steps before creating channel configurations: [Push configuration](/help/using/push/push-configuration.md)
+* To perform the mobile configuration steps before creating channel configurations: [Mobile configuration](/help/using/mobile/mobile-configuration.md)
+* To perform the in-app configuration steps before creating channel configurations: [In-app configuration](/help/using/in-app/inapp-configuration.md)
+* To perform the code-based configuration steps before creating channel configurations: [Code-based configuration](/help/using/code-based/code-based-configuration.md)
+* To perform the web configuration steps before creating channel configurations: [Web configuration](/help/using/web/web-configuration.md)
+* To perform the direct mail configuration steps before creating channel configurations: [Direct mail configuration](/help/using/direct-mail/direct-mail-configuration.md)
+* To use the guided channel setup: [Set up mobile and web](/help/using/configuration/set-mobile-config.md)
+* To assign custom or core data usage labels with Manage access: [Learn more about Object Level Access Control (OLAC)](/help/using/administration/object-based-access.md)
+* To associate consent policies with marketing actions: [Work with consent policies](/help/using/action/consent.md)
+* For an IP pool under edition (Processing status) that blocks email configuration creation: [Create IP pools, Edit an IP pool section](/help/using/configuration/ip-pools.md)
+* To view, list, and inspect channel configurations in Coworker: [Channel Operation skill](/help/using/channels/channels-coworker-skills.md)
+* For the profile attributes that cannot be added to header parameters: [profile attributes](/help/using/personalization/personalization-build-expressions.md)
+* To close or stop live journeys before deactivating a channel configuration: [Learn how to end a journey](/help/using/building-journeys/end-journey.md)
+* To categorize channel configurations with tags and filter them on tags: [Learn how to work with Unified Tags](/help/using/start/search-filter-categorize.md)
 
 **Personas:**
 
@@ -116,7 +116,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Access the Channels > General settings > Channel configurations menu, then select Create channel configuration.
 * **Success check:** Once the checks are successful, the channel configuration gets the Active status and is ready to be used to deliver messages.
-* **Previous:** Before creating, editing or deleting channel configurations, get the required permission: Manage messages presets (administration/high-low-permissions.md); Before creating channel configurations, perform the email configuration steps: Email configuration (email/get-started-email-config.md)
+* **Previous:** Before creating, editing or deleting channel configurations, get the required permission: [Manage messages presets](/help/using/administration/high-low-permissions.md); Before creating channel configurations, perform the email configuration steps: [Email configuration](/help/using/email/get-started-email-config.md)
 
 +++
 
