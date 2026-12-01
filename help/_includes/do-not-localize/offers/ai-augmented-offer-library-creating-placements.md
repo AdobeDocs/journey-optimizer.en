@@ -61,9 +61,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* If you are using the new Decisioning capability: Create email placements (experience-decisioning/placements.md)
-* If you are not sure which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* If you are working with the Batch Decisioning API: Batch Decisioning API (offers/api-reference/offer-delivery-api/batch-decisioning-api.md)
+* If you are using the new Decisioning capability: [Create email placements](/help/using/experience-decisioning/placements.md)
+* If you are not sure which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* If you are working with the Batch Decisioning API: [Batch Decisioning API](/help/using/offers/api-reference/offer-delivery-api/batch-decisioning-api.md)
 
 **Personas:**
 

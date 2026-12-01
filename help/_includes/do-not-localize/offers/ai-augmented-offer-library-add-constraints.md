@@ -89,16 +89,16 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For offer constraints in the new Decisioning capability: Build rules (experience-decisioning/rules.md)
-* To find out which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* To limit an offer to audience members: Adobe Experience Platform audiences (audience/about-audiences.md)
-* To associate a decision rule with the offer: decision rule (offers/offer-library/creating-decision-rules.md)
-* When several representations are defined for the offer: representations (offers/offer-library/add-representations.md)
-* To define an offer's date: Create personalized offers (offers/offer-library/creating-personalized-offers.md)
-* For decision management feedback collection: Data collection (offers/data-collection/data-collection.md)
-* For the schema field groups needed to track capping events: Configure events capture (offers/data-collection/schema-requirement.md)
-* For the Edge Decisioning API and the Decisioning API: Edge Decisioning API (offers/api-reference/offer-delivery-api/start-offer-delivery-apis.md)
-* For the Batch Decisioning API: Batch Decisioning API (offers/api-reference/offer-delivery-api/batch-decisioning-api.md)
+* For offer constraints in the new Decisioning capability: [Build rules](/help/using/experience-decisioning/rules.md)
+* To find out which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* To limit an offer to audience members: [Adobe Experience Platform audiences](/help/using/audience/about-audiences.md)
+* To associate a decision rule with the offer: [decision rule](/help/using/offers/offer-library/creating-decision-rules.md)
+* When several representations are defined for the offer: [representations](/help/using/offers/offer-library/add-representations.md)
+* To define an offer's date: [Create personalized offers](/help/using/offers/offer-library/creating-personalized-offers.md)
+* For decision management feedback collection: [Data collection](/help/using/offers/data-collection/data-collection.md)
+* For the schema field groups needed to track capping events: [Configure events capture](/help/using/offers/data-collection/schema-requirement.md)
+* For the Edge Decisioning API and the Decisioning API: [Edge Decisioning API](/help/using/offers/api-reference/offer-delivery-api/start-offer-delivery-apis.md)
+* For the Batch Decisioning API: [Batch Decisioning API](/help/using/offers/api-reference/offer-delivery-api/batch-decisioning-api.md)
 
 **Personas:**
 

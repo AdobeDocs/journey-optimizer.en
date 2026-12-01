@@ -67,16 +67,16 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For decision items in the new Decisioning capability: Decision items (experience-decisioning/items.md)
-* To find out which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* To create the placement in which the offer will be displayed: Create placements (offers/offer-library/creating-placements.md)
-* To create a decision rule for an eligibility condition: Create decision rules (offers/offer-library/creating-decision-rules.md)
-* To create collection qualifiers to associate with the offer: Create collection qualifiers (offers/offer-library/creating-tags.md)
-* For data usage labels assigned with Manage access: Learn more about Object Level Access Control (OLAC) (administration/object-based-access.md)
-* To add or modify representations: Add representations to an offer (offers/offer-library/add-representations.md)
-* For the functions supported when personalizing representation content: Supported functions in the personalization editor (offers/offer-library/personalization-editor-supported-functions.md)
-* To add constraints, edit eligibility rules and constraints, or check the impact of updating the start/end dates on capping: Add constraints to an offer (offers/offer-library/add-constraints.md)
-* To monitor all the changes made to an offer: monitor all the changes (offers/get-started/user-interface.md)
+* For decision items in the new Decisioning capability: [Decision items](/help/using/experience-decisioning/items.md)
+* To find out which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* To create the placement in which the offer will be displayed: [Create placements](/help/using/offers/offer-library/creating-placements.md)
+* To create a decision rule for an eligibility condition: [Create decision rules](/help/using/offers/offer-library/creating-decision-rules.md)
+* To create collection qualifiers to associate with the offer: [Create collection qualifiers](/help/using/offers/offer-library/creating-tags.md)
+* For data usage labels assigned with Manage access: [Learn more about Object Level Access Control (OLAC)](/help/using/administration/object-based-access.md)
+* To add or modify representations: [Add representations to an offer](/help/using/offers/offer-library/add-representations.md)
+* For the functions supported when personalizing representation content: [Supported functions in the personalization editor](/help/using/offers/offer-library/personalization-editor-supported-functions.md)
+* To add constraints, edit eligibility rules and constraints, or check the impact of updating the start/end dates on capping: [Add constraints to an offer](/help/using/offers/offer-library/add-constraints.md)
+* To monitor all the changes made to an offer: [monitor all the changes](/help/using/offers/get-started/user-interface.md)
 
 **Personas:**
 
@@ -87,7 +87,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Select Create offer, then select Personalized offer.
 * **Success check:** The offer displays in the list with the Approved or Draft status, depending on whether you approved it or not.
-* **Previous:** Before creating an offer, make sure that you created a placement in which the offer will be displayed: Create placements (offers/offer-library/creating-placements.md); If you want to add an eligibility condition, make sure that you created a decision rule before creating the offer: Create decision rules (offers/offer-library/creating-decision-rules.md)
+* **Previous:** Before creating an offer, make sure that you created a placement in which the offer will be displayed: [Create placements](/help/using/offers/offer-library/creating-placements.md); If you want to add an eligibility condition, make sure that you created a decision rule before creating the offer: [Create decision rules](/help/using/offers/offer-library/creating-decision-rules.md)
 
 +++
 

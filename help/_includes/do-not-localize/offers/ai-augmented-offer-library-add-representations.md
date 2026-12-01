@@ -65,11 +65,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For representations in the new Decisioning capability: Decision items (experience-decisioning/items.md)
-* To find out which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* For the functions supported in Decision management: Supported functions in the personalization editor (offers/offer-library/personalization-editor-supported-functions.md)
-* To learn more about personalization with the personalization editor: personalization (personalization/personalize.md)
-* For the call in which context data is passed: Edge decisioning (offers/api-reference/offer-delivery-api/edge-decisioning-api.md)
+* For representations in the new Decisioning capability: [Decision items](/help/using/experience-decisioning/items.md)
+* To find out which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* For the functions supported in Decision management: [Supported functions in the personalization editor](/help/using/offers/offer-library/personalization-editor-supported-functions.md)
+* To learn more about personalization with the personalization editor: [personalization](/help/using/personalization/personalize.md)
+* For the call in which context data is passed: [Edge decisioning](/help/using/offers/api-reference/offer-delivery-api/edge-decisioning-api.md)
 
 **Personas:**
 

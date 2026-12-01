@@ -57,13 +57,13 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For AI models in the new Decisioning capability: Create AI models (experience-decisioning/ranking/create-ai-models.md)
-* To find out which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* For the Manage Ranking Strategies permission: Permission levels (administration/high-low-permissions.md)
-* To create the dataset where conversion events are collected: Create a dataset to collect events (offers/data-collection/create-dataset.md)
-* For the Auto-optimization type: Auto-optimization models (offers/ranking/auto-optimization-model.md)
-* For the Personalized optimization type: Personalized optimization model (offers/ranking/personalized-optimization-model.md)
-* To set the correct value for each event type in an experience event: Configure data collection (offers/data-collection/schema-requirement.md)
+* For AI models in the new Decisioning capability: [Create AI models](/help/using/experience-decisioning/ranking/create-ai-models.md)
+* To find out which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* For the Manage Ranking Strategies permission: [Permission levels](/help/using/administration/high-low-permissions.md)
+* To create the dataset where conversion events are collected: [Create a dataset to collect events](/help/using/offers/data-collection/create-dataset.md)
+* For the Auto-optimization type: [Auto-optimization models](/help/using/offers/ranking/auto-optimization-model.md)
+* For the Personalized optimization type: [Personalized optimization model](/help/using/offers/ranking/personalized-optimization-model.md)
+* To set the correct value for each event type in an experience event: [Configure data collection](/help/using/offers/data-collection/schema-requirement.md)
 
 **Personas:**
 

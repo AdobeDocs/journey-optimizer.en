@@ -58,9 +58,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For reporting with the new Decisioning capability: Report on Decisioning (experience-decisioning/cja-reporting.md)
-* To find out which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* For all the XDM fields that are sent with each decision: Access events XDM fields (offers/reports/xdm-fields.md)
+* For reporting with the new Decisioning capability: [Report on Decisioning](/help/using/experience-decisioning/cja-reporting.md)
+* To find out which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* For all the XDM fields that are sent with each decision: [Access events XDM fields](/help/using/offers/reports/xdm-fields.md)
 
 **Personas:**
 

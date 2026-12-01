@@ -76,9 +76,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For auto-optimization models in the new Decisioning capability: Auto-optimization models (experience-decisioning/ranking/auto-optimization-model.md)
-* To find out which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* To maximize for an objective other than offer clicks, or to find personalized rankings for each customer: Personalized optimization (offers/ranking/personalized-optimization-model.md)
+* For auto-optimization models in the new Decisioning capability: [Auto-optimization models](/help/using/experience-decisioning/ranking/auto-optimization-model.md)
+* To find out which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* To maximize for an objective other than offer clicks, or to find personalized rankings for each customer: [Personalized optimization](/help/using/offers/ranking/personalized-optimization-model.md)
 
 **Personas:**
 

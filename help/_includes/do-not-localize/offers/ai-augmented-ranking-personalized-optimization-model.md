@@ -70,8 +70,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* If you are using the new Decisioning capability: Personalized optimization model (experience-decisioning/ranking/personalized-optimization-model.md)
-* If you are not sure which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
+* If you are using the new Decisioning capability: [Personalized optimization model](/help/using/experience-decisioning/ranking/personalized-optimization-model.md)
+* If you are not sure which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
 
 **Personas:**
 

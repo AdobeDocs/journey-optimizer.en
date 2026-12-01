@@ -61,10 +61,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* If you are using the new Decisioning capability: Leverage context data in Decisioning (experience-decisioning/context-data.md)
-* To find out which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* To leverage context data in ranking formulas: Ranking formulas - Boost offers based on context data (offers/ranking/create-ranking-formulas.md)
-* To personalize offer representations based on context data: Personalize representations based on context data (offers/offer-library/add-representations.md)
+* If you are using the new Decisioning capability: [Leverage context data in Decisioning](/help/using/experience-decisioning/context-data.md)
+* To find out which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* To leverage context data in ranking formulas: [Ranking formulas - Boost offers based on context data](/help/using/offers/ranking/create-ranking-formulas.md)
+* To personalize offer representations based on context data: [Personalize representations based on context data](/help/using/offers/offer-library/add-representations.md)
 
 **Personas:**
 

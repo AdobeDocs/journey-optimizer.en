@@ -54,10 +54,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* If you are using the new Decisioning capability: Ranking formulas (experience-decisioning/ranking/ranking-formulas.md)
-* To find out which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* To assign a ranking formula to a placement in a decision: Configure offers selection in decisions (offers/offer-activities/configure-offer-selection.md)
-* To work with context data and pass it using the Edge Decisioning and Decisioning APIs: Learn how to work with context data (offers/context-data.md)
+* If you are using the new Decisioning capability: [Ranking formulas](/help/using/experience-decisioning/ranking/ranking-formulas.md)
+* To find out which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* To assign a ranking formula to a placement in a decision: [Configure offers selection in decisions](/help/using/offers/offer-activities/configure-offer-selection.md)
+* To work with context data and pass it using the Edge Decisioning and Decisioning APIs: [Learn how to work with context data](/help/using/offers/context-data.md)
 
 **Personas:**
 
@@ -68,7 +68,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Access the Components menu, then select the Ranking tab.
 * **Success check:** Your ranking formula is created, and you can select it from the list to get details and edit or delete it.
-* **Next:** Once a ranking formula has been created, to assign it to a placement in a decision: Configure offers selection in decisions (offers/offer-activities/configure-offer-selection.md)
+* **Next:** Once a ranking formula has been created, to assign it to a placement in a decision: [Configure offers selection in decisions](/help/using/offers/offer-activities/configure-offer-selection.md)
 
 +++
 

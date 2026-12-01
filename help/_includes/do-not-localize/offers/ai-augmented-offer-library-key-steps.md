@@ -58,21 +58,19 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* If you are using the new Decisioning capability: Get started with Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* To find out which capability you are using: Compare Decision management and Decisioning (experience-decisioning/gs-decision.md)
-* For a full end-to-end example of configuring offers, using them in a decision and leveraging this decision in an email: Use personalized offers in an email (offers/offers-e2e.md)
-* To create placements: Create placements (offers/offer-library/creating-placements.md)
-* To create decision rules: Create decision rules (offers/offer-library/creating-decision-rules.md)
-* To create collection qualifiers: Create collection qualifiers (offers/offer-library/creating-tags.md)
-* To create a ranking formula: create a ranking formula (offers/ranking/create-ranking-formulas.md)
-* To create offers and configure their content and properties: Create offers (offers/offer-library/creating-personalized-offers.md)
-* For the functions supported when you personalize offer content: Supported functions in the personalization editor (offers/offer-library/personalization-editor-supported-functions.md)
-* To create fallback offers: Create fallback offers (offers/offer-library/creating-fallback-offers.md)
-* To create a collection: Create a collection (offers/offer-library/creating-collections.md)
-* To create a decision: Create a decision (offers/offer-activities/create-offer-activities.md)
-* To configure the decision: Configure the decision (offers/offer-activities/create-offer-activities.md)
-* To assign a ranking formula to a placement: assign a ranking formula (offers/offer-activities/configure-offer-selection.md)
-* To assign AI ranking to a placement: AI ranking (offers/offer-activities/configure-offer-selection.md)
+* If you are using the new Decisioning capability: [Get started with Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* To find out which capability you are using: [Compare Decision management and Decisioning](/help/using/experience-decisioning/gs-decision.md)
+* For a full end-to-end example of configuring offers, using them in a decision and leveraging this decision in an email: [Use personalized offers in an email](/help/using/offers/offers-e2e.md)
+* To create placements: [Create placements](/help/using/offers/offer-library/creating-placements.md)
+* To create decision rules: [Create decision rules](/help/using/offers/offer-library/creating-decision-rules.md)
+* To create collection qualifiers: [Create collection qualifiers](/help/using/offers/offer-library/creating-tags.md)
+* To create a ranking formula: [create a ranking formula](/help/using/offers/ranking/create-ranking-formulas.md)
+* To create offers and configure their content and properties: [Create offers](/help/using/offers/offer-library/creating-personalized-offers.md)
+* For the functions supported when you personalize offer content: [Supported functions in the personalization editor](/help/using/offers/offer-library/personalization-editor-supported-functions.md)
+* To create fallback offers: [Create fallback offers](/help/using/offers/offer-library/creating-fallback-offers.md)
+* To create a collection: [Create a collection](/help/using/offers/offer-library/creating-collections.md)
+* To create a decision: [Create a decision](/help/using/offers/offer-activities/create-offer-activities.md)
+* To assign a ranking formula to a placement: [assign a ranking formula](/help/using/offers/offer-activities/configure-offer-selection.md)
 
 **Personas:**
 

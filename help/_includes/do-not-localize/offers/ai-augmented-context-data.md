@@ -52,10 +52,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For context data in the new Decisioning capability: Leverage context data in Decisioning (experience-decisioning/context-data.md)
-* To find out which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* For detailed information on how to use context data in Edge Decisioning requests: Use context data in Edge Decisioning requests (offers/context-data-edge.md)
-* For detailed information on how to use context data in Decisioning requests: Use context data in Decisioning requests (offers/context-data-decisioning.md)
+* For context data in the new Decisioning capability: [Leverage context data in Decisioning](/help/using/experience-decisioning/context-data.md)
+* To find out which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* For detailed information on how to use context data in Edge Decisioning requests: [Use context data in Edge Decisioning requests](/help/using/offers/context-data-edge.md)
+* For detailed information on how to use context data in Decisioning requests: [Use context data in Decisioning requests](/help/using/offers/context-data-decisioning.md)
 
 **Personas:**
 

@@ -53,10 +53,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For rules in the new Decisioning capability: Build rules (experience-decisioning/rules.md)
-* To find out which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* For details on batch decisioning: Learn more about batch decisioning (offers/batch-delivery.md)
-* To build the conditions of a rule with the Segment Builder: Learn how to build segment definitions (audience/creating-a-segment-definition.md)
+* For rules in the new Decisioning capability: [Build rules](/help/using/experience-decisioning/rules.md)
+* To find out which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* For details on batch decisioning: [Learn more about batch decisioning](/help/using/offers/batch-delivery.md)
+* To build the conditions of a rule with the Segment Builder: [Learn how to build segment definitions](/help/using/audience/creating-a-segment-definition.md)
 
 **Personas:**
 

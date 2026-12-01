@@ -55,13 +55,13 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* If you are using the new Decisioning capability: Get started with Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* If you are not sure which capability you are using: Compare Decision management and Decisioning (experience-decisioning/gs-decision.md)
-* For the Decisioning API and its request properties: Deliver offers using the Decisioning API (offers/api-reference/offer-delivery-api/decisioning-api.md)
-* For the capping count: capping (offers/offer-library/add-constraints.md)
-* To create the test profiles needed for simulation: create test profiles (audience/creating-test-profiles.md)
-* For Adobe Experience Platform identity namespaces: Get Started with Identities in Journey Optimizer (audience/get-started-identity.md)
-* To learn more about decisions: decisions (offers/offer-activities/create-offer-activities.md)
+* If you are using the new Decisioning capability: [Get started with Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* If you are not sure which capability you are using: [Compare Decision management and Decisioning](/help/using/experience-decisioning/gs-decision.md)
+* For the Decisioning API and its request properties: [Deliver offers using the Decisioning API](/help/using/offers/api-reference/offer-delivery-api/decisioning-api.md)
+* For the capping count: [capping](/help/using/offers/offer-library/add-constraints.md)
+* To create the test profiles needed for simulation: [create test profiles](/help/using/audience/creating-test-profiles.md)
+* For Adobe Experience Platform identity namespaces: [Get Started with Identities in Journey Optimizer](/help/using/audience/get-started-identity.md)
+* To learn more about decisions: [decisions](/help/using/offers/offer-activities/create-offer-activities.md)
 
 **Personas:**
 
@@ -72,7 +72,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Select the Simulation tab from the Decision management > Offers menu.
 * **Success check:** The best available offers are displayed according to the selected profile for each decision.
-* **Previous:** You must have test profiles available to simulate which offers will be delivered to them: create test profiles (audience/creating-test-profiles.md)
+* **Previous:** You must have test profiles available to simulate which offers will be delivered to them: [create test profiles](/help/using/audience/creating-test-profiles.md)
 
 +++
 
