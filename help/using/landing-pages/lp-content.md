@@ -61,7 +61,7 @@ To design specific content that will enable users to select and submit their cho
 
 >[!NOTE]
 >
->You can also create a click-through landing page without a **[!UICONTROL Form]** component. In that case, the landing page will be displayed to users, but they will not be required to submit any form. This can be useful if you only want to showcase a landing page without requiring any action from your recipients such as opt-in or opt out, or want to provide information that doesn't require user input.
+>You can also create a click-through landing page without a **[!UICONTROL Form]** component. In that case, the landing page will be displayed to users, but they will not be required to submit any form. This can be useful if you only want to showcase a landing page without requiring any action from your recipients such as opt-in or opt-out, or want to provide information that does not require user input.
 
 Using the landing page content designer, you can also leverage contextual data coming from the primary page in a subpage. [Learn more](#use-primary-page-context)
 
@@ -118,7 +118,7 @@ To define specific content that will enable users to select and submit their cho
     >
     >This option is selected by default.
 
-    If this option is enabled and the user doesn't select the checkbox, the form cannot be submitted.
+    If this option is enabled and the user does not select the checkbox, the form cannot be submitted.
 
 1. Choose what will be updated between the three following options:
 
@@ -148,7 +148,7 @@ To define specific content that will enable users to select and submit their cho
 
     ![](assets/lp_designer-form-text-field.png)
 
-1. Once you added all the desired checkboxes and/or text fields, click **[!UICONTROL Call to action]** to expand the corresponding section. It enables you to define the behavior of the button in the **[!UICONTROL Form]** component.
+1. Once you have added all the desired checkboxes and/or text fields, click **[!UICONTROL Call to action]** to expand the corresponding section. It enables you to define the behavior of the button in the **[!UICONTROL Form]** component.
 
     ![](assets/lp_designer-form-call-to-action.png)
 
@@ -251,7 +251,7 @@ You can use contextual data coming from another page within the same landing pag
 
 For example, if you link a checkbox <!-- or the submission of the page--> to a [subscription list](subscription-list.md) on the primary landing page, you can use that subscription list on the "thank you" subpage.
 
-Let's say you link two checkboxes on your primary page to two different subscription lists. If a user subscribes to one of these, you want to display a specific message upon submitting the form, depending on which checkbox they selected.
+Let us say you link two checkboxes on your primary page to two different subscription lists. If a user subscribes to one of these, you want to display a specific message upon submitting the form, depending on which checkbox they selected.
 
 To do so, follow the steps below:
 

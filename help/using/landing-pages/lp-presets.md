@@ -85,7 +85,7 @@ To create a landing page preset, follow the steps below:
 
 1. Enter a name and a description for the preset.
     
-    Names must begin with a letter (A-Z), and only contain alpha-numeric characters, underscore `_`, dot`.` and hyphen `-` characters.
+    Names must begin with a letter (A-Z), and only contain alpha-numeric characters, underscore `_`, dot `.` and hyphen `-` characters.
 
 1. Select a landing page subdomain from the drop-down list.
 

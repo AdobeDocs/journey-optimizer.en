@@ -48,7 +48,7 @@ To insert custom JavaScript into landing page content, you can either do the fol
 
 * Import existing HTML content when starting to create your content, and select the file which includes your custom JavaScript code. Learn how to import content [in this section](../email/existing-content.md).
 
-* Design your landing page from scratch or from a saved template. Drag and drop the **[!UICONTROL HTML]** content component into the canvas and show the source code to add your JavaSCript into the component. Learn how to use the HTML component in [this section](../email/content-components.md#HTML). <!--You can also simply switch the whole landing page content to code view and enter or paste your JavaScript code.-->
+* Design your landing page from scratch or from a saved template. Drag and drop the **[!UICONTROL HTML]** content component into the canvas and show the source code to add your JavaScript into the component. Learn how to use the HTML component in [this section](../email/content-components.md#HTML). <!--You can also simply switch the whole landing page content to code view and enter or paste your JavaScript code.-->
 
     ![](assets/lp_designer-html-component.png)
 
@@ -62,7 +62,7 @@ For the landing page to be correctly displayed, use the following syntax as desc
 
 ## Code initialization
 
-To initalize your JavaScript code, you must use the `lpRuntimeReady` event. This event will be triggered post successful initialization of the library. The callback will be executed with the `lpRuntime` object to expose the library method and hooks.
+To initialize your JavaScript code, you must use the `lpRuntimeReady` event. This event will be triggered post successful initialization of the library. The callback will be executed with the `lpRuntime` object to expose the library method and hooks.
 
 `LpRuntime` stands for "Landing page Runtime". This object is the main library identifier. It will expose hooks, form submission methods, and other utility methods that can be used in custom JavaScript.
 

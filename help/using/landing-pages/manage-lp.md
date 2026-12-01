@@ -86,7 +86,7 @@ From this list, you can click the three dots next to a landing page and select t
 
 To easily navigate your landing pages, you can use folders to organize them more effectively into a structured hierarchy. This enables you to categorize and manage the items according to your organization needs.
 
-1. Click the **[!UICONTROL All Landing Pages]** button to display all the items previsously created without the folder grouping.
+1. Click the **[!UICONTROL All Landing Pages]** button to display all the items previously created without the folder grouping.
 
     ![](assets/lp-folders.png)
 
