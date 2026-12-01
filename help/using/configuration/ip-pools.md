@@ -129,7 +129,7 @@ To edit an IP pool, follow the steps below.
 
 1. Save your changes.
 
-The update is effective immediately or asynchronously, depending on the IP pool being associated to a [channel configuration](channel-surfaces.md) or not:
+The update is effective immediately or asynchronously, depending on the IP pool being associated with a [channel configuration](channel-surfaces.md) or not:
 
 * If the IP pool is **not** associated with any channel configuration, the update is instantaneous (**[!UICONTROL Success]** status).
 * If the IP pool **is** associated with a channel configuration, the update can take up to 3 hours (**[!UICONTROL Processing]** status).
@@ -143,5 +143,5 @@ To check the IP pool update status, click the **[!UICONTROL More actions]** butt
 
 ![](assets/ip-pool-recent-update.png)
 
-You can also use the **[!UICONTROL Delete]** button to delete an IP pool. Note that you cannot delete an IP pool that has been associated to a channel configuration.
+You can also use the **[!UICONTROL Delete]** button to delete an IP pool. Note that you cannot delete an IP pool that has been associated with a channel configuration.
 

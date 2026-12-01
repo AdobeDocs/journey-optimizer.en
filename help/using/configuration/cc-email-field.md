@@ -118,4 +118,4 @@ If you [edit an email configuration](channel-surfaces.md#edit-channel-surface) a
 
 >[!CAUTION]
 >
->Do not click the unsubscribe link in the emails sent to the CC address as you will immediately unsubscribe the **To** recipient of email.
+>Do not click the unsubscribe link in the emails sent to the CC address as you will immediately unsubscribe the **To** recipient of the email.

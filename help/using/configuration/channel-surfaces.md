@@ -106,7 +106,7 @@ To create a channel configuration, follow these steps:
 
     >[!NOTE]
     >
-    > Names must begin with a letter (A-Z). It can only contain alpha-numeric characters. You can also use underscore `_`, dot`.` and hyphen `-` characters.
+    > Names must begin with a letter (A-Z). They can only contain alpha-numeric characters. You can also use underscore `_`, dot `.` and hyphen `-` characters.
 
 1. To assign custom or core data usage labels to the configuration, you can select **[!UICONTROL Manage access]**. [Learn more about Object Level Access Control (OLAC)](../administration/object-based-access.md).
 
@@ -138,7 +138,7 @@ To create a channel configuration, follow these steps:
     > When creating an email configuration for a subdomain, the processing time varies as detailed below:
     >
     > * For **new subdomains**, the process for creating the first channel configuration can take **10 min to 10 days**.
-    > * For **non production sandboxes**, or if the selected subdomain is **already used** in another approved channel configuration, the process takes only up to **3 hours**.
+    > * For **non-production sandboxes**, or if the selected subdomain is **already used** in another approved channel configuration, the process takes only up to **3 hours**.
 
 
     These checks include configuration and technical tests that are performed by the Adobe team:
@@ -169,7 +169,7 @@ All your channel configurations display in the **[!UICONTROL Channels]** > **[!U
 Once created, channel configurations can have the following statuses:
 
 * **[!UICONTROL Draft]**: The channel configuration has been saved as a draft and has not been submitted yet. Open it to resume the configuration.
-* **[!UICONTROL Processing]**: The channel configuration has been submitted and is going through several verifications steps.
+* **[!UICONTROL Processing]**: The channel configuration has been submitted and is going through several verification steps.
 * **[!UICONTROL Active]**: The channel configuration has been verified and can be selected to create messages.
 * **[!UICONTROL Failed]**: One or several checks have failed during the channel configuration verification.
 * **[!UICONTROL Deactivated]**: The channel configuration is deactivated. It cannot be used to create new messages.
@@ -184,9 +184,9 @@ In case a channel configuration creation fails, the details on each possible fai
 
 If one of these errors occurs, contact [Adobe Customer Care](https://helpx.adobe.com/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html){target="_blank"} to get assistance.
 
-* **SPF validation failed**: SPF (Sender Policy Framework) is an email authentication protocol that allows to specify authorized IPs that can send emails from a given subdomain. SPF validation failure means that the IP addresses in the SPF record do not match the IP addresses used for sending emails to the mailbox providers. 
+* **SPF validation failed**: SPF (Sender Policy Framework) is an email authentication protocol that allows you to specify authorized IPs that can send emails from a given subdomain. SPF validation failure means that the IP addresses in the SPF record do not match the IP addresses used for sending emails to the mailbox providers. 
 
-* **DKIM validation failed**: DKIM (DomainKeys Identified Mail) allows the recipient server to verify that the received message was sent by the genuine sender of the associated domain and that the content of the original message was not altered on its way. DKIM validation failure means that the receiving mail servers are unable to verify the authenticity of the message content and its association with the sending domain.:
+* **DKIM validation failed**: DKIM (DomainKeys Identified Mail) allows the recipient server to verify that the received message was sent by the genuine sender of the associated domain and that the content of the original message was not altered on its way. DKIM validation failure means that the receiving mail servers are unable to verify the authenticity of the message content and its association with the sending domain.
 
 * **MX record validation failed**: MX (Mail eXchange) record validation failure means that the mail servers responsible for accepting inbound emails on behalf of a given subdomain are not correctly configured.
 
@@ -240,7 +240,7 @@ On the **[!UICONTROL Recent update]** screen, you can see information such as th
 
 A channel configuration update can have the following statuses:
 
-* **[!UICONTROL Processing]**: The channel configuration update has been submitted and is going through several verifications steps.
+* **[!UICONTROL Processing]**: The channel configuration update has been submitted and is going through several verification steps.
 * **[!UICONTROL Success]**: The updated channel configuration has been verified and can be selected to create messages.
 * **[!UICONTROL Failed]**: One or several checks have failed during the channel configuration update verification.
 
@@ -266,7 +266,7 @@ If you edit a configuration that was already active:
 
 >[!NOTE]
 >
->You cannot modify a channel configuration while update is in progress. You can still click its name, but all the fields are greyed out. The changes will not be reflected until the update is successful.
+>You cannot modify a channel configuration while an update is in progress. You can still click its name, but all the fields are greyed out. The changes will not be reflected until the update is successful.
 
 #### Success {#success}
 
@@ -323,9 +323,9 @@ You cannot directly edit a deactivated channel configuration. However, you can d
 
     ![](assets/config-edit-tags.png)
 
-1. Once you assigned tags to your channel configurations, you can [filter](../start/search-filter-categorize.md#filter-on-tags) them on tags.
+1. Once you have assigned tags to your channel configurations, you can [filter](../start/search-filter-categorize.md#filter-on-tags) them on tags.
 
-## How-to video{#video-presets}
+## How-to video {#video-presets}
 
 Learn what channel configurations are and how they are used in Adobe Journey Optimizer.
 

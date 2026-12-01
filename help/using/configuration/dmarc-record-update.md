@@ -60,7 +60,7 @@ topic_v2:
 >title="Learn more about mandatory DMARC update"
 >abstract="As part of their enforcing industry best practices, Google and Yahoo are both requiring that you have a **DMARC record** for any domain you use to send email to them, starting on **February 1st, 2024**.<br>Consequently, you must make sure that you have DMARC record set up for all the subdomains that you have delegated to Adobe in Journey Optimizer."
 
-Domain-based Message Authentication, Reporting, and Conformance (DMARC) is an email authentication method that allows domain owners to protect their domain from unauthorized use. By offering a clear policy to email providers/ISPs, it helps prevent malicious actors from sending emails claiming to be from your domain. Implementing DMARC reduces the risk of legitimate emails being marked as spam or rejected, and improve your email deliverability.
+Domain-based Message Authentication, Reporting, and Conformance (DMARC) is an email authentication method that allows domain owners to protect their domain from unauthorized use. By offering a clear policy to email providers/ISPs, it helps prevent malicious actors from sending emails claiming to be from your domain. Implementing DMARC reduces the risk of legitimate emails being marked as spam or rejected, and improves your email deliverability.
 
 As part of their enforcing industry best practices, Google and Yahoo! are both requiring a **DMARC record** for any domain you use to send email to them. This new requirement applies starting **February 1st, 2024**.
 
@@ -82,7 +82,7 @@ Consequently, Adobe strongly recommends you ensure that you have DMARC record se
         or
     * Set up DMARC on your delegated subdomains **in the [!DNL Journey Optimizer]** configuration user interface. [Learn how](dmarc-record.md#implement-dmarc)
     
-    However, the CNAME set up also requires some additional entry in your hosting solution. Consequently, make sure you coordinate with your IT department so that they can perform the update detailed in [this section](dmarc-record.md#implement-dmarc).
+    However, the CNAME setup also requires some additional entry in your hosting solution. Consequently, make sure you coordinate with your IT department so that they can perform the update detailed in [this section](dmarc-record.md#implement-dmarc).
 
 <!--
 The most recent timelines shared by Google and Yahoo! are as follows:

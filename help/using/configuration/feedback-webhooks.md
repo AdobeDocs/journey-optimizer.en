@@ -107,7 +107,7 @@ To create a webhook, follow these steps:
 
 >[!NOTE]
 >
->ou can edit a webhook at any time. To do so, open it from the inventory then click the **[!UICONTROL Edit]** button.
+>You can edit a webhook at any time. To do so, open it from the inventory then click the **[!UICONTROL Edit]** button.
 
 ## Webhook payload structure
 

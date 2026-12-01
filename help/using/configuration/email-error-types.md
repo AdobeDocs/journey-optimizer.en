@@ -71,4 +71,4 @@ These errors can be found in the [AJO Message Feedback Event Dataset](../data/da
 | **Relaying Denied** | Soft Bounce | 54 | The message could not be accepted as the destination domain is not allow-listed for relaying. |
 | **Auto-Reply** | Ignored | 60 | These messages are discarded by [!DNL Journey Optimizer] when received unless forwarding is enabled. |
 | **Transient Failure** | Ignored | 70 | The delivery will be retried at a throttled rate or might be deferred in case of suspension. |
-| **Challenge-Response** | Soft Bounce | 100 | The delivery might fail permanently as [!DNL Journey Optimizer] doesn't support a challenge-response authentication mechanism. |
+| **Challenge-Response** | Soft Bounce | 100 | The delivery might fail permanently as [!DNL Journey Optimizer] does not support a challenge-response authentication mechanism. |

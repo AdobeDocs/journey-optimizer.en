@@ -102,7 +102,7 @@ Follow the steps below to start migrating a given subdomain.
 
 ## Generate and send the CSR to the certificate authority {#send-csr-to-ca}
 
-To complete the migration, you need a SSL certificate issued by a Certificate Authority (CA). To receive this SSL certificate, you must first generate a Certificate Signing Request (CSR) and send it to the CA.
+To complete the migration, you need an SSL certificate issued by a Certificate Authority (CA). To receive this SSL certificate, you must first generate a Certificate Signing Request (CSR) and send it to the CA.
 
 Whether you have already started the migration process or not, follow the steps below to generate and send your new CSR.
 
@@ -146,7 +146,7 @@ Before that, verify the following:
 
 * If you have already sent your CSR to the Certificate Authority as part of the [pre-migration steps](#start-migration), make sure you have received your SSL certificate.
 
-* If you haven't already done so, follow the steps to [generate, download and send the CSR](#send-csr-to-ca).
+* If you have not already done so, follow the steps to [generate, download and send the CSR](#send-csr-to-ca).
 
 <!--
     * Click **[!UICONTROL Regenerate CSR]** and fill the form to generate the Certificate Signing Request.
@@ -205,7 +205,7 @@ Once the subdomain is active again, no changes are needed to existing channel co
 
 ## Troubleshooting checklist {#troubleshooting}
 
-If errors occur while trying to submit your custom subdomain, perform the troubleshoothing actions listed below.
+If errors occur while trying to submit your custom subdomain, perform the troubleshooting actions listed below.
 
 * _Resource could not be validated. The DNS still exists and need to be deleted._ — Make sure to delete all the records from your hosting solution. [Learn how](#delete-dns)
 * _Resource could not be validated. Please upload your SSL certificate and try again._ — The SSL certificate was not uploaded. Make sure to upload it. [Learn how](#upload-ssl-certificate)

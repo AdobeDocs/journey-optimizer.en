@@ -89,7 +89,7 @@ Always confirm the exact egress IPs with your security team before saving, and t
 
 >[!NOTE]
 >
->To access and manage the IP allowed list, you must have the **[!UICONTROL View Allowed IPs]** and **[!UICONTROL Manage Allowed IPs]** permission. [Learn more](../administration/ootb-permissions.md)
+>To access and manage the IP allowed list, you must have the **[!UICONTROL View Allowed IPs]** and **[!UICONTROL Manage Allowed IPs]** permissions. [Learn more](../administration/ootb-permissions.md)
 
 To access the list of subdomains for which you have allowed the IPs of your Web Application Firewall, go to **[!UICONTROL Administration]** > **[!UICONTROL Channels]** > **[!UICONTROL General Settings]**, and select **[!UICONTROL Allowed list - IPs]**.
 

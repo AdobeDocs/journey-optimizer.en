@@ -123,7 +123,7 @@ To create your IP warmup plan, fill in the first tab with the data you need to f
 
 * In the example above, a plan has been prepared spanning over 17 days (called '**runs**') to reach a target volume of over one million profiles.
 
-* This planned is executed through six **phases**, each of them containing at least one run.
+* This plan is executed through six **phases**, each of them containing at least one run.
 
 * You can have up to 6 columns (4 columns for domain groups, one for the **Others** column and one for **Engagement Days** column). In this example, the plan is divided into six columns:
 
@@ -220,7 +220,7 @@ au.com;ezweb.ne.jp;uqmobile.jp
 
 ### Example {#example}
 
-Let's say you want to have two custom domain groups:
+Let us say you want to have two custom domain groups:
 
 * One for Hotmail domains only.
 * One for all other domains from the domain group Microsoft (thus excluding all Hotmail domains).
@@ -229,7 +229,7 @@ Domains outside Hotmail and from the domain group Microsoft will be gathered int
 
 1. In the **[!UICONTROL Custom Domain Group]** tab, create the **Hotmail** domain group.
 
-1. Add all the the Hotmail domains on the same row.
+1. Add all the Hotmail domains on the same row.
 
     You can [copy and paste](#copy-paste) all the Hotmail domains listed in the [OOTB Domain Groups tab](#ootb-domain-groups-tab) section.
 
@@ -237,7 +237,7 @@ Domains outside Hotmail and from the domain group Microsoft will be gathered int
 
 1. Create the **Microsoft_X** domain group.
 
-1. Add all the the Microsoft domains that are not Hotmail on the same row. Similarly, you can [copy and paste](#copy-paste) them from the list above.
+1. Add all the Microsoft domains that are not Hotmail on the same row. Similarly, you can [copy and paste](#copy-paste) them from the list above.
 
 1. Go back to the **[!UICONTROL IP Warmup Plan]** tab.
 
@@ -298,7 +298,7 @@ Each domain now displays in a different column on the same row.
 
 To create an IP warmup plan, follow the steps below.
 
-1. Access the **[!UICONTROL Administration]** > **[!UICONTROL Channels]** > **[!UICONTROL Email settings]**> **[!UICONTROL IP warmup plans]** menu, then click **[!UICONTROL Create IP warmup plan]**.
+1. Access the **[!UICONTROL Administration]** > **[!UICONTROL Channels]** > **[!UICONTROL Email settings]** > **[!UICONTROL IP warmup plans]** menu, then click **[!UICONTROL Create IP warmup plan]**.
 
     ![](assets/ip-warmup-create-plan.png)
 
@@ -330,6 +330,6 @@ To create an IP warmup plan, follow the steps below.
 
     >[!NOTE]
     >
-    >The **[!UICONTROL Targeted]** column shows the sum of all the profiles targeted for each run, meaning all the profiles from each domain groups that you defined, including the **Others** column if any. 
+    >The **[!UICONTROL Targeted]** column shows the sum of all the profiles targeted for each run, meaning all the profiles from each domain group that you defined, including the **Others** column if any. 
 
 You are now ready to execute your IP warmup plan. [Learn more](ip-warmup-execution.md)

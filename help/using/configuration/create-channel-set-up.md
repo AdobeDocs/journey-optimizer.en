@@ -97,7 +97,7 @@ This setup simplifies the rapid configuration of marketing channels, making all 
 
     ![](assets/guided-setup-config-2.png)
 
-1. Enter a **[!UICONTROL Name]** for your new configuration and select or create your **[!UICONTROL Datastream]**. This **[!UICONTROL Name]** will be used for every auto-created resources.
+1. Enter a **[!UICONTROL Name]** for your new configuration and select or create your **[!UICONTROL Datastream]**. This **[!UICONTROL Name]** will be used for every auto-created resource.
 
 1. If your organization has multiple datastreams, please select one from the existing options. If you do not have a Datastream, one will be auto-created for you.
 
@@ -107,7 +107,7 @@ This setup simplifies the rapid configuration of marketing channels, making all 
 
     [Learn more about the auto-generated resources](set-mobile-config.md#auto-create-resources)
 
-1. Once resources generation is done, follow the instructions in the user interface to set up and validate your SDKs and channels.
+1. Once resource generation is done, follow the instructions in the user interface to set up and validate your SDKs and channels.
 
 1. After completing the configuration, share the auto-generated **[!UICONTROL Channel Configuration]** with the team members responsible for creating Journeys and Campaigns. 
 
@@ -115,9 +115,9 @@ This setup simplifies the rapid configuration of marketing channels, making all 
 
 1. You can now reference the **[!UICONTROL Channel Configuration]** in the Campaigns or Journeys interface, enabling a seamless connection between your setup and the execution of targeted journeys and campaigns for your audience.
 
-## Modify a mobile existing configuration {#reconnect}
+## Modify an existing mobile configuration {#reconnect}
 
-After creating your configuration, you can easily revisit it at any time to add additional channels or make further adjustments to suit your needs
+After creating your configuration, you can easily revisit it at any time to add additional channels or make further adjustments to suit your needs.
 
 1. From Journey Optimizer homepage, click **[!UICONTROL Begin]** from the **[!UICONTROL Set up mobile and web channels]** card.
 

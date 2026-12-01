@@ -114,7 +114,7 @@ To be able to send messages, you need to go through the configuration steps list
 
     * Use **seed lists** to monitor email deliveries and ensure campaign assurance. [Learn more](seed-lists.md)
 
-    * Configure **business rules** to avoid over-solicitating your recipients. [Learn more](../conflict-prioritization/rule-sets.md)
+    * Configure **business rules** to avoid over-soliciting your recipients. [Learn more](../conflict-prioritization/rule-sets.md)
 
     * Determine which email address and/or phone number to use in priority for your recipients when several addresses/numbers are available in Adobe Experience Platform. [Learn more](primary-email-addresses.md)
 

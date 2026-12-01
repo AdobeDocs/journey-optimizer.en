@@ -83,11 +83,11 @@ In [!DNL Journey Optimizer], you cannot manually create PTR records. Instead, on
 
 Each of your IPs receives a single PTR record. All PTR records have the following format: 'rxx.subdomain', where 'subdomain' is the first subdomain you delegated in [!DNL Journey Optimizer].
 
-When you create additional subdomains, you need to modify one or more of the PTR records and assign that new subdomains to them. To do so, follow the steps below.
+When you create additional subdomains, you need to modify one or more of the PTR records and assign the new subdomains to them. To do so, follow the steps below.
 
 >[!CAUTION]
 >
->PTR records are common to all environments. Therefore any modification to an PTR record will also impact the production sandboxes.
+>PTR records are common to all environments. Therefore any modification to a PTR record will also impact the production sandboxes.
 >
 >Proceed with extra care when editing PTR records. In case of any doubt, contact a deliverability expert.
 
@@ -137,7 +137,7 @@ To edit a PTR record with a subdomain that is delegated to Adobe using the [CNAM
 
 ## Check PTR record update details {#check-ptr-record-update}
 
-Once you confirmed the PTR record edit, the **[!UICONTROL Processing]** icon displays next to the name of the PTR record in the list.
+Once you have confirmed the PTR record edit, the **[!UICONTROL Processing]** icon displays next to the name of the PTR record in the list.
 
 ![](assets/ptr-record-updating.png)
 
@@ -167,7 +167,7 @@ Several deliverability checks will be performed to verify that the new subdomain
 
 >[!NOTE]
 >
->You cannot modify a PTR record while update is in progress. You can still click its name, but the **[!UICONTROL Subdomain]** field is greyed out. The changes will not be reflected until the update is successful.
+>You cannot modify a PTR record while the update is in progress. You can still click its name, but the **[!UICONTROL Subdomain]** field is greyed out. The changes will not be reflected until the update is successful.
 
 During the validation process, the old subdomain is still associated with the IP address.
 

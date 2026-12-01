@@ -65,7 +65,7 @@ For example:
 
 * You send an email on Monday with a retry time period set to 24 hours. The `emma.jones@mail.com` address fails to be delivered. The email is retried up to three times, and stops retrying upon reaching the 24-hour retry period.
 
-* You send another email on Wednesday. The `emma.jones@mail.com`, that already has a three-error count, is also targeted, and again fails to be delivered - twice. Two more errors are accounted for.
+* You send another email on Wednesday. The `emma.jones@mail.com` address, which already has a three-error count, is also targeted, and again fails to be delivered - twice. Two more errors are accounted for.
 
 Provided no other delivery was attempted and successful between those two emails, the `emma.jones@mail.com` address is added to the suppression list given the cumulative impact of 3 + 2 errors.
 

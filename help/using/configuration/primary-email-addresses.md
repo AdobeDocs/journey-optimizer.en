@@ -73,7 +73,7 @@ In most cases, you will change an execution field globally and define a value th
 
 To change the execution fields globally at the sandbox level, follow the steps below.
 
-1. Access the  **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Executions fields]** menu.
+1. Access the **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Executions fields]** menu.
 
 1. Click **[!UICONTROL Edit]** to change the default values.
 
