@@ -54,7 +54,7 @@ The goal of this example is to push an event to [!DNL Journey Optimizer] every t
 For this use case, the following prerequisites are needed:
 
 * configure an order event including the order number, status and item name. Refer to this [section](../event/about-events.md).
-* create a decision, refer to this [section](../offers/offer-activities/create-offer-activities.md).
+* create a decision. Refer to this [section](../offers/offer-activities/create-offer-activities.md).
 
 ➡️ [Discover a similar use case in video](#video) 
 

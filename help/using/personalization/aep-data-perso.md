@@ -67,7 +67,7 @@ Once a dataset has been enabled for lookup personalization, you can use its data
     ```
 
     * **datasetId** is the ID of the dataset you are working with.
-    * **id** is the ID of the source column that should be joined with the primary identity of the look up dataset. 
+    * **id** is the ID of the source column that should be joined with the primary identity of the lookup dataset. 
 
         >[!NOTE]
         >
@@ -96,10 +96,10 @@ Once a dataset has been enabled for lookup personalization, you can use its data
     ```
     
     * We are working in the dataset whose ID is "1234567890abcdtId",
-    * The field we want to use to make a join with the look up dataset is *profile.upcomingFlightId*,
+    * The field we want to use to make a join with the lookup dataset is *profile.upcomingFlightId*,
     * We want to include all the field values under the "flight" reference.
 
-1. Once that the syntax to call in the Adobe Experience Platform dataset has been configured, you can specify which fields you want to retrieve. The syntax is as follows:
+1. Once the syntax to call in the Adobe Experience Platform dataset has been configured, you can specify which fields you want to retrieve. The syntax is as follows:
 
     ```
 
@@ -118,7 +118,7 @@ Once a dataset has been enabled for lookup personalization, you can use its data
 
         +++Where to retrieve a field ID?
 
-        Fields IDs can be retrieved when previewing a dataset in Adobe Experience Platform user interface. Learn how to preview datasets in the [Adobe Experience Platform documentation](https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/user-guide#preview){target="_blank"}.
+        Field IDs can be retrieved when previewing a dataset in Adobe Experience Platform user interface. Learn how to preview datasets in the [Adobe Experience Platform documentation](https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/user-guide#preview){target="_blank"}.
 
         ![](assets/aep-data-field.png)
 

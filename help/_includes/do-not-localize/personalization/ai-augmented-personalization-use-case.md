@@ -9,52 +9,65 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page walks through an order status push notification use case combining three types of personalization — profile field, offer decision, and contextual journey data — in a single message.
+* **TL;DR:** This use case shows how to use profile, offer decision, and context personalization in a single push notification that is sent to a customer with information on the order and a personalized offer when an event is pushed to Journey Optimizer because a customer order is updated.
 
 **Intents:**
 
-* Create a journey with an order event and an Action activity with the Push channel
-* Add profile-based personalization (customer's first name) to the push title
-* Add contextual data personalization (order number, item name, order progress) from the journey event
-* Add offer decision personalization to the push body
-* Test the journey in test mode and publish
+* Create a journey with an entry event and an Action activity with the Push channel selected.
+* Add profile personalization, such as the profile's first name field, to the Title field of the push notification.
+* Insert the order number field of the event in the Title field from the Contextual attributes menu.
+* Insert the order item name and the order progress in the Body field from the Contextual attributes menu.
+* Insert a decisioning variable in the Body field from the Offer decisions menu by selecting the placement and the decision.
+* Test the journey with Trigger an event and a test profile, and publish the journey.
 
 **Glossary:**
 
-* **Profile personalization**: Message personalization based on a profile field such as the first name. *(product-specific)*
-* **Offer decision**: Personalization based on decision management variables; inserted from the Offer decisions menu in the personalization editor. *(product-specific)*
-* **Context personalization**: Personalization based on contextual data from the journey — event fields (e.g., order number, item name, order progress) and journey properties (e.g., journey ID, errors). Available only when a journey has passed contextual data to the message. *(product-specific)*
-* **Journey Properties**: Technical fields related to the journey for a given profile — such as journey ID or errors encountered — accessible under Contextual attributes > Journey Orchestration. *(product-specific)*
+* **Profile personalization:** message personalization based on a profile field.
+* **Offer decision personalization:** personalization based on decision management variables.
+* **Context personalization:** personalization based on contextual data from the journey.
+* **Events** *(product-specific)*: under Journey Orchestration in the Contextual attributes menu, the category that regroups all fields from the event or events placed before the Action activity with a channel selected in the journey.
+* **Journey Properties** *(product-specific)*: under Journey Orchestration in the Contextual attributes menu, the technical fields related to the journey for a given profile, for example the journey ID or the specific errors encountered.
 
 **Guardrails:**
 
-* Contextual attributes are available in the personalization editor only if a journey has passed contextual data to the message.
-* Test mode works only with test profiles; the profile identifier entered in the event configuration must correspond to an existing test profile.
+* Contextual attributes are only available if a journey has passed contextual data to the message.
+* Test mode only works with test profiles. The profile identifier needs to correspond to a test profile.
+
+**Prerequisites and permissions:**
+
+* An order event including the order number, status and item name is configured.
+* A decision is created.
 
 **Terminology:**
 
-* **Canonical name:** Context personalization (listed on the page as "Context") — the three types are Profile, Offer decision, and Context
-* **Do not confuse:** Profile personalization (based on a profile field) ≠ Context personalization (journey event and properties data, only available if a journey has passed contextual data to the message) ≠ Offer decision personalization (decision management variables)
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
 
 **FAQ:**
 
-* **Q: What three types of personalization are combined in this use case?** — Profile personalization (customer's first name from a profile field), contextual data personalization (order number, item name, and order progress from the journey event), and offer decision personalization (a decision management offer inserted in the body).
-* **Q: Where do contextual attributes come from in the personalization editor?** — Contextual attributes come from events placed before the Action activity in the journey, and from journey technical properties. They appear in the personalization editor under Contextual attributes > Journey Orchestration > Events (event fields) or Journey Properties (journey metadata).
-* **Q: What are the prerequisites for this use case?** — An order event must be configured with order number, status, and item name fields, and a decision must exist in decision management.
-* **Q: How do I test the push notification in this use case?** — Click the Test button in the journey, then click "Trigger an event" and enter the event values in the Event configuration window. Test mode only works with test profiles; the profile identifier must correspond to an existing test profile.
+* **Which types of personalization does this use case use?** Profile personalization, offer decision personalization, and context personalization, in a single push notification message.
+* **What is needed before starting this use case?** An order event including the order number, status and item name, and a decision.
+* **When are contextual attributes available in the message?** Contextual attributes are only available if a journey has passed contextual data to the message.
+* **Which fields does the Events category contain?** All fields from the event or events placed before the Action activity with a channel selected in the journey.
+* **Which profiles can be used to test the journey?** Test mode only works with test profiles, and the profile identifier needs to correspond to a test profile.
+* **What happens when the test event is sent?** The push notification is sent and displayed on the test profile's mobile phone.
+
+**Related pages:**
+
+* To configure the order event: [Work with journey events](/help/using/event/about-events.md)
+* To create a decision: [Create decisions](/help/using/offers/offer-activities/create-offer-activities.md)
+* To configure and design the push notification message: [Configure a push notification](/help/using/push/create-push.md)
+* To learn more about Journey Properties: [Journey Orchestration documentation](/help/using/building-journeys/expression/journey-properties.md)
 
 **Personas:**
 
-* **developer:** Can configure an order event with the order number, status, and item name fields. Can insert these fields, journey properties such as the journey ID, and offer decision variables into the push notification title and body. The page states that contextual attributes are only available if a journey has passed contextual data to the message. Where: "Step 3 - Add personalization on contextual data".
+* **developer:** Can insert the profile's first name field in the Title field of the push notification. Can insert the order number field of the event in the Title field from the Contextual attributes menu. Can insert the order item name and the order progress in the Body field from the Contextual attributes menu. Can insert a decisioning variable in the Body field from the Offer decisions menu. The page states that contextual attributes are only available if a journey has passed contextual data to the message. Where: "Step 3 - Add personalization on contextual data".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** Configure an order event that includes the order number, status, and item name.
+* **First minimal step:** Select the Journeys menu and create a new journey.
 * **Success check:** The push notification is sent and displayed on the test profile's mobile phone.
-* **Previous:** Configure an order event including the order number, status, and item name: Work with journey events (event/about-events.md); Create a decision: Create decisions (offers/offer-activities/create-offer-activities.md)
-* **Next:** Configure and design your push notification message: Configure a push notification (push/create-push.md); Learn more about journey properties such as the journey ID or errors encountered: Journey properties (building-journeys/expression/journey-properties.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: ae5284c7 -->
+<!-- ai-section-version: 1 | source-hash: 12c8ef7e -->

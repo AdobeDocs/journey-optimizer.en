@@ -80,13 +80,12 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Validation mechanisms for expressions: Validation mechanisms (personalization/personalization-build-expressions.md)
-* Available namespaces: Available namespaces (personalization/personalization-syntax.md)
-* Helper functions: Helper functions (personalization/functions/helpers.md)
-* Creating and managing encryption keys: Encrypt URL parameters in tracking links (personalization/url-parameter-encryption.md)
-* Other error code prefixes: Error codes reference (building-journeys/error-codes-reference.md)
-* Support options when an error persists: Getting support (building-journeys/error-codes-reference.md)
-* Contacting Adobe Support: Support ticket guidelines (start/user-interface.md)
+* Validation mechanisms for expressions: [Validation mechanisms](/help/using/personalization/personalization-build-expressions.md)
+* Available namespaces: [Available namespaces](/help/using/personalization/personalization-syntax.md)
+* Helper functions: [Helper functions](/help/using/personalization/functions/helpers.md)
+* Creating and managing encryption keys: [Encrypt URL parameters in tracking links](/help/using/personalization/url-parameter-encryption.md)
+* Other error code prefixes: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
+* Contacting Adobe Support: [Support ticket guidelines](/help/using/start/user-interface.md)
 
 **Personas:**
 
@@ -97,8 +96,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Generate a key of 32 bytes (256 bits), encode it in base64, and create it in the Key registry under Administration, Configurations, Manage.
 * **Success check:** The key exists and has the Active status in the Key registry of the current sandbox.
-* **Previous:** Build personalization expressions before troubleshooting errors: Add personalization (personalization/personalization-build-expressions.md)
-* **Next:** Create and manage encryption keys for URL parameters: Encrypt URL parameters (personalization/url-parameter-encryption.md)
+* **Previous:** Build personalization expressions before troubleshooting errors: [Add personalization](/help/using/personalization/personalization-build-expressions.md)
+* **Next:** Create and manage encryption keys for URL parameters: [Encrypt URL parameters](/help/using/personalization/url-parameter-encryption.md)
 
 +++
 

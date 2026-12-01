@@ -44,7 +44,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Learn how to work with conditional rules.
 * **Success check:** Messages adapt to the profiles targeted in your messages.
-* **Next:** Learn how to work with conditional rules: Create conditions (personalization/create-conditions.md); Learn how to create dynamic content: Create dynamic content (personalization/dynamic-content.md)
+* **Next:** Learn how to work with conditional rules: [Create conditions](/help/using/personalization/create-conditions.md); Learn how to create dynamic content: [Create dynamic content](/help/using/personalization/dynamic-content.md)
 
 +++
 
