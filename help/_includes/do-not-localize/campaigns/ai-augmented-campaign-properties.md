@@ -48,10 +48,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Tags: Learn how to work with tags (start/search-filter-categorize.md#tags)
-* Custom metadata: Learn more on custom metadata (administration/custom-metadata.md)
-* Access labels: Learn more about Object Level Access Control (administration/object-based-access.md)
-* Next step, action: Configure the campaign action (campaigns/campaign-action.md)
+* Tags: [Learn how to work with tags](/help/using/start/search-filter-categorize.md#tags)
+* Custom metadata: [Learn more on custom metadata](/help/using/administration/custom-metadata.md)
+* Access labels: [Learn more about Object Level Access Control](/help/using/administration/object-based-access.md)
+* Next step, action: [Configure the campaign action](/help/using/campaigns/campaign-action.md)
 
 **Personas:**
 
@@ -62,7 +62,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Browse to the Campaigns menu and select the Action tab.
 * **Success check:** The Action campaign is created and configured.
-* **Next:** configuring the campaign's action after the Action campaign is created and configured: Configure the campaign action (campaigns/campaign-action.md)
+* **Next:** configuring the campaign's action after the Action campaign is created and configured: [Configure the campaign action](/help/using/campaigns/campaign-action.md)
 
 +++
 

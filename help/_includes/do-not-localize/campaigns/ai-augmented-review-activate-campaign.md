@@ -59,12 +59,12 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Approval policy: Get started with journeys & campaigns approval (test-approve/gs-approval.md)
-* Decision policies in campaign content: decision policies (experience-decisioning/create-decision.md)
-* Reviewing a decision policy's structure and copying technical details from the campaign summary: Use decision policies in messages, View decision policy details from the campaign summary (experience-decisioning/use-decision-policy.md#decision-policy-summary)
-* Campaign statuses: Learn more about campaigns statuses (campaigns/manage-campaigns.md#statuses)
-* Stopping a campaign: Learn how to stop a campaign (campaigns/manage-campaigns.md)
-* Reports: Campaign report (reports/campaign-global-report-cja.md)
+* Approval policy: [Get started with journeys & campaigns approval](/help/using/test-approve/gs-approval.md)
+* Decision policies in campaign content: [decision policies](/help/using/experience-decisioning/create-decision.md)
+* Reviewing a decision policy's structure and copying technical details from the campaign summary: [Use decision policies in messages, View decision policy details from the campaign summary](/help/using/experience-decisioning/use-decision-policy.md#decision-policy-summary)
+* Campaign statuses: [Learn more about campaigns statuses](/help/using/campaigns/manage-campaigns.md#statuses)
+* Stopping a campaign: [Learn how to stop a campaign](/help/using/campaigns/manage-campaigns.md)
+* Reports: [Campaign report](/help/using/reports/campaign-global-report-cja.md)
 
 **Personas:**
 
@@ -75,8 +75,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** In the campaign configuration screen, select Review to activate to display a summary of the campaign.
 * **Success check:** The campaign status becomes Live, or Scheduled if a start date was entered, and the message is sent immediately or on the specified date.
-* **Previous:** If the campaign is subject to an approval policy, approval is required before it can be sent: Get started with journeys & campaigns approval (test-approve/gs-approval.md); When the campaign uses decision policies in its content: Get started with decisions policies (experience-decisioning/create-decision.md)
-* **Next:** To change a campaign that keeps the Live status because no end date was specified, stop it manually: Access & manage campaigns (campaigns/manage-campaigns.md); To get additional statistics after activation, open the campaign report: Campaign report (reports/campaign-global-report-cja.md)
+* **Previous:** If the campaign is subject to an approval policy, approval is required before it can be sent: [Get started with journeys & campaigns approval](/help/using/test-approve/gs-approval.md); When the campaign uses decision policies in its content: [Get started with decisions policies](/help/using/experience-decisioning/create-decision.md)
+* **Next:** To change a campaign that keeps the Live status because no end date was specified, stop it manually: [Access & manage campaigns](/help/using/campaigns/manage-campaigns.md); To get additional statistics after activation, open the campaign report: [Campaign report](/help/using/reports/campaign-global-report-cja.md)
 
 +++
 

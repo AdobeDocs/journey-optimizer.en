@@ -80,29 +80,28 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Create your first Action campaign: Create your first campaign (campaigns/create-campaign.md)
-* Orchestrated campaigns: Learn about Orchestrated campaigns (orchestrated/gs-orchestrated-campaigns.md)
-* API-triggered campaigns: Learn about API-triggered campaigns (campaigns/api-triggered-campaigns.md)
-* Audiences: Get started with audiences (audience/about-audiences.md)
-* Engageable Profiles count: Monitor your Engageable Profiles count (audience/license-usage.md)
-* Channel configurations: Set up channel configurations (configuration/channel-surfaces.md)
-* Supported channels by campaign type: See supported channels by campaign type (channels/gs-channels.md#channels)
-* Built-in roles: Learn about built-in roles (administration/ootb-product-profiles.md)
-* Action campaign properties: Action campaign properties (campaigns/campaign-properties.md)
-* API-triggered campaign properties: API-triggered campaign properties (campaigns/api-triggered-campaign-properties.md)
-* Orchestrated campaign setup, content, review, activation and analytics: Orchestrated campaign setup (orchestrated/create-orchestrated-campaign.md)
-* Action campaign content: Action campaign content (campaigns/campaign-content.md)
-* API-triggered campaign content: API-triggered campaign content (campaigns/api-triggered-campaign-content.md)
-* Review and activate Action campaigns: Review Action campaigns (campaigns/review-activate-campaign.md)
-* Review and activate API-triggered campaigns: Review API-triggered campaigns (campaigns/review-activate-api-triggered-campaign.md)
-* Action campaign reports: Action campaign reports (reports/campaign-global-report-cja.md)
-* API-triggered campaign monitoring: API-triggered campaign monitoring (campaigns/api-triggered-campaigns.md#monitor)
-* Send using waves: send using waves (delivery/send-using-waves.md)
-* Scheduling: Learn about scheduling (campaigns/campaign-schedule.md)
-* Audience targeting: Select campaign audience (campaigns/campaign-audience.md)
-* Approval workflows: Review and activate (campaigns/review-activate-campaign.md)
-* Quiet hours: Configure quiet hours (conflict-prioritization/quiet-hours.md)
-* Optimization with targeting rules and content experiments: Optimize campaigns (content-management/gs-message-optimization.md)
+* Create your first Action campaign: [Create your first campaign](/help/using/campaigns/create-campaign.md)
+* Orchestrated campaigns: [Learn about Orchestrated campaigns](/help/using/orchestrated/gs-orchestrated-campaigns.md)
+* API-triggered campaigns: [Learn about API-triggered campaigns](/help/using/campaigns/api-triggered-campaigns.md)
+* Audiences: [Get started with audiences](/help/using/audience/about-audiences.md)
+* Engageable Profiles count: [Monitor your Engageable Profiles count](/help/using/audience/license-usage.md)
+* Channel configurations: [Set up channel configurations](/help/using/configuration/channel-surfaces.md)
+* Supported channels by campaign type: [See supported channels by campaign type](/help/using/channels/gs-channels.md#channels)
+* Built-in roles: [Learn about built-in roles](/help/using/administration/ootb-product-profiles.md)
+* Action campaign properties: [Action campaign properties](/help/using/campaigns/campaign-properties.md)
+* API-triggered campaign properties: [API-triggered campaign properties](/help/using/campaigns/api-triggered-campaign-properties.md)
+* Orchestrated campaign setup, content, review, activation and analytics: [Orchestrated campaign setup](/help/using/orchestrated/create-orchestrated-campaign.md)
+* Action campaign content: [Action campaign content](/help/using/campaigns/campaign-content.md)
+* API-triggered campaign content: [API-triggered campaign content](/help/using/campaigns/api-triggered-campaign-content.md)
+* Review and activate Action campaigns: [Review Action campaigns](/help/using/campaigns/review-activate-campaign.md)
+* Review and activate API-triggered campaigns: [Review API-triggered campaigns](/help/using/campaigns/review-activate-api-triggered-campaign.md)
+* Action campaign reports: [Action campaign reports](/help/using/reports/campaign-global-report-cja.md)
+* API-triggered campaign monitoring: [API-triggered campaign monitoring](/help/using/campaigns/api-triggered-campaigns.md#monitor)
+* Send using waves: [send using waves](/help/using/delivery/send-using-waves.md)
+* Scheduling: [Learn about scheduling](/help/using/campaigns/campaign-schedule.md)
+* Audience targeting: [Select campaign audience](/help/using/campaigns/campaign-audience.md)
+* Quiet hours: [Configure quiet hours](/help/using/conflict-prioritization/quiet-hours.md)
+* Optimization with targeting rules and content experiments: [Optimize campaigns](/help/using/content-management/gs-message-optimization.md)
 
 **Personas:**
 
@@ -113,8 +112,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Plan your campaign by defining the goal, audience, campaign type, channels, and execution timing.
 * **Success check:** View campaign reports and analytics to monitor delivery rates and engagement metrics.
-* **Previous:** For audiences available in Adobe Experience Platform before creating campaigns: About Adobe Experience Platform audiences (audience/about-audiences.md); For channel configurations created before creating campaigns: Set up channel configurations (configuration/channel-surfaces.md)
-* **Next:** Ready to start building your first campaign: Create an Action campaign (campaigns/create-campaign.md); Choosing Orchestrated campaigns for complex workflows: Get started with Orchestrated campaigns (orchestrated/gs-orchestrated-campaigns.md)
+* **Previous:** For audiences available in Adobe Experience Platform before creating campaigns: [About Adobe Experience Platform audiences](/help/using/audience/about-audiences.md); For channel configurations created before creating campaigns: [Set up channel configurations](/help/using/configuration/channel-surfaces.md)
+* **Next:** Ready to start building your first campaign: [Create an Action campaign](/help/using/campaigns/create-campaign.md); Choosing Orchestrated campaigns for complex workflows: [Get started with Orchestrated campaigns](/help/using/orchestrated/gs-orchestrated-campaigns.md)
 
 +++
 

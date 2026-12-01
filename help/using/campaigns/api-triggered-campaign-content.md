@@ -72,7 +72,7 @@ For transactional API-triggered email campaigns, you can include up to five PDF 
 
 You can pass additional data into the API payload that you can leverage to personalize your message.
 
-Let's take this example, where customers want to reset their password, and you want to send them a password reset URL that is generated in a third-party tool. With API triggered campaigns, you can pass this generated URL into the API payload, and leverage it into the campaign to add it into the message.
+Let us take this example, where customers want to reset their password, and you want to send them a password reset URL that is generated in a third-party tool. With API triggered campaigns, you can pass this generated URL into the API payload, and leverage it into the campaign to add it into the message.
 
 To do this, you need to pass them into the API payload, and add them in your message using the personalization editor. Use the `{{context.<contextualAttribute>}}` syntax, where `<contextualAttribute>` should match the name of the variable in your API payload containing the data that you want to pass.
 
@@ -85,7 +85,7 @@ Note that, for now, no contextual attribute is available for use in the left rai
 * The contextual attributes passed into the request cannot exceed 200kb and are always considered of type string.
 * The `context.system` syntax is restricted to Adobe internal usage only, and should not be used to pass contextual attributes.
 * Unlike profile-enabled events, the contextual data passed in the REST API is used for one-off communication and not stored against profile. At maximum, profile is created with the namespace details, if it was found missing.
-* Using a large number or heavy contextual data in your content may impact performances.
+* Using a large number or heavy contextual data in your content may impact performance.
 * Because no check is performed, make sure the contextual attribute path entered manually in your expression matches the payload structure exactly, including nesting and key names.
 
 ## Test and check your content

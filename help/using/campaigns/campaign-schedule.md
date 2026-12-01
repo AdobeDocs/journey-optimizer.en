@@ -119,7 +119,7 @@ To set rate control, enable the **[!UICONTROL Throttle delivery]** option in the
 
 >[!IMPORTANT]
 >
->When setting a delivery rate, the maximum timeframe for which campaign audience can execute is 12 hours. If the delivery rate is set to a value which does not allow all the audience to be sent the message in the 12 hour timeframe, then the remaining profiles would be excluded from the campaign. You can see the count of these excluded profiles in the campaign report.
+>When setting a delivery rate, the maximum timeframe for which the campaign audience can execute is 12 hours. If the delivery rate is set to a value which does not allow all the audience to be sent the message in the 12 hour timeframe, then the remaining profiles would be excluded from the campaign. You can see the count of these excluded profiles in the campaign report.
 
 ## Send using waves
 

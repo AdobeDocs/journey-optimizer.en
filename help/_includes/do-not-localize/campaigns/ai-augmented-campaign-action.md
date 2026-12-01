@@ -9,84 +9,84 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to configure the action of a campaign in the **Actions** tab: select a channel and a channel configuration, set optimization and multilingual content, add several inbound actions, and apply channel-specific settings.
+* **TL;DR:** The Actions tab of a campaign lets you select a communication channel and a channel configuration, then configure additional settings such as tracking, content experiment, multilingual content and channel-specific settings.
 
 **Intents:**
 
-* Select a channel and a channel configuration for a campaign message
-* Add up to 10 inbound actions in a single campaign
-* Use channel optimization when selecting multiple outbound channels
-* Run content experiments or use targeting rules from the **Optimization** section
-* Add multilingual content, capping rules, engagement tracking, priority scores, or other channel-specific settings
+* Select the communication channel of a campaign with Add action in the Actions tab.
+* Select a channel configuration for the campaign message.
+* Run content experiments, leverage targeting rules, or combine experimentation and targeting in the Optimization section.
+* Create content in multiple languages with Add languages in the Languages section.
+* Apply the channel-specific settings available for the selected communication channel, such as capping rules, action tracking or priority scores.
+* Add several inbound actions to a single campaign, or use channel optimization when multiple outbound channels (Email, Push, Mobile) are selected.
 
 **Glossary:**
 
-* **Channel configuration**: Defined by a System Administrator; contains the technical parameters for sending the message, such as header parameters, subdomain, mobile apps. *(product-specific)*
-* **Inbound channels**: Code-based experience, In-app message, Content Card, Web action.
-* **Outbound channels**: Email, Push, Mobile (Mobile message).
-* **Channel optimization**: Automatically selects the best channel for each customer at send time when multiple outbound channels (Email, Push, Mobile) are selected. *(product-specific)*
-* **Rapid delivery mode**: A Journey Optimizer add-on that allows very fast push message sending in large volumes through campaigns. *(product-specific)*
-* **Priority score**: A numeric value assigned to a campaign to prioritize an inbound campaign when there is an imposed constraint such as a frequency cap. *(product-specific)*
+* **Channel configuration** *(product-specific)*: A configuration defined by a System Administrator that contains the technical parameters for sending the message, such as header parameters, subdomain and mobile apps.
+* **Channel optimization** *(product-specific)*: When multiple outbound channels (Email, Push, Mobile) are selected, a way to automatically select the best channel for each customer at send time.
+* **Multiple inbound actions** *(product-specific)*: Several inbound actions inside a single campaign, used to deliver multiple Code-based experiences, In-app messages, Content Cards or Web actions to different locations at the same time, each action containing a specific content.
+* **Channel rule sets** *(product-specific)*: Rule sets selected in the Business rules drop-down list that allow you to set frequency capping by communication type to prevent overloading customers with similar messages.
+* **Rapid delivery mode** *(product-specific)*: A Journey Optimizer add-on that allows very fast push message sending in large volumes through campaigns.
+* **Priority score** *(product-specific)*: For Web, In-app and Code-based, a numeric value assigned to a campaign that allows you to prioritize an inbound campaign when there is an imposed constraint such as a frequency cap. The higher the number, the higher the priority.
 
 **Guardrails:**
 
-* A single campaign can have up to 10 actions when inbound channels are selected (hard limit); this applies to inbound actions only.
-* Adding several actions to one campaign is only available for inbound channels. For outbound channels (Email, Push, Mobile message), use channel optimization.
-* Priority score: enter a numeric value from 0-100; the higher the number, the higher the priority. It applies to Web, In-app, and Code-based.
-* Capping rules (**Business rules** drop-down list) apply to Email, Direct mail, Push, Mobile.
-* **Action tracking** applies to Email and Mobile.
-* Additional delivery rules apply to Content cards; **Edit triggers** applies to In-app.
-* Once the campaign is live, all actions are activated simultaneously.
-
-**Applicability:**
-
-* Available channels vary based on the licensing model and add-ons.
+* You can add up to 10 inbound actions in a campaign.
+* The priority score is a numeric value from 0 to 100.
+* Available channels vary based on your licensing model and add-ons.
+* The Include suppression list in email delivery capability is available in Limited Availability.
+* When the Include suppression list in email delivery option is used, the Adobe global suppression list, consent, and opt-out choices are still honored.
+* Tracking results of the Action tracking section are accessible from the campaign report once the campaign has been executed.
 
 **Terminology:**
 
-* Canonical name: Campaign action
-* Do not confuse: "inbound channels" (Code-based experience, In-app message, Content Card, Web action) ≠ "outbound channels" (Email, Push, Mobile)
-* Do not confuse: "channel configuration" (technical parameters defined by a System Administrator) ≠ "channel" (the communication channel selected with **Add action**)
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
+* Canonical name: Rapid delivery mode — variants: Rapid delivery
+* Canonical name: In-app message — variants: In-app
+* Canonical name: Code-based experience — variants: Code-based
+* Canonical name: Content Card — variants: Content cards, content card
 
 **FAQ:**
 
-* **Q: How many actions can I add to one campaign?** — Up to 10 inbound actions. This is only available for inbound channels (Code-based experience, In-app message, Content Card, Web action).
-* **Q: Can I add several Email actions to the same campaign?** — Adding several actions is only available for inbound channels. For outbound channels (Email, Push, Mobile message), use channel optimization.
-* **Q: What is a priority score and which range can I enter?** — A numeric value from 0-100 that prioritizes an inbound campaign when there is an imposed constraint such as a frequency cap. The higher the number, the higher the priority.
-* **Q: Who defines the channel configuration?** — A System Administrator.
-* **Q: When are the actions of a multi-action campaign activated?** — All actions are activated simultaneously once the campaign is live.
+* **How many inbound actions can a single campaign contain?** You can add up to 10 inbound actions in a campaign.
+* **Which inbound channels can be combined as multiple inbound actions?** Code-based experience, In-app message, Content Card and Web action.
+* **How do I choose the best outbound channel for each customer?** If you select multiple outbound channels (Email, Push, Mobile), you can use channel optimization to automatically select the best channel for each customer at send time.
+* **Who defines the channel configuration?** A channel configuration is defined by a System Administrator.
+* **Can I change email values for one campaign without creating another configuration?** Yes. Use Override email channel configuration when a campaign needs email values that differ from the selected channel configuration. You can override only the fields needed for that action while keeping the rest of the configuration unchanged.
+* **When is Rapid delivery mode used?** Rapid delivery is used when delay in message delivery is business-critical, or when you want to send an urgent push alert on mobile phones.
 
-**Examples:**
+**Best practices:**
 
-* Send a code-based experience to multiple endpoints with slightly different contents: create multiple code-based actions within the same campaign, each with a different endpoint configuration.
-* Rapid delivery mode: send an urgent push alert, for example breaking news to users who have installed a news channel app, when delay in message delivery is business-critical.
+* Delivering an email to the addresses on your suppression list (for a compliance requirement) is not a recommended email practice, as it can damage your deliverability.
 
 **Related pages:**
 
-* Channel configurations: Learn how to set up channel configurations (configuration/channel-surfaces.md)
-* Channel optimization for outbound channels: Channel optimization (building-journeys/channel-optimization.md)
-* Optimization options: Get started with content optimization (content-management/gs-message-optimization.md)
-* Multilingual content: Get started with Multilingual content (content-management/multilingual-gs.md)
-* Capping rules: Learn how to work with rule sets (conflict-prioritization/rule-sets.md)
-* Priority scores: Learn how to assign priority scores to journeys & campaigns (conflict-prioritization/priority-scores.md)
-* Rapid delivery mode for Push: Configure a push notification, Rapid delivery mode section (push/create-push.md#rapid-delivery)
-* Campaign reports: Learn more about campaign reports (reports/campaign-global-report-cja.md)
-* Content cards delivery rules: Learn how to create content cards (content-card/create-content-card.md)
-* In-app triggers: Learn how to create an In-app message (in-app/create-in-app.md)
-* Next step, content: Edit the Action campaign content (campaigns/campaign-content.md)
+* For the supported channels: [Channels in journeys & campaigns](/help/using/channels/gs-channels.md)
+* To add more inbound actions to a campaign: [Learn how to add multiple inbound actions](/help/using/delivery/multiple-inbound-actions.md)
+* To use channel optimization with multiple outbound channels: [Channel optimization](/help/using/building-journeys/channel-optimization.md)
+* For the role that defines channel configurations: [System Administrator](/help/using/start/path/administrator.md)
+* To set up channel configurations: [Learn how to set up channel configurations](/help/using/configuration/channel-surfaces.md)
+* For the Optimization options and steps: [Get started with content optimization](/help/using/content-management/gs-message-optimization.md)
+* To set up and use multilingual capabilities: [Get started with Multilingual content](/help/using/content-management/multilingual-gs.md)
+* To apply capping rules: [Learn how to work with rule sets](/help/using/conflict-prioritization/rule-sets.md)
+* To override the email channel configuration: [Learn how to override email channel configuration](/help/using/email/create-email.md)
+* To include suppressed addresses: [Learn how to include suppressed addresses in an email delivery](/help/using/reports/suppression-list.md)
+* For tracking results: [Learn more about campaign reports](/help/using/reports/campaign-global-report-cja.md)
+* To enable Rapid delivery mode for Push notifications: [Configure a push notification](/help/using/push/create-push.md)
+* To assign priority scores: [Learn how to assign priority scores to journeys & campaigns](/help/using/conflict-prioritization/priority-scores.md)
+* For additional delivery rules of content cards: [Learn how to create content cards](/help/using/content-card/create-content-card.md)
+* For in-app triggers: [Learn how to create an In-app message](/help/using/in-app/create-in-app.md)
+* To design the campaign content once the campaign action is ready: [Edit the Action campaign content](/help/using/campaigns/campaign-content.md)
 
 **Personas:**
 
-* **marketer:** Can select an inbound action, such as Code-based experience, In-app message, Content Card, or Web. Can use the Add action button to add up to 10 inbound actions in one campaign. The page states that once the campaign is live, all actions are activated simultaneously. Where: "Add multiple inbound actions".
+* **marketer:** Can select the communication channel with Add action in the Actions tab, then select a channel configuration for the message. Can use the Optimization section to run content experiments, leverage targeting rules, or use advanced combinations of both. Can create content in multiple languages with Add languages in the Languages section. Can add more inbound actions after selecting an inbound channel, for a total of up to 10 actions in a single campaign. Can use channel optimization to automatically select the best channel for each customer at send time if multiple outbound channels (Email, Push, Mobile) are selected. The page states that available channels vary based on your licensing model and add-ons. Where: "Configure the campaign action".
 
 **Onboarding:**
 
 * **Level:** Beginner
-* **First minimal step:** Select an inbound action, such as Code-based experience, In-app message, Content Card, or Web, from the Actions section.
-* **Success check:** Once the campaign is live, all actions are activated simultaneously.
-* **Previous:** A channel configuration must be defined by a System Administrator before it can be selected: Set up channel configurations (configuration/channel-surfaces.md); For details on supported channels before choosing one for the action: Get started with communication channels in [!DNL Adobe Journey Optimizer] (channels/gs-channels.md)
-* **Next:** The campaign action is ready: Edit the Action campaign content (campaigns/campaign-content.md)
+* **First minimal step:** Navigate to the Actions tab, select the Add action button and select the communication channel.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 28547d42 -->
+<!-- ai-section-version: 1 | source-hash: 03c7ca44 -->

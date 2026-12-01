@@ -52,7 +52,7 @@ topic_v2:
 >[!CONTEXTUALHELP]
 >id="ajo_orchestration_campaign_action"
 >title="Action"
->abstract="This sections lists all the actions used inside the Orchestrated campaign."
+>abstract="This section lists all the actions used inside the Orchestrated campaign."
 
 Learn how to access, organize, and manage your campaigns in Adobe Journey Optimizer. This guide covers everything from finding campaigns to understanding statuses, performing common operations, and maintaining your campaign workspace.
 

@@ -39,18 +39,18 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Email content: Email (email/create-email.md)
-* Mobile message content: Mobile message (mobile/create-mobile-message.md)
-* Push content: Push notification (push/create-push.md)
-* Direct mail content: Direct mail (direct-mail/create-direct-mail.md)
-* In-app content: In-app (in-app/create-in-app.md)
-* Web content: Web (web/create-web.md)
-* Code-based content: Code-based experience (code-based/create-code-based.md)
-* Content cards content: Content cards (content-card/create-content-card.md)
-* LINE content: LINE (line/get-started-line.md)
-* WhatsApp content: WhatsApp (whatsapp/get-started-whatsapp.md)
-* Previewing and testing content: Learn how to preview and test content (content-management/preview-test.md)
-* Next step, audience: Define the Action campaign audience (campaigns/campaign-audience.md)
+* Email content: [Email](/help/using/email/create-email.md)
+* Mobile message content: [Mobile message](/help/using/mobile/create-mobile-message.md)
+* Push content: [Push notification](/help/using/push/create-push.md)
+* Direct mail content: [Direct mail](/help/using/direct-mail/create-direct-mail.md)
+* In-app content: [In-app](/help/using/in-app/create-in-app.md)
+* Web content: [Web](/help/using/web/create-web.md)
+* Code-based content: [Code-based experience](/help/using/code-based/create-code-based.md)
+* Content cards content: [Content cards](/help/using/content-card/create-content-card.md)
+* LINE content: [LINE](/help/using/line/get-started-line.md)
+* WhatsApp content: [WhatsApp](/help/using/whatsapp/get-started-whatsapp.md)
+* Previewing and testing content: [Learn how to preview and test content](/help/using/content-management/preview-test.md)
+* Next step, audience: [Define the Action campaign audience](/help/using/campaigns/campaign-audience.md)
 
 **Personas:**
 
@@ -61,7 +61,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Navigate to the Content tab or select the Edit content button to configure the message content.
 * **Success check:** The content is defined, and Simulate content is available to preview and test it.
-* **Next:** Learn how to preview and test content: Preview and test your content (content-management/preview-test.md); Once the content of the Action campaign is ready: Define the Action campaign audience (campaigns/campaign-audience.md)
+* **Next:** Learn how to preview and test content: [Preview and test your content](/help/using/content-management/preview-test.md); Once the content of the Action campaign is ready: [Define the Action campaign audience](/help/using/campaigns/campaign-audience.md)
 
 +++
 

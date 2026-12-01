@@ -9,94 +9,90 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how High throughput mode for API triggered campaigns differs from standard API triggered campaigns, its guardrails and setup requirements, and when to choose each mode for very large-scale, real-time transactional messages (email and push) without relying on profiles.
+* **TL;DR:** Activate High throughput mode for API-triggered campaigns to send very large-scale, real-time transactional email and push messages without relying on profiles, and learn how it differs from standard API-triggered campaigns and how to set it up.
 
 **Intents:**
 
-* Decide between a standard API triggered campaign and a High throughput campaign
-* Know the guardrails and limitations of High throughput campaigns
-* Set up High throughput campaigns: a dedicated IP pool and a channel configuration for email, a channel configuration for push
-* Know how to personalize a High throughput campaign (contextual data only)
-* Know which datasets store feedback and tracking data for High throughput campaigns
+* Decide whether a standard API-triggered campaign or a High throughput campaign fits a use case.
+* Complete the one-time backend activation by contacting Adobe Customer Care or your Adobe representative after purchasing the High throughput transactional messaging add-on.
+* Create a dedicated High throughput IP pool by selecting the Enable high-throughput option and one or more secondary region IPs.
+* Create a High throughput email channel configuration with the Transactional email type, the Create as a High throughput configuration toggle enabled and a High throughput IP pool selected in the IP pool details section.
+* Create a High throughput push channel configuration with the Create as a High throughput configuration toggle enabled and the platform(s) and corresponding App id(s) selected.
 
 **Glossary:**
 
-* **High throughput mode** (also written High Throughput): A mode of API triggered campaigns designed for very large-scale, real-time transactional messaging, which operates independently of Adobe Profiles *(product-specific)*
-* **Standard API triggered campaign**: An API triggered campaign that is not in High throughput mode
-* **High Throughput transactional messaging add-on**: The add-on that organizations must be licensed with to use High throughput campaigns *(product-specific)*
-* **Contextual data**: Personalization data passed in the API payload
-* **AJO Message Feedback Event Dataset - Non Profile**: Dataset used for both email and push feedback of High throughput campaigns
-* **AJO Email Tracking Experience Event Dataset - Non Profile**: Dataset used for email tracking only of High throughput campaigns
+* **High throughput mode** *(product-specific)*: A mode of API-triggered campaigns designed for organizations that need very large-scale, real-time transactional messaging. High throughput campaigns operate independently of Adobe Profiles and require a different configuration model than regular API-triggered campaigns.
+* **Dedicated IP pool** *(product-specific)*: The IP pool that High throughput email requires, created with the Enable high-throughput option selected, because High throughput is built to maintain high availability and performance across two regions.
+* **Secondary region** *(product-specific)*: When you purchase the High throughput add-on, sending IPs are provisioned in a secondary region, in addition to the IPs allocated to you in your primary region.
+* **Failover**: If the primary region becomes unavailable, all High throughput traffic automatically switches to the secondary region, so transactional messages keep being delivered.
+* **IP warm-up**: Part of the High throughput traffic is routed through the secondary region on an ongoing basis, which keeps the secondary region IPs warm. Sending from IPs with no sending history could cause internet service providers (ISPs) to reject emails.
 
 **Guardrails:**
 
-* Throughput: High throughput campaigns support up to 5000 transactions per second; standard API triggered campaigns support up to 500 transactions per second.
-* Channels: Email and push notifications for High throughput campaigns.
-* Personalization: all personalization must be included in the API payload as contextual data. Profile-based personalization is not supported, and validation errors occur if profile variables are used.
-* Channel configurations that use profile-based personalization cannot be used with High throughput campaigns. Only channel configurations without profile personalization can be used.
-* High throughput campaigns use a different API endpoint than standard API triggered campaigns.
+* Throughput: High throughput campaigns support up to 5000 transactions per second; standard API-triggered campaigns support up to 500 transactions per second.
+* The throughput provisioned under the High throughput add-on is exclusively reserved for High throughput campaigns. There is no sharing of throughput between standard and High throughput API-triggered campaigns.
+* High throughput is available across all regions except Switzerland.
+* Channels: High throughput campaigns support Email and Push. Standard API-triggered campaigns support Email, Mobile message and Push.
+* In High throughput campaigns, all personalization must be included in the API payload as contextual data. Profile-based personalization is not supported: if profile variables are used, validation errors will occur.
+* High throughput channel configurations do not support contextual or profile-based personalization.
+* High throughput campaigns, channel configurations and IP pools can only be used with each other. Standard and High throughput resources cannot be mixed.
+* The type of a channel configuration or an IP pool cannot be changed after creation: a standard resource cannot be converted to High throughput, and vice versa.
+* High throughput campaigns use a different API endpoint than standard API-triggered campaigns.
 * High throughput campaigns do not use Adobe Profiles. Messages are delivered whether or not a profile exists.
-* A campaign cannot be used for both profile-enabled and non-profile use cases. If you need both, create two separate campaigns, and make the calling system decide which one to trigger based on the context.
-* Feedback and tracking data for High throughput campaigns are stored in dedicated datasets that are not enabled for profiles, so these events are not stitched to profiles, even if a matching profile exists. A dedicated non-profile tracking dataset for push is not yet available.
-* The throughput provisioned under the High Throughput add-on is exclusively reserved for High throughput campaigns. There is no sharing of throughput between standard and High throughput API triggered campaigns.
-* Personalized PDF attachments are not supported when a High throughput campaign fails over to another region.
-* Web push: High Throughput web push campaigns run on shared infrastructure and do not benefit from the dedicated capacity reserved for High Throughput mobile push.
-* Push payload size: the maximum payload size is 5 KB (hard limit).
-* Denylist behavior for push: when a message hits a denylist, delivery feedback is retained but no profile-update feedback is produced, so denylist responses do not trigger profile updates or token invalidation in Adobe Experience Platform.
-* High throughput channel configurations (and, for email, IP pools) can only be used with High throughput API triggered campaigns, and not with standard transactional messaging using API triggered campaigns or journeys.
-* The type of a channel configuration or IP pool cannot be changed after creation: a standard resource cannot be converted to High throughput, and vice versa.
-* Push App id personalization is not available in High throughput push channel configurations.
-* When creating a High throughput API triggered campaign, only High throughput channel configurations are available for selection.
+* A campaign cannot be used for both profile-enabled and non-profile use cases. If you need both, create two separate campaigns, and ensure the calling system decides which one to trigger based on the context.
+* Feedback and tracking data for High throughput campaigns are stored in dedicated datasets that are not enabled for profiles, so these events are not stitched to profiles, even if a matching profile exists. AJO Message Feedback Event Dataset - Non Profile is used for both email and push feedback. AJO Email Tracking Experience Event Dataset - Non Profile is used for email tracking only.
+* A dedicated non-profile tracking dataset for push is not yet available.
+* Message Export and dynamic subdomains are not supported for High throughput.
+* Personalized PDF attachments are not supported when High throughput traffic is routed through the secondary region.
+* High throughput web push campaigns run on shared infrastructure and do not benefit from the dedicated capacity reserved for High throughput mobile push.
+* High throughput push notifications: the maximum payload size is 5 KB (hard limit).
+* For High throughput push notifications, when a message hits a denylist, delivery feedback is retained but no profile-update feedback is produced: denylist responses do not trigger profile updates or token invalidation in Adobe Experience Platform.
+* When the Create as a High throughput configuration toggle is enabled in a push channel configuration, push App id personalization is not available.
+* In the IP pool details section of a High throughput email channel configuration, only High throughput IP pools are listed.
+* When you create a High throughput API-triggered email or push campaign, only High throughput channel configurations are available for selection.
+* Uptime: 99,9% for standard API-triggered campaigns and 99,99% for High throughput campaigns.
 
 **Prerequisites and permissions:**
 
-* The organization must be licensed with the High Throughput transactional messaging add-on.
-* A one-time backend activation after purchasing the add-on, requested through Adobe Customer Care or your Adobe representative (not needed for each channel configuration).
-* Email: a new dedicated High throughput IP pool, and a new email channel configuration with the **Create as a High throughput configuration** toggle enabled that uses this IP pool.
-* Push: a new push channel configuration with the **Create as a High throughput configuration** toggle enabled, with the platform(s) and App id(s) selected. No IP pool is needed.
-
-**Applicability:**
-
-* Access: available across all regions except Switzerland.
-* Applies to API triggered campaigns, in High throughput mode.
+* The High throughput transactional messaging add-on.
+* After purchasing the add-on, contact Adobe Customer Care or your Adobe representative so that the required backend activation can be completed. This is needed once, not for each channel configuration.
 
 **Terminology:**
 
-* Canonical name: High throughput mode — variants: High Throughput mode, High throughput campaigns
-* Acronym: TPS — transactions per second (used on the page body)
-* Do not confuse: "Standard API triggered campaign" (included in the base offering, standard entitlement and message packs, standard infrastructure, uptime 99,9%) ≠ "High throughput campaign" (requires the High Throughput transactional messaging add-on, separate tiered message volumes, enhanced infrastructure, uptime 99,99%); both have a health check API
+* Canonical name: High throughput mode — variants: High throughput, High throughput campaigns, High throughput API-triggered campaigns, high-throughput
+* Canonical name: Standard API-triggered campaign — variants: standard API-triggered campaigns, regular API-triggered campaigns, Standard API-triggered
+* Canonical name: Adobe Experience Platform — Acronym: AEP — variants: Platform
 
 **FAQ:**
 
-* **Q: When should I choose a standard API triggered campaign?** — When you do not have High Throughput contracted, your throughput needs are under 500 TPS, you require personalization based on Adobe Profiles, you want campaign data stitched to profiles for future targeting, or you want to use another channel than Email or Push.
-* **Q: When should I choose a High throughput campaign?** — When you need throughput over 500 TPS, you do not require profile stitching, you can pass all personalization in the API payload, and you want to use the Email or Push channel.
-* **Q: Can a High throughput campaign use profile attributes for personalization?** — No. Profile-based personalization is not supported, and validation errors occur if profile variables are used. Pass all personalization as contextual data in the API payload.
-* **Q: Can one campaign serve both profile-enabled and non-profile use cases?** — No. Create two separate campaigns, and make the calling system decide which one to trigger.
-* **Q: Is throughput shared between standard and High throughput campaigns?** — No. The throughput provisioned under the High Throughput add-on is exclusively reserved for High throughput campaigns.
-* **Q: How do I set up High throughput campaigns?** — Both email and push can be self-configured in the UI. For email, create a dedicated High throughput IP pool, then create a channel configuration with the **Create as a High throughput configuration** toggle enabled and select that IP pool. For push, create a push channel configuration with the toggle enabled and select the platform(s) and App id(s); no IP pool is needed. App id personalization is not available for High throughput push.
+* **When should I choose a High throughput campaign?** When you need throughput above 500 transactions per second, you do not require profile stitching, you can pass all personalization in the API payload, and you want to use the Email or Push channel.
+* **When should I choose a standard API-triggered campaign?** When you do not have High throughput contracted, your throughput needs are below 500 transactions per second, you require personalization based on Adobe Profiles, you want campaign data stitched to profiles for future targeting, or you want to use another channel than Email or Push.
+* **How else do standard and High throughput campaigns differ?** Standard campaigns are included in the base offering and use the standard entitlement and message packs and standard infrastructure. High throughput campaigns require the High throughput transactional messaging add-on and use separate tiered message volumes and enhanced infrastructure. Both have a health check API.
+* **Can I use profile variables to personalize a High throughput campaign?** No. Profile-based personalization is not supported and validation errors will occur. Include all personalization in the API payload as contextual data.
+* **Can I convert a standard channel configuration or IP pool to High throughput?** No. Their type cannot be changed after creation.
+* **Do I need to contact Adobe for each High throughput channel configuration?** No. The backend activation is needed only once, not for each channel configuration.
 
 **Related pages:**
 
-* Personalizing content with contextual data: Learn how to personalize content using contextual data (campaigns/api-triggered-campaign-content.md#contextual)
-* Endpoint used by High throughput campaigns: Execute an API triggered campaign (campaigns/trigger-campaigns.md#trigger)
-* Channel configurations with profile-based personalization: profile-based personalization (email/surface-personalization.md)
-* Personalized PDF attachments: Learn more about personalized PDF attachments (email/pdf-attachments.md#personalized-attachments)
-* Create IP pools: Learn how to create IP pools (configuration/ip-pools.md)
-* Set up channel configurations: Learn how to set up channel configurations (configuration/channel-surfaces.md)
-* Set up push channel configurations: Learn how to create a push channel configuration (push/push-configuration.md#message-preset)
-* Push App id personalization: Learn about push App id personalization (push/push-configuration.md#app-id-personalization)
+* To personalize High throughput campaign content with contextual data: [Learn how to personalize content using contextual data](/help/using/campaigns/api-triggered-campaign-content.md)
+* For the High throughput API endpoint: [Execute an API triggered campaign](/help/using/campaigns/trigger-campaigns.md)
+* Message Export, not supported for High throughput: [Message Export](/help/using/configuration/message-export.md)
+* Dynamic subdomains, not supported for High throughput: [dynamic subdomains](/help/using/email/surface-personalization.md)
+* Personalized PDF attachments, not supported when High throughput traffic is routed through the secondary region: [Learn more about personalized PDF attachments](/help/using/email/pdf-attachments.md)
+* To create the IP pool: [Create IP pools](/help/using/configuration/ip-pools.md)
+* To create the email channel configuration: [Set up channel configurations](/help/using/configuration/channel-surfaces.md)
+* To create the push channel configuration: [Push notification configuration](/help/using/push/push-configuration.md)
 
 **Personas:**
 
-* **developer:** Can pass all personalization for High throughput campaigns as contextual data in the API payload. Can call a different API endpoint than the one used for standard API triggered campaigns. Can use the AJO Message Feedback Event Dataset - Non Profile and the AJO Email Tracking Experience Event Dataset - Non Profile for feedback and tracking. The page states that profile variables cause validation errors, and push payload size is limited to 5 KB. Where: "Guardrails & limitations".
+* **developer:** Can trigger High throughput campaigns through a different API endpoint than standard API-triggered campaigns. Can include all personalization in the API payload as contextual data. Can find email and push feedback data in the AJO Message Feedback Event Dataset - Non Profile. Can find email tracking data in the AJO Email Tracking Experience Event Dataset - Non Profile. The page states that profile-based personalization is not supported, and validation errors will occur if profile variables are used. Where: "Guardrails & limitations".
 
 **Onboarding:**
 
 * **Level:** Experienced
-* **First minimal step:** Create a new IP pool.
-* **Success check:** The page states a Health check API is available for the High Throughput Campaign.
-* **Next:** Learn how to personalize content using contextual data: Edit the API triggered campaign content (campaigns/api-triggered-campaign-content.md); Learn how to set up channel configurations: Set up channel configurations (configuration/channel-surfaces.md)
+* **First minimal step:** After purchasing the High throughput transactional messaging add-on, contact Adobe Customer Care or your Adobe representative so that the required backend activation can be completed.
+* **Success check:** When you create a High throughput API-triggered email or push campaign, only High throughput channel configurations are available for selection.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 4cda4ed0 | related: campaigns/api-triggered-campaign-content.md -->
+<!-- ai-section-version: 1 | source-hash: 2cd73288 -->

@@ -68,7 +68,7 @@ This page explains how High throughput campaigns differ from standard API-trigge
 
   Moreover, a campaign cannot be used for both profile-enabled and non-profile use cases. If you need both, create two separate campaigns, and ensure the calling system decides which one to trigger based on the context.
 
-* **Datasets for feedback and tracking** -  Feedback and tracking data for High throughput campaigns are stored in dedicated datasets that are not enabled for profiles. As a result, these events are not stitched to profiles, even if a matching profile exists.
+* **Datasets for feedback and tracking** - Feedback and tracking data for High throughput campaigns are stored in dedicated datasets that are not enabled for profiles. As a result, these events are not stitched to profiles, even if a matching profile exists.
 
   The datasets used are: 
 
@@ -108,7 +108,7 @@ Use this table to decide which API-triggered campaign type fits your use case:
 In other words:
 
 * Choose **Standard API-triggered** campaigns if:  
-  * You don't have High throughput contracted.  
+  * You do not have High throughput contracted.  
   * Your throughput needs are <500 TPS.  
   * You require personalization based on Adobe Profiles.  
   * You want campaign data stitched to profiles for future targeting.
@@ -116,7 +116,7 @@ In other words:
 
 * Choose **High throughput** campaigns if:  
   * You need throughput >500 TPS.  
-  * You don't require profile stitching.  
+  * You do not require profile stitching.  
   * You can pass all personalization in the API payload.  
   * You want to use the Email or Push channel.
 
