@@ -121,7 +121,7 @@ To execute web use cases, you can use either the web channel or code-based exper
 **Code-based experience**
 
 * Edit your content using the [personalization editor](create-code-based.md#edit-code).
-* You need either the [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/platform-learn/implement-web-sdk/overview.html){target="_blank"} – client-side implementation, or the the [AEP Edge Network Server API](https://experienceleague.adobe.com/docs/experience-platform/edge-network-server-api/data-collection/interactive-data-collection.html){target="_blank"} – server-side implementation.
+* You need either the [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/platform-learn/implement-web-sdk/overview.html){target="_blank"} – client-side implementation, or the [AEP Edge Network Server API](https://experienceleague.adobe.com/docs/experience-platform/edge-network-server-api/data-collection/interactive-data-collection.html){target="_blank"} – server-side implementation.
 * The code-based experience requires previous development work on your implementation to make sure that your applications can interpret and deliver the content published on the edge by [!DNL Journey Optimizer] for these locations. [Learn more](code-based-surface.md)
 * It requires more planning and it can change only the things that developers specify. Therefore, it is essential to identify the components (home banner, hero image, menu bar, etc.) on the applications that need to be modified for personalization or testing, and work with your development team to build the implementation needed for handling these changes.  
 * It allows you to use JSON code content.

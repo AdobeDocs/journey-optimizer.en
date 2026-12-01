@@ -83,7 +83,7 @@ To create a code-based experience channel configuration, follow these steps:
 
     >[!NOTE]
     >
-    > Names must begin with a letter (A-Z). It can only contain alpha-numeric characters. You can also use underscore `_`, dot`.` and hyphen `-` characters.
+    > Names must begin with a letter (A-Z). They can only contain alpha-numeric characters. You can also use underscore `_`, dot `.` and hyphen `-` characters.
 
 1. To assign custom or core data usage labels to the configuration, you can select **[!UICONTROL Manage access]**. [Learn more about Object Level Access Control (OLAC)](../administration/object-based-access.md)
 
@@ -93,7 +93,7 @@ To create a code-based experience channel configuration, follow these steps:
 
     ![](assets/code_config_2.png)
 
-1. Select the platform for which the code-base experience will be applied:
+1. Select the platform for which the code-based experience will be applied:
 
    * [Web](#web)
    * [iOS and/or Android](#mobile)

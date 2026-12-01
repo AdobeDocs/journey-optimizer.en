@@ -50,7 +50,7 @@ This capability provides a simplified experience for marketing users while allow
 
 ## Understand the form field syntax {#form-field-syntax}
 
-To make portions of an HTML or an JSON code payload editable, you must use a specific syntax in the expression editor. This involves declaring a **variable** with a default value that users can override after applying the content template to their code-based experience.
+To make portions of an HTML or a JSON code payload editable, you must use a specific syntax in the expression editor. This involves declaring a **variable** with a default value that users can override after applying the content template to their code-based experience.
 
 For example, suppose you want to create a content template to apply it to your code-based experiences, and allow users to customize a specific color used in different locations, such as frames or buttons' background colors.
 
@@ -97,7 +97,7 @@ To make some of your JSON or HTML code editable, start by creating a code-based 
 
     | Action | Parameter| Example |
     | ------- | ------- | ------- |
-    |Declare an editable field with a **default value**. When adding the template to your content, this default value will be used if you don't customize it.|Add the default value between the inline tags.|`{{#inline "editableFieldID"}}default_value{{/inline}}`|
+    |Declare an editable field with a **default value**. When adding the template to your content, this default value will be used if you do not customize it.|Add the default value between the inline tags.|`{{#inline "editableFieldID"}}default_value{{/inline}}`|
     |Define a **label** for the editable field. This label will display in the code editor when editing the template's fields.|`name="title"`|`{{#inline "editableFieldID" name="title"}}default_value{{/inline}}`|
 
     <!--
@@ -204,7 +204,7 @@ Below are a few examples of JSON and HTML templates, some of them including deci
 
 >[!NOTE]
 >
->Inline fields for which you want to use decisioning items need to be placed inside the decision policy block - between the `{{#each}}` and `{{/each}}`tags.
+>Inline fields for which you want to use decisioning items need to be placed inside the decision policy block - between the `{{#each}}` and `{{/each}}` tags.
 
 **HTML template:**
 

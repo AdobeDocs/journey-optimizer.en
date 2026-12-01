@@ -50,7 +50,7 @@ topic_v2:
 >
 > If your campaign is subject to an approval policy, you will need to request approval in order to be able to activate your code-based experiences. [Learn more](../test-approve/gs-approval.md)
 
-Once you defined your code-based experience and edited your content as desired using the [code-based editor](create-code-based.md#edit-code), you can activate your journey or campaign to make your changes visible to your audience.
+Once you have defined your code-based experience and edited your content as desired using the [code-based editor](create-code-based.md#edit-code), you can activate your journey or campaign to make your changes visible to your audience.
 
 You can also preview your code-based experience content before making it live. [Learn more](test-code-based.md)
 

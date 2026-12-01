@@ -72,13 +72,13 @@ Code-based experience supports any type of customer implementation as shown in t
 
 * Server-side - You can use the [AEP Edge Network Server API](https://experienceleague.adobe.com/docs/experience-platform/edge-network-server-api/data-collection/interactive-data-collection.html){target="_blank"} to request for personalization server-side. Your development team must handle the response and render the modifications client-side in your app implementation.
 
-You can find samples for each of the implementation method above in [this section](code-based-implementation-samples.md).
+You can find samples for each of the implementation methods above in [this section](code-based-implementation-samples.md).
 
 ## Delivery prerequisites {#delivery-prerequisites}
 
 For the code-based experiences to be delivered correctly, the following settings must be defined:
 
-* In the [Adobe Experience Platform Data Collection](https://experienceleague.adobe.com/docs/experience-platform/edge/datastreams/overview.html){target="_blank"}, make sure you have a datastream defined such as under the **[!UICONTROL Adobe Experience Platform]** service you have the **[!UICONTROL Adobe Journey Optimizer]** option enabled.
+* In the [Adobe Experience Platform Data Collection](https://experienceleague.adobe.com/docs/experience-platform/edge/datastreams/overview.html){target="_blank"}, make sure you have a datastream defined such that under the **[!UICONTROL Adobe Experience Platform]** service you have the **[!UICONTROL Adobe Journey Optimizer]** option enabled.
 
     This ensures that the Journey Optimizer inbound events are correctly handled by the Adobe Experience Platform Edge. [Learn more](https://experienceleague.adobe.com/docs/experience-platform/edge/datastreams/configure.html){target="_blank"}
 
@@ -106,5 +106,5 @@ Learn how to add datasets for reporting in [this section](../reports/reporting-c
 
 >[!NOTE]
 >
->The dataset is used read-only by the [!DNL Journey Optimizer] reporting system and doesn't affect data collection or data ingestion.
+>The dataset is used read-only by the [!DNL Journey Optimizer] reporting system and does not affect data collection or data ingestion.
 
