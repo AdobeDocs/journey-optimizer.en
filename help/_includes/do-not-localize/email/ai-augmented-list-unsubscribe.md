@@ -9,65 +9,98 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to enable and configure the List-Unsubscribe header so recipients can opt out from their inbox using a Mailto (unsubscribe) address or a one-click unsubscribe URL, including the Adobe managed and Customer managed options and the decrypt API for external consent systems.
+* **TL;DR:** The page explains how to enable and configure the List-Unsubscribe header in an email channel configuration so that recipients can opt out directly from their inbox using a mailto address or a one-click unsubscribe URL, and how to manage unsubscribe data externally with the Customer managed option.
 
 **Intents:**
 
-* Enable the List-Unsubscribe header in an email channel configuration
-* Configure the Mailto (unsubscribe) address and the One-click unsubscribe URL options
-* Set the Consent level to channel or profile identity
-* Manage unsubscribe data externally with the Customer managed option
-* Configure the decrypt API to retrieve encrypted consent parameters for custom endpoints
-* Append custom attributes to unsubscribe endpoints using URL tracking parameters
+* Keep or disable the Enable List-Unsubscribe option when configuring a new email channel configuration.
+* Keep or uncheck the Mailto (unsubscribe) address and the One-click unsubscribe URL offered by the List unsubscribe header.
+* Select the Consent level from its drop-down list to update consent at the channel level or at the ID level when a user unsubscribes using the list unsubscribe URL in the header of an email.
+* Select the Customer managed option to enter a custom unsubscribe email address and your own one-click unsubscribe URL when managing consent outside of Adobe.
+* Define custom attributes appended to the consent event by using the URL tracking parameters section.
+* Implement the decrypt API in the external consent system to decrypt the parameters sent by Adobe.
 
 **Glossary:**
 
-* **List-Unsubscribe header**: An email header that lets recipients opt out directly from their inbox; enabled via the Enable List-Unsubscribe option, on by default *(product-specific)*
-* **Mailto (unsubscribe)**: The destination address where unsubscribe requests are routed for auto-processing, based on the selected subdomain *(product-specific)*
-* **One-click unsubscribe URL**: The one-click opt-out URL generated for the List unsubscribe header, based on the selected subdomain *(product-specific)*
-* **Consent level**: A setting, specific to the channel or to the profile identity, that determines whether consent updates at channel level or ID level *(product-specific)*
-* **Adobe managed / Customer managed**: Options defining whether consent data is managed within the Adobe system, or in an external system with no automatic synchronization to Adobe *(product-specific)*
-* **decrypt API**: An API on Adobe Developer used by an external consent system to decrypt the encrypted parameters sent by Adobe to custom endpoints *(product-specific)*
+* **Enable List-Unsubscribe** *(product-specific)*: option that displays upon selecting a subdomain from the list when configuring a new email channel configuration. It is enabled by default. When it is enabled, if supported by the recipients' email client, the email header includes a mailto and/or a URL by default that recipients can use to unsubscribe from your mailing list.
+* **Mailto (unsubscribe)** *(product-specific)*: the destination address where unsubscribe requests are routed to for auto-processing. By default, it is the Mailto (unsubscribe) address displayed in the channel configuration, based on the selected subdomain. With this option, clicking the Unsubscribe link sends a pre-filled email to the unsubscribe address specified.
+* **One-click unsubscribe URL** *(product-specific)*: an unsubscribe link or button displayed next to the email sender information, which lets recipients instantly opt out of your mailing lists with a single click. When this feature is enabled, or if you inserted an unsubscription URL in your email body content, the recipient is directly opted out, either at the channel level or at the ID level (depending on how the consent is set up), when the recipient clicks the one-click unsubscribe URL.
+* **Consent level** *(product-specific)*: setting selected from a drop-down list that determines whether the consent is updated in Adobe Journey Optimizer at the channel level or ID level when a user unsubscribes using the list unsubscribe URL in the header of an email. Channel: the opt-out applies to all email addresses on the profile. Identity: the opt-out applies only to the email address that received the message.
+* **Consent schema**: the Experience Platform schema that handles consent in Journey Optimizer. By default, the value for the consent field is empty and treated as consent to receive your communications. You can modify this default value while onboarding, or use consent policies to override the default logic.
+* **Customer managed** *(product-specific)*: option to select if you are managing consent outside of Adobe, to enter a custom unsubscribe email address and your own one-click unsubscribe URL.
+* **URL tracking parameters** *(product-specific)*: section used to define custom attributes for your endpoints. With the Customer managed option selected, all the URL tracking parameters you define are appended to the end of your custom endpoints, in addition to the default parameters.
+* **Decrypt API**: API whose GET call uses the endpoint `https://platform.adobe.io/journey/imp/consent/decrypt`; the GET call depends on the List unsubscribe option you are using. When your recipients click a custom unsubscribe link, the parameters appended to the consent update event are sent to the endpoint in an encrypted manner.
+* **params** and **pid**: query parameters of the decrypt API GET call for the One-click unsubscribe URL option. params contains the encrypted payload and pid is the encrypted profile ID. These two parameters are included into the consent update event sent to the custom endpoints.
+* **emailParams**: query parameter of the decrypt API GET call for the Mailto (unsubscribe) option, a string that contains the params (encrypted payload) and pid (encrypted profile ID) parameters.
+* **emailParamsSub** and **emailParamsBody**: query parameters of the decrypt API GET call for the Mailto (unsubscribe) option with custom attributes (Limited Availability). emailParamsSub is a string extracted from the subject of the email received at the Mailto address. emailParamsBody is a string extracted from the email body (if present) in the format *unsubscribev1.xyz*.
 
 **Guardrails:**
 
-* The Enable List-Unsubscribe option is enabled by default; its two options (Mailto and One-click unsubscribe URL) are enabled by default unless one or both are unchecked.
 * To display the one-click unsubscribe URL in the email header, the recipients' email client must support this feature.
-* The One-click Unsubscribe URL must use the POST request method.
-* With the Customer managed option, Adobe does not store any unsubscribe or consent data; there is no auto synchronization, and the organization must initiate any data transfer to push consent data back into [!DNL Journey Optimizer].
-* Appending custom attributes to endpoints is available in Limited Availability (contact your Adobe representative to gain access).
-* Starting October 2025, Customer managed Mailto (unsubscribe) with custom attributes requires the new emailParamsSub and emailParamsBody query parameters instead of emailParams.
-* [!DNL Journey Optimizer] does not append a specific tag to unsubscribe events triggered by the List unsubscribe feature; differentiating these clicks requires custom external tagging or an external landing page.
-* The order of UTM parameters appended to the URL is random and cannot be controlled; systems requiring a specific order must parse and reorder them.
-* By default the consent field value is empty and treated as consent to receive communications.
+* If you disable the Enable List-Unsubscribe option, no one-click unsubscribe URL is displayed in the email header.
+* When the Enable List-Unsubscribe option is toggled on and the One-click Unsubscribe URL feature is unchecked, if you add a one-click opt-out link to a message created using this configuration, the List unsubscribe header picks up that link from the body of the email and uses it as the one-click unsubscribe URL value.
+* If you do not add a one-click opt-out link into your message content and the default One-click unsubscribe URL is unchecked in the channel configuration settings, no URL is passed into the email header as part of the List unsubscribe header.
+* Occasionally, unsubscribe events may take longer to reflect at the profile level due to downstream data processing.
+* Currently, Journey Optimizer does not append a specific tag to unsubscribe events triggered by the List unsubscribe feature. To differentiate List unsubscribe clicks from other unsubscribe actions, you must implement custom tagging externally, or leverage an external landing page for tracking.
+* With the Customer managed option, the One-click Unsubscribe URL must be a POST URL.
+* With the Customer managed option, Adobe is not storing any unsubscribe or consent data, and organizations are responsible for managing their consent data in the external system. There is no auto synchronization of consent data between the external system and Journey Optimizer: any syncing of consent data from the external system must be initiated by the organization as a data transfer to push the consent data back into Journey Optimizer.
+* With the Customer managed option, the order of UTM parameters appended to your custom endpoint URL is random and cannot be controlled. If your system requires parameters in a specific order, you need to parse and reorder them on your side.
+
+**Prerequisites and permissions:**
+
+* Custom attributes appended to the consent event are available in Limited Availability. Contact your Adobe representative to gain access.
+* Starting from October 2025, if using the Customer managed option for the Mailto (unsubscribe) endpoint, you can define custom attributes appended to the consent event; in this case, you need to use the emailParamsSub and emailParamsBody query parameters.
+* The external consent system needs to implement the decrypt API through Adobe Developer to decrypt the parameters sent by Adobe.
+* The decrypt API GET call has these header requirements: x-api-key, x-gw-ims-org-id, and authorization (user token from your technical account).
 
 **Terminology:**
 
-* Canonical name: List-Unsubscribe header — Acronym: n/a — variants: List unsubscribe, one-click list unsubscribe URL
-* Synonyms: "One-click unsubscribe URL" = "One-click opt-out URL" (when a one-click opt-out link inserted in the email body is picked up as the header value)
-* Do not confuse: "Mailto (unsubscribe)" (routes an unsubscribe request to an address for auto-processing) ≠ "One-click unsubscribe URL" (directly opts the recipient out on click)
-* Do not confuse: "Adobe managed" (consent data managed within the Adobe system) ≠ "Customer managed" (consent data managed in an external system, no auto synchronization)
+* Canonical name: List-Unsubscribe header — variants: List unsubscribe header, List unsubscribe
+* Canonical name: One-click unsubscribe URL — variants: One-click Unsubscribe URL, One-Click Unsubscribe URL, one-click list unsubscribe URL
+* Canonical name: Mailto (unsubscribe) — variants: mailto, Mailto list-unsubscribe
+* Canonical name: Adobe Experience Platform — Acronym: AEP — variants: Experience Platform
+* Do not confuse: "One-click unsubscribe URL" (in the email header) ≠ "one-click opt-out link" (inserted into the email body)
 
 **FAQ:**
 
-* **Q: Is the List-Unsubscribe header on by default?** — Yes; the Enable List-Unsubscribe option is enabled by default, and both the Mailto and One-click unsubscribe URL methods are enabled by default unless unchecked.
-* **Q: Which methods should I enable?** — Adobe recommends enabling both Mailto (unsubscribe) and One-click unsubscribe URL, since not all email clients support the HTTP method; also add a one-click opt-out or unsubscribe link in the email body.
-* **Q: What request method must a custom one-click unsubscribe URL use?** — It must be a POST URL.
-* **Q: What happens to consent data with the Customer managed option?** — Adobe stores no unsubscribe or consent data; there is no automatic synchronization, and you must initiate any transfer of consent data back into [!DNL Journey Optimizer].
-* **Q: Can I tell List unsubscribe clicks apart from other unsubscribe actions?** — Not by a built-in tag; [!DNL Journey Optimizer] does not append a specific tag, so you must implement custom tagging externally or use an external landing page for tracking.
+* **Is the Enable List-Unsubscribe option enabled by default?** Yes. It displays upon selecting a subdomain when configuring a new email channel configuration and is enabled by default. The Mailto (unsubscribe) and One-click unsubscribe URL options are also enabled by default unless you uncheck one or both.
+* **What happens when a recipient clicks the opt-out link in the email header?** The unsubscribe request is processed accordingly: the corresponding profile is immediately opted out and this choice is updated in Experience Platform.
+* **What is the difference between the Channel and Identity consent levels?** With Channel, the opt-out applies to all email addresses on the profile. With Identity, the opt-out applies only to the email address that received the message.
+* **What happens if the One-click Unsubscribe URL is unchecked and the message contains a one-click opt-out link?** If the Enable List-Unsubscribe option is toggled on, the List unsubscribe header picks up the one-click opt-out link inserted in the body of the email and uses it as the one-click unsubscribe URL value.
+* **Does Adobe store consent data with the Customer managed option?** No. With the Customer managed option, Adobe is not storing any unsubscribe or consent data, and there is no auto synchronization of consent data between the external system and Journey Optimizer.
+* **How can I differentiate List unsubscribe clicks from other unsubscribe actions?** Journey Optimizer does not currently append a specific tag to these events. You must implement custom tagging externally, or leverage an external landing page for tracking.
+
+**Examples:**
+
+* In Gmail, the one-click unsubscribe URL displays as a link in the email header.
+* Mailto (unsubscribe) with custom attributes: an emailParamsSub example is *unsubscribev1.abc*, with the parsed value *v1.abc*; for emailParamsBody, *unsubscribev1.xyz* gives the parsed value *v1.xyz*. API example: `https://platform.adobe.io/journey/imp/consent/decrypt?emailParamsSub=v1.abc&emailParamsBody=v1.xyz`.
+* The consent response of the decrypt API includes the fields profileNameSpace, profileId, emailAddress, emailNameSpace, sandboxId, optOutLevel (for example "channel"), channelType (for example "email") and timestamp. In the One-click unsubscribe URL and Mailto (unsubscribe) with custom attributes samples, it also includes a utm array (for example utm_source "AJO" and utm_medium "Email").
+
+**Best practices:**
+
+* As not all email clients support the one-click list unsubscribe link in the email header, Adobe recommends you also add a one-click opt-out link or an unsubscribe link into your email's body.
+* If you have toggled on the Enable List-Unsubscribe option, it is recommended to enable both methods, Mailto (unsubscribe) and One-Click Unsubscribe URL, because not all email clients support the HTTP method. With the Mailto list-unsubscribe feature as an alternative, your sender reputation can be better protected and all your recipients are able to have access to the unsubscribe functionality.
+
+**Related pages:**
+
+* To select a subdomain in the email channel configuration: selecting a subdomain (email/email-settings.md)
+* For consent levels and an example: Learn more about consent levels and see an example (email/consent-level.md)
+* To add a one-click opt-out link into the email body: one-click opt-out link (email/email-opt-out.md)
+* To add an unsubscribe link into the email body: unsubscribe link (email/email-opt-out.md)
+* To manage unsubscribe capabilities within your messages: Email opt-out management (email/email-opt-out.md)
+* To override the default consent logic: consent policies (action/consent.md)
+* To define the URL tracking parameters appended to custom endpoints: Learn how to set custom URL tracking (email/url-tracking.md)
 
 **Personas:**
 
-* **admin:** Can enable the Enable List-Unsubscribe option so the email header includes a Mailto (unsubscribe) address, a One-click unsubscribe URL, or both. Can select the Consent level as Channel or Identity to set whether consent updates at channel level or identity level. The page states that disabling the Enable List-Unsubscribe option removes the one-click unsubscribe URL from the email header. Where: "Enable List unsubscribe".
+* **admin:** Can keep or disable the Enable List-Unsubscribe option, which is enabled by default. Can uncheck one or both of the Mailto (unsubscribe) address and the One-click unsubscribe URL, which are enabled by default. Can select the Consent level from the corresponding drop-down list, either Channel or Identity. The page states that disabling the Enable List-Unsubscribe option means no one-click unsubscribe URL is displayed in the email header. Where: "Enable List unsubscribe".
 
 **Onboarding:**
 
 * **Level:** Experienced
-* **First minimal step:** Select a subdomain in the email channel configuration to display the Enable List-Unsubscribe option.
-* **Success check:** The page states that recipients see a one-click unsubscribe URL in the email header, as shown in the Gmail example.
-* **Previous:** Select a subdomain in the email channel configuration: Configure email settings (email/email-settings.md)
-* **Next:** Select a Consent level for opt-outs after configuring the List-Unsubscribe header: Choose a consent level for opt-outs (email/consent-level.md); Add a one-click opt-out link into the email body as recommended by the guardrails: Email opt-out management (email/email-opt-out.md)
+* **First minimal step:** Select a subdomain from the list when configuring a new email channel configuration to display the Enable List-Unsubscribe option.
+* **Success check:** If supported by the recipients' email client, the email header includes a mailto and/or a URL that recipients can use to unsubscribe from your mailing list.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 8baef234 -->
+<!-- ai-section-version: 1 | source-hash: ce1a8779 -->

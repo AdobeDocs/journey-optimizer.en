@@ -191,7 +191,7 @@ The mirror page URL is not currently available as a documented field in an Adobe
 
 >[!CAUTION]
 >
->* Mirror pages links are auto-generated and cannot be edited. They contain all the encrypted personalized data that is required to render the original email. As a result, using personalized attributes with large values may generate lengthy mirror pages URLs, which can prevent the link from working in web browsers that have a maximum URLs length.
+>* Mirror page links are auto-generated and cannot be edited. They contain all the encrypted personalized data that is required to render the original email. As a result, using personalized attributes with large values may generate lengthy mirror page URLs, which can prevent the link from working in web browsers that have a maximum URLs length.
 >
 >* When creating emails that rely heavily on runtime personalization (e.g., `#each` loops, nested objects, large payload data), mirror page URLs can become excessively large, particularly in API-triggered campaigns that use extensive contextual data from payloads. This can cause HTTP errors (404, 422, 502) in browsers or mail clients. Adobe recommends limiting the breadth and depth of dynamic fields, reducing reliance on complex fragments, and flattening personalization structures to prevent link failures.
 >
@@ -207,7 +207,7 @@ You can use [!DNL Decisioning] to personalize and optimize your email content, l
 
 ## Customize link appearance and target {#adjust-links}
 
-You can make adjustments to your links such as underlining them, change their color, or select their target.  These changes are set in the **[!UICONTROL Settings]** and **[!UICONTROL Styles]** panes on the right section of the content editor.
+You can make adjustments to your links such as underlining them, changing their color, or selecting their target. These changes are set in the **[!UICONTROL Settings]** and **[!UICONTROL Styles]** panes on the right section of the content editor.
 
 ### Target {#link-target}
 
@@ -261,7 +261,7 @@ The [Email Designer](content-from-scratch.md) allows you to manage the tracked U
 
     * **[!UICONTROL Tracked]**: Activates tracking on this URL.
     * **[!UICONTROL Opt out]**: Considers this URL as an opt-out or unsubscription URL.
-    * **[!UICONTROL Mirror page]**: Considers this URL is a mirror page URL.
+    * **[!UICONTROL Mirror page]**: Considers this URL as a mirror page URL.
     * **[!UICONTROL Never]**: Never activates tracking of this URL. 
 
 Reporting on openings and clicks is available in the [Live report](../reports/live-report.md) and in the [Customer Journey Analytics report](../reports/report-gs-cja.md).

@@ -206,7 +206,7 @@ Select the list that is relevant to you in the **[!UICONTROL Seed list]** sectio
 
 When the current configuration is used in a campaign or journey, the email addresses on the selected seed list are included at the delivery execution time, meaning they will receive a copy of the delivery for assurance purposes.
 
-Learn how to use seed list in a campaign or a journey in [this section](../configuration/seed-lists.md#use-seed-list).
+Learn how to use a seed list in a campaign or a journey in [this section](../configuration/seed-lists.md#use-seed-list).
 
 ## Email retry parameters {#email-retry}
 

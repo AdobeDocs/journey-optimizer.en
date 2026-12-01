@@ -9,60 +9,83 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** Content checks in the Email Designer automatically detect HTML and CSS issues before sending, surfacing them as errors, warnings, or informational notices with contextual details and one-click fixes where available.
+* **TL;DR:** Content checks in the Email Designer of Journey Optimizer detect HTML and CSS issues in your email and list them in the Content check pane, so you can resolve them before sending.
 
 **Intents:**
 
-* Catch HTML and CSS issues in an email before sending
-* Open the Content check pane from the Issues icon in the right rail to review all detected issues
-* Apply a one-click fix or view details for a detected issue
-* Understand the Error, Warning, and Info severity levels
-* Understand why estimated HTML and CSS sizes can differ from the delivered email
-* Refresh a stale check by saving the email
+* Open the Content check pane by selecting the Issues icon in the right rail of the Email Designer, to see all detected issues.
+* Interpret the three severity levels of the content checks: Error, Warning and Info.
+* See more context on a detected issue with Show details, or apply a one-click fix with Show fix where one is available.
+* Know which content checks are recalculated after each edit and when to save the email to refresh a check that shows the Stale check label.
+* Resolve the content check messages listed for unsupported HTML elements, CSS issues and HTML size.
+* Understand what the HTML and CSS size estimates of the Email Designer include and why they can differ from the delivered size.
 
 **Glossary:**
 
-* **Content check**: Automated technical validation in the Email Designer that detects HTML and CSS issues before sending *(product-specific)*
-* **Stale check**: A label indicating that a check result (such as CSS size, calculated from serialized content) may no longer be accurate because edits were made without saving *(product-specific)*
-* **Serialized content**: The version of the email as it is loaded or saved, used to calculate certain checks such as CSS size, rather than the live editing state *(product-specific)*
-* **Optimize HTML size**: An option that strips whitespace, comments, and redundant characters at send time to reduce the final payload *(product-specific)*
+* **Content check** *(product-specific)*: Automated technical validation in the Email Designer that detects HTML and CSS issues in your email before sending.
+* **Content check pane** *(product-specific)*: The pane of the Email Designer, opened from the Issues icon in the right rail, where all detected issues are listed. When no issues are detected, it displays No issues detected and the corresponding icon is green.
+* **Error** *(product-specific)*: Red severity level. A critical issue that will cause delivery or rendering failures. Resolve it before sending.
+* **Warning** *(product-specific)*: Orange severity level. A potential issue that may affect rendering in specific email clients. It is recommended to review and resolve it.
+* **Info** *(product-specific)*: Blue severity level. An informational notice about a condition that does not block sending but may affect the long-term maintainability of your content.
+* **Serialized content** *(product-specific)*: The version of your email as it is loaded or saved, not the live editing state in the Email Designer. Checks such as CSS size are calculated from it, so the saved content can differ slightly from what you see while editing.
+* **Stale check** *(product-specific)*: A label that appears on a check calculated from the serialized content when you make edits without saving, to indicate that the result may no longer be accurate.
+* **Size estimate** *(product-specific)*: The HTML and CSS size values shown in the Email Designer. They are estimates computed at authoring time, a worst-case upper-bound estimate of the full rendered payload as it exists in the editor at that moment, not the exact email a recipient will receive.
 
 **Guardrails:**
 
-* Three severity levels: Error (Red — critical issue causing delivery or rendering failures; resolve before sending), Warning (Orange — potential issue that may affect rendering in specific email clients; recommended to review and resolve), Info (Blue — does not block sending but may affect long-term maintainability).
-* Total CSS size exceeds Gmail's 16 KB limit causes rendering issues in Gmail (Gmail-imposed limit); a fragment whose CSS exceeds 3 KB is flagged because combining fragments could push the total email CSS over the 16 KB limit.
-* Estimated HTML size exceeds Gmail's 100 KB limit causes rendering issues in Gmail (Gmail-imposed limit); Gmail clips messages at approximately 102 KB of HTML; a fragment whose HTML exceeds 20 KB is flagged because combining fragments could push the total over the 100 KB limit.
-* HTML and CSS size values are estimates computed at authoring time (a worst-case upper-bound); the actual size may differ at send time and is not the exact email a recipient receives.
-* Size warnings are proactive signals, not hard blocks — they do not prevent sending and do not reflect the exact size recipients will see.
-* `<script>` and `<base>` tags are flagged as errors; meta refresh tags and empty divs are flagged as warnings.
-* CSS size is calculated from serialized content, not the live editing state; unsaved edits show a Stale check label, and saving refreshes the calculation.
+* Size warnings (for example, HTML exceeding 100 KB) are proactive signals to help you optimize your email before sending. They are not hard blocks, and they do not reflect the exact size recipients will see. They exist to help avoid emails being clipped by Gmail, which clips messages at approximately 102 KB of HTML, and slow rendering on mobile devices or on low-bandwidth connections.
+* The HTML and CSS size estimate includes the HTML structure (all markup, tags, layout wrappers and inline styles), the inlined CSS, the text content, all referenced fragments expanded inline, all branches of conditional blocks (if-else), and the image reference (src URL) of each image.
+* In the size estimate, personalization tokens are counted at their placeholder length (not their resolved value), and the binary image data is not counted.
+* The Email Designer inlines styles before calculating size, which inflates the raw figure compared to an external stylesheet.
 
 **Terminology:**
 
-* Canonical name: Content check — Acronym: n/a — variants: content checks, content check pane
-* Synonyms: "one-click fix" = "Apply fix"
-* Do not confuse: "Error" (Red, blocks/should be resolved before sending) ≠ "Warning" (Orange, may affect rendering in specific clients) ≠ "Info" (Blue, does not block sending)
-* Do not confuse: "estimated size (authoring time)" ≠ "delivered size (send time)"
+* Canonical name: Content check — variants: content checks
+* Canonical name: Microsoft Outlook — Acronym: MSO
+* Canonical name: Info — variants: informational notice
+* Canonical name: Conditional blocks (if-else) — variants: conditional content
 
 **FAQ:**
 
-* **Q: Where do I find content checks?** — They are always available in the Email Designer; click the Issues icon in the right rail to open the Content check pane.
-* **Q: Do size warnings block me from sending?** — No, they are proactive signals, not hard blocks; they do not reflect the exact size recipients will see.
-* **Q: Why does the size shown differ from what recipients receive?** — The estimate is a worst-case upper bound; conditional content renders only the matching branch at send time, personalization tokens resolve shorter, and the Optimize HTML size option strips whitespace and comments at send time.
-* **Q: What is a Stale check label?** — It appears when you make edits without saving, indicating a result (such as CSS size, calculated from serialized content) may no longer be accurate; save to refresh.
-* **Q: What are the three severity levels?** — Error (Red), Warning (Orange), and Info (Blue).
+* **Are content checks always available in the Email Designer?** Yes. Select the Issues icon in the right rail to open the Content check pane.
+* **What does the Stale check label mean?** It indicates that a check calculated from the serialized content, such as CSS size, may no longer be accurate because you made edits without saving. Save your email to refresh the calculation.
+* **What happens if a fix cannot be applied automatically?** A message is displayed and you must manually solve the issue.
+* **Do size warnings block sending?** No. Size warnings are proactive signals, not hard blocks, and they do not reflect the exact size recipients will see.
+* **Why can the size shown in the Email Designer differ from the delivered size?** At send time, only the branch of conditional content matching the recipient's profile is rendered, resolved personalization values are usually shorter than the raw token length, and the Optimize HTML size option, if enabled, strips whitespace, comments and redundant characters.
+* **Are images counted in the HTML size?** Only the image reference (src URL) is counted, not the binary image data itself.
+
+**Troubleshooting:**
+
+* "Your content contains a `<script>` tag, which is not supported in any email system. Remove it to avoid delivery and rendering issues." (Error): locate and remove all `<script>` tags from your HTML content.
+* "Your content contains a `<base>` tag, which can cause link and resource resolution issues in the Email Designer. To fix, you need to remove it." (Error): remove the `<base>` tag from your HTML.
+* "Your content contains an HTML meta tag with refresh, which is not supported in the Email Designer. Remove it to prevent unexpected behavior." (Warning): remove the meta refresh tag from your HTML.
+* "Your content contains empty divs, which can cause layout issues in Microsoft Outlook (MSO). To fix this, remove the empty divs and use the spacing of sibling elements instead." (Warning): delete the empty `<div>` elements and adjust padding or margin on surrounding elements to maintain spacing.
+* "Total CSS size exceeds Gmail's 16 KB limit and will cause rendering issues in Gmail." (Error): use Apply fix to remove unused CSS rules automatically, or manually simplify your styles.
+* "Total CSS size is close to Gmail's 16 KB limit and could cause rendering issues if more CSS is added." (Warning): use Apply fix to remove unused CSS rules, or reduce styles before adding more content.
+* "Total CSS size for this fragment exceeds 3 KB. Combining this with other fragments could cause the total email CSS to exceed Gmail's 16 KB limit and cause rendering issues." (Warning): simplify the CSS in this fragment to keep the combined email CSS under 16 KB.
+* "Content contains unused CSS rules. This could cause rendering issues in Gmail." (Warning): use Apply fix to automatically remove CSS rules that reference elements no longer present in the email.
+* "Estimated HTML size exceeds Gmail's 100 KB limit and will cause rendering issues in Gmail. The actual HTML size may differ at send time." (Error): reduce email content by removing unnecessary elements, simplifying the structure, or splitting content across multiple sends.
+* "Estimated HTML size is close to Gmail's 100 KB limit and could cause rendering issues if more HTML is added. The actual HTML size may differ at send time." (Warning): simplify content before adding more. Emails exceeding the Gmail limit will be clipped for recipients.
+* "Estimated HTML size for this fragment exceeds 20 KB. Combining this with other fragments could cause the total email HTML to exceed Gmail's 100 KB limit and cause rendering issues. The actual HTML size may differ at send time." (Warning): reduce the HTML in this fragment to keep the combined email size under Gmail's 100 KB limit.
+
+**Examples:**
+
+* Conditional content in a size estimate: a template showing 120 KB in the editor might produce a 60 KB email for most recipients, because only the branch matching the recipient's profile is rendered at send time.
+
+**Related pages:**
+
+* For the Optimize HTML size option, which strips whitespace, comments and redundant characters at send time: Create an email, section Optimize email HTML size (email/create-email.md)
 
 **Personas:**
 
-* **marketer:** Can select the Issues icon in the right rail to open the Content check pane and view all detected issues, marked as Error, Warning, or Info. Can select Show details for more context on an issue, and select Show fix to apply a one-click fix where available, or save the email to refresh a stale check result. The page states that an Error is a critical issue causing delivery or rendering failures, to resolve before sending. Where: "Access content checks".
+* **marketer:** Can open the Content check pane by selecting the Issues icon in the right rail of the Email Designer. Can view more context on some detected issues with Show details, and collapse it with Hide details. Can apply a one-click fix with Show fix where available. Can save the email to refresh a check result. The page states that if the fix cannot be applied automatically, a message is displayed and the issue must be solved manually. Where: "Access content checks".
 
 **Onboarding:**
 
 * **Level:** Beginner, Intermediate
-* **First minimal step:** Select the Issues icon in the right rail to open the Content check pane.
-* **Success check:** The pane displays No issues detected and the corresponding icon is green.
-* **Next:** Learn how the Optimize HTML size option reduces the final payload at send time: Create an email (email/create-email.md)
+* **First minimal step:** Select the Issues icon in the right rail of the Email Designer to open the Content check pane.
+* **Success check:** When no issues are detected, the pane displays No issues detected and the corresponding icon is green.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: f94d298d -->
+<!-- ai-section-version: 1 | source-hash: b8f957a2 -->

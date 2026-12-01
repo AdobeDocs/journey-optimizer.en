@@ -105,7 +105,7 @@ To be able to use deep links in emails and mobile for your mobile apps, complete
 
 >[!IMPORTANT]
 >
->Deep linking through Adobe infrastructure applies when link tracking is enabled for your message — in the[ email tracking settings](message-tracking.md#enable-tracking) or in the **[!UICONTROL Actions tracking]** section for Mobile campaigns. Tracked deep link clicks use URLs under `/ee/v1/mclick/*`, which Adobe hosts and resolves.
+>Deep linking through Adobe infrastructure applies when link tracking is enabled for your message — in the [email tracking settings](message-tracking.md#enable-tracking) or in the **[!UICONTROL Actions tracking]** section for Mobile campaigns. Tracked deep link clicks use URLs under `/ee/v1/mclick/*`, which Adobe hosts and resolves.
 >
 >For **non-tracked** links, the URL is not rewritten through Adobe systems. You must configure universal links or app links on your own domains and hosting so those links open your app as intended.
 
@@ -194,7 +194,7 @@ This section provides common implementation patterns for deep links. Your exact 
 
 ### Android (App Links) {#android-implementation}
 
-1. Add App Link intent filter in your Android app.
+1. Add an App Link intent filter in your Android app.
 
     ```xml
     <activity
@@ -298,7 +298,7 @@ This section provides common implementation patterns for deep links. Your exact 
  
 ## Troubleshooting and FAQ {#troubleshooting-faq}
  
-+++ The app doesn't open when I tap the deep link.
++++ The app does not open when I tap the deep link.
  
 * Verify the URL matches the host and path patterns your app is registered to handle, including tracked click paths when link tracking is enabled (for example paths under `/ee/v1/mclick/`).
 * For iOS universal links and Android app links, confirm domain association (AASA / `assetlinks.json`) is correctly configured and reachable.
@@ -306,7 +306,7 @@ This section provides common implementation patterns for deep links. Your exact 
  
 +++
  
-+++ The app opens but doesn't navigate to the expected screen.
++++ The app opens but does not navigate to the expected screen.
  
 * Confirm the app-side router correctly parses the URL path/query.
 * Check URL encoding: reserved characters should be URL-encoded.

@@ -39,7 +39,7 @@ From a security standpoint, offering a plain text version is important because H
 
 ## Access the default text version {#plain-text-default}
 
-By default, the Email Designer creates a **[!UICONTROL Plain text]** version of your email, including personalization fields. This  version is automatically generated and synchronized with the HTML version of your content.
+By default, the Email Designer creates a **[!UICONTROL Plain text]** version of your email, including personalization fields. This version is automatically generated and synchronized with the HTML version of your content.
 
 To access the default text version, select the **[!UICONTROL Plain text]** icon from your email content.
 
@@ -47,7 +47,7 @@ To access the default text version, select the **[!UICONTROL Plain text]** icon 
 
 ## Use a custom text version {#plain-text-custom}
 
-If you prefer using a different content for the plain text version, follow the steps below:
+If you prefer using different content for the plain text version, follow the steps below:
 
 1. From your email, select the **[!UICONTROL Plain text]** icon.
 
@@ -61,7 +61,7 @@ If you prefer using a different content for the plain text version, follow the s
 >
 > * When synchronization is disabled, changes made in **[!UICONTROL Plain text]** view are not reflected in HTML view.
 >
-> * If you re-enable the **[!UICONTROL Sync with HTML]** option  after updating your plain text content, your changes will be lost, and replaced with text content generated from the HTML version.
+> * If you re-enable the **[!UICONTROL Sync with HTML]** option after updating your plain text content, your changes will be lost, and replaced with text content generated from the HTML version.
 
 <!--
 ## Optimize the text version for AI inboxes {#optimize-plain-text-ai}
@@ -84,7 +84,7 @@ Understanding when to create a custom plain text version versus using auto-sync 
 
 ### Use custom plain text (disable sync) when:
 
-* **Complex HTML layouts** - Your HTML email includes multi-column layouts, tables, or complex CSS that don't translate well to plain text.
+* **Complex HTML layouts** - Your HTML email includes multi-column layouts, tables, or complex CSS that do not translate well to plain text.
 * **Visual-heavy content** - Your email relies heavily on images, and you want to provide descriptive text alternatives for image-disabled clients.
 * **Different messaging structure** - You want to provide a simplified or reorganized message structure optimized for plain text readers.
 * **Accessibility requirements** - You need specific plain text formatting to meet accessibility standards.
@@ -111,7 +111,7 @@ The following examples demonstrate real-world scenarios to help you decide wheth
 
 **Recommendation:** Use custom plain text (disable sync).
 
-**Why custom plain text:** The HTML version uses a three-column grid layout with banner images, styled buttons, and color-coded sections. These visual elements don't translate well to plain text through auto-sync, resulting in cluttered, hard-to-read content. A custom plain text version allows you to restructure the content into a linear, easy-to-scan format with clear section headers and properly formatted links.
+**Why custom plain text:** The HTML version uses a three-column grid layout with banner images, styled buttons, and color-coded sections. These visual elements do not translate well to plain text through auto-sync, resulting in cluttered, hard-to-read content. A custom plain text version allows you to restructure the content into a linear, easy-to-scan format with clear section headers and properly formatted links.
 
 **Custom plain text example:**
 
@@ -193,7 +193,7 @@ The following use cases demonstrate situations where creating a custom plain tex
 
 +++Use case 1: Product catalog emails
 
-**Challenge:** HTML shows grid of products with images, prices, and buy buttons
+**Challenge:** HTML shows a grid of products with images, prices, and buy buttons
 
 **Plain text solution:** Create a structured list with clear product names, prices, and direct links
 
@@ -264,7 +264,7 @@ The system automatically generates a plain text version from your HTML, which ma
 Yes, once you disable sync, you can customize each version independently, including using different personalization fields or content.
 
 **Which email clients only support plain text?**  
-Very few modern clients are text-only, but some corporate email policies, accessibility tools, and older mobile devices may display plain text. It's also a fallback when HTML rendering fails.
+Very few modern clients are text-only, but some corporate email policies, accessibility tools, and older mobile devices may display plain text. It is also a fallback when HTML rendering fails.
 
 **How often should I update my plain text version?**  
 Update it whenever you make significant changes to your HTML content. Minor HTML tweaks may not require plain text updates if the core message remains the same.
@@ -273,6 +273,6 @@ Update it whenever you make significant changes to your HTML content. Minor HTML
 Yes! Include full URLs (e.g., https://example.com/page) and most email clients will automatically make them clickable.
 
 **Should I include images in plain text?**  
-No, plain text doesn't support images. Instead, describe what the image shows or provide a link to view it online.
+No, plain text does not support images. Instead, describe what the image shows or provide a link to view it online.
 
 {{$include /help/_includes/do-not-localize/email/ai-augmented-text-version-email.md}}

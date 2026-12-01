@@ -107,7 +107,7 @@ To start building your content, follow the steps below:
 
     ![Email Designer with the Modules tab selected in the left panel, listing module categories such as Headers, Hero, Testimonial, Cards, Teams, and Footers](assets/email_designer_modules_tab.png)
 
-1. Otherwise, design your content by drag and dropping **[!UICONTROL Structures]** into the canvas to define the layout of your email.
+1. Otherwise, design your content by dragging and dropping **[!UICONTROL Structures]** into the canvas to define the layout of your email.
 
    >[!TIP]
    >
@@ -119,7 +119,7 @@ To start building your content, follow the steps below:
 
     >[!NOTE]
     >
-    >On narrow screens (e.g. mobile), columns stack vertically by default for readability. Some email clients don't support this behavior, in which case columns remain side-by-side. You can also turn this off using the **[!UICONTROL Do not stack columns on mobile]** toggle in the **[!UICONTROL Settings]** tab.
+    >On narrow screens (e.g. mobile), columns stack vertically by default for readability. Some email clients do not support this behavior, in which case columns remain side-by-side. You can also turn this off using the **[!UICONTROL Do not stack columns on mobile]** toggle in the **[!UICONTROL Settings]** tab.
 
 1. Most of the structures (**[!UICONTROL 1:1 column]**, **[!UICONTROL 2:2 column]**, **[!UICONTROL 1:2 column Left]**, and so on) are fixed presets. Select the **[!UICONTROL n:n column]** component instead to define any number of columns of your choice (between 3 and 10).
 
@@ -145,7 +145,7 @@ To start building your content, follow the steps below:
 
     ![Email Designer Assets panel showing the asset library files, with an image being dragged into the canvas](assets/email_designer_asset_picker.png)
 
-1. Insert personalization fields to customize your content from profiles attributes, audience memberships, Contextual attributes, and more. [Learn more about content personalization](../personalization/personalize.md)
+1. Insert personalization fields to customize your content from profile attributes, audience memberships, Contextual attributes, and more. [Learn more about content personalization](../personalization/personalize.md)
 
     ![Email Designer text toolbar with the Add Personalization button highlighted above a selected text block](assets/email_designer_personalization.png)
 

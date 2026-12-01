@@ -73,9 +73,9 @@ Here are some examples of personalized URLs:
 
 >[!NOTE]
 >
->When editing a personalized URL in the personalization editor, helper functions and audiences membership are disabled for security reasons.
+>When editing a personalized URL in the personalization editor, helper functions and audience membership are disabled for security reasons.
 >
->Spaces are not supported in the personalization tokens used inside urls.
+>Spaces are not supported in the personalization tokens used inside URLs.
 
 ### Use triple curly braces in personalized URLs {#use-braces}
 
@@ -114,7 +114,7 @@ Journey Optimizer supports personalizing the **entire** URL or the **base domain
 
 To enable complete or base URL personalization, you must first add your accepted domains to the allowed list.
 
-This ensures that only approved domains are used in your personalized URLs and to help prevent unsafe redirects.
+This ensures that only approved domains are used in your personalized URLs and helps prevent unsafe redirects.
 
 >[!NOTE]
 >
