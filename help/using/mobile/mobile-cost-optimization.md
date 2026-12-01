@@ -66,7 +66,7 @@ For example, a 1,600-character message could consume 10 SMS credits, even though
 
 ## Avoid special characters that increase length {#avoid-special-characters}
 
-Certain characters—such as `| ^ &euro; { } [ ] ~ \` are counted as two characters in GSM encoding. Including these characters can cause your message to exceed the **160-character limit** more quickly.
+Certain characters—such as `| ^ € { } [ ] ~ \` are counted as two characters in GSM encoding. Including these characters can cause your message to exceed the **160-character limit** more quickly.
 
 ## Prevent UCS-2 encoding {#prevent-ucs2-encoding}
 
@@ -92,7 +92,7 @@ While Journey Optimizer displays a character count, including spaces, during con
 
 * The **x/1500 count** serves as a visual indicator of the technical payload limit, not the per-message limit, for example, the 160-character GSM 7-bit limit.
 
-* Adobe supports UTF-8 encoding in the editor, which differs from GSM-7-bit encoding.
+* Adobe supports UTF-8 encoding in the editor, which differs from GSM 7-bit encoding.
 
 ## Understanding reporting {#understanding-reporting}
 
@@ -106,6 +106,6 @@ Dynamic personalization may increase the length of a message. For instance, subs
 
 ## Additional resources {#additional-resources}
 
-Review supported characters and encoding rules in [Sinch Character Support Guide](https://developers.sinch.com/docs/sms/resources/message-info/character-support/)
+Review supported characters and encoding rules in [Sinch Character Support Guide](https://developers.sinch.com/docs/sms/resources/message-info/character-support/).
 
 {{$include /help/_includes/do-not-localize/mobile/ai-augmented-mobile-cost-optimization.md}}
