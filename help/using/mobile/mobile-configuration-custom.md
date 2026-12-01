@@ -92,7 +92,7 @@ To configure your custom provider, follow the steps below:
 >title="Authentication"
 >abstract="When enabled, only requests authenticated via Adobe IMS are accepted. Callers must include a valid OAuth token when sending data to this endpoint."
 
-To send Mobile message in Journey Optimizer using a custom provider not available out of the box by Adobe (e.g., Sinch, Infobip, Twilio), follow these steps:
+To send Mobile messages in Journey Optimizer using a custom provider not available out of the box by Adobe (e.g., Sinch, Infobip, Twilio), follow these steps:
 
 1. In the left rail, navigate to **[!UICONTROL Administration]** `>` **[!UICONTROL Channels]**, select the **[!UICONTROL API Credentials]** menu under **[!UICONTROL SMS settings]**, and click the **[!UICONTROL Create new API credentials]** button.
 
@@ -112,7 +112,7 @@ To send Mobile message in Journey Optimizer using a custom provider not availabl
 
     * **[!UICONTROL Channel Type]**: Optional. Indicate which mobile channel this credential represents, i.e. SMS, RCS, or MMS.
 
-    * **[!UICONTROL Auth Type​]**: Select your authorization type and [complete the corresponding fields](#auth-options) based on the chosen authentication method.
+    * **[!UICONTROL Auth Type]**: Select your authorization type and [complete the corresponding fields](#auth-options) based on the chosen authentication method.
 
         ![](assets/sms-byop.png)
 
@@ -153,9 +153,9 @@ To send Mobile message in Journey Optimizer using a custom provider not availabl
     >
     >The schema and dataset must be enabled for Profile.
 
-1. Click **[!UICONTROL Submit]** when you finished the configuration of your API credentials.
+1. Click **[!UICONTROL Submit]** when you have finished the configuration of your API credentials.
 
-1. In the **[!UICONTROL API Credentials]** menu,  click the ![bin icon](assets/do-not-localize/Smock_Delete_18_N.svg) to delete your API credentials.
+1. In the **[!UICONTROL API Credentials]** menu, click the ![bin icon](assets/do-not-localize/Smock_Delete_18_N.svg) to delete your API credentials.
 
     ![](assets/sms_byo_3.png)
 
@@ -192,7 +192,7 @@ After creating and configuring your API credential, you now need to set up [the 
 
 Once your API credential is created, complete the fields required for API key authentication:
 
-* **[!UICONTROL Name]**​: Enter a name for your API key configuration.
+* **[!UICONTROL Name]**: Enter a name for your API key configuration.
 * **[!UICONTROL API Token]**​: Enter the API Token provided by your SMS provider.
 
 ![](assets/sms-byop-api-key.png)
@@ -201,7 +201,7 @@ Once your API credential is created, complete the fields required for API key au
 
 Once your API credential is created, complete the fields required for MAC authentication:
 
-* **[!UICONTROL Name]**​: Enter a name for your MAC authentication configuration.
+* **[!UICONTROL Name]**: Enter a name for your MAC authentication configuration.
 * **[!UICONTROL API Token]**​: Enter the API Token provided by your SMS provider.
 * **[!UICONTROL API Secret Key]**: Enter the API Secret Key provided by your SMS provider. This key is used to generate the MAC (Message Authentication Code) for secure communication.
 * **[!UICONTROL Mac Authorization Hash Format]**: Choose the hash format for the MAC authentication.
@@ -212,13 +212,13 @@ Once your API credential is created, complete the fields required for MAC authen
 
 Once your API credential is created, complete the fields required for OAuth authentication:
 
-* **[!UICONTROL Name]**​: Enter a name for your OAuth authentication configuration.
+* **[!UICONTROL Name]**: Enter a name for your OAuth authentication configuration.
 
 * **[!UICONTROL API Token]**​: Enter the API Token provided by your SMS provider.
 
-* **[!UICONTROL OAuth URL]**​: Enter the URL for obtaining the OAuth token.
+* **[!UICONTROL OAuth URL]**: Enter the URL for obtaining the OAuth token.
 
-* **[!UICONTROL OAuth Body]**​: Provide the OAuth request body in JSON format, including parameters such as `grant_type`, `client_id`, and `client_secret`.
+* **[!UICONTROL OAuth Body]**: Provide the OAuth request body in JSON format, including parameters such as `grant_type`, `client_id`, and `client_secret`.
 
 Journey Optimizer refreshes OAuth tokens dynamically upon expiry for the custom SMS connector.
 
@@ -228,11 +228,11 @@ Journey Optimizer refreshes OAuth tokens dynamically upon expiry for the custom 
 
 Once your API credential is created, complete the fields required for JWT authentication:
 
-* **[!UICONTROL Name]**​: Enter a name for your JWT authentication configuration.
+* **[!UICONTROL Name]**: Enter a name for your JWT authentication configuration.
 
-* **[!UICONTROL API Token]**​: Enter the secret key used to sign the JWT. Journey Optimizer uses it as an HS256 (HMAC-SHA256) shared secret, so it must be at least 32 bytes.
+* **[!UICONTROL API Token]**: Enter the secret key used to sign the JWT. Journey Optimizer uses it as an HS256 (HMAC-SHA256) shared secret, so it must be at least 32 bytes.
 
-* **[!UICONTROL JWT Payload]**​: Enter the JSON payload containing the claims required for JWT, such as the issuer, subject, audience, and expiration.
+* **[!UICONTROL JWT Payload]**: Enter the JSON payload containing the claims required for JWT, such as the issuer, subject, audience, and expiration.
 
 >[!NOTE]
 >
