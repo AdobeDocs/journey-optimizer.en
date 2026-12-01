@@ -9,67 +9,88 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to configure an Action for an external endpoint and use the `externalDataLookup` helper in the personalization editor to dynamically fetch that data at runtime for personalizing inbound channel content.
+* **TL;DR:** The `externalDataLookup` helper in the Journey Optimizer personalization editor dynamically fetches data from an external endpoint, configured in an Action, to generate content for inbound channels like the Code-based Experience, Web and In-App Message channels.
 
 **Intents:**
 
-* Configure an Action defining an external endpoint (URL, HTTP method, parameters, request/response schemas)
-* Insert the `externalDataLookup` helper in a personalization expression for an inbound action
-* Pass variable header, query, payload, or path parameters to the external endpoint at call time
-* Access fetched data via the result alias using personalization expressions and helper functions
-* Handle timeouts and errors gracefully with fallback content patterns
-* Debug external lookup issues using Adobe Experience Platform Assurance
+* Configure an external endpoint in an Action from the Administration > Configurations menu so that the `externalDataLookup` helper can call it.
+* Insert the `externalDataLookup` helper from Helper functions > Helpers in the personalization editor and replace its `actionId` and `result` placeholder values.
+* Pass header, query and payload parameter values to the endpoint call, as fixed values or by referencing profile fields or other contextual attributes.
+* Use the result variable of the `externalDataLookup` helper to insert fetched data into the content of an inbound action.
+* Show fallback content when an external data lookup times out or returns an error.
+* Check timeout or error details of external data lookups in the Edge Delivery view of Adobe Experience Platform Assurance.
 
 **Glossary:**
 
-* **externalDataLookup**: A helper function in the personalization editor that dynamically fetches data from a configured external endpoint at request time, for use in inbound channel content personalization. *(product-specific)*
-* **Action**: A configuration object in Journey Optimizer (Administration > Configurations) that defines an external endpoint — URL, HTTP method, header/query parameters, POST body schema, and response schema. Required before using `externalDataLookup`. *(product-specific)*
-* **result variable**: An arbitrary alias assigned in the `externalDataLookup` call; used to reference all fields from the fetched response in subsequent personalization expressions.
-* **Inbound channels**: Channels where content is delivered on demand when a user opens a surface — Code-based Experience, Web, In-App Message. *(product-specific)*
-* **AEP Edge Network**: The infrastructure that receives personalization requests and triggers the external data lookup call at runtime.
+* **externalDataLookup helper** *(product-specific)*: A helper of the Journey Optimizer personalization editor that dynamically fetches data from an external endpoint for use in generating content for inbound channels.
+* **Action** *(product-specific)*: Where you configure details about an external endpoint, such as URL, GET vs. POST method, header parameters, query parameters, POST body JSON schema and response JSON schema. An Action can be used in journeys, in a Custom Action activity to fetch content, and in journeys and inbound campaigns, in an `externalDataLookup` helper to fetch data in an inbound action.
+* **Result variable** *(product-specific)*: The name set in the `result` parameter of the `externalDataLookup` helper, used to access the fetched content.
+* **customActions block** *(product-specific)*: A block under the Edge Delivery section of an Assurance trace, as part of execution details, with request and response details. The errors section should help with debugging if there were any issues while executing a custom action.
 
 **Guardrails:**
 
-* Feature is in Limited Availability — only available for a set of organizations.
-* Default timeout for external endpoint calls: 300ms (default; contact your Adobe representative to increase this timeout for a specific endpoint).
-* Response schema browsing is not supported in the personalization editor; Journey Optimizer does not validate references to JSON attributes from the response used in expressions.
-* Supported data types for payload variable parameters: `String`, `Integer`, `Decimal`, `Boolean`, `listString`, `listInt`, `listInteger`, `listDecimal`.
-* Variable substitution within `externalDataLookup` helper parameters is not currently supported.
-* Dynamic URL paths are not currently supported.
-* An inbound message request supports a maximum of 10 lookups of any kind, including external data lookups; exceeding this limit can fail the entire request (see Journey Optimizer guardrails and limitations).
-* Authentication options in the Action configuration are not currently supported by `externalDataLookup`; use header fields for API key-based or plaintext authorization as a workaround.
-* Changes to an Action configuration are not reflected in live campaigns or journeys using that Action; copy or modify any live campaigns/journeys to apply the changes.
-* Multi-pass rendering is supported.
-* Journey Optimizer does not currently cache external endpoint responses.
-* The external endpoint must be able to handle at least as much concurrent load and throughput as the inbound traffic sent to the AEP Edge Network for the given surface.
+* **Maximum number of lookups (hard limit):** An inbound message request supports a maximum of 10 lookups of any kind, including external data lookups. Each call to the helper counts, including repeated calls to the same endpoint and calls inside an `#each` loop (once per iteration). Exceeding this limit can fail the entire request. To reduce lookups, call the endpoint once, outside any loop, and reuse the result.
+* **Default timeout (default):** By default, Journey Optimizer uses a timeout of 300ms when calling an external endpoint. Contact your Adobe representative to increase this timeout for an endpoint.
+* **Response schema browsing and expression validation:** In the personalization editor, you cannot browse the schema of the endpoint response when inserting expressions. Journey Optimizer does not validate references to JSON attributes from the response used in expressions.
+* **Supported data types for parameters:** The supported data types for payload variable parameters to be substituted via the `externalDataLookup` helper are `String`, `Integer`, `Decimal`, `Boolean`, `listString`, `listInt`, `listInteger`, `listDecimal`.
+* **Updated actions:** Changes to an Action configuration are not reflected in the corresponding `externalDataLookup` calls in live campaigns and journeys. For a change to be reflected, you need to copy or modify any live campaigns or journeys that are using the Action in an `externalDataLookup` helper.
+* **Authentication:** For now, authentication options in the Action configuration are not supported by the `externalDataLookup` helper. For API key-based authentication or other plaintext authorization keys, you can specify them as header fields in the Action configuration.
+* **Multi-pass rendering:** Multi-pass rendering is supported.
+* **Endpoint load:** The endpoint is called dynamically at the time the Journey Optimizer personalization request is received and processed by the AEP Edge Network. The external endpoint needs to be able to handle at least as much concurrent load and throughput as the client is sending for the given surface to the AEP Edge Network.
+
+**Prerequisites and permissions:**
+
+* The `externalDataLookup` helper capability is only available for a set of organizations (Limited Availability).
+* To use the `externalDataLookup` helper, you must first define an Action in the Administration > Configurations menu. Creating the Action only needs to be done once for each endpoint.
 
 **Terminology:**
 
-* **Canonical name:** externalDataLookup — variants: external data lookup, external data lookup helper, External Data Lookup Helper
-* **Synonyms:** "externalDataLookup" = "external data lookup helper"
-* **Do not confuse:** `actionId` (ID of the configured Action, identifying the external endpoint) ≠ `result` (alias for the fetched response data) ≠ parameter names (variable values passed to the endpoint at call time)
-* **Do not confuse:** using `externalDataLookup` in an inbound personalization action (fetches data dynamically at Edge Network request time) ≠ using a Custom Action in a journey activity (fetches content within a journey flow)
+* Canonical name: External Data Lookup helper — variants: externalDataLookup helper, external data lookup helper
+* Canonical name: Adobe Experience Platform — Acronym: AEP
+* Canonical name: Adobe Experience Platform Edge Network — variants: AEP Edge Network
+* Canonical name: Adobe Experience Platform Assurance — variants: Assurance
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
+* Do not confuse: "Action" (where you configure the external endpoint) ≠ "Custom Action activity" (the journey activity in which an Action can be used to fetch content).
 
 **FAQ:**
 
-* **Q: What happens if the external endpoint times out or returns an error?** — The result variable will be empty. Attribute references within the result will display as blank, and array iterations will return no items. Use fallback content patterns — such as `?: "none found"` for single attributes or `{%#if result%}…{%else%}…{%/if%}` for entire content blocks — to handle these cases gracefully.
-* **Q: How do I pass a contextual attribute from the request as a parameter to an external data lookup?** — Use the Contextual Attributes > Datastream > Event menu in the personalization editor to browse the Experience Event schema and insert the relevant attribute as a parameter value, for example: `query.myQueryParameter=context.datastream.event.<schemaId>.my.xdm.attribute`.
-* **Q: Does Journey Optimizer cache external endpoint responses?** — Not currently. Caching will be supported in the future.
-* **Q: How do I debug issues with externalDataLookup?** — Use Adobe Experience Platform Assurance. Start an Assurance session, initiate a Journey Optimizer call from your web or mobile implementation, and use the Edge Delivery view to inspect the customActions block for timeout or error details.
-* **Q: Can I use authentication in the Action configuration with externalDataLookup?** — Authentication options in the Action configuration are not currently supported. For API key-based or other plaintext authorization, specify the credentials as header fields in the Action configuration.
+* **How do I pass a contextual attribute from the request as a parameter to an external data lookup?** Use the Contextual Attributes > Datastream > Event menu to browse the Experience Event schema you are using and insert the relevant attribute as a parameter value, for example `query.myQueryParameter=context.datastream.event.<schemaId>.my.xdm.attribute`.
+* **Does Journey Optimizer do any caching of external endpoint responses?** Not currently. Caching of external endpoint responses will be supported in the future.
+* **How many lookups can an inbound message request make?** A maximum of 10 lookups of any kind, including external data lookups; each call to the helper counts, including calls inside an `#each` loop (once per iteration).
+* **What happens when the endpoint times out or cannot be reached?** The result variable is empty, and any references to attributes within it are also empty.
+* **Can I browse the response schema in the personalization editor?** No. You cannot browse the schema of the endpoint response when inserting expressions, and Journey Optimizer does not validate references to JSON attributes from the response.
+
+**Troubleshooting:**
+
+* **Endpoint timeout or error:** Journey Optimizer uses a strict timeout when calling the external endpoint. If the endpoint times out or there is any other sort of error reaching the endpoint, the result variable is empty and any references to attributes within it are also empty: a displayed attribute shows as blank, and a loop through an array attribute in the result returns no items. To handle timeouts or errors by showing fallback content, check if the result of the lookup is empty and display fallback content in that case.
+* **Expected results not seen:** Timeout and error details for external data lookups are included in the Edge Delivery view in Adobe Experience Platform Assurance. Start an Assurance session, initiate a Journey Optimizer call from a web or mobile implementation, and use the Edge Delivery view to check for timeout or error details.
+
+**Examples:**
+
+* Helper syntax: `{{externalDataLookup actionId="d130c8e2-9a2d-45d5-bcb6-bc39865b4a56" result="result" optional-parameters...}}`
+* Parameter names: header parameters `header.<parameter-name>`, query parameters `query.<parameter-name>`, payload parameters `payload.<parameter-name>`.
+* Fixed parameter values: `{{externalDataLookup actionId="..." result="result" header.myHeaderParameter="value1" query.myQueryParameter="value2" payload.myPayloadParameter="value3"}}`
+* Parameter value from a profile field: `{{externalDataLookup actionId="..." result="result" query.myQueryParameter=profile.myProfileValue}}`
+* Nested payload attribute with dot notation: `{{externalDataLookup actionId="..." result="result" payload.context.channel="web"}}`
+* Looping through fetched items in a Code-based Experience JSON action: `{{#each result.videos as |item|}}` with `{{item.title}}` and `{{item.video_page_url}}`, closed by `{{/each}}`.
+* Fallback value for a single attribute: `{%=result.videos[0].description ?: "none found" %}`
+* Conditional rendering of a block of content: `{%#if result%}` ... `{%else%}` ... `{%/if%}`
+
+**Related pages:**
+
+* To configure the Action for the endpoint: [Learn how to configure a custom action](/help/using/action/about-custom-action-configuration.md)
+* For the maximum number of lookups of an inbound message request: [Journey Optimizer guardrails and limitations](/help/using/start/guardrails.md)
 
 **Personas:**
 
-* **developer:** Can pass payload variable parameters to the externalDataLookup helper using the data types String, Integer, Decimal, Boolean, listString, listInt, listInteger and listDecimal. Can specify API key-based or plaintext authorization keys as header fields in the Action configuration. The page states that Journey Optimizer does not validate references to JSON attributes from the response used in expressions. Where: "Guardrails and Limitations".
+* **developer:** Can insert the `externalDataLookup` helper and replace its `actionId` placeholder with the Action ID and its `result` placeholder with a name of choice. Can use the result variable to reference fields defined in the response payload of the Action definition. Can pass variable header, query or payload values with the `header.<parameter-name>`, `query.<parameter-name>` and `payload.<parameter-name>` parameters. Can set these parameter values as fixed values or by referencing profile fields or other contextual attributes. The page states that an inbound message request supports a maximum of 10 lookups of any kind, including external data lookups. Where: "How it works".
 
 **Onboarding:**
 
 * **Level:** Experienced
-* **First minimal step:** Create an Action to configure the endpoint for the lookup.
-* **Success check:** The Action ID appears and can be copied after the Action is created.
-* **Previous:** Configure an Action before using the externalDataLookup helper: Configure a custom action (action/about-custom-action-configuration.md)
-* **Next:** Learn more about the maximum number of lookups allowed in an inbound message request: Journey Optimizer guardrails and limitations (start/guardrails.md)
+* **First minimal step:** Create an Action to configure the endpoint for the lookup, then note and copy the Action ID.
+* **Previous:** Before using the helper, define an Action that configures the endpoint for the lookup: [Learn how to configure a custom action](/help/using/action/about-custom-action-configuration.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: a3ce801a -->
+<!-- ai-section-version: 1 | source-hash: f5079ade -->
