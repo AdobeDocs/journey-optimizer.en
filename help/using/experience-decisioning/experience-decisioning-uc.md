@@ -104,7 +104,7 @@ To build the first selection strategy with priority as the ranking method, follo
 
 ### Create another strategy using a formula
 
-To build the second selection strategy with select a formula as the ranking method, follow the steps below.
+To build the second selection strategy with a formula as the ranking method, follow the steps below.
 
 1. Create a decision item. [Learn how](items.md)
 

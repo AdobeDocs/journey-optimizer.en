@@ -54,7 +54,7 @@ The decision capabilities in [!DNL Journey Optimizer] empower you to deliver the
 Key benefits:
 
 * Improved campaign performance by delivering personalized offers across multiple channels,
-* Improved workflows: instead of creating multiple deliveries or campaigns, marketing teams can improve workflows by creating a single delivery and vary the offers in different parts of the template,
+* Improved workflows: instead of creating multiple deliveries or campaigns, marketing teams can improve workflows by creating a single delivery and varying the offers in different parts of the template,
 * Control over the number of times an offer is shown across campaigns and customers.
 
 Currently, [!DNL Journey Optimizer] provides the two core solutions detailed below.
