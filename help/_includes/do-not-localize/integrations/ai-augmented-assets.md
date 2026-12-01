@@ -81,8 +81,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To access assets and folders when designing email content: designing an email content (email/get-started-email-design.md)
-* To customize assets in email content with the Settings and Styles tabs: Learn more about components settings (email/content-components.md)
+* To access assets and folders when designing email content: [designing an email content](/help/using/email/get-started-email-design.md)
+* To customize assets in email content with the Settings and Styles tabs: [Learn more about components settings](/help/using/email/content-components.md)
 
 **Personas:**
 

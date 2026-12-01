@@ -43,12 +43,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the complete workflow of Integrations: Work with Integrations (integrations/integrations.md)
-* For content management system vendor patterns: Contentful, Sitecore, Salsify, Contentstack, Akeneo, Magnolia (integrations/vendor-integration.md)
-* For loyalty and rewards vendor patterns: Voucherify, Talon.One, Antavo, Salesforce Loyalty, Capillary (integrations/vendor-integration.md)
-* For templates, personalization and recommendations vendor patterns: Stensul, Marigold, Adobe Target Recommendations (integrations/vendor-integration.md)
-* For data, weather, and operations vendor patterns: AccuWeather, ShipStation, RevenueCat, Databricks (integrations/vendor-integration.md)
-* For reviews, consent, and social vendor patterns: Bynder, Trustpilot, Bazaarvoice, OneTrust, Meta, Aprimo, Epsilon (Epsilon3) (integrations/vendor-integration.md)
+* For the complete workflow of Integrations: [Work with Integrations](/help/using/integrations/integrations.md)
+* For content management system vendor patterns: [Contentful, Sitecore, Salsify, Contentstack, Akeneo, Magnolia](/help/using/integrations/vendor-integration.md)
 
 **Personas:**
 

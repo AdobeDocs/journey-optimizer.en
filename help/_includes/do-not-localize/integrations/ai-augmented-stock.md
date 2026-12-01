@@ -54,9 +54,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For email design: Email design in Journey Optimizer (email/get-started-email-design.md)
-* To customize an image with the Settings and Styles tabs: Components settings for email design (email/content-components.md)
-* For more information on Experience Manager Assets: Use Assets in Journey Optimizer (integrations/assets.md)
+* For email design: [Email design in Journey Optimizer](/help/using/email/get-started-email-design.md)
+* To customize an image with the Settings and Styles tabs: [Components settings for email design](/help/using/email/content-components.md)
+* For more information on Experience Manager Assets: [Use Assets in Journey Optimizer](/help/using/integrations/assets.md)
 
 **Personas:**
 

@@ -49,10 +49,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For details on the Integrations permissions: Learn more on permissions (administration/permissions.md)
-* To create a Standard integration: Create Standard integrations (integrations/integrations-create.md)
-* To create a Browsing integration: Create Browsing integrations (integrations/integrations-browsing.md)
-* To apply configured integrations to personalize Email, Mobile message, and Push content: Use External integrations for personalization (integrations/integrations-personalization.md)
+* For details on the Integrations permissions: [Learn more on permissions](/help/using/administration/permissions.md)
+* To create a Standard integration: [Create Standard integrations](/help/using/integrations/integrations-create.md)
+* To create a Browsing integration: [Create Browsing integrations](/help/using/integrations/integrations-browsing.md)
+* To apply configured integrations to personalize Email, Mobile message, and Push content: [Use External integrations for personalization](/help/using/integrations/integrations-personalization.md)
 
 **Personas:**
 
@@ -62,7 +62,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** Make sure you have the Manage AJO integration configuration and View AJO integration configuration permissions before you start.
-* **Next:** As an administrator, create a Standard integration: Create Standard integrations (integrations/integrations-create.md); As a marketer, apply your configured integrations to personalize Email, Mobile message, and Push content: Use External integrations for personalization (integrations/integrations-personalization.md)
+* **Next:** As an administrator, create a Standard integration: [Create Standard integrations](/help/using/integrations/integrations-create.md); As a marketer, apply your configured integrations to personalize Email, Mobile message, and Push content: [Use External integrations for personalization](/help/using/integrations/integrations-personalization.md)
 
 +++
 

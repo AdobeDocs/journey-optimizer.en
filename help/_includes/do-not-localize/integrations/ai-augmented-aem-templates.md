@@ -61,15 +61,15 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To write personalization in the Experience Manager template: Personalization syntax (personalization/personalization-syntax.md)
-* For the Manage Library Items permission of the Content Library Manager product profile: Journey Optimizer built-in Roles (administration/ootb-product-profiles.md)
-* To assign data usage labels with Manage access: Learn more about Object Level Access Control (OLAC) (administration/object-based-access.md)
-* To further personalize the template with Edit content: Design emails (email/get-started-email-design.md)
-* When the content template is ready: test and validate it (content-management/content-templates.md)
-* To build the email content: Design content from scratch in Journey Optimizer (email/content-from-scratch.md)
-* To preview personalized content: Learn more about preview and test profiles (content-management/preview-test.md)
-* To complete the configuration and send the message: journey (building-journeys/journey-gs.md)
-* To complete the configuration and send the message: campaign (campaigns/create-campaign.md)
+* To write personalization in the Experience Manager template: [Personalization syntax](/help/using/personalization/personalization-syntax.md)
+* For the Manage Library Items permission of the Content Library Manager product profile: [Journey Optimizer built-in Roles](/help/using/administration/ootb-product-profiles.md)
+* To assign data usage labels with Manage access: [Learn more about Object Level Access Control (OLAC)](/help/using/administration/object-based-access.md)
+* To further personalize the template with Edit content: [Design emails](/help/using/email/get-started-email-design.md)
+* When the content template is ready: [test and validate it](/help/using/content-management/content-templates.md)
+* To build the email content: [Design content from scratch in Journey Optimizer](/help/using/email/content-from-scratch.md)
+* To preview personalized content: [Learn more about preview and test profiles](/help/using/content-management/preview-test.md)
+* To complete the configuration and send the message: [journey](/help/using/building-journeys/journey-gs.md)
+* To complete the configuration and send the message: [campaign](/help/using/campaigns/create-campaign.md)
 
 **Personas:**
 
@@ -80,7 +80,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** From your Adobe Experience Manager homepage, select Outbound Marketing.
 * **Success check:** Once the export is complete, the user interface shows the message "Template "XX" sent successfully to AJO".
-* **Next:** When your content template is ready: test and validate it (content-management/content-templates.md); When your email is ready, to complete the configuration of your journey and activate it to send the message: journey (building-journeys/journey-gs.md)
+* **Next:** When your content template is ready: [test and validate it](/help/using/content-management/content-templates.md); When your email is ready, to complete the configuration of your journey and activate it to send the message: [journey](/help/using/building-journeys/journey-gs.md)
 
 +++
 

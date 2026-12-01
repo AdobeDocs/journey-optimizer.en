@@ -85,16 +85,16 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To work with reusable content components created in Journey Optimizer: Fragments (content-management/fragments.md)
-* To work with reusable sets of journey nodes: Journey Fragments (building-journeys/journey-fragments.md)
-* To create the campaign that receives the Content Fragment: Campaign (campaigns/create-campaign.md)
-* To create the journey that receives the Content Fragment: Journey (building-journeys/journey-gs.md)
-* To test and check your message content: Preview your content using test profiles (content-management/preview.md)
-* After validating the content, to send the campaign: send your campaign (campaigns/review-activate-campaign.md)
-* After validating the content, to publish the journey: publish your journey (building-journeys/publish-journey.md)
-* For AEM Content Fragments in Decisioning with Adobe Experience Manager as a Cloud Service or Managed Services: Get started with Adobe Experience Manager content fragments (integrations/aem-fragments-gs.md)
-* To tie an AEM Content Fragment to a decision item: Tie an AEM Content Fragment to a decision item (experience-decisioning/items.md)
-* To use AEM Content Fragments in a decision policy: Leverage AEM Content Fragments in a decision policy (experience-decisioning/fragments-decision-policies.md)
+* To work with reusable content components created in Journey Optimizer: [Fragments](/help/using/content-management/fragments.md)
+* To work with reusable sets of journey nodes: [Journey Fragments](/help/using/building-journeys/journey-fragments.md)
+* To create the campaign that receives the Content Fragment: [Campaign](/help/using/campaigns/create-campaign.md)
+* To create the journey that receives the Content Fragment: [Journey](/help/using/building-journeys/journey-gs.md)
+* To test and check your message content: [Preview your content using test profiles](/help/using/content-management/preview.md)
+* After validating the content, to send the campaign: [send your campaign](/help/using/campaigns/review-activate-campaign.md)
+* After validating the content, to publish the journey: [publish your journey](/help/using/building-journeys/publish-journey.md)
+* For AEM Content Fragments in Decisioning with Adobe Experience Manager as a Cloud Service or Managed Services: [Get started with Adobe Experience Manager content fragments](/help/using/integrations/aem-fragments-gs.md)
+* To tie an AEM Content Fragment to a decision item: [Tie an AEM Content Fragment to a decision item](/help/using/experience-decisioning/items.md)
+* To use AEM Content Fragments in a decision policy: [Leverage AEM Content Fragments in a decision policy](/help/using/experience-decisioning/fragments-decision-policies.md)
 
 **Personas:**
 
@@ -105,8 +105,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Create your campaign or journey, then select the Personalization icon within any text field to access your AEM Content Fragment.
 * **Success check:** After you select Save, you can test and check your message content in preview.
-* **Previous:** Before adding an AEM Content Fragment to a campaign, create the campaign: Campaign (campaigns/create-campaign.md); Before adding an AEM Content Fragment to a journey, create the journey: Journey (building-journeys/journey-gs.md)
-* **Next:** After you have performed your tests and validated the content of a campaign: send your campaign (campaigns/review-activate-campaign.md); After you have performed your tests and validated the content of a journey: publish your journey (building-journeys/publish-journey.md)
+* **Previous:** Before adding an AEM Content Fragment to a campaign, create the campaign: [Campaign](/help/using/campaigns/create-campaign.md); Before adding an AEM Content Fragment to a journey, create the journey: [Journey](/help/using/building-journeys/journey-gs.md)
+* **Next:** After you have performed your tests and validated the content of a campaign: [send your campaign](/help/using/campaigns/review-activate-campaign.md); After you have performed your tests and validated the content of a journey: [publish your journey](/help/using/building-journeys/publish-journey.md)
 
 +++
 

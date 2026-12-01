@@ -80,10 +80,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To have an administrator configure and activate integrations (endpoint, authentication, policies, response payload, and activation): Work with Integrations (integrations/integrations.md)
-* For the integration attributes specified during configuration: configuration (integrations/integrations.md)
-* For the Text or HTML Components where you add personalization: Use Email Designer content components (email/content-components.md)
-* For the Target Delivery API configuration sample: Adobe Target Recommendations (integrations/vendor-integration.md)
+* To have an administrator configure and activate integrations (endpoint, authentication, policies, response payload, and activation): [Work with Integrations](/help/using/integrations/integrations.md)
+* For the Text or HTML Components where you add personalization: [Use Email Designer content components](/help/using/email/content-components.md)
+* For the Target Delivery API configuration sample: [Adobe Target Recommendations](/help/using/integrations/vendor-integration.md)
 
 **Personas:**
 
@@ -94,7 +93,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Access your campaign content and select Add personalization from your Text or HTML Components.
 * **Success check:** Your integration personalization is now successfully applied to your content.
-* **Previous:** Before you use external integrations in your content, confirm an administrator has configured and activated each integration: Work with Integrations (integrations/integrations.md)
+* **Previous:** Before you use external integrations in your content, confirm an administrator has configured and activated each integration: [Work with Integrations](/help/using/integrations/integrations.md)
 
 +++
 

@@ -61,16 +61,15 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To access the content of an email in a journey or campaign and open the Email Designer: Get started with email design (email/get-started-email-design.md)
-* To add an email to a campaign: add an email (email/create-email.md)
-* To go through the Edit content screen of the campaign email: Edit content screen (email/create-email.md)
-* For GenStudio experiences created without a Journey Optimizer template: compatibility mode (email/existing-content.md)
-* To edit the imported email: email content editing tools (email/content-from-scratch.md)
-* To add personalization to the imported email: personalization fields (personalization/personalize.md)
-* To use experimentation from the campaign summary page: Learn how to create a content experiment (content-management/content-experiment.md)
-* To activate the campaign: activate (campaigns/review-activate-campaign.md)
-* To track how the campaign treatments are performing: experimentation campaign report (reports/campaign-global-report-cja-experimentation.md)
-* To interpret the results of the experiment: Get started with content experiments (content-management/get-started-experiment.md)
+* To access the content of an email in a journey or campaign and open the Email Designer: [Get started with email design](/help/using/email/get-started-email-design.md)
+* To add an email to a campaign: [add an email](/help/using/email/create-email.md)
+* For GenStudio experiences created without a Journey Optimizer template: [compatibility mode](/help/using/email/existing-content.md)
+* To edit the imported email: [email content editing tools](/help/using/email/content-from-scratch.md)
+* To add personalization to the imported email: [personalization fields](/help/using/personalization/personalize.md)
+* To use experimentation from the campaign summary page: [Learn how to create a content experiment](/help/using/content-management/content-experiment.md)
+* To activate the campaign: [activate](/help/using/campaigns/review-activate-campaign.md)
+* To track how the campaign treatments are performing: [experimentation campaign report](/help/using/reports/campaign-global-report-cja-experimentation.md)
+* To interpret the results of the experiment: [Get started with content experiments](/help/using/content-management/get-started-experiment.md)
 
 **Personas:**
 
@@ -81,7 +80,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner, Intermediate
 * **First minimal step:** In the Email Designer, select Export HTML from the More button.
 * **Success check:** The selected content displays in the Email Designer.
-* **Next:** To activate the campaign once you have saved your changes: activate (campaigns/review-activate-campaign.md); After running the experiment, to track how your campaign treatments are performing: experimentation campaign report (reports/campaign-global-report-cja-experimentation.md)
+* **Next:** To activate the campaign once you have saved your changes: [activate](/help/using/campaigns/review-activate-campaign.md); After running the experiment, to track how your campaign treatments are performing: [experimentation campaign report](/help/using/reports/campaign-global-report-cja-experimentation.md)
 
 +++
 
