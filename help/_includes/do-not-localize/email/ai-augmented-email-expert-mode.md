@@ -9,59 +9,67 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to use the advanced HTML editor (expert mode) in the Email Designer to view and edit the raw HTML source of email content, including its guardrails and how to switch back to Desktop view to preview and save.
+* **TL;DR:** The advanced HTML editor is an expert mode that lets you view and edit the raw HTML source of email content directly in the Email Designer, and switch back to Desktop view to preview and save.
 
 **Intents:**
 
-* View and edit the raw HTML source of email content directly in the Email Designer
-* Insert advanced expressions, such as conditions, directly in the source
-* Open the advanced HTML editor using the HTML button in the top-right corner
-* Understand the guardrails that apply when editing HTML in expert mode
-* Switch back to Desktop (visual) view to re-render, preview, and save content
+* Open the advanced HTML editor with the HTML button in the top-right corner of the Email Designer.
+* View and edit the raw HTML source of email content when designing an email for a journey or a campaign, or when editing an email content template.
+* Insert advanced expressions, such as conditions, directly in the HTML source of email content.
+* Toggle between HTML view and Desktop (visual) view at any time while editing email content.
+* Switch back to Desktop view to preview email content and save the changes made in the advanced HTML editor.
 
 **Glossary:**
 
-* **Advanced HTML editor**: An expert mode that lets you view and edit the raw HTML source of email content directly in the Email Designer, whether designing an email for a journey or campaign or editing an email content template *(product-specific)*
-* **Desktop view**: The visual view of the Email Designer where content is re-rendered so you can preview it and save your changes *(product-specific)*
-* **[!UICONTROL Code your own] mode**: A separate Email Designer mode in which you cannot switch back to the visual editor; once chosen, you stay in code-only editing *(product-specific)*
+* **Advanced HTML editor** *(product-specific)*: An expert mode of the Email Designer that lets you view and edit the raw HTML source of email content.
+* **Desktop view** *(product-specific)*: The visual view of the Email Designer. When you switch back to Desktop view from the advanced HTML editor, the content is re-rendered so you can check how it looks and continue editing in either view.
+* **Code your own mode** *(product-specific)*: A mode of the Email Designer in which you cannot switch back to the visual editor: once you choose that path, you stay in code-only editing.
 
 **Guardrails:**
 
-* This capability is available in Limited Availability; contact your Adobe representative to gain access.
-* The advanced HTML editor does not validate your code; it does not check syntax errors or broken layouts.
-* Future system updates may overwrite changes you make to default markup, so your changes may not persist.
-* The Adobe support team cannot troubleshoot or resolve issues caused by custom code and manual changes; keep a backup of your content in case you need to revert.
-* You cannot simulate content in advanced HTML view; switch to Desktop view to preview your content.
-* You cannot save in advanced HTML view; switch back to Desktop view when you are ready to save.
-* The first-time warning appears only the first time you open the advanced HTML editor and resets each month.
-* Your edits are preserved when you switch views.
+* The advanced HTML editor does not validate your code: it does not check syntax errors or broken layouts. Review your content carefully before saving.
+* Future system updates may overwrite changes you make to default markup. Your changes may not persist.
+* The Adobe support team cannot troubleshoot or resolve issues caused by custom code and manual changes. Keep a backup of your content in case you need to revert.
+* You cannot simulate content in advanced HTML view.
+* You cannot save in advanced HTML view.
+
+**Prerequisites and permissions:**
+
+* The advanced HTML editor is available in Limited Availability. Contact your Adobe representative to gain access.
 
 **Terminology:**
 
-* Canonical name: advanced HTML editor — Acronym: n/a — variants: expert mode, advanced HTML view, HTML view
-* Synonyms: "advanced HTML view" = "HTML view"
-* Do not confuse: "advanced HTML editor" (toggle between HTML view and Desktop view at any time) ≠ "[!UICONTROL Code your own] mode" (code-only, cannot switch back to the visual editor)
+* Canonical name: Advanced HTML editor — variants: advanced HTML view, HTML view
+* Canonical name: Desktop view — variants: visual view, visual (Desktop) view
 
 **FAQ:**
 
-* **Q: Can I save while in advanced HTML view?** — No. You cannot save in advanced HTML view; switch back to Desktop view to save your changes.
-* **Q: Can I simulate content in advanced HTML view?** — No. Switch to Desktop view to preview your content.
-* **Q: Does the advanced HTML editor validate my code?** — No. It does not check syntax errors or broken layouts, so review your content carefully before saving.
-* **Q: Are my edits lost when I switch views?** — No. Your edits are preserved when you switch between views.
-* **Q: Is the advanced HTML editor the same as [!UICONTROL Code your own] mode?** — No. The advanced HTML editor lets you toggle between HTML view and Desktop view at any time, whereas [!UICONTROL Code your own] mode keeps you in code-only editing with no way back to the visual editor.
+* **Can I save my changes in advanced HTML view?** No. Switch back to Desktop view when you are ready to save your changes.
+* **Can I preview my content in advanced HTML view?** No. You cannot simulate content in advanced HTML view. Switch to Desktop view to preview your content.
+* **Are my edits kept when I switch views?** Yes. Your edits are preserved when you switch views.
+* **Does the advanced HTML editor check my HTML and CSS code?** No. There is no syntax validation process. Make sure to enter correct HTML and CSS code.
+* **When is the warning message displayed?** The warning message is displayed the first time you open the advanced HTML editor, and it resets each month. Review it carefully and select OK to continue.
+* **How is the advanced HTML editor different from Code your own mode?** The advanced HTML editor lets you toggle between HTML view and Desktop (visual) view at any time. In Code your own mode, you cannot switch back to the visual editor.
+
+**Related pages:**
+
+* To learn about the Email Designer: Get started with the Email Designer (email/get-started-email-design.md)
+* To design an email for a journey or a campaign: designing an email (email/content-from-scratch.md)
+* To create or edit an email from a journey or campaign: create or edit an email (email/create-email.md)
+* To open or create an email content template: Create content templates (content-management/create-content-templates.md)
+* To learn about the code editor and Code your own mode: Code your own email content (email/code-content.md)
 
 **Personas:**
 
-* **marketer:** Can view and edit the raw HTML source of email content in the Email Designer, for a journey, campaign, or template. Can insert advanced expressions, such as conditions, directly in the source, and select the HTML button in the top-right corner to open the editor. The page states that you cannot save or simulate content in advanced HTML view, so switch to Desktop view to save your changes. Where: "Switch to advanced HTML view".
+* **marketer:** Can open the advanced HTML editor with the HTML button in the top-right corner of the Email Designer. Can add the desired changes to the HTML source of email content. Can switch back to Desktop view to preview the content and save the changes. The page states that content simulation and saving are not available in advanced HTML view. Where: "Switch to advanced HTML view".
 
 **Onboarding:**
 
 * **Level:** Experienced
-* **First minimal step:** Select the HTML button in the top-right corner of the screen.
-* **Success check:** Your edits are preserved when you switch views.
-* **Previous:** Design an email for a journey or campaign in the Email Designer: Design content from scratch in Journey Optimizer (email/content-from-scratch.md); Create or edit an email from a journey or campaign: Create an email (email/create-email.md)
-* **Next:** Learn about Code your own mode, which does not allow switching back to the visual editor: Code your own email content (email/code-content.md)
+* **First minimal step:** Open the email or template you want to edit in the Email Designer.
+* **Success check:** The advanced HTML editor displays.
+* **Previous:** To open the email you want to edit from a journey or campaign before switching to advanced HTML view: create or edit an email (email/create-email.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: ea5d1d24 -->
+<!-- ai-section-version: 1 | source-hash: 0f84b7b8 -->

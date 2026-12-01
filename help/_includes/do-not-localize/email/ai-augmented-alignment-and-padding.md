@@ -9,52 +9,53 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to adjust the vertical alignment and padding of columns in a structure component in the Email Designer, and how to locate and fix residual fragment padding for correct mobile rendering using breadcrumb navigation.
+* **TL;DR:** This page explains how to adjust the vertical alignment and padding of columns in a structure component in the Email Designer, and how to identify and edit leftover padding in fragments for correct mobile alignment.
 
 **Intents:**
 
-* Adjust vertical alignment (Top, Middle, Bottom) of a column in a structure component
-* Set padding for all sides, or different padding per side, of a column
-* Fine-tune padding by breaking synchronization with the lock icon
-* Identify and remove hidden or residual fragment padding affecting mobile rendering
+* Select a structure component directly in the email or using the Navigation tree available in the left-hand menu.
+* Select the column to edit from the toolbar with Select a column, or from the structure tree, to display its editable parameters in the Styles tab.
+* Set the vertical alignment of a column to Top, Middle or Bottom under Alignment.
+* Define the padding of a column for all sides under Padding, or select Different padding for each side to fine tune the padding.
+* Identify and edit leftover padding in a fragment by selecting each parent structure or column of the fragment and reviewing its Padding settings in the Styles tab.
 
 **Glossary:**
 
-* **Alignment**: A Styles-tab setting for a column, with options Top, Middle, or Bottom *(product-specific)*
-* **Padding**: A Styles-tab setting defining padding for all sides of a column, with an option for Different padding for each side *(product-specific)*
-* **Navigation tree**: The left-hand menu used to select a structure component or column *(product-specific)*
-* **Breadcrumb navigation**: Used to select each parent structure or column within a fragment to locate hidden padding or margin specific to mobile devices *(product-specific)*
-
-**Guardrails:**
-
-* Residual or hidden fragment padding is particularly common when fragments have been unlocked or when inheritance has been broken, as leftover styling can remain in the underlying column or text components.
-* Accumulated styling from repeatedly inserting and removing fragments is expected behavior; verify padding values using breadcrumb navigation, especially when targeting mobile devices.
-* For Gmail on Android, use column padding rather than large fixed margins, and use a smaller image width, because Gmail on Android often renders oversized images and margins incorrectly.
+* **Residual padding:** Hidden or leftover padding in a fragment in the Email Designer that affects mobile rendering differently than desktop. Leftover styling can remain in the underlying column or text components of the fragment.
+* **Different padding for each side** *(product-specific)*: A setting under Padding that you select if you want to fine tune the padding.
 
 **Terminology:**
 
-* Canonical name: Vertical alignment and padding — Acronym: n/a — variants: alignment and padding, column padding
-* Synonyms: "Different padding for each side" = "fine tune the padding"
-* Do not confuse: "Alignment" (Top/Middle/Bottom vertical positioning) ≠ "Padding" (space on the sides of a column)
+* Canonical name: structure component — variants: structure
+* Canonical name: vertical alignment — variants: Alignment
 
 **FAQ:**
 
-* **Q: What vertical alignment options are available for a column?** — Top, Middle, or Bottom.
-* **Q: How do I set different padding on each side of a column?** — Select Different padding for each side and click the lock icon to break synchronization.
-* **Q: Why does my fragment have extra padding on mobile but not desktop?** — Leftover styling can remain when fragments are unlocked or inheritance is broken; use the Navigation tree or breadcrumb to select parent structures/columns and remove or readjust the padding.
-* **Q: How should I handle images and dividers for Gmail on Android?** — Use column padding rather than large fixed margins and a smaller image width, since Gmail on Android often renders oversized images and margins incorrectly.
+* **How do I change the vertical alignment of a column in a structure component?** Select the column, then under Alignment, select Top, Middle or Bottom.
+* **Can I define a different padding for each side of a column?** Yes. Under Padding, select Different padding for each side if you want to fine tune the padding, and select the lock icon to break synchronization.
+* **When is hidden or residual padding common in fragments?** It is particularly common when fragments have been unlocked or when inheritance has been broken, as leftover styling can remain in the underlying column or text components. This behavior is also expected when fragments are repeatedly inserted and removed, as styling rules can accumulate.
+* **Where do I review the padding of an element selected in a fragment?** In the Styles tab on the right, review the Padding settings and remove or readjust the padding as needed to achieve correct mobile alignment.
+* **What do I do if alignment issues persist when reusing fragments?** Repeat the process for other columns or text components within the fragment.
+
+**Best practices:**
+
+* When designing email content for Gmail on Android devices, ensure that images and dividers use column padding rather than large, fixed margins. Gmail on Android often renders oversized images and margins incorrectly, causing layout overflow or reduced divider lines. Use a smaller image width or rely on column-based padding for consistent display.
+* Always verify padding values in fragments using the breadcrumb navigation, especially when targeting mobile devices.
+
+**Related pages:**
+
+* For fragments in the Email Designer: Get started with fragments (content-management/fragments.md)
+* For fragments whose inheritance has been broken: Use visual fragments (email/use-visual-fragments.md)
 
 **Personas:**
 
-* **marketer:** Can select a column in a structure component using the Navigation tree and adjust its alignment to Top, Middle or Bottom in the Styles tab. Can set padding for all sides, select Different padding for each side, and use breadcrumb navigation to remove residual fragment padding affecting mobile rendering. The page states that accumulated styling from repeatedly inserting and removing fragments is expected behavior. Where: "Adjust vertical alignment & padding".
+* **marketer:** Can select a column of a structure component with Select a column and set its vertical alignment to Top, Middle or Bottom under Alignment. Can define the padding for all sides under Padding, or select Different padding for each side to fine tune the padding. Can remove or readjust the Padding settings of each parent structure or column of a fragment in the Styles tab. Where: "Intents".
 
 **Onboarding:**
 
 * **Level:** Beginner, Intermediate
 * **First minimal step:** Select the structure component directly in the email or using the Navigation tree available in the left-hand menu.
-* **Success check:** The editable parameters for that column are displayed in the Styles tab.
-* **Previous:** Working with fragments in the Email Designer: Get started with fragments (content-management/fragments.md); Breaking inheritance on a fragment: Use visual fragments (email/use-visual-fragments.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: b3a152e8 -->
+<!-- ai-section-version: 1 | source-hash: f4d0d007 -->

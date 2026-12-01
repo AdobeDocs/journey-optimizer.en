@@ -9,63 +9,84 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to define personalized values for dynamic subdomains, header parameters, and URL tracking parameters at the email channel configuration level, and how to view and check those settings in a campaign or journey.
+* **TL;DR:** Journey Optimizer lets you define personalized values for subdomains, headers and URL tracking parameters when creating email configurations, and lets you view and check these settings in a campaign or a journey.
 
 **Intents:**
 
-* Set up dynamic subdomains based on conditions in an email channel configuration
-* Personalize email header parameters in a configuration
-* Personalize URL tracking parameters in a configuration
-* View read-only configuration details from within a campaign or journey
-* Check a personalized configuration for errors using content simulation
+* Set up dynamic subdomains in an email channel configuration, each associated with a condition defined in the personalization editor (for example `Country` equals `US`).
+* Personalize the header parameters of an email configuration with profile attributes and helper functions.
+* Personalize URL tracking parameters with profile attributes, in addition to contextual attributes.
+* Display the configuration details of a configuration with personalized settings from a campaign or a journey.
+* Check an email that uses a personalized configuration for errors with the dynamic settings, using a test profile.
 
 **Glossary:**
 
-* **Dynamic Subdomain**: A configuration option that lets you set up multiple sending subdomains selected by conditions defined in the personalization editor, instead of creating a separate configuration per case *(product-specific)*
-* **Header parameters / Sender headers**: Configuration fields (for example From and Reply to names and emails) that can be given personalized values *(product-specific)*
-* **URL tracking parameters**: Configuration-level parameters that are automatically appended to the end of content URLs and can be personalized with profile attributes *(product-specific)*
-* **Simulate content**: The action to test content variations with sample input data or AI auto-generation *(product-specific)*
-* **Simulate content (AEP profiles)**: The option (from the Simulate content dropdown) to preview content with test profiles *(product-specific)*
+* **Dynamic subdomains** *(product-specific)*: Several sending subdomains set up in a single email configuration, each one selected based on a condition that you define using the personalization editor. Once one or more dynamic subdomains are added, all URLs (resource URL, mirror page URL and tracking URL), the unsubscribe URL, and the From email and Error email suffixes are populated based on the resolved dynamic subdomain for the configuration.
+* **Delivery settings** *(product-specific)*: The window opened with View configuration details, which displays all the configuration settings, including the dynamic subdomains and personalized header parameters. All information on this screen is read-only.
+* **Simulate content** *(product-specific)*: Tests content variations with sample input data or AI auto-generation.
+* **Simulate content (AEP profiles)** *(product-specific)*: Selected from the Simulate content dropdown to preview the content with test profiles.
 
 **Guardrails:**
 
-* You can add up to 50 dynamic subdomains per configuration.
+* You can add up to 50 dynamic subdomains in an email configuration.
+* Certain subdomains are currently unavailable for selection as a dynamic subdomain due to pending feedback loop registration, which may take up to 10 business days.
 * All Header parameters and optional Sender headers fields can be personalized, except the Error email prefix field.
-* When editing an email configuration, you cannot add new profile attributes to header parameters — you must create a new channel configuration instead.
-* For header personalization, only Profile attributes and Helper functions can be selected.
-* If you disable the Dynamic Subdomain option after setting up dynamic subdomains, all dynamic values are removed; select a subdomain and submit the configuration for the change to take effect.
-* Certain subdomains may be unavailable for selection due to pending feedback loop registration, which may take up to 10 business days.
-* If a subdomain does not resolve for a selected test profile, or a profile has no value for a required header parameter, the email is not sent to that test profile.
-* When dynamic subdomains are configured, the From email and Error email suffixes are populated from the resolved dynamic subdomain; Sender email, when set, is a full address and is not built from that subdomain suffix.
+* When editing an email configuration, you cannot add new profile attributes to header parameters; you must create a new channel configuration instead.
+* In the personalization editor for header parameters, you can only select Profile attributes and Helper functions.
+* Sender email, when set, is a full address and is not built from the dynamic subdomain suffix.
+* If you set up dynamic subdomains and then disable the Dynamic Subdomain option, all dynamic values are removed. Select a subdomain and submit the configuration for the changes to take effect.
 
 **Terminology:**
 
-* Canonical name: Personalize email configuration settings — Acronym: n/a — variants: surface personalization, dynamic subdomains, personalized header, personalized URL tracking
-* Synonyms: "Simulate content (AEP profiles)" = "preview with test profiles"
-* Do not confuse: "Simulate content" (test content variations with sample input data or AI auto-generation) ≠ "Simulate content (AEP profiles)" (preview using test profiles)
-* Do not confuse: "From email / Error email suffixes" (built from the resolved dynamic subdomain) ≠ "Sender email" (a full address, not built from that suffix)
+* Canonical name: Adobe Experience Platform — Acronym: AEP — variants: Platform
+* Canonical name: email channel configuration — variants: email configuration, channel configuration, configuration
 
 **FAQ:**
 
-* **Q: How many dynamic subdomains can a configuration have?** — Up to 50.
-* **Q: Which header field cannot be personalized?** — The Error email prefix field; all other Header parameters and optional Sender headers fields can be personalized.
-* **Q: Can I add a new profile attribute to header parameters when editing a configuration?** — No; you must create a new channel configuration instead.
-* **Q: What happens if I disable the Dynamic Subdomain option?** — All dynamic values are removed; select a subdomain and submit the configuration for the change to take effect.
-* **Q: How do I check a personalized configuration for errors?** — Preview the content using Simulate content, or Simulate content then Simulate content (AEP profiles) with a test profile; view details on the read-only Delivery settings screen.
-* **Q: Why might a subdomain not resolve for a test profile?** — The profile has no value for the attribute used in the conditions (for example Country), or its value is not associated with any subdomain in the configuration; in that case the email is not sent to that test profile.
+* **How many dynamic subdomains can I add to an email configuration?** You can add up to 50 items.
+* **Why can I not select some subdomains as dynamic subdomains?** Certain subdomains are currently unavailable due to pending feedback loop registration, which may take up to 10 business days. Once complete, you can choose from all available subdomains.
+* **Which header fields can be personalized?** All Header parameters and optional Sender headers fields, except the Error email prefix field.
+* **Can I add new profile attributes to header parameters when editing an email configuration?** No. You must create a new channel configuration instead.
+* **What happens to the personalized URL tracking parameter when the email is sent?** It is automatically appended to the end of the URL, and you can capture it in web analytics tools or in performance reports.
+* **What happens if I disable the Dynamic Subdomain option after setting up dynamic subdomains?** All dynamic values are removed. Select a subdomain and submit the configuration for the changes to take effect.
+
+**Troubleshooting:**
+
+* **The subdomain did not resolve for the selected test profile:** For example, the configuration uses several sending subdomains corresponding to different countries, but the selected profile has no value defined for the `Country` attribute, or the attribute is set to `France` but this value is not associated with any subdomain in that configuration. The email is not sent to the selected test profile.
+* **The selected profile has no associated values for one or more header parameters:** The email is not sent to the selected test profile. To avoid this type of error, make sure the header parameters you define use personalized attributes with values for most of your profiles. Missing values can impact your email deliverability.
+* When an error is displayed during the preview with a test profile, select View configuration details and check the Delivery settings screen for the error details.
+
+**Examples:**
+
+* Dynamic subdomains: with legal constraints to send messages from a dedicated email address per country, set up one subdomain specific to US, one specific to UK, and so on, then create a single configuration with several sending subdomains instead of multiple configurations. All recipients based in the US receive messages using the subdomain selected for the condition `Country` equals `US`.
+* Header personalization for multiple brands: a single configuration with personalized values for the email headers makes sure that emails from each brand use the correct From names and emails, and that the Reply to names and emails correspond to the correct brand.
+* Header personalization in a journey: for emails sent on behalf of a relationship manager whose details are stored in the customer profile, the email header (sender name, sender email, reply to address) can be personalized with the relationship manager's parameters, taken from the profile attributes.
+
+**Related pages:**
+
+* To set up the subdomains to use for sending emails before creating a configuration: Subdomain delegation in Journey Optimizer (configuration/about-subdomain-delegation.md)
+* To create, edit or submit a channel configuration: Set up channel configurations (configuration/channel-surfaces.md)
+* To define conditions and select attributes: personalization editor (personalization/personalization-build-expressions.md)
+* For feedback loop registration and deliverability: feedback loop (reports/deliverability.md)
+* To define all other email settings, including the unsubscribe URL: email settings (email/email-settings.md)
+* To define header parameters: Configure email header parameters (email/header-parameters.md)
+* For the URL tracking parameters section: Configure URL tracking (email/url-tracking.md)
+* To simulate content variations with sample input data: Learn how to simulate content variations (test-approve/simulate-sample-input.md)
+* To select a test profile for the preview: test profile (content-management/test-profiles.md)
+* To create an email campaign: campaign (campaigns/create-campaign.md)
+* To create a journey: journey (building-journeys/journey-gs.md)
 
 **Personas:**
 
-* **admin:** Can set up dynamic subdomains in an email channel configuration, adding up to 50 dynamic subdomains. Can personalize header parameters and sender headers, except the Error email prefix field. The page states that you cannot add new profile attributes to header parameters when editing a configuration, and must create a new channel configuration instead. Where: "Guardrails".
+* **admin:** Can enable the Dynamic Subdomain option in the Subdomain section of an email channel configuration and add up to 50 dynamic subdomains. Can personalize all Header parameters and optional Sender headers fields, except the Error email prefix field. Can personalize URL tracking parameters with profile attributes, in addition to contextual attributes. The page states that new profile attributes cannot be added to header parameters when editing an email configuration. Where: "Guardrails".
 
 **Onboarding:**
 
 * **Level:** Experienced
-* **First minimal step:** Set up the subdomains you want to use for sending emails according to your use case.
-* **Success check:** Recipients receive messages using the selected subdomain, with URLs such as mirror page, tracking URL, and unsubscribe link populated based on that subdomain.
-* **Previous:** Setting up subdomains before creating an email configuration with dynamic subdomains: Subdomain delegation in [!DNL Journey Optimizer] (configuration/about-subdomain-delegation.md); Creating a channel configuration before personalizing its settings: Set up channel configurations (configuration/channel-surfaces.md)
-* **Next:** Defining other email settings and submitting the configuration after adding personalization: Configure email settings (email/email-settings.md); Checking a personalized configuration for errors by simulating content: Simulate content variations (test-approve/simulate-sample-input.md)
+* **First minimal step:** Before creating a configuration, set up the subdomains you want to use for sending emails according to your use case.
+* **Success check:** The Delivery settings window displays all the configuration settings, including the dynamic subdomains and personalized header parameters.
+* **Next:** To define all other email settings after adding dynamic subdomains: email settings (email/email-settings.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 7d5f8680 -->
+<!-- ai-section-version: 1 | source-hash: 367969e2 -->
