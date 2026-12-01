@@ -70,7 +70,7 @@ Simulated users selected for the simulation appear in the **Test users** section
 A segment-trigger journey that includes one or more unitary events along the path. You first trigger simulated users to enter the simulation and then trigger events for the users that wait at an event node.
 Simulated users selected for the simulation and configured events will be visible respectively in the Test users and Test events sections. The Test events section will not be visible until a simulated user enters the journey.
 
-![Simulation panel for a batch journey with read audience only](assets/simulate-batch-2.png)
+![Simulation panel for a batch journey with a read audience and unitary events](assets/simulate-batch-2.png)
 
 +++
 
@@ -79,7 +79,7 @@ Simulated users selected for the simulation and configured events will be visibl
 The journey starts with a unitary event, not a read audience. A simulated user does not enter the journey until that start event is fired for them.
 Simulated users selected for the simulation and configured events will be visible respectively in the **Test users** and **Test events** sections. The **Test users** section does not include an action to trigger a simulated user into the journey. You trigger entry from **Test events**.
 
-![Simulation panel for a batch journey with read audience only](assets/simulate-batch-3.png)
+![Simulation panel for a unitary journey](assets/simulate-batch-3.png)
 
 +++
 
@@ -110,7 +110,7 @@ Some nodes prevent **[!UICONTROL Simulation]** from starting. Others run in simu
 | Business Events | You cannot run journeys that start with a business event in **[!UICONTROL Simulation]**. |
 | Inbound channels | You cannot run journeys that include an inbound channel node in **[!UICONTROL Simulation]**. |
 | Dataset Lookup | **[!UICONTROL Simulation]** does not support customer dataset lookups by key. Remove or change this activity before you run a simulation. |
-| **[!UICONTROL Optimize]** activity | **[!UICONTROL Optimize]** methods behave as follows:<br><br>**[!UICONTROL Targeting rule]**: AI evaluates the configured rule against the simulated user's profile attributes to select the branch.<br><br>**[!UICONTROL Experiment]** (Path Experimentation): Routing is handled by Decisioning, for any split even a 50/50 split or a 10% holdout. Assignment is random and non-deterministic per simulated user, so a small batch, for example 5 users even AI-generated ones in **[!UICONTROL Quick simulation]**, is not guaranteed to cover every treatment, they could all land on the same one by chance. This differs from **[!UICONTROL Percentage split]** below.<br><br>**[!UICONTROL Percentage split]**: AI creates one simulated user per branch, not according to branch percentages. At runtime, live evaluation picks the branch and it may differ from the generated path. You cannot mock a branch choice. To steer users, rely on branch order on the canvas. The top branch is always chosen.<br><br>**[!UICONTROL Time condition]**: Conditions apply at runtime as in a live journey. For example, a window from 8:00 to 20:00 only lets users through while simulation runs inside that window. You cannot mock execution time. Set the condition to match the current time when you test.<br><br>**[!UICONTROL Date condition]**: Conditions apply at runtime as in a live journey. For example, a date of June 8, 2026 only lets users through when simulation runs on that date. You cannot mock execution date. Set the condition to the current date when you test.<br><br>**[!UICONTROL Profile cap]**: Caps are not enforced during simulation. AI creates one simulated user per branch. You cannot mock a branch choice. To steer users, rely on branch order on the canvas. The top branch is always chosen. |
+| **[!UICONTROL Optimize]** activity | **[!UICONTROL Optimize]** methods behave as follows:<br><br>**[!UICONTROL Targeting rule]**: AI evaluates the configured rule against the simulated user's profile attributes to select the branch.<br><br>**[!UICONTROL Experiment]** (Path Experimentation): Routing is handled by Decisioning, for any split even a 50/50 split or a 10% holdout. Assignment is random and non-deterministic per simulated user, so a small batch, for example 5 users even AI-generated ones in **[!UICONTROL Quick simulation]**, is not guaranteed to cover every treatment; they could all land on the same one by chance. This differs from **[!UICONTROL Percentage split]** below.<br><br>**[!UICONTROL Percentage split]**: AI creates one simulated user per branch, not according to branch percentages. At runtime, live evaluation picks the branch and it may differ from the generated path. You cannot mock a branch choice. To steer users, rely on branch order on the canvas. The top branch is always chosen.<br><br>**[!UICONTROL Time condition]**: Conditions apply at runtime as in a live journey. For example, a window from 8:00 to 20:00 only lets users through while simulation runs inside that window. You cannot mock execution time. Set the condition to match the current time when you test.<br><br>**[!UICONTROL Date condition]**: Conditions apply at runtime as in a live journey. For example, a date of June 8, 2026 only lets users through when simulation runs on that date. You cannot mock execution date. Set the condition to the current date when you test.<br><br>**[!UICONTROL Profile cap]**: Caps are not enforced during simulation. AI creates one simulated user per branch. You cannot mock a branch choice. To steer users, rely on branch order on the canvas. The top branch is always chosen. |
 | Timeout and error branches | AI does not generate users for activity timeout or error branches. Users only enter those paths if a real timeout or error happens during simulation. |
 | Timeout branch (event activities) | Simulated users are created, but in **[!UICONTROL Manual simulation]** AI does not decide who enters an event timeout branch. Control the path by sending or not sending the event. For example, to test a timeout branch, wait out the configured timeout and do not send the event. **[!UICONTROL Quick simulation]** can send or withhold events automatically to cover timeout branches. |
 | Reaction events | Reaction events run in simulation, but the action must happen in real life. For example, an email **open** reaction requires opening the proof message. You cannot mock reactions in the simulation UI. |
@@ -124,7 +124,7 @@ Some nodes prevent **[!UICONTROL Simulation]** from starting. Others run in simu
 
 +++ Decisioning behavior
 
-The following Decisioning element are supported:
+The following Decisioning elements are supported:
 
 | Decisioning element | Notes |
 | -- | -- |
@@ -133,7 +133,7 @@ The following Decisioning element are supported:
 | Eligibility audience | Supported when the audience is added to the simulated user's profile. |
 | Ranking by offer priority | Supported. Profile attributes are not involved. |
 | Ranking by formula | Supported. The formula can use profile attributes. |
-| Ranking by **[!UICONTROL AI Model - Auto]** | Supported. Ranking is based only on the offer and the configured dataset, profile attributes are not involved. Requires the necessary data to be present in the configured dataset. |
+| Ranking by **[!UICONTROL AI Model - Auto]** | Supported. Ranking is based only on the offer and the configured dataset; profile attributes are not involved. Requires the necessary data to be present in the configured dataset. |
 | Ranking by **[!UICONTROL AI Model - Personalization]** | Supported. The audience is considered for ranking, not for eligibility. Because ranking is AI-driven, returned offers may vary between simulation runs. |
 
 +++

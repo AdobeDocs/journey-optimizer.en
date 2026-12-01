@@ -41,4 +41,14 @@ For complete understanding, this information should be combined with the documen
 * **Q: Which profile field stores the individual's time zone?** — The `timeZone` field within the Preference Details field group in the profile schema.
 * **Q: Can I set the journey's start and end dates to a specific time zone?** — No. Journey start and end dates are automatically associated with the instance's time zone and cannot be linked to a custom time zone.
 
+**Personas:**
+
+* **marketer:** Can select a fixed time zone in the Journey Properties pane, which is the same for all individuals entering the journey. Can check Use Profile time zone in waits and conditions in Properties if the entry event of the journey has a namespace. The page states that this option is not checked by default, and that the time zone field applies to profiles without a defined time zone. Where: "Time zone management".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Select the pencil icon in the top-right of the screen to access the journey properties.
+* **Next:** To define a time zone in the properties of your journey: Define your journey's properties (building-journeys/journey-properties.md); To read about the time condition, an activity that uses the journey time zone: Time condition (building-journeys/conditions.md)
+
 +++

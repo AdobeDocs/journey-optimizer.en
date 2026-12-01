@@ -70,6 +70,17 @@ For complete understanding, this information should be combined with the documen
 * Troubleshooting a live journey execution: Troubleshoot your live journey execution (building-journeys/troubleshooting-execution.md)
 * Journey error codes: Error codes reference (building-journeys/error-codes-reference.md)
 
+**Personas:**
+
+* **marketer:** Can debug inbound actions, such as in-app, web, and code-based experiences, when inbound content is missing or still received after a profile exits the journey. Can use an Assurance session to check the In-App Messaging section and the Qualified Activities and Unqualified Activities sections of the Edge Delivery view. Can check, in the Edge and Hub views of a profile, whether the joai segment ID in `segmentMembership` is present and in realized status. Can contact Adobe Customer Care or an Adobe representative if the expected behavior is still not seen after waiting 30 to 60 minutes. The page states that propagation from the Hub to the Edge and ingestion into the Hub profile can each take up to 15-30 minutes. Where: "Intents".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Set up an Assurance session.
+* **Success check:** The Edge activity of the inbound action is listed in the Qualified Activities section, so the profile qualified and the content should be returned.
+* **Next:** To learn more about Real-time Customer Profiles when browsing to a profile using namespace and ID: Real-time Customer Profiles (audience/get-started-profiles.md)
+
 +++
 
 <!-- ai-section-version: 1 | source-hash: 34e1a6d7 -->
