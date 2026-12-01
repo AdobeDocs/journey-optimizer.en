@@ -1,7 +1,7 @@
 ---
 solution: Journey Optimizer
 product: journey optimizer
-title: Troubleshoot Decisioning
+title: Understand and troubleshoot item selection
 description: Learn how eligibility, capping, ranking, and fallback items decide which decision items a profile receives, and find out why an item was or was not shown.
 feature: Decisioning
 topic: Personalization
@@ -9,7 +9,7 @@ role: User
 level: Intermediate
 keywords: decisioning, eligibility, audience, decision rule, capping, ranking, fallback, troubleshooting, decision policy
 ---
-# Troubleshoot Decisioning {#decisioning-troubleshooting}
+# Understand and troubleshoot item selection {#decisioning-troubleshooting}
 
 >[!BEGINSHADEBOX]
 

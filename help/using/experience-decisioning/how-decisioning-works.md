@@ -25,7 +25,7 @@ Behind every decision are five questions. Here are the objects that answer them:
 
 ![Diagram of the five questions behind every decision and the objects that answer them. Who qualifies, and how often? The profile and context data, audiences, decision rules, and capping rules. What can be shown? Decision items and collections. How are items chosen? Ranking methods, selection strategies, and the decision policy. Where is it delivered? Channel configurations, placements (email only), and the content of campaigns and journeys. Why: is it working? Decision events and reports.](assets/decisioning-five-questions.png){zoomable="yes"}
 
-This page is a concept guide. It explains what each object that the decision engine works with is for, how the objects connect, and what the engine does when a profile needs content. It does not describe how to create the objects in the interface. To find out why an item was or was not selected, see [Troubleshoot Decisioning](decisioning-troubleshooting.md).
+This page is a concept guide. It explains what each object that the decision engine works with is for, how the objects connect, and what the engine does when a profile needs content. It does not describe how to create the objects in the interface. To find out why an item was or was not selected, see [Understand and troubleshoot item selection](decisioning-troubleshooting.md).
 
 To set up Decisioning, use [Get started with Decisioning](gs-experience-decisioning.md#prerequisites). It is a task guide that lists the permissions you need and the order in which to create the objects, and it links to the procedure for each one.
 
@@ -127,7 +127,7 @@ To learn about the benefits of Decisioning and the migration tooling, see [Benef
 ## Learn more {#learn-more}
 
 * [Get started with Decisioning](gs-experience-decisioning.md)
-* [Troubleshoot Decisioning](decisioning-troubleshooting.md)
+* [Understand and troubleshoot item selection](decisioning-troubleshooting.md)
 * [Decisioning FAQ](decisioning-faq.md)
 * [Decisioning guardrails & limitations](decisioning-guardrails.md)
 * [Coworker for Decisioning](experience-decisioning-coworker-skills.md)
