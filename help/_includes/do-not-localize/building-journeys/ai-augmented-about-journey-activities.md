@@ -53,27 +53,27 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Events configured by the technical user: Work with journey events (event/about-events.md)
-* Event activity available in the first category of the palette: General events (building-journeys/general-events.md)
-* Event activity available in the first category of the palette: Reaction (building-journeys/reaction-events.md)
-* Event activity available in the first category of the palette: Audience Qualification (building-journeys/audience-qualification-events.md)
-* Orchestration activity available from the palette: Optimize (building-journeys/optimize.md)
-* Orchestration activity available from the palette: Read Audience (building-journeys/read-audience.md)
-* Orchestration activity available from the palette: Wait (building-journeys/wait-activity.md)
-* Orchestration activity available from the palette: Journey Fragments (building-journeys/journey-fragments.md)
-* Orchestration activity available from the palette: Content decision (building-journeys/content-decision.md)
-* Orchestration activity available from the palette: Dataset lookup (building-journeys/dataset-lookup.md)
-* Built-in channel actions available from the Action activity, in the Actions category of the palette: Built-in channel actions (building-journeys/journey-action.md)
-* Activity available in the Actions category of the palette: Custom actions (building-journeys/using-custom-actions.md)
-* Activity available in the Actions category of the palette: Jump (building-journeys/jump.md)
-* Using a third-party system to send messages, you can create a specific custom action: Get started with custom actions (action/action.md)
-* Working with Adobe Campaign and Adobe Journey Optimizer: Adobe Journey Optimizer and Adobe Campaign v7/v8 (action/acc-action.md)
-* Working with Adobe Campaign and Adobe Journey Optimizer: Adobe Journey Optimizer and Adobe Campaign Standard (action/acs-action.md)
-* Set up specific actions to send messages: Adobe Journey Optimizer and Adobe Marketo Engage (action/marketo-engage.md)
-* Override the values of the advanced parameters in some particular contexts: Manage the default execution fields (configuration/primary-email-addresses.md)
-* Alternative path in case of a timeout or an error: Design your journey (building-journeys/using-the-journey-designer.md)
-* Journey validation before testing or publishing: Learn about journey validation (building-journeys/publish-journey.md)
-* Troubleshoot errors in activities and in the journey: Troubleshoot errors before testing your journey (building-journeys/troubleshooting.md)
+* Events configured by the technical user: [Work with journey events](/help/using/event/about-events.md)
+* Event activity available in the first category of the palette: [General events](/help/using/building-journeys/general-events.md)
+* Event activity available in the first category of the palette: [Reaction](/help/using/building-journeys/reaction-events.md)
+* Event activity available in the first category of the palette: [Audience Qualification](/help/using/building-journeys/audience-qualification-events.md)
+* Orchestration activity available from the palette: [Optimize](/help/using/building-journeys/optimize.md)
+* Orchestration activity available from the palette: [Read Audience](/help/using/building-journeys/read-audience.md)
+* Orchestration activity available from the palette: [Wait](/help/using/building-journeys/wait-activity.md)
+* Orchestration activity available from the palette: [Journey Fragments](/help/using/building-journeys/journey-fragments.md)
+* Orchestration activity available from the palette: [Content decision](/help/using/building-journeys/content-decision.md)
+* Orchestration activity available from the palette: [Dataset lookup](/help/using/building-journeys/dataset-lookup.md)
+* Built-in channel actions available from the Action activity, in the Actions category of the palette: [Built-in channel actions](/help/using/building-journeys/journey-action.md)
+* Activity available in the Actions category of the palette: [Custom actions](/help/using/building-journeys/using-custom-actions.md)
+* Activity available in the Actions category of the palette: [Jump](/help/using/building-journeys/jump.md)
+* Using a third-party system to send messages, you can create a specific custom action: [Get started with custom actions](/help/using/action/action.md)
+* Working with Adobe Campaign and Adobe Journey Optimizer: [Adobe Journey Optimizer and Adobe Campaign v7/v8](/help/using/action/acc-action.md)
+* Working with Adobe Campaign and Adobe Journey Optimizer: [Adobe Journey Optimizer and Adobe Campaign Standard](/help/using/action/acs-action.md)
+* Set up specific actions to send messages: [Adobe Journey Optimizer and Adobe Marketo Engage](/help/using/action/marketo-engage.md)
+* Override the values of the advanced parameters in some particular contexts: [Manage the default execution fields](/help/using/configuration/primary-email-addresses.md)
+* Alternative path in case of a timeout or an error: [Design your journey](/help/using/building-journeys/using-the-journey-designer.md)
+* Journey validation before testing or publishing: [Learn about journey validation](/help/using/building-journeys/publish-journey.md)
+* Troubleshoot errors in activities and in the journey: [Troubleshoot errors before testing your journey](/help/using/building-journeys/troubleshooting.md)
 
 **Personas:**
 
@@ -84,7 +84,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner, Intermediate
 * **First minimal step:** To start your journey, drag and drop an event activity.
 * **Success check:** After you define a Label, it adds a suffix to the name that appears under your activity in the canvas.
-* **Next:** To use the built-in channel actions available from the Action activity, in the Actions category of the palette: Built-in channel actions (building-journeys/journey-action.md); Before testing or publishing the journey, select Validate in the journey header and resolve any errors in the Alerts panel: Learn about journey validation (building-journeys/publish-journey.md)
+* **Next:** To use the built-in channel actions available from the Action activity, in the Actions category of the palette: [Built-in channel actions](/help/using/building-journeys/journey-action.md); Before testing or publishing the journey, select Validate in the journey header and resolve any errors in the Alerts panel: [Learn about journey validation](/help/using/building-journeys/publish-journey.md)
 
 +++
 

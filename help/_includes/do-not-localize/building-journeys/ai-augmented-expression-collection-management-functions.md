@@ -59,6 +59,6 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Define a filter on a given collection by using a boolean expression with `<listExpression>.all(<condition>)`.
 * **Success check:** With the LobbyBeacon payload, the result of `count(@event{LobbyBeacon._experience.campaign.message.profile.pushNotificationTokens.all(currentEventField.application.version == "1.0").token}) > 0` is true.
-* **Next:** For more information when checking in a Data Source Condition activity if the result of the `all` function is null or not: Data Source Condition activity (building-journeys/conditions.md)
+* **Next:** For more information when checking in a Data Source Condition activity if the result of the `all` function is null or not: [Data Source Condition activity](/help/using/building-journeys/conditions.md)
 
 +++

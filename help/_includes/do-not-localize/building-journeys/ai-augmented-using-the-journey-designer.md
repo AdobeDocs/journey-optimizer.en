@@ -86,20 +86,18 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For journey validation: Learn about journey validation (building-journeys/publish-journey.md)
-* To run a simulation: Learn how to run a simulation (building-journeys/simulate-journey.md)
-* For events: Learn more about events (event/about-events.md)
-* For the Read Audience activity: Learn more about the Read Audience activity (building-journeys/read-audience.md)
-* To generate and target audiences in Journey Optimizer: About Adobe Experience Platform audiences (audience/about-audiences.md)
-* For journey events: Learn more about journey events (building-journeys/about-journey-activities.md)
-* For reaction events: Learn more about reaction events (building-journeys/reaction-events.md)
-* For the Audience Qualification event activity: Audience Qualification events (building-journeys/audience-qualification-events.md)
-* For Journey Fragments: Learn more about Journey Fragments (building-journeys/journey-fragments.md)
-* For orchestration activities: Learn more about orchestration activities (building-journeys/about-journey-activities.md)
-* To include a message designed in Journey Optimizer: Learn more about the channel action activities (building-journeys/journey-action.md)
-* To send messages with third-party systems: Learn more about custom actions (building-journeys/about-journey-activities.md)
-* For the timeout duration defined by Admin users: journey properties (building-journeys/journey-properties.md)
-* To listen to one or several events only during a certain time: General events (building-journeys/general-events.md)
+* For journey validation: [Learn about journey validation](/help/using/building-journeys/publish-journey.md)
+* To run a simulation: [Learn how to run a simulation](/help/using/building-journeys/simulate-journey.md)
+* For events: [Learn more about events](/help/using/event/about-events.md)
+* For the Read Audience activity: [Learn more about the Read Audience activity](/help/using/building-journeys/read-audience.md)
+* To generate and target audiences in Journey Optimizer: [About Adobe Experience Platform audiences](/help/using/audience/about-audiences.md)
+* For journey events: [Learn more about journey events](/help/using/building-journeys/about-journey-activities.md)
+* For reaction events: [Learn more about reaction events](/help/using/building-journeys/reaction-events.md)
+* For the Audience Qualification event activity: [Audience Qualification events](/help/using/building-journeys/audience-qualification-events.md)
+* For Journey Fragments: [Learn more about Journey Fragments](/help/using/building-journeys/journey-fragments.md)
+* To include a message designed in Journey Optimizer: [Learn more about the channel action activities](/help/using/building-journeys/journey-action.md)
+* For the timeout duration defined by Admin users: [journey properties](/help/using/building-journeys/journey-properties.md)
+* To listen to one or several events only during a certain time: [General events](/help/using/building-journeys/general-events.md)
 
 **Personas:**
 
@@ -110,7 +108,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Drag and drop an activity from the palette into the canvas.
 * **Success check:** Selecting the activity in the canvas opens the activity configuration pane on the right-hand side.
-* **Next:** Validating a Draft journey before testing, simulation, a dry run, publication, or an approval request: Learn about journey validation (building-journeys/publish-journey.md); Including a message designed in Journey Optimizer in the journey: Learn more about the channel action activities (building-journeys/journey-action.md)
+* **Next:** Validating a Draft journey before testing, simulation, a dry run, publication, or an approval request: [Learn about journey validation](/help/using/building-journeys/publish-journey.md); Including a message designed in Journey Optimizer in the journey: [Learn more about the channel action activities](/help/using/building-journeys/journey-action.md)
 
 +++
 

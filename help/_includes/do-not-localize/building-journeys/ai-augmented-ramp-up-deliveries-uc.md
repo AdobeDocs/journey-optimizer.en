@@ -48,6 +48,6 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate, Experienced
 * **First minimal step:** Create a journey to ramp up your email deliveries.
 * **Success check:** When the journey runs, the message is sent to the entering profiles, up to the maximum number of profiles that you have specified. When this limit is reached, the entering profiles take the alternate path.
-* **Next:** To read more about optimizing deliverability in Journey Optimizer: optimizing deliverability in Journey Optimizer (reports/deliverability.md)
+* **Next:** To read more about optimizing deliverability in Journey Optimizer: [optimizing deliverability in Journey Optimizer](/help/using/reports/deliverability.md)
 
 +++

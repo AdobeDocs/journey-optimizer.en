@@ -57,7 +57,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Document your entry and exit logic before building journeys, to align marketing and analytics teams.
-* **Previous:** Configure the event in Administration > Events before adding it from the Events palette in the journey designer: Configure events (event/about-creating.md); Create the audience in the Audiences menu before adding a Read Audience activity: Create audiences (audience/creating-a-segment-definition.md)
-* **Next:** Test entry and exit criteria with various profile scenarios before launching: Test entry and exit criteria (building-journeys/testing-the-journey.md); Browse all available use cases for more patterns and implementations: Journey use cases library (building-journeys/jo-use-cases.md)
+* **Previous:** Configure the event in Administration > Events before adding it from the Events palette in the journey designer: [Configure events](/help/using/event/about-creating.md); Create the audience in the Audiences menu before adding a Read Audience activity: [Create audiences](/help/using/audience/creating-a-segment-definition.md)
+* **Next:** Test entry and exit criteria with various profile scenarios before launching: [Test entry and exit criteria](/help/using/building-journeys/testing-the-journey.md); Browse all available use cases for more patterns and implementations: [Journey use cases library](/help/using/building-journeys/jo-use-cases.md)
 
 +++

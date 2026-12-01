@@ -56,7 +56,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Open the Advanced expression editor in your journey, for example from a branching condition, an Optimize activity, or a Wait activity with a custom date.
 * **Success check:** The result is ready to review in the panel, and selecting Apply inserts the generated expression into the advanced expression editor.
-* **Previous:** Before using the Expression Assistant, for the guardrails and limitations that apply to generative AI features in Journey Optimizer: Guardrails and Limitations (content-management/gs-generative.md)
-* **Next:** For an overview of the expression editor interface and supported syntax: Work with the advanced expression editor (building-journeys/expression/expressionadvanced.md); For how to configure custom waits and applicable limits: Custom wait (building-journeys/wait-activity.md)
+* **Previous:** Before using the Expression Assistant, for the guardrails and limitations that apply to generative AI features in Journey Optimizer: [Guardrails and Limitations](/help/using/content-management/gs-generative.md)
+* **Next:** For an overview of the expression editor interface and supported syntax: [Work with the advanced expression editor](/help/using/building-journeys/expression/expressionadvanced.md); For how to configure custom waits and applicable limits: [Custom wait](/help/using/building-journeys/wait-activity.md)
 
 +++

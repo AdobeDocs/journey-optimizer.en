@@ -58,6 +58,6 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Experienced
 * **First minimal step:** Browse the functions organized by their primary purpose in the Functions by category section.
-* **Next:** To learn how to build complex expressions using the advanced editor: Advanced expression editor (building-journeys/expression/expressionadvanced.md); For the syntax rules for writing journey expressions: Expression syntax (building-journeys/expression/generalities.md)
+* **Next:** To learn how to build complex expressions using the advanced editor: [Advanced expression editor](/help/using/building-journeys/expression/expressionadvanced.md); For the syntax rules for writing journey expressions: [Expression syntax](/help/using/building-journeys/expression/generalities.md)
 
 +++

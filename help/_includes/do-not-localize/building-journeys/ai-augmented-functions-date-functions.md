@@ -60,6 +60,6 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Use `currentTimeInMillis()` in a journey expression to return the current time in epoch milliseconds.
 * **Success check:** `currentTimeInMillis()` returns an integer, for example 1544712617131.
-* **Next:** For more on the time zone id parameter of `nowWithDelta`: Data types (building-journeys/expression/data-types.md); For the different `dateDiff` function available in the personalization editor: personalization editor (personalization/functions/dates.md)
+* **Next:** For more on the time zone id parameter of `nowWithDelta`: [Data types](/help/using/building-journeys/expression/data-types.md); For the different `dateDiff` function available in the personalization editor: [personalization editor](/help/using/personalization/functions/dates.md)
 
 +++

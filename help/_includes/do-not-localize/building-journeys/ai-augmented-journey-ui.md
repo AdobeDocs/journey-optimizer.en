@@ -61,6 +61,6 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** In the JOURNEY MANAGEMENT menu section, select Journeys.
 * **Success check:** The Overview tab displays a dashboard with key metrics related to journeys, and the Browse tab shows the list of existing journeys.
-* **Next:** To learn more about pausing and resuming journeys: Learn more about Pause/Resume journeys (building-journeys/journey-pause.md); To learn how to use the unified Calendar menu, which shows journey schedules with campaign schedules: Learn how to use the Calendar (start/calendar.md)
+* **Next:** To learn more about pausing and resuming journeys: [Learn more about Pause/Resume journeys](/help/using/building-journeys/journey-pause.md); To learn how to use the unified Calendar menu, which shows journey schedules with campaign schedules: [Learn how to use the Calendar](/help/using/start/calendar.md)
 
 +++

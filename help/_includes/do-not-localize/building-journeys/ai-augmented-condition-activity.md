@@ -58,7 +58,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Open a journey, drop a Condition activity and choose the Data Source Condition.
 * **Success check:** For each condition, a new path is added in the canvas after the activity.
-* **Previous:** To create and manage audiences in the Audiences menu: Build and target audiences (audience/about-audiences.md)
-* **Next:** To segment, exclude, or merge branches using conditions after a Read Audience activity: Audience targeting in journeys (building-journeys/read-audience.md); If a condition cannot access a custom-upload enrichment attribute: Learn more about troubleshooting custom-upload enrichment attributes (audience/enrichment-attributes.md)
+* **Previous:** To create and manage audiences in the Audiences menu: [Build and target audiences](/help/using/audience/about-audiences.md)
+* **Next:** To segment, exclude, or merge branches using conditions after a Read Audience activity: [Audience targeting in journeys](/help/using/building-journeys/read-audience.md); If a condition cannot access a custom-upload enrichment attribute: [Learn more about troubleshooting custom-upload enrichment attributes](/help/using/audience/enrichment-attributes.md)
 
 +++

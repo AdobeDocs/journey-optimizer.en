@@ -38,10 +38,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To identify and resolve activity or journey errors before test or publication, and to define a fallback action: Troubleshoot journey errors (building-journeys/troubleshooting.md)
-* To troubleshoot journey events, check if profiles entered the journey, how they navigate through it, and if messages are sent: Troubleshoot journey execution (building-journeys/troubleshooting-execution.md)
-* To debug issues related to inbound actions in a journey: Troubleshoot inbound actions (building-journeys/troubleshooting-inbound.md)
-* To test custom actions by sending API calls from the administration section: Troubleshoot custom actions (action/troubleshoot-custom-action.md)
+* To identify and resolve activity or journey errors before test or publication, and to define a fallback action: [Troubleshoot journey errors](/help/using/building-journeys/troubleshooting.md)
+* To troubleshoot journey events, check if profiles entered the journey, how they navigate through it, and if messages are sent: [Troubleshoot journey execution](/help/using/building-journeys/troubleshooting-execution.md)
+* To debug issues related to inbound actions in a journey: [Troubleshoot inbound actions](/help/using/building-journeys/troubleshooting-inbound.md)
+* To test custom actions by sending API calls from the administration section: [Troubleshoot custom actions](/help/using/action/troubleshoot-custom-action.md)
 
 **Personas:**
 
@@ -51,7 +51,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Explore the troubleshooting page that matches your problem area: journey errors, journey execution, inbound actions or custom actions.
-* **Next:** To identify and resolve activity or journey errors before test or publication, and to define a fallback action in case of an error in journey activities: Troubleshoot journey errors (building-journeys/troubleshooting.md); To troubleshoot journey events, check if profiles entered your journey, how they navigate through it, and if messages are sent: Troubleshoot journey execution (building-journeys/troubleshooting-execution.md)
+* **Next:** To identify and resolve activity or journey errors before test or publication, and to define a fallback action in case of an error in journey activities: [Troubleshoot journey errors](/help/using/building-journeys/troubleshooting.md); To troubleshoot journey events, check if profiles entered your journey, how they navigate through it, and if messages are sent: [Troubleshoot journey execution](/help/using/building-journeys/troubleshooting-execution.md)
 
 +++
 

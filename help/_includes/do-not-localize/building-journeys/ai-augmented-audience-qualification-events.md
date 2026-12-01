@@ -56,6 +56,6 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Unfold the Events category and drop an Audience Qualification activity into your canvas.
 * **Success check:** Once the audience is added, the Copy button allows you to copy its name and ID.
-* **Next:** For information about conditions, in which the AudienceQualification node is available after an Audience Qualification activity: Conditions (building-journeys/conditions.md); If profiles are not entering the journey as expected, for additional diagnostic steps: troubleshooting guide (building-journeys/troubleshooting-execution.md)
+* **Next:** For information about conditions, in which the AudienceQualification node is available after an Audience Qualification activity: [Conditions](/help/using/building-journeys/conditions.md); If profiles are not entering the journey as expected, for additional diagnostic steps: [troubleshooting guide](/help/using/building-journeys/troubleshooting-execution.md)
 
 +++

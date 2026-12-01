@@ -67,16 +67,15 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the available metrics and how to configure the list: Configure and track your journey metrics (building-journeys/success-metrics.md)
-* For the difference between A/B and Multi-armed bandit experiments: Learn more about the difference between A/B and Multi-armed bandit experiments (content-management/mab-vs-ab.md)
-* To add an email to a branch of the experiment: Email (email/create-email.md)
-* To add a Wait activity to a branch of the experiment: Wait (building-journeys/wait-activity.md)
-* To add a mobile message to a branch of the experiment: Mobile message (mobile/create-mobile-message.md)
-* To define a fallback action in case of a timeout or an error: Design your journey (building-journeys/using-the-journey-designer.md)
-* To test the journey: testing the journey (building-journeys/choose-validation-method.md)
-* For journey validation: Learn about journey validation (building-journeys/publish-journey.md)
-* To publish the journey: publish (building-journeys/publish-journey.md)
-* To follow the success of the journey with the Journey Path Experiment report: Experimentation journey report (reports/journey-global-report-cja-experimentation.md)
+* For the available metrics and how to configure the list: [Configure and track your journey metrics](/help/using/building-journeys/success-metrics.md)
+* For the difference between A/B and Multi-armed bandit experiments: [Learn more about the difference between A/B and Multi-armed bandit experiments](/help/using/content-management/mab-vs-ab.md)
+* To add an email to a branch of the experiment: [Email](/help/using/email/create-email.md)
+* To add a Wait activity to a branch of the experiment: [Wait](/help/using/building-journeys/wait-activity.md)
+* To add a mobile message to a branch of the experiment: [Mobile message](/help/using/mobile/create-mobile-message.md)
+* To define a fallback action in case of a timeout or an error: [Design your journey](/help/using/building-journeys/using-the-journey-designer.md)
+* To test the journey: [testing the journey](/help/using/building-journeys/choose-validation-method.md)
+* For journey validation: [Learn about journey validation](/help/using/building-journeys/publish-journey.md)
+* To follow the success of the journey with the Journey Path Experiment report: [Experimentation journey report](/help/using/reports/journey-global-report-cja-experimentation.md)
 
 **Personas:**
 
@@ -87,7 +86,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** From the Orchestration section, drag and drop the Optimize activity into the journey canvas.
 * **Success check:** Once the journey is live, users are randomly assigned to go down different paths, and Journey Optimizer tracks which path performs best.
-* **Next:** To test the journey after you select Validate in the journey header and resolve any errors: testing the journey (building-journeys/choose-validation-method.md); To publish your journey when testing is complete and validation is current and passed: publish (building-journeys/publish-journey.md)
+* **Next:** To test the journey after you select Validate in the journey header and resolve any errors: [testing the journey](/help/using/building-journeys/choose-validation-method.md); To publish your journey when testing is complete and validation is current and passed: [publish](/help/using/building-journeys/publish-journey.md)
 
 +++
 

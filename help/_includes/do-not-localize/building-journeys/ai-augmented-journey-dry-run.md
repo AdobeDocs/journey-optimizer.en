@@ -72,13 +72,13 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To compare Dry run, Journey Simulation and Journey Test mode: Compare all three validation options (building-journeys/choose-validation-method.md)
-* For journey validation before starting a Dry run: Learn about journey validation (building-journeys/publish-journey.md)
-* For journey live reporting and metrics: Live report in the journey canvas (building-journeys/report-journey.md)
-* For managing Journey Optimizer users' access rights: Get started with access control (administration/permissions-overview.md)
-* For Engageable Profiles: Engageable Profiles (audience/license-usage.md)
-* For the live journey quota and other journey guardrails: journey guardrails (start/guardrails.md)
-* For journey step events: Learn more about journey step events (reports/journey-step-events-overview.md)
+* To compare Dry run, Journey Simulation and Journey Test mode: [Compare all three validation options](/help/using/building-journeys/choose-validation-method.md)
+* For journey validation before starting a Dry run: [Learn about journey validation](/help/using/building-journeys/publish-journey.md)
+* For journey live reporting and metrics: [Live report in the journey canvas](/help/using/building-journeys/report-journey.md)
+* For managing Journey Optimizer users' access rights: [Get started with access control](/help/using/administration/permissions-overview.md)
+* For Engageable Profiles: [Engageable Profiles](/help/using/audience/license-usage.md)
+* For the live journey quota and other journey guardrails: [journey guardrails](/help/using/start/guardrails.md)
+* For journey step events: [Learn more about journey step events](/help/using/reports/journey-step-events-overview.md)
 
 **Personas:**
 
@@ -89,7 +89,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Open the journey you want to test and select Validate in the journey header.
 * **Success check:** A status message, Activating Dry run, appears while the transition is happening, and once activated, the journey enters Dry run mode.
-* **Next:** To compare Dry run, Journey Simulation and Journey Test mode: Compare all three validation options (building-journeys/choose-validation-method.md); To learn more about journey live reporting and metrics: Live report in the journey canvas (building-journeys/report-journey.md)
+* **Next:** To compare Dry run, Journey Simulation and Journey Test mode: [Compare all three validation options](/help/using/building-journeys/choose-validation-method.md); To learn more about journey live reporting and metrics: [Live report in the journey canvas](/help/using/building-journeys/report-journey.md)
 
 +++
 

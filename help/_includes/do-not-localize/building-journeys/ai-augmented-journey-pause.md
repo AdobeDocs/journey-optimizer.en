@@ -103,15 +103,14 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To manage Journey Optimizer users' access rights: Get started with access control (administration/permissions-overview.md)
-* To learn more about stopping a journey and the stop permissions: Learn more about stopping a journey (building-journeys/end-journey.md)
-* To create a new version of a closed or stopped journey: create a new version (building-journeys/publish-journey.md)
-* To duplicate a closed or stopped journey: duplicate it (building-journeys/journey-ui.md)
-* For the complete list of fields copied with the Copy technical details button: Access the properties of a journey (building-journeys/journey-properties.md)
-* To learn more about the Profile Attribute-based exit criteria: Set your journey properties (building-journeys/journey-properties.md)
-* For inbound activities: inbound activities (channels/gs-channels.md)
-* For event throughput limits: Learn more about event throughput limits (event/about-events.md)
-* For batch segment alerting: batch segment alerting (reports/alerts.md)
+* To manage Journey Optimizer users' access rights: [Get started with access control](/help/using/administration/permissions-overview.md)
+* To learn more about stopping a journey and the stop permissions: [Learn more about stopping a journey](/help/using/building-journeys/end-journey.md)
+* To create a new version of a closed or stopped journey: [create a new version](/help/using/building-journeys/publish-journey.md)
+* To duplicate a closed or stopped journey: [duplicate it](/help/using/building-journeys/journey-ui.md)
+* For the complete list of fields copied with the Copy technical details button: [Access the properties of a journey](/help/using/building-journeys/journey-properties.md)
+* For inbound activities: [inbound activities](/help/using/channels/gs-channels.md)
+* For event throughput limits: [Learn more about event throughput limits](/help/using/event/about-events.md)
+* For batch segment alerting: [batch segment alerting](/help/using/reports/alerts.md)
 
 **Personas:**
 
@@ -122,7 +121,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Open a Live journey, select the ...More button on the upper-right section of the journey canvas, and select Pause.
 * **Success check:** The journey inventory shows the maximum number of profiles that can be held in paused journeys for your Organization. This indicator also shows the total number of paused journeys and is refreshed every 30 minutes.
-* **Next:** To create a new version of a closed or stopped journey, which you cannot restart or delete: create a new version (building-journeys/publish-journey.md); For the complete list of fields copied with the Copy technical details button: Access the properties of a journey (building-journeys/journey-properties.md)
+* **Next:** To create a new version of a closed or stopped journey, which you cannot restart or delete: [create a new version](/help/using/building-journeys/publish-journey.md); For the complete list of fields copied with the Copy technical details button: [Access the properties of a journey](/help/using/building-journeys/journey-properties.md)
 
 +++
 

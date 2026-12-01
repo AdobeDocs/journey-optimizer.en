@@ -119,29 +119,29 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To get started with journeys: Get started with journeys (building-journeys/journey.md)
-* To build a first journey step by step: Create your first journey (building-journeys/journey-gs.md)
-* For journey types: journey types (building-journeys/entry-management.md)
-* For journey validation and publishing: publishing journeys (building-journeys/publish-journey.md)
-* For a full comparison of testing methods: Choose a validation method (building-journeys/choose-validation-method.md)
-* For closing or stopping a journey: ending journeys (building-journeys/end-journey.md)
-* For Journey Fragments: Journey Fragments (building-journeys/journey-fragments.md)
-* For the Jump activity: the Jump activity (building-journeys/jump.md)
-* For Reaction events: Reaction events (building-journeys/reaction-events.md)
-* For re-entrance with supplemental identifiers: supplemental identifiers (building-journeys/supplemental-identifier.md)
-* For Audience Qualification entry timing with streaming audiences: streaming audience qualification timing considerations (building-journeys/audience-qualification-events.md)
-* For upload audiences: custom upload audiences (audience/custom-upload.md)
-* For federated audiences: Federated Audience Composition (audience/federated-audience-composition.md)
-* For merge policies: merge policies (audience/get-started-profiles.md)
-* For identity namespaces: identity namespaces (audience/get-started-identity.md)
-* For external systems and APIs: custom actions (building-journeys/using-custom-actions.md)
-* For data stored in Experience Platform datasets: dataset lookup (building-journeys/dataset-lookup.md)
-* For journey monitoring and reports: journey reporting (building-journeys/report-journey.md)
-* For journey step events: journey step events (reports/sharing-overview.md)
-* For troubleshooting: troubleshooting journeys (building-journeys/troubleshooting.md)
-* For journey capping: journey capping (conflict-prioritization/journey-capping.md)
-* For the complete list of limits: guardrails and limitations (start/guardrails.md)
-* For journey use cases: Journey use cases (building-journeys/jo-use-cases.md)
+* To get started with journeys: [Get started with journeys](/help/using/building-journeys/journey.md)
+* To build a first journey step by step: [Create your first journey](/help/using/building-journeys/journey-gs.md)
+* For journey types: [journey types](/help/using/building-journeys/entry-management.md)
+* For journey validation and publishing: [publishing journeys](/help/using/building-journeys/publish-journey.md)
+* For a full comparison of testing methods: [Choose a validation method](/help/using/building-journeys/choose-validation-method.md)
+* For closing or stopping a journey: [ending journeys](/help/using/building-journeys/end-journey.md)
+* For Journey Fragments: [Journey Fragments](/help/using/building-journeys/journey-fragments.md)
+* For the Jump activity: [the Jump activity](/help/using/building-journeys/jump.md)
+* For Reaction events: [Reaction events](/help/using/building-journeys/reaction-events.md)
+* For re-entrance with supplemental identifiers: [supplemental identifiers](/help/using/building-journeys/supplemental-identifier.md)
+* For Audience Qualification entry timing with streaming audiences: [streaming audience qualification timing considerations](/help/using/building-journeys/audience-qualification-events.md)
+* For upload audiences: [custom upload audiences](/help/using/audience/custom-upload.md)
+* For federated audiences: [Federated Audience Composition](/help/using/audience/federated-audience-composition.md)
+* For merge policies: [merge policies](/help/using/audience/get-started-profiles.md)
+* For identity namespaces: [identity namespaces](/help/using/audience/get-started-identity.md)
+* For external systems and APIs: [custom actions](/help/using/building-journeys/using-custom-actions.md)
+* For data stored in Experience Platform datasets: [dataset lookup](/help/using/building-journeys/dataset-lookup.md)
+* For journey monitoring and reports: [journey reporting](/help/using/building-journeys/report-journey.md)
+* For journey step events: [journey step events](/help/using/reports/sharing-overview.md)
+* For troubleshooting: [troubleshooting journeys](/help/using/building-journeys/troubleshooting.md)
+* For journey capping: [journey capping](/help/using/conflict-prioritization/journey-capping.md)
+* For the complete list of limits: [guardrails and limitations](/help/using/start/guardrails.md)
+* For journey use cases: [Journey use cases](/help/using/building-journeys/jo-use-cases.md)
 
 **Personas:**
 
@@ -152,8 +152,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner, Intermediate
 * **First minimal step:** Navigate to the Journeys menu and select Create Journey.
 * **Success check:** The journey becomes Live and ready to accept new profiles, and the Journey Live Report shows the number of profiles currently in the journey.
-* **Previous:** Before building a journey, to configure events, data sources and custom actions: journey configuration (configuration/about-data-sources-events-actions.md)
-* **Next:** To build a first journey step by step: Create your first journey (building-journeys/journey-gs.md); For a full comparison of the journey testing methods: Choose a validation method (building-journeys/choose-validation-method.md)
+* **Previous:** Before building a journey, to configure events, data sources and custom actions: [journey configuration](/help/using/configuration/about-data-sources-events-actions.md)
+* **Next:** To build a first journey step by step: [Create your first journey](/help/using/building-journeys/journey-gs.md); For a full comparison of the journey testing methods: [Choose a validation method](/help/using/building-journeys/choose-validation-method.md)
 
 +++
 

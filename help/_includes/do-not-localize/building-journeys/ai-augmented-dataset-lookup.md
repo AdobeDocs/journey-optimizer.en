@@ -69,8 +69,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Detailed information on enabling the dataset for lookup in Adobe Experience Platform: Use Adobe Experience Platform data (data/lookup-aep-data.md)
-* Working with the advanced expression editor when using enriched data in the journey expression editor: Learn how to work with the advanced expression editor (building-journeys/expression/expressionadvanced.md)
+* Detailed information on enabling the dataset for lookup in Adobe Experience Platform: [Use Adobe Experience Platform data](/help/using/data/lookup-aep-data.md)
+* Working with the advanced expression editor when using enriched data in the journey expression editor: [Learn how to work with the advanced expression editor](/help/using/building-journeys/expression/expressionadvanced.md)
 
 **Personas:**
 
@@ -81,8 +81,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Unfold the Orchestration category and drop a Dataset lookup activity into your canvas.
 * **Success check:** The lookup context is available to downstream activities, and a condition in Advanced mode can reference the output, for example `@datasetLookup{MyDatasetLookUpActivity1.entities}`.
-* **Previous:** Before configuring dataset lookups, for detailed information on enabling the dataset for lookup in Adobe Experience Platform: Use Adobe Experience Platform data (data/lookup-aep-data.md)
-* **Next:** When accessing the Advanced mode editor to use enriched data in the journey expression editor: Learn how to work with the advanced expression editor (building-journeys/expression/expressionadvanced.md)
+* **Previous:** Before configuring dataset lookups, for detailed information on enabling the dataset for lookup in Adobe Experience Platform: [Use Adobe Experience Platform data](/help/using/data/lookup-aep-data.md)
+* **Next:** When accessing the Advanced mode editor to use enriched data in the journey expression editor: [Learn how to work with the advanced expression editor](/help/using/building-journeys/expression/expressionadvanced.md)
 
 +++
 

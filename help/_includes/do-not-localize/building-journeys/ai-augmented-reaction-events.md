@@ -53,9 +53,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To send another message or a follow-up message: Action activities (building-journeys/about-journey-activities.md)
-* For the activity to place immediately before a Reaction activity: channel action activity (building-journeys/journey-action.md)
-* For testing a journey that uses a reaction event: Test your journey (building-journeys/testing-the-journey.md)
+* To send another message or a follow-up message: [Action activities](/help/using/building-journeys/about-journey-activities.md)
+* For the activity to place immediately before a Reaction activity: [channel action activity](/help/using/building-journeys/journey-action.md)
+* For testing a journey that uses a reaction event: [Test your journey](/help/using/building-journeys/testing-the-journey.md)
 
 **Personas:**
 
@@ -65,8 +65,8 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Place a Reaction activity immediately after an Action activity with a channel selected on the journey canvas.
-* **Previous:** To add the Action activity with a channel selected that must come immediately before a Reaction activity: channel action activity (building-journeys/journey-action.md)
-* **Next:** To send another message if an individual opened the previous email or clicked inside it, or a different follow-up message if they did not engage: Action activities (building-journeys/about-journey-activities.md)
+* **Previous:** To add the Action activity with a channel selected that must come immediately before a Reaction activity: [channel action activity](/help/using/building-journeys/journey-action.md)
+* **Next:** To send another message if an individual opened the previous email or clicked inside it, or a different follow-up message if they did not engage: [Action activities](/help/using/building-journeys/about-journey-activities.md)
 
 +++
 

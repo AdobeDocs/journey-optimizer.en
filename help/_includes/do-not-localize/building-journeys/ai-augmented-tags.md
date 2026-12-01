@@ -51,6 +51,6 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** In the journey properties, start typing the name of the desired tag in the Tags field and select it from the list.
 * **Success check:** The list of tags defined is displayed below the Tags field.
-* **Next:** To track business information for reporting, such as cost center or product line, instead of tags (available in Limited Availability): custom metadata (administration/custom-metadata.md)
+* **Next:** To track business information for reporting, such as cost center or product line, instead of tags (available in Limited Availability): [custom metadata](/help/using/administration/custom-metadata.md)
 
 +++

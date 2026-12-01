@@ -64,6 +64,6 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Select the Duration type to set the relative duration of the wait before the execution of the next activity.
 * **Success check:** Step events can be used to validate that the wait activity works as expected.
-* **Next:** For the global timeout for journeys when using multiple Wait activities: global timeout (building-journeys/journey-properties.md); To learn how Send-Time Optimization works and how to enable it for your organization: Send-Time Optimization (building-journeys/send-time-optimization.md)
+* **Next:** For the global timeout for journeys when using multiple Wait activities: [global timeout](/help/using/building-journeys/journey-properties.md); To learn how Send-Time Optimization works and how to enable it for your organization: [Send-Time Optimization](/help/using/building-journeys/send-time-optimization.md)
 
 +++

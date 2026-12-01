@@ -115,26 +115,26 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For all guardrails and limitations of the Read Audience activity (concurrency, throughput, one audience per activity, job timeout, retries, and more): Guardrails and limitations (start/guardrails.md)
-* To trigger journeys in real time as profiles enter or exit an audience, instead of processing them in batch: Audience Qualification activity (building-journeys/audience-qualification-events.md)
-* To create and manage the audience segments to target in Read Audience journeys: Build audiences (audience/about-audiences.md)
-* To review the batch evaluation schedule separately from the journey schedule: Batch evaluation and audience freshness (audience/creating-a-segment-definition.md)
-* To target audiences created using audience compositions: audience compositions (audience/get-started-audience-orchestration.md)
-* For custom upload audiences (CSV upload): custom upload audiences (audience/custom-upload.md)
-* For identity namespaces: identity namespaces (event/about-creating.md)
-* To run a Read audience journey in the context of a supplemental identifier: Use supplemental identifiers in journeys (building-journeys/supplemental-identifier.md)
-* To define a throttling rate on custom actions with the throttling API: Throttling API (configuration/throttling.md)
-* For journey processing rates and throughput: Journey processing rates and entry management (building-journeys/entry-management.md)
-* For the 91-day global timeout: 91-day global timeout (building-journeys/journey-properties.md)
-* For the automatic stop of non-recurring Read audience journeys: Journey ending (building-journeys/end-journey.md)
-* To validate and publish the journey: Publish a journey (building-journeys/publish-journey.md)
-* To test the journey and view the test logs: Test a journey (building-journeys/testing-the-journey.md)
-* For the alert raised when a Read Audience activity has not processed any profile: Read Audience alert (reports/alerts.md)
-* To query Read Audience events: querying Read Audience events (reports/query-examples.md)
-* When a custom-upload enrichment attribute is missing or "Enriched audience not found" appears: Troubleshoot enrichment attributes (audience/enrichment-attributes.md)
-* To add a Wait activity that allows time for data propagation: Learn more about the Wait activity (building-journeys/wait-activity.md)
-* For the propagation timing of `inAudience()`: inAudience function documentation (building-journeys/functions/functioninaudience.md)
-* For an end-to-end use case that targets a subscription list with a Read Audience journey: Send a message to subscribers (building-journeys/message-to-subscribers-uc.md)
+* For all guardrails and limitations of the Read Audience activity (concurrency, throughput, one audience per activity, job timeout, retries, and more): [Guardrails and limitations](/help/using/start/guardrails.md)
+* To trigger journeys in real time as profiles enter or exit an audience, instead of processing them in batch: [Audience Qualification activity](/help/using/building-journeys/audience-qualification-events.md)
+* To create and manage the audience segments to target in Read Audience journeys: [Build audiences](/help/using/audience/about-audiences.md)
+* To review the batch evaluation schedule separately from the journey schedule: [Batch evaluation and audience freshness](/help/using/audience/creating-a-segment-definition.md)
+* To target audiences created using audience compositions: [audience compositions](/help/using/audience/get-started-audience-orchestration.md)
+* For custom upload audiences (CSV upload): [custom upload audiences](/help/using/audience/custom-upload.md)
+* For identity namespaces: [identity namespaces](/help/using/event/about-creating.md)
+* To run a Read audience journey in the context of a supplemental identifier: [Use supplemental identifiers in journeys](/help/using/building-journeys/supplemental-identifier.md)
+* To define a throttling rate on custom actions with the throttling API: [Throttling API](/help/using/configuration/throttling.md)
+* For journey processing rates and throughput: [Journey processing rates and entry management](/help/using/building-journeys/entry-management.md)
+* For the 91-day global timeout: [91-day global timeout](/help/using/building-journeys/journey-properties.md)
+* For the automatic stop of non-recurring Read audience journeys: [Journey ending](/help/using/building-journeys/end-journey.md)
+* To validate and publish the journey: [Publish a journey](/help/using/building-journeys/publish-journey.md)
+* To test the journey and view the test logs: [Test a journey](/help/using/building-journeys/testing-the-journey.md)
+* For the alert raised when a Read Audience activity has not processed any profile: [Read Audience alert](/help/using/reports/alerts.md)
+* To query Read Audience events: [querying Read Audience events](/help/using/reports/query-examples.md)
+* When a custom-upload enrichment attribute is missing or "Enriched audience not found" appears: [Troubleshoot enrichment attributes](/help/using/audience/enrichment-attributes.md)
+* To add a Wait activity that allows time for data propagation: [Learn more about the Wait activity](/help/using/building-journeys/wait-activity.md)
+* For the propagation timing of `inAudience()`: [inAudience function documentation](/help/using/building-journeys/functions/functioninaudience.md)
+* For an end-to-end use case that targets a subscription list with a Read Audience journey: [Send a message to subscribers](/help/using/building-journeys/message-to-subscribers-uc.md)
 
 **Personas:**
 
@@ -145,8 +145,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Unfold the Orchestration category and drop a Read Audience activity into your canvas.
 * **Success check:** Once the journey is published, individuals belonging to the audience enter the journey on the date/time specified in the Scheduler section of the journey properties.
-* **Previous:** For recurring runs, understand the scheduling and throughput limits: scheduling and throughput limits (start/guardrails.md)
-* **Next:** To configure and run the test mode on the journey: Learn how to test a journey (building-journeys/testing-the-journey.md); Once the tests are successful and validation is current and passed: publish your journey (building-journeys/publish-journey.md)
+* **Previous:** For recurring runs, understand the scheduling and throughput limits: [scheduling and throughput limits](/help/using/start/guardrails.md)
+* **Next:** To configure and run the test mode on the journey: [Learn how to test a journey](/help/using/building-journeys/testing-the-journey.md); Once the tests are successful and validation is current and passed: [publish your journey](/help/using/building-journeys/publish-journey.md)
 
 +++
 

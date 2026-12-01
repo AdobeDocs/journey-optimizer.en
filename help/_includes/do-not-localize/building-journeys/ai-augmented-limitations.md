@@ -60,6 +60,6 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Place Reaction activities immediately after a channel action activity in the journey canvas.
-* **Next:** For the channel action activity that a Reaction activity must immediately follow in the journey canvas: channel action activity (building-journeys/journey-action.md)
+* **Next:** For the channel action activity that a Reaction activity must immediately follow in the journey canvas: [channel action activity](/help/using/building-journeys/journey-action.md)
 
 +++

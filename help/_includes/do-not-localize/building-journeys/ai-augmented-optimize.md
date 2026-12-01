@@ -55,6 +55,6 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Select the optimization method that best fits your use case: path experimentation, path targeting or conditions.
 * **Success check:** Once the journey is live, profiles are evaluated against the defined criteria and sent down the appropriate path.
-* **Next:** To test and learn which path performs best: Path experimentation (building-journeys/path-experimentation.md); To send different audiences down specific paths: Path targeting (building-journeys/path-targeting.md)
+* **Next:** To test and learn which path performs best: [Path experimentation](/help/using/building-journeys/path-experimentation.md); To send different audiences down specific paths: [Path targeting](/help/using/building-journeys/path-targeting.md)
 
 +++

@@ -124,19 +124,18 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To learn about test profiles and create them: Learn how to create test profiles (audience/creating-test-profiles.md)
-* To test with simulated users: Journey Simulation (building-journeys/simulate-journey.md)
-* To learn more about running the journey against real production audience and segmentation data: Journey Dry run (building-journeys/journey-dry-run.md)
-* To check whether Test mode is the right method: Compare all three validation options (building-journeys/choose-validation-method.md)
-* To validate the journey before testing: Learn about journey validation (building-journeys/publish-journey.md)
-* To publish the journey once testing is complete: publish your journey (building-journeys/publish-journey.md)
-* If test profiles fail to progress in test mode: troubleshooting test mode transitions (building-journeys/troubleshooting-execution.md)
-* For custom upload audiences: custom upload audience (audience/custom-upload.md)
-* To set the journey start and end dates: journey dates (building-journeys/journey-properties.md)
-* For reaction events with a timeout: Reaction events (building-journeys/reaction-events.md)
-* To preview content in the canvas while in test mode: Learn how to preview content in the canvas (building-journeys/using-the-journey-designer.md)
-* To add an identity namespace to the event configuration: identity namespace (audience/get-started-identity.md)
-* For more information on rule-based events: Work with journey events (event/about-events.md)
+* To learn about test profiles and create them: [Learn how to create test profiles](/help/using/audience/creating-test-profiles.md)
+* To test with simulated users: [Journey Simulation](/help/using/building-journeys/simulate-journey.md)
+* To learn more about running the journey against real production audience and segmentation data: [Journey Dry run](/help/using/building-journeys/journey-dry-run.md)
+* To check whether Test mode is the right method: [Compare all three validation options](/help/using/building-journeys/choose-validation-method.md)
+* To validate the journey before testing: [Learn about journey validation](/help/using/building-journeys/publish-journey.md)
+* If test profiles fail to progress in test mode: [troubleshooting test mode transitions](/help/using/building-journeys/troubleshooting-execution.md)
+* For custom upload audiences: [custom upload audience](/help/using/audience/custom-upload.md)
+* To set the journey start and end dates: [journey dates](/help/using/building-journeys/journey-properties.md)
+* For reaction events with a timeout: [Reaction events](/help/using/building-journeys/reaction-events.md)
+* To preview content in the canvas while in test mode: [Learn how to preview content in the canvas](/help/using/building-journeys/using-the-journey-designer.md)
+* To add an identity namespace to the event configuration: [identity namespace](/help/using/audience/get-started-identity.md)
+* For more information on rule-based events: [Work with journey events](/help/using/event/about-events.md)
 
 **Personas:**
 
@@ -147,8 +146,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Before testing, select Validate in the journey header and resolve any errors in the Alerts panel.
 * **Success check:** The visual flow on the canvas turns green as the profile progresses, and the log shows all steps `finished` with no errors logged.
-* **Previous:** Before activating test mode, to validate the journey and resolve any errors: Validate the journey (building-journeys/publish-journey.md); To create test profiles, since only test profiles can enter a journey in test mode: Learn how to create test profiles (audience/creating-test-profiles.md)
-* **Next:** Once testing is complete and validation is current and passed: publish your journey (building-journeys/publish-journey.md); If test profiles fail to progress in test mode: troubleshooting test mode transitions (building-journeys/troubleshooting-execution.md)
+* **Previous:** Before activating test mode, to validate the journey and resolve any errors: [Validate the journey](/help/using/building-journeys/publish-journey.md); To create test profiles, since only test profiles can enter a journey in test mode: [Learn how to create test profiles](/help/using/audience/creating-test-profiles.md)
+* **Next:** Once testing is complete and validation is current and passed: [publish your journey](/help/using/building-journeys/publish-journey.md); If test profiles fail to progress in test mode: [troubleshooting test mode transitions](/help/using/building-journeys/troubleshooting-execution.md)
 
 +++
 

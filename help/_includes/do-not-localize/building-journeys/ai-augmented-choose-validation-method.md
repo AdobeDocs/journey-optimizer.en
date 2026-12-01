@@ -70,17 +70,16 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For journey validation: Learn about journey validation (building-journeys/publish-journey.md)
-* To run your first simulation: Get started with journey simulation (building-journeys/simulate-journey-gs.md)
-* To simulate your journey, and for the inventory and the execution addresses of simulated users: Simulate your journey (building-journeys/simulate-journey.md)
-* To activate Journey Test mode with AEP test profiles: Test your journey (building-journeys/testing-the-journey.md)
-* For the persistent AEP test profiles that Journey Test mode uses: AEP test profiles (audience/creating-test-profiles.md)
-* For the namespace that Journey Test mode requires: namespace (audience/get-started-identity.md)
-* For the action nodes that Journey Dry run bypasses: action nodes (building-journeys/about-journey-activities.md)
-* To run a production-realistic dry run: Journey Dry run (building-journeys/journey-dry-run.md)
-* For the prerequisites and the publication process: Publish your journey (building-journeys/publish-journey.md)
-* For journey fundamentals and a capabilities overview: Get started with journeys (building-journeys/journey.md)
-* For common questions: Journey Orchestration FAQ (building-journeys/journey-faq.md)
+* For journey validation: [Learn about journey validation](/help/using/building-journeys/publish-journey.md)
+* To run your first simulation: [Get started with journey simulation](/help/using/building-journeys/simulate-journey-gs.md)
+* To simulate your journey, and for the inventory and the execution addresses of simulated users: [Simulate your journey](/help/using/building-journeys/simulate-journey.md)
+* To activate Journey Test mode with AEP test profiles: [Test your journey](/help/using/building-journeys/testing-the-journey.md)
+* For the persistent AEP test profiles that Journey Test mode uses: [AEP test profiles](/help/using/audience/creating-test-profiles.md)
+* For the namespace that Journey Test mode requires: [namespace](/help/using/audience/get-started-identity.md)
+* For the action nodes that Journey Dry run bypasses: [action nodes](/help/using/building-journeys/about-journey-activities.md)
+* To run a production-realistic dry run: [Journey Dry run](/help/using/building-journeys/journey-dry-run.md)
+* For journey fundamentals and a capabilities overview: [Get started with journeys](/help/using/building-journeys/journey.md)
+* For common questions: [Journey Orchestration FAQ](/help/using/building-journeys/journey-faq.md)
 
 **Personas:**
 
@@ -91,8 +90,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner, Intermediate
 * **First minimal step:** Before using any of these testing methods, select Validate in the journey header.
 * **Success check:** With Journey Dry run, you see real reach and targeting at scale, for example catching a bug where an entire branch unexpectedly receives zero profiles.
-* **Previous:** Before using any of these testing methods, to learn about journey validation: Learn about journey validation (building-journeys/publish-journey.md)
-* **Next:** To run your first simulation: Get started with journey simulation (building-journeys/simulate-journey-gs.md); For the prerequisites and the publication process: Publish your journey (building-journeys/publish-journey.md)
+* **Previous:** Before using any of these testing methods, to learn about journey validation: [Learn about journey validation](/help/using/building-journeys/publish-journey.md)
+* **Next:** To run your first simulation: [Get started with journey simulation](/help/using/building-journeys/simulate-journey-gs.md); For the prerequisites and the publication process: [Publish your journey](/help/using/building-journeys/publish-journey.md)
 
 +++
 

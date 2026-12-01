@@ -59,9 +59,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For more on the Campaign integration: Creating a Campaign action (action/acc-action.md)
-* For more on the Campaign integration: Using the action in a journey (building-journeys/using-adobe-campaign-v7-v8.md)
-* For journey validation before testing the journey: Learn about journey validation (building-journeys/publish-journey.md)
+* For more on the Campaign integration: [Creating a Campaign action](/help/using/action/acc-action.md)
+* For more on the Campaign integration: [Using the action in a journey](/help/using/building-journeys/using-adobe-campaign-v7-v8.md)
+* For journey validation before testing the journey: [Learn about journey validation](/help/using/building-journeys/publish-journey.md)
 
 **Personas:**
 
@@ -73,7 +73,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate, Experienced
 * **First minimal step:** In the Campaign control instance, create a new event type in the Event type (eventType) enumeration, under Administration > Platform > Enumerations.
-* **Next:** To learn more about the Campaign integration: creating a Campaign action: Creating a Campaign action (action/acc-action.md); To learn more about the Campaign integration: using the action in a journey: Using the action in a journey (building-journeys/using-adobe-campaign-v7-v8.md)
+* **Next:** To learn more about the Campaign integration: creating a Campaign action: [Creating a Campaign action](/help/using/action/acc-action.md); To learn more about the Campaign integration: using the action in a journey: [Using the action in a journey](/help/using/building-journeys/using-adobe-campaign-v7-v8.md)
 
 +++
 

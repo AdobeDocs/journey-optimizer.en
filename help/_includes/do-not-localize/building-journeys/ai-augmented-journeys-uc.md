@@ -61,13 +61,13 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For more information on audiences: About Adobe Experience Platform audiences (audience/about-audiences.md)
-* To use a rule-based event for the purchase event: rule-based event (event/about-events.md)
-* To configure and design an email: Learn how to configure and design an email (email/create-email.md)
-* To configure and design a push: Configure a push notification (push/create-push.md)
-* For journey validation: Learn about journey validation (building-journeys/publish-journey.md)
-* To learn how to use the test mode: Test your journey (building-journeys/testing-the-journey.md)
-* To connect the sub-journeys: Jump (building-journeys/jump.md)
+* For more information on audiences: [About Adobe Experience Platform audiences](/help/using/audience/about-audiences.md)
+* To use a rule-based event for the purchase event: [rule-based event](/help/using/event/about-events.md)
+* To configure and design an email: [Learn how to configure and design an email](/help/using/email/create-email.md)
+* To configure and design a push: [Configure a push notification](/help/using/push/create-push.md)
+* For journey validation: [Learn about journey validation](/help/using/building-journeys/publish-journey.md)
+* To learn how to use the test mode: [Test your journey](/help/using/building-journeys/testing-the-journey.md)
+* To connect the sub-journeys: [Jump](/help/using/building-journeys/jump.md)
 
 **Personas:**
 
@@ -79,7 +79,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate, Experienced
 * **First minimal step:** Create an audience for all customers living in Atlanta, San Francisco, or Seattle and born after 1980.
 * **Success check:** The audience is created and the event is configured, both ready to be used in the journey.
-* **Next:** To configure and design an email: Learn how to configure and design an email (email/create-email.md); To connect the sub-journeys with the Jump activity: Jump (building-journeys/jump.md)
+* **Next:** To configure and design an email: [Learn how to configure and design an email](/help/using/email/create-email.md); To connect the sub-journeys with the Jump activity: [Jump](/help/using/building-journeys/jump.md)
 
 +++
 

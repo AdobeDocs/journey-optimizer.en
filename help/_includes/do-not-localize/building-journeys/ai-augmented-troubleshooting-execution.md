@@ -80,26 +80,24 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To troubleshoot errors before testing or publishing a journey: Troubleshoot errors before testing or publishing your journey (building-journeys/troubleshooting.md)
-* If you are using inbound actions: Troubleshoot inbound actions in journeys (building-journeys/troubleshooting-inbound.md)
-* For identity namespaces: identity namespace (audience/get-started-identity.md)
-* To preview the payload in the event configuration: Preview the payload (event/about-creating.md)
-* To configure rule-based events: configure rule-based events (event/about-creating.md)
-* If a discarded event is triggered by a custom action from another journey: Handling discard events and idle-timeouts (action/troubleshoot-custom-action.md)
-* For Audience Qualification journeys with streaming audiences: streaming audience qualification timing considerations (building-journeys/audience-qualification-events.md)
-* For the journey start and end dates: start and end dates/time (building-journeys/journey-properties.md)
-* To create test profiles: how to create test profiles (audience/creating-test-profiles.md)
-* For details on the Profile Identifier: Profile Identifier expression format (building-journeys/testing-the-journey.md)
-* For unresolved transition issues: contact support (start/user-interface.md)
-* If dashboard metric discrepancies persist: contact Adobe Support (start/user-interface.md)
-* For the Trace Journey Profile skill: Learn more about Coworker skills for journeys (building-journeys/journeys-coworker-skills.md)
-* For discarded event types: step event field list (reports/sharing-field-list.md)
-* To choose the correct dataset for your use case: choose the correct dataset (data/datasets-query-examples.md)
-* For more information about querying Journey Step Events: Examples of queries (reports/query-examples.md)
-* To republish a closed journey: create a new version and publish it (building-journeys/publish-journey.md)
-* For URL tracking parameters: URL tracking parameters (email/url-tracking.md)
-* For journey step events: Journey step events (reports/journey-step-events-overview.md)
-* For error codes: Error codes reference (building-journeys/error-codes-reference.md)
+* To troubleshoot errors before testing or publishing a journey: [Troubleshoot errors before testing or publishing your journey](/help/using/building-journeys/troubleshooting.md)
+* If you are using inbound actions: [Troubleshoot inbound actions in journeys](/help/using/building-journeys/troubleshooting-inbound.md)
+* For identity namespaces: [identity namespace](/help/using/audience/get-started-identity.md)
+* To preview the payload in the event configuration: [Preview the payload](/help/using/event/about-creating.md)
+* If a discarded event is triggered by a custom action from another journey: [Handling discard events and idle-timeouts](/help/using/action/troubleshoot-custom-action.md)
+* For Audience Qualification journeys with streaming audiences: [streaming audience qualification timing considerations](/help/using/building-journeys/audience-qualification-events.md)
+* For the journey start and end dates: [start and end dates/time](/help/using/building-journeys/journey-properties.md)
+* To create test profiles: [how to create test profiles](/help/using/audience/creating-test-profiles.md)
+* For details on the Profile Identifier: [Profile Identifier expression format](/help/using/building-journeys/testing-the-journey.md)
+* For unresolved transition issues: [contact support](/help/using/start/user-interface.md)
+* For the Trace Journey Profile skill: [Learn more about Coworker skills for journeys](/help/using/building-journeys/journeys-coworker-skills.md)
+* For discarded event types: [step event field list](/help/using/reports/sharing-field-list.md)
+* To choose the correct dataset for your use case: [choose the correct dataset](/help/using/data/datasets-query-examples.md)
+* For more information about querying Journey Step Events: [Examples of queries](/help/using/reports/query-examples.md)
+* To republish a closed journey: [create a new version and publish it](/help/using/building-journeys/publish-journey.md)
+* For URL tracking parameters: [URL tracking parameters](/help/using/email/url-tracking.md)
+* For journey step events: [Journey step events](/help/using/reports/journey-step-events-overview.md)
+* For error codes: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
 
 **Personas:**
 
@@ -110,7 +108,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** When troubleshooting test profile progression, verify your journey timing configuration first.
 * **Success check:** In test mode, test profiles progress through your journey and the visual flow displays green arrows indicating step progression.
-* **Next:** If you are using inbound actions: Troubleshoot inbound actions in journeys (building-journeys/troubleshooting-inbound.md)
+* **Next:** If you are using inbound actions: [Troubleshoot inbound actions in journeys](/help/using/building-journeys/troubleshooting-inbound.md)
 
 +++
 

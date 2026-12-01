@@ -59,7 +59,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** In the Journeys list, select the Ellipsis button to the right of the journey name, then select Close to new entrances.
 * **Success check:** The journey has the status Closed and stops letting new individuals enter it.
-* **Previous:** For practical guidance on when and how profiles should exit journeys, with real-world exit scenarios and best practices: Journey entry and exit criteria guide (building-journeys/entry-exit-criteria-guide.md); To stop a Paused journey directly, without resuming it to Live first: Learn more about stopping a paused journey (building-journeys/journey-pause.md)
-* **Next:** To create a new version of a closed or stopped journey, which cannot be restarted or deleted: create a new version (building-journeys/publish-journey.md); To learn about journey reports, which are easier to read when each end of a journey with several paths has a label: journey reports (reports/live-report.md)
+* **Previous:** For practical guidance on when and how profiles should exit journeys, with real-world exit scenarios and best practices: [Journey entry and exit criteria guide](/help/using/building-journeys/entry-exit-criteria-guide.md); To stop a Paused journey directly, without resuming it to Live first: [Learn more about stopping a paused journey](/help/using/building-journeys/journey-pause.md)
+* **Next:** To create a new version of a closed or stopped journey, which cannot be restarted or deleted: [create a new version](/help/using/building-journeys/publish-journey.md); To learn about journey reports, which are easier to read when each end of a journey with several paths has a label: [journey reports](/help/using/reports/live-report.md)
 
 +++

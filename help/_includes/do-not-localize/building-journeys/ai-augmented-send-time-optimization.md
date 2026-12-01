@@ -59,6 +59,6 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** From your journey, open the Configure action menu.
-* **Next:** To configure Send-Time Optimization in a Wait activity: Learn how to configure Send-Time Optimization in a Wait activity (building-journeys/wait-activity.md); To monitor your journey's performance: Overview page (reports/channel-report-cja.md)
+* **Next:** To configure Send-Time Optimization in a Wait activity: [Learn how to configure Send-Time Optimization in a Wait activity](/help/using/building-journeys/wait-activity.md); To monitor your journey's performance: [Overview page](/help/using/reports/channel-report-cja.md)
 
 +++

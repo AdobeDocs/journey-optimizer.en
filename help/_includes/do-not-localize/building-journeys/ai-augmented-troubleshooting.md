@@ -54,11 +54,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Troubleshooting journey events, profile entry, navigation, and message sending: Troubleshoot your live journey execution (building-journeys/troubleshooting-execution.md)
-* Troubleshooting inbound actions: Troubleshoot inbound actions in journeys (building-journeys/troubleshooting-inbound.md)
+* Troubleshooting journey events, profile entry, navigation, and message sending: [Troubleshoot your live journey execution](/help/using/building-journeys/troubleshooting-execution.md)
+* Troubleshooting inbound actions: [Troubleshoot inbound actions in journeys](/help/using/building-journeys/troubleshooting-inbound.md)
 * Journey validation: Validate your journey (building-journeys/publish-journey.md#validate)
-* Error codes: Error codes reference (building-journeys/error-codes-reference.md)
-* Fields copied by Copy details: Copy technical details, in Define your journey's properties (building-journeys/journey-properties.md)
+* Error codes: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
+* Fields copied by Copy details: [Copy technical details, in Define your journey's properties](/help/using/building-journeys/journey-properties.md)
 
 **Personas:**
 
@@ -69,7 +69,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Select Validate in the journey header and review the Alerts panel.
 * **Success check:** The Alerts list shows a description of each issue and an issue log ID of the type ERR_XXX_XXX.
-* **Next:** Continuing to test mode after resolving any errors and validating again: test mode (building-journeys/testing-the-journey.md); Troubleshooting journey events, checking if profiles entered the journey, how they navigate through it, and if messages are sent: Troubleshoot your live journey execution (building-journeys/troubleshooting-execution.md)
+* **Next:** Continuing to test mode after resolving any errors and validating again: [test mode](/help/using/building-journeys/testing-the-journey.md); Troubleshooting journey events, checking if profiles entered the journey, how they navigate through it, and if messages are sent: [Troubleshoot your live journey execution](/help/using/building-journeys/troubleshooting-execution.md)
 
 +++
 

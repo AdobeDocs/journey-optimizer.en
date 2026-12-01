@@ -51,6 +51,6 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Design your journey, starting with an event.
 * **Success check:** In the Action parameters, all the fields expected in the message payload are displayed.
-* **Next:** When using Campaign v7/v8 actions alongside native channels of the Action activity in the same journey: Campaign activity guardrails (start/guardrails.md)
+* **Next:** When using Campaign v7/v8 actions alongside native channels of the Action activity in the same journey: [Campaign activity guardrails](/help/using/start/guardrails.md)
 
 +++
