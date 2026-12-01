@@ -66,7 +66,7 @@ Actions are connections through which you deliver personalized, real-time experi
 
 * If you are using Adobe Campaign v7 or v8, an integration is available upon request. Refer to [this page](../action/acc-action.md).
 
-* If you are using a third-party system to send messages such as Epsilon, Facebook, Adobe Developer, Firebase, etc, you need to create and configure a custom action. Refer to [this page](../action/about-custom-action-configuration.md).
+* If you are using a third-party system to send messages such as Epsilon, Facebook, Adobe Developer, Firebase, etc., you need to create and configure a custom action. Refer to [this page](../action/about-custom-action-configuration.md).
 
 >[!NOTE]
 >

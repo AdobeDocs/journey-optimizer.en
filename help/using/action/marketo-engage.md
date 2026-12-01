@@ -72,7 +72,7 @@ The following prerequisites apply to this integration:
 In Journey Optimizer, you must configure a custom action for Marketo Engage. Follow these steps:
 
 1. Select **[!UICONTROL Configurations]** in the ADMINISTRATION menu section. 
-1. In the  **[!UICONTROL Actions]** section, click **[!UICONTROL Create Action]**. The action configuration pane opens on the right side of the screen.
+1. In the **[!UICONTROL Actions]** section, click **[!UICONTROL Create Action]**. The action configuration pane opens on the right side of the screen.
 1. Enter Name, Description, and select **Adobe Marketo Engage** as **Action type**
   ![](assets/engage-customaction-creation.png){width="40%"}
 1. Click the **Edit payload** icon for your **Request** and **Response** payloads.

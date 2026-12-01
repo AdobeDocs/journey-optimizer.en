@@ -64,13 +64,13 @@ For each action configured, a [Campaign action activity](../building-journeys/us
 
 ## Activation {#access}
 
-When requested, the connection between the Journey Optimizer and Adobe Campaign environments is setup by Adobe at provisioning time. If you have not requested the connection at provisioning time, contact Adobe Journey Optimizer support to request the activation. You must provide the following details:
+When requested, the connection between the Journey Optimizer and Adobe Campaign environments is set up by Adobe at provisioning time. If you have not requested the connection at provisioning time, contact Adobe Journey Optimizer support to request the activation. You must provide the following details:
 
 >[!BEGINTABS]
 
 >[!TAB For Adobe Journey Optimizer]
 
-* Organisation ID (Adobe OrgID)
+* Organization ID (Adobe OrgID)
 * Sandbox Name
 
 >[!TAB For Adobe Campaign]
