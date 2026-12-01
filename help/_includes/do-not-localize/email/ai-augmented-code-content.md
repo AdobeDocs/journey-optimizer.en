@@ -71,14 +71,14 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To open the home page where you select Code your own: Email Designer (email/get-started-email-design.md)
-* To toggle between HTML view and the visual (Desktop) view instead: Learn more about the advanced HTML editor (email/email-expert-mode.md)
-* To define a preheader and other email metadata: Learn more about email metadata (email/email-metadata.md)
-* To leverage personalization capabilities in the left pane: Personalize content in Journey Optimizer (personalization/personalize.md)
-* To check the message design and personalization using test profiles: Preview and test your content (content-management/preview-test.md)
-* For the images that cannot be referenced with Code your own: Adobe Experience Manager Assets (integrations/assets.md)
-* For the full list of supported date and time functions: Date and time functions (personalization/functions/dates.md)
-* To create computed attributes that perform complex date calculations: computed attributes (audience/computed-attributes.md)
+* To open the home page where you select Code your own: [Email Designer](/help/using/email/get-started-email-design.md)
+* To toggle between HTML view and the visual (Desktop) view instead: [Learn more about the advanced HTML editor](/help/using/email/email-expert-mode.md)
+* To define a preheader and other email metadata: [Learn more about email metadata](/help/using/email/email-metadata.md)
+* To leverage personalization capabilities in the left pane: [Personalize content in Journey Optimizer](/help/using/personalization/personalize.md)
+* To check the message design and personalization using test profiles: [Preview and test your content](/help/using/content-management/preview-test.md)
+* For the images that cannot be referenced with Code your own: [Adobe Experience Manager Assets](/help/using/integrations/assets.md)
+* For the full list of supported date and time functions: [Date and time functions](/help/using/personalization/functions/dates.md)
+* To create computed attributes that perform complex date calculations: [computed attributes](/help/using/audience/computed-attributes.md)
 
 **Personas:**
 

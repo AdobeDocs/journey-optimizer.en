@@ -65,11 +65,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the editor in which custom CSS is added: Email Designer (email/get-started-email-design.md)
-* To add content to the Email Designer before defining custom CSS: component (email/content-components.md)
-* For templates in which custom CSS cannot be added: template with locked content (content-management/content-locking.md)
-* For importing external HTML content into the Email Designer: Learn more on importing existing content (email/existing-content.md)
-* For themes that can override custom CSS: theme (email/apply-email-themes.md)
+* For the editor in which custom CSS is added: [Email Designer](/help/using/email/get-started-email-design.md)
+* To add content to the Email Designer before defining custom CSS: [component](/help/using/email/content-components.md)
+* For templates in which custom CSS cannot be added: [template with locked content](/help/using/content-management/content-locking.md)
+* For importing external HTML content into the Email Designer: [Learn more on importing existing content](/help/using/email/existing-content.md)
+* For themes that can override custom CSS: [theme](/help/using/email/apply-email-themes.md)
 
 **Personas:**
 
@@ -80,7 +80,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Ensure there is some content defined in the Email Designer by adding at least one component.
 * **Success check:** Properly formatted CSS is immediately applied to the content.
-* **Previous:** To have content defined in the Email Designer before adding custom CSS: component (email/content-components.md)
+* **Previous:** To have content defined in the Email Designer before adding custom CSS: [component](/help/using/email/content-components.md)
 
 +++
 

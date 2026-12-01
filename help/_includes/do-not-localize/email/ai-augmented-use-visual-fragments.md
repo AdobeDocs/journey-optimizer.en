@@ -66,17 +66,16 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create and manage fragments: Learn how to create and manage fragments (content-management/fragments.md)
-* To open email or template content: Email Designer (email/get-started-email-design.md)
-* To edit a fragment opened in a new tab: Manage fragments (content-management/manage-fragments.md)
-* To explore references: Get started with fragments (content-management/fragments.md)
-* For dynamic content: Learn more about dynamic content (personalization/dynamic-content.md)
-* To preview the actual content of a fragment that uses dynamic content: simulate your email (content-management/preview-test.md)
-* To use implicit variables: Leverage expression fragments (personalization/use-expression-fragments.md)
-* To make a fragment customizable: Learn how to make a fragment customizable (content-management/customizable-fragments.md)
-* For tracking: Learn more about tracking (email/message-tracking.md)
-* To edit a fragment with broken inheritance as any other content component: Use the Email Designer content components (email/content-components.md)
-* To lock a fragment: Create a fragment (content-management/create-fragments.md)
+* To create and manage fragments: [Learn how to create and manage fragments](/help/using/content-management/fragments.md)
+* To open email or template content: [Email Designer](/help/using/email/get-started-email-design.md)
+* To edit a fragment opened in a new tab: [Manage fragments](/help/using/content-management/manage-fragments.md)
+* For dynamic content: [Learn more about dynamic content](/help/using/personalization/dynamic-content.md)
+* To preview the actual content of a fragment that uses dynamic content: [simulate your email](/help/using/content-management/preview-test.md)
+* To use implicit variables: [Leverage expression fragments](/help/using/personalization/use-expression-fragments.md)
+* To make a fragment customizable: [Learn how to make a fragment customizable](/help/using/content-management/customizable-fragments.md)
+* For tracking: [Learn more about tracking](/help/using/email/message-tracking.md)
+* To edit a fragment with broken inheritance as any other content component: [Use the Email Designer content components](/help/using/email/content-components.md)
+* To lock a fragment: [Create a fragment](/help/using/content-management/create-fragments.md)
 
 **Personas:**
 

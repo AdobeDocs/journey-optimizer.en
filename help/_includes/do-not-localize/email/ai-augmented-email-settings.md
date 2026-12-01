@@ -74,22 +74,22 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create channel configurations: Learn how to create configurations (configuration/channel-surfaces.md)
-* To set up the subdomains used for sending emails: Subdomain delegation in Journey Optimizer (configuration/about-subdomain-delegation.md)
-* To create the IP pool associated with the configuration: Create IP pools (configuration/ip-pools.md)
-* For non-production environments, to delegate subdomains: delegate your own subdomains (configuration/delegate-subdomain.md)
-* For the High throughput transactional messaging add-on: Activate High throughput mode for API-triggered campaigns (campaigns/api-triggered-high-throughput.md)
-* To define dynamic subdomains: Personalize email configuration settings (email/surface-personalization.md)
-* About PTR records: Learn more about PTR records (configuration/ptr-records.md)
-* To include a one-click unsubscribe URL: Configure List unsubscribe (email/list-unsubscribe.md)
-* To set the header parameters and the Sender header: Configure email header parameters (email/header-parameters.md)
-* To enable the BCC email feature: Archive emails using BCC in Journey Optimizer (configuration/archiving-support.md)
-* About the suppression list: suppression list (configuration/manage-suppression-list.md)
-* To include suppressed addresses at the email action level: Suppression list (reports/suppression-list.md)
-* To create and use a seed list: Seed lists (configuration/seed-lists.md)
-* About the retry time period: retry time period (configuration/retries.md)
-* To set URL tracking parameters: Configure URL tracking (email/url-tracking.md)
-* To change the execution address: Change the execution addresses (configuration/primary-email-addresses.md)
+* To create channel configurations: [Learn how to create configurations](/help/using/configuration/channel-surfaces.md)
+* To set up the subdomains used for sending emails: [Subdomain delegation in Journey Optimizer](/help/using/configuration/about-subdomain-delegation.md)
+* To create the IP pool associated with the configuration: [Create IP pools](/help/using/configuration/ip-pools.md)
+* For non-production environments, to delegate subdomains: [delegate your own subdomains](/help/using/configuration/delegate-subdomain.md)
+* For the High throughput transactional messaging add-on: [Activate High throughput mode for API-triggered campaigns](/help/using/campaigns/api-triggered-high-throughput.md)
+* To define dynamic subdomains: [Personalize email configuration settings](/help/using/email/surface-personalization.md)
+* About PTR records: [Learn more about PTR records](/help/using/configuration/ptr-records.md)
+* To include a one-click unsubscribe URL: [Configure List unsubscribe](/help/using/email/list-unsubscribe.md)
+* To set the header parameters and the Sender header: [Configure email header parameters](/help/using/email/header-parameters.md)
+* To enable the BCC email feature: [Archive emails using BCC in Journey Optimizer](/help/using/configuration/archiving-support.md)
+* About the suppression list: [suppression list](/help/using/configuration/manage-suppression-list.md)
+* To include suppressed addresses at the email action level: [Suppression list](/help/using/reports/suppression-list.md)
+* To create and use a seed list: [Seed lists](/help/using/configuration/seed-lists.md)
+* About the retry time period: [retry time period](/help/using/configuration/retries.md)
+* To set URL tracking parameters: [Configure URL tracking](/help/using/email/url-tracking.md)
+* To change the execution address: [Change the execution addresses](/help/using/configuration/primary-email-addresses.md)
 
 **Personas:**
 

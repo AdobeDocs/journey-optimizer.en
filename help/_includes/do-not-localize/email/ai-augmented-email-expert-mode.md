@@ -53,11 +53,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To learn about the Email Designer: Get started with the Email Designer (email/get-started-email-design.md)
-* To design an email for a journey or a campaign: designing an email (email/content-from-scratch.md)
-* To create or edit an email from a journey or campaign: create or edit an email (email/create-email.md)
-* To open or create an email content template: Create content templates (content-management/create-content-templates.md)
-* To learn about the code editor and Code your own mode: Code your own email content (email/code-content.md)
+* To learn about the Email Designer: [Get started with the Email Designer](/help/using/email/get-started-email-design.md)
+* To design an email for a journey or a campaign: [designing an email](/help/using/email/content-from-scratch.md)
+* To create or edit an email from a journey or campaign: [create or edit an email](/help/using/email/create-email.md)
+* To open or create an email content template: [Create content templates](/help/using/content-management/create-content-templates.md)
+* To learn about the code editor and Code your own mode: [Code your own email content](/help/using/email/code-content.md)
 
 **Personas:**
 
@@ -68,7 +68,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Open the email or template you want to edit in the Email Designer.
 * **Success check:** The advanced HTML editor displays.
-* **Previous:** To open the email you want to edit from a journey or campaign before switching to advanced HTML view: create or edit an email (email/create-email.md)
+* **Previous:** To open the email you want to edit from a journey or campaign before switching to advanced HTML view: [create or edit an email](/help/using/email/create-email.md)
 
 +++
 

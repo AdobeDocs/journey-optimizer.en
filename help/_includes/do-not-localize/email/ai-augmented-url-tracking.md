@@ -61,11 +61,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To configure the email channel configuration where URL tracking parameters are defined: email channel configuration (email/email-settings.md)
-* To edit a Value field: personalization editor (personalization/personalization-build-expressions.md)
-* To ensure tracking parameters are correctly populated for an affected journey: republish the affected journey (building-journeys/publish-journey.md)
-* For tracking parameters in closed journeys: Troubleshoot your live journey execution (building-journeys/troubleshooting-execution.md)
-* To add dynamic personalized tracking parameters to the links present in your email content: Personalize email configuration settings (email/surface-personalization.md)
+* To configure the email channel configuration where URL tracking parameters are defined: [email channel configuration](/help/using/email/email-settings.md)
+* To edit a Value field: [personalization editor](/help/using/personalization/personalization-build-expressions.md)
+* To ensure tracking parameters are correctly populated for an affected journey: [republish the affected journey](/help/using/building-journeys/publish-journey.md)
+* For tracking parameters in closed journeys: [Troubleshoot your live journey execution](/help/using/building-journeys/troubleshooting-execution.md)
+* To add dynamic personalized tracking parameters to the links present in your email content: [Personalize email configuration settings](/help/using/email/surface-personalization.md)
 
 **Personas:**
 

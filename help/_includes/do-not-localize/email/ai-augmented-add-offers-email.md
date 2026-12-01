@@ -55,13 +55,13 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create and manage offers: Get started with Decision Management (offers/get-started/starting-offer-decisioning.md)
-* For a full end-to-end example showing how to configure offers, use them in a decision and use this decision in an email: Use personalized offers in an email (offers/offers-e2e.md)
-* Before inserting a decision in an email: define an offer decision (offers/offer-activities/create-offer-activities.md)
-* To use content components: Use Email Designer content components (email/content-components.md)
-* For more on placements: Placements (offers/offer-library/creating-placements.md)
-* To test content variations with sample input data or AI auto-generation: Learn how to simulate content variations (test-approve/simulate-sample-input.md)
-* For more on Adobe Experience Platform identity namespaces: Get Started with Identities in Journey Optimizer (audience/get-started-identity.md)
+* To create and manage offers: [Get started with Decision Management](/help/using/offers/get-started/starting-offer-decisioning.md)
+* For a full end-to-end example showing how to configure offers, use them in a decision and use this decision in an email: [Use personalized offers in an email](/help/using/offers/offers-e2e.md)
+* Before inserting a decision in an email: [define an offer decision](/help/using/offers/offer-activities/create-offer-activities.md)
+* To use content components: [Use Email Designer content components](/help/using/email/content-components.md)
+* For more on placements: [Placements](/help/using/offers/offer-library/creating-placements.md)
+* To test content variations with sample input data or AI auto-generation: [Learn how to simulate content variations](/help/using/test-approve/simulate-sample-input.md)
+* For more on Adobe Experience Platform identity namespaces: [Get Started with Identities in Journey Optimizer](/help/using/audience/get-started-identity.md)
 
 **Personas:**
 
@@ -72,7 +72,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Create your email, then open the Email Designer to configure its content.
 * **Success check:** The decision is now added to the component, and after saving your changes, your offers are ready to be displayed to the relevant profiles when sending the message as part of a journey.
-* **Previous:** Before starting to insert a decision in an email, you must define an offer decision: define an offer decision (offers/offer-activities/create-offer-activities.md)
+* **Previous:** Before starting to insert a decision in an email, you must define an offer decision: [define an offer decision](/help/using/offers/offer-activities/create-offer-activities.md)
 
 +++
 

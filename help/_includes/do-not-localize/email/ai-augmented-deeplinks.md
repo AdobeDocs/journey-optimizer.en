@@ -87,12 +87,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To enable link tracking for email: link tracking is enabled (email/message-tracking.md)
-* To insert links in the Email Designer: Learn more on inserting links (email/message-tracking.md)
-* To author deep links in Mobile message content: Url (personalization/functions/helpers.md)
-* To add links to mobile content: Design a Mobile message (mobile/design-mobile.md)
-* To delegate the subdomain where deep linking is enabled: Delegate a subdomain (configuration/delegate-subdomain.md)
-* To use tracked deep link clicks in experiments: content experiments (content-management/content-experiment.md)
+* To enable link tracking for email: [link tracking is enabled](/help/using/email/message-tracking.md)
+* To author deep links in Mobile message content: [Url](/help/using/personalization/functions/helpers.md)
+* To add links to mobile content: [Design a Mobile message](/help/using/mobile/design-mobile.md)
+* To delegate the subdomain where deep linking is enabled: [Delegate a subdomain](/help/using/configuration/delegate-subdomain.md)
+* To use tracked deep link clicks in experiments: [content experiments](/help/using/content-management/content-experiment.md)
 
 **Personas:**
 
@@ -104,7 +103,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** In Journey Optimizer, delegate the subdomain where deep linking is enabled.
 * **Success check:** When recipients click the deep link, they are taken directly to the intended in-app content.
-* **Previous:** Before inserting a deep link with the Email Designer, make sure link tracking is enabled: link tracking is enabled (email/message-tracking.md)
+* **Previous:** Before inserting a deep link with the Email Designer, make sure link tracking is enabled: [link tracking is enabled](/help/using/email/message-tracking.md)
 
 +++
 

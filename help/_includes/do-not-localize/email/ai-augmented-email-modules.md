@@ -47,12 +47,12 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To open your email before inserting modules: Email Designer (email/get-started-email-design.md)
-* To add content components to a module: content components (email/content-components.md)
-* To reuse a customized module across other emails and messages: visual fragment (email/use-visual-fragments.md)
-* To save a customized module as a fragment: Learn how to save content as a fragment (content-management/save-fragments.md)
-* For the theme styles that modules inherit: Learn more about email themes (email/apply-email-themes.md)
-* To adjust the styling of a module in the Styles tab: styling (email/get-started-email-style.md)
+* To open your email before inserting modules: [Email Designer](/help/using/email/get-started-email-design.md)
+* To add content components to a module: [content components](/help/using/email/content-components.md)
+* To reuse a customized module across other emails and messages: [visual fragment](/help/using/email/use-visual-fragments.md)
+* To save a customized module as a fragment: [Learn how to save content as a fragment](/help/using/content-management/save-fragments.md)
+* For the theme styles that modules inherit: [Learn more about email themes](/help/using/email/apply-email-themes.md)
+* To adjust the styling of a module in the Styles tab: [styling](/help/using/email/get-started-email-style.md)
 
 **Personas:**
 
@@ -63,8 +63,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner, Intermediate
 * **First minimal step:** In the left pane of the Email Designer, select the Modules tab.
 * **Success check:** The module is inserted with its default content.
-* **Previous:** Before inserting modules, open your email in the Email Designer: Email Designer (email/get-started-email-design.md)
-* **Next:** Once you have customized a module to your needs, to save it as a visual fragment: Learn how to save content as a fragment (content-management/save-fragments.md)
+* **Previous:** Before inserting modules, open your email in the Email Designer: [Email Designer](/help/using/email/get-started-email-design.md)
+* **Next:** Once you have customized a module to your needs, to save it as a visual fragment: [Learn how to save content as a fragment](/help/using/content-management/save-fragments.md)
 
 +++
 

@@ -74,7 +74,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the Optimize HTML size option, which strips whitespace, comments and redundant characters at send time: Create an email, section Optimize email HTML size (email/create-email.md)
+* For the Optimize HTML size option, which strips whitespace, comments and redundant characters at send time: [Create an email, section Optimize email HTML size](/help/using/email/create-email.md)
 
 **Personas:**
 

@@ -44,8 +44,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For fragments in the Email Designer: Get started with fragments (content-management/fragments.md)
-* For fragments whose inheritance has been broken: Use visual fragments (email/use-visual-fragments.md)
+* For fragments in the Email Designer: [Get started with fragments](/help/using/content-management/fragments.md)
+* For fragments whose inheritance has been broken: [Use visual fragments](/help/using/email/use-visual-fragments.md)
 
 **Personas:**
 

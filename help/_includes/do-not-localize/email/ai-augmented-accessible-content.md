@@ -79,18 +79,18 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To build content for emails and landing pages: Email Designer (email/content-from-scratch.md)
-* For the Text component Styles tab, the Image component and the other components used to structure content: content components (email/content-components.md)
-* For the accessibility of the Journey Optimizer interface itself: Accessibility in Journey Optimizer (start/accessibility.md)
-* For the styling parameters and attributes of the Styles pane: Get started with email style (email/get-started-email-style.md)
-* To update the background: background (email/backgrounds.md)
-* To change the margins, padding and alignment: Adjust vertical alignment & padding (email/alignment-and-padding.md)
-* To preview content using test profiles: Preview your content using test profiles (content-management/preview.md)
-* To simulate designs across major email clients with Litmus: Email rendering (content-management/rendering.md)
-* To send proofs before sending to your real audience: Send proofs using test profiles data (content-management/proofs.md)
-* To validate content quality: Brand alignment (content-management/brands-score.md)
-* To switch to the Dark mode view and for detailed dark mode best practices: Manage dark mode content (email/dark-mode.md)
-* To add a link to your content: add a link (email/message-tracking.md)
+* To build content for emails and landing pages: [Email Designer](/help/using/email/content-from-scratch.md)
+* For the Text component Styles tab, the Image component and the other components used to structure content: [content components](/help/using/email/content-components.md)
+* For the accessibility of the Journey Optimizer interface itself: [Accessibility in Journey Optimizer](/help/using/start/accessibility.md)
+* For the styling parameters and attributes of the Styles pane: [Get started with email style](/help/using/email/get-started-email-style.md)
+* To update the background: [background](/help/using/email/backgrounds.md)
+* To change the margins, padding and alignment: [Adjust vertical alignment & padding](/help/using/email/alignment-and-padding.md)
+* To preview content using test profiles: [Preview your content using test profiles](/help/using/content-management/preview.md)
+* To simulate designs across major email clients with Litmus: [Email rendering](/help/using/content-management/rendering.md)
+* To send proofs before sending to your real audience: [Send proofs using test profiles data](/help/using/content-management/proofs.md)
+* To validate content quality: [Brand alignment](/help/using/content-management/brands-score.md)
+* To switch to the Dark mode view and for detailed dark mode best practices: [Manage dark mode content](/help/using/email/dark-mode.md)
+* To add a link to your content: [add a link](/help/using/email/message-tracking.md)
 
 **Personas:**
 

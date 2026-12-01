@@ -73,11 +73,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create the email before attaching a PDF file: Create an email (email/create-email.md)
-* For the campaigns that support personalized PDF attachments: API-triggered campaigns (campaigns/api-triggered-campaigns.md)
-* For saving a message as a template: content template (content-management/create-content-templates.md)
-* To add the `attachments` array when personalizing the API payload: Learn how to personalize your API-triggered campaign content (campaigns/api-triggered-campaign-content.md)
-* For High Throughput API-triggered campaigns: High Throughput (campaigns/api-triggered-high-throughput.md)
+* To create the email before attaching a PDF file: [Create an email](/help/using/email/create-email.md)
+* For the campaigns that support personalized PDF attachments: [API-triggered campaigns](/help/using/campaigns/api-triggered-campaigns.md)
+* For saving a message as a template: [content template](/help/using/content-management/create-content-templates.md)
+* To add the `attachments` array when personalizing the API payload: [Learn how to personalize your API-triggered campaign content](/help/using/campaigns/api-triggered-campaign-content.md)
+* For High Throughput API-triggered campaigns: [High Throughput](/help/using/campaigns/api-triggered-high-throughput.md)
 
 **Personas:**
 

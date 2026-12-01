@@ -63,15 +63,15 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create the email channel configuration that holds these header parameters: email channel configuration (email/email-settings.md)
-* To personalize the header parameters, including the Sender fields: Personalize email configuration settings (email/surface-personalization.md)
-* To edit an existing email configuration: editing an email configuration (configuration/channel-surfaces.md)
-* For the profile attributes used in header personalization: profile attributes (personalization/personalization-build-expressions.md)
-* For the delegated subdomain used by the From email prefix and Error email prefix addresses: delegated subdomain (configuration/about-subdomain-delegation.md)
-* For a subdomain fully delegated to Adobe: fully delegated (configuration/delegate-subdomain.md)
-* To override header values in a campaign: Configure the campaign action (campaigns/campaign-action.md)
-* To override header values in an API-triggered campaign: Configure API-triggered action (campaigns/api-triggered-campaign-action.md)
-* To override header values in a journey: Configure journey action (building-journeys/journey-action.md)
+* To create the email channel configuration that holds these header parameters: [email channel configuration](/help/using/email/email-settings.md)
+* To personalize the header parameters, including the Sender fields: [Personalize email configuration settings](/help/using/email/surface-personalization.md)
+* To edit an existing email configuration: [editing an email configuration](/help/using/configuration/channel-surfaces.md)
+* For the profile attributes used in header personalization: [profile attributes](/help/using/personalization/personalization-build-expressions.md)
+* For the delegated subdomain used by the From email prefix and Error email prefix addresses: [delegated subdomain](/help/using/configuration/about-subdomain-delegation.md)
+* For a subdomain fully delegated to Adobe: [fully delegated](/help/using/configuration/delegate-subdomain.md)
+* To override header values in a campaign: [Configure the campaign action](/help/using/campaigns/campaign-action.md)
+* To override header values in an API-triggered campaign: [Configure API-triggered action](/help/using/campaigns/api-triggered-campaign-action.md)
+* To override header values in a journey: [Configure journey action](/help/using/building-journeys/journey-action.md)
 
 **Personas:**
 

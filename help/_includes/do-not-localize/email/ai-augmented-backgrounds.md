@@ -59,7 +59,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To unlock a style set by a theme before overriding its background color: Apply themes to your email content (email/apply-email-themes.md)
+* To unlock a style set by a theme before overriding its background color: [Apply themes to your email content](/help/using/email/apply-email-themes.md)
 
 **Personas:**
 

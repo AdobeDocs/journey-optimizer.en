@@ -57,8 +57,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Access the Email Designer from the email Edit content screen.
 * **Success check:** You can edit your content as desired using the Email Designer after selecting Use this template.
-* **Previous:** Access the Email Designer before selecting a sample or saved template: Design emails (email/get-started-email-design.md)
-* **Next:** Learn more about creating content templates from scratch: Get started with content templates (content-management/content-templates.md)
+* **Previous:** Access the Email Designer before selecting a sample or saved template: [Design emails](/help/using/email/get-started-email-design.md)
+* **Next:** Learn more about creating content templates from scratch: [Get started with content templates](/help/using/content-management/content-templates.md)
 
 +++
 

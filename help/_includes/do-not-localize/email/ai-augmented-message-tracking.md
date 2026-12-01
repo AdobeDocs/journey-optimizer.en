@@ -86,21 +86,21 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For links from fragments, which are also tracked: Learn more on fragments (content-management/fragments.md)
-* To insert a link to a landing page: Create a landing page (landing-pages/create-lp.md)
-* For One click Opt-out links and opt-out management: Email opt-out management (email/email-opt-out.md)
-* To insert a link to a mobile app, and for the deep link configuration steps and deep link handling: Use and configure deep links in email and SMS messages (email/deeplinks.md)
-* To personalize links, URL tracking parameters or a complete/base URL: URL personalization (email/url-personalization.md)
-* For the opt-out link that marketing-type email messages must include: opt-out link (privacy/opt-out.md)
-* For the message category defined when creating the message: channel configuration (email/email-settings.md)
-* For buttons whose label and URL are editable in a fragment: customizable fragment (content-management/customizable-fragments.md)
-* To review or retain the content sent to a recipient: Message export (configuration/message-export.md)
-* To review or retain the content sent to a recipient: BCC archiving (configuration/archiving-support.md)
-* For proofs sent to test profiles: proof (content-management/proofs.md)
-* For proofs sent from a journey simulation: Simulation (building-journeys/simulate-journey.md)
-* To manage tracked URLs: Email Designer (email/content-from-scratch.md)
-* For reporting on openings and clicks: Live report (reports/live-report.md)
-* For reporting on openings and clicks: Customer Journey Analytics report (reports/report-gs-cja.md)
+* For links from fragments, which are also tracked: [Learn more on fragments](/help/using/content-management/fragments.md)
+* To insert a link to a landing page: [Create a landing page](/help/using/landing-pages/create-lp.md)
+* For One click Opt-out links and opt-out management: [Email opt-out management](/help/using/email/email-opt-out.md)
+* To insert a link to a mobile app, and for the deep link configuration steps and deep link handling: [Use and configure deep links in email and SMS messages](/help/using/email/deeplinks.md)
+* To personalize links, URL tracking parameters or a complete/base URL: [URL personalization](/help/using/email/url-personalization.md)
+* For the opt-out link that marketing-type email messages must include: [opt-out link](/help/using/privacy/opt-out.md)
+* For the message category defined when creating the message: [channel configuration](/help/using/email/email-settings.md)
+* For buttons whose label and URL are editable in a fragment: [customizable fragment](/help/using/content-management/customizable-fragments.md)
+* To review or retain the content sent to a recipient: [Message export](/help/using/configuration/message-export.md)
+* To review or retain the content sent to a recipient: [BCC archiving](/help/using/configuration/archiving-support.md)
+* For proofs sent to test profiles: [proof](/help/using/content-management/proofs.md)
+* For proofs sent from a journey simulation: [Simulation](/help/using/building-journeys/simulate-journey.md)
+* To manage tracked URLs: [Email Designer](/help/using/email/content-from-scratch.md)
+* For reporting on openings and clicks: [Live report](/help/using/reports/live-report.md)
+* For reporting on openings and clicks: [Customer Journey Analytics report](/help/using/reports/report-gs-cja.md)
 
 **Personas:**
 
@@ -110,7 +110,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner, Intermediate
 * **First minimal step:** Check the Email opens and/or Click on email options when creating your message inside a journey or a campaign.
-* **Previous:** Before using deep linking, make sure you have completed the corresponding configuration steps in Journey Optimizer: configuration steps (email/deeplinks.md)
+* **Previous:** Before using deep linking, make sure you have completed the corresponding configuration steps in Journey Optimizer: [configuration steps](/help/using/email/deeplinks.md)
 
 +++
 

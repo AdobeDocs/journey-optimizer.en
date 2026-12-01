@@ -72,17 +72,16 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To learn about fragments: Fragments (content-management/fragments.md)
-* For content created in HTML: compatibility mode (email/existing-content.md)
-* To save imported content as a template: as a new template (content-management/create-content-templates.md)
-* To create a content template: content template (content-management/create-content-templates.md)
-* To share a theme across sandboxes: share it across sandboxes (configuration/copy-objects-to-sandbox.md)
-* For dark mode: Learn more on dark mode (email/dark-mode.md)
-* To add an email to a journey or campaign: add an email (email/create-email.md)
-* To edit the email body: edit the email body (email/get-started-email-design.md)
-* To use a built-in email template: email template (email/use-email-templates.md)
-* To design a new content from scratch: new content from scratch (email/content-from-scratch.md)
-* To create a visual fragment: Create a fragment (content-management/create-fragments.md)
+* To learn about fragments: [Fragments](/help/using/content-management/fragments.md)
+* For content created in HTML: [compatibility mode](/help/using/email/existing-content.md)
+* To save imported content as a template: [as a new template](/help/using/content-management/create-content-templates.md)
+* To share a theme across sandboxes: [share it across sandboxes](/help/using/configuration/copy-objects-to-sandbox.md)
+* For dark mode: [Learn more on dark mode](/help/using/email/dark-mode.md)
+* To add an email to a journey or campaign: [add an email](/help/using/email/create-email.md)
+* To edit the email body: [edit the email body](/help/using/email/get-started-email-design.md)
+* To use a built-in email template: [email template](/help/using/email/use-email-templates.md)
+* To design a new content from scratch: [new content from scratch](/help/using/email/content-from-scratch.md)
+* To create a visual fragment: [Create a fragment](/help/using/content-management/create-fragments.md)
 
 **Personas:**
 
@@ -93,7 +92,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner, Intermediate
 * **First minimal step:** Create a new content template and select the Create or edit themes option.
 * **Success check:** After you save the theme, it is displayed in the My themes tab.
-* **Previous:** To get started with a theme, create a new content template first: content template (content-management/create-content-templates.md)
+* **Previous:** To get started with a theme, create a new content template first: [content template](/help/using/content-management/create-content-templates.md)
 
 +++
 

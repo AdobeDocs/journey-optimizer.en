@@ -68,11 +68,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To insert a link in the Email Designer: insert a link (email/message-tracking.md)
-* For URL tracking managed at the channel configuration level: URL tracking (email/url-tracking.md)
-* To select the profile attribute of a URL tracking parameter: personalization editor (personalization/personalization-build-expressions.md)
-* To verify the final URL: send a proof (content-management/proofs.md)
-* For the permissions needed to manage the allowed list of domains: Built-in Roles (administration/ootb-permissions.md)
+* To insert a link in the Email Designer: [insert a link](/help/using/email/message-tracking.md)
+* For URL tracking managed at the channel configuration level: [URL tracking](/help/using/email/url-tracking.md)
+* To select the profile attribute of a URL tracking parameter: [personalization editor](/help/using/personalization/personalization-build-expressions.md)
+* To verify the final URL: [send a proof](/help/using/content-management/proofs.md)
+* For the permissions needed to manage the allowed list of domains: [Built-in Roles](/help/using/administration/ootb-permissions.md)
 
 **Personas:**
 
