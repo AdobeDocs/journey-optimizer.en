@@ -58,10 +58,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To import existing HTML content that includes custom JavaScript: Import your email content (email/existing-content.md)
-* To use the HTML content component: Use Email Designer content components (email/content-components.md)
-* To code your own content: Code your own email content (email/code-content.md)
-* To preview the landing page: previewing the landing page (landing-pages/create-lp.md)
+* To import existing HTML content that includes custom JavaScript: [Import your email content](/help/using/email/existing-content.md)
+* To use the HTML content component: [Use Email Designer content components](/help/using/email/content-components.md)
+* To code your own content: [Code your own email content](/help/using/email/code-content.md)
+* To preview the landing page: [previewing the landing page](/help/using/landing-pages/create-lp.md)
 
 **Personas:**
 

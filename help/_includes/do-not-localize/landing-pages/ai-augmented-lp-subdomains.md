@@ -80,14 +80,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create landing page presets once a subdomain is set up: create landing page presets (landing-pages/lp-presets.md)
-* To restrict inbound traffic to a delegated landing page subdomain: Learn how to manage allowed IPs (configuration/waf-ip-allowlist.md)
-* For public landing pages, which require the Cloudflare migration: public landing pages (landing-pages/lp-anonymous.md)
-* To learn more about delegating subdomains to Adobe: Delegate a subdomain (configuration/delegate-subdomain.md)
-* For the CNAME method of subdomain delegation: CNAME method (configuration/delegate-subdomain.md)
-* For more on subdomain statuses: Delegate a subdomain, Access delegated subdomains (configuration/delegate-subdomain.md)
-* To learn more about the number of subdomains you can delegate: Delegate a subdomain, Guardrails (configuration/delegate-subdomain.md)
-* To unpublish the landing pages associated with a subdomain before undelegating it: Create a landing page (landing-pages/create-lp.md)
+* To create landing page presets once a subdomain is set up: [create landing page presets](/help/using/landing-pages/lp-presets.md)
+* To restrict inbound traffic to a delegated landing page subdomain: [Learn how to manage allowed IPs](/help/using/configuration/waf-ip-allowlist.md)
+* For public landing pages, which require the Cloudflare migration: [public landing pages](/help/using/landing-pages/lp-anonymous.md)
+* To learn more about delegating subdomains to Adobe: [Delegate a subdomain](/help/using/configuration/delegate-subdomain.md)
+* To unpublish the landing pages associated with a subdomain before undelegating it: [Create a landing page](/help/using/landing-pages/create-lp.md)
 
 **Personas:**
 
@@ -98,7 +95,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Access the Administration > Channels menu, then select Landing page settings > Landing page subdomains.
 * **Success check:** Once the checks are successful, the subdomain gets the Success status and is ready to be used to create landing page presets.
-* **Next:** To create landing page presets once a landing page subdomain is set up: create landing page presets (landing-pages/lp-presets.md)
+* **Next:** To create landing page presets once a landing page subdomain is set up: [create landing page presets](/help/using/landing-pages/lp-presets.md)
 
 +++
 

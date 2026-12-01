@@ -68,19 +68,14 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To use the same components as for an email: Use Email Designer content components (email/content-components.md)
-* To create forms: Learn more about creating forms (landing-pages/lp-forms.md)
-* To follow the accessibility guidelines when designing content: Design accessible content (email/accessible-content.md)
-* For subscription lists: subscription lists (landing-pages/subscription-list.md)
-* To configure a subpage for the Link to a subpage action: subpage (landing-pages/create-lp.md)
-* To go back to the landing page properties after saving: landing page properties (landing-pages/create-lp.md)
-* To preview style settings with a simulation method: Learn more about testing landing pages (landing-pages/create-lp.md)
-* For the duplicate subscription list error: Learn more about landing page errors (landing-pages/landing-page-errors.md)
-* For the Data Capture landing page type: Data Capture (landing-pages/get-started-lp.md)
-* For the Thank you page action used by Form defined: Create and use forms for your landing pages (landing-pages/lp-forms.md)
-* To change the form content or Thank you page behavior: Learn more about editing forms (landing-pages/lp-forms.md)
-* For the full workflow of landing page creation, testing and publishing with a form: Leverage the form in a landing page (landing-pages/lp-forms.md)
-* To add conditions with helper functions: Get started with Helper functions (personalization/functions/functions.md)
+* To use the same components as for an email: [Use Email Designer content components](/help/using/email/content-components.md)
+* To create forms: [Learn more about creating forms](/help/using/landing-pages/lp-forms.md)
+* To follow the accessibility guidelines when designing content: [Design accessible content](/help/using/email/accessible-content.md)
+* For subscription lists: [subscription lists](/help/using/landing-pages/subscription-list.md)
+* To configure a subpage for the Link to a subpage action: [subpage](/help/using/landing-pages/create-lp.md)
+* For the duplicate subscription list error: [Learn more about landing page errors](/help/using/landing-pages/landing-page-errors.md)
+* For the Data Capture landing page type: [Data Capture](/help/using/landing-pages/get-started-lp.md)
+* To add conditions with helper functions: [Get started with Helper functions](/help/using/personalization/functions/functions.md)
 
 **Personas:**
 
@@ -90,7 +85,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** Drag and drop the landing page-specific Form component from the left palette into the main workspace.
-* **Next:** After you save your content, go back to the landing page properties: landing page properties (landing-pages/create-lp.md)
+* **Next:** After you save your content, go back to the landing page properties: [landing page properties](/help/using/landing-pages/create-lp.md)
 
 +++
 

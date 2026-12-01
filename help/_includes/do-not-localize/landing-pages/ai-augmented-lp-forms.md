@@ -90,13 +90,13 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For an overview of data capture scenarios and requirements: Data capture with landing pages (landing-pages/get-started-lp.md)
-* To learn more about datasets: Get Started with datasets (data/get-started-datasets.md)
-* To use forms in public landing pages: public landing pages (landing-pages/lp-anonymous.md)
-* To add structures and content components in the form designer: components (email/content-components.md)
-* To adjust the form's layout, styling and dimensions in the Styles pane: Get started with email style (email/get-started-email-style.md)
-* To create, configure, test and publish the landing page that embeds the form, or to select a published landing page as a follow-up page: Create and publish landing pages (landing-pages/create-lp.md)
-* To open the landing page designer and add the Form component: landing page designer (landing-pages/design-lp.md)
+* For an overview of data capture scenarios and requirements: [Data capture with landing pages](/help/using/landing-pages/get-started-lp.md)
+* To learn more about datasets: [Get Started with datasets](/help/using/data/get-started-datasets.md)
+* To use forms in public landing pages: [public landing pages](/help/using/landing-pages/lp-anonymous.md)
+* To add structures and content components in the form designer: [components](/help/using/email/content-components.md)
+* To adjust the form's layout, styling and dimensions in the Styles pane: [Get started with email style](/help/using/email/get-started-email-style.md)
+* To create, configure, test and publish the landing page that embeds the form, or to select a published landing page as a follow-up page: [Create and publish landing pages](/help/using/landing-pages/create-lp.md)
+* To open the landing page designer and add the Form component: [landing page designer](/help/using/landing-pages/design-lp.md)
 
 **Personas:**
 

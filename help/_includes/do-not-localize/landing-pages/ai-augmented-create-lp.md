@@ -78,21 +78,21 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To assign custom or core data usage labels to the landing page: Learn more about Object Level Access Control (OLAC) (administration/object-based-access.md)
-* To categorize your landing page with Adobe Experience Platform tags: Search, filter, organize (start/search-filter-categorize.md)
-* To create landing page presets: Define landing page presets (landing-pages/lp-presets.md)
-* For subscription or unsubscription use cases, and to build a journey that sends a confirmation message: Landing page use cases (landing-pages/lp-use-cases.md)
-* For data capture use cases: Get started with landing pages (landing-pages/get-started-lp.md)
-* To define landing page content: Design a landing page (landing-pages/design-lp.md)
-* For the landing page subdomain used in the URL: Configure landing page subdomains (landing-pages/lp-subdomains.md)
-* To insert links in a subpage: Track your messages (email/message-tracking.md)
-* To create a journey from the landing page: create a journey (building-journeys/journey-gs.md)
-* To create test profiles: create test profiles (audience/creating-test-profiles.md)
-* For the steps to select test profiles: Select test profiles (content-management/test-profiles.md)
-* For landing pages that are publicly accessible once published: public landing pages (landing-pages/lp-anonymous.md)
-* To use the published landing page in a Journey Optimizer message sent through a journey: Get started with journeys (building-journeys/journey.md)
-* To monitor your landing page impacts through specific reports: Landing page live report (reports/lp-report-live.md)
-* If a landing page returns an error code: Landing page errors (landing-pages/landing-page-errors.md)
+* To assign custom or core data usage labels to the landing page: [Learn more about Object Level Access Control (OLAC)](/help/using/administration/object-based-access.md)
+* To categorize your landing page with Adobe Experience Platform tags: [Search, filter, organize](/help/using/start/search-filter-categorize.md)
+* To create landing page presets: [Define landing page presets](/help/using/landing-pages/lp-presets.md)
+* For subscription or unsubscription use cases, and to build a journey that sends a confirmation message: [Landing page use cases](/help/using/landing-pages/lp-use-cases.md)
+* For data capture use cases: [Get started with landing pages](/help/using/landing-pages/get-started-lp.md)
+* To define landing page content: [Design a landing page](/help/using/landing-pages/design-lp.md)
+* For the landing page subdomain used in the URL: [Configure landing page subdomains](/help/using/landing-pages/lp-subdomains.md)
+* To insert links in a subpage: [Track your messages](/help/using/email/message-tracking.md)
+* To create a journey from the landing page: [create a journey](/help/using/building-journeys/journey-gs.md)
+* To create test profiles: [create test profiles](/help/using/audience/creating-test-profiles.md)
+* For the steps to select test profiles: [Select test profiles](/help/using/content-management/test-profiles.md)
+* For landing pages that are publicly accessible once published: [public landing pages](/help/using/landing-pages/lp-anonymous.md)
+* To use the published landing page in a Journey Optimizer message sent through a journey: [Get started with journeys](/help/using/building-journeys/journey.md)
+* To monitor your landing page impacts through specific reports: [Landing page live report](/help/using/reports/lp-report-live.md)
+* If a landing page returns an error code: [Landing page errors](/help/using/landing-pages/landing-page-errors.md)
 
 **Personas:**
 
