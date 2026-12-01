@@ -77,7 +77,7 @@ When creating a preset:
 
 To create a form preset, follow the steps below.
 
-1. To access the **[!UICONTROL Form presets]** inventory, select **[!UICONTROL Administration]** > **[!UICONTROL Channels]** >**[!UICONTROL Form settings]** from the left menu.
+1. To access the **[!UICONTROL Form presets]** inventory, select **[!UICONTROL Administration]** > **[!UICONTROL Channels]** > **[!UICONTROL Form settings]** from the left menu.
 
 1. Click **[!UICONTROL Create form preset]**.
 
@@ -96,7 +96,7 @@ To create a form preset, follow the steps below.
     >* **Data type** must be set to **XDM** (not Raw data)
     >* **Authentication** must be **disabled** (non-authenticated connection)
     >
-    >If your  streaming connection does not appear in the list, verify that both of these conditions are met. <!--Learn how to [create a non-authenticated connection with XDM data type](https://experienceleague.adobe.com/en/docs/experience-platform/sources/ui-tutorials/create/streaming/http#create-a-streaming-connection){target="_blank"}.-->
+    >If your streaming connection does not appear in the list, verify that both of these conditions are met. <!--Learn how to [create a non-authenticated connection with XDM data type](https://experienceleague.adobe.com/en/docs/experience-platform/sources/ui-tutorials/create/streaming/http#create-a-streaming-connection){target="_blank"}.-->
 
 1. Select a **[!UICONTROL Dataset]** to link with the form. This is where the form responses will be stored and reflected. You can type to search a specific dataset or select it from the list.
 
@@ -225,7 +225,7 @@ Once you selected a field attribute or added a custom field, you can further adj
     * Specify **[!UICONTROL Instructions]**.<!--How will they be displayed in the form? To explain-->
     * Enter a **[!UICONTROL Default value]** which will be displayed before the users of your form fill in the field.
     * You can define a custom **[!UICONTROL Validation message]**.
-    * Set a **[!UICONTROL Maximum length]**. An error message displays if the recipients of the form exceeds the limit when filling in the field.
+    * Set a **[!UICONTROL Maximum length]**. An error message displays if the recipients of the form exceed the limit when filling in the field.
 
     ![](assets/lp_create-form-field-details.png){width=85%}
 
@@ -322,7 +322,7 @@ You can now embed this form into a landing page in order to capture data corresp
 
 1. In the **[!UICONTROL Follow up type]** section, configure what happens when a user fills out the form:
 
-    * Choose **[!UICONTROL Form defined]** to select the action that was defined in the embeded form. [Learn more](#thank-you-page)
+    * Choose **[!UICONTROL Form defined]** to select the action that was defined in the embedded form. [Learn more](#thank-you-page)
 
     * You can also select a published [landing page](create-lp.md) to which the user is redirected after submitting the form.
 
@@ -330,7 +330,7 @@ You can now embed this form into a landing page in order to capture data corresp
 
 1. Save and test your landing page. [Learn how](create-lp.md#test-landing-page)
 
-Once your landing page is [published](create-lp.md#publish-landing-page) and used in a journey, when users fills in the form, the information entered is ingested into the selected dataset. Allow up to 15 minutes for the data to be processed and available for use.
+Once your landing page is [published](create-lp.md#publish-landing-page) and used in a journey, when users fill in the form, the information entered is ingested into the selected dataset. Allow up to 15 minutes for the data to be processed and available for use.
 
 >[!NOTE]
 >
@@ -392,3 +392,4 @@ When the form is submitted, data is sent to the **streaming connection** defined
 
 +++
 
+{{$include /help/_includes/do-not-localize/landing-pages/ai-augmented-lp-forms.md}}

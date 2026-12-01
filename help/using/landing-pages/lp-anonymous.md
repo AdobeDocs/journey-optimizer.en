@@ -37,7 +37,7 @@ You can share the public URL anywhere, such as in emails, SMS messages, or on yo
 
 >[!NOTE]
 >
->Data submitted through a public landing page is stored in a dataset. With a non-profile enabled dataset, it isn't added to any profile. It is up to you to decide how to use this data outside of [!DNL Journey Optimizer].
+>Data submitted through a public landing page is stored in a dataset. With a non-profile enabled dataset, it is not added to any profile. It is up to you to decide how to use this data outside of [!DNL Journey Optimizer].
 
 ## Before you start {#lp-anonymous-prerequisites}
 

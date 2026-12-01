@@ -53,7 +53,7 @@ One of the most common use cases consists in inviting your customers to [subscri
 
 ![](assets/lp_subscription-uc.png)
 
-For example, let's say you organize an event next month and you want to launch an event registration campaign<!--to keep your customers that are interested updated on that event-->. To do this, you are going to send an email including a link to a landing page that will enable your recipients to register for this event. The users who register will be added to the subscription list that you created for this purpose.
+For example, let us say you organize an event next month and you want to launch an event registration campaign<!--to keep your customers that are interested updated on that event-->. To do this, you are going to send an email including a link to a landing page that will enable your recipients to register for this event. The users who register will be added to the subscription list that you created for this purpose.
 
 ### Set up a landing page {#set-up-lp}
 
@@ -160,7 +160,7 @@ To enable the recipients of an email to unsubscribe from your communications thr
     >
     >Make sure you reference the subpage in the primary page's **[!UICONTROL Call to action]** section of the **[!UICONTROL Form]** component. [Learn more](design-lp.md)
 
-1. Once you configured and defined the content of your pages, [publish](create-lp.md#publish-landing-page) the landing page.
+1. Once you have configured and defined the content of your pages, [publish](create-lp.md#publish-landing-page) the landing page.
 
 1. [Create an email message](../email/get-started-email-design.md) in a journey.
 
@@ -196,7 +196,7 @@ To check that the corresponding profile's choice has been updated, go to Experie
 
 In the **[!UICONTROL Attributes]** tab, you can see that the value for **[!UICONTROL choice]** has changed to **[!UICONTROL no]**.
 
-The opt-out information is stored in the **Consent Service Dataset**. [Learn more about datasets](../data/get-started-datasets.md) For the fields, see the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}.
+The opt-out information is stored in the **Consent Service Dataset**. [Learn more about datasets](../data/get-started-datasets.md). For the fields, see the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}.
 
 >[!NOTE]
 >
@@ -286,3 +286,5 @@ Follow the steps below.
 
 ///How do you use the information from the event to send an email to the users? 
 -->
+
+{{$include /help/_includes/do-not-localize/landing-pages/ai-augmented-lp-use-cases.md}}

@@ -89,7 +89,7 @@ Creating and deploying a landing page follows this sequence:
 <a href="create-lp.md">
 <img alt="Lead" src="../assets/do-not-localize/lp-subscription.jpeg">
 </a>
-<div><a href="create-lp.md"><strong>Create landing pages</strong>
+<div><a href="create-lp.md"><strong>Create landing pages</strong></a>
 </div>
 <p>
 </td>
@@ -149,10 +149,12 @@ You can use Data Capture landing pages in two ways:
 | **Survey or feedback collection** | Gather answers or feedback from visitors who are not necessarily identified in [!DNL Experience Platform]. |
 | **Open competition entry** | Let anyone with the link enter a competition or sweepstakes, and collect the entry details in a dataset. |
 
-## How-to video{#video}
+## How-to video {#video}
 
 The video below shows how to create a subscription list, set up landing pages to opt in to or opt out from a service, integrate the opt-in/opt-out option to a message and configure relevant journeys.
 
 >[!VIDEO](https://video.tv.adobe.com/v/341280?quality=12&learn=on)
 
 ➡️ **See it in practice:** Explore [landing page use cases](lp-use-cases.md) for step-by-step examples covering subscription management, confirmation emails, and data capture scenarios.
+
+{{$include /help/_includes/do-not-localize/landing-pages/ai-augmented-get-started-lp.md}}

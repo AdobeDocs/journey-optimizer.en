@@ -71,7 +71,7 @@ To be able to [create landing page presets](lp-presets.md), you must set up the 
 
 >[!NOTE]
 >
->Once a landing page subdomain is delegated, you can manage allowed IPs to enforce that all inbound traffic to that subdomain flows exclusively through your Web Application Firewall. [Learn how to manage allowed IPs](../configuration/waf-ip-allowlist.md)
+>Once a landing page subdomain is delegated, you can manage allowed IPs to enforce that all inbound traffic to that subdomain flows exclusively through your Web Application Firewall. [Learn how to manage allowed IPs](../configuration/waf-ip-allowlist.md).
 >
 >This is currently not supported for subdomains used for [public landing pages](lp-anonymous.md).
 
@@ -99,7 +99,7 @@ To use a subdomain that is already delegated to Adobe, follow the steps below:
 
 1. Enter the prefix that will display in your landing page URL.
 
-    Only alpha-numeric characters and hyphens are allowed.
+    Only alphanumeric characters and hyphens are allowed.
 
     >[!CAUTION]
     >
@@ -107,7 +107,7 @@ To use a subdomain that is already delegated to Adobe, follow the steps below:
 
 1. Select a delegated subdomain from the list.
 
-    You cannot select a subdomain that is already used as landing page subdomain.
+    You cannot select a subdomain that is already used as a landing page subdomain.
     
     <!--Capital letters are not allowed in subdomains. TBC by PM-->
 
@@ -236,6 +236,6 @@ If you wish to undelegate a landing page subdomain, follow the steps below.
 
 1. Reach out to your Adobe representative with the subdomain you want to undelegate.
 
-After you request is handled by Adobe, the undelegated domain is no longer displayed on the subdomain inventory page.
+After your request is handled by Adobe, the undelegated domain is no longer displayed on the subdomain inventory page.
 
 {{$include /help/_includes/do-not-localize/landing-pages/ai-augmented-lp-subdomains.md}}
