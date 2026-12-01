@@ -59,7 +59,7 @@ level_v2:
 >title="Custom domain"
 >abstract="Optional. Provide a custom domain if "your-publish-instance.adobeaemcloud.com" is blocked from fetching content for your organization."
 
-Adobe Journey Optimizer integrates with **[!DNL Adobe Experience Manager as a Cloud Service]** and **[!DNL Adobe Experience Manager Managed Service]** so you can use **Content Fragments** in Journeys and Campaigns. **Content Fragments** are read from the Adobe Experience Manager publish repository by default, administrators can switch to author-only or adjust publish access in the **[!UICONTROL AEM Integration]** menu.
+Adobe Journey Optimizer integrates with **[!DNL Adobe Experience Manager as a Cloud Service]** and **[!DNL Adobe Experience Manager Managed Service]** so you can use **Content Fragments** in Journeys and Campaigns. **Content Fragments** are read from the Adobe Experience Manager publish repository by default. Administrators can switch to author-only or adjust publish access in the **[!UICONTROL AEM Integration]** menu.
 
 ➡️ When the repository is configured, continue with [Work with Experience Manager Content Fragments](../integrations/aem-fragments.md) for authoring and selection tasks in Journey Optimizer.
 
@@ -69,7 +69,7 @@ Adobe Journey Optimizer integrates with **[!DNL Adobe Experience Manager as a Cl
 >
 > **[!UICONTROL AEM Integration]** saves repository settings **per sandbox**. Each sandbox keeps its own integrations and they do not apply across sandboxes.
   
-Journey Optimizer stores one integration per organization, sandbox, and Adobe Experience Manager repository. If you save a new integration for that same combination, it replaces the previous settings, only the latest configuration is kept.
+Journey Optimizer stores one integration per organization, sandbox, and Adobe Experience Manager repository. If you save a new integration for that same combination, it replaces the previous settings. Only the latest configuration is kept.
 
 ➡️ [Discover this feature for Adobe Experience Manager Managed Service in video](#video)
 
@@ -87,13 +87,13 @@ To configure your repository:
 
         ![](assets/aem-admin-settings-6.png)
 
-    * If you use **[!DNL Adobe Experience as a Cloud Service]**, choose which repository to configure and click **[!UICONTROL Next]**.
+    * If you use **[!DNL Adobe Experience Manager as a Cloud Service]**, choose which repository to configure and click **[!UICONTROL Next]**.
 
         Additionally, you can click **[!UICONTROL View]** to access this repository.
 
         >[!IMPORTANT]
         >
-        >Saving a new configuration for the same organization, sandbox, and repository **replaces** the default configuration, i.e **publish** repository. 
+        >Saving a new configuration for the same organization, sandbox, and repository **replaces** the default configuration, i.e. **publish** repository. 
 
         ![](assets/aem-admin-settings-2.png)
 

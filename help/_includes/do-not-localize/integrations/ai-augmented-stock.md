@@ -9,55 +9,64 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to find, license, and insert Adobe Stock images, including similar photos, directly from the Email Designer in Adobe Journey Optimizer.
+* **TL;DR:** The Adobe Stock and Adobe Journey Optimizer Email Designer integration plugin lets you find, license, and save Adobe Stock images, including similar photos, for use in email content.
 
 **Intents:**
 
-* Insert an Adobe Stock image into email content from the Email Designer
-* Find similar Stock photos that match the content, color, and composition of an existing image
-* License an Adobe Stock image and import it into the Assets folder
-* Understand the permissions required to use the Adobe Stock options
+* Insert an image from Adobe Stock into email content with the Find Adobe Stock photos button on the left side of the Email Designer.
+* Replace an existing image in email content with a similar photo from Adobe Stock with the Find similar Stock photos button.
+* Get the license for an unlicensed Adobe Stock image from the Adobe Stock website with the License Adobe Stock image icon.
+* Import a licensed image to your assets with Import stock image and select the folder in which to store it.
+* Customize an inserted image with the Settings and Styles tabs.
 
 **Glossary:**
 
-* **Find Adobe Stock photos**: Option to navigate or search the Adobe Stock library and add an image to the Assets folder from the Email Designer *(product-specific)*
-* **Find Similar Stock photos**: Option that finds images matching the content, color, and composition of a selected image; available for all images (licensed/unlicensed Stock images and images from the Assets folder) *(product-specific)*
-* **License Adobe Stock image**: Icon/action that redirects to the Adobe Stock website to buy a license for an unlicensed image *(product-specific)*
-* **Import stock image**: Option to import a licensed image into your assets after purchase *(product-specific)*
-* **Standard / Extended license**: The two per-asset license types you can buy for a needed asset, as an alternative to a credit pack *(product-specific)*
+* **Adobe Stock:** Provides access to millions of high-quality, curated, royalty-free photos, videos, illustrations, and vector graphics. Adobe Stock also provides a free collection of assets.
+* **Adobe Stock and Adobe Journey Optimizer Email Designer integration plugin** *(product-specific)*: Provides an easy way to navigate, license, and save imagery for use in message authoring.
+* **Find Adobe Stock photos** *(product-specific)*: Lets you upload images to your emails directly from Adobe Stock and add them to your Assets folder.
+* **Find similar Stock photos** *(product-specific)*: Displays assets in Adobe Stock which match the content, color, and composition of the selected image.
+* **License Adobe Stock image** *(product-specific)*: The icon that redirects you to the Adobe Stock website to buy the license of the selected image.
+* **Import stock image** *(product-specific)*: Imports your licensed image to your assets once your purchase has been completed.
 
 **Guardrails:**
 
-* The Find Adobe Stock photos and Find Similar Image options are available to users with access to an AEM Assets Essentials Product Profile.
 * If an email including an unlicensed image is sent, the image keeps its unlicensed form with the watermark.
-* Licensing and purchase depend on your Adobe Stock plan or subscription.
-* With multiple Adobe Stock accounts, you are redirected to the last used Stock ID; sign in to the correct account before licensing.
+* You need to purchase your asset from the Adobe Stock website to be able to download the image and remove the watermark. This purchase depends on your Adobe Stock plan or subscription.
+* If you have multiple Adobe Stock accounts, you are redirected to the last used Stock ID. In this case, make sure you are signed in to the correct account before licensing your asset.
+
+**Prerequisites and permissions:**
+
+* The Find Adobe Stock photos and Find Similar Image options are available to users with access to an AEM Assets Essentials Product Profile.
 
 **Terminology:**
 
-* Canonical name: Adobe Stock integration — Acronym: n/a — variants: Adobe Stock plugin, Adobe Stock images
-* Synonyms: "Find Similar Stock photos" = "Find Similar Image"
-* Do not confuse: "Find Adobe Stock photos" (browse or search the library) ≠ "Find Similar Stock photos" (match the content, color, and composition of an existing image)
-* Do not confuse: "License Adobe Stock image" (buy the license on the Adobe Stock website) ≠ "Import stock image" (bring the licensed image into your assets)
+* Canonical name: Adobe Experience Manager — Acronym: AEM — variants: Experience Manager
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
 
 **FAQ:**
 
-* **Q: What access do I need to use the Adobe Stock options?** — Access to an AEM Assets Essentials Product Profile.
-* **Q: What happens if I send an email with an unlicensed image?** — The image keeps its unlicensed form with the watermark.
-* **Q: Can I replace an existing image with a similar Stock photo?** — Yes; select the image and click Find similar Stock photos, which works for licensed/unlicensed Stock images and images from the Assets folder.
-* **Q: How do I license and use an image?** — Select it, click the License Adobe Stock image icon, purchase on the Adobe Stock website, then select Import stock image to bring the licensed image into your assets.
+* **Which images can be replaced with a similar photo from Adobe Stock?** The option is available for all images: licensed and unlicensed Stock images and images from your Assets folder.
+* **What happens if an email including an unlicensed image is sent?** The image keeps its unlicensed form with the watermark.
+* **What do I do if the image I selected is not licensed?** You must get the license: select the image, select the License Adobe Stock image icon, and buy the license on the Adobe Stock website.
+* **How do I know if an image is already licensed?** A licensed image is represented by an icon. If it is not licensed, you must license it.
+* **How do I license Adobe Stock assets?** You can choose to purchase a credit pack to license assets or only buy one Standard or Extended license for the needed asset.
+* **What happens after the purchase is completed?** You can head back to your email in Adobe Journey Optimizer, select Import stock image to import your licensed image to your assets, and select in which folder to store your asset.
+
+**Related pages:**
+
+* For email design: Email design in Journey Optimizer (email/get-started-email-design.md)
+* To customize an image with the Settings and Styles tabs: Components settings for email design (email/content-components.md)
+* For more information on Experience Manager Assets: Use Assets in Journey Optimizer (integrations/assets.md)
 
 **Personas:**
 
-* **marketer:** Can insert images from Adobe Stock into email content using the Find Adobe Stock photos option in the Content components section of the Email Designer. Can find similar Stock photos that match the content, color, and composition of an existing image. Can license an unlicensed image through the License Adobe Stock image icon, then select Import stock image to add the licensed image to assets. The page states that these options require access to an AEM Assets Essentials Product Profile. Where: "Insert an image from [!DNL Adobe Stock]".
+* **marketer:** Can drag and drop an Image from the Content components section of the Email Designer, then select Find Adobe Stock photos to browse or search the library. Can replace any existing image in email content with Find similar Stock photos, which displays assets matching the content, color, and composition of the image. Can license an unlicensed image with the License Adobe Stock image icon, then select Import stock image to import it to a chosen folder. The page states that if an email including an unlicensed image is sent, the image keeps its unlicensed form with the watermark. Where: "Intents".
 
 **Onboarding:**
 
 * **Level:** Beginner
 * **First minimal step:** From the Content components section of the Email Designer, drag and drop an Image.
-* **Success check:** The Find Adobe Stock photos button appears on the left side of the Email Designer.
-* **Next:** Customize image settings and styles after inserting or replacing an image: Use Email Designer content components (email/content-components.md); Select a folder to store the licensed image: Use Assets in Journey Optimizer (integrations/assets.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 7b827553 -->
+<!-- ai-section-version: 1 | source-hash: d77e81e3 -->

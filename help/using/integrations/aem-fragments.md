@@ -108,7 +108,7 @@ To create the tag in Experience Manager:
 
 ## Add Experience Manager Content fragments {#aem-add}
 
-After creating and personalizing your AEM Content Fragments, you can now import it to your Journey optimizer campaign or journey.
+After creating and personalizing your AEM Content Fragments, you can now import them to your Journey Optimizer campaign or journey.
 
 1. Create your [Campaign](../campaigns/create-campaign.md) or [Journey](../building-journeys/journey-gs.md).
 
@@ -126,7 +126,7 @@ After creating and personalizing your AEM Content Fragments, you can now import 
     >
     > If the fragment has one or more **published** variations, a **[!UICONTROL Variation]** dropdown appears in the selector. If no **[!UICONTROL Variation]** is selected, the **Main** variation is used automatically. Learn more in [Working with Content Fragment variations](#aem-variations).
 
-1. Click **[!UICONTROL Show filters]** to fine tune your Content Fragments list. 
+1. Click **[!UICONTROL Show filters]** to fine-tune your Content Fragments list. 
 
     By default, the Content Fragment filter is preset to display only approved Content.
 
@@ -167,7 +167,7 @@ After creating and personalizing your AEM Content Fragments, you can now import 
 
     >[!NOTE]
     >
-    >Relative image URLs from Adobe Experience Manager are not supported, use **absolute** URLs.
+    >Relative image URLs from Adobe Experience Manager are not supported; use **absolute** URLs.
 
 1. Select **Pills: Off** to enable the pills experience to improve readability by hiding long attribute paths. 
 
@@ -184,7 +184,7 @@ After creating and personalizing your AEM Content Fragments, you can now import 
     1. **Static String Mapping**: Assign a fixed string value by placing it within double quotes, e.g. name = "John".
 
     1. **Variable Mapping**: Reference a variable declared earlier within the same HTML, e.g. name = 'variableName'.
-    In this case, ensure **_variableName_** is declared before adding the fragment ID, using following syntax:
+    In this case, ensure **_variableName_** is declared before adding the fragment ID, using the following syntax:
 
         ```html
         {% let variableName = attribute name %} 
@@ -216,7 +216,7 @@ Adobe Experience Manager allows you to identify the Journey Optimizer campaigns 
 
 Content Fragment fields can contain attribute paths from the `profile`, `context`, and `item` namespaces, for example `{{profile.person.name.firstName}}`. These resolve automatically when the message is sent, with no token map needed, and you can mix them with flat tokens in the same field.
 
-Attribute paths written directly inside Adobe Experience Manager fragments, such as `{{profile.person.name.firstName}}`, are resolved only for fragments added directly to a message. They are not supported for Adobe Experience Manager fragments fragments served through Experience Decisioning.
+Attribute paths written directly inside Adobe Experience Manager fragments, such as `{{profile.person.name.firstName}}`, are resolved only for fragments added directly to a message. They are not supported for Adobe Experience Manager fragments served through Experience Decisioning.
 
 Use the full attribute path as it appears in the schema. Helpers, expressions, conditional blocks, and PQL are not supported inside Content Fragments.
 
@@ -291,7 +291,7 @@ Once the AEM Content Fragment has been created and published, you need to:
 In Adobe Experience Manager, each Content Fragment is made up of the following:
 
 * **Main**: the core content of the fragment which always exists, cannot be deleted, and is the basis for all variations.
-* **Variations**: one or more permutations of **Main** that authors create for specific channels or scenarios. Variations live inside the fragment not as separate assets and can be compared and synchronized with **Main**.
+* **Variations**: one or more permutations of **Main** that authors create for specific channels or scenarios. Variations live inside the fragment, not as separate assets, and can be compared and synchronized with **Main**.
 
 Examples of variation use cases:
 
@@ -319,7 +319,7 @@ To select a variation:
 
 1. Select your **[!UICONTROL Content Fragment]**.
 
-1. Click the ![information icon](assets/do-not-localize/info-icon.svg) to open **[!UICONTROL Details]** menu. If the fragment has one or more published variations, a **[!UICONTROL Variation]** dropdown appears next to the fragment details.
+1. Click the ![information icon](assets/do-not-localize/info-icon.svg) to open the **[!UICONTROL Details]** menu. If the fragment has one or more published variations, a **[!UICONTROL Variation]** dropdown appears next to the fragment details.
 
     ![](assets/cf-variation-5.png)
 
