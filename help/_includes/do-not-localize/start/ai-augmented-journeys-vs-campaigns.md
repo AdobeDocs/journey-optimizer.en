@@ -9,51 +9,86 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** Choose between Journeys, Action campaigns, and API-triggered campaigns based on whether you need real-time 1:1 orchestration, scheduled or inbound batch delivery, or on-demand API-triggered execution.
+* **TL;DR:** This page compares Journeys, Action campaigns, and API-triggered campaigns by execution style, data needs, and use case, with a decision guide, so you can choose the right approach for each marketing use case in Adobe Journey Optimizer.
 
 **Intents:**
-* Understand the key differences between Journeys, Action campaigns, and API-triggered campaigns
-* Select the right approach for a given marketing use case using the decision guide and comparison tables
-* Understand when Action campaigns support inbound channel activations vs. outbound broadcasts
-* Know when to escalate to Orchestrated campaigns (ad-hoc composition, federated data, multi-entity)
-* Combine multiple approaches effectively in a marketing strategy
+
+* Choose between Journeys, Action campaigns, and API-triggered campaigns for a given marketing use case.
+* Decide between an API-triggered campaign (single message) and a Unitary event journey (multi-step orchestration) when an external system triggers the message.
+* Compare the channels available in Journeys, Action campaigns, and API-triggered campaigns.
+* Compare advanced capabilities such as wait activities, conditional branching, send-time optimization, and A/B testing across the three approaches.
+* Identify when a complex batch workflow with advanced segmentation, multi-entity data, or exact pre-send counts calls for Orchestrated campaigns.
 
 **Glossary:**
-* **Journey**: A multi-step, real-time orchestration flow where each profile progresses at their own pace based on behavior and events. *(product-specific)*
-* **Action campaign**: A campaign delivering scheduled or recurring activations to audiences — outbound broadcast or inbound channel activations to the edge for low-latency personalization. *(product-specific)*
-* **API-triggered campaign**: A campaign initiated by an external system via API call, delivering a single on-demand message with payload-driven personalization. *(product-specific)*
-* **Orchestrated campaign**: A Hub-side batch campaign supporting multi-entity relational data, ad-hoc audience composition, and federated data sources; not covered by the comparison tables on this page. *(product-specific)*
-* **Unitary event journey**: A journey triggered by a single profile action in real time; use when multi-step orchestration is needed after an API-sent event. *(product-specific)*
-* **Inbound channel activation**: Delivering personalized experiences to the edge (Code-based experience, In-app, Content Card, Web) for low-latency rendering, supported in Action campaigns. *(product-specific)*
+
+* **Journeys** *(product-specific)*: Real-time, multi-step 1:1 orchestration driven by customer behavior, where each profile moves at its own pace and maintains individual state and context. Entry is through events, audiences, qualifications, or business events.
+* **Action campaigns** *(product-specific)*: Scheduled or recurring activations to audiences, one-time or recurring, with batch execution in which the audience is processed together at send time. Also used for inbound, edge-based personalization.
+* **API-triggered campaigns** *(product-specific)*: On-demand delivery of event-driven or transactional messages, triggered by an API call from an external system with payload data.
+* **Unitary event journey** *(product-specific)*: A journey in which an external system sends a unitary event via API; the event is ingested via Experience Platform ingestion and the journey orchestrates follow-up steps.
+* **Orchestrated campaigns** *(product-specific)*: Campaigns with Hub-side batch execution and multi-entity relational data. They are not included in the comparison tables of this page and have dedicated guidance.
+* **Stateless execution**: Execution of Action campaigns and API-triggered campaigns (per call), in which no context is maintained, as opposed to Journeys, which maintain customer state for real-time actions.
+* **Active listening** *(product-specific)*: Built-in Journeys behavior in which inaction for a defined period can also trigger the next step, not just explicit events.
 
 **Guardrails:**
-* Up to 10 inbound channel actions per Action campaign (hard limit) — applies to inbound channels only: Code-based experience, In-app, Content Card, Web
-* Orchestrated campaigns are excluded from the comparison tables on this page to avoid oversimplification; see dedicated Orchestrated campaigns documentation for architectural details
+
+* Web, Code-based, Content cards, and Direct mail are not available in API-triggered campaigns. Email, Push, Mobile messages, In-app, LINE, and WhatsApp are available in Journeys, Action campaigns, and API-triggered campaigns.
+* Multi-step workflows, wait activities, conditional branching, and send-time optimization are available in Journeys and not in Action campaigns or API-triggered campaigns.
+* Real-time triggers are not available in Action campaigns. A/B testing is not available in API-triggered campaigns.
+* In Journeys, API triggering is available for unitary event journeys only (event sent via API). API triggering is not available in Action campaigns.
+* Multi-entity data, exact pre-send counts, and on-demand segmentation are not available in Journeys, Action campaigns, or API-triggered campaigns.
+* In a single campaign, you can add up to 10 inbound channel actions (Code-based experience, In-app, Content Card, Web), using targeting rules to create message variants based on audience membership or profile attributes.
 
 **Terminology:**
-* Canonical name: Action campaigns — variants: "scheduled campaigns", "broadcast campaigns"
-* Canonical name: API-triggered campaigns — variants: "transactional campaigns", "event-driven campaigns"
-* Do not confuse: "Action campaigns" (scheduled/inbound delivery to audiences) ≠ "API-triggered campaigns" (on-demand, payload-driven, no pre-built audience) ≠ "Orchestrated campaigns" (Hub-side batch with relational data)
-* Do not confuse: "Unitary event journey" (triggered by a profile's real-time action) ≠ "Business event journey" (triggered by a non-profile event affecting multiple people via an internal Read Audience step)
-* Synonyms: "inbound channel activation" = "inbound channel action" (used interchangeably on this page for edge-delivered experiences in Action campaigns)
+
+* Canonical name: Adobe Experience Platform — Acronym: AEP — variants: Experience Platform, Platform
+* Canonical name: Federated Audience Composition — Acronym: FAC
+* Canonical name: Unitary event journey — variants: Unitary (event-based) Journeys, Journeys (Unitary event), unitary journeys
+* Canonical name: Send-Time Optimization — Acronym: STO — variants: Send-time optimization
 
 **FAQ:**
-* **Q: When should I use a Journey instead of an Action campaign?** — Use Journeys when customers need to move at their own pace with real-time conditional logic across multiple touchpoints; use Action campaigns for scheduled or inbound delivery to a pre-defined audience.
-* **Q: Can Action campaigns deliver to inbound channels?** — Yes. Action campaigns support inbound channel activation (Code-based experience, In-app, Content Card, Web) to the edge for low-latency personalization, with up to 10 inbound actions per campaign and targeting rules for message variants.
-* **Q: What distinguishes Orchestrated campaigns from Action campaigns?** — Orchestrated campaigns run Hub-side batch execution with multi-entity relational data, exact pre-send counts, ad-hoc audience composition, and federated data support; Action campaigns are stateless single-execution deliveries to Experience Platform audiences.
-* **Q: When should I use an API-triggered campaign vs. a Unitary event journey?** — Use an API-triggered campaign when an external system needs to trigger a single message immediately with payload data; use a Unitary event journey when multi-step orchestration is needed after the API-sent event.
-* **Q: Can I combine Journeys and campaigns in the same marketing strategy?** — Yes. Use Journeys for behavioral real-time engagement, Action campaigns for scheduled broadcasts or inbound activations, API-triggered campaigns for transactional messages, and Orchestrated campaigns for complex batch workflows.
+
+* **Can I combine journeys and campaigns in my marketing strategy?** Yes. Many organizations use Journeys for behavioral, real-time engagement, Action campaigns for scheduled communications or inbound activations, API-triggered campaigns for transactional messages, and Orchestrated campaigns for complex, data-intensive batch campaigns. Use the right tool for each use case rather than forcing one approach for everything.
+* **Can I convert a campaign to a journey or vice versa?** No, you must rebuild the experience in the appropriate format. You can reuse content, audiences, and logic concepts.
+* **Which approach is easier to build?** Action campaigns are typically the simplest, followed by API-triggered campaigns, then Journeys (more complex with multi-step logic).
+* **Which scales better for large audiences?** All three can scale well. Read Audience Journeys and Action campaigns are optimized for large batch audiences, while Unitary (event-based) Journeys process profiles individually as events occur, so scale depends on event volume and throughput.
+* **Can I use the same audience across journeys and campaigns?** Yes. Audiences created in Adobe Experience Platform can be used in Journeys, Action campaigns, and Orchestrated campaigns. API-triggered campaigns are payload-driven and do not use pre-built audiences the same way.
+* **What should I use when an external system triggers a message?** Use API-triggered campaigns for a single message, or a Unitary event journey if you need multi-step orchestration after the API-sent event.
+
+**Examples:**
+
+* Journeys: welcome new customers with multi-step onboarding, cart abandonment with a reminder sequence, loyalty tier upgrade, re-engagement of inactive users triggered by audience qualification, and a flash sale triggered by a business event (Journeys with Business Event).
+* Journeys, cart abandonment flow: Customer A abandons a cart, waits 2 hours, has no purchase, receives a reminder, then goes through a Purchased? check and ends; Customer B abandons a cart, waits 2 hours, has already purchased, and ends immediately.
+* Action campaigns: monthly newsletters, promotional announcements, product launches, and seasonal greetings. For example, on Monday at 9 AM a newsletter is sent to 100,000 subscribers, who all receive it simultaneously.
+* API-triggered campaigns: order confirmations triggered by an e-commerce system after purchase, shipping notifications triggered by a logistics system, account alerts triggered by a fraud detection system, and password resets triggered by user action in an application.
+
+**Related pages:**
+
+* For Orchestrated campaigns, which are not part of this comparison: Get started with Orchestrated campaigns (orchestrated/gs-orchestrated-campaigns.md)
+* For how unitary journeys ingest the event: Experience Platform ingestion (event/additional-steps-to-send-events-to-journey.md)
+* For ad-hoc audience composition in Orchestrated campaigns: Learn how to build your first rule (orchestrated/build-query.md)
+* For querying an enterprise data warehouse without importing sensitive data: Learn about Federated Audience Composition (audience/federated-audience-composition.md)
+* For wait activities and active listening in Journeys: Learn about wait activities (building-journeys/wait-activity.md)
+* For frequency capping in Journeys: Learn about journey capping (conflict-prioritization/journey-capping.md)
+* For percentage-based audience splitting in Journeys: Learn about percentage split (building-journeys/condition-activity.md)
+* For validating journey logic with test profiles before publishing: Learn about test mode (building-journeys/testing-the-journey.md)
+* For multi-surface inbound delivery in campaigns: Add multiple inbound actions (delivery/multiple-inbound-actions.md)
+* To start building Journeys: Get started with Journeys (building-journeys/journey.md)
+* To choose a journey type: Journey types: choose the right one (building-journeys/journey-types-selection.md)
+* To start building Action and API-triggered campaigns: Get started with Campaigns (campaigns/get-started-with-campaigns.md)
+* For Orchestrated campaigns channel availability: Channels in journeys & campaigns (channels/gs-channels.md)
+* For common journey questions: Journey FAQ (building-journeys/journey-faq.md)
+* For common Orchestrated campaigns questions: Orchestrated campaigns FAQ (orchestrated/orchestrated-campaigns-faq.md)
 
 **Personas:**
 
-* **marketer:** Can choose between Journeys, Action campaigns, and API-triggered campaigns based on execution style, data needs, and use case. Can use the decision tree to match real-time, scheduled, or API-triggered needs to the right approach. The page states that complex batch workflows with multi-entity data require Orchestrated campaigns instead. Where: "Decision guide".
+* **marketer:** Can follow the decision tree to choose Journeys, Action campaigns, API-triggered campaigns, or Orchestrated campaigns based on the execution requirement. Can choose API-triggered campaigns for a single message, or a Unitary event journey for multi-step orchestration, when an external system triggers the message. Can validate the choice in the table that maps each need to a recommended approach. Where: "Decision guide".
 
 **Onboarding:**
 
 * **Level:** Beginner
-* **First minimal step:** Follow this decision tree to choose the right approach.
-* **Success check:** The validation table confirms whether your need matches the recommended approach.
-* **Next:** Ready to start building a Journey: Get started with journeys (building-journeys/journey.md); Ready to start building a Campaign: Get started with campaigns (campaigns/get-started-with-campaigns.md)
+* **First minimal step:** Follow the decision tree to choose the right approach for each use case.
+* **Next:** When you are ready to start building Journeys: Get started with Journeys (building-journeys/journey.md); When you are ready to start building Action and API-triggered campaigns: Get started with Campaigns (campaigns/get-started-with-campaigns.md)
 
 +++
-<!-- ai-accordion-version: 1 | source-hash: 873097f5 -->
+
+<!-- ai-section-version: 1 | source-hash: b72723b7 -->
