@@ -123,3 +123,4 @@ To create a collection, follow these steps:
 >[!VIDEO](https://video.tv.adobe.com/v/329376?quality=12)
 
 
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-library-creating-collections.md}}

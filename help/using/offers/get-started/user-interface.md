@@ -124,3 +124,5 @@ Note that you can also duplicate an existing offer or decision in order to creat
 ## Offers and decisions change logs {#changes-logs}
 
 [!DNL Journey Optimizer] allows you to visualize all the changes that have been made to an offer or a decision. To do this, access the **[!UICONTROL Audits]** menu from the left menu. [Learn how to audit actions on resources](../../privacy/audit-logs.md)
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-get-started-user-interface.md}}

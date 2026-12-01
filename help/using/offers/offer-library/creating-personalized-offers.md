@@ -202,3 +202,5 @@ This enables you to access detailed information for that offer. Select the **[!U
 ## Tutorial video {#video}
 
 >[!VIDEO](https://video.tv.adobe.com/v/329375?quality=12)
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-library-creating-personalized-offers.md}}

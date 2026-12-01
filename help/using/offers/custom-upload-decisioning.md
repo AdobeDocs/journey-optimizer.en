@@ -105,3 +105,5 @@ Once the audience is added as a constraint, you can use its attributes to person
 In Decision management, only certain functions are supported when personalizing content—see [Supported functions in the personalization editor](offer-library/personalization-editor-supported-functions.md).
 
 ![Profile attributes personalization interface](assets/csv-perso.png)
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-custom-upload-decisioning.md}}

@@ -105,3 +105,5 @@ To create a decision rule, follow these steps:
 ## Tutorial video {#video}
 
 >[!VIDEO](https://video.tv.adobe.com/v/329373?quality=12)
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-library-creating-decision-rules.md}}

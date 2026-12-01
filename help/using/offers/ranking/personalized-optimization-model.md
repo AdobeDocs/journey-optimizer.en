@@ -191,3 +191,5 @@ Cold-start problems occur when there is not enough data to make recommendations.
 ## Re-training {#re-training}
 
 Models will be re-trained to learn latest feature interactions and mitigate model performance degradation weekly.
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-ranking-personalized-optimization-model.md}}

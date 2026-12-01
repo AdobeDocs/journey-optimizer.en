@@ -377,3 +377,5 @@ Let's say you have an offer with an original start date set to **January, 1**, e
     * However, as no activity occurred before the original end date for **profiles X and Y**, their counters will expire and their capping counts will be reset to 0 on **January, 31**.
 
 ![](../assets/offer-capping-change-date-ex.png)
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-library-add-constraints.md}}

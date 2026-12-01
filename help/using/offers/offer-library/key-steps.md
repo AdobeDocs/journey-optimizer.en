@@ -168,3 +168,5 @@ Before starting to create offers, you must define several components that you wi
 </tr>
 </table>
 -->
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-library-key-steps.md}}

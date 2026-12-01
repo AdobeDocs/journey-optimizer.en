@@ -128,3 +128,5 @@ Add the `dryRun` flag into the XDM event `data` block in your client implementat
     }
 }
 ```
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-data-collection-data-collection.md}}

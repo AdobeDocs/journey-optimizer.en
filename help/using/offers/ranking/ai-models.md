@@ -107,3 +107,5 @@ The main steps to create and use AI models are as follows:
 Learn how to create an AI model for Offer Decisioning and how to apply it to a decision.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3419959?quality=12)
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-ranking-ai-models.md}}

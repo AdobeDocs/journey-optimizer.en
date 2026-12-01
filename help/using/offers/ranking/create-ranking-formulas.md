@@ -275,3 +275,5 @@ Here are examples illustrating how to use context data in ranking formulas to bo
 >[!ENDTABS]
 
 +++
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-ranking-create-ranking-formulas.md}}

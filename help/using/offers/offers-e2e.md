@@ -258,3 +258,5 @@ The detailed steps to create and configure a decision are described in [this sec
 Now that your decision is live, you can insert it into an email message. To do so, follow the steps detailed on [this page](../../using/email/add-offers-email.md).
 
 ![](assets/offers-e2e-offers-displayed.png)
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offers-e2e.md}}

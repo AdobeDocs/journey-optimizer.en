@@ -155,3 +155,5 @@ You can reuse information of an existing job to create a new request.
 To do this, click the duplicate icon, edit the job information if necessary, then click **[!UICONTROL Create]** to create the new request. 
 
 ![](assets/batch-duplicate.png)
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-batch-delivery.md}}

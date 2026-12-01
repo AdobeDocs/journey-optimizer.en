@@ -61,3 +61,5 @@ For detailed information on how to use context data in each API, refer to these 
 
 * [Use context data in Edge Decisioning requests](context-data-edge.md)
 * [Use context data in Decisioning requests](context-data-decisioning.md)
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-context-data.md}}

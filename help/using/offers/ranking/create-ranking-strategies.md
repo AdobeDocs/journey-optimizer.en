@@ -135,3 +135,5 @@ To be able to send in event types (offer displayed or offer clicked), you must s
 Learn how to create a personalized optimization model and how to apply it to a decision.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3419954?quality=12)
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-ranking-create-ranking-strategies.md}}

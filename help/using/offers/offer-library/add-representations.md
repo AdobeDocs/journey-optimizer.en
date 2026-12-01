@@ -210,3 +210,5 @@ The corresponding Edge decisioning request including the context data is as foll
     }
 }
 ```
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-library-add-representations.md}}

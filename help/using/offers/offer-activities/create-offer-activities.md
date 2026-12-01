@@ -437,3 +437,4 @@ Learn how to create offer activities in decision management.
 >[!VIDEO](https://video.tv.adobe.com/v/329606?quality=12)
 
 
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-activities-create-offer-activities.md}}

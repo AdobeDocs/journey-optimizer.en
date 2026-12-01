@@ -253,3 +253,5 @@ Here is the list of all the fields that can be used in the **[!UICONTROL Decisio
 **Type:** string
 
 +++
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-export-catalog-export-fallback.md}}

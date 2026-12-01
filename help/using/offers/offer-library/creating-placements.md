@@ -120,3 +120,4 @@ Learn how to create placements in decision management.
 
 >[!VIDEO](https://video.tv.adobe.com/v/329372?quality=12)
 
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-library-creating-placements.md}}

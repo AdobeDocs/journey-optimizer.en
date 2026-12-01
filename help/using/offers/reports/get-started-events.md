@@ -90,3 +90,5 @@ These datasets are based on the **[!UICONTROL ODE DecisionEvents]** schema, whic
 >[!NOTE]
 >
 >Note that ODE DecisionEvents datasets are **non-profile datasets**, meaning that they cannot be ingested into Experience Platform for use by Real-time Customer Profile.
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-reports-get-started-events.md}}

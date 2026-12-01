@@ -115,3 +115,4 @@ Once an AI model has been created, you can assign it to a placement in a decisio
 
 If multiple offers are eligible, the trained model system will determine which offer should be presented first for a given placement.
 
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-activities-configure-offer-selection.md}}

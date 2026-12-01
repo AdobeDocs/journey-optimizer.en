@@ -103,3 +103,4 @@ To create a fallback offer, follow these steps:
 
 >[!VIDEO](https://video.tv.adobe.com/v/329383?quality=12)
 
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-library-creating-fallback-offers.md}}
