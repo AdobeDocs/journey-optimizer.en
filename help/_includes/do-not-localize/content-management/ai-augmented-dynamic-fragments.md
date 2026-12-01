@@ -73,11 +73,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the permissions to create and publish fragments: Journey Optimizer built-in Roles (administration/ootb-product-profiles.md)
-* To create the fragment: Learn how to create fragments (content-management/create-fragments.md)
-* To enable the dataset for lookup: enabled for lookup (data/lookup-aep-data.md)
-* For more on dataset lookups in personalization: Use Adobe Experience Platform data (data/lookup-aep-data.md)
-* For more guardrails applying to fragments: Journey Optimizer guardrails and limitations (start/guardrails.md)
+* For the permissions to create and publish fragments: [Journey Optimizer built-in Roles](/help/using/administration/ootb-product-profiles.md)
+* To create the fragment: [Learn how to create fragments](/help/using/content-management/create-fragments.md)
+* To enable the dataset for lookup: [enabled for lookup](/help/using/data/lookup-aep-data.md)
+* For more guardrails applying to fragments: [Journey Optimizer guardrails and limitations](/help/using/start/guardrails.md)
 
 **Personas:**
 
@@ -89,7 +88,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate, Experienced
 * **First minimal step:** In Journey Optimizer, navigate to Content Management > Fragments and select Create fragment to author the content.
 * **Success check:** In the delivered email, the correct fragment content is rendered.
-* **Previous:** If resolving the fragment ID from a dataset, the dataset is enabled for lookup before you use dynamic fragments: enabled for lookup (data/lookup-aep-data.md)
+* **Previous:** If resolving the fragment ID from a dataset, the dataset is enabled for lookup before you use dynamic fragments: [enabled for lookup](/help/using/data/lookup-aep-data.md)
 
 +++
 

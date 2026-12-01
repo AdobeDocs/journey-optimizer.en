@@ -47,8 +47,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the permissions needed to access the Brands menu: Manage users & roles (administration/permissions.md)
-* To learn about the Generate Content menu where published brands are used: Learn more about Generate Content (content-management/gs-generative.md)
+* For the permissions needed to access the Brands menu: [Manage users & roles](/help/using/administration/permissions.md)
+* To learn about the Generate Content menu where published brands are used: [Learn more about Generate Content](/help/using/content-management/gs-generative.md)
 
 **Personas:**
 

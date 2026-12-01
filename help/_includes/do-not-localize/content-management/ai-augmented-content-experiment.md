@@ -79,13 +79,13 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To set your reporting configuration for your custom datasets before starting with Content Experiment: Configure Journey Optimizer reporting for experimentation (reports/reporting-configuration.md)
-* To use content experiments to compare decisions with the code-based experience channel: Decisioning use case (experience-decisioning/experience-decisioning-uc.md)
-* To create and configure your campaign: campaign (campaigns/create-campaign.md)
-* To create and configure your journey: journey (building-journeys/journey-action.md)
-* To learn the difference between A/B and Multi-armed bandit experiments: Learn more on the difference between A/B and Multi-armed bandit experiments (content-management/mab-vs-ab.md)
-* To preview with test profiles using Simulate content (AEP profiles): Preview and test your content (content-management/preview-test.md)
-* To follow the success of your delivery with your report after configuring your experimentation: Campaign report (reports/campaign-global-report-cja-experimentation.md)
+* To set your reporting configuration for your custom datasets before starting with Content Experiment: [Configure Journey Optimizer reporting for experimentation](/help/using/reports/reporting-configuration.md)
+* To use content experiments to compare decisions with the code-based experience channel: [Decisioning use case](/help/using/experience-decisioning/experience-decisioning-uc.md)
+* To create and configure your campaign: [campaign](/help/using/campaigns/create-campaign.md)
+* To create and configure your journey: [journey](/help/using/building-journeys/journey-action.md)
+* To learn the difference between A/B and Multi-armed bandit experiments: [Learn more on the difference between A/B and Multi-armed bandit experiments](/help/using/content-management/mab-vs-ab.md)
+* To preview with test profiles using Simulate content (AEP profiles): [Preview and test your content](/help/using/content-management/preview-test.md)
+* To follow the success of your delivery with your report after configuring your experimentation: [Campaign report](/help/using/reports/campaign-global-report-cja-experimentation.md)
 
 **Personas:**
 
@@ -96,7 +96,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Create and configure your campaign or journey according to your requirements.
 * **Success check:** You will receive a notification once the manual scaling process is finished.
-* **Previous:** Begin by creating and configuring your campaign according to your requirements: campaign (campaigns/create-campaign.md); Begin by creating and configuring your journey according to your requirements: journey (building-journeys/journey-action.md)
+* **Previous:** Begin by creating and configuring your campaign according to your requirements: [campaign](/help/using/campaigns/create-campaign.md); Begin by creating and configuring your journey according to your requirements: [journey](/help/using/building-journeys/journey-action.md)
 
 +++
 

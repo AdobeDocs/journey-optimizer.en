@@ -52,9 +52,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To set up and publish your brand before assessing the brand alignment score: your brand is set up and published (content-management/brands.md)
-* To assign the default brand that the content is evaluated against: Learn how to assign a default brand (content-management/brands.md)
-* To create the email campaign whose content you evaluate: email campaign (campaigns/create-campaign.md)
+* To set up and publish your brand before assessing the brand alignment score: [your brand is set up and published](/help/using/content-management/brands.md)
+* To create the email campaign whose content you evaluate: [email campaign](/help/using/campaigns/create-campaign.md)
 
 **Personas:**
 
@@ -65,7 +64,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner, Intermediate
 * **First minimal step:** Open the Brand Alignment menu in the Email Designer.
 * **Success check:** Your content is automatically evaluated against your default brand.
-* **Previous:** Before you assess your brand alignment score: your brand is set up and published (content-management/brands.md); To create the email campaign whose content you evaluate: email campaign (campaigns/create-campaign.md)
+* **Previous:** Before you assess your brand alignment score: [your brand is set up and published](/help/using/content-management/brands.md); To create the email campaign whose content you evaluate: [email campaign](/help/using/campaigns/create-campaign.md)
 
 +++
 

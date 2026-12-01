@@ -76,15 +76,15 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For an end-to-end use case that uses content experiments to compare decisions with the code-based experience channel: Decisioning use case (experience-decisioning/experience-decisioning-uc.md)
-* For execution addresses: execution addresses (configuration/primary-email-addresses.md)
-* For how modifying an Action campaign creates a new version: modifying an Action campaign creates a new version (campaigns/manage-campaigns.md)
-* For tracking: Track your messages (email/message-tracking.md)
-* To understand statistical calculations and the statistical methods used in experimentation analysis: Experiment calculations (content-management/experiment-calculations.md)
-* To design and configure A/B tests to optimize your message performance: Create content experiments (content-management/content-experiment.md)
-* To compare different experimentation approaches and when to use each method: Multi-armed bandit vs A/B testing (content-management/mab-vs-ab.md)
-* To speed up experimentation with AI-powered optimization: Experiment accelerator (content-management/experiment-accelerator-gs.md)
-* To interpret experiment results and statistical significance: Experiment report calculations (content-management/experiment-report-calculations.md)
+* For an end-to-end use case that uses content experiments to compare decisions with the code-based experience channel: [Decisioning use case](/help/using/experience-decisioning/experience-decisioning-uc.md)
+* For execution addresses: [execution addresses](/help/using/configuration/primary-email-addresses.md)
+* For how modifying an Action campaign creates a new version: [modifying an Action campaign creates a new version](/help/using/campaigns/manage-campaigns.md)
+* For tracking: [Track your messages](/help/using/email/message-tracking.md)
+* To understand statistical calculations and the statistical methods used in experimentation analysis: [Experiment calculations](/help/using/content-management/experiment-calculations.md)
+* To design and configure A/B tests to optimize your message performance: [Create content experiments](/help/using/content-management/content-experiment.md)
+* To compare different experimentation approaches and when to use each method: [Multi-armed bandit vs A/B testing](/help/using/content-management/mab-vs-ab.md)
+* To speed up experimentation with AI-powered optimization: [Experiment accelerator](/help/using/content-management/experiment-accelerator-gs.md)
+* To interpret experiment results and statistical significance: [Experiment report calculations](/help/using/content-management/experiment-report-calculations.md)
 
 **Personas:**
 

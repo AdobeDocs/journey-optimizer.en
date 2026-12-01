@@ -50,13 +50,13 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To set up a campaign: Create a campaign (campaigns/create-campaign.md)
-* To set up a journey: Create a journey (building-journeys/journey-gs.md)
-* To deliver personalized content to specific audience segments: Use targeting (content-management/optimization-targeting.md)
-* To test multiple content variations: Run experiments (content-management/optimization-experimentation.md)
-* To test different variations for each targeted segment: Combine both approaches (content-management/optimization-combination.md)
-* To track the performance of an optimized campaign or journey: Campaign report (reports/campaign-global-report-cja.md)
-* For content experiments: Content experiment (content-management/get-started-experiment.md)
+* To set up a campaign: [Create a campaign](/help/using/campaigns/create-campaign.md)
+* To set up a journey: [Create a journey](/help/using/building-journeys/journey-gs.md)
+* To deliver personalized content to specific audience segments: [Use targeting](/help/using/content-management/optimization-targeting.md)
+* To test multiple content variations: [Run experiments](/help/using/content-management/optimization-experimentation.md)
+* To test different variations for each targeted segment: [Combine both approaches](/help/using/content-management/optimization-combination.md)
+* To track the performance of an optimized campaign or journey: [Campaign report](/help/using/reports/campaign-global-report-cja.md)
+* For content experiments: [Content experiment](/help/using/content-management/get-started-experiment.md)
 
 **Personas:**
 
@@ -66,7 +66,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** Set up your campaign or journey and add at least one action.
-* **Previous:** Before optimizing content, set up a campaign and add at least one action: Create a campaign (campaigns/create-campaign.md); Before optimizing content, set up a journey and add at least one action: Create a journey (building-journeys/journey-gs.md)
+* **Previous:** Before optimizing content, set up a campaign and add at least one action: [Create a campaign](/help/using/campaigns/create-campaign.md); Before optimizing content, set up a journey and add at least one action: [Create a journey](/help/using/building-journeys/journey-gs.md)
 
 +++
 

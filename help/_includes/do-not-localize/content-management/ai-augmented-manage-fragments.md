@@ -64,18 +64,17 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create a fragment or update its content as when creating it from scratch: Learn how to create a fragment (content-management/create-fragments.md)
-* For fragments created using the Save as fragment option: Save as fragment (content-management/save-fragments.md)
-* To work with the tags of a fragment: Learn how to work with Unified tags (start/search-filter-categorize.md)
-* For bulk actions on fragments: Learn more about bulk actions (start/search-filter-categorize.md)
-* For the permission required to publish fragments: Publish Fragment (administration/ootb-product-profiles.md)
-* To break inheritance for visual fragments: Add visual fragments to your emails (email/use-visual-fragments.md)
-* To break inheritance for expression fragments: Leverage expression fragments (personalization/use-expression-fragments.md)
-* For Read Audience journeys: Read Audience journey (building-journeys/read-audience.md)
-* To add the new desired attributes to a duplicated fragment: Add the new desired attributes (personalization/personalization-build-expressions.md)
-* For labels that prevent access to a journey, campaign or template: Learn more about Object Level Access Control (OLAC) (administration/object-based-access.md)
-* To export a fragment and import it into a target sandbox: Copy objects to another sandbox (configuration/copy-objects-to-sandbox.md)
-* If a fragment returns an error code: Fragments and AEM content errors (content-management/fragments-errors.md)
+* To create a fragment or update its content as when creating it from scratch: [Learn how to create a fragment](/help/using/content-management/create-fragments.md)
+* For fragments created using the Save as fragment option: [Save as fragment](/help/using/content-management/save-fragments.md)
+* To work with the tags of a fragment: [Learn how to work with Unified tags](/help/using/start/search-filter-categorize.md)
+* For the permission required to publish fragments: [Publish Fragment](/help/using/administration/ootb-product-profiles.md)
+* To break inheritance for visual fragments: [Add visual fragments to your emails](/help/using/email/use-visual-fragments.md)
+* To break inheritance for expression fragments: [Leverage expression fragments](/help/using/personalization/use-expression-fragments.md)
+* For Read Audience journeys: [Read Audience journey](/help/using/building-journeys/read-audience.md)
+* To add the new desired attributes to a duplicated fragment: [Add the new desired attributes](/help/using/personalization/personalization-build-expressions.md)
+* For labels that prevent access to a journey, campaign or template: [Learn more about Object Level Access Control (OLAC)](/help/using/administration/object-based-access.md)
+* To export a fragment and import it into a target sandbox: [Copy objects to another sandbox](/help/using/configuration/copy-objects-to-sandbox.md)
+* If a fragment returns an error code: [Fragments and AEM content errors](/help/using/content-management/fragments-errors.md)
 
 **Personas:**
 

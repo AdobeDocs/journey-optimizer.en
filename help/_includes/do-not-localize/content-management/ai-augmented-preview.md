@@ -48,9 +48,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To select test profiles, or to add more test profiles: test profiles (content-management/test-profiles.md)
-* When an error is found in the configuration details: Personalize email configuration settings (email/surface-personalization.md)
-* To preview code-based experiences on a browser or mobile device: Test code-based experiences (code-based/test-code-based.md)
+* To select test profiles, or to add more test profiles: [test profiles](/help/using/content-management/test-profiles.md)
+* When an error is found in the configuration details: [Personalize email configuration settings](/help/using/email/surface-personalization.md)
+* To preview code-based experiences on a browser or mobile device: [Test code-based experiences](/help/using/code-based/test-code-based.md)
 
 **Personas:**
 
@@ -61,7 +61,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** From the edit content screen of your message or in the Email Designer, select Simulate content, then select Simulate content (AEP profiles) from the dropdown.
 * **Success check:** In the message preview, personalized elements are replaced by the selected test profile data.
-* **Previous:** To select the test profiles whose data the preview uses: test profiles (content-management/test-profiles.md)
+* **Previous:** To select the test profiles whose data the preview uses: [test profiles](/help/using/content-management/test-profiles.md)
 
 +++
 

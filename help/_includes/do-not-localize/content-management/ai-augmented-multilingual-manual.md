@@ -68,14 +68,13 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To add your provider before creating language settings: Add your provider (optional) (content-management/multilingual-provider.md)
-* To add locales before creating language settings: Add locales (optional) (content-management/multilingual-locale.md)
-* When a Locale is missing from the language settings: Create a new Locale (content-management/multilingual-locale.md)
-* To create and configure an email, mobile message, or push notification campaign: campaign (campaigns/create-campaign.md)
-* To create and configure an email, mobile message, or push notification journey: journey (building-journeys/journey-action.md)
-* For the message content size guardrail that applies to Copy to all locales: message content size guardrail (start/guardrails.md)
-* When your campaign is subject to an approval policy: Get started with journeys & campaigns approval (test-approve/gs-approval.md)
-* When multilingual content returns an error code: Multilingual content errors (content-management/multilingual-errors.md)
+* To add your provider before creating language settings: [Add your provider (optional)](/help/using/content-management/multilingual-provider.md)
+* To add locales before creating language settings: [Add locales (optional)](/help/using/content-management/multilingual-locale.md)
+* To create and configure an email, mobile message, or push notification campaign: [campaign](/help/using/campaigns/create-campaign.md)
+* To create and configure an email, mobile message, or push notification journey: [journey](/help/using/building-journeys/journey-action.md)
+* For the message content size guardrail that applies to Copy to all locales: [message content size guardrail](/help/using/start/guardrails.md)
+* When your campaign is subject to an approval policy: [Get started with journeys & campaigns approval](/help/using/test-approve/gs-approval.md)
+* When multilingual content returns an error code: [Multilingual content errors](/help/using/content-management/multilingual-errors.md)
 
 **Personas:**
 

@@ -44,9 +44,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create test profiles: Learn how to create test profiles (audience/creating-test-profiles.md)
-* For more about identity namespaces: Learn more about Adobe Experience Platform identity namespaces (audience/get-started-identity.md)
-* To test content variations with sample input data: Learn how to simulate content variations (test-approve/simulate-sample-input.md)
+* To create test profiles: [Learn how to create test profiles](/help/using/audience/creating-test-profiles.md)
+* For more about identity namespaces: [Learn more about Adobe Experience Platform identity namespaces](/help/using/audience/get-started-identity.md)
+* To test content variations with sample input data: [Learn how to simulate content variations](/help/using/test-approve/simulate-sample-input.md)
 
 **Personas:**
 

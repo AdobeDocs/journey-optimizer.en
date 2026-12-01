@@ -60,20 +60,20 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For content quality validation: Learn more about content quality validation (content-management/brands-score.md)
-* If you use Simulate Content from an Orchestrated campaign channel activity: Check and test your content (orchestrated/activities/channels.md)
-* To simulate content variations: Simulate content variations (test-approve/simulate-content-variations.md)
-* To simulate content variations in the classic experience: Simulate content variations (classic experience) (test-approve/simulate-sample-input.md)
-* To simulate content with test profiles: Select test profiles (content-management/test-profiles.md)
-* To preview content with test profiles: Preview using test profiles (content-management/preview.md)
-* To send email proofs: Send email proofs (content-management/proofs.md)
-* To check email rendering: Check email rendering (content-management/rendering.md)
-* For the Content Library Manager product profile: Journey Optimizer built-in Roles (administration/ootb-product-profiles.md)
-* For the permissions required to send proofs: Learn more about permissions (administration/ootb-permissions.md)
-* To test personalization based on context data in the context of a journey: Personalization use case: order status notification (personalization/personalization-use-case.md)
-* For conditional content: Create dynamic content (personalization/dynamic-content.md)
-* For the mirror page: Track your messages (email/message-tracking.md)
-* If a preview or test returns an error code: Proof and simulation errors (content-management/proof-simulation-errors.md)
+* For content quality validation: [Learn more about content quality validation](/help/using/content-management/brands-score.md)
+* If you use Simulate Content from an Orchestrated campaign channel activity: [Check and test your content](/help/using/orchestrated/activities/channels.md)
+* To simulate content variations: [Simulate content variations](/help/using/test-approve/simulate-content-variations.md)
+* To simulate content variations in the classic experience: [Simulate content variations (classic experience)](/help/using/test-approve/simulate-sample-input.md)
+* To simulate content with test profiles: [Select test profiles](/help/using/content-management/test-profiles.md)
+* To preview content with test profiles: [Preview using test profiles](/help/using/content-management/preview.md)
+* To send email proofs: [Send email proofs](/help/using/content-management/proofs.md)
+* To check email rendering: [Check email rendering](/help/using/content-management/rendering.md)
+* For the Content Library Manager product profile: [Journey Optimizer built-in Roles](/help/using/administration/ootb-product-profiles.md)
+* For the permissions required to send proofs: [Learn more about permissions](/help/using/administration/ootb-permissions.md)
+* To test personalization based on context data in the context of a journey: [Personalization use case: order status notification](/help/using/personalization/personalization-use-case.md)
+* For conditional content: [Create dynamic content](/help/using/personalization/dynamic-content.md)
+* For the mirror page: [Track your messages](/help/using/email/message-tracking.md)
+* If a preview or test returns an error code: [Proof and simulation errors](/help/using/content-management/proof-simulation-errors.md)
 
 **Personas:**
 

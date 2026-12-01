@@ -68,11 +68,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To send proofs for content variations created with sample input data or AI auto-generation: Learn how to send proofs for content variations (test-approve/simulate-content-variations.md)
-* For the frequency capping rules that also apply to proofs: frequency capping rules (conflict-prioritization/channel-capping.md)
-* For more about mirror pages: Learn more about mirror pages (email/message-tracking.md)
-* To select the test profiles required before sending email proofs: test profiles (content-management/test-profiles.md)
-* If sending a proof returns an error code: Proof and simulation errors (content-management/proof-simulation-errors.md)
+* To send proofs for content variations created with sample input data or AI auto-generation: [Learn how to send proofs for content variations](/help/using/test-approve/simulate-content-variations.md)
+* For the frequency capping rules that also apply to proofs: [frequency capping rules](/help/using/conflict-prioritization/channel-capping.md)
+* For more about mirror pages: [Learn more about mirror pages](/help/using/email/message-tracking.md)
+* To select the test profiles required before sending email proofs: [test profiles](/help/using/content-management/test-profiles.md)
+* If sending a proof returns an error code: [Proof and simulation errors](/help/using/content-management/proof-simulation-errors.md)
 
 **Personas:**
 
@@ -82,7 +82,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** In the Simulate screen, select Send proof.
-* **Previous:** To send email proofs using test profiles data, you must first select test profiles: test profiles (content-management/test-profiles.md)
+* **Previous:** To send email proofs using test profiles data, you must first select test profiles: [test profiles](/help/using/content-management/test-profiles.md)
 
 +++
 

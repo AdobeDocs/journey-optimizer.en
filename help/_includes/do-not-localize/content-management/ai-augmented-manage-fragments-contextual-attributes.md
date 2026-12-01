@@ -56,11 +56,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For personalization attributes: personalization attributes (personalization/personalization-build-expressions.md)
-* To manage fragments: Manage fragments (content-management/manage-fragments.md)
-* To edit a fragment: Edit a fragment (content-management/manage-fragments.md)
-* For API-triggered campaigns: API-triggered campaigns (campaigns/api-triggered-campaigns.md)
-* For the personalization syntax: Personalization syntax (personalization/personalization-syntax.md)
+* For personalization attributes: [personalization attributes](/help/using/personalization/personalization-build-expressions.md)
+* To manage fragments: [Manage fragments](/help/using/content-management/manage-fragments.md)
+* For API-triggered campaigns: [API-triggered campaigns](/help/using/campaigns/api-triggered-campaigns.md)
+* For the personalization syntax: [Personalization syntax](/help/using/personalization/personalization-syntax.md)
 
 **Personas:**
 

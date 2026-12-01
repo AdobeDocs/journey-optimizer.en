@@ -83,7 +83,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For standard modifications such as elaborate, summarize, or simplify, and for the Refine feature: Generate content use cases (content-management/generative-uc.md)
+* For standard modifications such as elaborate, summarize, or simplify, and for the Refine feature: [Generate content use cases](/help/using/content-management/generative-uc.md)
 
 **Personas:**
 

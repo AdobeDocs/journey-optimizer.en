@@ -51,8 +51,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For a step-by-step workflow that uses Gemini with text overlays on images in Generate Content: Use Gemini as generative model for text-overlay image (content-management/generative-uc.md)
-* To select your generative models when creating images in your content: Learn more about generating images (content-management/generative-image.md)
+* For a step-by-step workflow that uses Gemini with text overlays on images in Generate Content: [Use Gemini as generative model for text-overlay image](/help/using/content-management/generative-uc.md)
+* To select your generative models when creating images in your content: [Learn more about generating images](/help/using/content-management/generative-image.md)
 
 **Personas:**
 

@@ -79,13 +79,12 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Proofs: Send proofs using test profile data (content-management/proofs.md)
-* Preview and test: Get started with preview and test (content-management/preview-test.md)
-* Journey simulation overview: Get started with journey simulation (building-journeys/simulate-journey-gs.md)
-* Simulated users: Create and manage simulated users (building-journeys/simulate-journey.md)
-* Other error code prefixes: Error codes reference (building-journeys/error-codes-reference.md)
-* Support options when an error persists: Getting support (building-journeys/error-codes-reference.md)
-* Contacting Adobe Support: Support ticket guidelines (start/user-interface.md)
+* Proofs: [Send proofs using test profile data](/help/using/content-management/proofs.md)
+* Preview and test: [Get started with preview and test](/help/using/content-management/preview-test.md)
+* Journey simulation overview: [Get started with journey simulation](/help/using/building-journeys/simulate-journey-gs.md)
+* Simulated users: [Create and manage simulated users](/help/using/building-journeys/simulate-journey.md)
+* Other error code prefixes: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
+* Contacting Adobe Support: [Support ticket guidelines](/help/using/start/user-interface.md)
 
 **Personas:**
 
@@ -96,8 +95,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Identify the error prefix, the error number, and the HTTP status in the error message.
 * **Success check:** The proof, preview, or simulated user action completes without returning an error.
-* **Previous:** Sending a proof using test profile data: Send email proofs (content-management/proofs.md); Creating simulated users to run a journey simulation: Simulate your journey (building-journeys/simulate-journey.md)
-* **Next:** Finding the other error code prefixes: Error codes reference (building-journeys/error-codes-reference.md)
+* **Previous:** Sending a proof using test profile data: [Send email proofs](/help/using/content-management/proofs.md); Creating simulated users to run a journey simulation: [Simulate your journey](/help/using/building-journeys/simulate-journey.md)
+* **Next:** Finding the other error code prefixes: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
 
 +++
 

@@ -83,13 +83,13 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To add your translation provider: Add your provider (content-management/multilingual-provider.md)
-* To add locales (optional): Add locales (optional) (content-management/multilingual-locale.md)
-* For permissions related to the Translation Service capability: Learn more about permissions (administration/permissions.md)
-* To create and configure an Email, Mobile message or Push notification campaign: Create an Action campaign (campaigns/create-campaign.md)
-* To create and configure an Email, Mobile message or Push notification journey: Use the Action activity (building-journeys/journey-action.md)
-* To request approval when your campaign is subject to an approval policy: Get started with journeys & campaigns approval (test-approve/gs-approval.md)
-* When multilingual content returns an error code: Multilingual content errors (content-management/multilingual-errors.md)
+* To add your translation provider: [Add your provider](/help/using/content-management/multilingual-provider.md)
+* To add locales (optional): [Add locales (optional)](/help/using/content-management/multilingual-locale.md)
+* For permissions related to the Translation Service capability: [Learn more about permissions](/help/using/administration/permissions.md)
+* To create and configure an Email, Mobile message or Push notification campaign: [Create an Action campaign](/help/using/campaigns/create-campaign.md)
+* To create and configure an Email, Mobile message or Push notification journey: [Use the Action activity](/help/using/building-journeys/journey-action.md)
+* To request approval when your campaign is subject to an approval policy: [Get started with journeys & campaigns approval](/help/using/test-approve/gs-approval.md)
+* When multilingual content returns an error code: [Multilingual content errors](/help/using/content-management/multilingual-errors.md)
 
 **Personas:**
 
@@ -100,7 +100,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** From the Translation menu under Content management, select Create project in the Projects tab.
 * **Success check:** In your Campaign, your translation status has changed to Translation complete.
-* **Previous:** Before you create a language project, add your provider: Add your provider (content-management/multilingual-provider.md); Before you create a language project, add locales if needed, as this step is optional: Add locales (optional) (content-management/multilingual-locale.md)
+* **Previous:** Before you create a language project, add your provider: [Add your provider](/help/using/content-management/multilingual-provider.md); Before you create a language project, add locales if needed, as this step is optional: Add locales (optional) (content-management/multilingual-locale.md)
 
 +++
 

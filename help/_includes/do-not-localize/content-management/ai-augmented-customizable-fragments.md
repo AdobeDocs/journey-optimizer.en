@@ -65,9 +65,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To customize the editable fields of a visual fragment or of an HTML component after adding the fragment to an email: Learn how to customize editable fields in a visual fragment (email/use-visual-fragments.md)
-* To customize the editable fields of an expression fragment after adding it to content: Learn how to customize editable fields in an expression fragment (personalization/use-expression-fragments.md)
-* For tracking: Learn more about tracking (email/message-tracking.md)
+* To customize the editable fields of a visual fragment or of an HTML component after adding the fragment to an email: [Learn how to customize editable fields in a visual fragment](/help/using/email/use-visual-fragments.md)
+* To customize the editable fields of an expression fragment after adding it to content: [Learn how to customize editable fields in an expression fragment](/help/using/personalization/use-expression-fragments.md)
+* For tracking: [Learn more about tracking](/help/using/email/message-tracking.md)
 
 **Personas:**
 
@@ -78,7 +78,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner, Intermediate
 * **First minimal step:** Open the fragment content edition screen.
 * **Success check:** After adding the fragment into an email, users will be able to customize all the editable fields configured in the fragment.
-* **Next:** To customize a visual fragment in an email: Learn how to customize editable fields in a visual fragment (email/use-visual-fragments.md); When adding an expression fragment to content, to change the value of its variables: Learn how to customize editable fields in an expression fragment (personalization/use-expression-fragments.md)
+* **Next:** To customize a visual fragment in an email: [Learn how to customize editable fields in a visual fragment](/help/using/email/use-visual-fragments.md); When adding an expression fragment to content, to change the value of its variables: [Learn how to customize editable fields in an expression fragment](/help/using/personalization/use-expression-fragments.md)
 
 +++
 
