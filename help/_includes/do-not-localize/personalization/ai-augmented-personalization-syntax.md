@@ -65,7 +65,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Wrap reserved keyword fields in backticks, for example ``{{profile.person.`next`.name}}``.
 * **Success check:** The personalization editor does not fail validation with an error.
-* **Next:** To find ready-to-use expressions for common scenarios: Personalization recipes (personalization/personalization-recipes.md); If an expression returns an error code: Personalization errors (personalization/personalization-errors.md)
+* **Next:** To find ready-to-use expressions for common scenarios: [Personalization recipes](/help/using/personalization/personalization-recipes.md); If an expression returns an error code: [Personalization errors](/help/using/personalization/personalization-errors.md)
 
 +++
 

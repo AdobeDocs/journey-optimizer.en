@@ -59,8 +59,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Go to Administration, Configurations, then select Manage to open the Key registry.
 * **Success check:** Marketers can use the URL parameter encryption helper in the personalization editor to encrypt values placed in URL query parameters.
-* **Previous:** Learn about the View Key Registry and Manage Key Registry permissions needed to access and manage keys: Permission levels (administration/high-low-permissions.md)
-* **Next:** Use the URL parameter encryption helper in the personalization editor to encrypt values in URL query parameters: Helpers (personalization/functions/helpers.md)
+* **Previous:** Learn about the View Key Registry and Manage Key Registry permissions needed to access and manage keys: [Permission levels](/help/using/administration/high-low-permissions.md)
+* **Next:** Use the URL parameter encryption helper in the personalization editor to encrypt values in URL query parameters: [Helpers](/help/using/personalization/functions/helpers.md)
 
 +++
 
