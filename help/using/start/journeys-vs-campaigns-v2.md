@@ -50,7 +50,7 @@ level_v2:
 
 The answer usually comes down to one question: *what needs to happen, and for whom?*
 
-If you need **each customer to move at their own pace** — receiving messages based on what they do, waiting, then reacting to their next action — use a **Journey**. Journeys keep track of where each profile is and what they've done, making them ideal for multi-step experiences like onboarding sequences, cart abandonment flows, or loyalty programs.
+If you need **each customer to move at their own pace** — receiving messages based on what they do, waiting, then reacting to their next action — use a **Journey**. Journeys keep track of where each profile is and what they have done, making them ideal for multi-step experiences like onboarding sequences, cart abandonment flows, or loyalty programs.
 
 If you want to **send a message to a group of people on a schedule** — a newsletter, a product announcement, a seasonal promotion — use an **Action campaign**. Everyone in the audience receives the message at the same time, with no need for per-profile logic. Action campaigns also support inbound channel activations (in-app, web, content cards, code-based) for low-latency edge personalization.
 
@@ -74,7 +74,7 @@ If you need a **complex batch workflow with advanced segmentation, multi-entity 
 
 ### Journeys: 1:1 real-time orchestration
 
-A Journey is a canvas where each profile travels their own path at their own pace. AJO tracks where each person is in the flow and reacts in real time to their behavior — whether that's an action they take, a period of inactivity, or a change in their profile.
+A Journey is a canvas where each profile travels their own path at their own pace. AJO tracks where each person is in the flow and reacts in real time to their behavior — whether that is an action they take, a period of inactivity, or a change in their profile.
 
 Key capabilities include wait activities that create personalized timing between steps, conditional branching that routes profiles to different paths, frequency capping to control how often a customer receives messages, and test mode to validate logic before going live. Journeys can also split profiles into percentage-based groups for A/B experiments across paths.
 

@@ -96,7 +96,7 @@ Use this comprehensive table to understand the key differences:
 
 Follow this decision tree to choose the right approach. Many brands use more than one type; pick the best fit for each use case.
 
-### Step 1: What's your execution requirement?
+### Step 1: What is your execution requirement?
 
 **Real-time, individual responses to customer behavior?**
 → **Use Journeys**

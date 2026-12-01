@@ -154,14 +154,14 @@ For customers using the **Select** license package, the following additional lim
 
 >[!TIP]
 >
->**What this means for you:** If you're on the Select package and need branching logic, wait activities, or multiple actions, you must use a Read Audience journey instead, or contact your Adobe representative about upgrading your package.
+>**What this means for you:** If you are on the Select package and need branching logic, wait activities, or multiple actions, you must use a Read Audience journey instead, or contact your Adobe representative about upgrading your package.
 
 ### Journey versions {#journey-versions-g}
 
 The following guardrails apply to the [Journey versions](../start/user-interface.md):
 
-* A journey starting with an event activity in v1 cannot start with something else than an event in further versions. You cannot start a journey with a **Audience Qualification** event.
-* A journey starting with a **Audience Qualification** activity in v1 must always start with a **Audience Qualification** in further versions.
+* A journey starting with an event activity in v1 cannot start with something else than an event in further versions. You cannot start a journey with an **Audience Qualification** event.
+* A journey starting with an **Audience Qualification** activity in v1 must always start with an **Audience Qualification** in further versions.
 * The audience and namespace chosen in **Audience Qualification** (first activity) cannot be changed in new versions.
 * The reentrance rule must be the same in all journey versions.
 * A journey starting with a **Read Audience** cannot start with another event in next versions.
@@ -189,14 +189,14 @@ The following guardrails apply to the [Events](../event/about-events.md) in your
 * Business events cannot be used in conjunction with unitary events or audience qualification activities.
 * A single event can be referenced by a maximum of **25** journeys at any one time, across all live, closed, paused, test mode, and dry run journeys. When this limit is reached, publishing any additional journey that uses that event is blocked.
 * A single XDM schema can be referenced by a maximum of **100** events across all live, closed, paused, test mode, and dry run journeys at one time. When this limit is reached, publishing any journey with an event node that references that schema is blocked.
-* Unitary journeys (starting with an event or an audience qualification) include a guardrail that prevents journeys from being erroneously triggered multiple times for the same event. Profile reentrance is temporally blocked by default for **5 minutes**. For instance, if an event triggers a journey at 12:01 for a specific profile and another one arrives at 12:03 (whether it is the same event or a different one triggering the same journey) that journey will not start again for this profile.
+* Unitary journeys (starting with an event or an audience qualification) include a guardrail that prevents journeys from being erroneously triggered multiple times for the same event. Profile reentrance is temporarily blocked by default for **5 minutes**. For instance, if an event triggers a journey at 12:01 for a specific profile and another one arrives at 12:03 (whether it is the same event or a different one triggering the same journey) that journey will not start again for this profile.
 * Journey Optimizer requires events to be streamed to Data Collection Core Service (DCCS) to be able to trigger a journey. Events ingested in batch, events inserted via **Query Service**, or events from internal Journey Optimizer datasets (Message Feedback, Email Tracking, etc.) cannot be used to trigger a journey. For use cases where you cannot get streamed events, you must build an audience based on those events and use the **Read Audience** activity instead. Audience qualification can technically be used, but is not recommended as it can cause downstream challenges based on the actions used.
 
 ### Data sources {#data-sources-g}
 
 The following guardrails apply to the [Data Sources](../datasource/about-data-sources.md) in your journeys:
 
-* External data sources can be leveraged within a customer journey to lookup external data in real time. These sources must be usable via REST API, support JSON and be able to handle the volume of requests.
+* External data sources can be leveraged within a customer journey to look up external data in real time. These sources must be usable via REST API, support JSON and be able to handle the volume of requests.
 * Internal Adobe addresses (`.adobe.*`) are not allowed in URLs and APIs.
 
 >[!NOTE]
@@ -238,8 +238,8 @@ Specific guardrails apply to the use of supplemental identifiers in journeys. Th
 
 The following guardrails apply to the [journey expression editor](../building-journeys/expression/expressionadvanced.md):
 
-* Experience event field groups can not be used in journeys starting with a Read audience, an Audience qualification or a business event activity. You must create a new audience and use an `inaudience` condition in the journey.
-* `timeSeriesEvents` attributes cannot be used in the expression editor. To access Experience Events at a profile level, please create a new field group based on a `XDM ExperienceEvent` schema.
+* Experience event field groups cannot be used in journeys starting with a Read audience, an Audience qualification or a business event activity. You must create a new audience and use an `inaudience` condition in the journey.
+* `timeSeriesEvents` attributes cannot be used in the expression editor. To access Experience Events at a profile level, please create a new field group based on an `XDM ExperienceEvent` schema.
 
 ### Journey activities {#activities}
 
@@ -281,7 +281,7 @@ The following guardrails apply to the **[!UICONTROL In-app message]** action. Le
 
 * In test mode, the In-app display depends on the journey's lifespan. To prevent the journey from ending too early during testing, adjust the **[!UICONTROL Wait time]** value for your **[!UICONTROL Wait]** activities.
 
-* **[!UICONTROL Reaction]** activities can not be used to react to an In-app open or click.
+* **[!UICONTROL Reaction]** activities cannot be used to react to an In-app open or click.
 
 * An activation delay may happen between the moment a user profile reaches an In-app activity in the canvas and the time they start seeing that In-app message.
 
@@ -429,7 +429,7 @@ The following guardrails apply to the [Mobile channel](../mobile/get-started-mob
 
 This increases your total engageable profile count, which may have cost implications if the contractual number of engageable profiles you purchased is exceeded. License metrics for each package are listed on the [Journey Optimizer Product Description](https://helpx.adobe.com/legal/product-descriptions/adobe-journey-optimizer.html){target="_blank"} page. You can check the number of engageable profiles in the [license usage dashboard](../audience/license-usage.md).
 
-To keep your engageable profiles within reasonable limits, Adobe recommends setting a Time-To-Live (TTL) to automatically delete pseudonymous profiles from the Real-Time Customer Profile if they haven't been seen or engaged within a specific time window. Adobe recommends setting the TTL value to **14 days** to match the current Edge profile TTL.
+To keep your engageable profiles within reasonable limits, Adobe recommends setting a Time-To-Live (TTL) to automatically delete pseudonymous profiles from the Real-Time Customer Profile if they have not been seen or engaged within a specific time window. Adobe recommends setting the TTL value to **14 days** to match the current Edge profile TTL.
 
 >[!NOTE]
 >
@@ -477,7 +477,7 @@ The following guardrails apply to the [landing pages](../landing-pages/get-start
 
 The following guardrails apply to the [fragments](../content-management/fragments.md):
 
-* To create, edit, archive, and publish fragments you need the **[!DNL Manage library items]** and **[Publish Fragment]** permissions included in the **[!DNL Content Library Manager]** product profile. [Learn more](../administration/ootb-product-profiles.md#content-library-manager)
+* To create, edit, archive, and publish fragments you need the **[!DNL Manage library items]** and **[!DNL Publish Fragment]** permissions included in the **[!DNL Content Library Manager]** product profile. [Learn more](../administration/ootb-product-profiles.md#content-library-manager)
 * Visual fragments are only available for the Email channel.
 * Expression fragments are not available for the In-app channel.
 * Fragments cannot exceed **700 KB**. To stay below this threshold, split large content into multiple reusable fragments, reduce heavy markup, and optimize linked assets.
@@ -497,7 +497,7 @@ The following guardrails apply to the [fragments](../content-management/fragment
 
 ### Decisioning & Decision management guardrails {#decisioning-guardrails}
 
-Guardrails and limitations to keep in mind when working with Decisioning or Decision management are detailed in these the Decisioning & Decision management sections:
+Guardrails and limitations to keep in mind when working with Decisioning or Decision management are detailed in these Decisioning & Decision management sections:
 
 * [Decisioning guardrails & limitations](../experience-decisioning/decisioning-guardrails.md)
 * [Decision management guardrails & limitations](../offers/decision-management-guardrails.md)
