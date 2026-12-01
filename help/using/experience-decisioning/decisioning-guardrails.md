@@ -67,7 +67,7 @@ When multiple decision requests arrive at the **exact same millisecond** with th
 
 | Guardrail | Limit |
 | ------- | ------- |
-| Items collections | 10K |
+| Item collections | 10K |
 | Total decision items per collection | 500 |
 
 ## Decision policy {#decision-policy}
@@ -85,7 +85,7 @@ When multiple decision requests arrive at the **exact same millisecond** with th
 | Total Decision Rules and Ranking Formulas | 10K combined |
 | Max number of profile attributes per rule | 25 |
 | Max number of context data attributes per rule | 30 |
-| Max size of pql rule | 15K (UTF-8) |
+| Max size of PQL rule | 15K (UTF-8) |
 | Max number of nesting levels | 30 |
 
 ## Ranking formulas {#ranking-formulas}
@@ -93,7 +93,7 @@ When multiple decision requests arrive at the **exact same millisecond** with th
 | Guardrail | Limit |
 | ------- | ------- |
 | Max size of ranking formula PQL | 8K (UTF-8) |
-| Max number of profile attributes |25 |
+| Max number of profile attributes | 25 |
 | Max number of context data attributes | 30 |
 | Max number of nesting levels | 30 |
 
@@ -111,3 +111,5 @@ When multiple decision requests arrive at the **exact same millisecond** with th
 The total number of configurations that Decisioning supports cannot exceed 20,000.
 
 The total configuration count is the total number of [capping rules](items.md#capping) that exist in your sandbox.
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-decisioning-guardrails.md}}

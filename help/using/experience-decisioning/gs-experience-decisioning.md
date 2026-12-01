@@ -200,7 +200,7 @@ When you are ready, explore these topics.
 
 ## Additional resources {#additional-resources}
 
-* [Coworker for Decisioning](experience-decisioning-coworker-skills.md) - Ask Coworker why an offer was or wasn't shown to a profile or segment (Decisioning Explainer), or create, explain, simulate, and optimize rules and ranking formulas conversationally (Decisioning Rule Workflow).
+* [Coworker for Decisioning](experience-decisioning-coworker-skills.md) - Ask Coworker why an offer was or was not shown to a profile or segment (Decisioning Explainer), or create, explain, simulate, and optimize rules and ranking formulas conversationally (Decisioning Rule Workflow).
 * [Create decision policies](create-decision-policy.md) - Learn how to build decision policies combining strategies and constraints.
 * [Use Adobe Experience Platform data](../../rp_landing_pages/aep-data-landing-page.md) - Use context data and Adobe Experience Platform datasets to enrich decision rules and ranking formulas.
 * [Migrate from Decision management](migrate-to-decisioning.md) - Understand the benefits of migrating to Decisioning and use migration tooling APIs.

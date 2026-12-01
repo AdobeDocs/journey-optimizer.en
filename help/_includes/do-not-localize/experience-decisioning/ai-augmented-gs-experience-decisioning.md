@@ -9,89 +9,91 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** Explains what Decisioning is and the key steps to work with it, so that you can deliver the most relevant decision items to each individual across your channels.
+* **TL;DR:** This page explains what Decisioning is, what access it requires, and the key steps to set it up so that the decision engine delivers the most relevant decision items to each individual across your channels.
 
 **Intents:**
 
-* Understand what Decisioning is and how it simplifies personalization.
-* Learn how to assign the Decision managers role to a user in the Permissions product.
-* Follow the key steps to work through the five phases of the Decisioning process.
-* Find the topics to explore when you are ready to go further with Decisioning.
-* Watch the how-to video about Decisioning capabilities in Adobe Journey Optimizer.
+* Understand what Decisioning is and in which Adobe Journey Optimizer channels decision items are integrated.
+* Get access to Decisioning through a Decisioning related role such as Decision managers.
+* Tailor the item catalog with custom attributes, create decision items, and organize decision items in collections.
+* Create decision rules and ranking methods, and combine them with collections in selection strategies.
+* Create a decision policy and embed it into a journey or campaign.
 
 **Glossary:**
 
-* **Decisioning** *(product-specific)*: offers a centralized catalog of marketing offers known as decision items and a sophisticated decision engine, which simplifies personalization.
-* **Decision item** *(product-specific)*: a marketing offer in the centralized catalog.
-* **Decision engine**: leverages rules and ranking criteria to select and present the most relevant decision items to each individual.
-* **Item catalog**: the catalog you tailor to your specific requirements by setting up custom attributes into the catalog's schema.
-* **Collection**: used to categorize decision items based on attribute-based rules. You incorporate collections into your selection strategies to determine which collection of decision items should be considered.
-* **Decision rule**: used in decision items and/or selection strategies to determine to whom a decision item can be shown.
-* **Ranking method**: created and applied within selection strategies to determine the priority order for selecting decision items.
-* **Selection strategy** *(product-specific)*: leverages collections, decision rules, and ranking methods to identify the decision items suitable for displaying to profiles.
-* **Decision policy** *(product-specific)*: combines multiple selection strategies to determine the eligible decision items to display to the intended audience. You embed it into your journey or campaign.
-* **Decisioning process**: the five phases of setting up Decisioning, from defining your components to inserting a decision policy in your content. You follow the key steps to work through these phases.
-* **Engageable Profiles**: a license metric of your organization. Profiles that receive a decision through a journey or campaign count toward it, along with profiles engaged through other Journey Optimizer capabilities.
+* **Decisioning** *(product-specific)*: Simplifies personalization by offering a centralized catalog of marketing offers known as decision items and a decision engine.
+* **Decision engine** *(product-specific)*: Leverages rules and ranking criteria to select and present the most relevant decision items to each individual.
+* **Decision items** *(product-specific)*: The marketing offers of the Decisioning catalog. Decision items are integrated into messages and experiences across Adobe Journey Optimizer channels: code-based experience, web, email, mobile messages, push notifications, custom channels, and direct mail for batch decisioning and personalized direct mail exports.
+* **Item catalog** *(product-specific)*: The catalog of decision items. You tailor it to your specific requirements by setting up custom attributes in the catalog's schema.
+* **Collections** *(product-specific)*: Categorize decision items based on attribute-based rules. Collections are incorporated into selection strategies to determine which collection of decision items should be considered.
+* **Decision rules** *(product-specific)*: Used in decision items and/or selection strategies to determine to whom a decision item can be shown.
+* **Ranking methods** *(product-specific)*: Applied within selection strategies to determine the priority order for selecting decision items.
+* **Selection strategies** *(product-specific)*: Leverage collections, decision rules, and ranking methods to identify the decision items suitable for displaying to profiles.
+* **Decision policies** *(product-specific)*: Combine multiple selection strategies to determine the eligible decision items to display to the intended audience. A decision policy is embedded into a journey or campaign (code-based experience, web, email, mobile message, push, custom channels, or direct mail).
+* **Decisioning Explainer** *(product-specific)*: A Coworker for Decisioning capability to ask Coworker why an offer was or was not shown to a profile or segment.
+* **Decisioning Rule Workflow** *(product-specific)*: A Coworker for Decisioning capability to create, explain, simulate, and optimize rules and ranking formulas conversationally.
 
 **Prerequisites and permissions:**
 
-* Decisioning is only available to users with access to a Decisioning related role such as Decision managers.
-* If you cannot access Decisioning, your permissions must be extended.
-
-**Applicability:**
-
-* Decision items are integrated into messages and experiences across Adobe Journey Optimizer channels: code-based experience, web, email, mobile messages, push notifications, custom channels, and direct mail for batch decisioning and personalized direct mail exports.
-* Decision policies are available to all customers for the Code-based Experience, Web, Email, Push notification, Mobile message, Custom channels, and Direct mail channels.
+* Decisioning is only available to users with access to a Decisioning related role such as Decision managers. If you cannot access Decisioning, your permissions must be extended.
 
 **Terminology:**
 
-* Canonical name: Adobe Journey Optimizer — Acronym: AJO
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
 * Canonical name: Adobe Experience Platform — Acronym: AEP
+* Canonical name: Decision items — variants: marketing offers, items
+* Do not confuse: "Decisioning" ≠ "Decision management" (Decision management is what you migrate from to Decisioning).
 
 **FAQ:**
 
-* **What is Decisioning?** It simplifies personalization by offering a centralized catalog of marketing offers known as decision items and a decision engine that leverages rules and ranking criteria to select and present the most relevant decision items to each individual.
-* **Who can access Decisioning?** Decisioning is only available to users with access to a Decisioning related role such as Decision managers. If you cannot access Decisioning, your permissions must be extended.
-* **How do I assign the Decision managers role to a user?** You assign the Decision managers role in the Permissions product, from the Roles tab and the Users tab. The user should then receive an email redirecting to your instance.
-* **Which channels are decision policies available for?** Decision policies are available to all customers for the Code-based Experience, Web, Email, Push notification, Mobile message, Custom channels, and Direct mail channels.
-* **Do profiles that receive a decision count toward a license metric?** Yes. Profiles that receive a decision through a journey or campaign count toward your organization's Engageable Profiles license metric, along with profiles engaged through other Journey Optimizer capabilities.
-* **Where do I see how the pieces fit together?** Go to How Decisioning works to see how the pieces fit together.
+* **For which channels are decision policies available?** Decision policies are available to all customers for the Code-based Experience, Web, Email, Push notification, Mobile message, Custom channels, and Direct mail channels.
+* **What are the phases of setting up Decisioning?** Five phases: define components (decision item schema, rules, ranking formulas, AI models, and channel configuration); create and manage decision items and group them in collections; configure a selection strategy with a collection, eligibility rules, and ranking; add the selection strategy to a campaign or journey as part of a decision policy; and insert the decision policy in the content, using the decision item attributes.
+* **How do I assign the Decision managers role to a user?** In the Permissions product, select Decision managers in the Roles tab, then from the Users tab select Add user, type in or select the user, and select Save. Your user should then receive an email redirecting to your instance.
+* **Do profiles that receive a decision count toward a license metric?** Profiles that receive a decision through a journey or campaign count toward your organization's Engageable Profiles license metric, along with profiles engaged through other Journey Optimizer capabilities.
 
 **Related pages:**
 
-* Feeling lost already, to see how the pieces fit together: How Decisioning works (experience-decisioning/how-decisioning-works.md)
-* An end-to-end use case showing how to create decisions and use them in content experiments with the code-based experience channel: Decisioning use case (experience-decisioning/experience-decisioning-uc.md)
-* Batch decisioning and personalized direct mail exports: direct mail (experience-decisioning/batch-decisioning-direct-mail.md)
-* Tailor the item catalog by setting up custom attributes into the catalog's schema: Learn how to configure the item catalog (experience-decisioning/catalogs.md)
-* Create decision items to show to your targeted audience: Learn how to create decision items (experience-decisioning/items.md)
-* Organize decision items with collections: Learn how to manage item collections (experience-decisioning/collections.md)
-* Determine to whom a decision item can be shown: Learn how to create decision rules (experience-decisioning/rules.md)
-* Determine the priority order for selecting decision items: Learn how to create ranking methods (experience-decisioning/ranking/ranking.md)
-* Identify the decision items suitable for displaying to profiles: Learn how to create selection strategies (experience-decisioning/selection-strategies.md)
-* Combine selection strategies into a decision policy and embed it into your journey or campaign: Learn how to work with decision policies (experience-decisioning/create-decision.md)
-* Monitor the Engageable Profiles count of your organization: Monitor your Engageable Profiles count (audience/license-usage.md)
-* Go further with Decisioning, guardrails and limitations: Guardrails and limitations (experience-decisioning/decisioning-guardrails.md)
-* Go further with Decisioning, frequently asked questions: Frequently asked questions (experience-decisioning/decisioning-faq.md)
-* Go further with Decisioning, email placements: Email placements (experience-decisioning/placements.md)
-* Go further with Decisioning, reporting: Reporting (experience-decisioning/cja-reporting.md)
-* Go further with Decisioning, troubleshooting: Troubleshooting (experience-decisioning/decisioning-troubleshooting.md)
-* Go further with Decisioning, API reference: API reference (experience-decisioning/api-reference/getting-started.md)
-* Ask Coworker why an offer was or was not shown to a profile or segment (Decisioning Explainer), or create, explain, simulate, and optimize rules and ranking formulas conversationally (Decisioning Rule Workflow): Coworker for Decisioning (experience-decisioning/experience-decisioning-coworker-skills.md)
-* Build decision policies combining strategies and constraints: Create decision policies (experience-decisioning/create-decision-policy.md)
-* Understand the benefits of migrating to Decisioning and use migration tooling APIs: Migrate from Decision management (experience-decisioning/migrate-to-decisioning.md)
+* For the code-based experience channel: code-based experience (code-based/get-started-code-based.md)
+* For the web channel: web (web/get-started-web.md)
+* For the email channel: Email (email/get-started-email.md)
+* For the push notification channel: Push notification (push/get-started-push.md)
+* For the mobile message channel: Mobile message (mobile/get-started-mobile.md)
+* For custom channels: custom channels (custom-channel/get-started-custom-channel.md)
+* For the direct mail channel: Direct mail (direct-mail/get-started-direct-mail.md)
+* For batch decisioning and personalized direct mail exports: direct mail (experience-decisioning/batch-decisioning-direct-mail.md)
+* For an end-to-end use case showing how to create decisions and use them in content experiments with the code-based experience channel: Use decisioning in a code-based experience with content experiment (experience-decisioning/experience-decisioning-uc.md)
+* To see how the pieces of Decisioning fit together: How Decisioning works (experience-decisioning/how-decisioning-works.md)
+* To configure custom attributes in the item catalog: Learn how to configure the item catalog (experience-decisioning/catalogs.md)
+* To create decision items in the user interface: Learn how to create decision items (experience-decisioning/items.md)
+* To create decision items with the API: API documentation (experience-decisioning/api-reference/decisions-items/create.md)
+* To manage item collections in the user interface: Learn how to manage item collections (experience-decisioning/collections.md)
+* To create item collections with the API: API documentation (experience-decisioning/api-reference/items-collections/create.md)
+* To create decision rules: Learn how to create decision rules (experience-decisioning/rules.md)
+* To create ranking methods: Learn how to create ranking methods (experience-decisioning/ranking/ranking.md)
+* To create selection strategies in the user interface: Learn how to create selection strategies (experience-decisioning/selection-strategies.md)
+* To create selection strategies with the API: API documentation (experience-decisioning/api-reference/selection-strategies/create.md)
+* To work with decision policies: Learn how to work with decision policies (experience-decisioning/create-decision.md)
+* To monitor the Engageable Profiles count: Monitor your Engageable Profiles count (audience/license-usage.md)
+* For guardrails and limitations: Guardrails and limitations (experience-decisioning/decisioning-guardrails.md)
+* For frequently asked questions: Frequently asked questions (experience-decisioning/decisioning-faq.md)
+* For email placements: Email placements (experience-decisioning/placements.md)
+* For reporting: Reporting (experience-decisioning/cja-reporting.md)
+* For troubleshooting: Troubleshooting (experience-decisioning/decisioning-troubleshooting.md)
+* For the API reference: API reference (experience-decisioning/api-reference/getting-started.md)
+* To use Coworker with Decisioning: Coworker for Decisioning (experience-decisioning/experience-decisioning-coworker-skills.md)
+* To build decision policies combining strategies and constraints: Create decision policies (experience-decisioning/create-decision-policy.md)
+* To understand the benefits of migrating to Decisioning and use migration tooling APIs: Migrate from Decision management (experience-decisioning/migrate-to-decisioning.md)
 
 **Personas:**
 
-* **marketer:** Can create decision items, decision rules, ranking methods and selection strategies, organize decision items with collections, and embed a decision policy into a journey or campaign. The page states that Decisioning is only available to users with access to a Decisioning related role such as Decision managers. Where: "Decisioning key steps".
+* **marketer:** Can configure custom attributes in the item catalog's schema, create decision items, and organize decision items with collections. Can create decision rules and ranking methods, and build selection strategies that leverage collections, decision rules, and ranking methods. Can create a decision policy and embed it into a journey or campaign for code-based experience, web, email, mobile message, push, custom channels, or direct mail. Where: "Decisioning key steps".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** Assign the Decision managers role to a user: in the Permissions product, go to the Roles tab and select Decision managers.
-* **Success check:** The user should then receive an email redirecting to your instance.
-* **Previous:** To see how the pieces fit together: How Decisioning works (experience-decisioning/how-decisioning-works.md)
-* **Next:** When you are ready to go further with Decisioning, to explore guardrails and limitations: Guardrails and limitations (experience-decisioning/decisioning-guardrails.md); When you are ready to go further with Decisioning, to explore troubleshooting: Troubleshooting (experience-decisioning/decisioning-troubleshooting.md)
+* **First minimal step:** Configure custom attributes by setting them up into the item catalog's schema.
+* **Next:** To configure custom attributes in the item catalog as the first key step: Learn how to configure the item catalog (experience-decisioning/catalogs.md); To create decision items to show to your targeted audience as the next key step: Learn how to create decision items (experience-decisioning/items.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: df4a242e -->
+<!-- ai-section-version: 1 | source-hash: 081b01bd -->

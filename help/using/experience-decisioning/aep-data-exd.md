@@ -116,7 +116,7 @@ Attributes from Adobe Experience Platform datasets can be used in two parts of d
 
 * **Decision rules**: Define whether a decision item is eligible to be shown.
 * **Ranking formulas**: Prioritize decision items based on external data.
-* **Capping rules**: Use external data to calculate the threhold for capping rules.
+* **Capping rules**: Use external data to calculate the threshold for capping rules.
 
 The next sections explain how to use Adobe Experience Platform data in these contexts.
 
@@ -124,9 +124,9 @@ The next sections explain how to use Adobe Experience Platform data in these con
 
 Using Adobe Experience Platform data in decision rules allows you to define eligibility criteria based on dynamic, external attributes, ensuring decision items are only shown when relevant.
 
-For example, let's say an online retailer wants to promote product recommendations based on local store inventory. A product should only be eligible for recommendation if it is in stock at the nearest location. A dataset containing daily inventory updates is uploaded to Adobe Experience Platform. The rule logic checks if the `inventory_count` for a given product is greater than 0 for the customer's preferred store. If so, the decision item is eligible.
+For example, let us say an online retailer wants to promote product recommendations based on local store inventory. A product should only be eligible for recommendation if it is in stock at the nearest location. A dataset containing daily inventory updates is uploaded to Adobe Experience Platform. The rule logic checks if the `inventory_count` for a given product is greater than 0 for the customer's preferred store. If so, the decision item is eligible.
 
-To use Adobe Experience Platform data into decision rules, follow these steps:
+To use Adobe Experience Platform data in decision rules, follow these steps:
 
 1. Go to **[!UICONTROL Strategy setup]** / **[!UICONTROL Decision rules]** menu and select **[!UICONTROL Create rule with dataset]**.
 
@@ -144,9 +144,9 @@ To use Adobe Experience Platform data into decision rules, follow these steps:
 
 Ranking formulas define the priority of decision items. By using [!DNL Adobe Experience Platform] dataset attributes, you can dynamically adjust the ranking logic to reflect real-world conditions.
 
-For example, let's say an airline uses a ranking formula to prioritize upgrade offers. If a customer has a high loyalty tier and current seat availability is low (based on a dataset updated hourly), they are given higher priority. The dataset includes fields like `flight_number`, `available_seats`, and `loyalty_score`.
+For example, let us say an airline uses a ranking formula to prioritize upgrade offers. If a customer has a high loyalty tier and current seat availability is low (based on a dataset updated hourly), they are given higher priority. The dataset includes fields like `flight_number`, `available_seats`, and `loyalty_score`.
 
-To use Adobe Experience Platform data into ranking formulas, follow these steps:
+To use Adobe Experience Platform data in ranking formulas, follow these steps:
 
 1. Create or edit a ranking formula.
 
@@ -174,7 +174,7 @@ For example, a retailer may want to cap an offer based on real-time product inve
 >
 >Capping rule **expressions** are currently available as a Limited Availability capability to all users, and are supported only for the **[!UICONTROL In total]** capping type.
 
-To use Adobe Experience Platform data into capping rules expressions, follow these steps:
+To use Adobe Experience Platform data in capping rules expressions, follow these steps:
 
 1. Create or edit a decision item.
 
@@ -199,3 +199,5 @@ To use Adobe Experience Platform data into capping rules expressions, follow the
     ![](assets/exd-lookup-capping-attribute.png)
 
 1. Complete the configuration of your capping and rule decision item as usual. [Learn how to set capping rules](../experience-decisioning/items.md#capping)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-aep-data-exd.md}}
