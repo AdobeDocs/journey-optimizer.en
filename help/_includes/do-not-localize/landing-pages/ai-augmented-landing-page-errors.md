@@ -68,21 +68,19 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the other error code prefixes: error codes reference (building-journeys/error-codes-reference.md)
-* For all the support options: Getting support (building-journeys/error-codes-reference.md)
-* To contact Adobe Support when an error persists: contact Adobe Support (start/user-interface.md)
-* For permission errors on landing pages: Built-in permissions (administration/ootb-permissions.md)
-* For the access label error CJMMAS-1078-403: Object level access control (administration/object-based-access.md)
-* For publication and status errors and links to expired landing pages: Manage your landing pages (landing-pages/manage-lp.md)
-* For page URL, name, publication and expiration errors: Create and publish landing pages (landing-pages/create-lp.md)
-* To add the HTML content of a page in the page designer: Design the landing page content (landing-pages/design-lp.md)
-* For invalid tag errors: Search, filter, organize (start/search-filter-categorize.md)
-* For form errors: Landing pages guardrails (start/guardrails.md)
-* For the HTML template size limit: Guardrails and limitations, Content authoring guardrails (start/guardrails.md)
-* For subscription list errors: Create a subscription list (landing-pages/subscription-list.md)
-* For form component errors: Create the landing page content (landing-pages/lp-content.md)
-* For links to a landing page that does not exist: Add links & track messages (email/message-tracking.md)
-* To get started with landing pages: Get started with landing pages (landing-pages/get-started-lp.md)
+* For the other error code prefixes: [error codes reference](/help/using/building-journeys/error-codes-reference.md)
+* To contact Adobe Support when an error persists: [contact Adobe Support](/help/using/start/user-interface.md)
+* For permission errors on landing pages: [Built-in permissions](/help/using/administration/ootb-permissions.md)
+* For the access label error CJMMAS-1078-403: [Object level access control](/help/using/administration/object-based-access.md)
+* For publication and status errors and links to expired landing pages: [Manage your landing pages](/help/using/landing-pages/manage-lp.md)
+* For page URL, name, publication and expiration errors: [Create and publish landing pages](/help/using/landing-pages/create-lp.md)
+* To add the HTML content of a page in the page designer: [Design the landing page content](/help/using/landing-pages/design-lp.md)
+* For invalid tag errors: [Search, filter, organize](/help/using/start/search-filter-categorize.md)
+* For form errors: [Landing pages guardrails](/help/using/start/guardrails.md)
+* For subscription list errors: [Create a subscription list](/help/using/landing-pages/subscription-list.md)
+* For form component errors: [Create the landing page content](/help/using/landing-pages/lp-content.md)
+* For links to a landing page that does not exist: [Add links & track messages](/help/using/email/message-tracking.md)
+* To get started with landing pages: [Get started with landing pages](/help/using/landing-pages/get-started-lp.md)
 
 **Personas:**
 
@@ -92,7 +90,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Find the CJMMAS error code in the tables of this page, then follow the steps in its How to fix column.
-* **Next:** If the error persists after you follow the steps: contact Adobe Support (start/user-interface.md)
+* **Next:** If the error persists after you follow the steps: [contact Adobe Support](/help/using/start/user-interface.md)
 
 +++
 

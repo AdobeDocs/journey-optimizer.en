@@ -61,17 +61,15 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To migrate the subdomain of your landing pages to Cloudflare: migrated to Cloudflare (landing-pages/lp-subdomains.md)
-* To create the landing page preset for the subdomain: landing page preset (landing-pages/lp-presets.md)
-* To create a form preset, a form, and define what happens when visitors submit the form: form preset (landing-pages/lp-forms.md)
-* For the only landing page type that lets you embed a specific form: Data Capture landing pages (landing-pages/get-started-lp.md)
-* To design the content of the page: Learn more about the landing page designer (landing-pages/design-lp.md)
-* To define a page expiry date and to test the page with Preview & test: Create a landing page (landing-pages/create-lp.md)
-* To track clicks from a message: add tracking parameters (email/message-tracking.md)
-* About managing allowed IPs, which is not supported for public landing page subdomains: Managing allowed IPs (configuration/waf-ip-allowlist.md)
-* About copying objects to another sandbox with Sandbox tooling: copied to another sandbox (configuration/copy-objects-to-sandbox.md)
-* For an overview of landing pages: Get started with landing pages (landing-pages/get-started-lp.md)
-* For landing page subdomains: Configure landing page subdomains (landing-pages/lp-subdomains.md)
+* To migrate the subdomain of your landing pages to Cloudflare: [migrated to Cloudflare](/help/using/landing-pages/lp-subdomains.md)
+* To create the landing page preset for the subdomain: [landing page preset](/help/using/landing-pages/lp-presets.md)
+* To create a form preset, a form, and define what happens when visitors submit the form: [form preset](/help/using/landing-pages/lp-forms.md)
+* For the only landing page type that lets you embed a specific form: [Data Capture landing pages](/help/using/landing-pages/get-started-lp.md)
+* To design the content of the page: [Learn more about the landing page designer](/help/using/landing-pages/design-lp.md)
+* To define a page expiry date and to test the page with Preview & test: [Create a landing page](/help/using/landing-pages/create-lp.md)
+* To track clicks from a message: [add tracking parameters](/help/using/email/message-tracking.md)
+* About managing allowed IPs, which is not supported for public landing page subdomains: [Managing allowed IPs](/help/using/configuration/waf-ip-allowlist.md)
+* About copying objects to another sandbox with Sandbox tooling: [copied to another sandbox](/help/using/configuration/copy-objects-to-sandbox.md)
 
 **Personas:**
 
@@ -82,7 +80,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Browse to Content Management > Landing pages from the left menu, then select Create landing page.
 * **Success check:** You are notified when the landing page is published.
-* **Previous:** When the landing page subdomain you already configured and want to reuse has not been migrated to Cloudflare: migrated to Cloudflare (landing-pages/lp-subdomains.md); When no landing page preset exists for the subdomain you want to use: landing page preset (landing-pages/lp-presets.md)
+* **Previous:** When the landing page subdomain you already configured and want to reuse has not been migrated to Cloudflare: [migrated to Cloudflare](/help/using/landing-pages/lp-subdomains.md); When no landing page preset exists for the subdomain you want to use: [landing page preset](/help/using/landing-pages/lp-presets.md)
 
 +++
 

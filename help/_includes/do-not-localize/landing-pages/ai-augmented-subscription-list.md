@@ -64,12 +64,12 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To add profiles to a subscription list: landing page (landing-pages/create-lp.md)
-* For an example of how to use a subscription list: Landing page use cases (landing-pages/lp-use-cases.md)
-* For Adobe Experience Platform tags: Search, filter, organize (start/search-filter-categorize.md)
-* For using a subscription list on the primary page of a landing page: Define landing page-specific content (landing-pages/lp-content.md)
-* For the Subscription list Live report: Subscription live report (reports/subscription-report-live.md)
-* For the Subscription list All time reports, with Customer Journey Analytics: Subscription report (reports/subscription-report-global-cja.md)
+* To add profiles to a subscription list: [landing page](/help/using/landing-pages/create-lp.md)
+* For an example of how to use a subscription list: [Landing page use cases](/help/using/landing-pages/lp-use-cases.md)
+* For Adobe Experience Platform tags: [Search, filter, organize](/help/using/start/search-filter-categorize.md)
+* For using a subscription list on the primary page of a landing page: [Define landing page-specific content](/help/using/landing-pages/lp-content.md)
+* For the Subscription list Live report: [Subscription live report](/help/using/reports/subscription-report-live.md)
+* For the Subscription list All time reports, with Customer Journey Analytics: [Subscription report](/help/using/reports/subscription-report-global-cja.md)
 
 **Personas:**
 

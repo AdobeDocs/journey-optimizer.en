@@ -60,24 +60,19 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To invite customers to subscribe to a service: subscribe to a service (landing-pages/subscription-list.md)
-* To create the subscription list that stores registered users: Create a subscription list (landing-pages/subscription-list.md)
-* To create the landing page: Create a landing page (landing-pages/create-lp.md)
-* To configure the primary page or update the landing page expiry date: Create a landing page, Configure the primary page (landing-pages/create-lp.md)
-* To configure a 'thank you' or confirmation subpage: subpage (landing-pages/create-lp.md)
-* To publish the landing page: Publish (landing-pages/create-lp.md)
-* To design the landing page content: landing page content (landing-pages/design-lp.md)
-* For the rule on using each subscription list once on a primary page: Define landing page-specific content (landing-pages/lp-content.md)
-* To build the journey: journey (building-journeys/journey.md)
-* To design the email: Design the email (email/get-started-email-design.md)
-* To insert a landing page link into the message: Insert a link (email/message-tracking.md)
-* To use the Audience Qualification activity: Audience Qualification events (building-journeys/audience-qualification-events.md)
-* To learn about managing recipients' consent and why it is important: Manage opt-out (privacy/opt-out.md)
-* For datasets: Learn more about datasets (data/get-started-datasets.md)
-* For other opt-out methods: One-click opt-out (email/email-opt-out.md)
-* For other opt-out methods: Opt-out link in the email header (email/email-opt-out.md)
-* To create the event based on submission information: rule-based unitary event (event/about-creating.md)
-* To use the submission event in a journey: use this event in a journey (building-journeys/general-events.md)
+* To invite customers to subscribe to a service: [subscribe to a service](/help/using/landing-pages/subscription-list.md)
+* To create the landing page: [Create a landing page](/help/using/landing-pages/create-lp.md)
+* To design the landing page content: [landing page content](/help/using/landing-pages/design-lp.md)
+* For the rule on using each subscription list once on a primary page: [Define landing page-specific content](/help/using/landing-pages/lp-content.md)
+* To build the journey: [journey](/help/using/building-journeys/journey.md)
+* To design the email: [Design the email](/help/using/email/get-started-email-design.md)
+* To insert a landing page link into the message: [Insert a link](/help/using/email/message-tracking.md)
+* To use the Audience Qualification activity: [Audience Qualification events](/help/using/building-journeys/audience-qualification-events.md)
+* To learn about managing recipients' consent and why it is important: [Manage opt-out](/help/using/privacy/opt-out.md)
+* For datasets: [Learn more about datasets](/help/using/data/get-started-datasets.md)
+* For other opt-out methods: [One-click opt-out](/help/using/email/email-opt-out.md)
+* To create the event based on submission information: [rule-based unitary event](/help/using/event/about-creating.md)
+* To use the submission event in a journey: [use this event in a journey](/help/using/building-journeys/general-events.md)
 
 **Personas:**
 

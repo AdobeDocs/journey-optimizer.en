@@ -70,16 +70,16 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For step-by-step examples covering subscription management, confirmation emails, and data capture scenarios: landing page use cases (landing-pages/lp-use-cases.md)
-* To publish a public landing page for anonymous visitors: Learn more about public landing pages (landing-pages/lp-anonymous.md)
-* To configure a subdomain for hosting landing pages: Configure landing page subdomains (landing-pages/lp-subdomains.md)
-* To create a landing page preset: Define landing page presets (landing-pages/lp-presets.md)
-* To create a subscription list: Create subscription lists (landing-pages/subscription-list.md)
-* To create and embed forms in a landing page: Use forms in your landing pages (landing-pages/lp-forms.md)
-* To create, configure, test and publish a landing page: Create landing pages (landing-pages/create-lp.md)
-* To design the page content and form: Design a landing page (landing-pages/design-lp.md)
-* To add the landing page URL to a message: Track your messages (email/message-tracking.md)
-* For landing page reporting: Reporting (reports/lp-report-live.md)
+* For step-by-step examples covering subscription management, confirmation emails, and data capture scenarios: [landing page use cases](/help/using/landing-pages/lp-use-cases.md)
+* To publish a public landing page for anonymous visitors: [Learn more about public landing pages](/help/using/landing-pages/lp-anonymous.md)
+* To configure a subdomain for hosting landing pages: [Configure landing page subdomains](/help/using/landing-pages/lp-subdomains.md)
+* To create a landing page preset: [Define landing page presets](/help/using/landing-pages/lp-presets.md)
+* To create a subscription list: [Create subscription lists](/help/using/landing-pages/subscription-list.md)
+* To create and embed forms in a landing page: [Use forms in your landing pages](/help/using/landing-pages/lp-forms.md)
+* To create, configure, test and publish a landing page: [Create landing pages](/help/using/landing-pages/create-lp.md)
+* To design the page content and form: [Design a landing page](/help/using/landing-pages/design-lp.md)
+* To add the landing page URL to a message: [Track your messages](/help/using/email/message-tracking.md)
+* For landing page reporting: [Reporting](/help/using/reports/lp-report-live.md)
 
 **Personas:**
 

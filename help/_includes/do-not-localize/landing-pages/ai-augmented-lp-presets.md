@@ -52,12 +52,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create a landing page with a preset: creating a landing page (landing-pages/create-lp.md)
-* To configure a landing page subdomain before creating a preset: Learn how to create a landing page subdomain (landing-pages/lp-subdomains.md)
-* For details on tracking: Learn more about tracking (email/message-tracking.md)
-* For landing page subdomains created using an existing subdomain: existing subdomain (landing-pages/lp-subdomains.md)
-* For landing page subdomains created using the Add your own domain option: Add your own domain (landing-pages/lp-subdomains.md)
-* For an overview of landing pages: Get started with landing pages (landing-pages/get-started-lp.md)
+* To create a landing page with a preset: [creating a landing page](/help/using/landing-pages/create-lp.md)
+* To configure a landing page subdomain before creating a preset: [Learn how to create a landing page subdomain](/help/using/landing-pages/lp-subdomains.md)
+* For details on tracking: [Learn more about tracking](/help/using/email/message-tracking.md)
+* For an overview of landing pages: [Get started with landing pages](/help/using/landing-pages/get-started-lp.md)
 
 **Personas:**
 
@@ -68,8 +66,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Browse the Administration > Channels menu, then select Landing page settings > Landing page presets.
 * **Success check:** Once the landing page preset has been created, it displays in the list with the Active status and is ready to be used for your landing pages.
-* **Previous:** Before creating a preset, ensure you have previously configured at least one landing page subdomain: Learn how to create a landing page subdomain (landing-pages/lp-subdomains.md)
-* **Next:** Once the landing page preset is created, you are ready to create landing pages in Journey Optimizer: create landing pages (landing-pages/create-lp.md)
+* **Previous:** Before creating a preset, ensure you have previously configured at least one landing page subdomain: [Learn how to create a landing page subdomain](/help/using/landing-pages/lp-subdomains.md)
+* **Next:** Once the landing page preset is created, you are ready to create landing pages in Journey Optimizer: [create landing pages](/help/using/landing-pages/create-lp.md)
 
 +++
 

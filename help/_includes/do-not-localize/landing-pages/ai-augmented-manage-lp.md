@@ -47,11 +47,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To publish a landing page: published (landing-pages/create-lp.md)
-* To create a landing page that is saved into the current folder: create (landing-pages/create-lp.md)
-* To view the report of a published landing page: landing page report (reports/lp-report-global-cja.md)
-* To view the live report of a published landing page: last 24 hours live report (reports/lp-report-live.md)
-* To edit the tags associated with a landing page: tags (start/search-filter-categorize.md)
+* To publish a landing page: [published](/help/using/landing-pages/create-lp.md)
+* To view the report of a published landing page: [landing page report](/help/using/reports/lp-report-global-cja.md)
+* To view the live report of a published landing page: [last 24 hours live report](/help/using/reports/lp-report-live.md)
+* To edit the tags associated with a landing page: [tags](/help/using/start/search-filter-categorize.md)
 
 **Personas:**
 
