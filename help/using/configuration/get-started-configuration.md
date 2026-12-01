@@ -114,7 +114,7 @@ To be able to send messages, you need to go through the configuration steps list
 
     * Use **seed lists** to monitor email deliveries and ensure campaign assurance. [Learn more](seed-lists.md)
 
-    * Configure **business rules** to avoid over-solicitating your recipients. [Learn more](../conflict-prioritization/rule-sets.md)
+    * Configure **business rules** to avoid over-soliciting your recipients. [Learn more](../conflict-prioritization/rule-sets.md)
 
     * Determine which email address and/or phone number to use in priority for your recipients when several addresses/numbers are available in Adobe Experience Platform. [Learn more](primary-email-addresses.md)
 
@@ -124,3 +124,5 @@ To be able to send messages, you need to go through the configuration steps list
 * **[Subdomain delegation](delegate-subdomain.md)** - Understand how to delegate subdomains to Adobe for email deliverability and branding.
 * **[Monitoring & troubleshooting](../../rp_landing_pages/troubleshoot-journey-landing-page.md)** - Diagnose and resolve issues quickly, including troubleshooting custom subdomain delegation.
 * **[Configuration tutorials](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/configuration/channel-configuration/configure-channels){target="_blank"}** - Explore step-by-step video tutorials on channel configuration and best practices.
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-get-started-configuration.md}}

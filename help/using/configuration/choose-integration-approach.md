@@ -60,3 +60,5 @@ Journeys can send a high volume of calls to external systems. Before you go live
 * [Work with Journey Optimizer APIs](ajo-apis.md)
 * [Get started with custom actions](../action/action.md)
 * [Use and assign sandboxes](../administration/sandboxes.md)
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-choose-integration-approach.md}}

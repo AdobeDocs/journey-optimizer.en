@@ -160,7 +160,7 @@ To add an email address or a domain to the suppression list, follow the steps be
 >title="Upload CSV to add items to the suppression list"
 >abstract="You can populate the suppression list by uploading a CSV file filled in with the email addresses/domains you want to exclude."
 
-To add a group of email addresses or a domains to the suppression list, follow the steps below:
+To add a group of email addresses or domains to the suppression list, follow the steps below:
 
 1. Select the **[!UICONTROL Add email or domain]** button.
 1. Choose the **[!UICONTROL Upload CSV]** option.
@@ -224,7 +224,7 @@ Domain,!examplecom,MANUAL,Invalid format for value: !examplecom
 
 You can update manually the suppression list. Removing an email address from quarantine is a sensitive operation and can affect your IP reputation and deliverability rates. Make sure to proceed with caution.
 
-When deleting an email address or a domain from the suppression list, Adobe Journey Optimizer can start again delivering to this address or domain.  Learn more about deliverability in [this section](../reports/deliverability.md).
+When deleting an email address or a domain from the suppression list, Adobe Journey Optimizer can start again delivering to this address or domain. Learn more about deliverability in [this section](../reports/deliverability.md).
 
 To remove an address from the suppression list, use the **[!UICONTROL Delete]** button.
 
@@ -284,3 +284,4 @@ When downloading the CSV file, you can choose to either:
 * Generate a new file in order to export the current suppression list.
 -->
 
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-manage-suppression-list.md}}

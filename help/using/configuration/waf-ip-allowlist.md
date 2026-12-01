@@ -89,7 +89,7 @@ Always confirm the exact egress IPs with your security team before saving, and t
 
 >[!NOTE]
 >
->To access and manage the IP allowed list, you must have the **[!UICONTROL View Allowed IPs]** and **[!UICONTROL Manage Allowed IPs]** permission. [Learn more](../administration/ootb-permissions.md)
+>To access and manage the IP allowed list, you must have the **[!UICONTROL View Allowed IPs]** and **[!UICONTROL Manage Allowed IPs]** permissions. [Learn more](../administration/ootb-permissions.md)
 
 To access the list of subdomains for which you have allowed the IPs of your Web Application Firewall, go to **[!UICONTROL Administration]** > **[!UICONTROL Channels]** > **[!UICONTROL General Settings]**, and select **[!UICONTROL Allowed list - IPs]**.
 
@@ -164,3 +164,5 @@ A confirmation pop-up opens. Type the exact subdomain name to confirm, then clic
 >Upon confirming, this action removes all allowed IPs for the subdomain you entered. Inbound traffic will once again be accepted from any source, including requests that bypass your Web Application Firewall. This cannot be undone — IPs must be re-entered to restore the restriction.
 
 After removing all IPs, the subdomain no longer appears in the inventory. You can reconfigure it at any time by adding IPs again for this subdomain.
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-waf-ip-allowlist.md}}

@@ -232,7 +232,7 @@ When setting up a DMARC record, a DNS TXT record is added to your domain's DNS s
 
 **DNS propagation timing**
 
-DNS changes take time to propagate across the internet, typically between a few minutes to 48 hours. If you have just made a DMARC configuration change and try to immediately verify the update, you may see errors or the changes may not be detected yet.
+DNS changes take time to propagate across the internet, typically between a few minutes and 48 hours. If you have just made a DMARC configuration change and try to immediately verify the update, you may see errors or the changes may not be detected yet.
 
 Allow sufficient time for the DNS records to propagate before attempting to verify your DMARC setup. If you continue to experience issues after 48 hours, verify that the DNS records were correctly added to your hosting solution.
 
@@ -263,3 +263,5 @@ The key benefits or DMARC are as folllows:
 
 * This increased visibility allows for steps to be taken to mitigate further errors. It gives senders a degree of control over what happens with mail that does not pass either of these authentication methods.
 -->
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-dmarc-record.md}}

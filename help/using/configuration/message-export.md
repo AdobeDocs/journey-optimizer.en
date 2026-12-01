@@ -56,7 +56,7 @@ topic_v2:
 
 >[!AVAILABILITY]
 >
->This capability is only available for the email and mobile channel, for organizations that have purchased the Message Export add-on offering. For more information, contact your Adobe representative.
+>This capability is only available for the email and mobile channels, for organizations that have purchased the Message Export add-on offering. For more information, contact your Adobe representative.
 
 **Message Export** lets you transfer sent email and mobile message content from [!DNL Journey Optimizer] to your own storage via [[!DNL Adobe Experience Platform] destinations](https://experienceleague.adobe.com/en/docs/experience-platform/destinations/home){target="_blank"}, which enable you to deliver data out of [!DNL Experience Platform] into external endpoints.
 
@@ -457,3 +457,4 @@ Message Export does not:
 
 +++
 
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-message-export.md}}

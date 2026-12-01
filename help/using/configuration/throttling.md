@@ -87,7 +87,7 @@ Here is the structure of a throttling configuration. **name** and **description*
 ```json
 {
     "name": "<given name - free text>",
-    "description": "<given description - free text>"
+    "description": "<given description - free text>",
     "urlPattern": "<endpoint URL - wildcards are allowed>",
     "methods": [ "<HTTP method such as GET, POST, PUT>" ],
     "maxThroughput": <max call throughput>
@@ -128,7 +128,7 @@ When creating or updating a configuration, the process validates the given confi
 >
 >**maxThroughput** value must be in 200-5000 range.
 
-When creating, deleting or deploying throttling configuration, the following errors can occur :
+When creating, deleting or deploying throttling configuration, the following errors can occur:
 
 * **ERR_THROTTLING_CONFIG_100**: throttling config: `<mandatory attribute>` required
 * **ERR_THROTTLING_CONFIG_101**: throttling config: maxThroughput is required and must be greater than or equal to 200 and less than or equal to 5,000
@@ -161,7 +161,7 @@ When trying to create a config on non-prod sandbox:
 }
 ```
 
-In case given sanbox does not exist:
+In case given sandbox does not exist:
 
 ```json
 {
@@ -187,7 +187,7 @@ When a configuration is undeployed, it is marked as inactive at runtime level an
 
 After a configuration has been undeployed, it is possible to update and redeploy the configuration. This will create a new runtime configuration that will be considered in the upcoming actions execution. 
 
-When updating a configuration already deployed, the new values are taken into account immediately. The underlying system resources are automatically adapted. This is optimal compared to undeploy then redeploy the configuration.
+When updating a configuration already deployed, the new values are taken into account immediately. The underlying system resources are automatically adapted. This is optimal compared to undeploying then redeploying the configuration.
 
 ## Responses examples {#responses}
 
@@ -338,7 +338,7 @@ When updating a configuration already deployed, the new values are taken into ac
 
 This section lists key use cases for managing throttling configurations in [!DNL Journey Optimizer] and the associated API commands required to implement the use case.
 
-Details on each API command is available in the [API description & Postman collection](#description).
+Details on each API command are available in the [API description & Postman collection](#description).
 
 +++Creation and deployment of a new throttling configuration
 
@@ -388,7 +388,7 @@ API calls to use:
 
 >[!NOTE]
 >
->It is not required to undeploy the configuration before updating
+>It is not required to undeploy the configuration before updating.
 
 API calls to use:
 
@@ -397,3 +397,5 @@ API calls to use:
 1. **`update`** – Modifies the configuration.
 
 +++
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-throttling.md}}

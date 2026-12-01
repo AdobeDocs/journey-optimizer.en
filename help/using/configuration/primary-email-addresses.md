@@ -73,7 +73,7 @@ In most cases, you will change an execution field globally and define a value th
 
 To change the execution fields globally at the sandbox level, follow the steps below.
 
-1. Access the  **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Executions fields]** menu.
+1. Access the **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Executions fields]** menu.
 
 1. Click **[!UICONTROL Edit]** to change the default values.
 
@@ -141,3 +141,5 @@ Then select an item from the list of available email-type XDM fields.
 The execution field is updated and is then used as the primary address for the campaigns or journeys using this channel configuration. It overrides the [general setting](#admin-settings) defined at the sandbox level. 
 
 <!--[Learn more on the execution address in the email configuration ](../email/email-settings.md#execution-address)-->
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-primary-email-addresses.md}}

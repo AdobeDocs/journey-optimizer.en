@@ -194,7 +194,7 @@ To set up a subdomain using CNAMEs, follow the steps below.
 
 1. Perform all the steps described in [this section](#set-up-subdomain).
 
-1. Before submitting your subdomain setup, you have one more step to complete - click  **[!UICONTROL Continue]**. Wait until Adobe verifies that the records are generated without errors on your hosting solution. This process can take up to 2 minutes.
+1. Before submitting your subdomain setup, you have one more step to complete - click **[!UICONTROL Continue]**. Wait until Adobe verifies that the records are generated without errors on your hosting solution. This process can take up to 2 minutes.
 
     >[!NOTE]
     >
@@ -206,7 +206,7 @@ To set up a subdomain using CNAMEs, follow the steps below.
 
 ➡️ [Learn how to create a subdomain using CNAME to point to Adobe-specific records in this video](#video)
 
-## Submit your subdomain set up {#submit-subdomain}
+## Submit your subdomain setup {#submit-subdomain}
 
 To complete your subdomain delegation, follow the steps below.
 
@@ -248,7 +248,7 @@ These steps are performed by Adobe and can take **up to 3 hours**.
 
 1. **Create tracking and mirror URLs**: if the domain is email.example.com, the tracking/mirror domain will be data.email.example.com. It is secured by installing the SSL certificate.
 
-1. **Provision CDN CloudFront**: if CDN is not setup already, Adobe provisions it for the your organization's ID.
+1. **Provision CDN CloudFront**: if CDN is not set up already, Adobe provisions it for your organization's ID.
 
 1. **Create CDN domain**: if the domain is email.example.com, the CDN domain will be cdn.email.example.com.
     
@@ -262,7 +262,7 @@ These steps are performed by Adobe and can take **up to 3 hours**.
 
 1. **Create forward DNS**: if this is the first subdomain that you are delegating, Adobe will create the forward DNS which is required to create PTR records - one for each of your IPs.
 
-1. **Create PTR record**: PTR record, also known as reverse DNS record, is required by the ISPs so that they do not mark the emails as spam. Gmail also recommends having PTR records for each IP. Adobe creates PTR records only when you delegate a subdomain for the first time, one for each IP, all IPs pointing that subdomain. For example, if the IP is *192.1.2.1* and the subdomain is *email.example.com*, the PTR record will be: *192.1.2.1  PTR r1.email.example.com*. You can update the PTR record afterwards to point to the new delegated domain. [Learn more about PTR records](ptr-records.md)
+1. **Create PTR record**: PTR record, also known as reverse DNS record, is required by the ISPs so that they do not mark the emails as spam. Gmail also recommends having PTR records for each IP. Adobe creates PTR records only when you delegate a subdomain for the first time, one for each IP, all IPs pointing to that subdomain. For example, if the IP is *192.1.2.1* and the subdomain is *email.example.com*, the PTR record will be: *192.1.2.1  PTR r1.email.example.com*. You can update the PTR record afterwards to point to the new delegated domain. [Learn more about PTR records](ptr-records.md)
 
 Once the checks are successful, the subdomain gets the **[!UICONTROL Success]** status. It is ready to be used to deliver messages.
 
@@ -298,7 +298,7 @@ First, perform the following steps in [!DNL Journey Optimizer]:
 
 Once done, reach out to your Adobe representative with the subdomain you want to undelegate.
 
-After you request is handled by Adobe, the undelegated domain is no longer displayed on the subdomain inventory page.
+After your request is handled by Adobe, the undelegated domain is no longer displayed on the subdomain inventory page.
 
 >[!CAUTION]
 >
@@ -309,8 +309,10 @@ After you request is handled by Adobe, the undelegated domain is no longer displ
 
 If subdomain delegation returns an error code, see [Subdomain delegation and DNS errors](subdomain-delegation-errors.md).
 
-## How-to video{#video}
+## How-to video {#video}
 
 Learn how to create a subdomain using CNAME to point to Adobe-specific records.
 
 >[!VIDEO](https://video.tv.adobe.com/v/339484?quality=12)
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-delegate-subdomain.md}}

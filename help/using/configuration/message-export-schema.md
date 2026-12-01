@@ -478,3 +478,4 @@ For an overview of the Message Export feature, enablement steps, and supported u
 
 +++
 
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-message-export-schema.md}}

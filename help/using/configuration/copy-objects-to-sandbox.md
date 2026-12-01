@@ -65,7 +65,7 @@ This page describes the Sandbox tooling use case in the context of Journey Optim
 >
 >This feature requires the following permissions from the **Sandbox administration** capability: Manage sandboxes (or View sandboxes) and Manage packages. [Learn more](../administration/ootb-permissions.md)
 
-The copy process is carried via a package export and import between the source and target sandboxes. Here are the general steps to copy a journey from one sandbox to another:
+The copy process is carried out via a package export and import between the source and target sandboxes. Here are the general steps to copy a journey from one sandbox to another:
 
 1. [Add the object to export as a package in the source sandbox](#export) 
 1. [Publish the package](#publish)
@@ -107,7 +107,7 @@ Journey Optimizer allows the export of journeys, campaigns (Action, API-triggere
 
    * When copying a journey to another sandbox, if you select "use existing" for a custom action during the import process, the existing custom action you select must be the same as the source custom action (i.e., same configuration, parameters, etc.). Otherwise, the new journey copy will have errors that cannot be resolved in the canvas.
 
-* **Data sources, field groups and events** - When copying a journey that uses events, data sources, or field groups, the import process automatically checks whether components with the same name and type already exist in the target sandbox. For example, a unitary event will be replaced by a unitary event in the target sandbox with the same name. The same applies to business events, custom data sources, and both API-based and schema-based field groups used in journeys. If a unitary event from source sandbox has the same name as a business event destination sandbox, it is not copied nor created - This applies to all other components too.
+* **Data sources, field groups and events** - When copying a journey that uses events, data sources, or field groups, the import process automatically checks whether components with the same name and type already exist in the target sandbox. For example, a unitary event will be replaced by a unitary event in the target sandbox with the same name. The same applies to business events, custom data sources, and both API-based and schema-based field groups used in journeys. If a unitary event from source sandbox has the same name as a business event in the destination sandbox, it is not copied nor created - This applies to all other components too.
 
 +++
 
@@ -124,7 +124,7 @@ However, the following items are not copied:
 * Tags,
 * Data Usage Labelling and Enforcement (DULE) labels.
 
-When copying **Action** or **API-triggered** campaigns, ensure that the object listed below are validated in the target sandbox to avoid misconfigurations:
+When copying **Action** or **API-triggered** campaigns, ensure that the objects listed below are validated in the target sandbox to avoid misconfigurations:
 
 * **Channel configurations**: Channel configurations are copied along with campaigns. After campaigns are copied, channel configurations must be selected manually in the target sandbox.
 * **Experimentation variants and settings**: Experiment variants and settings are included in the campaign copy process. Validate these settings in the target sandbox after import.
@@ -136,11 +136,11 @@ When copying **Action** or **API-triggered** campaigns, ensure that the object l
 
 You can copy Orchestrated campaigns between sandboxes using package export and import. Orchestrated campaigns follow the same overall pattern as other objects, but what is included in the package and what you must prepare in the target sandbox differs from Action or API triggered campaigns.
 
-To export an orchestrated campaign, [add it to a sandbox package](#add-objects-as-a-package-export) in the source sandbox (regardless its status), [publish the package](#publish), then [import the package](#import) into the target sandbox.
+To export an orchestrated campaign, [add it to a sandbox package](#add-objects-as-a-package-export) in the source sandbox (regardless of its status), [publish the package](#publish), then [import the package](#import) into the target sandbox.
 
 Before you import into production, keep the following behavior and limitations in mind:
 
-* **Draft copy** - The imported orchestrated campaign is always created in draft in the target sandbox, regardless the status of the source Orchestrated campaign.
+* **Draft copy** - The imported orchestrated campaign is always created in draft in the target sandbox, regardless of the status of the source Orchestrated campaign.
 
 * **New object on each import** - Importing a package again creates a new orchestrated campaign. It does not overwrite or update a campaign you imported earlier.
 
@@ -178,7 +178,7 @@ Before you import into production, keep the following behavior and limitations i
 
 * Sandbox copy for ranking formulas with AI Models is currently not supported.
 
-* When copying a campaign, decision items (offer items) are not copied along automatically. Make sure you copy them individually using the "Add to Package" option".
+* When copying a campaign, decision items (offer items) are not copied along automatically. Make sure you copy them individually using the "Add to Package" option.
 
 * If a Decision Policy has a selection strategy, decision items must be added separately. If it has manual/fallback decision items, they are added as direct dependencies automatically.
 
@@ -247,7 +247,7 @@ Once your package is ready to be exported, follow these steps to publish it:
 
    ![](assets/journey-sandbox4.png)
 
-1. To track the status of the package's publication from the **[!UICONTROL Jobs]** tab. For more details on a job, select it from the list and click the **[!UICONTROL View import details]** button.
+1. Track the status of the package's publication from the **[!UICONTROL Jobs]** tab. For more details on a job, select it from the list and click the **[!UICONTROL View import details]** button.
 
    ![](assets/journey-sandbox9.png)
 
@@ -265,7 +265,7 @@ Once the package is published, you need to import it into the target sandbox. Fo
    >
    >Only sandboxes within your organization are available.
 
-1. In the **Target sandbox** field, check that the correct target sandboxes is selected and select the package to import from the **[!UICONTROL Package name]** drop-down list. Click **Next**. 
+1. In the **Target sandbox** field, check that the correct target sandbox is selected and select the package to import from the **[!UICONTROL Package name]** drop-down list. Click **Next**. 
 
    ![](assets/journey-sandbox6.png)
 
@@ -286,3 +286,4 @@ Once the package is published, you need to import it into the target sandbox. Fo
 
 1. Access your target sandbox and perform a thorough check of all the copied objects.
 
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-copy-objects-to-sandbox.md}}
