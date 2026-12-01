@@ -53,8 +53,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Set up authentication to your external data system.
 * **Success check:** Sources run automatically in the background and keep customer data fresh and ready for use in journeys.
-* **Previous:** Learn about access control and permissions before configuring sources: Manage users and roles (administration/permissions.md)
-* **Next:** Use imported data in journeys: Create your first journey (building-journeys/journey-gs.md); Understand how sources fit into the full data setup for Journey Optimizer: Get started with data management in Journey Optimizer (data/gs-data.md)
+* **Previous:** Learn about access control and permissions before configuring sources: [Manage users and roles](/help/using/administration/permissions.md)
+* **Next:** Use imported data in journeys: [Create your first journey](/help/using/building-journeys/journey-gs.md); Understand how sources fit into the full data setup for Journey Optimizer: [Get started with data management in Journey Optimizer](/help/using/data/gs-data.md)
 
 +++
 

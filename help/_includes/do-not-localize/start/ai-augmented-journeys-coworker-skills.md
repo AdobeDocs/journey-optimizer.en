@@ -76,8 +76,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Describe your journey goals, target audience, and desired actions in a prompt to Journey Create.
 * **Success check:** The prompt is translated into a structured journey configuration in Journey Optimizer.
-* **Previous:** For an overview of Coworker skills across Journeys, Loyalty, Content Management, and Decisioning in Journey Optimizer: Work with AI (start/ai-features.md)
-* **Next:** For granular control over simulated users and scenarios beyond Quick Simulation: Simulate your journey (building-journeys/simulate-journey-gs.md)
+* **Previous:** For an overview of Coworker skills across Journeys, Loyalty, Content Management, and Decisioning in Journey Optimizer: [Work with AI](/help/using/start/ai-features.md)
+* **Next:** For granular control over simulated users and scenarios beyond Quick Simulation: [Simulate your journey](/help/using/building-journeys/simulate-journey-gs.md)
 
 +++
 

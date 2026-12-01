@@ -77,26 +77,26 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For near-real-time delivery and engagement for the last 24 hours: Live report (reports/live-report.md)
-* For all-time campaign and journey performance, by channel: Reporting overview (reports/gs-reports.md)
-* For custom analysis of journey step events: Journey step events (reports/journey-step-events-overview.md)
-* For delivery errors with Query Service and datasets: Message feedback event dataset (data/datasets-query-examples.md)
-* To track custom KPIs aligned with your business objectives: Configure success metrics (building-journeys/success-metrics.md)
-* To make sure your messages reach customer inboxes: Monitor deliverability (reports/deliverability.md)
-* To choose whether to track opens, clicks, or both at the message level: Track your messages (email/message-tracking.md)
-* To add tracking parameters to all email links: Configure URL tracking (email/url-tracking.md)
-* For web tracking: Monitor your web experiences (web/monitor-web-experiences.md)
-* To integrate the Mobile SDK for push tracking: Learn how to integrate your mobile app (push/push-configuration.md)
-* To configure in-app messages: Learn how to configure in-app messages (in-app/create-in-app.md)
-* To configure an SMS subdomain for link tracking: Configure subdomains for Mobile message (mobile/mobile-subdomains.md)
-* For code-based experience tracking: Learn more about reporting prerequisites (code-based/code-based-prerequisites.md)
-* To compare performance across channels: campaign report (reports/campaign-global-report-cja.md) and journey report (reports/journey-global-report-cja.md)
-* To review decisioning KPIs, compare decision items, and monitor AI model performance: decisioning reports (experience-decisioning/cja-reporting.md)
-* To control how tracking data is used: Data Governance (action/action-privacy.md)
-* To review the suppression list: Suppression list (reports/suppression-list.md)
-* To subscribe to notifications for journey errors and custom action failures: Access and subscribe to system alerts (reports/alerts.md)
-* To review audit logs: Audit actions on Journey Optimizer resources (privacy/audit-logs.md)
-* To monitor custom actions: Monitor your custom actions (action/reporting.md)
+* For near-real-time delivery and engagement for the last 24 hours: [Live report](/help/using/reports/live-report.md)
+* For all-time campaign and journey performance, by channel: [Reporting overview](/help/using/reports/gs-reports.md)
+* For custom analysis of journey step events: [Journey step events](/help/using/reports/journey-step-events-overview.md)
+* For delivery errors with Query Service and datasets: [Message feedback event dataset](/help/using/data/datasets-query-examples.md)
+* To track custom KPIs aligned with your business objectives: [Configure success metrics](/help/using/building-journeys/success-metrics.md)
+* To make sure your messages reach customer inboxes: [Monitor deliverability](/help/using/reports/deliverability.md)
+* To choose whether to track opens, clicks, or both at the message level: [Track your messages](/help/using/email/message-tracking.md)
+* To add tracking parameters to all email links: [Configure URL tracking](/help/using/email/url-tracking.md)
+* For web tracking: [Monitor your web experiences](/help/using/web/monitor-web-experiences.md)
+* To integrate the Mobile SDK for push tracking: [Learn how to integrate your mobile app](/help/using/push/push-configuration.md)
+* To configure in-app messages: [Learn how to configure in-app messages](/help/using/in-app/create-in-app.md)
+* To configure an SMS subdomain for link tracking: [Configure subdomains for Mobile message](/help/using/mobile/mobile-subdomains.md)
+* For code-based experience tracking: [Learn more about reporting prerequisites](/help/using/code-based/code-based-prerequisites.md)
+* To compare performance across channels: [campaign report (reports/campaign-global-report-cja.md) and journey report](/help/using/reports/journey-global-report-cja.md)
+* To review decisioning KPIs, compare decision items, and monitor AI model performance: [decisioning reports](/help/using/experience-decisioning/cja-reporting.md)
+* To control how tracking data is used: [Data Governance](/help/using/action/action-privacy.md)
+* To review the suppression list: [Suppression list](/help/using/reports/suppression-list.md)
+* To subscribe to notifications for journey errors and custom action failures: [Access and subscribe to system alerts](/help/using/reports/alerts.md)
+* To review audit logs: [Audit actions on Journey Optimizer resources](/help/using/privacy/audit-logs.md)
+* To monitor custom actions: [Monitor your custom actions](/help/using/action/reporting.md)
 
 **Personas:**
 
@@ -106,7 +106,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** Use the channel table to see what each channel needs before you build.
-* **Previous:** Push tracking requires the Adobe Experience Platform Mobile SDK in your app: Learn how to integrate your mobile app (push/push-configuration.md); Code-based experience tracking works only after you configure your implementation to send interaction events to Adobe Experience Platform: Learn more about reporting prerequisites (code-based/code-based-prerequisites.md)
+* **Previous:** Push tracking requires the Adobe Experience Platform Mobile SDK in your app: [Learn how to integrate your mobile app](/help/using/push/push-configuration.md); Code-based experience tracking works only after you configure your implementation to send interaction events to Adobe Experience Platform: [Learn more about reporting prerequisites](/help/using/code-based/code-based-prerequisites.md)
 
 +++
 

@@ -86,26 +86,26 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To learn about campaigns: Journey Optimizer – Campaigns (campaigns/get-started-with-campaigns.md)
-* To learn about journeys: Journey Optimizer – Journeys (building-journeys/journey-gs.md)
-* For Orchestrated campaigns: Orchestrated campaigns (orchestrated/gs-orchestrated-campaigns.md)
-* For real-time event triggers in journeys: Learn about journey events (event/about-events.md)
-* For deliverability: Learn about deliverability (reports/deliverability.md)
-* For the Mobile messages channel: Learn how to send mobile messages (mobile/get-started-mobile.md)
-* For the WhatsApp channel: Learn how to use WhatsApp (whatsapp/get-started-whatsapp.md)
-* For the Decisioning add-on: Learn how to use decisioning (experience-decisioning/gs-experience-decisioning.md)
-* For AI-powered ranking: Learn about AI models (offers/ranking/ai-models.md)
-* To set up your environment and learn the core concepts: Get started with Journey Optimizer (start/get-started.md)
-* To follow the structured onboarding path for your project: Onboarding project guide (start/onboarding-hub.md)
-* To see which features are live and their lifecycle status: Feature availability (start/ajo-features-availability.md)
-* To map engagement goals to capabilities: Use case guide (start/ajo-use-case-guide.md)
-* To set up the email channel: email (email/get-started-email.md)
-* To set up push notifications: push notifications (push/get-started-push.md)
-* For the direct mail channel: Learn how to use direct mail (direct-mail/get-started-direct-mail.md)
-* To set up in-app messaging: in-app messaging (in-app/get-started-in-app.md)
-* To set up content cards: content cards (content-card/get-started-content-card.md)
-* To set up the web channel: the web channel (web/get-started-web.md)
-* To set up code-based experiences: code-based experiences (code-based/get-started-code-based.md)
+* To learn about campaigns: [Journey Optimizer – Campaigns](/help/using/campaigns/get-started-with-campaigns.md)
+* To learn about journeys: [Journey Optimizer – Journeys](/help/using/building-journeys/journey-gs.md)
+* For Orchestrated campaigns: [Orchestrated campaigns](/help/using/orchestrated/gs-orchestrated-campaigns.md)
+* For real-time event triggers in journeys: [Learn about journey events](/help/using/event/about-events.md)
+* For deliverability: [Learn about deliverability](/help/using/reports/deliverability.md)
+* For the Mobile messages channel: [Learn how to send mobile messages](/help/using/mobile/get-started-mobile.md)
+* For the WhatsApp channel: [Learn how to use WhatsApp](/help/using/whatsapp/get-started-whatsapp.md)
+* For the Decisioning add-on: [Learn how to use decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* For AI-powered ranking: [Learn about AI models](/help/using/offers/ranking/ai-models.md)
+* To set up your environment and learn the core concepts: [Get started with Journey Optimizer](/help/using/start/get-started.md)
+* To follow the structured onboarding path for your project: [Onboarding project guide](/help/using/start/onboarding-hub.md)
+* To see which features are live and their lifecycle status: [Feature availability](/help/using/start/ajo-features-availability.md)
+* To map engagement goals to capabilities: [Use case guide](/help/using/start/ajo-use-case-guide.md)
+* To set up the email channel: [email](/help/using/email/get-started-email.md)
+* To set up push notifications: [push notifications](/help/using/push/get-started-push.md)
+* For the direct mail channel: [Learn how to use direct mail](/help/using/direct-mail/get-started-direct-mail.md)
+* To set up in-app messaging: [in-app messaging](/help/using/in-app/get-started-in-app.md)
+* To set up content cards: [content cards](/help/using/content-card/get-started-content-card.md)
+* To set up the web channel: [the web channel](/help/using/web/get-started-web.md)
+* To set up code-based experiences: [code-based experiences](/help/using/code-based/get-started-code-based.md)
 
 **Personas:**
 
@@ -116,7 +116,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** Start with the base offer that matches your primary use case, then add the channels and advanced capabilities you need.
-* **Next:** To set up your environment and learn the core concepts: Get started with Journey Optimizer (start/get-started.md); To follow the structured onboarding path for your project: Onboarding project guide (start/onboarding-hub.md)
+* **Next:** To set up your environment and learn the core concepts: [Get started with Journey Optimizer](/help/using/start/get-started.md); To follow the structured onboarding path for your project: [Onboarding project guide](/help/using/start/onboarding-hub.md)
 
 +++
 

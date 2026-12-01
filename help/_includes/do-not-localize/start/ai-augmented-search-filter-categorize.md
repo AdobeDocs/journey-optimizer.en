@@ -62,19 +62,19 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the current release status of folders: Journey Optimizer release cycle (rn/releases.md)
-* To export selected items to another sandbox with Add to package: Learn how to export objects (configuration/copy-objects-to-sandbox.md)
-* To apply access labels with Manage access: Learn more about object-level access control (administration/object-based-access.md)
-* For bulk Pause and Resume of journeys: Browse and filter your journeys, Bulk operations (building-journeys/journey-ui.md)
-* An object for which tags are available: Campaigns (campaigns/create-campaign.md)
-* An object for which tags are available: Decision items (experience-decisioning/items.md)
-* An object for which tags are available: Fragments (content-management/fragments.md)
-* An object for which tags are available: Journey Fragments (building-journeys/journey-fragments.md)
-* An object for which tags are available: Journeys (building-journeys/journey-properties.md)
-* An object for which tags are available: Landing pages (landing-pages/create-lp.md)
-* An object for which tags are available: Subscription lists (landing-pages/subscription-list.md)
-* An object for which tags are available: Templates (content-management/content-templates.md)
-* For tags on channel configurations: Channel configurations (configuration/channel-surfaces.md)
+* For the current release status of folders: [Journey Optimizer release cycle](/help/using/rn/releases.md)
+* To export selected items to another sandbox with Add to package: [Learn how to export objects](/help/using/configuration/copy-objects-to-sandbox.md)
+* To apply access labels with Manage access: [Learn more about object-level access control](/help/using/administration/object-based-access.md)
+* For bulk Pause and Resume of journeys: [Browse and filter your journeys, Bulk operations](/help/using/building-journeys/journey-ui.md)
+* An object for which tags are available: [Campaigns](/help/using/campaigns/create-campaign.md)
+* An object for which tags are available: [Decision items](/help/using/experience-decisioning/items.md)
+* An object for which tags are available: [Fragments](/help/using/content-management/fragments.md)
+* An object for which tags are available: [Journey Fragments](/help/using/building-journeys/journey-fragments.md)
+* An object for which tags are available: [Journeys](/help/using/building-journeys/journey-properties.md)
+* An object for which tags are available: [Landing pages](/help/using/landing-pages/create-lp.md)
+* An object for which tags are available: [Subscription lists](/help/using/landing-pages/subscription-list.md)
+* An object for which tags are available: [Templates](/help/using/content-management/content-templates.md)
+* For tags on channel configurations: [Channel configurations](/help/using/configuration/channel-surfaces.md)
 
 **Personas:**
 

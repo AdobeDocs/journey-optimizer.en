@@ -37,26 +37,25 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To master email design with the Email Designer, create responsive layouts and use templates for consistent branding: Get Started with Email Design (email/get-started-email-design.md)
-* To create push notifications for iOS and Android, configure title and body content, and define on-click behaviors: Design Push Notifications (push/design-push.md)
-* To compose personalized Mobile messages with SMS and add multimedia content using MMS: Create Text Messages (mobile/create-mobile-message.md)
-* To build in-app experiences with multiple layout options, including fullscreen, modal, and banner formats: Design In-App Content (in-app/design-in-app.md)
-* To add personalization with profile attributes, the personalization editor, conditional rules and helper functions: Get Started with Personalization (personalization/personalize.md)
-* To create reusable content with templates: Work with Content Templates (content-management/use-content-templates.md)
-* For recommendations on table-based layouts, web-safe fonts, inline CSS styling and rendering across email clients: Email Design Best Practices (email/get-started-email-design.md)
-* To design accessible emails and landing pages following WCAG 2.1 Level AA standards: Accessible Content Guidelines (email/accessible-content.md)
-* To define pre-headers, document titles, and language attributes for email content: Add Email Metadata (email/email-metadata.md)
-* To build email layouts with structure components like columns and containers, and content components like text, images, buttons, and dividers: Content Components (email/content-components.md)
-* To import HTML content or code directly in the Email Designer: Code Your Own Content (email/code-content.md)
-* To build reusable visual and expression fragments: Create Visual Fragments (content-management/create-fragments.md)
-* To edit, archive, publish, and organize content fragments: Manage Fragments (content-management/manage-fragments.md)
-* To create content variations using conditional rules based on profile attributes, behaviors, or contextual data: Dynamic Content (personalization/dynamic-content.md)
-* To learn Handlebars templating syntax, namespaces, tokens and expressions: Personalization Syntax (personalization/personalization-syntax.md)
-* For practical examples, including order status notifications, cart abandonment emails, and loyalty program communications: Personalization Use Cases (personalization/personalization-use-case.md)
-* To validate content with test profiles, preview personalization, check rendering across devices, and send proofs: Preview & Test Content (content-management/preview-test.md)
-* To use Adobe Experience Manager Assets Essentials to enrich messages and manage brand assets: Asset Management (integrations/assets.md)
-* To access royalty-free photos, videos, and illustrations within Journey Optimizer: Adobe Stock Integration (integrations/stock.md)
-* To create and manage multilingual campaigns and journeys with localized content variations: Multilingual Content (content-management/multilingual-gs.md)
+* To master email design with the Email Designer, create responsive layouts and use templates for consistent branding: [Get Started with Email Design](/help/using/email/get-started-email-design.md)
+* To create push notifications for iOS and Android, configure title and body content, and define on-click behaviors: [Design Push Notifications](/help/using/push/design-push.md)
+* To compose personalized Mobile messages with SMS and add multimedia content using MMS: [Create Text Messages](/help/using/mobile/create-mobile-message.md)
+* To build in-app experiences with multiple layout options, including fullscreen, modal, and banner formats: [Design In-App Content](/help/using/in-app/design-in-app.md)
+* To add personalization with profile attributes, the personalization editor, conditional rules and helper functions: [Get Started with Personalization](/help/using/personalization/personalize.md)
+* To create reusable content with templates: [Work with Content Templates](/help/using/content-management/use-content-templates.md)
+* To design accessible emails and landing pages following WCAG 2.1 Level AA standards: [Accessible Content Guidelines](/help/using/email/accessible-content.md)
+* To define pre-headers, document titles, and language attributes for email content: [Add Email Metadata](/help/using/email/email-metadata.md)
+* To build email layouts with structure components like columns and containers, and content components like text, images, buttons, and dividers: [Content Components](/help/using/email/content-components.md)
+* To import HTML content or code directly in the Email Designer: [Code Your Own Content](/help/using/email/code-content.md)
+* To build reusable visual and expression fragments: [Create Visual Fragments](/help/using/content-management/create-fragments.md)
+* To edit, archive, publish, and organize content fragments: [Manage Fragments](/help/using/content-management/manage-fragments.md)
+* To create content variations using conditional rules based on profile attributes, behaviors, or contextual data: [Dynamic Content](/help/using/personalization/dynamic-content.md)
+* To learn Handlebars templating syntax, namespaces, tokens and expressions: [Personalization Syntax](/help/using/personalization/personalization-syntax.md)
+* For practical examples, including order status notifications, cart abandonment emails, and loyalty program communications: [Personalization Use Cases](/help/using/personalization/personalization-use-case.md)
+* To validate content with test profiles, preview personalization, check rendering across devices, and send proofs: [Preview & Test Content](/help/using/content-management/preview-test.md)
+* To use Adobe Experience Manager Assets Essentials to enrich messages and manage brand assets: [Asset Management](/help/using/integrations/assets.md)
+* To access royalty-free photos, videos, and illustrations within Journey Optimizer: [Adobe Stock Integration](/help/using/integrations/stock.md)
+* To create and manage multilingual campaigns and journeys with localized content variations: [Multilingual Content](/help/using/content-management/multilingual-gs.md)
 
 **Personas:**
 
@@ -66,7 +65,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner, Intermediate
 * **First minimal step:** Create responsive email layouts with the Email Designer, and use templates for consistent branding.
-* **Next:** To validate content with test profiles, preview personalization, check rendering across devices, and send proofs before publishing: Preview & Test Content (content-management/preview-test.md)
+* **Next:** To validate content with test profiles, preview personalization, check rendering across devices, and send proofs before publishing: [Preview & Test Content](/help/using/content-management/preview-test.md)
 
 +++
 

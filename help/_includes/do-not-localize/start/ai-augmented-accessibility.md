@@ -41,7 +41,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To design accessible content for your emails and landing pages: Design accessible content (email/accessible-content.md)
+* To design accessible content for your emails and landing pages: [Design accessible content](/help/using/email/accessible-content.md)
 
 **Personas:**
 

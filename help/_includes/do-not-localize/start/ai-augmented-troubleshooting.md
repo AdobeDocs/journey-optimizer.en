@@ -61,11 +61,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Journey troubleshooting: Troubleshoot errors before testing your journey (building-journeys/troubleshooting.md)
-* Troubleshooting inbound actions in journeys: Troubleshoot inbound actions in journeys (building-journeys/troubleshooting-inbound.md)
-* Troubleshooting live journey execution: Troubleshoot your live journey execution (building-journeys/troubleshooting-execution.md)
-* Troubleshooting custom actions: Troubleshoot custom actions (action/troubleshoot-custom-action.md)
-* What to include in support tickets: Learn what to include in support tickets, in Navigate the interface (start/user-interface.md)
+* Journey troubleshooting: [Troubleshoot errors before testing your journey](/help/using/building-journeys/troubleshooting.md)
+* Troubleshooting inbound actions in journeys: [Troubleshoot inbound actions in journeys](/help/using/building-journeys/troubleshooting-inbound.md)
+* Troubleshooting live journey execution: [Troubleshoot your live journey execution](/help/using/building-journeys/troubleshooting-execution.md)
+* Troubleshooting custom actions: [Troubleshoot custom actions](/help/using/action/troubleshoot-custom-action.md)
+* What to include in support tickets: [Learn what to include in support tickets, in Navigate the interface](/help/using/start/user-interface.md)
 
 **Personas:**
 
@@ -76,8 +76,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Open the profile in the Experience Platform UI and inspect the consent fields under Privacy > Consents.
 * **Success check:** The campaign report shows the profile under the Excluded count with the reason Opted out.
-* **Previous:** Learning what to include in a support ticket before contacting Adobe support: Navigate the interface (start/user-interface.md)
-* **Next:** Configuring SMS opt-out handling after verifying a profile's opt-out status: Opt-out management for Mobile messages (mobile/mobile-opt-out.md)
+* **Previous:** Learning what to include in a support ticket before contacting Adobe support: [Navigate the interface](/help/using/start/user-interface.md)
+* **Next:** Configuring SMS opt-out handling after verifying a profile's opt-out status: [Opt-out management for Mobile messages](/help/using/mobile/mobile-opt-out.md)
 
 +++
 

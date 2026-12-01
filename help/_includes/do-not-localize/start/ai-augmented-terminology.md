@@ -90,23 +90,22 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* New to Journey Optimizer: five core concepts (start/understanding-ajo.md)
-* To see how journeys, campaigns, profiles, and channels fit together in the product architecture: Understanding how Journey Optimizer works (start/understanding-ajo.md)
-* To get started with Decisioning: Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* To get started with Decision Management: Decision Management (offers/get-started/starting-offer-decisioning.md)
-* To compare Decisioning and Decision Management side by side and choose the right approach for your implementation: Get started with decision capabilities (experience-decisioning/gs-decision.md)
-* If you are currently using Decision Management and want to switch: migration guide (experience-decisioning/migrate-to-decisioning.md)
-* For a full overview of all campaign types and when to use each: Get started with campaigns (campaigns/get-started-with-campaigns.md)
-* To get started with Action campaigns: Action campaigns (campaigns/create-campaign.md)
-* To get started with API-triggered campaigns: API-triggered campaigns (campaigns/api-triggered-campaigns.md)
-* To get started with Orchestrated campaigns: Orchestrated campaigns (orchestrated/gs-orchestrated-campaigns.md)
-* For frequency capping by channel: Set frequency capping by channel (conflict-prioritization/channel-capping.md)
-* For journey capping and arbitration: Manage journey capping & arbitration (conflict-prioritization/journey-capping.md)
-* To learn how to use rule sets, frequency capping, priority scores, and quiet hours to avoid over-messaging: Conflict management & prioritization (conflict-prioritization/gs-conflict-prioritization.md)
-* To get started with Content Cards: Content Cards (content-card/create-content-card.md)
-* To get started with In-App messages: In-App messages (in-app/get-started-in-app.md)
-* To learn how to build event-triggered, sequential customer experiences: Get started with journeys (building-journeys/journey.md)
-* To browse all available channels, their prerequisites, and how to configure them: Get started with communication channels (channels/gs-channels.md)
+* New to Journey Optimizer: [five core concepts](/help/using/start/understanding-ajo.md)
+* To get started with Decisioning: [Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* To get started with Decision Management: [Decision Management](/help/using/offers/get-started/starting-offer-decisioning.md)
+* To compare Decisioning and Decision Management side by side and choose the right approach for your implementation: [Get started with decision capabilities](/help/using/experience-decisioning/gs-decision.md)
+* If you are currently using Decision Management and want to switch: [migration guide](/help/using/experience-decisioning/migrate-to-decisioning.md)
+* For a full overview of all campaign types and when to use each: [Get started with campaigns](/help/using/campaigns/get-started-with-campaigns.md)
+* To get started with Action campaigns: [Action campaigns](/help/using/campaigns/create-campaign.md)
+* To get started with API-triggered campaigns: [API-triggered campaigns](/help/using/campaigns/api-triggered-campaigns.md)
+* To get started with Orchestrated campaigns: [Orchestrated campaigns](/help/using/orchestrated/gs-orchestrated-campaigns.md)
+* For frequency capping by channel: [Set frequency capping by channel](/help/using/conflict-prioritization/channel-capping.md)
+* For journey capping and arbitration: [Manage journey capping & arbitration](/help/using/conflict-prioritization/journey-capping.md)
+* To learn how to use rule sets, frequency capping, priority scores, and quiet hours to avoid over-messaging: [Conflict management & prioritization](/help/using/conflict-prioritization/gs-conflict-prioritization.md)
+* To get started with Content Cards: [Content Cards](/help/using/content-card/create-content-card.md)
+* To get started with In-App messages: [In-App messages](/help/using/in-app/get-started-in-app.md)
+* To learn how to build event-triggered, sequential customer experiences: [Get started with journeys](/help/using/building-journeys/journey.md)
+* To browse all available channels, their prerequisites, and how to configure them: [Get started with communication channels](/help/using/channels/gs-channels.md)
 
 **Personas:**
 
@@ -118,8 +117,8 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** Start with the five core concepts if you are new to Journey Optimizer.
-* **Previous:** You are new to Journey Optimizer: five core concepts (start/understanding-ajo.md)
-* **Next:** Compare Decisioning and Decision Management side by side and choose the right approach for your implementation: Get started with decision capabilities (experience-decisioning/gs-decision.md); Get a full overview of all campaign types and when to use each: Get started with campaigns (campaigns/get-started-with-campaigns.md)
+* **Previous:** You are new to Journey Optimizer: [five core concepts](/help/using/start/understanding-ajo.md)
+* **Next:** Compare Decisioning and Decision Management side by side and choose the right approach for your implementation: [Get started with decision capabilities](/help/using/experience-decisioning/gs-decision.md); Get a full overview of all campaign types and when to use each: [Get started with campaigns](/help/using/campaigns/get-started-with-campaigns.md)
 
 +++
 
