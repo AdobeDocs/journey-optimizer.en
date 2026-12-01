@@ -58,15 +58,15 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* If you are using the new Decisioning capability: Use Adobe Experience Platform data for decisioning (experience-decisioning/aep-data-exd.md)
-* To find out which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* For more information on Custom upload audiences: Get started with audiences & Journey Optimizer (audience/about-audiences.md)
-* For the Decisioning API request payload: Learn more about the Decisioning API (offers/api-reference/offer-delivery-api/decisioning-api.md)
-* To create a decision rule: Learn how to create a decision rule (offers/offer-library/creating-decision-rules.md)
-* To use Custom upload audiences as offer constraint: Learn how to add constraints to an offer (offers/offer-library/add-constraints.md)
-* To use Custom upload audiences at the decision level: Learn how to define decision scope (offers/offer-activities/create-offer-activities.md)
-* To personalize the content of offer representations: Learn how to add representations to an offer (offers/offer-library/add-representations.md)
-* For the functions supported when personalizing content in Decision management: Supported functions in the personalization editor (offers/offer-library/personalization-editor-supported-functions.md)
+* If you are using the new Decisioning capability: [Use Adobe Experience Platform data for decisioning](/help/using/experience-decisioning/aep-data-exd.md)
+* To find out which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* For more information on Custom upload audiences: [Get started with audiences & Journey Optimizer](/help/using/audience/about-audiences.md)
+* For the Decisioning API request payload: [Learn more about the Decisioning API](/help/using/offers/api-reference/offer-delivery-api/decisioning-api.md)
+* To create a decision rule: [Learn how to create a decision rule](/help/using/offers/offer-library/creating-decision-rules.md)
+* To use Custom upload audiences as offer constraint: [Learn how to add constraints to an offer](/help/using/offers/offer-library/add-constraints.md)
+* To use Custom upload audiences at the decision level: [Learn how to define decision scope](/help/using/offers/offer-activities/create-offer-activities.md)
+* To personalize the content of offer representations: [Learn how to add representations to an offer](/help/using/offers/offer-library/add-representations.md)
+* For the functions supported when personalizing content in Decision management: [Supported functions in the personalization editor](/help/using/offers/offer-library/personalization-editor-supported-functions.md)
 
 **Personas:**
 

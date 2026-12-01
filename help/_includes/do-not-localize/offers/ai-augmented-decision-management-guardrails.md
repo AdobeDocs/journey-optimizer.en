@@ -86,11 +86,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For guardrails of the new Decisioning capability: Decisioning guardrails & limitations (experience-decisioning/decisioning-guardrails.md)
-* To find out which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* For the complete list of Journey Optimizer guardrails and limitations: Journey Optimizer guardrails and limitations (start/guardrails.md)
-* For capping rules, which make up the total configuration count: capping rules (offers/offer-library/add-constraints.md)
-* For placements associated with an offer: placements (offers/offer-library/creating-placements.md)
+* For guardrails of the new Decisioning capability: [Decisioning guardrails & limitations](/help/using/experience-decisioning/decisioning-guardrails.md)
+* To find out which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* For the complete list of Journey Optimizer guardrails and limitations: [Journey Optimizer guardrails and limitations](/help/using/start/guardrails.md)
+* For capping rules, which make up the total configuration count: [capping rules](/help/using/offers/offer-library/add-constraints.md)
+* For placements associated with an offer: [placements](/help/using/offers/offer-library/creating-placements.md)
 
 **Personas:**
 

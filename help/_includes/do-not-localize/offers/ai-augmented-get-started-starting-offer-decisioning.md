@@ -71,12 +71,12 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* If you are using the new Decisioning capability: Get started with Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* If you are not sure which capability you are using: Compare Decision management and Decisioning (experience-decisioning/gs-decision.md)
-* To personalize web content with decision policies: Learn how to use decision policies (experience-decisioning/use-decision-policy.md)
-* For the Offer Library: Offer Library user interface (offers/get-started/user-interface.md)
-* To learn more about managing Journey Optimizer users and permissions: Manage users and roles (administration/permissions.md)
-* For the permissions specific to Decision Management: Permission levels (administration/high-low-permissions.md)
+* If you are using the new Decisioning capability: [Get started with Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* If you are not sure which capability you are using: [Compare Decision management and Decisioning](/help/using/experience-decisioning/gs-decision.md)
+* To personalize web content with decision policies: [Learn how to use decision policies](/help/using/experience-decisioning/use-decision-policy.md)
+* For the Offer Library: [Offer Library user interface](/help/using/offers/get-started/user-interface.md)
+* To learn more about managing Journey Optimizer users and permissions: [Manage users and roles](/help/using/administration/permissions.md)
+* For the permissions specific to Decision Management: [Permission levels](/help/using/administration/high-low-permissions.md)
 
 **Personas:**
 

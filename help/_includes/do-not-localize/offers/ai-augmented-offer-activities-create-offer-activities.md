@@ -77,19 +77,19 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For decisions in the new Decisioning capability: Create decision policies (experience-decisioning/create-decision-policy.md)
-* To find out which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* To create the placements needed before creating a decision, and for the duplication parameter: Placements (offers/offer-library/creating-placements.md)
-* To create the collections needed before creating a decision: Collections (offers/offer-library/creating-collections.md)
-* To create the personalized offers needed before creating a decision: Personalized offers (offers/offer-library/creating-personalized-offers.md)
-* To create the fallback offers needed before creating a decision: Fallback offers (offers/offer-library/creating-fallback-offers.md)
-* For data usage labels on the decision: Learn more about Object Level Access Control (OLAC) (administration/object-based-access.md)
-* For decision rules versus audiences as eligibility constraints, and for frequency capping: Add constraints to an offer (offers/offer-library/add-constraints.md)
-* To work with audiences: Get started with audiences (audience/about-audiences.md)
-* To create a decision rule: Create decision rules (offers/offer-library/creating-decision-rules.md)
-* For ranking methods (Offer priority, Formula, AI model): Configure offers selection in decisions (offers/offer-activities/configure-offer-selection.md)
-* For AI model ranking: AI model (offers/ranking/ai-models.md)
-* To monitor the changes made to a decision: monitor all the changes (offers/get-started/user-interface.md)
+* For decisions in the new Decisioning capability: [Create decision policies](/help/using/experience-decisioning/create-decision-policy.md)
+* To find out which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* To create the placements needed before creating a decision, and for the duplication parameter: [Placements](/help/using/offers/offer-library/creating-placements.md)
+* To create the collections needed before creating a decision: [Collections](/help/using/offers/offer-library/creating-collections.md)
+* To create the personalized offers needed before creating a decision: [Personalized offers](/help/using/offers/offer-library/creating-personalized-offers.md)
+* To create the fallback offers needed before creating a decision: [Fallback offers](/help/using/offers/offer-library/creating-fallback-offers.md)
+* For data usage labels on the decision: [Learn more about Object Level Access Control (OLAC)](/help/using/administration/object-based-access.md)
+* For decision rules versus audiences as eligibility constraints, and for frequency capping: [Add constraints to an offer](/help/using/offers/offer-library/add-constraints.md)
+* To work with audiences: [Get started with audiences](/help/using/audience/about-audiences.md)
+* To create a decision rule: [Create decision rules](/help/using/offers/offer-library/creating-decision-rules.md)
+* For ranking methods (Offer priority, Formula, AI model): [Configure offers selection in decisions](/help/using/offers/offer-activities/configure-offer-selection.md)
+* For AI model ranking: [AI model](/help/using/offers/ranking/ai-models.md)
+* To monitor the changes made to a decision: [monitor all the changes](/help/using/offers/get-started/user-interface.md)
 
 **Personas:**
 
@@ -100,7 +100,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Access the decision list, then select Create decision.
 * **Success check:** The decision displays in the list with the Live or Draft status, depending on whether you activated it or not.
-* **Previous:** Before creating a decision, make sure that placements have been created in the Offer Library: Placements (offers/offer-library/creating-placements.md); Before creating a decision, make sure that collections have been created in the Offer Library: Collections (offers/offer-library/creating-collections.md)
+* **Previous:** Before creating a decision, make sure that placements have been created in the Offer Library: [Placements](/help/using/offers/offer-library/creating-placements.md); Before creating a decision, make sure that collections have been created in the Offer Library: [Collections](/help/using/offers/offer-library/creating-collections.md)
 
 +++
 

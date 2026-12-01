@@ -54,16 +54,16 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* If you are using the new Decisioning capability: Get started with AI models (experience-decisioning/ranking/ai-models.md)
-* If you are not sure which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* For ranking with a formula instead of an AI model: ranking formula (offers/ranking/create-ranking-formulas.md)
-* For Auto-optimization models: Auto-optimization models (offers/ranking/auto-optimization-model.md)
-* For Personalized optimization models: Personalized optimization model (offers/ranking/personalized-optimization-model.md)
-* To create a dataset where conversion and impression events will be collected: Create a dataset to collect events (offers/data-collection/create-dataset.md)
-* To create an AI model: Create AI models (offers/ranking/create-ranking-strategies.md)
-* To configure your offer schema to automatically capture events: Configure data collection (offers/data-collection/schema-requirement.md)
-* For how feedback events are collected: Learn more about Decision management data collection (offers/data-collection/data-collection.md)
-* To assign the AI model to a placement in a decision: Configure offers selection in decisions (offers/offer-activities/configure-offer-selection.md)
+* If you are using the new Decisioning capability: [Get started with AI models](/help/using/experience-decisioning/ranking/ai-models.md)
+* If you are not sure which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* For ranking with a formula instead of an AI model: [ranking formula](/help/using/offers/ranking/create-ranking-formulas.md)
+* For Auto-optimization models: [Auto-optimization models](/help/using/offers/ranking/auto-optimization-model.md)
+* For Personalized optimization models: [Personalized optimization model](/help/using/offers/ranking/personalized-optimization-model.md)
+* To create a dataset where conversion and impression events will be collected: [Create a dataset to collect events](/help/using/offers/data-collection/create-dataset.md)
+* To create an AI model: [Create AI models](/help/using/offers/ranking/create-ranking-strategies.md)
+* To configure your offer schema to automatically capture events: [Configure data collection](/help/using/offers/data-collection/schema-requirement.md)
+* For how feedback events are collected: [Learn more about Decision management data collection](/help/using/offers/data-collection/data-collection.md)
+* To assign the AI model to a placement in a decision: [Configure offers selection in decisions](/help/using/offers/offer-activities/configure-offer-selection.md)
 
 **Personas:**
 

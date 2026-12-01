@@ -50,14 +50,14 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For offer selection with the new Decisioning capability: Create selection strategies (experience-decisioning/selection-strategies.md)
-* To find out which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* To create a personalized offer: Create personalized offers (offers/offer-library/creating-personalized-offers.md)
-* To create a ranking formula: Ranking formulas (offers/ranking/create-ranking-formulas.md)
-* To create an AI model: Create AI models (offers/ranking/create-ranking-strategies.md)
-* To create a decision or edit an existing one: Create decisions (offers/offer-activities/create-offer-activities.md)
-* To add the placements that will contain your offers: Create placements (offers/offer-library/creating-placements.md)
-* To add a collection for each placement: Create collections (offers/offer-library/creating-collections.md)
+* For offer selection with the new Decisioning capability: [Create selection strategies](/help/using/experience-decisioning/selection-strategies.md)
+* To find out which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* To create a personalized offer: [Create personalized offers](/help/using/offers/offer-library/creating-personalized-offers.md)
+* To create a ranking formula: [Ranking formulas](/help/using/offers/ranking/create-ranking-formulas.md)
+* To create an AI model: [Create AI models](/help/using/offers/ranking/create-ranking-strategies.md)
+* To create a decision or edit an existing one: [Create decisions](/help/using/offers/offer-activities/create-offer-activities.md)
+* To add the placements that will contain your offers: [Create placements](/help/using/offers/offer-library/creating-placements.md)
+* To add a collection for each placement: [Create collections](/help/using/offers/offer-library/creating-collections.md)
 
 **Personas:**
 
@@ -68,7 +68,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Create a decision or edit an existing one.
 * **Success check:** The ranking formula is now associated with the placement.
-* **Previous:** To create a decision or edit an existing one before assigning a ranking: Create decisions (offers/offer-activities/create-offer-activities.md); To add the placements that will contain your offers: Create placements (offers/offer-library/creating-placements.md)
+* **Previous:** To create a decision or edit an existing one before assigning a ranking: [Create decisions](/help/using/offers/offer-activities/create-offer-activities.md); To add the placements that will contain your offers: [Create placements](/help/using/offers/offer-library/creating-placements.md)
 
 +++
 

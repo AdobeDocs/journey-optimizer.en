@@ -50,10 +50,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For collections in the new Decisioning capability: Collections (experience-decisioning/collections.md)
-* To find out which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* For more on collection qualifiers creation: Create collection qualifiers (offers/offer-library/creating-tags.md)
-* To assign custom or core data usage labels to a static collection: Learn more about Object Level Access Control (OLAC) (administration/object-based-access.md)
+* For collections in the new Decisioning capability: [Collections](/help/using/experience-decisioning/collections.md)
+* To find out which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* For more on collection qualifiers creation: [Create collection qualifiers](/help/using/offers/offer-library/creating-tags.md)
+* To assign custom or core data usage labels to a static collection: [Learn more about Object Level Access Control (OLAC)](/help/using/administration/object-based-access.md)
 
 **Personas:**
 

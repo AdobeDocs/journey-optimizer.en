@@ -51,10 +51,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* If you are using the new Decisioning capability: Configure events capture (experience-decisioning/data-collection/schema-requirement.md)
-* If you are not sure which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* For the schema used in the dataset and the Experience Event - Proposition Interactions field group: Create a dataset to collect events (offers/data-collection/create-dataset.md)
-* For custom events accounted for in capping: frequency capping (offers/offer-library/add-constraints.md)
+* If you are using the new Decisioning capability: [Configure events capture](/help/using/experience-decisioning/data-collection/schema-requirement.md)
+* If you are not sure which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* For the schema used in the dataset and the Experience Event - Proposition Interactions field group: [Create a dataset to collect events](/help/using/offers/data-collection/create-dataset.md)
+* For custom events accounted for in capping: [frequency capping](/help/using/offers/offer-library/add-constraints.md)
 
 **Personas:**
 

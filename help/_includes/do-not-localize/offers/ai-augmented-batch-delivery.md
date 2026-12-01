@@ -74,10 +74,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For batch decisioning with the new Decisioning capability (direct mail): Batch decisioning in direct mail (experience-decisioning/batch-decisioning-direct-mail.md)
-* To find out which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* To perform batch delivery using APIs: Batch Decisioning API documentation (offers/api-reference/offer-delivery-api/batch-decisioning-api.md)
-* To create the decision required before configuring a job request: Learn how to create a decision (offers/offer-activities/create-offer-activities.md)
+* For batch decisioning with the new Decisioning capability (direct mail): [Batch decisioning in direct mail](/help/using/experience-decisioning/batch-decisioning-direct-mail.md)
+* To find out which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* To perform batch delivery using APIs: [Batch Decisioning API documentation](/help/using/offers/api-reference/offer-delivery-api/batch-decisioning-api.md)
+* To create the decision required before configuring a job request: [Learn how to create a decision](/help/using/offers/offer-activities/create-offer-activities.md)
 
 **Personas:**
 
@@ -88,7 +88,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** In the Offers menu, open the Batch decisioning tab, then select Create request.
 * **Success check:** The job request has the Completed status, and the result data are now stored into the selected dataset.
-* **Previous:** Before configuring a job request, make sure you have created a decision in Adobe Journey Optimizer: Learn how to create a decision (offers/offer-activities/create-offer-activities.md)
+* **Previous:** Before configuring a job request, make sure you have created a decision in Adobe Journey Optimizer: [Learn how to create a decision](/help/using/offers/offer-activities/create-offer-activities.md)
 
 +++
 

@@ -58,20 +58,20 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* If you are using the new Decisioning capability: Decisioning use case (experience-decisioning/experience-decisioning-uc.md)
-* If you are not sure which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* For the detailed steps to create placements: Create placements (offers/offer-library/creating-placements.md)
-* For the detailed steps to create rules: Create decision rules (offers/offer-library/creating-decision-rules.md)
-* For the detailed steps to create collection qualifiers: Create collection qualifiers (offers/offer-library/creating-tags.md)
-* For the detailed steps to create ranking formulas: Ranking formulas (offers/ranking/create-ranking-formulas.md)
-* To learn more about eligibility rules and constraints: eligibility rules and constraints (offers/offer-library/add-constraints.md)
-* For the detailed steps to create and configure offers: Create personalized offers (offers/offer-library/creating-personalized-offers.md)
-* To learn more about representations: Add representations to an offer (offers/offer-library/add-representations.md)
-* For the detailed steps to create and configure a fallback offer: Create fallback offers (offers/offer-library/creating-fallback-offers.md)
-* For the detailed steps to create a collection: Create collections (offers/offer-library/creating-collections.md)
-* For the detailed steps to create and configure a decision: Create decisions (offers/offer-activities/create-offer-activities.md)
-* For the detailed steps to assign a ranking formula to a placement: Configure offers selection in decisions (offers/offer-activities/configure-offer-selection.md)
-* For the steps to insert the decision into an email message: Add personalized offers (email/add-offers-email.md)
+* If you are using the new Decisioning capability: [Decisioning use case](/help/using/experience-decisioning/experience-decisioning-uc.md)
+* If you are not sure which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* For the detailed steps to create placements: [Create placements](/help/using/offers/offer-library/creating-placements.md)
+* For the detailed steps to create rules: [Create decision rules](/help/using/offers/offer-library/creating-decision-rules.md)
+* For the detailed steps to create collection qualifiers: [Create collection qualifiers](/help/using/offers/offer-library/creating-tags.md)
+* For the detailed steps to create ranking formulas: [Ranking formulas](/help/using/offers/ranking/create-ranking-formulas.md)
+* To learn more about eligibility rules and constraints: [eligibility rules and constraints](/help/using/offers/offer-library/add-constraints.md)
+* For the detailed steps to create and configure offers: [Create personalized offers](/help/using/offers/offer-library/creating-personalized-offers.md)
+* To learn more about representations: [Add representations to an offer](/help/using/offers/offer-library/add-representations.md)
+* For the detailed steps to create and configure a fallback offer: [Create fallback offers](/help/using/offers/offer-library/creating-fallback-offers.md)
+* For the detailed steps to create a collection: [Create collections](/help/using/offers/offer-library/creating-collections.md)
+* For the detailed steps to create and configure a decision: [Create decisions](/help/using/offers/offer-activities/create-offer-activities.md)
+* For the detailed steps to assign a ranking formula to a placement: [Configure offers selection in decisions](/help/using/offers/offer-activities/configure-offer-selection.md)
+* For the steps to insert the decision into an email message: [Add personalized offers](/help/using/email/add-offers-email.md)
 
 **Personas:**
 

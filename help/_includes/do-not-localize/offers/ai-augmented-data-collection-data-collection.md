@@ -54,13 +54,13 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* If you are using the new Decisioning capability: Data collection (experience-decisioning/data-collection/data-collection.md)
-* If you are not sure which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* To compose reports from the collected data and for decision events: Decision management reports (offers/reports/get-started-events.md)
-* To use frequency capping rules: frequency capping (offers/offer-library/add-constraints.md)
-* To build AI models that can be used as a ranking method: AI models (offers/ranking/create-ranking-strategies.md)
-* To create a dataset where the experience events will be collected: Create a dataset to collect events (offers/data-collection/create-dataset.md)
-* To define experience events to send in feedback data: Configure events capture (offers/data-collection/schema-requirement.md)
+* If you are using the new Decisioning capability: [Data collection](/help/using/experience-decisioning/data-collection/data-collection.md)
+* If you are not sure which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* To compose reports from the collected data and for decision events: [Decision management reports](/help/using/offers/reports/get-started-events.md)
+* To use frequency capping rules: [frequency capping](/help/using/offers/offer-library/add-constraints.md)
+* To build AI models that can be used as a ranking method: [AI models](/help/using/offers/ranking/create-ranking-strategies.md)
+* To create a dataset where the experience events will be collected: [Create a dataset to collect events](/help/using/offers/data-collection/create-dataset.md)
+* To define experience events to send in feedback data: [Configure events capture](/help/using/offers/data-collection/schema-requirement.md)
 
 **Personas:**
 

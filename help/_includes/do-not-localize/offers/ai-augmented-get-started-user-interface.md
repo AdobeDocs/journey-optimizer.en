@@ -53,21 +53,21 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the new Decisioning capability: Get started with Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* If you are not sure which capability you are using: Compare Decision management and Decisioning (experience-decisioning/gs-decision.md)
-* To create personalized offers: offers (offers/offer-library/creating-personalized-offers.md)
-* To create fallback offers: fallback offers (offers/offer-library/creating-fallback-offers.md)
-* To organize offers into static and dynamic collections: Create collections (offers/offer-library/creating-collections.md)
-* To create and manage decisions: Create decisions (offers/offer-activities/create-offer-activities.md)
-* To deliver offer decisions to all profiles in an audience: Batch decisioning (offers/batch-delivery.md)
-* To validate your decisioning logic with a test profile: Create simulations (offers/offer-activities/simulation.md)
-* To create and manage placements: Create placements (offers/offer-library/creating-placements.md)
-* To create and manage collection qualifiers: Create collection qualifiers (offers/offer-library/creating-tags.md)
-* To manage the conditions under which offers are presented: Create decision rules (offers/offer-library/creating-decision-rules.md)
-* To create and manage ranking formulas: Ranking formulas (offers/ranking/create-ranking-formulas.md)
-* For the main steps to create offers and use them in a decision: Key steps to create & manage offers (offers/offer-library/key-steps.md)
-* For access rights issues: Grant access to Decision Management (offers/get-started/starting-offer-decisioning.md)
-* To audit actions on resources: Learn how to audit actions on resources (privacy/audit-logs.md)
+* For the new Decisioning capability: [Get started with Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* If you are not sure which capability you are using: [Compare Decision management and Decisioning](/help/using/experience-decisioning/gs-decision.md)
+* To create personalized offers: [offers](/help/using/offers/offer-library/creating-personalized-offers.md)
+* To create fallback offers: [fallback offers](/help/using/offers/offer-library/creating-fallback-offers.md)
+* To organize offers into static and dynamic collections: [Create collections](/help/using/offers/offer-library/creating-collections.md)
+* To create and manage decisions: [Create decisions](/help/using/offers/offer-activities/create-offer-activities.md)
+* To deliver offer decisions to all profiles in an audience: [Batch decisioning](/help/using/offers/batch-delivery.md)
+* To validate your decisioning logic with a test profile: [Create simulations](/help/using/offers/offer-activities/simulation.md)
+* To create and manage placements: [Create placements](/help/using/offers/offer-library/creating-placements.md)
+* To create and manage collection qualifiers: [Create collection qualifiers](/help/using/offers/offer-library/creating-tags.md)
+* To manage the conditions under which offers are presented: [Create decision rules](/help/using/offers/offer-library/creating-decision-rules.md)
+* To create and manage ranking formulas: [Ranking formulas](/help/using/offers/ranking/create-ranking-formulas.md)
+* For the main steps to create offers and use them in a decision: [Key steps to create & manage offers](/help/using/offers/offer-library/key-steps.md)
+* For access rights issues: [Grant access to Decision Management](/help/using/offers/get-started/starting-offer-decisioning.md)
+* To audit actions on resources: [Learn how to audit actions on resources](/help/using/privacy/audit-logs.md)
 
 **Personas:**
 

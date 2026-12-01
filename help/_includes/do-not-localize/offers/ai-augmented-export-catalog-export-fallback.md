@@ -56,8 +56,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* If you are using the new Decisioning capability: Item catalog (experience-decisioning/catalogs.md)
-* If you are not sure which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
+* If you are using the new Decisioning capability: [Item catalog](/help/using/experience-decisioning/catalogs.md)
+* If you are not sure which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
 
 **Personas:**
 

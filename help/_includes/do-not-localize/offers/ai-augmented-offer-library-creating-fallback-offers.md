@@ -51,11 +51,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* If you are using the new Decisioning capability: Create decision policies (experience-decisioning/create-decision-policy.md)
-* If you are not sure which capability you are using: Learn about Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* To assign custom or core data usage labels with Manage access: Learn more about Object Level Access Control (OLAC) (administration/object-based-access.md)
-* To create representations by dragging and dropping placements, like when creating a personalized offer: Create personalized offers (offers/offer-library/creating-personalized-offers.md)
-* For the decision whose representations the fallback offer should contain: decision (offers/offer-activities/create-offer-activities.md)
+* If you are using the new Decisioning capability: [Create decision policies](/help/using/experience-decisioning/create-decision-policy.md)
+* If you are not sure which capability you are using: [Learn about Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* To assign custom or core data usage labels with Manage access: [Learn more about Object Level Access Control (OLAC)](/help/using/administration/object-based-access.md)
+* To create representations by dragging and dropping placements, like when creating a personalized offer: [Create personalized offers](/help/using/offers/offer-library/creating-personalized-offers.md)
+* For the decision whose representations the fallback offer should contain: [decision](/help/using/offers/offer-activities/create-offer-activities.md)
 
 **Personas:**
 
