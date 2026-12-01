@@ -60,8 +60,8 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** Build audiences through segment definitions, CSV file uploads, or audience composition.
-* **Previous:** Confirm environment setup and access before building journeys: Journey Optimizer Get Started for System Admin (start/path/administrator.md); Set up audiences, data, and relational schemas before building journeys: Journey Optimizer Get Started for Data Engineer (start/path/data-engineer.md)
-* **Next:** Create a simple welcome journey or single-message campaign to learn the platform: Create your first journey (building-journeys/journey-gs.md); Use AI to ask questions and accelerate content creation: Work with AI (start/ai-features.md)
+* **Previous:** Confirm environment setup and access before building journeys: [Journey Optimizer Get Started for System Admin](/help/using/start/path/administrator.md); Set up audiences, data, and relational schemas before building journeys: [Journey Optimizer Get Started for Data Engineer](/help/using/start/path/data-engineer.md)
+* **Next:** Create a simple welcome journey or single-message campaign to learn the platform: [Create your first journey](/help/using/building-journeys/journey-gs.md); Use AI to ask questions and accelerate content creation: [Work with AI](/help/using/start/ai-features.md)
 
 +++
 

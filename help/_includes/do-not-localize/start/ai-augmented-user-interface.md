@@ -62,17 +62,17 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the permissions that determine the available components and capabilities: permissions (administration/permissions.md)
-* To learn more about CX Enterprise Coworker: Learn more about CX Enterprise Coworker (start/ai-features.md)
-* For the alerts that AI recommendations support: Learn more about these alerts (reports/alerts.md)
-* To learn more about universal search: Learn more about universal search (start/search-filter-categorize.md)
-* For keyboard shortcuts and accessibility features: Accessibility features (start/accessibility.md)
-* To get started with campaigns from Journey Management: Get started with campaigns (campaigns/get-started-with-campaigns.md)
-* To create a journey from Journey Management: Create your first journey (building-journeys/journey-gs.md)
-* For the access control overview of Administration: Access control overview (administration/permissions-overview.md)
-* To work with sandboxes: Work with sandboxes (administration/sandboxes.md)
-* To choose a learning path by role: Choose your learning path by role (start/quick-start.md)
-* To understand how Journey Optimizer works: Understanding how Journey Optimizer works (start/understanding-ajo.md)
+* For the permissions that determine the available components and capabilities: [permissions](/help/using/administration/permissions.md)
+* To learn more about CX Enterprise Coworker: [Learn more about CX Enterprise Coworker](/help/using/start/ai-features.md)
+* For the alerts that AI recommendations support: [Learn more about these alerts](/help/using/reports/alerts.md)
+* To learn more about universal search: [Learn more about universal search](/help/using/start/search-filter-categorize.md)
+* For keyboard shortcuts and accessibility features: [Accessibility features](/help/using/start/accessibility.md)
+* To get started with campaigns from Journey Management: [Get started with campaigns](/help/using/campaigns/get-started-with-campaigns.md)
+* To create a journey from Journey Management: [Create your first journey](/help/using/building-journeys/journey-gs.md)
+* For the access control overview of Administration: [Access control overview](/help/using/administration/permissions-overview.md)
+* To work with sandboxes: [Work with sandboxes](/help/using/administration/sandboxes.md)
+* To choose a learning path by role: [Choose your learning path by role](/help/using/start/quick-start.md)
+* To understand how Journey Optimizer works: [Understanding how Journey Optimizer works](/help/using/start/understanding-ajo.md)
 
 **Personas:**
 

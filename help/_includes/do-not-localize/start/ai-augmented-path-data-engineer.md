@@ -56,30 +56,30 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To complete the setup before data foundation work: Administrator setup (start/path/administrator.md)
-* For the next role in the implementation order: Developer (start/path/developer.md)
-* For the marketer role guide: Marketer (start/path/marketer.md)
-* For an overview of schemas, datasets, identities, the profile fragment model, and the full data readiness checklist: Get started with data management (data/gs-data.md)
-* For identities and identity namespaces: Get Started with Identities in Journey Optimizer (audience/get-started-identity.md)
-* To configure supplemental identifiers: supplemental identifiers (building-journeys/supplemental-identifier.md)
-* For schemas in standard journeys and campaigns: XDM schemas (data/get-started-schemas.md)
-* For schemas in Orchestrated campaigns: relational schemas (orchestrated/gs-schemas.md)
-* For datasets: Get Started with datasets (data/get-started-datasets.md)
-* For datasets for runtime lookups: dataset lookup (building-journeys/dataset-lookup.md)
-* For source connectors: Get started with sources connectors (data/get-started-sources.md)
-* For the test mode in a journey: test mode (building-journeys/testing-the-journey.md)
-* To preview and test messages before sending: preview and test your messages (content-management/preview-test.md)
-* For the steps to create test profiles: Create test profiles (audience/creating-test-profiles.md)
-* For computed attributes: computed attributes (audience/computed-attributes.md)
-* For message export: message export (configuration/message-export.md)
-* For Data Sources, Events and Actions in journeys: Configure journeys – Data Sources, Events, and Actions (configuration/about-data-sources-events-actions.md)
-* For Data Sources: Get started with data sources (datasource/about-data-sources.md)
-* For events: Work with journey events (event/about-events.md)
-* For actions and custom actions: Get started with actions (action/action.md)
-* For journey analysis and troubleshooting: query examples for journey analysis (reports/query-examples.md)
-* To help marketers choose between journeys and campaigns: Journeys vs Campaigns (start/journeys-vs-campaigns.md)
-* When marketers are choosing between journeys and campaigns, to help them pick the right data architecture for their use case: Journey types: choose the right one (building-journeys/journey-types-selection.md)
-* For the overview of roles: Roles and responsibilities overview (start/quick-start.md)
+* To complete the setup before data foundation work: [Administrator setup](/help/using/start/path/administrator.md)
+* For the next role in the implementation order: [Developer](/help/using/start/path/developer.md)
+* For the marketer role guide: [Marketer](/help/using/start/path/marketer.md)
+* For an overview of schemas, datasets, identities, the profile fragment model, and the full data readiness checklist: [Get started with data management](/help/using/data/gs-data.md)
+* For identities and identity namespaces: [Get Started with Identities in Journey Optimizer](/help/using/audience/get-started-identity.md)
+* To configure supplemental identifiers: [supplemental identifiers](/help/using/building-journeys/supplemental-identifier.md)
+* For schemas in standard journeys and campaigns: [XDM schemas](/help/using/data/get-started-schemas.md)
+* For schemas in Orchestrated campaigns: [relational schemas](/help/using/orchestrated/gs-schemas.md)
+* For datasets: [Get Started with datasets](/help/using/data/get-started-datasets.md)
+* For datasets for runtime lookups: [dataset lookup](/help/using/building-journeys/dataset-lookup.md)
+* For source connectors: [Get started with sources connectors](/help/using/data/get-started-sources.md)
+* For the test mode in a journey: [test mode](/help/using/building-journeys/testing-the-journey.md)
+* To preview and test messages before sending: [preview and test your messages](/help/using/content-management/preview-test.md)
+* For the steps to create test profiles: [Create test profiles](/help/using/audience/creating-test-profiles.md)
+* For computed attributes: [computed attributes](/help/using/audience/computed-attributes.md)
+* For message export: [message export](/help/using/configuration/message-export.md)
+* For Data Sources, Events and Actions in journeys: [Configure journeys – Data Sources, Events, and Actions](/help/using/configuration/about-data-sources-events-actions.md)
+* For Data Sources: [Get started with data sources](/help/using/datasource/about-data-sources.md)
+* For events: [Work with journey events](/help/using/event/about-events.md)
+* For actions and custom actions: [Get started with actions](/help/using/action/action.md)
+* For journey analysis and troubleshooting: [query examples for journey analysis](/help/using/reports/query-examples.md)
+* To help marketers choose between journeys and campaigns: [Journeys vs Campaigns](/help/using/start/journeys-vs-campaigns.md)
+* When marketers are choosing between journeys and campaigns, to help them pick the right data architecture for their use case: [Journey types: choose the right one](/help/using/building-journeys/journey-types-selection.md)
+* For the overview of roles: [Roles and responsibilities overview](/help/using/start/quick-start.md)
 
 **Personas:**
 
@@ -89,8 +89,8 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Create identity namespaces.
-* **Previous:** Before starting data foundation work, complete the Administrator setup: Administrator setup (start/path/administrator.md); When new to data in Journey Optimizer, to understand schemas, datasets, identities, the profile fragment model, and the full data readiness checklist before diving into configuration: Get started with data management (data/gs-data.md)
-* **Next:** For the next role in the implementation order after the Data Engineer: Developer (start/path/developer.md); Once journeys are running, to get started with data analysis and troubleshooting: query examples for journey analysis (reports/query-examples.md)
+* **Previous:** Before starting data foundation work, complete the Administrator setup: [Administrator setup](/help/using/start/path/administrator.md); When new to data in Journey Optimizer, to understand schemas, datasets, identities, the profile fragment model, and the full data readiness checklist before diving into configuration: [Get started with data management](/help/using/data/gs-data.md)
+* **Next:** For the next role in the implementation order after the Data Engineer: [Developer](/help/using/start/path/developer.md); Once journeys are running, to get started with data analysis and troubleshooting: [query examples for journey analysis](/help/using/reports/query-examples.md)
 
 +++
 

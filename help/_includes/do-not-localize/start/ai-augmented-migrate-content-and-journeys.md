@@ -70,10 +70,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the permissions required to migrate content and journeys: Learn more on roles and permissions (administration/permissions.md)
-* For using the migrated content templates: Learn more on Content template (content-management/use-content-templates.md)
-* For working with the migrated journey: Learn more on Journey creation (building-journeys/journey-gs.md)
-* For the configuration to apply to an imported transactional email: configurations (configuration/channel-surfaces.md)
+* For the permissions required to migrate content and journeys: [Learn more on roles and permissions](/help/using/administration/permissions.md)
+* For using the migrated content templates: [Learn more on Content template](/help/using/content-management/use-content-templates.md)
+* For working with the migrated journey: [Learn more on Journey creation](/help/using/building-journeys/journey-gs.md)
+* For the configuration to apply to an imported transactional email: [configurations](/help/using/configuration/channel-surfaces.md)
 
 **Personas:**
 

@@ -77,14 +77,12 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For Orchestrated campaigns, including complex batch workflows with multi-entity data: Get started with Orchestrated campaigns (orchestrated/gs-orchestrated-campaigns.md)
-* For journey types, the designer, and the workflow: Get started with Journeys (building-journeys/journey.md)
-* For Action and API-triggered campaigns: Get started with Campaigns (campaigns/get-started-with-campaigns.md)
-* For Orchestrated campaigns channel availability: Channels in journeys & campaigns (channels/gs-channels.md)
-* To compare journey types: Journey types comparison (building-journeys/journey.md)
-* To compare campaign types: Campaign types comparison (campaigns/get-started-with-campaigns.md)
-* For journey questions: Journey FAQ (building-journeys/journey-faq.md)
-* For Orchestrated campaigns questions: Orchestrated campaigns FAQ (orchestrated/orchestrated-campaigns-faq.md)
+* For Orchestrated campaigns, including complex batch workflows with multi-entity data: [Get started with Orchestrated campaigns](/help/using/orchestrated/gs-orchestrated-campaigns.md)
+* For journey types, the designer, and the workflow: [Get started with Journeys](/help/using/building-journeys/journey.md)
+* For Action and API-triggered campaigns: [Get started with Campaigns](/help/using/campaigns/get-started-with-campaigns.md)
+* For Orchestrated campaigns channel availability: [Channels in journeys & campaigns](/help/using/channels/gs-channels.md)
+* For journey questions: [Journey FAQ](/help/using/building-journeys/journey-faq.md)
+* For Orchestrated campaigns questions: [Orchestrated campaigns FAQ](/help/using/orchestrated/orchestrated-campaigns-faq.md)
 
 **Personas:**
 
@@ -94,7 +92,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** Compare journeys with Action campaigns and API-triggered campaigns to choose the right approach for each marketing use case.
-* **Next:** When ready to start building with Journeys, for journey types, the designer, and the workflow: Get started with Journeys (building-journeys/journey.md); When ready to start building Action or API-triggered campaigns: Get started with Campaigns (campaigns/get-started-with-campaigns.md)
+* **Next:** When ready to start building with Journeys, for journey types, the designer, and the workflow: [Get started with Journeys](/help/using/building-journeys/journey.md); When ready to start building Action or API-triggered campaigns: [Get started with Campaigns](/help/using/campaigns/get-started-with-campaigns.md)
 
 +++
 

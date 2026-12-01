@@ -52,7 +52,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Provide the template, fragment, landing page, or campaign/journey ID when asking to get, update, clone, or publish a specific asset.
 * **Success check:** The fragment's content can be reviewed after creating or updating it, before asking Coworker to publish it.
-* **Previous:** overview of Coworker skills across Journeys, Loyalty, Content Management, and Decisioning in Journey Optimizer: Work with AI (start/ai-features.md)
+* **Previous:** overview of Coworker skills across Journeys, Loyalty, Content Management, and Decisioning in Journey Optimizer: [Work with AI](/help/using/start/ai-features.md)
 
 +++
 

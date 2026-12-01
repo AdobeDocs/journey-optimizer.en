@@ -48,29 +48,29 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* When you are not sure which capability fits your goal, or to find the exact capability for your goal in a goal-organized index: Find the right Journey Optimizer capability for your goal (start/ajo-use-case-guide.md)
-* Before you build anything: Five concepts to know before you build (start/understanding-ajo.md)
-* To confirm your unified profiles and audiences are receiving the sign-up event: unified profiles and audiences (audience/get-started-profiles.md)
-* To create your first journey: Create your first journey (building-journeys/journey-gs.md)
-* To add a welcome email: email (email/get-started-email.md)
-* To add a follow-up push notification: push notification (push/get-started-push.md)
-* To personalize the content with profile attributes, abandoned items, loyalty status or transaction details: Personalize the content (personalization/personalize.md)
-* To make sure the cart-abandonment event reaches Journey Optimizer, working with your data team if needed, or for how data is ingested, unified, and activated: Get started with data management (data/gs-data.md)
-* To review how API-triggered campaigns work and what payload they expect: Work with API-triggered campaigns (campaigns/api-triggered-campaigns.md)
-* To find the API for the campaign endpoint, or the right API by task with its reference and guide: Work with Journey Optimizer APIs (configuration/ajo-apis.md)
-* To get started with campaigns and define your audience: Get started with campaigns (campaigns/get-started-with-campaigns.md)
-* To draft subject-line and copy variations: AI content generation (content-management/gs-generative.md)
-* To test variants on a sample, then send the winner to the rest: content experiment (content-management/experiment-accelerator-gs.md)
-* To create your offers and eligibility rules: Get started with offer decisioning (offers/get-started/starting-offer-decisioning.md)
-* To rank and optimize offers automatically, or to explore AI Assistant, send-time optimization, and content generation: Work with AI (start/ai-features.md)
-* For end-to-end, worked examples, or practical examples and implementation patterns: Journey use cases library (building-journeys/jo-use-cases.md)
-* To set up sandboxes, permissions, and channels: Get started as an Administrator (start/path/administrator.md)
-* To model schemas and ingest data: Get started as a Data Engineer (start/path/data-engineer.md)
-* To integrate SDKs, trigger events, and call APIs: Get started as a Developer (start/path/developer.md)
-* To build journeys, content, and audiences: Get started as a Marketer (start/path/marketer.md)
-* For a full overview of how the roles work together: Roles and responsibilities (start/quick-start.md)
-* To import email content and journeys from another marketing platform: Migrate content and journeys (start/migrate-content-and-journeys.md)
-* To clarify the concepts behind each capability: Key terminology (start/terminology.md)
+* When you are not sure which capability fits your goal, or to find the exact capability for your goal in a goal-organized index: [Find the right Journey Optimizer capability for your goal](/help/using/start/ajo-use-case-guide.md)
+* Before you build anything: [Five concepts to know before you build](/help/using/start/understanding-ajo.md)
+* To confirm your unified profiles and audiences are receiving the sign-up event: [unified profiles and audiences](/help/using/audience/get-started-profiles.md)
+* To create your first journey: [Create your first journey](/help/using/building-journeys/journey-gs.md)
+* To add a welcome email: [email](/help/using/email/get-started-email.md)
+* To add a follow-up push notification: [push notification](/help/using/push/get-started-push.md)
+* To personalize the content with profile attributes, abandoned items, loyalty status or transaction details: [Personalize the content](/help/using/personalization/personalize.md)
+* To make sure the cart-abandonment event reaches Journey Optimizer, working with your data team if needed, or for how data is ingested, unified, and activated: [Get started with data management](/help/using/data/gs-data.md)
+* To review how API-triggered campaigns work and what payload they expect: [Work with API-triggered campaigns](/help/using/campaigns/api-triggered-campaigns.md)
+* To find the API for the campaign endpoint, or the right API by task with its reference and guide: [Work with Journey Optimizer APIs](/help/using/configuration/ajo-apis.md)
+* To get started with campaigns and define your audience: [Get started with campaigns](/help/using/campaigns/get-started-with-campaigns.md)
+* To draft subject-line and copy variations: [AI content generation](/help/using/content-management/gs-generative.md)
+* To test variants on a sample, then send the winner to the rest: [content experiment](/help/using/content-management/experiment-accelerator-gs.md)
+* To create your offers and eligibility rules: [Get started with offer decisioning](/help/using/offers/get-started/starting-offer-decisioning.md)
+* To rank and optimize offers automatically, or to explore AI Assistant, send-time optimization, and content generation: [Work with AI](/help/using/start/ai-features.md)
+* For end-to-end, worked examples, or practical examples and implementation patterns: [Journey use cases library](/help/using/building-journeys/jo-use-cases.md)
+* To set up sandboxes, permissions, and channels: [Get started as an Administrator](/help/using/start/path/administrator.md)
+* To model schemas and ingest data: [Get started as a Data Engineer](/help/using/start/path/data-engineer.md)
+* To integrate SDKs, trigger events, and call APIs: [Get started as a Developer](/help/using/start/path/developer.md)
+* To build journeys, content, and audiences: [Get started as a Marketer](/help/using/start/path/marketer.md)
+* For a full overview of how the roles work together: [Roles and responsibilities](/help/using/start/quick-start.md)
+* To import email content and journeys from another marketing platform: [Migrate content and journeys](/help/using/start/migrate-content-and-journeys.md)
+* To clarify the concepts behind each capability: [Key terminology](/help/using/start/terminology.md)
 
 **Personas:**
 
@@ -80,8 +80,8 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** Before you build anything, read Five concepts to know before you build, which takes about five minutes.
-* **Previous:** When you are not sure which capability fits your goal, start with this goal-first guide, then come back for step-by-step instructions: Find the right Journey Optimizer capability for your goal (start/ajo-use-case-guide.md); Before you build anything, read about profiles, audiences, campaigns versus journeys, channel configurations, and sandboxes: Five concepts to know before you build (start/understanding-ajo.md)
-* **Next:** To see a focused starting path for the Marketer role: build journeys, content, and audiences: Get started as a Marketer (start/path/marketer.md); To create your first journey and use the sign-up event as the entry for a welcome series: Create your first journey (building-journeys/journey-gs.md)
+* **Previous:** When you are not sure which capability fits your goal, start with this goal-first guide, then come back for step-by-step instructions: [Find the right Journey Optimizer capability for your goal](/help/using/start/ajo-use-case-guide.md); Before you build anything, read about profiles, audiences, campaigns versus journeys, channel configurations, and sandboxes: [Five concepts to know before you build](/help/using/start/understanding-ajo.md)
+* **Next:** To see a focused starting path for the Marketer role: build journeys, content, and audiences: [Get started as a Marketer](/help/using/start/path/marketer.md); To create your first journey and use the sign-up event as the entry for a welcome series: [Create your first journey](/help/using/building-journeys/journey-gs.md)
 
 +++
 

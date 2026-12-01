@@ -63,21 +63,21 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For Orchestrated campaigns, which are not part of this comparison: Get started with Orchestrated campaigns (orchestrated/gs-orchestrated-campaigns.md)
-* For how unitary journeys ingest the event: Experience Platform ingestion (event/additional-steps-to-send-events-to-journey.md)
-* For ad-hoc audience composition in Orchestrated campaigns: Learn how to build your first rule (orchestrated/build-query.md)
-* For querying an enterprise data warehouse without importing sensitive data: Learn about Federated Audience Composition (audience/federated-audience-composition.md)
-* For wait activities and active listening in Journeys: Learn about wait activities (building-journeys/wait-activity.md)
-* For frequency capping in Journeys: Learn about journey capping (conflict-prioritization/journey-capping.md)
-* For percentage-based audience splitting in Journeys: Learn about percentage split (building-journeys/condition-activity.md)
-* For validating journey logic with test profiles before publishing: Learn about test mode (building-journeys/testing-the-journey.md)
-* For multi-surface inbound delivery in campaigns: Add multiple inbound actions (delivery/multiple-inbound-actions.md)
-* To start building Journeys: Get started with Journeys (building-journeys/journey.md)
-* To choose a journey type: Journey types: choose the right one (building-journeys/journey-types-selection.md)
-* To start building Action and API-triggered campaigns: Get started with Campaigns (campaigns/get-started-with-campaigns.md)
-* For Orchestrated campaigns channel availability: Channels in journeys & campaigns (channels/gs-channels.md)
-* For common journey questions: Journey FAQ (building-journeys/journey-faq.md)
-* For common Orchestrated campaigns questions: Orchestrated campaigns FAQ (orchestrated/orchestrated-campaigns-faq.md)
+* For Orchestrated campaigns, which are not part of this comparison: [Get started with Orchestrated campaigns](/help/using/orchestrated/gs-orchestrated-campaigns.md)
+* For how unitary journeys ingest the event: [Experience Platform ingestion](/help/using/event/additional-steps-to-send-events-to-journey.md)
+* For ad-hoc audience composition in Orchestrated campaigns: [Learn how to build your first rule](/help/using/orchestrated/build-query.md)
+* For querying an enterprise data warehouse without importing sensitive data: [Learn about Federated Audience Composition](/help/using/audience/federated-audience-composition.md)
+* For wait activities and active listening in Journeys: [Learn about wait activities](/help/using/building-journeys/wait-activity.md)
+* For frequency capping in Journeys: [Learn about journey capping](/help/using/conflict-prioritization/journey-capping.md)
+* For percentage-based audience splitting in Journeys: [Learn about percentage split](/help/using/building-journeys/condition-activity.md)
+* For validating journey logic with test profiles before publishing: [Learn about test mode](/help/using/building-journeys/testing-the-journey.md)
+* For multi-surface inbound delivery in campaigns: [Add multiple inbound actions](/help/using/delivery/multiple-inbound-actions.md)
+* To start building Journeys: [Get started with Journeys](/help/using/building-journeys/journey.md)
+* To choose a journey type: [Journey types: choose the right one](/help/using/building-journeys/journey-types-selection.md)
+* To start building Action and API-triggered campaigns: [Get started with Campaigns](/help/using/campaigns/get-started-with-campaigns.md)
+* For Orchestrated campaigns channel availability: [Channels in journeys & campaigns](/help/using/channels/gs-channels.md)
+* For common journey questions: [Journey FAQ](/help/using/building-journeys/journey-faq.md)
+* For common Orchestrated campaigns questions: [Orchestrated campaigns FAQ](/help/using/orchestrated/orchestrated-campaigns-faq.md)
 
 **Personas:**
 
@@ -87,7 +87,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** Follow the decision tree to choose the right approach for each use case.
-* **Next:** When you are ready to start building Journeys: Get started with Journeys (building-journeys/journey.md); When you are ready to start building Action and API-triggered campaigns: Get started with Campaigns (campaigns/get-started-with-campaigns.md)
+* **Next:** When you are ready to start building Journeys: [Get started with Journeys](/help/using/building-journeys/journey.md); When you are ready to start building Action and API-triggered campaigns: [Get started with Campaigns](/help/using/campaigns/get-started-with-campaigns.md)
 
 +++
 

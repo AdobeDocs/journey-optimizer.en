@@ -47,19 +47,19 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To learn about profiles and audiences: Learn about profiles and audiences (audience/get-started-profiles.md)
-* To build your first customer journey and configure channel actions: Build your first journey (building-journeys/journey-gs.md)
-* To explore offer decisioning: Explore offer decisioning (offers/get-started/starting-offer-decisioning.md)
-* To discover AI features: Discover AI features (start/ai-features.md)
-* To find the capability that fits your goal: Journey Optimizer use cases overview (start/ajo-use-case-guide.md)
-* For end-to-end, worked examples: journey use cases library (building-journeys/jo-use-cases.md)
-* To decide whether to use Journeys or Campaigns for your goal: Journeys vs Campaigns: choose the right approach (start/journeys-vs-campaigns.md)
-* For the permissions that the components and capabilities available in your environment depend on: permissions (administration/permissions.md)
-* For a detailed walkthrough of how Journey Optimizer and Adobe Experience Platform work together: Understanding Journey Optimizer (start/understanding-ajo.md)
-* For role-based quickstart guides for admins, marketers, and data engineers: Key steps to start (start/quick-start.md)
-* To learn how data is ingested, unified, and activated in Journey Optimizer: Get started with data management (data/gs-data.md)
-* To monitor campaign and journey performance in real time: Live reports (reports/live-report.md)
-* To see key terminology: Terminology (start/terminology.md)
+* To learn about profiles and audiences: [Learn about profiles and audiences](/help/using/audience/get-started-profiles.md)
+* To build your first customer journey and configure channel actions: [Build your first journey](/help/using/building-journeys/journey-gs.md)
+* To explore offer decisioning: [Explore offer decisioning](/help/using/offers/get-started/starting-offer-decisioning.md)
+* To discover AI features: [Discover AI features](/help/using/start/ai-features.md)
+* To find the capability that fits your goal: [Journey Optimizer use cases overview](/help/using/start/ajo-use-case-guide.md)
+* For end-to-end, worked examples: [journey use cases library](/help/using/building-journeys/jo-use-cases.md)
+* To decide whether to use Journeys or Campaigns for your goal: [Journeys vs Campaigns: choose the right approach](/help/using/start/journeys-vs-campaigns.md)
+* For the permissions that the components and capabilities available in your environment depend on: [permissions](/help/using/administration/permissions.md)
+* For a detailed walkthrough of how Journey Optimizer and Adobe Experience Platform work together: [Understanding Journey Optimizer](/help/using/start/understanding-ajo.md)
+* For role-based quickstart guides for admins, marketers, and data engineers: [Key steps to start](/help/using/start/quick-start.md)
+* To learn how data is ingested, unified, and activated in Journey Optimizer: [Get started with data management](/help/using/data/gs-data.md)
+* To monitor campaign and journey performance in real time: [Live reports](/help/using/reports/live-report.md)
+* To see key terminology: [Terminology](/help/using/start/terminology.md)
 
 **Personas:**
 
@@ -69,7 +69,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** Open the Journey Optimizer use cases overview to find the capability that fits your goal.
-* **Next:** To get started for your specific role with role-based quickstart guides for admins, marketers, and data engineers: Key steps to start (start/quick-start.md); To decide between Journeys and Campaigns for your goal: Journeys vs Campaigns: choose the right approach (start/journeys-vs-campaigns.md)
+* **Next:** To get started for your specific role with role-based quickstart guides for admins, marketers, and data engineers: [Key steps to start](/help/using/start/quick-start.md); To decide between Journeys and Campaigns for your goal: Journeys vs Campaigns: [choose the right approach](/help/using/start/journeys-vs-campaigns.md)
 
 +++
 

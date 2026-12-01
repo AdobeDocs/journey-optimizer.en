@@ -74,10 +74,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Understand what is in your package, and entitlement details: Packages and capabilities (start/ajo-packages.md)
-* See everything that shipped, and the full history and newest additions: Release notes (rn/release-notes.md)
-* See everything that shipped: 2026 release notes (rn/release-notes-2026.md)
-* Get started: Get started with Journey Optimizer (start/get-started.md)
+* Understand what is in your package, and entitlement details: [Packages and capabilities](/help/using/start/ajo-packages.md)
+* See everything that shipped, and the full history and newest additions: [Release notes](/help/using/rn/release-notes.md)
+* See everything that shipped: [2026 release notes](/help/using/rn/release-notes-2026.md)
+* Get started: [Get started with Journey Optimizer](/help/using/start/get-started.md)
 
 **Personas:**
 
@@ -89,7 +89,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner, Intermediate
 * **First minimal step:** Find the feature in the tab of its capability area and read its status, base offer, and Available since date.
 * **Success check:** The row of the feature lists its current lifecycle status, the base offer it applies to, the date it became available, and any notes.
-* **Next:** To check whether a feature is included in your license, which depends on your base offer and add-ons: Packages and capabilities (start/ajo-packages.md); To see the full history and the newest additions: Release notes (rn/release-notes.md)
+* **Next:** To check whether a feature is included in your license, which depends on your base offer and add-ons: [Packages and capabilities](/help/using/start/ajo-packages.md); To see the full history and the newest additions: [Release notes](/help/using/rn/release-notes.md)
 
 +++
 

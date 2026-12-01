@@ -60,25 +60,25 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* If you are new to Journey Optimizer: What is Journey Optimizer (start/get-started.md)
-* For the permissions that determine the available components and capabilities: permissions (administration/permissions.md)
-* For schemas, datasets, identities, and the data readiness checklist: Get started with data management (data/gs-data.md)
-* For channel setup: channel setup (configuration/get-started-configuration.md)
-* For unified customer profiles: unified customer profiles (audience/get-started-profiles.md)
-* For data privacy compliance before ingestion: privacy regulations (privacy/get-started-privacy.md)
-* To validate journey behavior before go-live: event triggers, journey conditions, and channel actions (building-journeys/journey-gs.md)
-* To load digital assets before launch: built-in asset library (integrations/assets.md)
-* For programmatic access as a Developer: Work with Journey Optimizer APIs (configuration/ajo-apis.md)
-* For the Administrator guide: Get started for administrators (start/path/administrator.md)
-* For the Data Engineer guide: Get started for data engineers (start/path/data-engineer.md)
-* For the Developer guide: Get started for developers (start/path/developer.md)
-* For the Marketer guide: Get started for marketers (start/path/marketer.md)
-* For practical examples and implementation patterns: Journey Use Cases Library (building-journeys/jo-use-cases.md)
-* To learn about AI, send-time optimization, and content generation: AI & Intelligent Features (start/ai-features.md)
-* To navigate Journey Optimizer: User Interface Guide (start/user-interface.md)
-* For the latest features, improvements, and fixes: Release Notes (rn/release-notes.md)
-* To track recent documentation changes: Documentation Updates (rn/documentation-updates.md)
-* To subscribe to email and in-product alerts for Journey Optimizer updates: Product Notifications (rn/releases.md)
+* If you are new to Journey Optimizer: [What is Journey Optimizer](/help/using/start/get-started.md)
+* For the permissions that determine the available components and capabilities: [permissions](/help/using/administration/permissions.md)
+* For schemas, datasets, identities, and the data readiness checklist: [Get started with data management](/help/using/data/gs-data.md)
+* For channel setup: [channel setup](/help/using/configuration/get-started-configuration.md)
+* For unified customer profiles: [unified customer profiles](/help/using/audience/get-started-profiles.md)
+* For data privacy compliance before ingestion: [privacy regulations](/help/using/privacy/get-started-privacy.md)
+* To validate journey behavior before go-live: [event triggers, journey conditions, and channel actions](/help/using/building-journeys/journey-gs.md)
+* To load digital assets before launch: [built-in asset library](/help/using/integrations/assets.md)
+* For programmatic access as a Developer: [Work with Journey Optimizer APIs](/help/using/configuration/ajo-apis.md)
+* For the Administrator guide: [Get started for administrators](/help/using/start/path/administrator.md)
+* For the Data Engineer guide: [Get started for data engineers](/help/using/start/path/data-engineer.md)
+* For the Developer guide: [Get started for developers](/help/using/start/path/developer.md)
+* For the Marketer guide: [Get started for marketers](/help/using/start/path/marketer.md)
+* For practical examples and implementation patterns: [Journey Use Cases Library](/help/using/building-journeys/jo-use-cases.md)
+* To learn about AI, send-time optimization, and content generation: [AI & Intelligent Features](/help/using/start/ai-features.md)
+* To navigate Journey Optimizer: [User Interface Guide](/help/using/start/user-interface.md)
+* For the latest features, improvements, and fixes: [Release Notes](/help/using/rn/release-notes.md)
+* To track recent documentation changes: [Documentation Updates](/help/using/rn/documentation-updates.md)
+* To subscribe to email and in-product alerts for Journey Optimizer updates: [Product Notifications](/help/using/rn/releases.md)
 
 **Personas:**
 
@@ -90,8 +90,8 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** Identify which customer scenarios you will address and prioritize them.
-* **Previous:** If you are new to Journey Optimizer: What is Journey Optimizer (start/get-started.md)
-* **Next:** When starting as a Data Engineer, to understand schemas, datasets, identities, and the full data setup checklist: Get started with data management (data/gs-data.md)
+* **Previous:** If you are new to Journey Optimizer: [What is Journey Optimizer](/help/using/start/get-started.md)
+* **Next:** When starting as a Data Engineer, to understand schemas, datasets, identities, and the full data setup checklist: [Get started with data management](/help/using/data/gs-data.md)
 
 +++
 

@@ -72,7 +72,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Describe the target audience or condition in plain language to create a new eligibility rule.
 * **Success check:** Coworker generates the PQL rule from the plain-language description.
-* **Previous:** Learn about Coworker skills across Journey Optimizer before using the Decisioning-specific skills: Work with AI (start/ai-features.md)
+* **Previous:** Learn about Coworker skills across Journey Optimizer before using the Decisioning-specific skills: [Work with AI](/help/using/start/ai-features.md)
 
 +++
 
