@@ -9,59 +9,54 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to add CSS selector and page head modifications to web pages using the Journey Optimizer non-visual editor, without installing a browser extension or loading the web designer.
+* **TL;DR:** Use the Adobe Journey Optimizer non-visual editor to add CSS selector and page head modifications to your web pages, in addition to the visual web designer.
 
 **Intents:**
 
-* Edit web content without installing a browser extension or loading the web designer
-* Switch off the Visual editor option to open the non-visual editor
-* Add a CSS Selector or Page head modification
-* Apply personalization to a modification through the personalization editor
-* Enable click tracking on a selected element
-* Switch back to the web designer while preserving modifications
+* Add a modification by selecting the CSS Selector or Page `<head>` modification type in the drop-down list of the non-visual editor.
+* Enter the content of a modification in the personalization editor, opened with the Add personalization button, and save it.
+* Display the details of a modification by selecting Info from the More actions button next to it, or delete it with Delete the modification.
+* Add another modification with the Add button on top of the Modifications pane.
+* Select any element of your website and track the clicks on that element, using the second icon on the left rail and the Add Component button to select a new action to track.
 
 **Glossary:**
 
-* **Non-visual editor**: An editor that adds CSS selector and page head modifications to web pages without installing a browser extension or loading the web designer *(product-specific)*
-* **CSS Selector**: A modification type that applies changes on a particular CSS selector *(product-specific)*
-* **Page `<head>`**: A modification type that applies changes to the page head *(product-specific)*
-* **Modifications pane**: The pane listing added modifications, the same one used in the web designer *(product-specific)*
-* **Click tracking**: Selecting any element of the website to track the clicks on it, enabled from the left rail *(product-specific)*
-
-**Guardrails:**
-
-* To open the non-visual editor, unselect the Visual editor option on the Edit content screen in the journey or campaign.
-* Two modification types are available: CSS Selector and Page head.
-* The non-visual editor can be used when you cannot, or are not allowed to, install browser extensions such as the Adobe Experience Cloud Visual Helper required to load pages in the web designer.
-* Switching to the web designer preserves all your modifications.
+* **Non-visual editor** *(product-specific)*: The editor that displays when you unselect the Visual editor option on the Edit content screen in the journey or campaign and select Add a modification. You add modifications using its left pane.
+* **Web designer** *(product-specific)*: The Journey Optimizer visual web designer, in which you load your web pages.
+* **Adobe Experience Cloud Visual Helper**: A browser extension that is required to load your pages in the web designer.
+* **Modifications pane** *(product-specific)*: The pane on top of which your first modification displays. It is the same as when using the web designer.
 
 **Terminology:**
 
-* Canonical name: non-visual editor — Acronym: n/a — variants: web non-visual editor
-* Synonyms: "web designer" = "visual editor"
-* Do not confuse: "non-visual editor" (no browser extension or web designer required) ≠ "web designer" (visual editor requiring the browser extension)
-* Do not confuse: "CSS Selector" (modification on a CSS selector) ≠ "Page head" (modification to the page head)
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
+* Canonical name: web designer — variants: visual web designer
 
 **FAQ:**
 
-* **Q: How do I open the non-visual editor?** — From the Edit content screen in the journey or campaign, unselect the Visual editor option, then click Add a modification.
-* **Q: What modification types can I add?** — CSS Selector and Page head.
-* **Q: Do I need a browser extension to use the non-visual editor?** — No, it lets you edit content without installing a browser extension or loading the web designer.
-* **Q: Can I track clicks on an element?** — Yes, select any element of your website and enable click tracking from the second icon on the left rail, using Add Component to select an action to track.
-* **Q: Will my modifications be kept if I switch to the web designer?** — Yes, all your modifications will be preserved.
+* **When can the non-visual editor be useful?** If you cannot, or are not allowed to, install browser extensions such as the Adobe Experience Cloud Visual Helper. You may also find it easier for applying modifications on a particular CSS selector, without the risk to modify other elements on a web page or to change the page structure.
+* **How do I start authoring with the non-visual editor?** From the Edit content screen in the journey or campaign, unselect the Visual editor option, then select Add a modification.
+* **Which modification types are available?** Two types are available, CSS Selector and Page `<head>`. They come with different options.
+* **Are my modifications preserved if I switch to the web designer?** Yes. You can switch to the web designer if desired, and all your modifications will be preserved.
+* **Where can I see the number of changes?** Select the arrow on top left of the screen to browse back to the journey or campaign edition screen, where you can see the current number of changes and add more modifications.
+
+**Related pages:**
+
+* For the visual editor of Journey Optimizer: [web designer](/help/using/web/web-visual-editor.md)
+* For the browser extension required to load your pages in the web designer: [Adobe Experience Cloud Visual Helper](/help/using/web/web-prerequisites.md)
+* For details on the CSS Selector and Page `<head>` modification types and the actions of the Modifications pane: [Manage web modifications](/help/using/web/manage-web-modifications.md)
+* For the personalization and authoring capabilities of the personalization editor: [Add personalization](/help/using/personalization/personalization-build-expressions.md)
+* For click tracking usage: [Monitor your web experiences](/help/using/web/monitor-web-experiences.md)
 
 **Personas:**
 
-* **marketer:** Can edit web content using the non-visual editor instead of the web designer, by unselecting the Visual editor option on the Edit content screen. Can add a CSS Selector or Page head modification, then manage it in the Modifications pane, viewing its Info or deleting it. Can select an element on the website and enable click tracking from the left rail to monitor web experiences. Where: "FAQ".
+* **marketer:** Can add modifications to web pages with the non-visual editor, selecting the CSS Selector or Page `<head>` modification type in the drop-down list. Can enter content in the personalization editor, opened with the Add personalization button, and save the changes. Can display the details of a modification by selecting Info from the More actions button, or delete it with Delete the modification. Can add another modification with the Add button on top of the Modifications pane. Can track the clicks on any selected element of the website, using the Add Component button to select a new action to track. Can switch to the web designer if desired, and all modifications will be preserved. Where: "Use the web non-visual editor".
 
 **Onboarding:**
 
 * **Level:** Experienced
-* **First minimal step:** Unselect the Visual editor option on the Edit content screen in the journey or campaign.
-* **Success check:** The non-visual editor displays and you can add your first modification using the left pane.
-* **Previous:** Cannot install the Adobe Experience Cloud Visual Helper required for the web designer: Web channel prerequisites (web/web-prerequisites.md); To compare with the visual web designer editor: Edit content using the web designer (web/web-visual-editor.md)
-* **Next:** To manage CSS Selector or Page head modifications in the Modifications pane: Manage web modifications (web/manage-web-modifications.md); To monitor click tracking on web experiences: Monitor your web experiences (web/monitor-web-experiences.md)
+* **First minimal step:** From the Edit content screen in the journey or campaign, unselect the Visual editor option.
+* **Success check:** Your first modification displays on top of the Modifications pane.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: d9cbddb1 -->
+<!-- ai-section-version: 1 | source-hash: 388cb17f -->

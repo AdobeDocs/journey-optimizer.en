@@ -9,57 +9,56 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to monitor live web experiences in Journey Optimizer by checking the web reports and setting up click tracking on specific page elements.
+* **TL;DR:** This page explains how to monitor live web experiences in Adobe Journey Optimizer by checking the web reports and by using click tracking in the web designer to count the clicks on specific elements of a website.
 
 **Intents:**
 
-* Check the Web tab of the Journey report and Campaign report for a live web experience
-* Compare metrics such as impressions, click rate, and engagements
-* Set up click tracking on any element of a web page from the web designer
-* Add labels to tracked elements to find them in the reports
-* Remove click tracking from an element
-* Review the number of clicks per element once the campaign is live
+* Check the Web tab of the Journey report and of the Campaign report once a web experience is live, to compare elements such as the number of impressions, click rate and number of engagements with the web page.
+* Track the clicks on any element of a website from the web designer, by selecting the element and choosing Click track element from the contextual menu.
+* Add a meaningful label to each tracked element to manage all tracked elements and find them easily in the reports.
+* Remove click tracking on an element by selecting the corresponding delete icon.
+* Check the number of clicks for each tracked element in the campaign web live report and in the Customer Journey Analytics report once the campaign is live.
 
 **Glossary:**
 
-* **Click tracking**: A web designer capability that tracks clicks on any selected element of a website so the number of clicks appears in the web reports *(product-specific)*
-* **Click track element**: The contextual menu option used to start tracking clicks on a selected element *(product-specific)*
-* **Click track pane**: The left pane where tracked actions automatically display and are managed *(product-specific)*
-* **Web reports**: The Web tab of the Journey report and Campaign report showing metrics such as impressions, click rate, and engagements *(product-specific)*
-
-**Guardrails:**
-
-* Web reports are available once the web experience is live.
-* Any item on the page, clickable or not, can be selected for click tracking.
-* Add a meaningful label to each tracked element to manage them and find them easily in the reports.
-* The number of clicks per element is available in the reports once the campaign is live.
+* **Click tracking** *(product-specific)*: A web designer capability that lets you select any element of a website and track the clicks on that element, so that the number of clicks on that element displays in the web reports.
+* **Click track pane** *(product-specific)*: The pane on the left of the web designer where each tracked action automatically displays and where all tracked actions are listed.
+* **CSS selector field** *(product-specific)*: The field of a tracked element that shows information to locate the selected element.
 
 **Terminology:**
 
-* Canonical name: click tracking — Acronym: n/a — variants: click track element, Click track pane
-* Synonyms: "web reports" = "Web tab of the Journey report and Campaign report"
-* Do not confuse: "Click track element" (contextual menu option to track clicks) ≠ "click rate" (a metric shown in the web reports)
-* Do not confuse: campaign web "live report" ≠ "Customer Journey Analytics report" (both used to check clicks per element once the campaign is live)
+* Canonical name: Customer Journey Analytics — Acronym: CJA
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
 
 **FAQ:**
 
-* **Q: Where do I check web experience performance?** — In the Web tab of the Journey report and Campaign report, once the web experience is live.
-* **Q: What metrics can I compare in the web reports?** — Elements such as the number of impressions, click rate, and number of engagements with your web page.
-* **Q: How do I set up click tracking?** — Select an element in the page, choose Click track element from the contextual menu, and add a meaningful label; the tracked action displays in the Click track pane.
-* **Q: Can I track a non-clickable element?** — Yes, any item, clickable or not, can be selected for click tracking.
-* **Q: How do I remove click tracking from an element?** — Select the corresponding delete icon.
+* **Where can I check how a live web experience performs?** In the Web tab of the Journey report and of the Campaign report, where you can compare elements such as the number of impressions, click rate and number of engagements with the web page.
+* **Can I track clicks on an element that is not clickable?** Yes. Any item, clickable or not, can be selected for click tracking.
+* **How do I track the clicks on an element of my website?** In the web designer, select the element in the page and choose Click track element from the contextual menu. The corresponding tracked action automatically displays in the Click track pane on the left.
+* **Can I track several elements?** Yes. You can repeat the steps to select as many elements as you need for click tracking; the corresponding actions are all listed on the left pane.
+* **Where do I see the number of clicks for each tracked element?** Once your campaign is live, in the campaign web live report and in the Customer Journey Analytics report.
+
+**Examples:**
+
+* Click tracking use case: if the web reports show that many users click an element that is not actually clickable, you may want to add a link to that element.
+
+**Related pages:**
+
+* To check the Web tab of the journey report for a live web experience: [Journey report](/help/using/reports/journey-global-report-cja-web.md)
+* To check the Web tab of the campaign report, including the number of clicks for each tracked element: [Campaign report](/help/using/reports/campaign-global-report-cja-web.md)
+* To check the number of clicks for each tracked element in the campaign web live report: [live report](/help/using/reports/campaign-live-report.md)
 
 **Personas:**
 
-* **marketer:** Can check the Web tab of the Journey report and Campaign report to compare impressions, click rate and engagements once live. Can select any element, choose Click track element, and add a label to track clicks in the web reports. The page states that any item, clickable or not, can be selected for click tracking. Where: "Use click tracking".
+* **marketer:** Can check the Web tab of the Journey report once the web experience is live. Can check the Web tab of the Campaign report once the web experience is live. Can select any element of a website in the web designer and choose Click track element from the contextual menu. Can add a meaningful label to each tracked element to find it easily in the reports. Can remove click tracking on an element by selecting the corresponding delete icon. Can check the number of clicks for each element in the campaign web live report once the campaign is live. The page states that any item, clickable or not, can be selected. Where: "Use click tracking".
 
 **Onboarding:**
 
 * **Level:** Beginner, Intermediate
 * **First minimal step:** Select an element in your page and choose Click track element from the contextual menu.
 * **Success check:** The corresponding tracked action automatically displays in the Click track pane on the left.
-* **Next:** Your web experience is live and you want to check the Web tab of the Journey report: Journey report (reports/journey-global-report-cja-web.md); Your campaign is live and you want to check the number of clicks for each element: Campaign live report (reports/campaign-live-report.md)
+* **Next:** Once your campaign is live, to check the number of clicks for each element in the campaign web live report: [live report](/help/using/reports/campaign-live-report.md); Once your campaign is live, to check the number of clicks for each element in the Customer Journey Analytics report: [Customer Journey Analytics report](/help/using/reports/campaign-global-report-cja-web.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: cd87fbf2 -->
+<!-- ai-section-version: 1 | source-hash: befbb539 -->
