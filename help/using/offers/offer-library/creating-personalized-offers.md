@@ -50,7 +50,7 @@ topic_v2:
 
 Before creating an offer, make sure that you created:
 
-* A **placement** in which the offer will be displayed. See [Create placements](../offer-library/creating-placements.md)
+* A **placement** in which the offer will be displayed. See [Create placements](../offer-library/creating-placements.md).
 * If you want to add an eligibility condition: a **decision rule** that will define the condition under which the offer will be presented. See [Create decision rules](../offer-library/creating-decision-rules.md).
 * One or several **collection qualifiers** (previously known as "tags") that you may want to associate to the offer. See [Create collection qualifiers](../offer-library/creating-tags.md).
 
@@ -88,7 +88,7 @@ To create an **offer**, follow these steps:
 
     ![](../assets/create_offer.png)
 
-1. Specify the offer's name as well as its start and end date and time. Outside of these dates, the offer won't be selected by the Decisioning engine.
+1. Specify the offer's name as well as its start and end date and time. Outside of these dates, the offer will not be selected by the Decisioning engine.
 
     >[!NOTE]
     >
@@ -98,17 +98,17 @@ To create an **offer**, follow these steps:
 
     >[!CAUTION]
     >
-    >Updating the start/end dates can have an impact on capping. [Learn more](add-constraints.md#capping-change-date)
+    >Updating the start/end dates can have an impact on capping. [Learn more](add-constraints.md#capping-change-date).
 
 1. You can also associate one or several existing **[!UICONTROL collection qualifiers]** to the offer, allowing you to search and organize the Offer Library more easily. [Learn more](creating-tags.md).
 
 1. The **[!UICONTROL Offer attributes]** section allows you to associate key-value pairs with the offer for reporting and analysis purposes.
 
-1. To assign custom or core data usage labels to the offer, select **[!UICONTROL Manage access]**. [Learn more about Object Level Access Control (OLAC)](../../administration/object-based-access.md)
+1. To assign custom or core data usage labels to the offer, select **[!UICONTROL Manage access]**. [Learn more about Object Level Access Control (OLAC)](../../administration/object-based-access.md).
 
     ![](../assets/offer_manage-access.png)
 
-1. Add representations to define where your offer will display in the message. [Learn more](add-representations.md)
+1. Add representations to define where your offer will display in the message. [Learn more](add-representations.md).
 
     When personalizing representation content, only certain functions are supported—see [Supported functions in the personalization editor](personalization-editor-supported-functions.md).
 
@@ -118,7 +118,7 @@ To create an **offer**, follow these steps:
     >
     >The size of an offer including all its representations cannot exceed 300KB.
 
-1. Add constraints to set the conditions for the offer to be displayed. [Learn more](add-constraints.md)
+1. Add constraints to set the conditions for the offer to be displayed. [Learn more](add-constraints.md).
 
     >[!NOTE]
     >
@@ -128,7 +128,7 @@ To create an **offer**, follow these steps:
 
     ![](../assets/offer-constraints-example.png)
 
-1. Review and save the offer. [Learn more](#review)
+1. Review and save the offer. [Learn more](#review).
 
 ## Review the offer {#review}
 
@@ -187,7 +187,7 @@ You can also delete or change the status of multiple offers at the same time by 
 
 ![](../assets/offer_multiple-selection.png)
 
-If you want to change the status of several offers whith different statuses, only the relevant statuses will be changed.
+If you want to change the status of several offers with different statuses, only the relevant statuses will be changed.
 
 ![](../assets/offer_change-status.png)
 

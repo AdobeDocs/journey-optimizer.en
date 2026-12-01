@@ -65,7 +65,7 @@ Below are the schema requirements you need to implement into your JavaScript cod
 
 >[!NOTE]
 >
->Decision events do not need to be sent in as Decision management will generate these events automatically and put them in the **[!UICONTROL ODE DecisionEvents]** dataset<!--to check--> that is auto-generated.
+>Decision events do not need to be sent in as Decision Management will generate these events automatically and put them in the **[!UICONTROL ODE DecisionEvents]** dataset<!--to check--> that is auto-generated.
 
 ## Track impressions {#track-impressions}
 

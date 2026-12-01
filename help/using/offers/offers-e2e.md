@@ -47,7 +47,7 @@ level_v2:
 >
 >Not sure which capability you are using? [Learn about Decisioning](../experience-decisioning/gs-experience-decisioning.md).
 
-This section presents an end-to-end example to show how to configure offers and use them in a email, based on a decision you previously created.
+This section presents an end-to-end example to show how to configure offers and use them in an email, based on a decision you previously created.
 
 ## Main steps {#main-steps}
 

@@ -67,7 +67,7 @@ For more information on Custom upload audiences, refer to the sections:
 
 ## Use a custom upload audience as eligibility criteria {#eligibilty}
 
-You can use a Custom upload audience as eligibility criteria at both the offer or decision level. Once added, these criteria can exclude offers or collections of offers from eligibility. Here are the various locations where you can leverage Custom upload audiences to refine offers and decisions eligibility:
+You can use a Custom upload audience as eligibility criteria at both the offer and decision level. Once added, these criteria can exclude offers or collections of offers from eligibility. Here are the various locations where you can leverage Custom upload audiences to refine offers and decisions eligibility:
 
 * Create a decision rule using a Custom upload audience:
 
@@ -96,7 +96,7 @@ You can use a Custom upload audience as eligibility criteria at both the offer o
 
 Custom upload audiences can also be used to personalize the content of offer representations by referencing data from the CSV file. [Learn how to add representations to an offer](../offers/offer-library/add-representations.md)
 
-To leverage a Custom upload audience's attributes for personalization, you first need to add the custom audience as a constraint. To do this, while authoring an offer, in the **Add Constraints** step, add the audience as constraints or select a rule leveraging the Custom upload audience.
+To leverage a Custom upload audience's attributes for personalization, you first need to add the custom audience as a constraint. To do this, while authoring an offer, in the **Add Constraints** step, add the audience as a constraint or select a rule leveraging the Custom upload audience.
 
 ![Custom upload audience constraint options](assets/csv-offer.png)
 

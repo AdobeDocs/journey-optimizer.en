@@ -79,7 +79,7 @@ Use the **[!UICONTROL Components]** menu to create and manage components that ar
 
 ## Overview {#overview}
 
-When you are new to [!DNL decision management], the **[!UICONTROL Overview]** tab guides you through the main steps needed to start building your first offer decision. Follow the on-screen steps to start creating placements, offers, and collections. Once you are done with these first steps, you are prompted to created offer decisions.
+When you are new to [!DNL decision management], the **[!UICONTROL Overview]** tab guides you through the main steps needed to start building your first offer decision. Follow the on-screen steps to start creating placements, offers, and collections. Once you are done with these first steps, you are prompted to create offer decisions.
 
 >[!NOTE]
 >
@@ -97,7 +97,7 @@ Click the **[!UICONTROL View all]** button to access the offer, collection, or d
 
 Use the **search bar** to find a specific item.
 
-**Filters** can also be accessed by clicking the filter icon on the top left of the list. They allows you to filter the displayed elements according to different criteria. You can, for example, filter the placements that have been created for the email communication channel and image-type contents.
+**Filters** can also be accessed by clicking the filter icon on the top left of the list. They allow you to filter the displayed elements according to different criteria. You can, for example, filter the placements that have been created for the email communication channel and image-type contents.
 
 ![](../assets/filters.png)
 
@@ -119,7 +119,7 @@ In the different lists, select an element to display an information pane that wi
 
 The offers and decisions lists also allow you to perform bulk actions on several elements. To do this, select the desired offers or decisions, then select the action you want to perform from the information pane. 
 
-Note that you can also duplicate an existing offer or decisions in order to create a copy with the **[!UICONTROL Draft]** status. This can be performed either from the information pane or from an offer or a decision's detailed view.
+Note that you can also duplicate an existing offer or decision in order to create a copy with the **[!UICONTROL Draft]** status. This can be performed either from the information pane or from an offer or a decision's detailed view.
 
 ## Offers and decisions change logs {#changes-logs}
 

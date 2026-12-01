@@ -265,14 +265,14 @@ Here is the list of all the fields that can be used in the **[!UICONTROL Decisio
 
     **Field:** function
     **Title:** Scoring Function
-    **Description:** A reference to a function that computes a numerical score for this decision option. Decision options will then be ordered (ranked) by that score. The value of this property is the URI (@id) of the function to be invoked with on option at a time. See schema https://ns.adobe.com/experience/decisioning/function.
+    **Description:** A reference to a function that computes a numerical score for this decision option. Decision options will then be ordered (ranked) by that score. The value of this property is the URI (@id) of the function to be invoked with one option at a time. See schema https://ns.adobe.com/experience/decisioning/function.
     **Type:** string
 
-* Order Evaluation Type**
+* Order Evaluation Type
 
     **Field:** orderEvaluationType
     **Title:** Order Evaluation Type
-    **Description:** Specifies which order evaluation mechanism is used, static priority of the decision options, a scoring function that calculates a  numeric value for every option or an AI model that receives a list to order it.
+    **Description:** Specifies which order evaluation mechanism is used, static priority of the decision options, a scoring function that calculates a numeric value for every option or an AI model that receives a list to order it.
     **Type:** string
     **Possible values:** "static", "scoringFunction", "rankingStrategy"
 
@@ -280,7 +280,7 @@ Here is the list of all the fields that can be used in the **[!UICONTROL Decisio
 
     **Field:** rankingStrategy
     **Title:** Ranking Strategy
-    **Description:** A reference to a strategy that ranks a list of decision option. Decision options will be returned in an ordered list. The value of this property is the URI (@id) of the function to be invoked with on option at a time. See schema https://ns.adobe.com/experience/decisioning/rankingStrategy.
+    **Description:** A reference to a strategy that ranks a list of decision options. Decision options will be returned in an ordered list. The value of this property is the URI (@id) of the function to be invoked with one option at a time. See schema https://ns.adobe.com/experience/decisioning/rankingStrategy.
     **Type:** string
 
 +++

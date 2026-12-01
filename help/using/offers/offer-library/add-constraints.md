@@ -147,7 +147,7 @@ When you select audiences or decision rules, you can see information on the esti
 
 To apply a constraint, you can restrict the selection of offers to the members of one or several **Adobe Experience Platform audiences**, or you can use a **decision rule**, both solutions corresponding to different usages.
 
-Basically, the output of an audience is a list of profiles, whereas a decision rule is a function executed on demand against a single profile during the decisioning process. The difference between those two usages are detailed below.
+Basically, the output of an audience is a list of profiles, whereas a decision rule is a function executed on demand against a single profile during the decisioning process. The difference between those two usages is detailed below.
 
 * **Audiences**
 
@@ -293,7 +293,7 @@ Each hub region is associated with one or more edge regions. Frequency capping r
 * If there is a matching rule, the profile's frequency capping counter is incremented.
 * Otherwise, no counter is created for the profile, and the frequency capping rule does not apply. Consequently, the profile will continue to receive personalized offers even if the capping threshold is exceeded, regardless of how long you wait between requests.
  
-For instance, let's consider your Organization's hub region as *NLD2*, and you are sending a decisioning request from Europe (*IRL1* edge region). In this scenario, the decisioning request will increment the profile's counter, as the rules are available in the (Ireland) *IRL1* region. However, if the decisioning request originates from a region like Japan (*JPN3*), which is not an edge region tied to (Netherland) *NLD2* hub region, no counter will be created, and the frequency capping rules will not be enforced.
+For instance, let us consider your Organization's hub region as *NLD2*, and you are sending a decisioning request from Europe (*IRL1* edge region). In this scenario, the decisioning request will increment the profile's counter, as the rules are available in the (Ireland) *IRL1* region. However, if the decisioning request originates from a region like Japan (*JPN3*), which is not an edge region tied to (Netherlands) *NLD2* hub region, no counter will be created, and the frequency capping rules will not be enforced.
 
 Likewise, if your Organization's hub region is *VA7*, the rules are only available in its associated edge regions (for example, *VA6* and *OR2*). Edge Decisioning requests routed to an edge region outside this set, such as *IRL1* or an edge region in India, do not enforce frequency capping.
 

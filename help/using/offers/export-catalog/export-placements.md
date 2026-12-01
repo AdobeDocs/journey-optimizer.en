@@ -116,7 +116,7 @@ Here is the list of all the fields that can be used in the **[!UICONTROL Decisio
 
 +++
 
-+++_experience > decisioning > contentTypes > MIME Media Type
++++ _experience > decisioning > contentTypes > MIME Media Type
 
 **Title:** MIME Media Type
 **Description:** A constraint for the media type of the components that is expected in that placement. There could be more than one media type possible for one component such as different image format.

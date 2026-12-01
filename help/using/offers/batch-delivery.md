@@ -58,13 +58,13 @@ Before configuring a job request, make sure you have created:
 
 * **A dataset** in Adobe Experience Platform. This dataset will be used to store the decision result using the "ODE DecisionEvents" schema. Learn more in the [Datasets documentation](https://experienceleague.adobe.com/docs/experience-platform/catalog/datasets/overview.html).
 
-* **An audience** in Adobe Experience Platform. The audience should be evaluated and then updated. Learn how to update audience membership evaluation in the [Segmentation Service documentation](https://www.adobe.com/go/segmentation-overview-en)
+* **An audience** in Adobe Experience Platform. The audience should be evaluated and then updated. Learn how to update audience membership evaluation in the [Segmentation Service documentation](https://www.adobe.com/go/segmentation-overview-en).
 
     >[!NOTE]
     >
     >A batch job runs off of the profile snapshot that occurs once a day. Batch decisioning caps the frequency and always loads profiles from the most recent snapshot. Please expect to wait up to 24 hours after you create an audience before you try the batch decisioning API.
 
-* **A decision** in Adobe Journey Optimizer. [Learn how to create a decision](offer-activities/create-offer-activities.md)
+* **A decision** in Adobe Journey Optimizer. [Learn how to create a decision](offer-activities/create-offer-activities.md).
 
 >[!IMPORTANT]
 >
@@ -116,15 +116,15 @@ Once a job request has been created, the batch job goes through multiple statuse
 >To make sure you are getting the latest information on a job request's status, use the ellipsis button next to the job to refresh it.
 
 1. **[!UICONTROL Queued]**: The job request has been created and has entered the processing queue. Up to 5 batch jobs can be run at a time per dataset. Any other batch requests with the same output dataset are added to the queue. A queued job is picked up to process once the previous job has finished running. 
-1. **[!UICONTROL Processing]**: The job request is being processed
-1. **[!UICONTROL Ingesting]**: The job request has been executed, result data are being ingested in the selected dataset,
+1. **[!UICONTROL Processing]**: The job request is being processed.
+1. **[!UICONTROL Ingesting]**: The job request has been executed, result data are being ingested in the selected dataset.
 1. **[!UICONTROL Completed]**: The job request has been executed and the result data are now stored into the selected dataset.
 
     >[!NOTE]
     >
-    >You can access the dataset where results of a job are stored by clicking its name in jobs list.
+    >You can access the dataset where results of a job are stored by clicking its name in the jobs list.
 
-If an error occurs while the job request is being executed, it will get the **[!UICONTROL Error]** status. Try duplicating the batch job in order to create a new request. [Learn how to duplicate a batch job](#duplicate)
+If an error occurs while the job request is being executed, it will get the **[!UICONTROL Error]** status. Try duplicating the batch job in order to create a new request. [Learn how to duplicate a batch job](#duplicate).
 
 ### Batch job processing time
 

@@ -55,11 +55,11 @@ For a full end-to-end example showing how to configure offers, use them in a dec
 
 Before starting to create offers, you must define several components that you will use in your offers.
 
-1. [Create placements](creating-placements.md), which are containers that will be used to showcase your offers. You can, for example, create a placement that will be dedicated to offers in the image format only, and situated to the top of your messages.
+1. [Create placements](creating-placements.md), which are containers that will be used to showcase your offers. You can, for example, create a placement that will be dedicated to offers in the image format only, and situated at the top of your messages.
 
 1. [Create decision rules](creating-decision-rules.md) that will specify the conditions under which the offers will be presented.
 
-1. [Create collection qualifiers](creating-tags.md) (previously known as "tags") that you will associate to the offers, allowing you to easily organize and search them into the library.
+1. [Create collection qualifiers](creating-tags.md) (previously known as "tags") that you will associate to the offers, allowing you to easily organize and search them in the library.
 
 1. If you want to define rules that will determine which offer should be presented first for a given placement (rather than taking into account the offers' priority scores), you can [create a ranking formula](../ranking/create-ranking-formulas.md).
 

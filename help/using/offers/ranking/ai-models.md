@@ -68,7 +68,7 @@ For example, you can select an AI model for the email channel and another one fo
 
 >[!IMPORTANT]
 >
->Currently AI models are not supported in Journey Optimizer authored channels.
+>Currently, AI models are not supported in Journey Optimizer authored channels.
 
 ➡️ [Discover this feature in video](#video)
 
@@ -84,7 +84,7 @@ Two types of AI models are available in [!DNL Journey Optimizer]:
 
 * **Auto-optimization models** aim to serve offers that maximize the return (KPIs) set by business clients. These KPIs could be in the form of conversion rates, revenue, etc. At this point, Auto-optimization focuses on optimizing offer clicks with offer conversion as our target. Auto-optimization is non-personalized and optimizes based on "global" performance of the offers. [Learn more](auto-optimization-model.md)
 
-* **Personalized optimization models** allow you to define business goals and utilizes customer data to train business-oriented models to serve personalized offers and maximize KPIs. [Learn more](personalized-optimization-model.md)
+* **Personalized optimization models** allow you to define business goals and utilize customer data to train business-oriented models to serve personalized offers and maximize KPIs. [Learn more](personalized-optimization-model.md)
 
 ## Creating an AI model {#create-ai-model}
 

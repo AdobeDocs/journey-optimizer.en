@@ -205,7 +205,7 @@ For instance, let's say the customer has an offer for a discount on ice cream. I
 
 ## View simulation results {#simulation-results}
 
-Once you added a decision scope and selected a test profile, you can view the results.
+Once you have added a decision scope and selected a test profile, you can view the results.
 
 1. Click **[!UICONTROL View results]**.
 

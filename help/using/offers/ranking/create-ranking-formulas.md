@@ -138,7 +138,7 @@ if( offer.characteristics.get("city") = homeAddress.city, offer.rank.priority * 
 if( offer.selectionConstraint.endDate occurs <= 24 hours after now, offer.rank.priority * 3, offer.rank.priority)
 ```
 
-### Boost offers based on the customers propensity to purchase the product being offered
+### Boost offers based on the customer's propensity to purchase the product being offered
 
 You can boost the score for an offer based on a customer propensity score.
 
@@ -180,7 +180,7 @@ in if(score.isNotNull(), score, offer.rank.priority)
 
 ### Boost offers based on context data {#context-data}
 
-[!DNL Journey Optimizer] allows you to boost certain offers based on the context data being passed in the call. For example, if the `contextData.weather=hot` is passed, the priority of all offers with `attribute=hot` must be boosted. Detailed information on how to pass context data using the **Edge Decisioning** and **Decisioning** APIs, refer to [this section](../context-data.md)
+[!DNL Journey Optimizer] allows you to boost certain offers based on the context data being passed in the call. For example, if the `contextData.weather=hot` is passed, the priority of all offers with `attribute=hot` must be boosted. For detailed information on how to pass context data using the **Edge Decisioning** and **Decisioning** APIs, refer to [this section](../context-data.md)
 
 Note that when using the **Decisioning** API, the context data is added to the profile element in the request body, such as in the example below.
 
@@ -210,7 +210,7 @@ Here are examples illustrating how to use context data in ranking formulas to bo
 
 >[!NOTE]
 >
->In the Edge Decisiohning API examples, replace `<OrgID>` with your Organization Tenant ID.
+>In the Edge Decisioning API examples, replace `<OrgID>` with your Organization Tenant ID.
 
 +++Boost the offer priority by 10 if the channel from context data matches customer's preferred channel
 
