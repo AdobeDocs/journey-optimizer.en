@@ -9,53 +9,66 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page introduces Adobe Experience Manager Content Fragments in Journey Optimizer and explains how their author and publish lifecycle determines which fragments are available for journeys and campaigns.
+* **TL;DR:** Integrating Adobe Experience Manager as a Cloud Service and Adobe Experience Manager Managed Service with Adobe Journey Optimizer lets you use AEM Content Fragments in journeys and campaigns, and the Content Fragment lifecycle across the Author tier and the Publish tier determines which fragments are available in Journey Optimizer.
 
 **Intents:**
 
-* Understand how Adobe Experience Manager Content Fragments become available in journeys and campaigns
-* Learn the Content Fragment lifecycle across the Author and Publish tiers
-* Identify which Content Fragment statuses Journey Optimizer surfaces
-* Understand support for Adobe Experience Manager Managed Service and as a Cloud Service
+* Use AEM Content Fragments in journeys and campaigns by integrating Adobe Experience Manager as a Cloud Service or Adobe Experience Manager Managed Service with Adobe Journey Optimizer.
+* Set up an Adobe Experience Manager Managed Service integration: contact your Adobe Managed Services representative for instance setup, then configure Adobe Experience Manager repository access to add your Managed Services repository.
+* Understand which Content Fragments Journey Optimizer surfaces, based on their lifecycle stage.
+* Make changes made to a Content Fragment after publication available in Journey Optimizer by republishing the Content Fragment.
 
 **Glossary:**
 
-* **Content Fragment**: Adobe Experience Manager content used in Journey Optimizer journeys and campaigns *(product-specific)*
-* **Author tier**: The tier where content is created and managed, where fragments can have statuses such as New, Draft, Published, Modified, or Unpublished *(product-specific)*
-* **Publish tier**: The tier where a copy of a published Content Fragment is created and exposed through a public, unauthenticated endpoint *(product-specific)*
+* **Author tier** *(product-specific)*: The Adobe Experience Manager tier on which content is created and managed.
+* **Publish tier** *(product-specific)*: The Adobe Experience Manager tier on which a copy of a Content Fragment is created when the Content Fragment is published, exposed through a public, unauthenticated endpoint.
 
 **Guardrails:**
 
-* For Adobe Experience Manager Managed Service, integration supports Author and Publish tiers on AEM Long Term Support (LTS) SP2; real-time updates from Adobe Experience Manager are not available in this release.
-* For Healthcare customers, the integration is enabled only upon licensing the Journey Optimizer Healthcare Shield and Adobe Experience Manager Enhanced Security add-on offerings.
 * Journey Optimizer surfaces only Published or Modified Content Fragments and always uses the latest published version.
-* Changes made after publication are not reflected in Journey Optimizer until the Content Fragment is republished.
-* The New, Draft, Published, Modified, and Unpublished statuses apply only on the Author tier.
+* Any changes made to a Content Fragment after publication are not reflected in Journey Optimizer until the Content Fragment is republished.
+* For Adobe Experience Manager as a Cloud Service, Journey Optimizer supports integration with both the Author tier and the Publish tier.
+* For Adobe Experience Manager Managed Service, the integration supports the Author and Publish tiers on AEM Long Term Support (LTS) SP2.
+* For Adobe Experience Manager Managed Service, real-time updates from Adobe Experience Manager are not available in this release.
+
+**Prerequisites and permissions:**
+
+* For Healthcare customers, the integration is enabled only upon licensing the Journey Optimizer Healthcare Shield and Adobe Experience Manager Enhanced Security add-on offerings.
+
+**Applicability:**
+
+* Content Fragment statuses such as New, Draft, Published, Modified, or Unpublished: apply only on the Author tier, where they support content creation and review.
 
 **Terminology:**
 
-* Canonical name: Adobe Experience Manager Content Fragment — Acronym: AEM Content Fragment — variants: Content Fragment, AEM CF
-* Synonyms: "as a Cloud Service" = "Adobe Experience Manager as a Cloud Service"
-* Do not confuse: "Author tier" (content creation and review, statuses New/Draft/Published/Modified/Unpublished) ≠ "Publish tier" (public, unauthenticated endpoint copy)
+* Canonical name: Adobe Experience Manager — Acronym: AEM — variants: Experience Manager
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
+* Canonical name: AEM Long Term Support — Acronym: LTS
+* Canonical name: AEM Content Fragments — variants: Content Fragments, Content Fragment, Adobe Experience Manager content fragments, fragments
 
 **FAQ:**
 
-* **Q: Which Content Fragments appear in Journey Optimizer?** — Only Published or Modified Content Fragments, and Journey Optimizer always uses the latest published version.
-* **Q: Are edits made after publication reflected automatically?** — No; changes made after publication are not reflected in Journey Optimizer until the Content Fragment is republished.
-* **Q: What does Managed Service integration support?** — Author and Publish tiers on AEM Long Term Support (LTS) SP2; real-time updates are not available in this release.
-* **Q: What statuses can a fragment have on the Author tier?** — New, Draft, Published, Modified, or Unpublished; these statuses apply only on the Author tier.
+* **Which Adobe Experience Manager services can be integrated with Adobe Journey Optimizer to use AEM Content Fragments?** Adobe Experience Manager as a Cloud Service and Adobe Experience Manager Managed Service.
+* **Which Content Fragments does Journey Optimizer surface?** Journey Optimizer surfaces only Published or Modified Content Fragments and always uses the latest published version.
+* **Are changes made to a Content Fragment after publication reflected in Journey Optimizer?** Not until the Content Fragment is republished.
+* **Are real-time updates from Adobe Experience Manager available for Adobe Experience Manager Managed Service?** No, real-time updates from Adobe Experience Manager are not available in this release.
+* **How do I add my Managed Services repository?** Contact your Adobe Managed Services representative for instance setup, then configure Adobe Experience Manager repository access.
+* **Is the integration available for Healthcare customers?** For Healthcare customers, the integration is enabled only upon licensing the Journey Optimizer Healthcare Shield and Adobe Experience Manager Enhanced Security add-on offerings.
+
+**Related pages:**
+
+* To add your Managed Services repository: configure Adobe Experience Manager repository access (integrations/aem-admin-settings.md)
 
 **Personas:**
 
-* **marketer:** Can use AEM Content Fragments in journeys and campaigns by integrating Adobe Experience Manager as a Cloud Service or Adobe Experience Manager Managed Service with Adobe Journey Optimizer. The page states that Journey Optimizer surfaces only Published or Modified Content Fragments and always uses the latest published version. Where: "Content Fragment lifecycle".
+* **marketer:** Can use AEM Content Fragments in journeys and campaigns by integrating Adobe Experience Manager as a Cloud Service or Adobe Experience Manager Managed Service with Adobe Journey Optimizer. The page states that Journey Optimizer surfaces only Published or Modified Content Fragments and always uses the latest published version. Where: "FAQ".
 
 **Onboarding:**
 
 * **Level:** Beginner
-* **First minimal step:** Configure Adobe Experience Manager repository access to add your Managed Services repository.
-* **Success check:** Only Published or Modified Content Fragments appear in Journey Optimizer, using the latest published version.
-* **Next:** Configure Adobe Experience Manager repository access to add your Managed Services repository: Configure AEM Repository Settings (integrations/aem-admin-settings.md)
+* **First minimal step:** For Adobe Experience Manager Managed Service, contact your Adobe Managed Services representative for instance setup.
+* **Next:** To add your Managed Services repository after the instance setup by your Adobe Managed Services representative: configure Adobe Experience Manager repository access (integrations/aem-admin-settings.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 5ad3b83f -->
+<!-- ai-section-version: 1 | source-hash: a3552160 -->

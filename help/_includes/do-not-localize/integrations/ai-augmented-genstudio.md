@@ -9,59 +9,80 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to integrate GenStudio for Performance Marketing with Journey Optimizer to export email templates, generate on-brand content variations with AI, and import them back into the Email Designer for use in email campaigns and experiments.
+* **TL;DR:** The GenStudio for Performance Marketing integration with Journey Optimizer lets you export a Journey Optimizer HTML email template to GenStudio, create on-brand email variations with AI prompts, and import them back into the Email Designer, for example to test them in a content experiment.
 
 **Intents:**
 
-* Export an HTML template from Journey Optimizer to GenStudio using Export HTML from the More button
-* Create email variations in GenStudio with AI prompts
-* Import GenStudio experiences back into Journey Optimizer with Import HTML
-* Filter and select GenStudio experiences by criteria such as products, personas, brands, or colors
-* Create content experiment treatments from multiple GenStudio variations
-* Track treatment performance with the experimentation campaign report
+* Export a Journey Optimizer HTML template from the Email Designer of an email in a journey or campaign by selecting Export HTML from the More button, and upload it into GenStudio for Performance Marketing.
+* Use the uploaded template in GenStudio to create several email variations with AI prompts and save them.
+* Import a GenStudio experience into the Email Designer of an email in a campaign by selecting Import HTML and the Adobe GenStudio for Performance Marketing button, selecting an experience with Use, and selecting the destination folder.
+* Filter the GenStudio experiences on several criteria such as products, personas, brands, or colors.
+* Create several treatments with Create experiment from the campaign summary page, each importing a different GenStudio email variation.
+* Track how the campaign treatments perform with the experimentation campaign report and interpret the results of the experiment.
 
 **Glossary:**
 
-* **GenStudio for Performance Marketing**: A generative AI-first application for creating on-brand ads and emails that integrates with Journey Optimizer for the email channel *(product-specific)*
-* **ContentHub**: GenStudio's centralized asset location, powered by Adobe Experience Manager Assets, used to organize, store, and retrieve digital assets *(product-specific)*
-* **Compatibility mode**: The import mode for GenStudio experiences created without a Journey Optimizer template, which may have limited editing functionality *(product-specific)*
-* **Collaborator role**: The minimum GenStudio user role required to use the integration features *(product-specific)*
+* **GenStudio for Performance Marketing** *(product-specific)*: A generative AI-first application that lets marketing teams create their own ads and emails to drive personalized marketing campaigns that adhere to your brand standards.
+* **ContentHub** *(product-specific)*: The GenStudio asset location, powered by Adobe Experience Manager Assets, used to organize, store, and retrieve all digital assets in one centralized location.
 
 **Guardrails:**
 
-* This capability is available for the email channel only.
+* The GenStudio for Performance Marketing integration is available for the email channel only.
+* The integration is currently unavailable for organizations using the Healthcare Shield or Privacy and Security Shield add-on offerings.
+* GenStudio experiences created from a Journey Optimizer template are imported directly into the Email Designer with full editing capabilities.
+* GenStudio experiences created without a Journey Optimizer template are imported into compatibility mode, which may have limited editing functionality.
+
+**Prerequisites and permissions:**
+
 * Your organization must have an active license for GenStudio for Performance Marketing.
 * GenStudio for Performance Marketing and Adobe Journey Optimizer must belong to the same IMS organization.
-* Users must have at least the Collaborator role or higher in GenStudio to use the integration features.
-* The integration is unavailable for organizations using the Healthcare Shield or Privacy and Security Shield add-on offerings.
-* GenStudio experiences created without a Journey Optimizer template are imported into compatibility mode, which may have limited editing functionality.
+* Users must have at least the Collaborator role or higher in GenStudio for Performance Marketing to use the integration features.
 
 **Terminology:**
 
-* Canonical name: GenStudio for Performance Marketing — Acronym: n/a — variants: GenStudio, Adobe GenStudio for Performance Marketing
-* Do not confuse: "Export HTML" (Journey Optimizer template to GenStudio) ≠ "Import HTML" (GenStudio experiences back into Journey Optimizer)
-* Do not confuse: experiences created from a Journey Optimizer template (imported with full editing capabilities) ≠ experiences created without a template (imported into compatibility mode)
+* Canonical name: Adobe GenStudio for Performance Marketing — variants: GenStudio for Performance Marketing, GenStudio
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
 
 **FAQ:**
 
-* **Q: Which channels does the GenStudio integration support?** — The email channel only; support for additional channels may be added in future releases.
-* **Q: Is the integration available for all customers?** — No; it is currently unavailable for organizations using the Healthcare Shield or Privacy and Security Shield add-on offerings.
-* **Q: Can I edit GenStudio content after importing it?** — Yes; you can use the Email Designer's content editing tools and add personalization fields.
-* **Q: What happens to experiences created without a Journey Optimizer template?** — They are imported into compatibility mode rather than directly into the Email Designer with full editing.
-* **Q: How does GenStudio maintain brand consistency?** — It uses AI-powered brand checks and applies your uploaded brand standards to all content variations created in the platform.
+* **Can I use the GenStudio integration for channels other than email?** Currently, the GenStudio for Performance Marketing integration is available for the email channel only.
+* **Is the GenStudio integration available for all Journey Optimizer customers?** The integration is currently unavailable for organizations using the Healthcare Shield or Privacy and Security Shield add-on offerings.
+* **Can I edit GenStudio content after importing it into Journey Optimizer?** Yes. You can use the Email Designer content editing tools and add personalization fields to further customize your email content.
+* **What happens to GenStudio experiences created without a Journey Optimizer template?** They are imported into compatibility mode, while GenStudio experiences created from a Journey Optimizer template are imported directly into the Email Designer.
+* **Can I test multiple GenStudio email variations in Journey Optimizer?** Yes. You can create several content treatments by importing different GenStudio email variations and use content experimentation to test which variation performs best with your audience.
+* **How does GenStudio ensure brand consistency?** GenStudio uses AI-powered brand checks to ensure all generated content adheres to your brand standards and guidelines. When you upload templates that include your brand elements, GenStudio applies these standards to all content variations created within the platform.
+
+**Examples:**
+
+* Product launch campaigns: generate multiple email variants for product announcements in GenStudio, test them with different audience segments, and scale the winning version across your customer base.
+* Holiday and seasonal promotions: produce time-sensitive campaign content at scale using GenStudio templates.
+* A/B testing at scale: create numerous content variations in GenStudio and systematically test them in Journey Optimizer.
+* Multi-segment personalization: generate tailored content for different customer personas in GenStudio, then deploy each variation to its corresponding segment in Journey Optimizer.
+
+**Related pages:**
+
+* To access the content of an email in a journey or campaign and open the Email Designer: Get started with email design (email/get-started-email-design.md)
+* To add an email to a campaign: add an email (email/create-email.md)
+* To go through the Edit content screen of the campaign email: Edit content screen (email/create-email.md)
+* For GenStudio experiences created without a Journey Optimizer template: compatibility mode (email/existing-content.md)
+* To edit the imported email: email content editing tools (email/content-from-scratch.md)
+* To add personalization to the imported email: personalization fields (personalization/personalize.md)
+* To use experimentation from the campaign summary page: Learn how to create a content experiment (content-management/content-experiment.md)
+* To activate the campaign: activate (campaigns/review-activate-campaign.md)
+* To track how the campaign treatments are performing: experimentation campaign report (reports/campaign-global-report-cja-experimentation.md)
+* To interpret the results of the experiment: Get started with content experiments (content-management/get-started-experiment.md)
 
 **Personas:**
 
-* **marketer:** Can export a Journey Optimizer email template using Export HTML from the More button and import GenStudio experiences using Import HTML. Can filter experiences by products, personas, brands, or colors, then select one and select Use. The page states that this capability is available for the email channel only. Where: "Use the GenStudio integration".
+* **marketer:** Can export a Journey Optimizer HTML template by selecting Export HTML from the More button in the Email Designer, then upload it into GenStudio for Performance Marketing. Can use this template in GenStudio to create several email variations with AI prompts and save them. Can import a GenStudio experience by selecting Import HTML and the Adobe GenStudio for Performance Marketing button on the Email Designer home page. Can filter the GenStudio experiences on criteria such as products, personas, brands, or colors, select an experience with Use, and select the destination folder. Can create several treatments from Create experiment on the campaign summary page, each importing another GenStudio email variation. The page states that GenStudio experiences created without a Journey Optimizer template are imported into compatibility mode, which may have limited editing functionality. Where: "Use the GenStudio integration".
 
 **Onboarding:**
 
 * **Level:** Beginner, Intermediate
-* **First minimal step:** Access the content of your email in a journey or campaign in Journey Optimizer.
+* **First minimal step:** In the Email Designer, select Export HTML from the More button.
 * **Success check:** The selected content displays in the Email Designer.
-* **Previous:** Access the content of your email in a journey or campaign before exporting it to GenStudio: Design emails (email/get-started-email-design.md); Add an email to a campaign before importing GenStudio experiences: Create an email (email/create-email.md)
-* **Next:** Create an experiment with the imported GenStudio email variations: Create a Content Experiment (content-management/content-experiment.md); Activate the campaign after saving your changes: Review and activate an Action campaign (campaigns/review-activate-campaign.md)
+* **Next:** To activate the campaign once you have saved your changes: activate (campaigns/review-activate-campaign.md); After running the experiment, to track how your campaign treatments are performing: experimentation campaign report (reports/campaign-global-report-cja-experimentation.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 73d12992 -->
+<!-- ai-section-version: 1 | source-hash: 11285902 -->
