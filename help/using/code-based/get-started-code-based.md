@@ -171,3 +171,4 @@ The key steps to create and deliver a code-based experience are as follows.
 * **[Code-based experiences tutorials](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/channels/code-based-experience-channel/create-a-code-based-experience-campaign){target="_blank"}** - Explore step-by-step video tutorials on code-based features and best practices.
 
 
+{{$include /help/_includes/do-not-localize/code-based/ai-augmented-get-started-code-based.md}}

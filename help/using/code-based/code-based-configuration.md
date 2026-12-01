@@ -214,3 +214,5 @@ To define the code-based experience configuration settings for other platforms (
    >[!NOTE]
    >
    >When adding multiple URIs, the content is delivered to all the listed components.
+
+{{$include /help/_includes/do-not-localize/code-based/ai-augmented-code-based-configuration.md}}

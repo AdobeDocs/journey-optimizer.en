@@ -185,3 +185,5 @@ The **[!UICONTROL Code-based experience summary]** graph shows the evolution of 
 TBC: The **[!UICONTROL Interactions by element]** table details the main information relative to your visitors' engagement with the various elements on your apps/pages.
 +++
 -->
+
+{{$include /help/_includes/do-not-localize/code-based/ai-augmented-publish-code-based.md}}

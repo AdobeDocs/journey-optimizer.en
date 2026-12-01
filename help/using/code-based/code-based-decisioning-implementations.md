@@ -328,3 +328,4 @@ Learn how to use decisioning in Journey Optimizer to personalize content offers 
 Learn how to configure the Web SDK and use decisioning with code-based experiences to personalize offers using real-time weather data and contextual information in [this tutorial](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/introduction){target="_blank"}.
 
 
+{{$include /help/_includes/do-not-localize/code-based/ai-augmented-code-based-decisioning-implementations.md}}

@@ -189,3 +189,5 @@ Now as soon as your developer makes an API or SDK call to fetch content for the 
 The video below shows how to create a code-based experience campaign, configure its properties, test, and publish it.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3428868/?quality=12&learn=on)
+
+{{$include /help/_includes/do-not-localize/code-based/ai-augmented-create-code-based.md}}

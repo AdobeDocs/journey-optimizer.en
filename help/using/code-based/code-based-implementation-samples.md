@@ -401,3 +401,5 @@ To help you get started with implementing code-based experiences, refer to the c
 
 * **Decisioning implementation**: To learn how to implement decisioning capabilities on a code-based campaign, follow [this use case tutorial](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/decisioning/experience-decisioning/experience-decisioning-uc){target="_blank"}.
 -->
+
+{{$include /help/_includes/do-not-localize/code-based/ai-augmented-code-based-implementation-samples.md}}

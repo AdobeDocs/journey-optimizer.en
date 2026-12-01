@@ -278,3 +278,5 @@ You will be able to easily edit the form fields from a code-based experience jou
 Learn how to add editable fields to code-based experience channel content templates.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3463990/?learn=on&#x26;enablevpops)
+
+{{$include /help/_includes/do-not-localize/code-based/ai-augmented-code-based-form-fields.md}}

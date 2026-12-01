@@ -125,3 +125,5 @@ This is why, when creating a [code-based experience channel configuration](code-
 * For **[!UICONTROL Web]**, **[!UICONTROL iOS]** and **[!UICONTROL Android]** platforms, you need to enter the **URL/app ID** and a **location or path** to compose the surface. Learn more about configuring code-based experiences for [web](code-based-configuration.md#web) and [mobile](code-based-configuration.md#mobile) platforms
 
 * If the platform is **[!UICONTROL Other]**, you need to enter the full **surface URI**, like in the examples [above](#surface-uri). Learn more about configuring code-based experiences for [other](code-based-configuration.md#other) platforms
+
+{{$include /help/_includes/do-not-localize/code-based/ai-augmented-code-based-surface.md}}

@@ -108,3 +108,4 @@ Learn how to add datasets for reporting in [this section](../reports/reporting-c
 >
 >The dataset is used read-only by the [!DNL Journey Optimizer] reporting system and does not affect data collection or data ingestion.
 
+{{$include /help/_includes/do-not-localize/code-based/ai-augmented-code-based-prerequisites.md}}
