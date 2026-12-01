@@ -57,7 +57,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To add your Managed Services repository: configure Adobe Experience Manager repository access (integrations/aem-admin-settings.md)
+* To add your Managed Services repository: [configure Adobe Experience Manager repository access](/help/using/integrations/aem-admin-settings.md)
 
 **Personas:**
 
@@ -67,7 +67,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** For Adobe Experience Manager Managed Service, contact your Adobe Managed Services representative for instance setup.
-* **Next:** To add your Managed Services repository after the instance setup by your Adobe Managed Services representative: configure Adobe Experience Manager repository access (integrations/aem-admin-settings.md)
+* **Next:** To add your Managed Services repository after the instance setup by your Adobe Managed Services representative: [configure Adobe Experience Manager repository access](/help/using/integrations/aem-admin-settings.md)
 
 +++
 

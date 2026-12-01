@@ -57,12 +57,12 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To learn more about the Adobe Experience Manager Assets integration: Journey Optimizer + Adobe Experience Manager Assets (integrations/assets.md)
-* To learn more about the Adobe Experience Manager fragments integration: Journey Optimizer + Adobe Experience Manager fragments (integrations/aem-fragments.md)
-* To learn more about the Adobe Experience Manager Dynamic Media integration: Journey Optimizer + Adobe Experience Manager Dynamic Media (integrations/aem-dynamic.md)
-* To learn more about the Adobe Stock integration: Journey Optimizer + Stock (integrations/stock.md)
-* To learn more about the Adobe Express integration: Journey Optimizer + Adobe Express (integrations/express.md)
-* To learn more about the GenStudio for Performance Marketing integration: Journey Optimizer + GenStudio for Performance Marketing (integrations/genstudio.md)
+* To learn more about the Adobe Experience Manager Assets integration: [Journey Optimizer + Adobe Experience Manager Assets](/help/using/integrations/assets.md)
+* To learn more about the Adobe Experience Manager fragments integration: [Journey Optimizer + Adobe Experience Manager fragments](/help/using/integrations/aem-fragments.md)
+* To learn more about the Adobe Experience Manager Dynamic Media integration: [Journey Optimizer + Adobe Experience Manager Dynamic Media](/help/using/integrations/aem-dynamic.md)
+* To learn more about the Adobe Stock integration: [Journey Optimizer + Stock](/help/using/integrations/stock.md)
+* To learn more about the Adobe Express integration: [Journey Optimizer + Adobe Express](/help/using/integrations/express.md)
+* To learn more about the GenStudio for Performance Marketing integration: [Journey Optimizer + GenStudio for Performance Marketing](/help/using/integrations/genstudio.md)
 
 **Personas:**
 
@@ -72,7 +72,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** Access your Image settings from the Email Designer and select Edit in Adobe Express.
-* **Next:** To learn more about the Adobe Express integration: Journey Optimizer + Adobe Express (integrations/express.md); To learn more about the Adobe Experience Manager Assets integration: Journey Optimizer + Adobe Experience Manager Assets (integrations/assets.md)
+* **Next:** To learn more about the Adobe Express integration: [Journey Optimizer + Adobe Express](/help/using/integrations/express.md); To learn more about the Adobe Experience Manager Assets integration: [Journey Optimizer + Adobe Experience Manager Assets](/help/using/integrations/assets.md)
 
 +++
 

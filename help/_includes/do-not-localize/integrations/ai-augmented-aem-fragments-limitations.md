@@ -65,8 +65,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Choose the variation when you insert the fragment in Journey Optimizer.
 * **Success check:** After a successful update, changes are typically available within about 5 minutes for unitary journeys and in the next batch for batch use cases.
-* **Previous:** Journey Optimizer integrates with the Adobe Experience Manager Author and Publish tiers: AEM Content Fragments (integrations/aem-fragments-gs.md)
-* **Next:** Check the Adobe Experience Manager repository configuration and credentials: Configure AEM Repository Settings (integrations/aem-admin-settings.md)
+* **Previous:** Journey Optimizer integrates with the Adobe Experience Manager Author and Publish tiers: [AEM Content Fragments](/help/using/integrations/aem-fragments-gs.md)
+* **Next:** Check the Adobe Experience Manager repository configuration and credentials: [Configure AEM Repository Settings](/help/using/integrations/aem-admin-settings.md)
 
 +++
 

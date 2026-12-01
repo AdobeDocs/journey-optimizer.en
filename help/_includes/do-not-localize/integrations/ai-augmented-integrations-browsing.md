@@ -58,8 +58,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Access your campaign content and select Add personalization from your Text or HTML Components.
 * **Success check:** The corresponding Reference path value is then automatically inserted into the integration parameter.
-* **Previous:** Link a Browsing integration to a parameter on a Standard integration: Create Standard integrations (integrations/integrations-create.md)
-* **Next:** Learn more about the Text or HTML components used for personalization: Use Email Designer content components (email/content-components.md); Troubleshoot issues with Browsing or Standard integrations: Frequently asked questions about Integrations (integrations/vendor-integration-faq.md)
+* **Previous:** Link a Browsing integration to a parameter on a Standard integration: [Create Standard integrations](/help/using/integrations/integrations-create.md)
+* **Next:** Learn more about the Text or HTML components used for personalization: [Use Email Designer content components](/help/using/email/content-components.md); Troubleshoot issues with Browsing or Standard integrations: [Frequently asked questions about Integrations](/help/using/integrations/vendor-integration-faq.md)
 
 +++
 

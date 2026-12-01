@@ -67,13 +67,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For an overview of what Integrations do: Learn more on the Integrations overview (integrations/integrations.md)
-* For creating and configuring an integration, authentication types, response payload mapping, test connection and activation: Learn more on creating an integration (integrations/integrations.md)
-* For personalization with Integrations in message content: Learn more on personalization with Integrations (integrations/integrations.md)
-* For supported channels, response formats and retrieval versus listing APIs: Learn more on supported channels (integrations/integrations.md)
-* For Integrations permissions: Learn more on Integrations permissions (integrations/integrations.md)
-* For vendor integration examples and procedures: Learn more on vendor integration examples (integrations/vendor-integration.md)
-* For Fragments: Learn more on Fragments (integrations/aem-fragments-gs.md)
+* For an overview of what Integrations do: [Learn more on the Integrations overview](/help/using/integrations/integrations.md)
+* For vendor integration examples and procedures: [Learn more on vendor integration examples](/help/using/integrations/vendor-integration.md)
+* For Fragments: [Learn more on Fragments](/help/using/integrations/aem-fragments-gs.md)
 
 **Personas:**
 

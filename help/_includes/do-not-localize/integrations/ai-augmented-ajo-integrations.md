@@ -59,20 +59,20 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the built-in data source that retrieves data from Real-time Customer Profile: Adobe Experience Platform data source (datasource/adobe-experience-platform-data-source.md)
-* For the Customer Journey Analytics integration: Journey Optimizer + Customer Journey Analytics (reports/cja-ajo.md)
-* For the Adobe Analytics integration: Journey Optimizer + Analytics (event/about-analytics.md)
-* For the Adobe Experience Manager Assets integration: Use Assets in Journey Optimizer (integrations/assets.md)
-* For AEM Content Fragments in email content: AEM Content Fragments (integrations/aem-fragments.md)
-* For approved dynamic media renditions: Dynamic media (integrations/aem-dynamic.md)
-* For the Adobe Stock integration: Journey Optimizer + Stock (integrations/stock.md)
-* For the Adobe Express integration: Journey Optimizer + Adobe Express (integrations/express.md)
-* For the GenStudio for Performance Marketing integration: Journey Optimizer + GenStudio for Performance Marketing (integrations/genstudio.md)
-* For Adobe Intelligent Services and Customer AI: Journey Optimizer + Adobe Intelligent Services (integrations/intelligent-services.md)
-* For the Marketo Engage custom action: Journey Optimizer + Marketo Engage (action/marketo-engage.md)
-* For the Action category of the journey palette: Get started with journey activities (building-journeys/about-journey-activities.md)
-* For configuring custom actions: custom actions (action/about-custom-action-configuration.md)
-* For using external data sources to define a connection to a third-party system: External data sources (datasource/external-data-sources.md)
+* For the built-in data source that retrieves data from Real-time Customer Profile: [Adobe Experience Platform data source](/help/using/datasource/adobe-experience-platform-data-source.md)
+* For the Customer Journey Analytics integration: [Journey Optimizer + Customer Journey Analytics](/help/using/reports/cja-ajo.md)
+* For the Adobe Analytics integration: [Journey Optimizer + Analytics](/help/using/event/about-analytics.md)
+* For the Adobe Experience Manager Assets integration: [Use Assets in Journey Optimizer](/help/using/integrations/assets.md)
+* For AEM Content Fragments in email content: [AEM Content Fragments](/help/using/integrations/aem-fragments.md)
+* For approved dynamic media renditions: [Dynamic media](/help/using/integrations/aem-dynamic.md)
+* For the Adobe Stock integration: [Journey Optimizer + Stock](/help/using/integrations/stock.md)
+* For the Adobe Express integration: [Journey Optimizer + Adobe Express](/help/using/integrations/express.md)
+* For the GenStudio for Performance Marketing integration: [Journey Optimizer + GenStudio for Performance Marketing](/help/using/integrations/genstudio.md)
+* For Adobe Intelligent Services and Customer AI: [Journey Optimizer + Adobe Intelligent Services](/help/using/integrations/intelligent-services.md)
+* For the Marketo Engage custom action: [Journey Optimizer + Marketo Engage](/help/using/action/marketo-engage.md)
+* For the Action category of the journey palette: [Get started with journey activities](/help/using/building-journeys/about-journey-activities.md)
+* For configuring custom actions: [custom actions](/help/using/action/about-custom-action-configuration.md)
+* For using external data sources to define a connection to a third-party system: [External data sources](/help/using/datasource/external-data-sources.md)
 
 **Personas:**
 
@@ -84,7 +84,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Use custom actions to connect a third-party system to your journey.
 * **Success check:** Once configured, custom actions appear in the left palette of your journey in the Action category.
-* **Next:** To learn more about custom actions: custom actions (action/about-custom-action-configuration.md); To use a dedicated custom action to sync person and custom object data from your journeys into Marketo Engage: Journey Optimizer + Marketo Engage (action/marketo-engage.md)
+* **Next:** To learn more about custom actions: [custom actions](/help/using/action/about-custom-action-configuration.md); To use a dedicated custom action to sync person and custom object data from your journeys into Marketo Engage: [Journey Optimizer + Marketo Engage](/help/using/action/marketo-engage.md)
 
 +++
 

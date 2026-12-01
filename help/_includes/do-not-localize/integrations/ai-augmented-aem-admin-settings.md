@@ -52,7 +52,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For authoring and selection tasks in Journey Optimizer once the repository is configured: Work with Experience Manager Content Fragments (integrations/aem-fragments.md)
+* For authoring and selection tasks in Journey Optimizer once the repository is configured: [Work with Experience Manager Content Fragments](/help/using/integrations/aem-fragments.md)
 
 **Personas:**
 
@@ -63,7 +63,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Access Administration > Channels > AEM Integration and select Create configuration.
 * **Success check:** When you save this configuration, Journey Optimizer stores it for that repository in the current sandbox. You can then use that repository and its settings when browsing and selecting content in the Content Advisor selector.
-* **Next:** When the repository is configured, for authoring and selection tasks in Journey Optimizer: Work with Experience Manager Content Fragments (integrations/aem-fragments.md)
+* **Next:** When the repository is configured, for authoring and selection tasks in Journey Optimizer: [Work with Experience Manager Content Fragments](/help/using/integrations/aem-fragments.md)
 
 +++
 

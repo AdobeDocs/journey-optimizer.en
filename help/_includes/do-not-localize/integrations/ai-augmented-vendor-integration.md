@@ -114,9 +114,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To follow the integration setup referenced in the vendor procedures (all except Stensul): Work with Integrations (integrations/integrations.md)
-* After you activate the Adobe Target Recommendations integration, to add it to content: add the integration in content authoring (integrations/integrations-personalization.md)
-* After you activate the Adobe Target Recommendations integration, to use its data in templates: use Adobe Target data in message templates (integrations/integrations-personalization.md)
+* To follow the integration setup referenced in the vendor procedures (all except Stensul): [Work with Integrations](/help/using/integrations/integrations.md)
+* After you activate the Adobe Target Recommendations integration, to add it to content: [add the integration in content authoring](/help/using/integrations/integrations-personalization.md)
 
 **Personas:**
 
@@ -126,8 +125,8 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** In Journey Optimizer, go to Configurations > Manage, then select Create Integration.
-* **Previous:** As the first step of each vendor procedure except Stensul, follow the integration setup: Work with Integrations (integrations/integrations.md)
-* **Next:** After you activate the Adobe Target Recommendations integration, to add it in content authoring: add the integration in content authoring (integrations/integrations-personalization.md); After you activate the Adobe Target Recommendations integration, to use Adobe Target data in message templates: use Adobe Target data in message templates (integrations/integrations-personalization.md)
+* **Previous:** As the first step of each vendor procedure except Stensul, follow the integration setup: [Work with Integrations](/help/using/integrations/integrations.md)
+* **Next:** After you activate the Adobe Target Recommendations integration, to add it in content authoring: [add the integration in content authoring](/help/using/integrations/integrations-personalization.md); After you activate the Adobe Target Recommendations integration, to use Adobe Target data in message templates: [use Adobe Target data in message templates](/help/using/integrations/integrations-personalization.md)
 
 +++
 

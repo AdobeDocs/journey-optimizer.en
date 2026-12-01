@@ -83,9 +83,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For more information on content components: Use Email Designer content components (email/content-components.md)
-* To learn more about personalization: Personalize content in Journey Optimizer (personalization/personalize.md)
-* To apply conditional content and generate different variants of the content: Create dynamic content (personalization/dynamic-content.md)
+* For more information on content components: [Use Email Designer content components](/help/using/email/content-components.md)
+* To learn more about personalization: [Personalize content in Journey Optimizer](/help/using/personalization/personalize.md)
+* To apply conditional content and generate different variants of the content: [Create dynamic content](/help/using/personalization/dynamic-content.md)
 
 **Personas:**
 

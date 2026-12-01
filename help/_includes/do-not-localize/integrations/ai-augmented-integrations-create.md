@@ -68,8 +68,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To link a Browsing integration to a Standard integration with Enable browsing: Create Browsing integrations (integrations/integrations-browsing.md)
-* For integrations troubleshooting: Integrations troubleshooting FAQ (integrations/vendor-integration-faq.md)
+* To link a Browsing integration to a Standard integration with Enable browsing: [Create Browsing integrations](/help/using/integrations/integrations-browsing.md)
+* For integrations troubleshooting: [Integrations troubleshooting FAQ](/help/using/integrations/vendor-integration-faq.md)
 
 **Personas:**
 
@@ -80,8 +80,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Navigate to the Configurations section in the left menu, select Manage from the Integrations card, then select Create Integration.
 * **Success check:** Send test connection reports that the connection succeeded, and you can select Use as response payload to copy the response body into the Response payload field.
-* **Previous:** To create the active Browsing integration that Enable browsing links to a Standard integration: Create Browsing integrations (integrations/integrations-browsing.md)
-* **Next:** For integrations troubleshooting: Integrations troubleshooting FAQ (integrations/vendor-integration-faq.md)
+* **Previous:** To create the active Browsing integration that Enable browsing links to a Standard integration: [Create Browsing integrations](/help/using/integrations/integrations-browsing.md)
+* **Next:** For integrations troubleshooting: [Integrations troubleshooting FAQ](/help/using/integrations/vendor-integration-faq.md)
 
 +++
 

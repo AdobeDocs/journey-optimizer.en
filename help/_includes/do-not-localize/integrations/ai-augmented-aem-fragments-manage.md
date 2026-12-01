@@ -47,7 +47,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For working with Content Fragments in Journey Optimizer: Work with Adobe Experience Manager Content Fragments (integrations/aem-fragments.md)
+* For working with Content Fragments in Journey Optimizer: [Work with Adobe Experience Manager Content Fragments](/help/using/integrations/aem-fragments.md)
 
 **Personas:**
 
