@@ -62,7 +62,7 @@ Use [!DNL Journey Optimizer] to deliver the best offer and experience to your cu
 
 Decision management makes personalization easy with a central library of marketing offers and a decision engine that applies rules and constraints to rich, real-time profiles created by Adobe Experience Platform to help you send your customers the right offer at the right time.
 
-The Decision Management capability consists in two main components:
+The Decision Management capability consists of two main components:
 
 * The **Centralized Offer Library** which is the interface where you create and manage the different elements that compose your offers, and define their rules and constraints.
 * The **Offer Decision Engine** which leverages Adobe Experience Platform data and Real-time Customer profiles, along with the Offer Library, in order to select the right time, customers and channels to which offers will be delivered.
@@ -113,7 +113,7 @@ Decision Management capabilities and integration with Adobe Experience Platform 
 
 Permissions to access and use decisioning capabilities are managed using the [Adobe Admin Console](https://helpx.adobe.com/enterprise/managing/user-guide.html){target="_blank"}. 
 
-To grant access to the  Decision Management functionality, you need to create a **[!UICONTROL Product profile]** and assign the corresponding permissions to your users. Learn more about managing [!DNL Journey Optimizer] users and permissions in [this section](../../administration/permissions.md).
+To grant access to the Decision Management functionality, you need to create a **[!UICONTROL Product profile]** and assign the corresponding permissions to your users. Learn more about managing [!DNL Journey Optimizer] users and permissions in [this section](../../administration/permissions.md).
 
 The permissions specific to Decision Management are listed in [this section](../../administration/high-low-permissions.md#decisions-permissions).
 
@@ -141,13 +141,13 @@ You can find below the list of the main concepts you will work with when using D
 
 * **Personalized Offers**: A personalized offer is a customizable marketing message based on eligibility rules and constraints.
 
-* **Placements**: A placement is the location and or context in which an offer appears for an end-user.
+* **Placements**: A placement is the location and/or context in which an offer appears for an end-user.
 
 * **Priority**: Priority is used to rank offers that meet all constraints, such as eligibility, calendar, and capping.
 
 * **Representations**: A representation is information used by a channel, such as location or language to display an offer.
 
-## How-to videos{#video}
+## How-to videos {#video}
 
 ### What is decision management? {#what-is-offer-decisioning}
 
@@ -160,3 +160,5 @@ The video below provides an introduction to Decision Management key capabilities
 The video below shows how to use Decision Management to define and manage your offers and leverage real-time customer data.
 
 >[!VIDEO](https://video.tv.adobe.com/v/326841?quality=12&learn=on)
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-get-started-starting-offer-decisioning.md}}

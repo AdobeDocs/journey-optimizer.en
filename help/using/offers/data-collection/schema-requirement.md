@@ -65,7 +65,7 @@ Below are the schema requirements you need to implement into your JavaScript cod
 
 >[!NOTE]
 >
->Decision events do not need to be sent in as Decision management will generate these events automatically and put them in the **[!UICONTROL ODE DecisionEvents]** dataset<!--to check--> that is auto-generated.
+>Decision events do not need to be sent in as Decision Management will generate these events automatically and put them in the **[!UICONTROL ODE DecisionEvents]** dataset<!--to check--> that is auto-generated.
 
 ## Track impressions {#track-impressions}
 
@@ -147,3 +147,5 @@ For custom events, the schema used in the dataset must also have the **[!UICONTR
 >* POST /ee/v2/collect
 >
 >If you are using the [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/home.html){target="_blank"} or [Adobe Experience Platform Mobile SDK](https://experienceleague.adobe.com/docs/platform-learn/data-collection/mobile-sdk/overview.html){target="_blank"}, the connection is made automatically.
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-data-collection-schema-requirement.md}}

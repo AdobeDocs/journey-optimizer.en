@@ -55,7 +55,7 @@ Unlike non-personalized ranking which optimizes based on the global performance 
 
 ## Use cases and benefits {#use-cases}
 
-Personalized optimization is well suited to decisioning scenarios where different customers respond differently to the available offers and where the catalog of offers is meaningfully differentiated and doesn't change often. Common use cases include:
+Personalized optimization is well suited to decisioning scenarios where different customers respond differently to the available offers and where the catalog of offers is meaningfully differentiated and does not change often. Common use cases include:
 
 * **Next-best-offer selection**: choosing which of several competing offers or promotions to present to each customer in real time.
 * **Content personalization**: choosing which piece of content (e.g. banner, creative) or message for each customer across web, mobile, email, and other channels.
@@ -175,13 +175,13 @@ At initialization, no model has trained yet, so 100% of traffic goes to the unif
 In order to maximize the advantage of using personalized optimization, there are some key assumptions and limitations to be aware of.
 
 * **Offers are different enough so that users will have different preferences among the offers in consideration**. If offers are too similar, a resulting model will have less impact as the responses are seemingly random.
-For example, if a bank has two credit cards offers with the only difference being color, then it may not matter which card is recommended, but if each card has different terms, this provides rationale for why certain customers would choose one and provide enough difference between offers to build a more impactful model.
+For example, if a bank has two credit card offers with the only difference being color, then it may not matter which card is recommended, but if each card has different terms, this provides rationale for why certain customers would choose one and provide enough difference between offers to build a more impactful model.
 * **User traffic composition is stable**. If user traffic composition changes dramatically during model training and predicting, model performance could degrade. For example, suppose in model training phase, only data for users in audience A is available, but the trained model is used to generate predictions for users in audience B, then model performance could be impacted.
-* **Offers performances do not change dramatically over a short period of time** as this model updates weekly and changes to performance are conveyed as the model updates. For example, a product was very popular before, but a public report identifies the product to be harmful to our health, and this product becomes unpopular extremely fast. In this scenario, the model could continue to predict this product until the model updates with changes in user behavior.
+* **Offer performances do not change dramatically over a short period of time** as this model updates weekly and changes to performance are conveyed as the model updates. For example, a product was very popular before, but a public report identifies the product to be harmful to our health, and this product becomes unpopular extremely fast. In this scenario, the model could continue to predict this product until the model updates with changes in user behavior.
 
 ## Cold-start Problem {#cold-start}
 
-Cold-start problems occur when there isn't enough data to make recommendations. For personalized optimization, there are four types of cold-start problems.
+Cold-start problems occur when there is not enough data to make recommendations. For personalized optimization, there are four types of cold-start problems.
 
 * **After creating a new AI model with no historical data**, offers will be randomly served for a period of time to collect the required data, which will then be used to train the first model.
 * **After the first AI model is released**, a portion of total traffic is allocated for uniform random exploration while the remainder is used for model recommendations. The traffic distribution across the exploration and exploitation bandit components is tuned automatically based on factors such as the number of offers and their performance thresholds.
@@ -191,3 +191,5 @@ Cold-start problems occur when there isn't enough data to make recommendations. 
 ## Re-training {#re-training}
 
 Models will be re-trained to learn latest feature interactions and mitigate model performance degradation weekly.
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-ranking-personalized-optimization-model.md}}

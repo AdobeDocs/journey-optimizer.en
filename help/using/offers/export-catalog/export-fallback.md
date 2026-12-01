@@ -109,7 +109,7 @@ Here is the list of all the fields that can be used in the **[!UICONTROL Decisio
 
 +++
 
-+++_experience > decisioning > contents > components
++++ _experience > decisioning > contents > components
 
 **Field:** components
 **Description:** The components of the content representing the decision option, including all their language variants. Specific components are found by 'dx:format', 'dc:subject' and 'dc:language' or a combination thereof. This metadata is used to locate or represent the content that is associated with an offer and integrate it according to the placement contract.
@@ -141,7 +141,7 @@ Here is the list of all the fields that can be used in the **[!UICONTROL Decisio
 
         **Field:** language
         **Title:** Language
-        **Description:** The language or languages of the resource. \nLanguages are specified in language code as defined in [IETF RFC 3066](https://www.ietf.org/rfc/rfc3066.txt), which is part of BCP 47, which is used elsewhere in XDM.
+        **Description:** The language or languages of the resource. Languages are specified in language code as defined in [IETF RFC 3066](https://www.ietf.org/rfc/rfc3066.txt), which is part of BCP 47, which is used elsewhere in XDM.
         **Type:** array
         **Examples:** "\n", "pt-BR", "es-ES"
 
@@ -160,7 +160,7 @@ Here is the list of all the fields that can be used in the **[!UICONTROL Decisio
     * **name**
 
         **Field:** name
-        **Description:** Some hint about where to locate the repository that stores the external asset by the \"repo:id\".
+        **Description:** Some hint about where to locate the repository that stores the external asset by the "repo:id".
         **Type:** string
 
     * **repositoryID**
@@ -231,7 +231,7 @@ Here is the list of all the fields that can be used in the **[!UICONTROL Decisio
 
 **Field:** tags
 **Title:** Tags
-**Description:** The set of collection qualifiers (previously known as "tags") associated with this entity. The collection qualifiers are used in filter expressions to constrain the overall inventory to a sub set (category).
+**Description:** The set of collection qualifiers (previously known as "tags") associated with this entity. The collection qualifiers are used in filter expressions to constrain the overall inventory to a subset (category).
 **Type:** array
 
 +++
@@ -253,3 +253,5 @@ Here is the list of all the fields that can be used in the **[!UICONTROL Decisio
 **Type:** string
 
 +++
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-export-catalog-export-fallback.md}}

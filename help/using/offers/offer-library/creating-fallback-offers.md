@@ -55,7 +55,7 @@ level_v2:
 >title="Fallback offer details"
 >abstract="Specify the fallback offer's name. You can also associate one or several existing collection qualifier(s) to it, allowing you to search and organize the Offer Library more easily."
 
-The fallback offer is sent to customers if they are not eligible for other offers. The steps to create a fallback offer consist in creating one or several representations, like when creating an offer. 
+The fallback offer is sent to customers if they are not eligible for other offers. The steps to create a fallback offer consist of creating one or several representations, like when creating an offer. 
 
 ➡️ [Discover this feature in video](#video)
 
@@ -103,3 +103,4 @@ To create a fallback offer, follow these steps:
 
 >[!VIDEO](https://video.tv.adobe.com/v/329383?quality=12)
 
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-library-creating-fallback-offers.md}}

@@ -89,7 +89,7 @@ To add one or multiple representations to your offer and configure them, follow 
 
     ![](../assets/offer-add-representation.png)
 
-1. Once you added all your representations, select **[!UICONTROL Next]**.
+1. Once you have added all your representations, select **[!UICONTROL Next]**.
 
 ## Define content for your representations {#content}
 
@@ -115,7 +115,7 @@ If the selected placement is image-type, you can add content coming from the **A
 
     ![](../assets/offer-browse-asset-library.png)
 
-1. Browse the assets to select the image of your choice
+1. Browse the assets to select the image of your choice.
 
 1. Click **[!UICONTROL Select]**.
 
@@ -123,7 +123,7 @@ If the selected placement is image-type, you can add content coming from the **A
 
 ### Add HTML or JSON files {#html-json}
 
-If the selected placement is HTML-type, you can also add HTML or JSON content coming from the [Adobe Experience Cloud Asset library](https://experienceleague.adobe.com/docs/experience-manager-assets-essentials/help/introduction.html){target="_blank"}).
+If the selected placement is HTML-type, you can also add HTML or JSON content coming from the [Adobe Experience Cloud Asset library](https://experienceleague.adobe.com/docs/experience-manager-assets-essentials/help/introduction.html){target="_blank"}.
 
 For example, you created an HTML email template in [Adobe Experience Manager](https://experienceleague.adobe.com/docs/experience-manager.html){target="_blank"} and you want to use that file for your offer content. Instead of creating a new file, you can simply upload the template into the **Asset Library** to be able to reuse it in your offer's representations.
 
@@ -141,7 +141,7 @@ You can personalize URLs using the personalization editor. Learn more about [per
 
 For example, you want to personalize the image that is shown as an offer. You want users who favor city vacations to see the NYC skyline and users who favor beach vacations to see the Hawaii northshore.
 
-Use the personalization editor to retrieve Profile attributes stored in Adobe Experience Platform using union schemas. [Learn more](https://experienceleague.adobe.com/docs/experience-platform/profile/union-schemas/union-schemas-overview.html){target="_blank"} For supported functions in Decision management, see [Supported functions in the personalization editor](personalization-editor-supported-functions.md).
+Use the personalization editor to retrieve Profile attributes stored in Adobe Experience Platform using union schemas. [Learn more](https://experienceleague.adobe.com/docs/experience-platform/profile/union-schemas/union-schemas-overview.html){target="_blank"}. For supported functions in Decision management, see [Supported functions in the personalization editor](personalization-editor-supported-functions.md).
 
 ![](../assets/offer-content-url-personalization.png)
 
@@ -171,7 +171,7 @@ You can also insert text-type content when selecting a compatible placement.
     >
     >Only the **[!UICONTROL Profile attributes]**, **[!UICONTROL Audiences]** and **[!UICONTROL Helper functions]** sources are available for Decision Management.
 
-## Personalize representations based on context data{#context-data}
+## Personalize representations based on context data {#context-data}
 
 When context data is passed in the [Edge decisioning](../api-reference/offer-delivery-api/edge-decisioning-api.md) call, you can leverage these data to personalize representations dynamically. For instance, you can tailor the representation of an offer based on real-time factors such as current weather conditions at the moment the decision is made. 
 
@@ -210,3 +210,5 @@ The corresponding Edge decisioning request including the context data is as foll
     }
 }
 ```
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-library-add-representations.md}}

@@ -54,10 +54,12 @@ Context data is defined differently between **Decisioning** and **Edge Decisioni
 
 Before starting, check the following guardrails & limitations:
 
-* Because of different way of passing context between Decisioning and Edge Decisioning calls, context-based eligibility rules and ranking formulas are not interchangeable between Decisioning and Edge Decisioning calls.
+* Because of the different way of passing context between Decisioning and Edge Decisioning calls, context-based eligibility rules and ranking formulas are not interchangeable between Decisioning and Edge Decisioning calls.
 * Testing with the `dryrun` parameter is possible with the Decisioning API only. It is not available with the Edge Decisioning API. Note that setting this parameter to `true` with the Decisioning API does not impact caps and the number of propositions.
 
-Detailed information on how to use context data in each API, refer to these sections:
+For detailed information on how to use context data in each API, refer to these sections:
 
 * [Use context data in Edge Decisioning requests](context-data-edge.md)
 * [Use context data in Decisioning requests](context-data-decisioning.md)
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-context-data.md}}
