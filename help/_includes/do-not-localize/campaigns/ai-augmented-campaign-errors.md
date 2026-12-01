@@ -9,98 +9,102 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page lists the errors and warnings that Adobe Journey Optimizer returns when you configure, schedule, or activate a campaign, grouped by feature, with the cause and the fix for each error family.
+* **TL;DR:** This page gives the cause and the fix for the errors and warnings that Adobe Journey Optimizer returns when you configure, schedule, or activate a campaign, grouped by feature (Audience, Action and channel configuration, Schedule and approval, Rapid delivery, Content experiments).
 
 **Intents:**
 
-* Find the cause and the fix for an error or warning returned when configuring, scheduling, or activating a campaign
-* Tell an error from a warning using the HTTP status of the code
-* Fix audience, action and channel configuration, schedule and approval, rapid delivery, and content experiment errors
-* Understand which audiences cannot be used with Healthcare Shield or Privacy and Security Shield
-* Know what to note and whom to contact when an error persists after the listed steps
+* Find the meaning and the fix of a CJMCMP error code returned when you configure, schedule, or activate a campaign.
+* Fix the errors and warnings that occur when you select the audience of a campaign and its identity type.
+* Fix the errors that occur when you configure the action of a campaign, such as a missing or unpublished message.
+* Fix the errors that occur when you schedule or activate a campaign, such as an invalid schedule or a campaign that is not approved.
+* Fix the errors that occur when you turn on rapid delivery mode for a push campaign or configure a content experiment on a campaign.
+* Know which details to note before you contact your administrator or Adobe Support when an error persists.
 
 **Glossary:**
 
-* **Error code**: Prefix CJMCMP, followed by an error number and an HTTP status, for example CJMCMP-2000-400 *(product-specific)*
-* **Warning**: A code with the status 200 *(product-specific)*
-* **Rapid delivery mode**: Option turned on for a push campaign
-* **Holdout**, **treatment**, **allocation** (uniform or custom): Elements of a content experiment on a campaign
-* **Error families, one per section of the page:**
-* **Audience** (CJMCMP-2000, 2025, 2028, 2031, 2061, 2060, 2075, 2024): audience missing, audience that cannot be changed after activation, permission denied, audience not evaluated yet, audiences and attributes from audience composition not available with Healthcare Shield or Privacy and Security Shield, new profile not allowed.
-* **Action and channel configuration** (CJMCMP-2119, 2104, 2201, 2202, 2105, 2115, 2074): deprecated surface, missing or unpublished message, channel not allowed for the campaign type, priority range.
-* **Schedule and approval** (CJMCMP-2017, 2120, 2309, 2121, 2052 and CJMRT-150001, 150002): missing or invalid schedule, end time before start time, schedule mismatch, campaign not approved, draft version already created.
-* **Rapid delivery** (CJMCMP-2310, 2311, 2312, 2030, 2041): rapid delivery mode combined with an unsupported campaign or audience.
-* **Content experiments** (CJMCMP-2019, 2036, 2037, 2038, 2039, 2040, 2058, 2012, 2009, 2059): missing treatment or success metric, more than one holdout, allocation percentage, dimension, experiment not allowed.
+* **CJMCMP:** The prefix of campaign errors, followed by an error number and an HTTP status (for example CJMCMP-2000-400). *(product-specific)*
+* **Warning:** A campaign error code with the status 200 (for example CJMCMP-2060-200). *(product-specific)*
 
 **Guardrails:**
 
-* Codes with the status 200 are warnings.
-* The audience cannot be changed once the campaign is activated (CJMCMP-2025-400). For a recurring Action campaign, click **Modify campaign** to create a new version, or duplicate the campaign, then change the audience.
-* Audiences and attributes from audience composition cannot be used with Healthcare Shield or Privacy and Security Shield (CJMCMP-2075).
-* Priority can only be in the range of 0-100 (hard limit), and is disabled for transactional campaigns (CJMCMP-2074-400).
-* Rapid delivery mode cannot be used with a recurring schedule, a headless campaign, or a campaign that has an experiment. It is limited to audiences of up to 30M profiles (hard limit), and does not accept audiences from audience composition.
-* An experiment can have only one holdout, and a campaign can have only one experiment.
-* A custom allocation requires a percentage for each treatment (CJMCMP-2040-400), and a treatment percentage cannot be set with a uniform allocation (CJMCMP-2039-400).
-* Surfaces are deprecated: select a channel configuration instead (CJMCMP-2119-400).
+* The audience cannot be updated for an activated campaign (CJMCMP-2025-400).
+* The selected audience must be evaluated before a campaign can be activated (warning CJMCMP-2060-200).
+* The use of audiences and attributes from Audience Composition is currently unavailable for use with Healthcare Shield or Privacy and Security Shield (CJMCMP-2075-400).
+* A new profile is not allowed for the provisioned campaign (CJMCMP-2024-400).
+* Channel surfaces are deprecated: the current surface cannot be used anymore for new actions (CJMCMP-2119-400).
+* Priority can only be in the range of 0-100 (hard limit), and priority is disabled for Transactional campaigns (CJMCMP-2074-400).
+* The rapid delivery mode cannot be enabled for a recurring schedule (CJMCMP-2310-400), for a headless campaign (CJMCMP-2311-400), or for an experimental campaign (CJMCMP-2312-400).
+* For rapid delivery, the audience segment cannot be larger than 30M (hard limit) (CJMCMP-2030-400).
+* The audience composition is not available for the campaign publication in rapid delivery mode (CJMCMP-2041-400).
+* Only one holdout is allowed in a content experiment (CJMCMP-2038-400).
 
 **Terminology:**
 
-* Canonical name: Campaign errors — variants: campaign errors and warnings
-* Acronym: OLAC — Object level access control
-* Do not confuse: "error" (a code with a status other than 200) ≠ "warning" (a code with the status 200)
+* Canonical name: Object level access control — Acronym: OLAC — variants: OLAC permissions
+* Canonical name: Rapid delivery mode — variants: rapid delivery
 
 **FAQ:**
 
-* **Q: What do the parts of a campaign error code mean?** — Campaign errors use the prefix CJMCMP, followed by an error number and an HTTP status. Codes with the status 200 are warnings.
-* **Q: Why can I not activate the campaign because "The selected audience has not been evaluated yet."?** — CJMCMP-2060-200 is a warning: wait until the audience is evaluated, then activate the campaign.
-* **Q: Why can I not change the audience of the campaign?** — CJMCMP-2025-400: the audience cannot be changed once the campaign is activated. For a recurring Action campaign, click **Modify campaign** to create a new version, or duplicate the campaign, then change the audience.
-* **Q: Why is my audience refused with Healthcare Shield or Privacy and Security Shield?** — Audiences and attributes from audience composition cannot be used with them (CJMCMP-2075-400). Select an audience that does not come from audience composition.
-* **Q: Why does "The message has not been published" appear?** — CJMCMP-2202-400: publish the message, then activate the campaign.
-* **Q: Why does "The selected schedule is invalid and will never be fired." appear?** — CJMCMP-2120-400: set a start date in the future, and an end date after the start date.
-* **Q: Why does "The campaign is not approved" appear?** — CJMCMP-2121-400: request approval, wait for it, then activate the campaign.
-* **Q: Why can I not turn on rapid delivery mode?** — CJMCMP-2310-400 (recurring schedule): turn off rapid delivery, or change the schedule so that it does not recur. CJMCMP-2311-400 (headless campaign): turn off rapid delivery, or use a campaign that is not headless. CJMCMP-2312-400 (campaign with an experiment): turn off rapid delivery, or remove the experiment. CJMCMP-2030-400 (audience larger than 30M): select an audience of up to 30M profiles, or turn off rapid delivery. CJMCMP-2041-400 (audience from audience composition): select another audience, or turn off rapid delivery.
-* **Q: What do I do if the error persists after the listed steps?** — Note the error code, the message, the request ID, and the campaign, journey, or activity concerned, and keep the logs or screenshots. Then contact your administrator for a permission or access error, or contact Adobe Support with these details. For all the support options, see the Getting support section of the error codes reference.
+* **What should I do if the error persists after I follow the steps?** Note the error code, the message, the request ID, and the campaign, journey, or activity concerned, and keep the logs or screenshots. Then contact your administrator for a permission or access error, or contact Adobe Support with these details.
+* **How do I fix CJMCMP-2025-400 (Cannot update the audience for an activated campaign)?** For a recurring Action campaign, select Modify campaign to create a new version, or duplicate the campaign, then change the audience.
+* **What should I do when I get the warning CJMCMP-2060-200?** Wait until the audience is evaluated, then activate the campaign.
+* **How do I fix CJMCMP-2074-400 about the priority?** Enter a priority from 0 to 100, and do not set a priority for a transactional campaign.
+* **How do I fix the rapid delivery errors CJMCMP-2310-400, CJMCMP-2311-400 and CJMCMP-2312-400?** Turn off rapid delivery, or respectively change the schedule so that it does not recur, use a campaign that is not headless, or remove the experiment from the campaign.
 
 **Troubleshooting:**
 
-* CJMCMP-2028-400, "Permission denied for the audience" — Check whether the audience carries an access label that your role does not include, and ask your administrator to add that label to your role. If access cannot be granted, select another audience.
-* CJMCMP-2031-400, "You do not have permissions to perform this action. Contact your administrator to set OLAC permissions, and try again" — Check the access labels set on the campaign with **Manage access**, and ask your administrator to add a matching label to your role.
-* CJMCMP-2061-400, "You do not have required permissions to perform this action. Contact your administrator to grant you access." — Check that your role includes the permission for this action, such as **Manage campaigns** to edit or **Publish campaigns** to publish, and the access labels set on the campaign, and ask your administrator to add what is missing.
-* CJMCMP-2052-400, "The draft version has already been created" — A draft version of the campaign already exists. Open it from the campaign list with **Open draft version**.
-* CJMRT-150001-400, "The schedule will never fire for {triggerExpression}. Please update." — The schedule never produces an execution. Update the start date, end date or frequency so that at least one execution is in the future. This code uses the CJMRT prefix.
-* CJMRT-150002-400, "The End time {endTime} must be set after the Start time {startTime}" — Set an end time later than the start time. This code uses the CJMRT prefix.
-* CJMCMP-2024-400, "A new profile is not allowed for the provisioned campaign" — Creating new profiles is not allowed for this campaign. Turn off the **Create new profiles** option and select an audience of existing profiles.
-* CJMCMP-2012-400, "The campaign already has an experiment" — A campaign can have only one experiment. Edit the existing experiment.
-* CJMCMP-2009-400, "The campaign status doesn't allow to create an experiment" — The status of the campaign does not allow creating an experiment. Create the experiment while the campaign is in draft.
-* CJMCMP-2059-400, "The experiment is not allowed" — The experiment is not allowed for this campaign. Edit the existing experiment, or create the experiment while the campaign is in draft.
-* CJMCMP-2058-400, "The experiment dimension entered must be an URL" — The dimension must be a URL. Enter a URL as the dimension.
+* **CJMCMP-2000-400** "The audience is required": select an audience for the campaign.
+* **CJMCMP-2028-400** "Permission denied for the audience": check whether the audience carries an access label that your role does not include, and ask your administrator to add that label to your role. If access cannot be granted, select another audience.
+* **CJMCMP-2031-400** "You do not have permissions to perform this action. Contact your administrator to set OLAC permissions, and try again": check the access labels set on the campaign with Manage access, and ask your administrator to add a matching label to your role.
+* **CJMCMP-2061-400** "You do not have required permissions to perform this action. Contact your administrator to grant you access.": check that your role includes the permission for this action, such as Manage campaigns to edit or Publish campaigns to publish, and the access labels set on the campaign, and ask your administrator to add what is missing.
+* **CJMCMP-2024-400**: turn off the Create new profiles option and select an audience of existing profiles.
+* **CJMCMP-2075-400** (Audience Composition with Healthcare Shield or Privacy and Security Shield): select an audience that does not come from audience composition.
+* **CJMCMP-2119-400** (channel surfaces deprecated): select a channel configuration instead of the surface.
+* **CJMCMP-2104-400** "The message is required": create or select the message of the action.
+* **CJMCMP-2201-400** "Message ID is required": select the message of the action.
+* **CJMCMP-2202-400** "The message has not been published": publish the message, then activate the campaign.
+* **CJMCMP-2105-400** "The `{channel}` channel is not allowed for the provided campaign type" and **CJMCMP-2115-400** "The `{channel}` channel bound is not allowed": select a channel that the campaign type supports.
+* **CJMCMP-2017-400** "The campaign schedule is required": define the schedule of the campaign.
+* **CJMCMP-2120-400** "The selected schedule is invalid and will never be fired. Please update and try again.": set a start date in the future, and an end date after the start date.
+* **CJMRT-150001-400** "The schedule will never fire for `{triggerExpression}`. Please update.": update the start date, end date or frequency so that at least one execution is in the future.
+* **CJMRT-150002-400** "The End time `{endTime}` must be set after the Start time `{startTime}`": set an end time later than the start time.
+* **CJMCMP-2309-400** "The inbound schedule does not match with the campaign schedule": align the schedule of the action with the schedule of the campaign.
+* **CJMCMP-2121-400** "The campaign is not approved": request approval, wait for it, then activate the campaign.
+* **CJMCMP-2052-400** "The draft version has already been created": open the draft version from the campaign list with Open draft version.
+* **CJMCMP-2030-400** "The audience segment cannot be larger than 30M for rapid delivery": select an audience of up to 30M profiles, or turn off rapid delivery.
+* **CJMCMP-2041-400** "The audience composition is not available for the campaign publication in rapid delivery mode": select an audience that does not come from audience composition, or turn off rapid delivery.
+* **CJMCMP-2019-400** "The experiment treatment is required" and **CJMCMP-2036-400** "At least one experiment treatment is required": select Add treatment to define at least one treatment for the experiment.
+* **CJMCMP-2037-400** "The success metric is required": select a Success metric for the experiment.
+* **CJMCMP-2038-400**: remove the extra holdout so that the experiment has only one.
+* **CJMCMP-2039-400** "The treatment percentage is not allowed for the uniform allocation": remove the treatment percentages, or switch off the Distribute evenly toggle to set them.
+* **CJMCMP-2040-400** "The treatment percentage is required for the custom allocation": set a percentage for each treatment, or switch on the Distribute evenly toggle.
+* **CJMCMP-2058-400** "The experiment dimension entered must be an URL": enter a URL as the dimension.
+* **CJMCMP-2012-400** "The campaign already has an experiment": edit the existing experiment instead of creating another one.
+* **CJMCMP-2009-400** "The campaign status doesn't allow to create an experiment": create the experiment while the campaign is in draft.
+* **CJMCMP-2059-400** "The experiment is not allowed": edit the existing experiment, or create the experiment while the campaign is in draft.
 
 **Related pages:**
 
-* Audience: Define the Action campaign audience (campaigns/campaign-audience.md)
-* Action configuration: Configure the campaign action (campaigns/campaign-action.md)
-* Rapid delivery mode: Enable Rapid delivery mode (campaigns/campaign-action.md)
-* Schedule: Schedule the Action campaign (campaigns/campaign-schedule.md)
-* Activation: Review and activate the campaign (campaigns/review-activate-campaign.md)
-* Content experiments: Create a content experiment (content-management/content-experiment.md)
-* Permissions and object-level access: Object level access control (administration/object-based-access.md)
-* Access labels on audiences: Attribute-based access control (administration/attribute-based-access.md)
-* Other error code prefixes: Error codes reference (building-journeys/error-codes-reference.md)
-* Support options when an error persists: Getting support (building-journeys/error-codes-reference.md#getting-support)
-* Contacting Adobe Support: Support ticket guidelines (start/user-interface.md#support-ticket-guidelines)
+* For the other error code prefixes and all the support options: [error codes reference](/help/using/building-journeys/error-codes-reference.md)
+* To contact Adobe Support when an error persists: [contact Adobe Support](/help/using/start/user-interface.md)
+* For audience errors: [Define the Action campaign audience](/help/using/campaigns/campaign-audience.md)
+* For action and channel configuration errors and rapid delivery errors: [Configure the campaign action](/help/using/campaigns/campaign-action.md)
+* For schedule errors: [Schedule the Action campaign](/help/using/campaigns/campaign-schedule.md)
+* For schedule and activation errors: [Review and activate the campaign](/help/using/campaigns/review-activate-campaign.md)
+* For content experiment errors: [Create a content experiment](/help/using/content-management/content-experiment.md)
+* To access and manage campaigns: [Access and manage campaigns](/help/using/campaigns/manage-campaigns.md)
+* For API-triggered campaigns: [Work with API-triggered campaigns](/help/using/campaigns/api-triggered-campaigns.md)
 
 **Personas:**
 
-* **marketer:** Can find the cause and the fix for an error or a warning when configuring, scheduling, or activating a campaign. Can tell an error from a warning by checking whether the HTTP status of the code is 200. The page states that, when the campaign is not approved, the user must request approval, wait for it, then activate the campaign (CJMCMP-2121-400). Where: "Schedule and approval".
+* **marketer:** Can find the cause and the fix for each CJMCMP error code that is returned when configuring, scheduling, or activating a campaign. Can wait until the audience is evaluated, then activate the campaign, when the warning CJMCMP-2060-200 appears. Can request approval, wait for it, then activate the campaign when the error CJMCMP-2121-400 appears. The page states that the audience segment cannot be larger than 30M for rapid delivery. Where: "Troubleshooting".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** Find the error code and HTTP status returned when you configure, schedule, or activate the campaign.
-* **Success check:** The error table shows the message and the fix for that error code.
-* **Previous:** Define the audience of the Action campaign: Define the Action campaign audience (campaigns/campaign-audience.md); Configure the campaign action: Configure the campaign action (campaigns/campaign-action.md)
-* **Next:** Review and activate the Action campaign: Review and activate an Action campaign (campaigns/review-activate-campaign.md); Access and manage campaigns: Access & manage campaigns (campaigns/manage-campaigns.md)
+* **First minimal step:** Find the cause and the fix for the error in the table of the feature concerned.
+* **Next:** If the error persists after you follow the steps: [contact Adobe Support](/help/using/start/user-interface.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: fa652e11 -->
+<!-- ai-section-version: 1 | source-hash: 8d59c979 -->
