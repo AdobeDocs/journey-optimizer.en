@@ -90,9 +90,9 @@ To do so, follow these steps:
 
 ![](assets/inline-profile-attributes.png)
 
-## Let's dive deeper
+## Let us dive deeper
 
-Now that you have an understanding of personalization in **[!DNL Journey Optimizer]**, it's time to dive deeper into these documentation sections to start working with the feature.
+Now that you have an understanding of personalization in **[!DNL Journey Optimizer]**, it is time to dive deeper into these documentation sections to start working with the feature.
 
 <table style="table-layout:fixed"><tr style="border: 0;">
 <td>
@@ -108,7 +108,7 @@ Now that you have an understanding of personalization in **[!DNL Journey Optimiz
 <a href="../personalization/personalization-syntax.md">
 <img alt="Lead" src="assets/do-not-localize/syntax.png">
 </a>
-<div><a href="../personalization/personalization-syntax.md"><strong>Personalization syntax</strong>
+<div><a href="../personalization/personalization-syntax.md"><strong>Personalization syntax</strong></a>
 </div>
 <p>
 </td>

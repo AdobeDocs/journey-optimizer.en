@@ -82,7 +82,7 @@ To define an action and use the helper for personalization, follow these steps:
     Replace the placeholder values as follows:
     
     * `actionId`: Paste the Action ID copied earlier.
-    * `result`: Set the name of your choice. You'll use this result variable to access the fetched content.
+    * `result`: Set the name of your choice. You will use this result variable to access the fetched content.
 
 1. Add any variable parameter values to be passed as part of the endpoint call. For example, here is how you might pass a language parameter and a max items parameter.
 
@@ -227,7 +227,7 @@ To help with debugging, timeout and error details for external data lookups are 
 
 For example:
 
-Under the Edge Delivery Section of assurance trace as part of execution details a new customActions block has been added with request and response details similar to the one below. The errors section should help with debugging if there were any issues while executing custom action
+Under the Edge Delivery Section of assurance trace as part of execution details a new customActions block has been added with request and response details similar to the one below. The errors section should help with debugging if there were any issues while executing custom action.
 
 ![](assets/external-data-troubleshoot.png "width=50%")
 
@@ -239,7 +239,7 @@ Need more details? Use the feedback options at the bottom of this page to raise 
 
 +++ How to pass a contextual attribute from the request as parameter to an external data lookup?
 
-Use the Contextual Attributes > Datastream > Event menu to browse the Experience Event schema you're using and insert the relevant attribute as a parameter value like this: 
+Use the Contextual Attributes > Datastream > Event menu to browse the Experience Event schema you are using and insert the relevant attribute as a parameter value like this: 
 
 ```
 {{externalDataLookup actionId="..." result="result" query.myQueryParameter=context.datastream.event.<schemaId>.my.xdm.attribute}}

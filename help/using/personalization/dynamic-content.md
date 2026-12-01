@@ -103,7 +103,7 @@ The steps to create variants of a content component in the Email Designer are as
 
     ![](assets/conditions-apply.png)
 
-1. The conditions library display. Select the conditional rule to associate to the variant, then click **[!UICONTROL Select]**. In this example, we want to adapt the component text depending on the recipient's preferred language.
+1. The conditions library displays. Select the conditional rule to associate to the variant, then click **[!UICONTROL Select]**. In this example, we want to adapt the component text depending on the recipient's preferred language.
 
     ![](assets/conditions-select.png)
 
