@@ -66,8 +66,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Add a Mobile message action in a journey or a campaign.
 * **Success check:** After selecting Save, you can check your message content and rendering in the preview.
-* **Previous:** Before shortening URLs in your message, you need a configured subdomain: Configure subdomains for Mobile message (mobile/mobile-subdomains.md); Before adding deep links to your message, you need to complete deep link configuration: Use and configure deep links in email and SMS messages (email/deeplinks.md)
-* **Next:** After saving your message content, you can test and check it before sending: Check and test your Mobile messages (mobile/send-mobile-message.md); If your SMS, MMS, or RCS content returns an error code: Content authoring errors (content-management/content-authoring-errors.md)
+* **Previous:** Before shortening URLs in your message, you need a configured subdomain: [Configure subdomains for Mobile message](/help/using/mobile/mobile-subdomains.md); Before adding deep links to your message, you need to complete deep link configuration: [Use and configure deep links in email and SMS messages](/help/using/email/deeplinks.md)
+* **Next:** After saving your message content, you can test and check it before sending: [Check and test your Mobile messages](/help/using/mobile/send-mobile-message.md); If your SMS, MMS, or RCS content returns an error code: [Content authoring errors](/help/using/content-management/content-authoring-errors.md)
 
 +++
 

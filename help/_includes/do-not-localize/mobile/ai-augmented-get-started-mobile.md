@@ -84,30 +84,30 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To configure the Mobile message channel: SMS channel configuration overview (mobile/mobile-configuration.md)
-* To create SMS channel configurations: Create SMS channel configurations (mobile/mobile-configuration-surface.md)
-* For MMS limitations: Learn more about MMS limitations (start/guardrails.md)
-* To create a journey: Learn how to create a journey (building-journeys/journey-gs.md)
-* To add SMS messages to journeys: Add SMS messages to journeys (building-journeys/journey-action.md)
-* To create an action campaign: an action campaign (campaigns/campaign-action.md)
-* To create an API-triggered campaign: an API-triggered campaign (campaigns/api-triggered-campaigns.md)
-* To create an orchestrated campaign: an orchestrated campaign (orchestrated/create-orchestrated-campaign.md)
-* To create SMS campaigns: Create SMS campaigns (campaigns/create-campaign.md)
-* To configure the Sinch provider, including Sinch RCS API credentials: Configure Sinch provider (mobile/mobile-configuration-sinch.md)
-* To configure the Twilio provider: Configure Twilio provider (mobile/mobile-configuration-twilio.md)
-* To configure the Infobip provider: Configure Infobip provider (mobile/mobile-configuration-infobip.md)
-* To configure a custom provider: Configure custom SMS provider (mobile/mobile-configuration-custom.md)
-* To configure subdomains for URL shortening: Configure SMS subdomains for URL shortening (mobile/mobile-subdomains.md)
-* For SMS fallback with RCS: Create an SMS/RCS/MMS message (mobile/design-mobile.md)
-* To create the message content: Create SMS/RCS/MMS messages (mobile/create-mobile-message.md)
-* To preview, test and send messages: Preview, test and send messages (mobile/send-mobile-message.md)
-* For personalization: Personalization in Mobile messages (personalization/personalize.md)
-* For dynamic content: Dynamic content (personalization/get-started-dynamic-content.md)
-* To generate SMS content with AI: Generate SMS content with AI (content-management/generative-text.md)
-* For opt-out keywords: Opt-out management (mobile/mobile-opt-out.md)
-* For privacy and consent: Privacy and consent (privacy/opt-out.md)
-* To track campaign performance: SMS campaign reports (reports/campaign-global-report-cja-sms.md)
-* To track journey performance: SMS journey reports (reports/journey-global-report-cja-sms.md)
+* To configure the Mobile message channel: [SMS channel configuration overview](/help/using/mobile/mobile-configuration.md)
+* To create SMS channel configurations: [Create SMS channel configurations](/help/using/mobile/mobile-configuration-surface.md)
+* For MMS limitations: [Learn more about MMS limitations](/help/using/start/guardrails.md)
+* To create a journey: [Learn how to create a journey](/help/using/building-journeys/journey-gs.md)
+* To add SMS messages to journeys: [Add SMS messages to journeys](/help/using/building-journeys/journey-action.md)
+* To create an action campaign: [an action campaign](/help/using/campaigns/campaign-action.md)
+* To create an API-triggered campaign: [an API-triggered campaign](/help/using/campaigns/api-triggered-campaigns.md)
+* To create an orchestrated campaign: [an orchestrated campaign](/help/using/orchestrated/create-orchestrated-campaign.md)
+* To create SMS campaigns: [Create SMS campaigns](/help/using/campaigns/create-campaign.md)
+* To configure the Sinch provider, including Sinch RCS API credentials: [Configure Sinch provider](/help/using/mobile/mobile-configuration-sinch.md)
+* To configure the Twilio provider: [Configure Twilio provider](/help/using/mobile/mobile-configuration-twilio.md)
+* To configure the Infobip provider: [Configure Infobip provider](/help/using/mobile/mobile-configuration-infobip.md)
+* To configure a custom provider: [Configure custom SMS provider](/help/using/mobile/mobile-configuration-custom.md)
+* To configure subdomains for URL shortening: [Configure SMS subdomains for URL shortening](/help/using/mobile/mobile-subdomains.md)
+* For SMS fallback with RCS: [Create an SMS/RCS/MMS message](/help/using/mobile/design-mobile.md)
+* To create the message content: [Create SMS/RCS/MMS messages](/help/using/mobile/create-mobile-message.md)
+* To preview, test and send messages: [Preview, test and send messages](/help/using/mobile/send-mobile-message.md)
+* For personalization: [Personalization in Mobile messages](/help/using/personalization/personalize.md)
+* For dynamic content: [Dynamic content](/help/using/personalization/get-started-dynamic-content.md)
+* To generate SMS content with AI: [Generate SMS content with AI](/help/using/content-management/generative-text.md)
+* For opt-out keywords: [Opt-out management](/help/using/mobile/mobile-opt-out.md)
+* For privacy and consent: [Privacy and consent](/help/using/privacy/opt-out.md)
+* To track campaign performance: [SMS campaign reports](/help/using/reports/campaign-global-report-cja-sms.md)
+* To track journey performance: [SMS journey reports](/help/using/reports/journey-global-report-cja-sms.md)
 
 **Personas:**
 
@@ -117,7 +117,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** If this is your first time creating mobile messages, make sure the Mobile message channel has been configured.
-* **Previous:** Before sending Mobile messages: Get started with SMS configuration (mobile/mobile-configuration.md)
+* **Previous:** Before sending Mobile messages: [Get started with SMS configuration](/help/using/mobile/mobile-configuration.md)
 
 +++
 

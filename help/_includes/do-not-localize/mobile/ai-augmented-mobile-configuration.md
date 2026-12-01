@@ -44,15 +44,15 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To integrate Infobip settings with Journey Optimizer: Infobip (mobile/mobile-configuration-infobip.md)
-* To integrate Sinch settings with Journey Optimizer: Sinch (mobile/mobile-configuration-sinch.md)
-* To integrate Twilio settings with Journey Optimizer: Twilio (mobile/mobile-configuration-twilio.md)
-* To configure additional messaging providers: Custom provider (mobile/mobile-configuration-custom.md)
-* To create the webhook: Create Webhook (mobile/mobile-webhook.md)
-* To create the Mobile configuration: Create a Mobile configuration (mobile/mobile-configuration-surface.md)
-* To reconcile MO and MT volume with vendor billing: view SMS usage metrics (mobile/sms-usage-report.md)
-* For the System Administrator role: System Administrator (start/path/administrator.md)
-* For more about permissions: Permission levels (administration/high-low-permissions.md)
+* To integrate Infobip settings with Journey Optimizer: [Infobip](/help/using/mobile/mobile-configuration-infobip.md)
+* To integrate Sinch settings with Journey Optimizer: [Sinch](/help/using/mobile/mobile-configuration-sinch.md)
+* To integrate Twilio settings with Journey Optimizer: [Twilio](/help/using/mobile/mobile-configuration-twilio.md)
+* To configure additional messaging providers: [Custom provider](/help/using/mobile/mobile-configuration-custom.md)
+* To create the webhook: [Create Webhook](/help/using/mobile/mobile-webhook.md)
+* To create the Mobile configuration: [Create a Mobile configuration](/help/using/mobile/mobile-configuration-surface.md)
+* To reconcile MO and MT volume with vendor billing: [view SMS usage metrics](/help/using/mobile/sms-usage-report.md)
+* For the System Administrator role: [System Administrator](/help/using/start/path/administrator.md)
+* For more about permissions: [Permission levels](/help/using/administration/high-low-permissions.md)
 
 **Personas:**
 
@@ -62,7 +62,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Integrate the provider settings with Journey Optimizer.
-* **Next:** After you integrate the provider settings with Journey Optimizer: Create Webhook (mobile/mobile-webhook.md); After you create the webhook: Create a Mobile configuration (mobile/mobile-configuration-surface.md)
+* **Next:** After you integrate the provider settings with Journey Optimizer: [Create Webhook](/help/using/mobile/mobile-webhook.md); After you create the webhook: [Create a Mobile configuration](/help/using/mobile/mobile-configuration-surface.md)
 
 +++
 

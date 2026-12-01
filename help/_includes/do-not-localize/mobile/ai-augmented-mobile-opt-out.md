@@ -63,9 +63,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For privacy and opt-out management in general: Learn more about privacy & opt-out management (privacy/opt-out.md)
-* For sending an SMS via custom channel with a provider other than Sinch or Twilio: custom channel (building-journeys/using-custom-actions.md)
-* For the system datasets, including the one that stores inbound responses: Get Started with datasets (data/get-started-datasets.md)
+* For privacy and opt-out management in general: [Learn more about privacy & opt-out management](/help/using/privacy/opt-out.md)
+* For sending an SMS via custom channel with a provider other than Sinch or Twilio: [custom channel](/help/using/building-journeys/using-custom-actions.md)
+* For the system datasets, including the one that stores inbound responses: [Get Started with datasets](/help/using/data/get-started-datasets.md)
 
 **Personas:**
 

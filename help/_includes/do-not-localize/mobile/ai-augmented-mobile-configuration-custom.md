@@ -71,12 +71,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create the webhook when configuring a custom provider: Create Webhook (mobile/mobile-webhook.md)
-* To create the channel configuration when configuring a custom provider: Create Channel configuration (mobile/mobile-configuration-surface.md)
-* To create the journey or campaign that sends the message: Create Journey or Campaign with SMS channel action (mobile/create-mobile-message.md)
-* For how the Provider Payload is used for RCS messages: content design (mobile/create-mobile-message.md)
-* For using a custom dataset for inbound keywords: Learn more about using a custom dataset for inbound keywords (mobile/custom-dataset-inbound-keywords.md)
-* For the helper functions supported in the Provider Payload: personalization helper functions (personalization/functions/string.md)
+* To create the webhook when configuring a custom provider: [Create Webhook](/help/using/mobile/mobile-webhook.md)
+* To create the channel configuration when configuring a custom provider: [Create Channel configuration](/help/using/mobile/mobile-configuration-surface.md)
+* To create the journey or campaign that sends the message: [Create Journey or Campaign with SMS channel action](/help/using/mobile/create-mobile-message.md)
+* For using a custom dataset for inbound keywords: [Learn more about using a custom dataset for inbound keywords](/help/using/mobile/custom-dataset-inbound-keywords.md)
+* For the helper functions supported in the Provider Payload: [personalization helper functions](/help/using/personalization/functions/string.md)
 
 **Personas:**
 
@@ -86,7 +85,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** In Administration > Channels, select the API Credentials menu under SMS settings, then select Create new API credentials.
-* **Next:** After creating your API credential when configuring a custom provider: Create Webhook (mobile/mobile-webhook.md); After creating the webhook when configuring a custom provider: Create Channel configuration (mobile/mobile-configuration-surface.md)
+* **Next:** After creating your API credential when configuring a custom provider: [Create Webhook](/help/using/mobile/mobile-webhook.md); After creating the webhook when configuring a custom provider: [Create Channel configuration](/help/using/mobile/mobile-configuration-surface.md)
 
 +++
 

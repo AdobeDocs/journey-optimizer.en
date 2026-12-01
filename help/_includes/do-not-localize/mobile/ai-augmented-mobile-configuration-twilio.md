@@ -53,13 +53,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create the webhook as part of the Twilio configuration steps: Create Webhook (mobile/mobile-webhook.md)
-* To create the channel configuration after creating and configuring your API credential: Create Channel configuration (mobile/mobile-configuration-surface.md)
-* To create a journey or a campaign after the configuration steps: Create Journey or Campaign with SMS channel action (mobile/create-mobile-message.md)
-* To use a custom dataset for inbound keywords: Learn more about using a custom dataset for inbound keywords (mobile/custom-dataset-inbound-keywords.md)
-* For the feature used to support RCS messaging through Twilio: Custom SMS Provider (mobile/mobile-configuration-custom.md)
-* To configure the SMS Webhook that receives incoming RCS message responses or delivery updates: Configure an SMS Webhook (mobile/mobile-configuration-custom.md)
-* To define new API credentials for RCS using Custom as the SMS vendor: define new API credentials (mobile/mobile-configuration-custom.md)
+* To create the webhook as part of the Twilio configuration steps: [Create Webhook](/help/using/mobile/mobile-webhook.md)
+* To create the channel configuration after creating and configuring your API credential: [Create Channel configuration](/help/using/mobile/mobile-configuration-surface.md)
+* To create a journey or a campaign after the configuration steps: [Create Journey or Campaign with SMS channel action](/help/using/mobile/create-mobile-message.md)
+* To use a custom dataset for inbound keywords: [Learn more about using a custom dataset for inbound keywords](/help/using/mobile/custom-dataset-inbound-keywords.md)
+* For the feature used to support RCS messaging through Twilio: [Custom SMS Provider](/help/using/mobile/mobile-configuration-custom.md)
 
 **Personas:**
 
@@ -69,7 +67,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** In the left rail, browse to Administration > Channels > SMS Settings and select the API Credentials menu.
-* **Next:** After you create the API credential, as the next step to configure Twilio as your SMS provider: Create Webhook (mobile/mobile-webhook.md); After creating and configuring your API credential, to create a channel configuration for SMS and MMS messages: Create Channel configuration (mobile/mobile-configuration-surface.md)
+* **Next:** After you create the API credential, as the next step to configure Twilio as your SMS provider: [Create Webhook](/help/using/mobile/mobile-webhook.md); After creating and configuring your API credential, to create a channel configuration for SMS and MMS messages: [Create Channel configuration](/help/using/mobile/mobile-configuration-surface.md)
 
 +++
 

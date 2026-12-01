@@ -56,21 +56,21 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To manage opt-out: Learn how to manage opt-out (privacy/opt-out.md)
-* To learn about the Action activity: Action activity (building-journeys/journey-action.md)
-* To select or create the Mobile message configuration: Configure Mobile message channel (mobile/mobile-configuration.md)
-* To apply capping rules with a rule set: Work with rule sets (conflict-prioritization/channel-capping.md)
-* To create the content of the Mobile message: Design a mobile message (mobile/design-mobile.md)
-* To complete the journey flow with additional actions or events: Get started with journey activities (building-journeys/about-journey-activities.md)
-* To create, configure and publish a journey: Create your first journey (building-journeys/journey-gs.md)
-* To configure a content experiment in a campaign: Create a Content Experiment (content-management/content-experiment.md)
-* To define the audience of a campaign: About Adobe Experience Platform audiences (audience/about-audiences.md)
-* To choose the identity namespace: Configure a unitary event (event/about-creating.md)
-* To configure the schedule of a campaign: Schedule the Action campaign (campaigns/campaign-schedule.md)
-* To create, configure and activate a campaign: Get started with campaigns (campaigns/get-started-with-campaigns.md)
-* To add a message in a campaign: Add a message in a campaign (campaigns/create-campaign.md)
-* To preview, test and send the message: Preview, test and send your Mobile message (mobile/send-mobile-message.md)
-* For Mobile message reporting: Mobile message reports (reports/journey-global-report-cja-sms.md)
+* To manage opt-out: [Learn how to manage opt-out](/help/using/privacy/opt-out.md)
+* To learn about the Action activity: [Action activity](/help/using/building-journeys/journey-action.md)
+* To select or create the Mobile message configuration: [Configure Mobile message channel](/help/using/mobile/mobile-configuration.md)
+* To apply capping rules with a rule set: [Work with rule sets](/help/using/conflict-prioritization/channel-capping.md)
+* To create the content of the Mobile message: [Design a mobile message](/help/using/mobile/design-mobile.md)
+* To complete the journey flow with additional actions or events: [Get started with journey activities](/help/using/building-journeys/about-journey-activities.md)
+* To create, configure and publish a journey: [Create your first journey](/help/using/building-journeys/journey-gs.md)
+* To configure a content experiment in a campaign: [Create a Content Experiment](/help/using/content-management/content-experiment.md)
+* To define the audience of a campaign: [About Adobe Experience Platform audiences](/help/using/audience/about-audiences.md)
+* To choose the identity namespace: [Configure a unitary event](/help/using/event/about-creating.md)
+* To configure the schedule of a campaign: [Schedule the Action campaign](/help/using/campaigns/campaign-schedule.md)
+* To create, configure and activate a campaign: [Get started with campaigns](/help/using/campaigns/get-started-with-campaigns.md)
+* To add a message in a campaign: [Add a message in a campaign](/help/using/campaigns/create-campaign.md)
+* To preview, test and send the message: [Preview, test and send your Mobile message](/help/using/mobile/send-mobile-message.md)
+* For Mobile message reporting: [Mobile message reports](/help/using/reports/journey-global-report-cja-sms.md)
 
 **Personas:**
 
