@@ -323,3 +323,5 @@ It is now live and ready to be used in a [!DNL Journey Optimizer] message that w
 You can monitor your landing page impacts through specific reports. [Learn more](../reports/lp-report-live.md)
 
 If a landing page returns an error code, see [Landing page errors](landing-page-errors.md).
+
+{{$include /help/_includes/do-not-localize/landing-pages/ai-augmented-create-lp.md}}

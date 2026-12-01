@@ -126,3 +126,5 @@ You are now ready to [create landing pages](../landing-pages/create-lp.md) in [!
 
 * [Get started with landing pages](../landing-pages/get-started-lp.md)
 * [Create a landing page](../landing-pages/create-lp.md#create-lp)
+
+{{$include /help/_includes/do-not-localize/landing-pages/ai-augmented-lp-presets.md}}

@@ -332,3 +332,5 @@ To leverage these keys in a landing page, follow the steps below:
 
     You can see that the personalization item corresponding to your key is now displayed everywhere you inserted it.
 -->
+
+{{$include /help/_includes/do-not-localize/landing-pages/ai-augmented-lp-content.md}}

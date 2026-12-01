@@ -278,3 +278,5 @@ Using JavaScript you can add listeners of input fields and attach a custom analy
 </body>
 </html>
 ```
+
+{{$include /help/_includes/do-not-localize/landing-pages/ai-augmented-lp-custom-js.md}}

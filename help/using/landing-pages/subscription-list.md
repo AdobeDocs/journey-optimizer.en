@@ -143,3 +143,5 @@ You can monitor your subscription list impacts through dedicated reports. You ca
 * Subscription list All time reports, with Customer Journey Analytics
 
     These reports focus on events that occurred at least two hours ago and cover events over a selected time period. The **Subscription report** offers essential insights into profiles' subscriptions and unsubscriptions associated with particular lists, helping you understand the effectiveness of different subscription campaigns and initiatives in driving engagement and conversions. [Learn more](../reports/subscription-report-global-cja.md)
+
+{{$include /help/_includes/do-not-localize/landing-pages/ai-augmented-subscription-list.md}}

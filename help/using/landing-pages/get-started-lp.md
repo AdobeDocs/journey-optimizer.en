@@ -156,3 +156,5 @@ The video below shows how to create a subscription list, set up landing pages to
 >[!VIDEO](https://video.tv.adobe.com/v/341280?quality=12&learn=on)
 
 ➡️ **See it in practice:** Explore [landing page use cases](lp-use-cases.md) for step-by-step examples covering subscription management, confirmation emails, and data capture scenarios.
+
+{{$include /help/_includes/do-not-localize/landing-pages/ai-augmented-get-started-lp.md}}

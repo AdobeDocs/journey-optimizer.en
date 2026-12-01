@@ -286,3 +286,5 @@ Follow the steps below.
 
 ///How do you use the information from the event to send an email to the users? 
 -->
+
+{{$include /help/_includes/do-not-localize/landing-pages/ai-augmented-lp-use-cases.md}}

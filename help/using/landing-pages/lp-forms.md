@@ -392,3 +392,4 @@ When the form is submitted, data is sent to the **streaming connection** defined
 
 +++
 
+{{$include /help/_includes/do-not-localize/landing-pages/ai-augmented-lp-forms.md}}
