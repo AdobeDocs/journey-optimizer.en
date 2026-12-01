@@ -53,9 +53,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For more about accessing the Mobile message journey report: Get started with all time report (reports/report-gs-cja.md)
-* To learn how exclusions are counted: Learn more about how exclusions are counted (reports/exclusion-list.md)
-* For the comprehensive list of exclusion reasons: Exclusion reasons (reports/exclusion-list.md)
+* For more about accessing the Mobile message journey report: [Get started with all time report](/help/using/reports/report-gs-cja.md)
+* To learn how exclusions are counted: [Learn more about how exclusions are counted](/help/using/reports/exclusion-list.md)
 
 **Personas:**
 
@@ -65,7 +64,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Select the View report button within your journey to access the Mobile message journey report.
-* **Next:** To learn how exclusions are counted: Learn more about how exclusions are counted (reports/exclusion-list.md)
+* **Next:** To learn how exclusions are counted: [Learn more about how exclusions are counted](/help/using/reports/exclusion-list.md)
 
 +++
 

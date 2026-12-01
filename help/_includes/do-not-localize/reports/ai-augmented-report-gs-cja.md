@@ -50,10 +50,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To target a journey or deliveries in the context of a journey: Learn more about the Journey report (reports/journey-global-report-cja.md)
-* To target a campaign: Learn more about the Campaign report (reports/campaign-global-report-cja.md)
-* To target metrics for all campaigns and journeys within your environment: Learn more about the Overview report (reports/channel-report-cja.md)
-* For the View channel reports and Manage profiles permissions in Journey Optimizer: Manage users and roles (administration/permissions.md)
+* To target a journey or deliveries in the context of a journey: [Learn more about the Journey report](/help/using/reports/journey-global-report-cja.md)
+* To target a campaign: [Learn more about the Campaign report](/help/using/reports/campaign-global-report-cja.md)
+* To target metrics for all campaigns and journeys within your environment: [Learn more about the Overview report](/help/using/reports/channel-report-cja.md)
+* For the View channel reports and Manage profiles permissions in Journey Optimizer: [Manage users and roles](/help/using/administration/permissions.md)
 
 **Personas:**
 

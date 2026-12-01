@@ -56,9 +56,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the detailed procedure to add your own Objectives by adding a new Dataset: Reporting & experimentation prerequisites (reports/reporting-configuration.md)
-* To learn more about the Confidence metric and the Confidence interval graph: Understand statistical calculations (content-management/experiment-calculations.md)
-* For a deep dive into the Experimentation report results and how to interpret them: Get started with content experiments (content-management/get-started-experiment.md)
+* For the detailed procedure to add your own Objectives by adding a new Dataset: [Reporting & experimentation prerequisites](/help/using/reports/reporting-configuration.md)
+* To learn more about the Confidence metric and the Confidence interval graph: [Understand statistical calculations](/help/using/content-management/experiment-calculations.md)
+* For a deep dive into the Experimentation report results and how to interpret them: [Get started with content experiments](/help/using/content-management/get-started-experiment.md)
 
 **Personas:**
 

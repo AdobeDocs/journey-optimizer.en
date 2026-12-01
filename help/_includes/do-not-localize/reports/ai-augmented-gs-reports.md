@@ -45,34 +45,34 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the deliverability best practices: Get started with deliverability (reports/deliverability.md)
-* To learn more about live reports: Get started with live report (reports/live-report.md)
-* To learn more about all-time reports: Get started with all time report (reports/report-gs-cja.md)
-* To analyze your Journey Optimizer reports into Customer Journey Analytics: Manage your reports (reports/report-cja-manage.md)
-* For the Live report of journeys: Live report (reports/journey-live-report.md)
-* For the All-time report of journeys: All-time report (reports/journey-global-report-cja.md)
-* To create journey reports: Create journey reports (reports/sharing-overview.md)
-* For the Live report of campaigns: Live report (reports/campaign-live-report.md)
-* For the All-time report of campaigns: All-time report (reports/campaign-global-report-cja.md)
-* For the Live report of landing pages: Live report (reports/lp-report-live.md)
-* For the All-time report of landing pages: All-time report (reports/lp-report-global-cja.md)
-* For the Live report of subscription lists: Live report (reports/subscription-report-live.md)
-* For the All-time report of subscription lists: All-time report (reports/subscription-report-global-cja.md)
-* For the global all-time campaign report of the Email channel: Campaign report (reports/campaign-global-report-cja-email.md)
-* For the global all-time journey report of the Email channel: Journey report (reports/journey-global-report-cja-email.md)
-* For the global all-time campaign report of the Mobile channel: Campaign report (reports/campaign-global-report-cja-sms.md)
-* For the global all-time journey report of the Mobile channel: Journey report (reports/journey-global-report-cja-sms.md)
-* For the global all-time campaign report of the Push channel: Campaign report (reports/campaign-global-report-cja-push.md)
-* For the global all-time journey report of the Push channel: Journey report (reports/journey-global-report-cja-push.md)
-* For the global all-time campaign report of the Direct mail channel: Campaign report (reports/campaign-global-report-cja-direct.md)
-* For the global all-time journey report of the Direct mail channel: Journey report (reports/journey-global-report-cja-direct.md)
-* For the global all-time campaign report of the In-app channel: Campaign report (reports/campaign-global-report-cja-inapp.md)
-* For the global all-time journey report of the In-app channel: Journey report (reports/journey-global-report-cja-inapp.md)
-* For the global all-time campaign report of the Web channel: Campaign report (reports/campaign-global-report-cja-web.md)
-* For the global all-time journey report of the Web channel: Journey report (reports/journey-global-report-cja-web.md)
-* For the global all-time campaign report of Code-based experiences: Campaign report (reports/campaign-global-report-cja-code.md)
-* For the global all-time campaign report of Content cards: Campaign report (reports/campaign-global-report-cja-content.md)
-* For the global all-time journey report of Content cards: Journey report (reports/journey-global-report-cja-content.md)
+* For the deliverability best practices: [Get started with deliverability](/help/using/reports/deliverability.md)
+* To learn more about live reports: [Get started with live report](/help/using/reports/live-report.md)
+* To learn more about all-time reports: [Get started with all time report](/help/using/reports/report-gs-cja.md)
+* To analyze your Journey Optimizer reports into Customer Journey Analytics: [Manage your reports](/help/using/reports/report-cja-manage.md)
+* For the Live report of journeys: [Live report](/help/using/reports/journey-live-report.md)
+* For the All-time report of journeys: [All-time report](/help/using/reports/journey-global-report-cja.md)
+* To create journey reports: [Create journey reports](/help/using/reports/sharing-overview.md)
+* For the Live report of campaigns: [Live report](/help/using/reports/campaign-live-report.md)
+* For the All-time report of campaigns: [All-time report](/help/using/reports/campaign-global-report-cja.md)
+* For the Live report of landing pages: [Live report](/help/using/reports/lp-report-live.md)
+* For the All-time report of landing pages: [All-time report](/help/using/reports/lp-report-global-cja.md)
+* For the Live report of subscription lists: [Live report](/help/using/reports/subscription-report-live.md)
+* For the All-time report of subscription lists: [All-time report](/help/using/reports/subscription-report-global-cja.md)
+* For the global all-time campaign report of the Email channel: [Campaign report](/help/using/reports/campaign-global-report-cja-email.md)
+* For the global all-time journey report of the Email channel: [Journey report](/help/using/reports/journey-global-report-cja-email.md)
+* For the global all-time campaign report of the Mobile channel: [Campaign report](/help/using/reports/campaign-global-report-cja-sms.md)
+* For the global all-time journey report of the Mobile channel: [Journey report](/help/using/reports/journey-global-report-cja-sms.md)
+* For the global all-time campaign report of the Push channel: [Campaign report](/help/using/reports/campaign-global-report-cja-push.md)
+* For the global all-time journey report of the Push channel: [Journey report](/help/using/reports/journey-global-report-cja-push.md)
+* For the global all-time campaign report of the Direct mail channel: [Campaign report](/help/using/reports/campaign-global-report-cja-direct.md)
+* For the global all-time journey report of the Direct mail channel: [Journey report](/help/using/reports/journey-global-report-cja-direct.md)
+* For the global all-time campaign report of the In-app channel: [Campaign report](/help/using/reports/campaign-global-report-cja-inapp.md)
+* For the global all-time journey report of the In-app channel: [Journey report](/help/using/reports/journey-global-report-cja-inapp.md)
+* For the global all-time campaign report of the Web channel: [Campaign report](/help/using/reports/campaign-global-report-cja-web.md)
+* For the global all-time journey report of the Web channel: [Journey report](/help/using/reports/journey-global-report-cja-web.md)
+* For the global all-time campaign report of Code-based experiences: [Campaign report](/help/using/reports/campaign-global-report-cja-code.md)
+* For the global all-time campaign report of Content cards: [Campaign report](/help/using/reports/campaign-global-report-cja-content.md)
+* For the global all-time journey report of Content cards: [Journey report](/help/using/reports/journey-global-report-cja-content.md)
 
 **Personas:**
 
@@ -83,7 +83,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Use the Live report to measure and visualize in real-time the impact and performances of journeys and messages in a built-in dashboard.
 * **Success check:** Data are available in the Live report as soon as the delivery is sent or the journey is executed from the Last 24hrs tab.
-* **Next:** To learn how to access and understand the Live report of journeys: Live report (reports/journey-live-report.md); To learn how to create journey reports: Create journey reports (reports/sharing-overview.md)
+* **Next:** To learn how to access and understand the Live report of journeys: [Live report](/help/using/reports/journey-live-report.md); To learn how to create journey reports: [Create journey reports](/help/using/reports/sharing-overview.md)
 
 +++
 

@@ -56,13 +56,12 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For real-time reports: real-time reports (reports/live-report.md)
-* For built-in reporting capabilities: reporting capabilities (reports/report-gs-cja.md)
-* For the fields used to query segmentExportJob events: serviceEvents section (reports/sharing-field-list.md)
-* For query examples on segmentExportJob events: Queries related to the Read Audience (reports/query-examples.md)
-* For the lists of XDM fields passed to Adobe Experience Platform: Step event field list (reports/sharing-field-list.md)
-* For the lists of XDM fields passed to Adobe Experience Platform: Legacy step event fields (reports/sharing-legacy-fields.md)
-* For the integration with Customer Journey Analytics: Work with Customer Journey Analytics (reports/cja-ajo.md)
+* For real-time reports: [real-time reports](/help/using/reports/live-report.md)
+* For built-in reporting capabilities: [reporting capabilities](/help/using/reports/report-gs-cja.md)
+* For the fields used to query segmentExportJob events: [serviceEvents section](/help/using/reports/sharing-field-list.md)
+* For query examples on segmentExportJob events: [Queries related to the Read Audience](/help/using/reports/query-examples.md)
+* For the lists of XDM fields passed to Adobe Experience Platform: [Legacy step event fields](/help/using/reports/sharing-legacy-fields.md)
+* For the integration with Customer Journey Analytics: [Work with Customer Journey Analytics](/help/using/reports/cja-ajo.md)
 
 **Personas:**
 

@@ -60,12 +60,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the automatic setup of the Journey Optimizer integration with Customer Journey Analytics: Get started with all time report (reports/report-gs-cja.md)
-* To export the content of Adobe Journey Optimizer datasets to cloud storage locations for reporting or analysis purposes: Learn how to export datasets to cloud storage locations (data/export-datasets.md)
-* For the Journey Step Event: Journey Step Event (data/datasets-query-examples.md)
-* For the Message Feedback/Tracking datasets: Message Feedback/Tracking datasets (data/datasets-query-examples.md)
-* For the Entity and Journey datasets: Entity and Journey datasets (data/datasets-query-examples.md)
-* For the Analyze in CJA button in Journey Optimizer: Analyze in CJA button (reports/report-cja-manage.md)
+* For the automatic setup of the Journey Optimizer integration with Customer Journey Analytics: [Get started with all time report](/help/using/reports/report-gs-cja.md)
+* To export the content of Adobe Journey Optimizer datasets to cloud storage locations for reporting or analysis purposes: [Learn how to export datasets to cloud storage locations](/help/using/data/export-datasets.md)
+* For the Journey Step Event: [Journey Step Event](/help/using/data/datasets-query-examples.md)
+* For the Analyze in CJA button in Journey Optimizer: [Analyze in CJA button](/help/using/reports/report-cja-manage.md)
 
 **Personas:**
 
@@ -75,7 +73,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** Create a connection in Customer Journey Analytics with the Dataset you want to send to Adobe Experience Platform.
-* **Next:** To export the content of Adobe Journey Optimizer datasets to cloud storage locations for reporting or analysis purposes: Learn how to export datasets to cloud storage locations (data/export-datasets.md); For the Analyze in CJA button in Journey Optimizer: Analyze in CJA button (reports/report-cja-manage.md)
+* **Next:** To export the content of Adobe Journey Optimizer datasets to cloud storage locations for reporting or analysis purposes: [Learn how to export datasets to cloud storage locations](/help/using/data/export-datasets.md); For the Analyze in CJA button in Journey Optimizer: [Analyze in CJA button](/help/using/reports/report-cja-manage.md)
 
 +++
 

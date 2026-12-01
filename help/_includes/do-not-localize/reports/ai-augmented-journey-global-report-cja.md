@@ -69,8 +69,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To investigate business-rule exclusions at the Data Lake level: Examples of queries (reports/query-examples.md)
-* To learn more about Targeting rules: Learn more on Targeting rules (content-management/optimization-targeting.md)
+* To investigate business-rule exclusions at the Data Lake level: [Examples of queries](/help/using/reports/query-examples.md)
+* To learn more about Targeting rules: [Learn more on Targeting rules](/help/using/content-management/optimization-targeting.md)
 
 **Personas:**
 

@@ -71,9 +71,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For more on accessing the email journey report: Get started with all time report (reports/report-gs-cja.md)
-* For more information on bounces: Suppression list (reports/suppression-list.md)
-* For the comprehensive list of exclusion reasons: Exclusion reasons (reports/exclusion-list.md)
+* For more on accessing the email journey report: [Get started with all time report](/help/using/reports/report-gs-cja.md)
+* For more information on bounces: [Suppression list](/help/using/reports/suppression-list.md)
+* For the comprehensive list of exclusion reasons: [Exclusion reasons](/help/using/reports/exclusion-list.md)
 
 **Personas:**
 
@@ -83,7 +83,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Select the View report button within your journey to access your email journey report.
-* **Next:** For more information on bounces: Suppression list (reports/suppression-list.md)
+* **Next:** For more information on bounces: [Suppression list](/help/using/reports/suppression-list.md)
 
 +++
 

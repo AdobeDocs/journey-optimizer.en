@@ -48,9 +48,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To learn more about accessing the Direct mail journey report: Get started with all time report (reports/report-gs-cja.md)
-* For the Direct mail reporting delay: export frequency configured for journeys (direct-mail/direct-mail-configuration.md)
-* For the comprehensive list of exclusion reasons: Exclusion reasons (reports/exclusion-list.md)
+* To learn more about accessing the Direct mail journey report: [Get started with all time report](/help/using/reports/report-gs-cja.md)
+* For the Direct mail reporting delay: [export frequency configured for journeys](/help/using/direct-mail/direct-mail-configuration.md)
+* For the comprehensive list of exclusion reasons: [Exclusion reasons](/help/using/reports/exclusion-list.md)
 
 **Personas:**
 
@@ -60,7 +60,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Select the View report button within your journey to access the Direct mail journey report.
-* **Next:** The Direct mail reporting delay depends on the export frequency configured for journeys: export frequency configured for journeys (direct-mail/direct-mail-configuration.md)
+* **Next:** The Direct mail reporting delay depends on the export frequency configured for journeys: [export frequency configured for journeys](/help/using/direct-mail/direct-mail-configuration.md)
 
 +++
 

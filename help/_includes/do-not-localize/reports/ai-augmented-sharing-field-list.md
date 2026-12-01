@@ -60,14 +60,13 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the original step event fields of the stepEvents category: About legacy fields (reports/sharing-legacy-fields.md)
-* If JOURNEY_INSTANCE_ID_NOT_CREATED discards persist: contact support (start/user-interface.md)
-* For more guidance on maxInstanceStackEventsReached discards: Events discarded due to a blocked journey instance (building-journeys/troubleshooting-execution.md)
-* For reentranceNotAllowed discards and re-entrance through another journey version: Re-entrance across journey versions (building-journeys/entry-management.md)
-* To learn more about PAUSED_JOURNEY_VERSION and JOURNEY_IN_PAUSED_STATE discards and how to troubleshoot them: Pause a Journey section (building-journeys/journey-pause.md)
-* For dataset query samples on journey step events: Dataset query samples - Journey Step Event (data/datasets-query-examples.md)
-* For event-based query examples: Examples of queries - Event-based Queries (reports/query-examples.md)
-* For business rules query examples: Examples of queries - Business rules queries (reports/query-examples.md)
+* For the original step event fields of the stepEvents category: [About legacy fields](/help/using/reports/sharing-legacy-fields.md)
+* If JOURNEY_INSTANCE_ID_NOT_CREATED discards persist: [contact support](/help/using/start/user-interface.md)
+* For more guidance on maxInstanceStackEventsReached discards: [Events discarded due to a blocked journey instance](/help/using/building-journeys/troubleshooting-execution.md)
+* For reentranceNotAllowed discards and re-entrance through another journey version: [Re-entrance across journey versions](/help/using/building-journeys/entry-management.md)
+* To learn more about PAUSED_JOURNEY_VERSION and JOURNEY_IN_PAUSED_STATE discards and how to troubleshoot them: [Pause a Journey section](/help/using/building-journeys/journey-pause.md)
+* For dataset query samples on journey step events: [Dataset query samples - Journey Step Event](/help/using/data/datasets-query-examples.md)
+* For event-based query examples: [Examples of queries - Event-based Queries](/help/using/reports/query-examples.md)
 
 **Personas:**
 

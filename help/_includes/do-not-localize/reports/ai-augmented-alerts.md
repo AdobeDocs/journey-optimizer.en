@@ -150,27 +150,27 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To identify and resolve journey configuration errors before publishing: troubleshoot your journeys (building-journeys/troubleshooting.md)
-* To review and activate an Action campaign: Review and activate an Action campaign (campaigns/review-activate-campaign.md)
-* To review and activate an API-triggered campaign: Review and activate an API-triggered campaign (campaigns/review-activate-api-triggered-campaign.md)
-* To track and manage Orchestrated campaign execution: Monitor orchestrated campaigns (orchestrated/start-monitor-campaigns.md)
-* To configure the delivery channels of alerts: Adobe Experience Cloud Preferences (start/user-interface.md)
-* To monitor and resolve journey issues: Learn how to monitor and resolve journey issues (building-journeys/troubleshooting-execution.md)
-* To configure a Read Audience activity: Configure Read Audience (building-journeys/read-audience.md)
-* To define and use audiences: Define and use audiences (audience/about-audiences.md)
-* To check a custom action using test mode: Validate in test mode (building-journeys/testing-the-journey.md)
-* To troubleshoot a Journey Anomaly Detected alert: Inspect the journey live report (reports/journey-live-report.md)
-* To configure custom actions: Configure custom actions (action/about-custom-action-configuration.md)
-* To query step events for profile errors: Work with journey step events (reports/journey-step-events-overview.md)
-* To publish a journey: Publish a journey (building-journeys/publish-journey.md)
-* To understand when a journey is finished: Understand when a journey is finished (building-journeys/end-journey.md)
-* For journey event throughput limits: Learn more about journey event throughput limits (event/about-events.md)
-* To configure the Alert activity of an Orchestrated campaign: Learn how to configure the Alert activity (orchestrated/activities/alert.md)
-* For NS records in full subdomain delegation and CNAME records in CNAME subdomain setup: Subdomain delegation in Journey Optimizer (configuration/about-subdomain-delegation.md)
-* To submit a subdomain delegation again: submit the subdomain (configuration/delegate-subdomain.md)
-* For the custom subdomain delegation type: custom subdomain (configuration/delegate-custom-subdomain.md)
-* For the impacted email channel configuration of an AJO channel configuration failure alert: email channel configuration (email/get-started-email-config.md)
-* To monitor and resolve channel configuration issues: Learn how to monitor and resolve channel configuration issues (configuration/channel-surfaces.md)
+* To identify and resolve journey configuration errors before publishing: [troubleshoot your journeys](/help/using/building-journeys/troubleshooting.md)
+* To review and activate an Action campaign: [Review and activate an Action campaign](/help/using/campaigns/review-activate-campaign.md)
+* To review and activate an API-triggered campaign: [Review and activate an API-triggered campaign](/help/using/campaigns/review-activate-api-triggered-campaign.md)
+* To track and manage Orchestrated campaign execution: [Monitor orchestrated campaigns](/help/using/orchestrated/start-monitor-campaigns.md)
+* To configure the delivery channels of alerts: [Adobe Experience Cloud Preferences](/help/using/start/user-interface.md)
+* To monitor and resolve journey issues: [Learn how to monitor and resolve journey issues](/help/using/building-journeys/troubleshooting-execution.md)
+* To configure a Read Audience activity: [Configure Read Audience](/help/using/building-journeys/read-audience.md)
+* To define and use audiences: [Define and use audiences](/help/using/audience/about-audiences.md)
+* To check a custom action using test mode: [Validate in test mode](/help/using/building-journeys/testing-the-journey.md)
+* To troubleshoot a Journey Anomaly Detected alert: [Inspect the journey live report](/help/using/reports/journey-live-report.md)
+* To configure custom actions: [Configure custom actions](/help/using/action/about-custom-action-configuration.md)
+* To query step events for profile errors: [Work with journey step events](/help/using/reports/journey-step-events-overview.md)
+* To publish a journey: [Publish a journey](/help/using/building-journeys/publish-journey.md)
+* To understand when a journey is finished: [Understand when a journey is finished](/help/using/building-journeys/end-journey.md)
+* For journey event throughput limits: [Learn more about journey event throughput limits](/help/using/event/about-events.md)
+* To configure the Alert activity of an Orchestrated campaign: [Learn how to configure the Alert activity](/help/using/orchestrated/activities/alert.md)
+* For NS records in full subdomain delegation and CNAME records in CNAME subdomain setup: [Subdomain delegation in Journey Optimizer](/help/using/configuration/about-subdomain-delegation.md)
+* To submit a subdomain delegation again: [submit the subdomain](/help/using/configuration/delegate-subdomain.md)
+* For the custom subdomain delegation type: [custom subdomain](/help/using/configuration/delegate-custom-subdomain.md)
+* For the impacted email channel configuration of an AJO channel configuration failure alert: [email channel configuration](/help/using/email/get-started-email-config.md)
+* To monitor and resolve channel configuration issues: [Learn how to monitor and resolve channel configuration issues](/help/using/configuration/channel-surfaces.md)
 
 **Personas:**
 
@@ -181,8 +181,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** In the Browse tab of Administration > Alerts, select Subscribe for the desired alert.
 * **Success check:** Manage alert subscribers displays the list of users who subscribed to the alert.
-* **Previous:** Before working with alerts, to configure how you receive alerts (email and/or in-app): Adobe Experience Cloud Preferences (start/user-interface.md)
-* **Next:** To troubleshoot a Journey Anomaly Detected alert: Inspect the journey live report to troubleshoot a Journey Anomaly Detected alert (reports/journey-live-report.md); To configure the Alert activity for the Orchestrated Campaign Activity Alert: Learn how to configure the Alert activity (orchestrated/activities/alert.md)
+* **Previous:** Before working with alerts, to configure how you receive alerts (email and/or in-app): [Adobe Experience Cloud Preferences](/help/using/start/user-interface.md)
+* **Next:** To troubleshoot a Journey Anomaly Detected alert: [Inspect the journey live report to troubleshoot a Journey Anomaly Detected alert](/help/using/reports/journey-live-report.md); To configure the Alert activity for the Orchestrated Campaign Activity Alert: [Learn how to configure the Alert activity](/help/using/orchestrated/activities/alert.md)
 
 +++
 

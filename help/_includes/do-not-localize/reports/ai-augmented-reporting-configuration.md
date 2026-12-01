@@ -60,8 +60,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the dataset configured for data collection for web, code-based and In-app channels: Get Started with datasets (data/get-started-datasets.md)
-* If a reporting configuration returns an error code: Custom channel, inbound action, and reporting dataset errors (configuration/channel-reporting-errors.md)
+* For the dataset configured for data collection for web, code-based and In-app channels: [Get Started with datasets](/help/using/data/get-started-datasets.md)
+* If a reporting configuration returns an error code: [Custom channel, inbound action, and reporting dataset errors](/help/using/configuration/channel-reporting-errors.md)
 
 **Personas:**
 

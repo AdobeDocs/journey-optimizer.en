@@ -68,14 +68,13 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To reduce complaint rates by honoring opt-out requests: Learn more about opt-out management (privacy/opt-out.md)
-* For the suppression list that Journey Optimizer manages: Learn more about the suppression list (reports/suppression-list.md)
-* For spam complaints added to the suppression list: Learn more about spam complaints (reports/suppression-list.md)
-* To monitor your deliverability with the campaign and journey reports: live report (reports/live-report.md)
-* To monitor your deliverability with the campaign and journey reports: all time report (reports/report-gs-cja.md)
-* For designing email content: Learn more about designing email content (email/get-started-email-design.md)
-* For IP warmup when sending email on a brand new IP address: Learn more about IP warmup plans (configuration/ip-warmup-gs.md)
-* To set up a DMARC record for the subdomains that you delegate to Adobe: Learn more about DMARC record (configuration/dmarc-record.md)
+* To reduce complaint rates by honoring opt-out requests: [Learn more about opt-out management](/help/using/privacy/opt-out.md)
+* For the suppression list that Journey Optimizer manages: [Learn more about the suppression list](/help/using/reports/suppression-list.md)
+* To monitor your deliverability with the campaign and journey reports: [live report](/help/using/reports/live-report.md)
+* To monitor your deliverability with the campaign and journey reports: [all time report](/help/using/reports/report-gs-cja.md)
+* For designing email content: [Learn more about designing email content](/help/using/email/get-started-email-design.md)
+* For IP warmup when sending email on a brand new IP address: [Learn more about IP warmup plans](/help/using/configuration/ip-warmup-gs.md)
+* To set up a DMARC record for the subdomains that you delegate to Adobe: [Learn more about DMARC record](/help/using/configuration/dmarc-record.md)
 
 **Personas:**
 
@@ -86,7 +85,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate, Experienced
 * **First minimal step:** Use the reporting features offered by Journey Optimizer to monitor your deliverability.
 * **Success check:** The campaign and journey reports display real-time indicators such as the number of messages successfully executed, sent and delivered.
-* **Next:** To set up a DMARC record for all the subdomains that you delegate to Adobe: Learn more about DMARC record (configuration/dmarc-record.md); To perform IP warmup workflows when sending email on a brand new IP address: Learn more about IP warmup plans (configuration/ip-warmup-gs.md)
+* **Next:** To set up a DMARC record for all the subdomains that you delegate to Adobe: [Learn more about DMARC record](/help/using/configuration/dmarc-record.md); To perform IP warmup workflows when sending email on a brand new IP address: [Learn more about IP warmup plans](/help/using/configuration/ip-warmup-gs.md)
 
 +++
 

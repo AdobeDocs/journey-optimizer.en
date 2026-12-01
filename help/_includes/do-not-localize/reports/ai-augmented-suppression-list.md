@@ -80,16 +80,15 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To learn about the retries performed after soft bounces: Learn more about retries (configuration/retries.md)
-* To manually add an address or a domain to the suppression list: manually add an address or a domain (configuration/manage-suppression-list.md)
-* To access and manage the suppression list: Manage the suppression list (configuration/manage-suppression-list.md)
-* To learn more about opting-out: opting-out (privacy/opt-out.md)
-* For the Read Audience activity in journeys: Read Audience (building-journeys/read-audience.md)
-* For message activities in journeys: message activities (building-journeys/journey-action.md)
-* To learn more about the Live Report: Live Report (reports/live-report.md)
-* To learn more about the Customer Journey Analytics report: Customer Journey Analytics report (reports/report-gs-cja.md)
-* To learn more about feedback loops: Get started with deliverability (reports/deliverability.md)
-* For the Send to suppressed email addresses option of the email channel configuration: Configure email settings (email/email-settings.md)
+* To learn about the retries performed after soft bounces: [Learn more about retries](/help/using/configuration/retries.md)
+* To manually add an address or a domain to the suppression list: [manually add an address or a domain](/help/using/configuration/manage-suppression-list.md)
+* To learn more about opting-out: [opting-out](/help/using/privacy/opt-out.md)
+* For the Read Audience activity in journeys: [Read Audience](/help/using/building-journeys/read-audience.md)
+* For message activities in journeys: [message activities](/help/using/building-journeys/journey-action.md)
+* To learn more about the Live Report: [Live Report](/help/using/reports/live-report.md)
+* To learn more about the Customer Journey Analytics report: [Customer Journey Analytics report](/help/using/reports/report-gs-cja.md)
+* To learn more about feedback loops: [Get started with deliverability](/help/using/reports/deliverability.md)
+* For the Send to suppressed email addresses option of the email channel configuration: [Configure email settings](/help/using/email/email-settings.md)
 
 **Personas:**
 

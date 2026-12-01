@@ -55,8 +55,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To follow the reporting prerequisites before you report on your In-App campaigns and journeys: Prerequisites and configuration (Reporting prerequisites section) (in-app/inapp-configuration.md)
-* To learn more about accessing the campaign report from the Reports button: Get started with all time report (reports/report-gs-cja.md)
+* To follow the reporting prerequisites before you report on your In-App campaigns and journeys: [Prerequisites and configuration (Reporting prerequisites section)](/help/using/in-app/inapp-configuration.md)
+* To learn more about accessing the campaign report from the Reports button: [Get started with all time report](/help/using/reports/report-gs-cja.md)
 
 **Personas:**
 

@@ -104,10 +104,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Troubleshooting discarded event types: troubleshoot discarded event types in journey_step_events (reports/sharing-field-list.md)
-* Learning more about journey properties attributes: Journey properties attributes (building-journeys/expression/journey-properties.md)
-* Learning more about Engageable Profiles and license usage: Engageable Profiles and license usage (audience/get-started-profiles.md)
-* Engageable Profiles count shown in the License Usage Dashboard: License Usage Dashboard (audience/license-usage.md)
+* Troubleshooting discarded event types: [troubleshoot discarded event types in journey_step_events](/help/using/reports/sharing-field-list.md)
+* Learning more about journey properties attributes: [Journey properties attributes](/help/using/building-journeys/expression/journey-properties.md)
+* Learning more about Engageable Profiles and license usage: [Engageable Profiles and license usage](/help/using/audience/get-started-profiles.md)
+* Engageable Profiles count shown in the License Usage Dashboard: [License Usage Dashboard](/help/using/audience/license-usage.md)
 
 **Personas:**
 

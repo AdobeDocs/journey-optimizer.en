@@ -51,10 +51,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For Content experiments: Content experiments (content-management/content-experiment.md)
-* For Path experiments: Path experiments (building-journeys/optimize.md)
-* To learn more about the Confidence metric and the Confidence interval graph: Understand statistical calculations (content-management/experiment-calculations.md)
-* For a deep dive into the Variant by success metrics results and how to interpret them: Get started with content experiments (content-management/get-started-experiment.md)
+* For Content experiments: [Content experiments](/help/using/content-management/content-experiment.md)
+* For Path experiments: [Path experiments](/help/using/building-journeys/optimize.md)
+* To learn more about the Confidence metric and the Confidence interval graph: [Understand statistical calculations](/help/using/content-management/experiment-calculations.md)
+* For a deep dive into the Variant by success metrics results and how to interpret them: [Get started with content experiments](/help/using/content-management/get-started-experiment.md)
 
 **Personas:**
 

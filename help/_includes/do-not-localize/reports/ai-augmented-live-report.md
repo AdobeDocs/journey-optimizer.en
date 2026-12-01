@@ -49,7 +49,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For more information on test events: Test your journey (building-journeys/testing-the-journey.md)
+* For more information on test events: [Test your journey](/help/using/building-journeys/testing-the-journey.md)
 
 **Personas:**
 

@@ -47,7 +47,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For more information on resizing and deleting widgets: Get started with live report (reports/live-report.md)
+* For more information on resizing and deleting widgets: [Get started with live report](/help/using/reports/live-report.md)
 
 **Personas:**
 

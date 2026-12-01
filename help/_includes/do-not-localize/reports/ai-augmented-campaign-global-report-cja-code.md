@@ -64,11 +64,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To learn more about accessing the report: Get started with all time report (reports/report-gs-cja.md)
-* For AI models incorporated into the campaign: AI model (experience-decisioning/ranking/ai-models.md)
-* For the Lift Measurement report: Lift Measurement (experience-decisioning/ranking/auto-optimization-model.md)
-* For the Personalized optimization AI model: Personalized optimization (experience-decisioning/ranking/personalized-optimization-model.md)
-* For AI models incorporated into a ranking formula: ranking formula (experience-decisioning/ranking/ranking-formulas.md)
+* To learn more about accessing the report: [Get started with all time report](/help/using/reports/report-gs-cja.md)
+* For AI models incorporated into the campaign: [AI model](/help/using/experience-decisioning/ranking/ai-models.md)
+* For the Lift Measurement report: [Lift Measurement](/help/using/experience-decisioning/ranking/auto-optimization-model.md)
+* For the Personalized optimization AI model: [Personalized optimization](/help/using/experience-decisioning/ranking/personalized-optimization-model.md)
+* For AI models incorporated into a ranking formula: [ranking formula](/help/using/experience-decisioning/ranking/ranking-formulas.md)
 
 **Personas:**
 
@@ -78,7 +78,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Select the Reports button from your campaign, then select View all time report.
-* **Next:** For AI models incorporated into the campaign, which make the Ranking Strategy table available: AI model (experience-decisioning/ranking/ai-models.md); If you require lift measurement reporting: Personalized optimization (experience-decisioning/ranking/personalized-optimization-model.md)
+* **Next:** For AI models incorporated into the campaign, which make the Ranking Strategy table available: [AI model](/help/using/experience-decisioning/ranking/ai-models.md); If you require lift measurement reporting: [Personalized optimization](/help/using/experience-decisioning/ranking/personalized-optimization-model.md)
 
 +++
 
