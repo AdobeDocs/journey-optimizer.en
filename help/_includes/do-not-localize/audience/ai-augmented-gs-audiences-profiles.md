@@ -49,7 +49,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** Select Get started with profiles or Get started with audiences.
-* **Next:** Learn about profiles and the Engageable Profiles metric: Get started with profiles (audience/get-started-profiles.md); Monitor the Engageable Profiles count: License usage dashboard (audience/license-usage.md); Learn about audiences: Get started with audiences (audience/about-audiences.md)
+* **Next:** Learn about profiles and the Engageable Profiles metric: [Get started with profiles](/help/using/audience/get-started-profiles.md); Monitor the Engageable Profiles count: [License usage dashboard](/help/using/audience/license-usage.md)
 
 +++
 

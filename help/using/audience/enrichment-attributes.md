@@ -34,7 +34,7 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 ---
-# Use audiences enrichment attributes {#enrichment}
+# Use audience enrichment attributes {#enrichment}
 
 >[!BEGINSHADEBOX]
 
@@ -61,7 +61,7 @@ Here are the actions you can perform using audiences' enrichment attributes:
 
     ![](assets/audience-enrichment-attribute-condition.png){width="70%" zoomable="yes"}
 
-* **Personalize your messages** in journeys or campaigns by adding enrichment attributes from the targeted audience in the personalization editor. [Learn how to work with the personalization editor](../personalization/personalization-build-expressions.md)
+* **Personalize your messages** in journeys or campaigns by adding enrichment attributes from the targeted audience in the personalization editor. [Learn how to work with the personalization editor](../personalization/personalization-build-expressions.md).
 
     ![](assets/audience-enrichment-attribute-perso.png){width="70%" zoomable="yes"}
 
@@ -108,7 +108,7 @@ Enrichment attributes from audiences can be used in the following areas. [Learn 
 
 +++ How do I enable enrichment attributes in Journeys?
 
-To use enrichment attributes from audiences created using composition workflows, ensure they are added to a Field Group within the built-in Adobe Experience Platform data source. Information on how to add enrichment attributes to a Field Group is available in [this section](#field-group)
+To use enrichment attributes from audiences created using composition workflows, ensure they are added to a Field Group within the built-in Adobe Experience Platform data source. Information on how to add enrichment attributes to a Field Group is available in [this section](#field-group).
 
 +++
 

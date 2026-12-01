@@ -44,7 +44,7 @@ that recently placed orders online with each customer's preferred restaurant loc
 
 An audience created using Federated Audience Composition is called a *federated audience*. After you run the composition, the federated audience is saved in Adobe Experience Platform as an external audience.
 
-* **Data integration** - Boost flexibility and efficiency with ability to query relevant pre-built audiences and datasets from your enterprise data warehouse and partners into a single environment to augment Adobe Experience Platform use cases.
+* **Data integration** - Boost flexibility and efficiency with the ability to query relevant pre-built audiences and datasets from your enterprise data warehouse and partners into a single environment to augment Adobe Experience Platform use cases.
 * **Enhanced marketing processes** - Unlock additional support for segmentation, targeting, and activation use cases with streamlined, adaptable workflows.
 * **Efficient data management** - Minimize data copy, govern sensitive
 data usage, and optimize IT investments to complement real-time cross-channel use cases on Adobe Experience Platform.

@@ -49,11 +49,11 @@ topic_v2:
 
 ## About profiles
 
-Leverage Real-time Customer Profile in [!DNL Adobe Journey Optimizer] to see a holistic view of each individual customer by combining data from multiple channels, including online, offline, CRM, and third party. **Profiles** allows you to consolidate your customer data into a unified view offering an actionable, timestamped account of every customer interaction. 
+Leverage Real-time Customer Profile in [!DNL Adobe Journey Optimizer] to see a holistic view of each individual customer by combining data from multiple channels, including online, offline, CRM, and third-party. **Profiles** allows you to consolidate your customer data into a unified view offering an actionable, timestamped account of every customer interaction. 
 
 ➡️ [Discover this feature in video](#video) 
 
-**Real-time Customer Profile​** - Integrate customer attributes and events from online, offline, and pseudonymous sources into a single, unified profile. ​Use the profile to engage customers with personalized, real-time experiences across multiple touchpoints. ​
+**Real-time Customer Profile** - Integrate customer attributes and events from online, offline, and pseudonymous sources into a single, unified profile. Use the profile to engage customers with personalized, real-time experiences across multiple touchpoints.
 
 **Data Ingestion** - Connect to various data sources to ingest behavioral, transactional, financial, and operational data. Ingest data either in real-time or through batch uploads to keep profiles constantly updated. Profiles are not created directly within the [!DNL Journey Optimizer] interface — they are automatically created or updated in Adobe Experience Platform when data is ingested.
 
@@ -61,9 +61,9 @@ Leverage Real-time Customer Profile in [!DNL Adobe Journey Optimizer] to see a h
 >
 >When ingesting data, emails are case-sensitive. It means that duplicate profiles may be created (for example, one profile for John.Greene@luma.com, another profile for john.greene@luma.com) and used when targeting the corresponding recipient in your [!DNL Journey Optimizer] journeys and campaigns.
 
-**Identity Graph** - Combine data from different sources using customer identities, such as loyalty IDs or CRM system IDs. ​Create a comprehensive view of the customer by mapping relationships between different identities within a brand's datasets. ​
+**Identity Graph** - Combine data from different sources using customer identities, such as loyalty IDs or CRM system IDs. Create a comprehensive view of the customer by mapping relationships between different identities within a brand's datasets.
 
-**Customer Engagement** - Use the real-time customer profile to deliver contextual, personalized experiences, such as targeted offers and messages. ​Engage customers across various channels, including marketing campaigns, customer support, and transactional updates. ​
+**Customer Engagement** - Use the real-time customer profile to deliver contextual, personalized experiences, such as targeted offers and messages. Engage customers across various channels, including marketing campaigns, customer support, and transactional updates.
 
 **Data Sharing** - Share customer profiles with top cloud storage providers like Amazon Web Services, Microsoft Azure, and Google Cloud. Use shared profiles for reporting, data archiving, or deeper analysis with business intelligence tools.
 
@@ -113,6 +113,6 @@ Learn how Adobe Experience Platform assembles and updates Real-Time Customer Pro
 >* [Get started with data management in Journey Optimizer](../data/gs-data.md)
 >* [Real-time Customer Profile documentation](https://experienceleague.adobe.com/docs/experience-platform/query/home.html){target="_blank"}
 >* [Default guardrails for Real-Time Customer Profile data and segmentation](https://experienceleague.adobe.com/en/docs/experience-platform/profile/guardrails){target="_blank"}
->* ​[Data Ingestion documentation](https://experienceleague.adobe.com/en/docs/experience-platform/ingestion/home){target="_blank"}
+>* [Data Ingestion documentation](https://experienceleague.adobe.com/en/docs/experience-platform/ingestion/home){target="_blank"}
 
 {{$include /help/_includes/do-not-localize/audience/ai-augmented-get-started-profiles.md}}

@@ -55,15 +55,15 @@ Each computed attribute is a profile attribute that you can leverage for segment
 
 ## Create computed attributes {#manage}
 
-To create computed attributes, browse to the **[!UICONTROL Computed attributes]** tab in the **[!UICONTROL Profiles]** menu located on the left hand-side.
+To create computed attributes, browse to the **[!UICONTROL Computed attributes]** tab in the **[!UICONTROL Profiles]** menu located on the left-hand side.
 
-From this screen, you can construct computed attributes by building rules that combine event attributes, aggregate functions, alongside a specified lookback period, which is the length of time over which events are aggregated. For example, you can calculate the sum of purchases made in the last three months, identify the most recent item viewed by a profile who hasn't made a purchase in the last week, or tally up the total reward points accumulated by each profile. 
+From this screen, you can construct computed attributes by building rules that combine event attributes, aggregate functions, alongside a specified lookback period, which is the length of time over which events are aggregated. For example, you can calculate the sum of purchases made in the last three months, identify the most recent item viewed by a profile who has not made a purchase in the last week, or tally up the total reward points accumulated by each profile. 
 
 ![](assets/computed-attributes.png)
 
 Once your rule is ready, publish the computed attribute to make it available in other downstream services, including Journey Optimizer.
 
-Detailed information on creating and managing computed attributes is available in the [Computed attributes documentation](https://experienceleague.adobe.com/docs/experience-platform/profile/computed-attributes/overview.html)
+Detailed information on creating and managing computed attributes is available in the [Computed attributes documentation](https://experienceleague.adobe.com/docs/experience-platform/profile/computed-attributes/overview.html).
 
 ## Add computed attributes to the Adobe Experience Platform data source {#source}
 
@@ -83,7 +83,7 @@ To add computed attributes to the data source, follow these steps:
 
     ![](assets/computed-attributes-fieldgroup.png)
 
-Computed attributes are now available for use in Journey Optimizer. [Learn how to use computed attributes in Journey Optimizer](#use)
+Computed attributes are now available for use in Journey Optimizer. [Learn how to use computed attributes in Journey Optimizer](#use).
 
 Detailed information on adding field groups to the Adobe Experience Platform data source is available in [this section](../datasource/adobe-experience-platform-data-source.md).
 

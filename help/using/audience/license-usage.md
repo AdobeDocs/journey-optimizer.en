@@ -78,7 +78,7 @@ The Engageable Profiles metric reflects the number of unique profiles engaged by
 
 * Large audiences being targeted by new journeys or campaigns
 * Changes in datasets enabled for Profile Service
-* Batch processing of audiences that haven't been engaged recently
+* Batch processing of audiences that have not been engaged recently
 
 ### Resolution steps
 
@@ -90,7 +90,7 @@ To address this issue, follow these steps:
     * If a profile enters multiple journeys, it is counted as one Engageable Profile for that sandbox.
     * The metric cannot decrease unless there is no engagement with certain profiles for over 12 months or if pseudonymous profiles are stitched to known ones.
     * Engageable Profiles are calculated using a customer's Addressable Audience.
-    * The audience engaged in the past 12 months using any of the Journey Optimizer's capabilities, out of the total Addressable Audience, determines the count of Engageable Profiles.
+    * The audience engaged in the past 12 months using any of Journey Optimizer's capabilities, out of the total Addressable Audience, determines the count of Engageable Profiles.
 
 2. **Investigate journeys, campaigns and decisioning targeting large audiences:**
 
@@ -106,7 +106,7 @@ To address this issue, follow these steps:
 4. **Reduce addressable audience size:**
 
     * Delete pseudonymous profiles if necessary. Note that this action affects both Journey Optimizer and Real-Time Customer Data Platform.
-    * Learn more about [Pseudonymous Profile data expiration](https://experienceleague.adobe.com/en/docs/experience-platform/profile/pseudonymous-profiles){target="_blank"} in Real-Time Customer Profile Guide.
+    * Learn more about [Pseudonymous Profile data expiration](https://experienceleague.adobe.com/en/docs/experience-platform/profile/pseudonymous-profiles){target="_blank"} in the Real-Time Customer Profile Guide.
     * **Note:** You can set Pseudonymous Profile data expiration from the **[!UICONTROL Settings]** of the Profile dashboard in Experience Platform. Profile deletion is permanent.
 
 5. **Monitor dataset changes:**

@@ -78,7 +78,7 @@ You can leverage audiences in **[!DNL Journey Optimizer]** in different ways:
 
 * Choose an audience for a **campaign**, where the message is sent to all the individuals belonging to the selected audience. [Learn how to define the audience of a campaign](../campaigns/create-campaign.md#define-the-audience-audience).
 
-* Use a **Read audience** orchestration activity in a journey to make all individuals in the audience enter the journey and receive the messages included in your journey. Let's say you have a "silver customer" audience. With this activity, you can make all silver customers enter a journey. You can then send them a series of personalized messages. [Learn how to configure a Read audience activity](../building-journeys/read-audience.md#configuring-segment-trigger-activity). To segment, exclude, or merge branches after they enter, see [Audience targeting in journeys](../building-journeys/read-audience.md#audience-targeting-in-journeys).
+* Use a **Read audience** orchestration activity in a journey to make all individuals in the audience enter the journey and receive the messages included in your journey. Let us say you have a "silver customer" audience. With this activity, you can make all silver customers enter a journey. You can then send them a series of personalized messages. [Learn how to configure a Read audience activity](../building-journeys/read-audience.md#configuring-segment-trigger-activity). To segment, exclude, or merge branches after they enter, see [Audience targeting in journeys](../building-journeys/read-audience.md#audience-targeting-in-journeys).
 
     After entry, use **Optimize** activities (Condition method) to [segment by attributes or behavior, exclude part of the population, or merge branches](../building-journeys/read-audience.md#audience-targeting-in-journeys).
 
@@ -92,11 +92,11 @@ You can leverage audiences in **[!DNL Journey Optimizer]** in different ways:
     >
     >Due to the batch nature of audiences created using composition workflows, custom upload or Federated Audience Composition, you cannot target these audiences in an **Audience Qualification** activity. Only audiences created using segment definitions can be leveraged in this activity.
 
-## Activation of non supported audience types in [!DNL Journey Optimizer]
+## Activation of non-supported audience types in [!DNL Journey Optimizer]
 
 Only audiences generated using **segment definition**, **composition workflows**, **custom upload (CSV file)**, and **Federated Audience Composition** can be targeted directly in Journey Optimizer journeys and campaigns. [Learn more on available audience types](../audience/about-audiences.md#types)
 
-If you need to target profiles from a non supported audience, such as a Customer Journey Analytics audience, you need to wrap it in a new segment definition in the Audience portal. Detailed information on how to add audiences in a segment definition is available in the [Segment Builder documentation](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/ui/segment-builder#adding-audiences){target="_blank"}
+If you need to target profiles from a non-supported audience, such as a Customer Journey Analytics audience, you need to wrap it in a new segment definition in the Audience portal. Detailed information on how to add audiences in a segment definition is available in the [Segment Builder documentation](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/ui/segment-builder#adding-audiences){target="_blank"}
 
 Once done, wait for the segmentation evaluation to complete to use it in your journeys and campaigns.
 
