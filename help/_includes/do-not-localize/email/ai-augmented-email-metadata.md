@@ -40,10 +40,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To learn about the Journey Optimizer Email Designer: Email Designer (email/get-started-email-design.md)
-* To design your email content with the Email Designer: Email Designer (email/content-from-scratch.md)
-* For the mode in which the Preheader field is not available: Code your own (email/code-content.md)
-* To customize the fields with personalization: Learn more about personalization (personalization/personalization-build-expressions.md)
+* To learn about the Journey Optimizer Email Designer: [Email Designer](/help/using/email/get-started-email-design.md)
+* To design your email content with the Email Designer: [Email Designer](/help/using/email/content-from-scratch.md)
+* For the mode in which the Preheader field is not available: [Code your own](/help/using/email/code-content.md)
+* To customize the fields with personalization: [Learn more about personalization](/help/using/personalization/personalization-build-expressions.md)
 
 **Personas:**
 

@@ -70,9 +70,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To open your email for optimization: Email Designer (email/content-from-scratch.md)
-* For email design: Get started with email design (email/get-started-email-design.md)
-* For Adobe generative features more broadly: Get started with Generate Content (content-management/gs-generative.md)
+* To open your email for optimization: [Email Designer](/help/using/email/content-from-scratch.md)
+* For email design: [Get started with email design](/help/using/email/get-started-email-design.md)
+* For Adobe generative features more broadly: [Get started with Generate Content](/help/using/content-management/gs-generative.md)
 
 **Personas:**
 

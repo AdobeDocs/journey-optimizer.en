@@ -64,17 +64,17 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To set up the subdomains to use for sending emails before creating a configuration: Subdomain delegation in Journey Optimizer (configuration/about-subdomain-delegation.md)
-* To create, edit or submit a channel configuration: Set up channel configurations (configuration/channel-surfaces.md)
-* To define conditions and select attributes: personalization editor (personalization/personalization-build-expressions.md)
-* For feedback loop registration and deliverability: feedback loop (reports/deliverability.md)
-* To define all other email settings, including the unsubscribe URL: email settings (email/email-settings.md)
-* To define header parameters: Configure email header parameters (email/header-parameters.md)
-* For the URL tracking parameters section: Configure URL tracking (email/url-tracking.md)
-* To simulate content variations with sample input data: Learn how to simulate content variations (test-approve/simulate-sample-input.md)
-* To select a test profile for the preview: test profile (content-management/test-profiles.md)
-* To create an email campaign: campaign (campaigns/create-campaign.md)
-* To create a journey: journey (building-journeys/journey-gs.md)
+* To set up the subdomains to use for sending emails before creating a configuration: [Subdomain delegation in Journey Optimizer](/help/using/configuration/about-subdomain-delegation.md)
+* To create, edit or submit a channel configuration: [Set up channel configurations](/help/using/configuration/channel-surfaces.md)
+* To define conditions and select attributes: [personalization editor](/help/using/personalization/personalization-build-expressions.md)
+* For feedback loop registration and deliverability: [feedback loop](/help/using/reports/deliverability.md)
+* To define all other email settings, including the unsubscribe URL: [email settings](/help/using/email/email-settings.md)
+* To define header parameters: [Configure email header parameters](/help/using/email/header-parameters.md)
+* For the URL tracking parameters section: [Configure URL tracking](/help/using/email/url-tracking.md)
+* To simulate content variations with sample input data: [Learn how to simulate content variations](/help/using/test-approve/simulate-sample-input.md)
+* To select a test profile for the preview: [test profile](/help/using/content-management/test-profiles.md)
+* To create an email campaign: [campaign](/help/using/campaigns/create-campaign.md)
+* To create a journey: [journey](/help/using/building-journeys/journey-gs.md)
 
 **Personas:**
 
@@ -85,7 +85,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Before creating a configuration, set up the subdomains you want to use for sending emails according to your use case.
 * **Success check:** The Delivery settings window displays all the configuration settings, including the dynamic subdomains and personalized header parameters.
-* **Next:** To define all other email settings after adding dynamic subdomains: email settings (email/email-settings.md)
+* **Next:** To define all other email settings after adding dynamic subdomains: [email settings](/help/using/email/email-settings.md)
 
 +++
 

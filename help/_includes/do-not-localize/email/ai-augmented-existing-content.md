@@ -42,8 +42,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To convert image designs (JPEG or PNG) into editable HTML email templates: image to HTML converter (content-management/image-to-html.md)
-* To personalize the imported file with the Email Designer functionalities: Design content from scratch in Journey Optimizer (email/content-from-scratch.md)
+* To convert image designs (JPEG or PNG) into editable HTML email templates: [image to HTML converter](/help/using/content-management/image-to-html.md)
+* To personalize the imported file with the Email Designer functionalities: [Design content from scratch in Journey Optimizer](/help/using/email/content-from-scratch.md)
 
 **Personas:**
 

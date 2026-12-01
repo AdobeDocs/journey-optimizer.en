@@ -75,25 +75,24 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create an email in a journey or a campaign and define its content from the Edit content screen: create an email (email/create-email.md)
-* To learn about the alerts for warnings and errors displayed as you design: Learn more about email alerts (email/create-email.md)
-* To design your email content from scratch: Design content from scratch with the Email Designer (email/content-from-scratch.md)
-* To enrich emails with assets and build and manage your own assets database: Adobe Experience Manager Assets (integrations/assets.md)
-* To find Adobe Stock photos for your email content: Work with Adobe Stock images (integrations/stock.md)
-* To create personalized messages based on profile attributes: personalization (personalization/personalize.md)
-* To create dynamic messages: dynamic content (personalization/get-started-dynamic-content.md)
-* To code your own content: Code your own content (email/code-content.md)
-* To import an email content from a file or a .zip folder: Import your email content (email/existing-content.md)
-* To transform static images into editable email templates: Convert images to email content templates (content-management/image-to-html.md)
-* To work with email templates: Use email templates (email/use-email-templates.md)
-* To verify your email content with automated content checks: Content check in the Email Designer (email/content-check.md)
-* To validate content quality: Learn more about content quality validation (content-management/brands-score.md)
-* To follow the guidelines for building accessible content with the Email Designer: Design accessible content (email/accessible-content.md)
-* For guardrails specific to the Advanced HTML editor: Advanced HTML editor (email/email-expert-mode.md)
-* For dark mode guardrails and design considerations, including media queries and Outlook.com-specific image swap techniques: Dark mode (email/dark-mode.md)
-* For guardrails specific to the Enhanced email authoring experience: Enhanced email authoring experience (email/apply-email-themes.md)
-* For guardrails specific to custom CSS with imported content: Custom CSS with imported content (email/custom-css.md)
-* To save an image with personalized URLs and its width for reuse: visual fragment (email/use-visual-fragments.md)
+* To create an email in a journey or a campaign and define its content from the Edit content screen: [create an email](/help/using/email/create-email.md)
+* To design your email content from scratch: [Design content from scratch with the Email Designer](/help/using/email/content-from-scratch.md)
+* To enrich emails with assets and build and manage your own assets database: [Adobe Experience Manager Assets](/help/using/integrations/assets.md)
+* To find Adobe Stock photos for your email content: [Work with Adobe Stock images](/help/using/integrations/stock.md)
+* To create personalized messages based on profile attributes: [personalization](/help/using/personalization/personalize.md)
+* To create dynamic messages: [dynamic content](/help/using/personalization/get-started-dynamic-content.md)
+* To code your own content: [Code your own content](/help/using/email/code-content.md)
+* To import an email content from a file or a .zip folder: [Import your email content](/help/using/email/existing-content.md)
+* To transform static images into editable email templates: [Convert images to email content templates](/help/using/content-management/image-to-html.md)
+* To work with email templates: [Use email templates](/help/using/email/use-email-templates.md)
+* To verify your email content with automated content checks: [Content check in the Email Designer](/help/using/email/content-check.md)
+* To validate content quality: [Learn more about content quality validation](/help/using/content-management/brands-score.md)
+* To follow the guidelines for building accessible content with the Email Designer: [Design accessible content](/help/using/email/accessible-content.md)
+* For guardrails specific to the Advanced HTML editor: [Advanced HTML editor](/help/using/email/email-expert-mode.md)
+* For dark mode guardrails and design considerations, including media queries and Outlook.com-specific image swap techniques: [Dark mode](/help/using/email/dark-mode.md)
+* For guardrails specific to the Enhanced email authoring experience: [Enhanced email authoring experience](/help/using/email/apply-email-themes.md)
+* For guardrails specific to custom CSS with imported content: [Custom CSS with imported content](/help/using/email/custom-css.md)
+* To save an image with personalized URLs and its width for reuse: [visual fragment](/help/using/email/use-visual-fragments.md)
 
 **Personas:**
 
@@ -103,7 +102,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner, Intermediate
 * **First minimal step:** From the journey or campaign configuration screen, go through the Edit content screen to access the Email Designer.
-* **Previous:** To access the Email Designer, an email must first be created in a journey or a campaign: create an email (email/create-email.md)
+* **Previous:** To access the Email Designer, an email must first be created in a journey or a campaign: [create an email](/help/using/email/create-email.md)
 
 +++
 

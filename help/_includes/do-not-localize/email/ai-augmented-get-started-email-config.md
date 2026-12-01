@@ -46,17 +46,17 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To delegate the subdomains used to send emails: Subdomain delegation in Journey Optimizer (configuration/about-subdomain-delegation.md)
-* To create IP pools: Create IP pools (configuration/ip-pools.md)
-* To create channel configurations: Set up channel configurations (configuration/channel-surfaces.md)
-* To configure the technical and advanced parameters of an email channel configuration: Configure settings (email/email-settings.md)
-* To set up sender and reply email addresses: Set up header parameters (email/header-parameters.md)
-* To include one-click unsubscribe URLs in email headers: Set up List Unsubscribe (email/list-unsubscribe.md)
-* For the opt-out link in the message content: Manage email opt-out (email/email-opt-out.md)
-* To determine the execution fields to use in priority: Change the execution addresses (configuration/primary-email-addresses.md)
-* To manage the number of days of retries before the suppression list: Manage the suppression list (configuration/manage-suppression-list.md)
-* To measure the effectiveness of email campaigns with URL tracking parameters: Set up URL tracking (email/url-tracking.md)
-* To set up dynamic subdomains and personalized headers: Configure personalized email (email/surface-personalization.md)
+* To delegate the subdomains used to send emails: [Subdomain delegation in Journey Optimizer](/help/using/configuration/about-subdomain-delegation.md)
+* To create IP pools: [Create IP pools](/help/using/configuration/ip-pools.md)
+* To create channel configurations: [Set up channel configurations](/help/using/configuration/channel-surfaces.md)
+* To configure the technical and advanced parameters of an email channel configuration: [Configure settings](/help/using/email/email-settings.md)
+* To set up sender and reply email addresses: [Set up header parameters](/help/using/email/header-parameters.md)
+* To include one-click unsubscribe URLs in email headers: [Set up List Unsubscribe](/help/using/email/list-unsubscribe.md)
+* For the opt-out link in the message content: [Manage email opt-out](/help/using/email/email-opt-out.md)
+* To determine the execution fields to use in priority: [Change the execution addresses](/help/using/configuration/primary-email-addresses.md)
+* To manage the number of days of retries before the suppression list: [Manage the suppression list](/help/using/configuration/manage-suppression-list.md)
+* To measure the effectiveness of email campaigns with URL tracking parameters: [Set up URL tracking](/help/using/email/url-tracking.md)
+* To set up dynamic subdomains and personalized headers: [Configure personalized email](/help/using/email/surface-personalization.md)
 
 **Personas:**
 

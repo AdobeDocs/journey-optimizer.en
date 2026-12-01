@@ -73,14 +73,13 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For privacy and opt-out management: Learn more about privacy & opt-out management (privacy/opt-out.md)
-* To define the message category at the channel configuration level: channel configuration (email/email-settings.md)
-* To configure the one-click unsubscribe URL and mailto address in the email header: email configuration settings (email/email-settings.md)
-* To manage the List unsubscribe option: Configure List unsubscribe (email/list-unsubscribe.md)
-* To insert a link in the email content: insert a link (email/message-tracking.md)
-* For personalized URLs: Personalization syntax (personalization/personalization-syntax.md)
-* For consent levels and how to choose one: Learn more about consent levels and how to choose one (email/consent-level.md)
-* To create a landing page in Adobe Journey Optimizer to manage unsubscriptions: Landing page use cases (landing-pages/lp-use-cases.md)
+* For privacy and opt-out management: [Learn more about privacy & opt-out management](/help/using/privacy/opt-out.md)
+* To define the message category at the channel configuration level: [channel configuration](/help/using/email/email-settings.md)
+* To manage the List unsubscribe option: [Configure List unsubscribe](/help/using/email/list-unsubscribe.md)
+* To insert a link in the email content: [insert a link](/help/using/email/message-tracking.md)
+* For personalized URLs: [Personalization syntax](/help/using/personalization/personalization-syntax.md)
+* For consent levels and how to choose one: [Learn more about consent levels and how to choose one](/help/using/email/consent-level.md)
+* To create a landing page in Adobe Journey Optimizer to manage unsubscriptions: [Landing page use cases](/help/using/landing-pages/lp-use-cases.md)
 
 **Personas:**
 

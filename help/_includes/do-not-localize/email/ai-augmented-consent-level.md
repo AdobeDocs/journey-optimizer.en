@@ -58,7 +58,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Choose Identity when profiles can carry several addresses collected over time, such as personal and work addresses.
 * **Success check:** With the Channel level, the opt-out applies to every email address on the profile. With the Identity level, the opt-out is recorded only for the email address that received the message.
-* **Next:** The Consent level setting is available when you configure the List-Unsubscribe header in an email channel configuration: List-Unsubscribe header (email/list-unsubscribe.md); The Consent level setting is available when you configure a one-click opt-out link in the email content: one-click opt-out link (email/email-opt-out.md)
+* **Next:** The Consent level setting is available when you configure the List-Unsubscribe header in an email channel configuration: [List-Unsubscribe header](/help/using/email/list-unsubscribe.md); The Consent level setting is available when you configure a one-click opt-out link in the email content: [one-click opt-out link](/help/using/email/email-opt-out.md)
 
 +++
 

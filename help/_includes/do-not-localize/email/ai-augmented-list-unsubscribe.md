@@ -83,13 +83,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To select a subdomain in the email channel configuration: selecting a subdomain (email/email-settings.md)
-* For consent levels and an example: Learn more about consent levels and see an example (email/consent-level.md)
-* To add a one-click opt-out link into the email body: one-click opt-out link (email/email-opt-out.md)
-* To add an unsubscribe link into the email body: unsubscribe link (email/email-opt-out.md)
-* To manage unsubscribe capabilities within your messages: Email opt-out management (email/email-opt-out.md)
-* To override the default consent logic: consent policies (action/consent.md)
-* To define the URL tracking parameters appended to custom endpoints: Learn how to set custom URL tracking (email/url-tracking.md)
+* To select a subdomain in the email channel configuration: [selecting a subdomain](/help/using/email/email-settings.md)
+* For consent levels and an example: [Learn more about consent levels and see an example](/help/using/email/consent-level.md)
+* To add a one-click opt-out link into the email body: [one-click opt-out link](/help/using/email/email-opt-out.md)
+* To override the default consent logic: [consent policies](/help/using/action/consent.md)
+* To define the URL tracking parameters appended to custom endpoints: [Learn how to set custom URL tracking](/help/using/email/url-tracking.md)
 
 **Personas:**
 

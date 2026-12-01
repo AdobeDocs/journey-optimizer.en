@@ -52,8 +52,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner, Intermediate
 * **First minimal step:** Select any element in your email and select the Styles tab.
 * **Success check:** All the styling options for the selected element are displayed in the right pane.
-* **Previous:** Using a default content template: Work with email templates (email/use-email-templates.md); Applying a theme to your email: Enhanced Email Authoring Experience (email/apply-email-themes.md)
-* **Next:** Personalizing your email background: Personalize your email background (email/backgrounds.md); Managing vertical alignment and padding: Adjust vertical alignment and padding in Journey Optimizer (email/alignment-and-padding.md)
+* **Previous:** Using a default content template: [Work with email templates](/help/using/email/use-email-templates.md); Applying a theme to your email: [Enhanced Email Authoring Experience](/help/using/email/apply-email-themes.md)
+* **Next:** Personalizing your email background: [Personalize your email background](/help/using/email/backgrounds.md); Managing vertical alignment and padding: [Adjust vertical alignment and padding in Journey Optimizer](/help/using/email/alignment-and-padding.md)
 
 +++
 

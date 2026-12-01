@@ -76,12 +76,12 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the Journey Optimizer Email Designer: Email Designer (email/get-started-email-design.md)
-* To start from the Design from scratch option and add structures: Design content from scratch with the Email Designer (email/content-from-scratch.md)
-* To add content components to your content: content components (email/content-components.md)
-* To see a simulation that comes as close as possible to the final result for each email client: Email rendering (content-management/rendering.md)
-* To test content variations with sample input data or AI auto-generation: Learn how to simulate content variations (test-approve/simulate-sample-input.md)
-* To define dark mode versions of color variants at the theme level: theme (email/apply-email-themes.md)
+* For the Journey Optimizer Email Designer: [Email Designer](/help/using/email/get-started-email-design.md)
+* To start from the Design from scratch option and add structures: [Design content from scratch with the Email Designer](/help/using/email/content-from-scratch.md)
+* To add content components to your content: [content components](/help/using/email/content-components.md)
+* To see a simulation that comes as close as possible to the final result for each email client: [Email rendering](/help/using/content-management/rendering.md)
+* To test content variations with sample input data or AI auto-generation: [Learn how to simulate content variations](/help/using/test-approve/simulate-sample-input.md)
+* To define dark mode versions of color variants at the theme level: [theme](/help/using/email/apply-email-themes.md)
 
 **Personas:**
 
@@ -92,7 +92,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner, Intermediate
 * **First minimal step:** On top right of the central canvas, switch the toggle to Dark mode.
 * **Success check:** The default dark mode preview displays.
-* **Previous:** To add structures to your content before switching the toggle to Dark mode: structures (email/content-from-scratch.md); To add content components to your content before switching the toggle to Dark mode: content components (email/content-components.md)
+* **Previous:** To add structures to your content before switching the toggle to Dark mode: [structures](/help/using/email/content-from-scratch.md); To add content components to your content before switching the toggle to Dark mode: [content components](/help/using/email/content-components.md)
 
 +++
 

@@ -58,18 +58,18 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the accessibility guidelines to follow when designing content: Design accessible content (email/accessible-content.md)
-* For ready-to-use, pre-designed content blocks: Learn more about modules (email/email-modules.md)
-* To generate complete email content, including text and images: Generate full content with AI (content-management/generative-full-content.md)
-* For the elements to add into structure components: Learn more about content components (email/content-components.md)
-* To change the padding or margin of a component: Learn more about alignment and padding (email/alignment-and-padding.md)
-* For assets stored in the Assets library: Learn more about asset management (integrations/assets.md)
-* To insert personalization fields: Learn more about content personalization (personalization/personalize.md)
-* To add dynamic content based on conditional rules: Get started with dynamic content (personalization/get-started-dynamic-content.md)
-* For the tracked URLs of the content: Learn more about links and tracking (email/message-tracking.md)
-* To edit the email source code: Learn more about the code editor (email/code-content.md)
-* For detailed information on checking the rendering of the content: Content Management (content-management/preview-test.md)
-* To validate the content quality: Learn more about content quality validation (content-management/brands-score.md)
+* For the accessibility guidelines to follow when designing content: [Design accessible content](/help/using/email/accessible-content.md)
+* For ready-to-use, pre-designed content blocks: [Learn more about modules](/help/using/email/email-modules.md)
+* To generate complete email content, including text and images: [Generate full content with AI](/help/using/content-management/generative-full-content.md)
+* For the elements to add into structure components: [Learn more about content components](/help/using/email/content-components.md)
+* To change the padding or margin of a component: [Learn more about alignment and padding](/help/using/email/alignment-and-padding.md)
+* For assets stored in the Assets library: [Learn more about asset management](/help/using/integrations/assets.md)
+* To insert personalization fields: [Learn more about content personalization](/help/using/personalization/personalize.md)
+* To add dynamic content based on conditional rules: [Get started with dynamic content](/help/using/personalization/get-started-dynamic-content.md)
+* For the tracked URLs of the content: [Learn more about links and tracking](/help/using/email/message-tracking.md)
+* To edit the email source code: [Learn more about the code editor](/help/using/email/code-content.md)
+* For detailed information on checking the rendering of the content: [Content Management](/help/using/content-management/preview-test.md)
+* To validate the content quality: [Learn more about content quality validation](/help/using/content-management/brands-score.md)
 
 **Personas:**
 

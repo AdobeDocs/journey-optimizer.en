@@ -42,21 +42,21 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create a journey: Learn how to create a journey (building-journeys/journey-gs.md)
-* To create an action campaign: an action campaign (campaigns/campaign-action.md)
-* To create an API-triggered campaign: an API-triggered campaign (campaigns/api-triggered-campaigns.md)
-* To create an orchestrated campaign: an orchestrated campaign (orchestrated/create-orchestrated-campaign.md)
-* To configure the email channel: Configure email channel (email/email-settings.md)
-* To create email messages in campaigns and journeys with step-by-step instructions: Create an email (email/create-email.md)
-* To discover the different ways to design your email content, from scratch or using templates: Design email content (email/get-started-email-design.md)
-* To understand how to configure email settings including email surfaces, subdomains, and IP pools: Email configuration (email/get-started-email-config.md)
-* For styling techniques including custom CSS, alignment, padding, and dark mode support: Email personalization and styling (email/get-started-email-style.md)
-* To track message opens and clicks, and manage URL tracking for performance analysis: Track and monitor emails (email/message-tracking.md)
-* For email opt-out management: Email opt-out management (email/email-opt-out.md)
-* To generate content: Generate Content (content-management/generative-full-content.md)
-* To use email content fragments: Use email content fragments (content-management/fragments.md)
-* To personalize your email content: Personalize your email content (personalization/personalize.md)
-* To combine Adobe apps and solutions: Combine Adobe apps and solutions (integrations/assets.md)
+* To create a journey: [Learn how to create a journey](/help/using/building-journeys/journey-gs.md)
+* To create an action campaign: [an action campaign](/help/using/campaigns/campaign-action.md)
+* To create an API-triggered campaign: [an API-triggered campaign](/help/using/campaigns/api-triggered-campaigns.md)
+* To create an orchestrated campaign: [an orchestrated campaign](/help/using/orchestrated/create-orchestrated-campaign.md)
+* To configure the email channel: [Configure email channel](/help/using/email/email-settings.md)
+* To create email messages in campaigns and journeys with step-by-step instructions: [Create an email](/help/using/email/create-email.md)
+* To discover the different ways to design your email content, from scratch or using templates: [Design email content](/help/using/email/get-started-email-design.md)
+* To understand how to configure email settings including email surfaces, subdomains, and IP pools: [Email configuration](/help/using/email/get-started-email-config.md)
+* For styling techniques including custom CSS, alignment, padding, and dark mode support: [Email personalization and styling](/help/using/email/get-started-email-style.md)
+* To track message opens and clicks, and manage URL tracking for performance analysis: [Track and monitor emails](/help/using/email/message-tracking.md)
+* For email opt-out management: [Email opt-out management](/help/using/email/email-opt-out.md)
+* To generate content: [Generate Content](/help/using/content-management/generative-full-content.md)
+* To use email content fragments: [Use email content fragments](/help/using/content-management/fragments.md)
+* To personalize your email content: [Personalize your email content](/help/using/personalization/personalize.md)
+* To combine Adobe apps and solutions: [Combine Adobe apps and solutions](/help/using/integrations/assets.md)
 
 **Personas:**
 
@@ -66,8 +66,8 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** If this is your first time creating an email, make sure the email channel has been configured.
-* **Previous:** If this is your first time creating an email, to make sure the email channel has been configured: Configure email channel (email/email-settings.md); To create a journey in which you add an Action activity with the Email channel selected: Learn how to create a journey (building-journeys/journey-gs.md)
-* **Next:** To create email messages in campaigns and journeys with step-by-step instructions: Create an email (email/create-email.md); To discover the different ways to design your email content, from scratch or using templates: Design email content (email/get-started-email-design.md)
+* **Previous:** If this is your first time creating an email, to make sure the email channel has been configured: [Configure email channel](/help/using/email/email-settings.md); To create a journey in which you add an Action activity with the Email channel selected: [Learn how to create a journey](/help/using/building-journeys/journey-gs.md)
+* **Next:** To create email messages in campaigns and journeys with step-by-step instructions: [Create an email](/help/using/email/create-email.md); To discover the different ways to design your email content, from scratch or using templates: [Design email content](/help/using/email/get-started-email-design.md)
 
 +++
 

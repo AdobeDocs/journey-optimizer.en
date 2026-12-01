@@ -70,16 +70,16 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To use an existing content or drag and drop structure components to define the layout of your email: Design content from scratch in Journey Optimizer (email/content-from-scratch.md)
-* For the accessibility guidelines to follow when designing emails with content components, and for the Alt text of images: Design accessible content (email/accessible-content.md)
-* For the alignment and padding of components: Learn more about alignment and padding (email/alignment-and-padding.md)
-* For adding an image or an asset to a Text component: Learn more about asset management (integrations/assets.md)
-* For adding personalization fields from your profiles data: Learn more about content personalization (personalization/personalize.md)
-* For adding conditional content to a Text component: Learn more about dynamic content (personalization/get-started-dynamic-content.md)
-* For the Dynamic Media Template component: dynamic media (integrations/aem-dynamic.md)
-* For the Find similar Stock photos option of the Image component: Work with Adobe Stock images (integrations/stock.md)
-* For the engine that picks the best offer in the Offer decision component: decision management (offers/get-started/starting-offer-decisioning.md)
-* To add personalized offers into an email: Add personalized offers (email/add-offers-email.md)
+* To use an existing content or drag and drop structure components to define the layout of your email: [Design content from scratch in Journey Optimizer](/help/using/email/content-from-scratch.md)
+* For the accessibility guidelines to follow when designing emails with content components, and for the Alt text of images: [Design accessible content](/help/using/email/accessible-content.md)
+* For the alignment and padding of components: [Learn more about alignment and padding](/help/using/email/alignment-and-padding.md)
+* For adding an image or an asset to a Text component: [Learn more about asset management](/help/using/integrations/assets.md)
+* For adding personalization fields from your profiles data: [Learn more about content personalization](/help/using/personalization/personalize.md)
+* For adding conditional content to a Text component: [Learn more about dynamic content](/help/using/personalization/get-started-dynamic-content.md)
+* For the Dynamic Media Template component: [dynamic media](/help/using/integrations/aem-dynamic.md)
+* For the Find similar Stock photos option of the Image component: [Work with Adobe Stock images](/help/using/integrations/stock.md)
+* For the engine that picks the best offer in the Offer decision component: [decision management](/help/using/offers/get-started/starting-offer-decisioning.md)
+* To add personalized offers into an email: [Add personalized offers](/help/using/email/add-offers-email.md)
 
 **Personas:**
 
@@ -89,7 +89,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner, Intermediate
 * **First minimal step:** In the Email Designer, use an existing content or drag and drop structure components into your empty content to define the layout of your email.
-* **Next:** To adjust the alignment and padding of components: Learn more about alignment and padding (email/alignment-and-padding.md); To add personalization fields from your profiles data in a Text component: Learn more about content personalization (personalization/personalize.md)
+* **Next:** To adjust the alignment and padding of components: [Learn more about alignment and padding](/help/using/email/alignment-and-padding.md); To add personalization fields from your profiles data in a Text component: [Learn more about content personalization](/help/using/personalization/personalize.md)
 
 +++
 
