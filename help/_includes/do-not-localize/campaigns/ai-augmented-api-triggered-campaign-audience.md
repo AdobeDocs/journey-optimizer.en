@@ -63,14 +63,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Audiences available for Marketing campaigns: Learn more about audiences (audience/about-audiences.md)
-* Audience composition: audience composition (audience/get-started-audience-orchestration.md)
-* Transactional recipients in the API call: Interactive Message Execution API documentation (https://developer.adobe.com/journey-optimizer-apis/references/messaging#operation/postIMUnitaryMessageExecution)
-* Standard Identity namespaces: this page (https://experienceleague.adobe.com/en/docs/experience-platform/identity/features/namespaces#standard)
-* Identity types and namespaces: Adobe Experience Platform documentation (https://experienceleague.adobe.com/docs/experience-platform/identity/home.html)
-* High Throughput campaigns: High Throughput campaigns (campaigns/api-triggered-high-throughput.md)
-* Creating Feedback Webhooks: Learn how to create Feedback Webhooks (configuration/feedback-webhooks.md)
-* Next step, scheduling: Learn more (campaigns/api-triggered-campaign-schedule.md)
+* Audiences available for Marketing campaigns: [About Adobe Experience Platform audiences](/help/using/audience/about-audiences.md)
+* Audience composition: [audience composition](/help/using/audience/get-started-audience-orchestration.md)
+* High Throughput campaigns: [High Throughput campaigns](/help/using/campaigns/api-triggered-high-throughput.md)
+* Creating Feedback Webhooks: [Learn how to create Feedback Webhooks](/help/using/configuration/feedback-webhooks.md)
+* Next step, scheduling: [Schedule an API triggered campaign](/help/using/campaigns/api-triggered-campaign-schedule.md)
 
 **Personas:**
 
@@ -81,8 +78,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Use the Audience tab to define the campaign audience.
 * **Success check:** Delivery status events are sent to the configured webhook.
-* **Previous:** Selecting an Adobe Experience Platform audience for a Marketing API triggered campaign: About Adobe Experience Platform audiences (audience/about-audiences.md)
-* **Next:** Scheduling the API triggered campaign after audience configuration is complete: Schedule an API triggered campaign (campaigns/api-triggered-campaign-schedule.md); Enabling webhooks to receive delivery status events for a Transactional API triggered campaign: Create feedback webhooks for API triggered campaigns in Journey Optimizer (configuration/feedback-webhooks.md)
+* **Previous:** Selecting an Adobe Experience Platform audience for a Marketing API triggered campaign: [About Adobe Experience Platform audiences](/help/using/audience/about-audiences.md)
+* **Next:** Scheduling the API triggered campaign after audience configuration is complete: [Schedule an API triggered campaign](/help/using/campaigns/api-triggered-campaign-schedule.md); Enabling webhooks to receive delivery status events for a Transactional API triggered campaign: [Create feedback webhooks for API triggered campaigns in Journey Optimizer](/help/using/configuration/feedback-webhooks.md)
 
 +++
 
