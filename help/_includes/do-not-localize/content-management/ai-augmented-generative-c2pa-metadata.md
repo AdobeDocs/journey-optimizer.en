@@ -60,7 +60,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For guardrails and limitations: Guardrails and limitations (content-management/gs-generative.md)
+* For guardrails and limitations: [Guardrails and limitations](/help/using/content-management/gs-generative.md)
 
 **Personas:**
 

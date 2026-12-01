@@ -60,20 +60,19 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To save a portion of existing content as a fragment when designing content: Save content as fragment (content-management/save-fragments.md)
-* To learn more about the fragment types: Get started with fragments (content-management/fragments.md)
-* To use visual fragments, including locked fragments, in emails: Add visual fragments (email/use-visual-fragments.md)
-* To use expression fragments: Leverage expression fragments (personalization/use-expression-fragments.md)
-* To view synced fragments, references, tags, and manual sync on the AEM Fragments tab: Manage your Adobe Experience Manager content fragments (integrations/aem-fragments-manage.md)
-* To work with tags: Learn how to work with Unified Tags (start/search-filter-categorize.md)
-* To assign data usage labels to a fragment: Learn more about Object Level Access Control (OLAC) (administration/object-based-access.md)
-* To build expression fragment content with the personalization editor: Add personalization (personalization/personalization-build-expressions.md)
-* For links and tracking in messages that use a fragment: Learn more on links and tracking (email/message-tracking.md)
-* To edit visual fragment content the same way as an email: Design emails (email/get-started-email-design.md)
-* To apply a theme to a visual fragment and use themes with fragments: Apply themes to your email content (email/apply-email-themes.md)
-* For the permission required to publish a fragment: Publish Fragment (administration/ootb-product-profiles.md)
-* To edit a fragment or duplicate it to add personalization attributes: Manage fragments (content-management/manage-fragments.md)
-* To explore the journeys and campaigns where a fragment is referenced: Learn how to explore references of a fragment (content-management/manage-fragments.md)
+* To save a portion of existing content as a fragment when designing content: [Save content as fragment](/help/using/content-management/save-fragments.md)
+* To learn more about the fragment types: [Get started with fragments](/help/using/content-management/fragments.md)
+* To use visual fragments, including locked fragments, in emails: [Add visual fragments](/help/using/email/use-visual-fragments.md)
+* To use expression fragments: [Leverage expression fragments](/help/using/personalization/use-expression-fragments.md)
+* To view synced fragments, references, tags, and manual sync on the AEM Fragments tab: [Manage your Adobe Experience Manager content fragments](/help/using/integrations/aem-fragments-manage.md)
+* To work with tags: [Learn how to work with Unified Tags](/help/using/start/search-filter-categorize.md)
+* To assign data usage labels to a fragment: [Learn more about Object Level Access Control (OLAC)](/help/using/administration/object-based-access.md)
+* To build expression fragment content with the personalization editor: [Add personalization](/help/using/personalization/personalization-build-expressions.md)
+* For links and tracking in messages that use a fragment: [Learn more on links and tracking](/help/using/email/message-tracking.md)
+* To edit visual fragment content the same way as an email: [Design emails](/help/using/email/get-started-email-design.md)
+* To apply a theme to a visual fragment and use themes with fragments: [Apply themes to your email content](/help/using/email/apply-email-themes.md)
+* For the permission required to publish a fragment: [Publish Fragment](/help/using/administration/ootb-product-profiles.md)
+* To edit a fragment or duplicate it to add personalization attributes: [Manage fragments](/help/using/content-management/manage-fragments.md)
 
 **Personas:**
 
@@ -84,7 +83,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner, Intermediate
 * **First minimal step:** Access the fragment list through the Content Management > Fragments left menu and select Create fragment.
 * **Success check:** The fragment is now Live, and becomes available when building any content within the Journey Optimizer Email Designer or personalization editor.
-* **Previous:** To publish a fragment, you must have the Publish Fragment user permission: Publish Fragment (administration/ootb-product-profiles.md)
+* **Previous:** To publish a fragment, you must have the Publish Fragment user permission: [Publish Fragment](/help/using/administration/ootb-product-profiles.md)
 
 +++
 

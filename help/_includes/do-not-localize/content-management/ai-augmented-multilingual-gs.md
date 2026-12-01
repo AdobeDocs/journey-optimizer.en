@@ -60,10 +60,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For manual translation in the Email Designer or the import of existing multilingual content: Create multilingual content with manual translation (content-management/multilingual-manual.md)
-* For automated translation through your preferred language provider: Create multilingual content with automated translation (content-management/multilingual-automated.md)
-* For the Manage Language settings and Translation Service permissions: Learn more about permissions (administration/permissions.md)
-* For Translation service related permissions when the Translation page cannot be accessed: Built-in Roles (administration/ootb-permissions.md)
+* For manual translation in the Email Designer or the import of existing multilingual content: [Create multilingual content with manual translation](/help/using/content-management/multilingual-manual.md)
+* For automated translation through your preferred language provider: [Create multilingual content with automated translation](/help/using/content-management/multilingual-automated.md)
+* For the Manage Language settings and Translation Service permissions: [Learn more about permissions](/help/using/administration/permissions.md)
+* For Translation service related permissions when the Translation page cannot be accessed: [Built-in Roles](/help/using/administration/ootb-permissions.md)
 
 **Personas:**
 

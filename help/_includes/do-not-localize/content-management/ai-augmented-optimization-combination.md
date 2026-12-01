@@ -39,9 +39,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create a journey or a campaign where you define several targeting rules: Use targeting in message optimization (content-management/optimization-targeting.md)
-* To design and configure your content experiment: Create a Content Experiment (content-management/content-experiment.md)
-* To activate your campaign: Review and activate an Action campaign (campaigns/review-activate-campaign.md)
+* To create a journey or a campaign where you define several targeting rules: [Use targeting in message optimization](/help/using/content-management/optimization-targeting.md)
+* To design and configure your content experiment: [Create a Content Experiment](/help/using/content-management/content-experiment.md)
+* To activate your campaign: [Review and activate an Action campaign](/help/using/campaigns/review-activate-campaign.md)
 
 **Personas:**
 
@@ -52,7 +52,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Create a journey or a campaign where you define several targeting rules.
 * **Success check:** Once the journey or campaign is live, users from each targeted group are randomly assigned the different content variations defined for the group they belong to.
-* **Next:** To activate the journey or campaign after saving the changes: activate (campaigns/review-activate-campaign.md)
+* **Next:** To activate the journey or campaign after saving the changes: [activate](/help/using/campaigns/review-activate-campaign.md)
 
 +++
 

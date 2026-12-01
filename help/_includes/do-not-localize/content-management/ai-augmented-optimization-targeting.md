@@ -55,11 +55,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create a journey: journey (building-journeys/journey-gs.md)
-* To create a campaign: campaign (campaigns/create-campaign.md)
-* To add an Action activity in a journey and select Configure action: Use the Action activity (building-journeys/journey-action.md)
-* To create targeting rules from the dedicated Journey Optimizer menu: Creating targeting rules (experience-decisioning/rules.md)
-* To activate your journey or campaign: Activate (campaigns/review-activate-campaign.md)
+* To create a journey: [journey](/help/using/building-journeys/journey-gs.md)
+* To create a campaign: [campaign](/help/using/campaigns/create-campaign.md)
+* To add an Action activity in a journey and select Configure action: [Use the Action activity](/help/using/building-journeys/journey-action.md)
+* To create targeting rules from the dedicated Journey Optimizer menu: [Creating targeting rules](/help/using/experience-decisioning/rules.md)
+* To activate your journey or campaign: [Activate](/help/using/campaigns/review-activate-campaign.md)
 
 **Personas:**
 
@@ -70,7 +70,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** In the Optimization section, select Create targeting rule.
 * **Success check:** Once the journey or campaign is live, content tailored for each target is sent.
-* **Next:** After designing content for each group, to activate the journey or campaign: Activate (campaigns/review-activate-campaign.md)
+* **Next:** After designing content for each group, to activate the journey or campaign: [Activate](/help/using/campaigns/review-activate-campaign.md)
 
 +++
 

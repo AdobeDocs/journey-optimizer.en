@@ -69,20 +69,19 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Before using this capability: Guardrails and Limitations (content-management/gs-generative.md)
-* To create and configure an email campaign: Create an Action campaign (campaigns/create-campaign.md)
-* To create and configure a web page, and to review and activate a web campaign: Create web experiences (web/create-web.md)
-* To create a landing page and publish it: Create a landing page (landing-pages/create-lp.md)
-* For Brands: Manage brand (content-management/brands.md)
-* For prompt best practices: Learn more on prompt best practices (content-management/ai-assistant-prompting-guide.md)
-* For the image Mode settings: Generate content use cases (content-management/generative-uc.md)
-* For Gemini with text overlays on images: Use Gemini as generative model for text-overlay image (content-management/generative-uc.md)
-* For the generative models: Create and manage generative models (content-management/generative-models.md)
-* For the Brand Alignment Score: Brand alignment score (content-management/brands-score.md)
-* For the simulation methods: Preview and test your content (content-management/preview-test.md)
-* To prepare an email or push campaign: Review and activate an Action campaign (campaigns/review-activate-campaign.md)
-* To configure a push notification campaign: Configure a push notification (push/create-push.md)
-* To personalize a push notification: Design a push notification (push/design-push.md)
+* Before using this capability: [Guardrails and Limitations](/help/using/content-management/gs-generative.md)
+* To create and configure an email campaign: [Create an Action campaign](/help/using/campaigns/create-campaign.md)
+* To create and configure a web page, and to review and activate a web campaign: [Create web experiences](/help/using/web/create-web.md)
+* To create a landing page and publish it: [Create a landing page](/help/using/landing-pages/create-lp.md)
+* For Brands: [Manage brand](/help/using/content-management/brands.md)
+* For prompt best practices: [Learn more on prompt best practices](/help/using/content-management/ai-assistant-prompting-guide.md)
+* For the image Mode settings: [Generate content use cases](/help/using/content-management/generative-uc.md)
+* For the generative models: [Create and manage generative models](/help/using/content-management/generative-models.md)
+* For the Brand Alignment Score: [Brand alignment score](/help/using/content-management/brands-score.md)
+* For the simulation methods: [Preview and test your content](/help/using/content-management/preview-test.md)
+* To prepare an email or push campaign: [Review and activate an Action campaign](/help/using/campaigns/review-activate-campaign.md)
+* To configure a push notification campaign: [Configure a push notification](/help/using/push/create-push.md)
+* To personalize a push notification: [Design a push notification](/help/using/push/design-push.md)
 
 **Personas:**
 
@@ -92,7 +91,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** Create and configure your campaign or journey, then select Generate Content (or Show Content Assistant for web) from the right-hand menu.
-* **Previous:** Before starting to use Generate Content: Guardrails and Limitations (content-management/gs-generative.md)
+* **Previous:** Before starting to use Generate Content: [Guardrails and Limitations](/help/using/content-management/gs-generative.md)
 
 +++
 

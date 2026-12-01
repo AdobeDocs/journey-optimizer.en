@@ -48,7 +48,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To edit your content if you consider that some elements can be improved: Email Designer (email/content-from-scratch.md)
+* To edit your content if you consider that some elements can be improved: [Email Designer](/help/using/email/content-from-scratch.md)
 
 **Personas:**
 
@@ -59,7 +59,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** From the Simulate screen, select the Spam report button.
 * **Success check:** An anti-spam check is automatically performed and the Spam report window displays the results.
-* **Next:** Based on the spam scoring, if you consider that some elements can be improved, edit your content and make the necessary updates: Email Designer (email/content-from-scratch.md)
+* **Next:** Based on the spam scoring, if you consider that some elements can be improved, edit your content and make the necessary updates: [Email Designer](/help/using/email/content-from-scratch.md)
 
 +++
 

@@ -52,7 +52,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the Manage library items permission of the Content Library Manager product profile: Built-in roles, section Content Library Manager (administration/ootb-product-profiles.md)
+* For the Manage library items permission of the Content Library Manager product profile: [Built-in roles, section Content Library Manager](/help/using/administration/ootb-product-profiles.md)
 
 **Personas:**
 

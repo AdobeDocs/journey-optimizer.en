@@ -56,7 +56,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To publish your brand: publish your brand (content-management/brands.md)
+* To publish your brand: [publish your brand](/help/using/content-management/brands.md)
 
 **Personas:**
 
@@ -66,7 +66,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner, Intermediate
 * **First minimal step:** Fill in the foundational information for your brand in the Key details category of the About the brand tab.
-* **Next:** Once you have personalized your brand, to publish it: publish your brand (content-management/brands.md)
+* **Next:** Once you have personalized your brand, to publish it: [publish your brand](/help/using/content-management/brands.md)
 
 +++
 

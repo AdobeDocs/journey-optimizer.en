@@ -57,7 +57,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For C2PA metadata in Generate content: C2PA metadata in Generate content (content-management/generative-c2pa-metadata.md)
+* For C2PA metadata in Generate content: [C2PA metadata in Generate content](/help/using/content-management/generative-c2pa-metadata.md)
 
 **Personas:**
 

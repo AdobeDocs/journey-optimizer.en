@@ -49,13 +49,12 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For contextual attributes: Contextual attributes (personalization/personalization-build-expressions.md)
-* To build an expression to save as an expression fragment: personalization editor (personalization/personalization-build-expressions.md)
-* For links and tracking in messages: Learn more on links and tracking (email/message-tracking.md)
-* To open the content to save as a visual fragment: Email Designer (email/get-started-email-design.md)
-* To assign custom or core data usage labels to a fragment: Learn more about Object Level Access Control (OLAC) (administration/object-based-access.md)
-* For Adobe Experience Platform tags: Search, filter, organize (start/search-filter-categorize.md)
-* To make a saved fragment live: Learn how to preview and publish a fragment (content-management/create-fragments.md)
+* For contextual attributes: [Contextual attributes](/help/using/personalization/personalization-build-expressions.md)
+* For links and tracking in messages: [Learn more on links and tracking](/help/using/email/message-tracking.md)
+* To open the content to save as a visual fragment: [Email Designer](/help/using/email/get-started-email-design.md)
+* To assign custom or core data usage labels to a fragment: [Learn more about Object Level Access Control (OLAC)](/help/using/administration/object-based-access.md)
+* For Adobe Experience Platform tags: [Search, filter, organize](/help/using/start/search-filter-categorize.md)
+* To make a saved fragment live: [Learn how to preview and publish a fragment](/help/using/content-management/create-fragments.md)
 
 **Personas:**
 
@@ -66,7 +65,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner, Intermediate
 * **First minimal step:** In the Email Designer, select the ellipsis on the top right of the screen, then select Save as fragment from the drop-down menu.
 * **Success check:** The fragment is added to the fragment list with the Draft status.
-* **Next:** To make the saved fragment live so that it can be used in journeys and campaigns: Learn how to preview and publish a fragment (content-management/create-fragments.md)
+* **Next:** To make the saved fragment live so that it can be used in journeys and campaigns: [Learn how to preview and publish a fragment](/help/using/content-management/create-fragments.md)
 
 +++
 

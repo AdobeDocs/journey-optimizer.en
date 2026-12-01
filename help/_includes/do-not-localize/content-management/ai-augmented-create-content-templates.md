@@ -51,16 +51,16 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To categorize a template with Adobe Experience Platform tags: Search, filter, organize (start/search-filter-categorize.md)
-* To assign custom or core data usage labels with Manage access: Learn more about Object Level Access Control (OLAC) (administration/object-based-access.md)
-* To create email content, including in the Email Designer: Define email content (email/get-started-email-design.md)
-* To create push content: Define push content (push/design-push.md)
-* To create mobile content: Define mobile content (mobile/create-mobile-message.md)
-* To create direct mail content: Define direct mail content (direct-mail/create-direct-mail.md)
-* To create In-app content: Define In-app content (in-app/design-in-app.md)
-* To create code-based experience content: Define code-based experience content (code-based/create-code-based.md)
-* To add decision policies to code-based experience content templates: Get started with decision policies (experience-decisioning/create-decision.md)
-* To apply a theme to an email content template: Apply themes to your email content (email/apply-email-themes.md)
+* To categorize a template with Adobe Experience Platform tags: [Search, filter, organize](/help/using/start/search-filter-categorize.md)
+* To assign custom or core data usage labels with Manage access: [Learn more about Object Level Access Control (OLAC)](/help/using/administration/object-based-access.md)
+* To create email content, including in the Email Designer: [Define email content](/help/using/email/get-started-email-design.md)
+* To create push content: [Define push content](/help/using/push/design-push.md)
+* To create mobile content: [Define mobile content](/help/using/mobile/create-mobile-message.md)
+* To create direct mail content: [Define direct mail content](/help/using/direct-mail/create-direct-mail.md)
+* To create In-app content: [Define In-app content](/help/using/in-app/design-in-app.md)
+* To create code-based experience content: [Define code-based experience content](/help/using/code-based/create-code-based.md)
+* To add decision policies to code-based experience content templates: [Get started with decision policies](/help/using/experience-decisioning/create-decision.md)
+* To apply a theme to an email content template: [Apply themes to your email content](/help/using/email/apply-email-themes.md)
 
 **Personas:**
 

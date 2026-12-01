@@ -54,18 +54,18 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create a fragment: Learn how to create a fragment (content-management/create-fragments.md)
-* To add visual fragments: Add visual fragments (email/use-visual-fragments.md)
-* To use expression fragments: Leverage expression fragments (personalization/use-expression-fragments.md)
-* To use dynamic fragments: Learn how to use dynamic fragments (content-management/dynamic-fragments.md)
-* To manage fragments: Learn how to manage fragments (content-management/manage-fragments.md)
-* For reusable sets of journey nodes: Journey Fragments (building-journeys/journey-fragments.md)
-* For content authored in Adobe Experience Manager: AEM Content Fragments (integrations/aem-fragments.md)
-* For the Content Library Manager product profile: Journey Optimizer built-in Roles (administration/ootb-product-profiles.md)
-* For more guardrails applying to fragments: Journey Optimizer guardrails and limitations (start/guardrails.md)
-* For the Email Designer: Email Designer (email/get-started-email-design.md)
-* For content templates: content templates (email/use-email-templates.md)
-* For the personalization editor: personalization editor (personalization/personalization-build-expressions.md)
+* To create a fragment: [Learn how to create a fragment](/help/using/content-management/create-fragments.md)
+* To add visual fragments: [Add visual fragments](/help/using/email/use-visual-fragments.md)
+* To use expression fragments: [Leverage expression fragments](/help/using/personalization/use-expression-fragments.md)
+* To use dynamic fragments: [Learn how to use dynamic fragments](/help/using/content-management/dynamic-fragments.md)
+* To manage fragments: [Learn how to manage fragments](/help/using/content-management/manage-fragments.md)
+* For reusable sets of journey nodes: [Journey Fragments](/help/using/building-journeys/journey-fragments.md)
+* For content authored in Adobe Experience Manager: [AEM Content Fragments](/help/using/integrations/aem-fragments.md)
+* For the Content Library Manager product profile: [Journey Optimizer built-in Roles](/help/using/administration/ootb-product-profiles.md)
+* For more guardrails applying to fragments: [Journey Optimizer guardrails and limitations](/help/using/start/guardrails.md)
+* For the Email Designer: [Email Designer](/help/using/email/get-started-email-design.md)
+* For content templates: [content templates](/help/using/email/use-email-templates.md)
+* For the personalization editor: [personalization editor](/help/using/personalization/personalization-build-expressions.md)
 
 **Personas:**
 

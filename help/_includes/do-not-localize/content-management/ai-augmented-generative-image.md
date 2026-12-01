@@ -65,20 +65,19 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Before using Generate Content: Guardrails and Limitations (content-management/gs-generative.md)
-* To create and configure an email campaign: Create an email (email/create-email.md)
-* To create and configure a web page, or to review and activate a web campaign: Create web experiences (web/create-web.md)
-* To create and configure a landing page, or to publish it: Create a landing page (landing-pages/create-lp.md)
-* For brands and brand guidelines: Manage brand (content-management/brands.md)
-* For the image Mode setting: Generate content use cases (content-management/generative-uc.md)
-* To use the partner (Gemini) model with text overlays on generated images: Use Gemini as generative model for text-overlay image (content-management/generative-uc.md)
-* For generative models: Create and manage generative models (content-management/generative-models.md)
-* For the Brand Alignment Score: Brand alignment score (content-management/brands-score.md)
-* To edit an asset in Adobe Express: Learn more on Adobe Express integration (integrations/express.md)
-* For the simulation methods: Preview and test your content (content-management/preview-test.md)
-* To prepare an email campaign or a push campaign: Review and activate an Action campaign (campaigns/review-activate-campaign.md)
-* To configure a push delivery: Configure a push notification (push/create-push.md)
-* To personalize a push notification: Design a push notification (push/design-push.md)
+* Before using Generate Content: [Guardrails and Limitations](/help/using/content-management/gs-generative.md)
+* To create and configure an email campaign: [Create an email](/help/using/email/create-email.md)
+* To create and configure a web page, or to review and activate a web campaign: [Create web experiences](/help/using/web/create-web.md)
+* To create and configure a landing page, or to publish it: [Create a landing page](/help/using/landing-pages/create-lp.md)
+* For brands and brand guidelines: [Manage brand](/help/using/content-management/brands.md)
+* For the image Mode setting: [Generate content use cases](/help/using/content-management/generative-uc.md)
+* For generative models: [Create and manage generative models](/help/using/content-management/generative-models.md)
+* For the Brand Alignment Score: [Brand alignment score](/help/using/content-management/brands-score.md)
+* To edit an asset in Adobe Express: [Learn more on Adobe Express integration](/help/using/integrations/express.md)
+* For the simulation methods: [Preview and test your content](/help/using/content-management/preview-test.md)
+* To prepare an email campaign or a push campaign: [Review and activate an Action campaign](/help/using/campaigns/review-activate-campaign.md)
+* To configure a push delivery: [Configure a push notification](/help/using/push/create-push.md)
+* To personalize a push notification: [Design a push notification](/help/using/push/design-push.md)
 
 **Personas:**
 
@@ -88,7 +87,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** Select the asset you want to change with Generate Content.
-* **Previous:** Before you start using this capability, read the related guardrails and limitations: Guardrails and Limitations (content-management/gs-generative.md)
+* **Previous:** Before you start using this capability, read the related guardrails and limitations: [Guardrails and Limitations](/help/using/content-management/gs-generative.md)
 
 +++
 

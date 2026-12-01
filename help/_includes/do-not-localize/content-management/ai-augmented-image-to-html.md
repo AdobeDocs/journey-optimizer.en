@@ -85,14 +85,14 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To edit the converted template with full editing capabilities: Email Designer (email/get-started-email-design.md)
-* To select a brand theme as input for the generated HTML: Learn more about themes (email/apply-email-themes.md)
-* To use the saved template when creating emails in journeys or campaigns: Learn how to use content templates (email/use-email-templates.md)
-* To test the email across different email clients and devices: Learn how to preview and test content (content-management/preview-test.md)
-* To add dynamic content and personalization tokens: Learn more about personalization (personalization/personalize.md)
-* To review and enhance accessibility features: Learn more about accessible email content (email/accessible-content.md)
-* To reuse converted templates from the Content Templates library: Get started with content templates (content-management/content-templates.md)
-* To create content templates: Create content templates (content-management/create-content-templates.md)
+* To edit the converted template with full editing capabilities: [Email Designer](/help/using/email/get-started-email-design.md)
+* To select a brand theme as input for the generated HTML: [Learn more about themes](/help/using/email/apply-email-themes.md)
+* To use the saved template when creating emails in journeys or campaigns: [Learn how to use content templates](/help/using/email/use-email-templates.md)
+* To test the email across different email clients and devices: [Learn how to preview and test content](/help/using/content-management/preview-test.md)
+* To add dynamic content and personalization tokens: [Learn more about personalization](/help/using/personalization/personalize.md)
+* To review and enhance accessibility features: [Learn more about accessible email content](/help/using/email/accessible-content.md)
+* To reuse converted templates from the Content Templates library: [Get started with content templates](/help/using/content-management/content-templates.md)
+* To create content templates: [Create content templates](/help/using/content-management/create-content-templates.md)
 
 **Personas:**
 
@@ -103,7 +103,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Select Content Management > Content templates from the left menu to access the content template list.
 * **Success check:** Once the conversion is complete, the generated content displays and is automatically saved as a draft.
-* **Next:** After you save the template, to use it when creating emails in journeys or campaigns: Learn how to use content templates (email/use-email-templates.md); After conversion, to test the email across different email clients and devices: Learn how to preview and test content (content-management/preview-test.md)
+* **Next:** After you save the template, to use it when creating emails in journeys or campaigns: [Learn how to use content templates](/help/using/email/use-email-templates.md); After conversion, to test the email across different email clients and devices: [Learn how to preview and test content](/help/using/content-management/preview-test.md)
 
 +++
 

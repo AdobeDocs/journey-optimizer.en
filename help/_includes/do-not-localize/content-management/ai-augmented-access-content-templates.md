@@ -72,11 +72,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To manage the permissions of a role: Learn how to manage permissions (administration/permissions.md)
-* For more about tags: Learn more about tags (start/search-filter-categorize.md)
-* For more about bulk actions: Learn more about bulk actions → (start/search-filter-categorize.md)
-* To create a content template that is saved into the current folder: Create content templates (content-management/create-content-templates.md)
-* For details on how to export objects and import them into a target sandbox: Copy objects to another sandbox (configuration/copy-objects-to-sandbox.md)
+* To manage the permissions of a role: [Learn how to manage permissions](/help/using/administration/permissions.md)
+* For more about tags: [Learn more about tags](/help/using/start/search-filter-categorize.md)
+* To create a content template that is saved into the current folder: [Create content templates](/help/using/content-management/create-content-templates.md)
+* For details on how to export objects and import them into a target sandbox: [Copy objects to another sandbox](/help/using/configuration/copy-objects-to-sandbox.md)
 
 **Personas:**
 
@@ -87,7 +86,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Select Content Management > Content Templates from the left menu to access the content template list.
 * **Success check:** All the templates created on the current sandbox are displayed in the content template list.
-* **Previous:** To access and manage content templates, your role must include the Manage content templates permission under the Content Management resource: Learn how to manage permissions (administration/permissions.md)
+* **Previous:** To access and manage content templates, your role must include the Manage content templates permission under the Content Management resource: [Learn how to manage permissions](/help/using/administration/permissions.md)
 
 +++
 

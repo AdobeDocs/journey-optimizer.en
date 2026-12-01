@@ -60,13 +60,13 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To learn more about Content Experiment: Create a Content Experiment (content-management/content-experiment.md)
-* To learn more about the Generate Content permission: Manage users and roles (administration/permissions.md)
-* To generate content for personalization expressions in the Personalization Editor and in the Email Designer: Generate content for personalization expressions (content-management/generative-personalization-expressions.md)
-* To generate full content: Generate full content (content-management/generative-full-content.md)
-* To generate text: Generate text (content-management/generative-text.md)
-* To generate images: Generate images (content-management/generative-image.md)
-* To learn through use cases how to use Generate Content: Generate content use cases (content-management/generative-uc.md)
+* To learn more about Content Experiment: [Create a Content Experiment](/help/using/content-management/content-experiment.md)
+* To learn more about the Generate Content permission: [Manage users and roles](/help/using/administration/permissions.md)
+* To generate content for personalization expressions in the Personalization Editor and in the Email Designer: [Generate content for personalization expressions](/help/using/content-management/generative-personalization-expressions.md)
+* To generate full content: [Generate full content](/help/using/content-management/generative-full-content.md)
+* To generate text: [Generate text](/help/using/content-management/generative-text.md)
+* To generate images: [Generate images](/help/using/content-management/generative-image.md)
+* To learn through use cases how to use Generate Content: [Generate content use cases](/help/using/content-management/generative-uc.md)
 
 **Personas:**
 

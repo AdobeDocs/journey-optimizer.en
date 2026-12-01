@@ -70,8 +70,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For content templates, whose preview also runs URL validation: content templates (content-management/content-templates.md)
-* For simulating content from the content editor: Simulate content variations (test-approve/simulate-content-variations.md)
+* For content templates, whose preview also runs URL validation: [content templates](/help/using/content-management/content-templates.md)
+* For simulating content from the content editor: [Simulate content variations](/help/using/test-approve/simulate-content-variations.md)
 
 **Personas:**
 

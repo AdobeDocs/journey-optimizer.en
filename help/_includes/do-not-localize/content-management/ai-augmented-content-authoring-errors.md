@@ -146,11 +146,11 @@ Note the error code, the message, the request ID, and the campaign, journey, or 
 
 **Related pages:**
 
-* Opt-out links: Email opt-out management (email/email-opt-out.md)
-* Email checks: Content checks (email/content-check.md)
-* Spam score and issues: Email spam report (content-management/spam-report.md)
-* Limits and guardrails: Guardrails and limitations (start/guardrails.md)
-* Other error code prefixes: Error codes reference (building-journeys/error-codes-reference.md)
+* Opt-out links: [Email opt-out management](/help/using/email/email-opt-out.md)
+* Email checks: [Content checks](/help/using/email/content-check.md)
+* Spam score and issues: [Email spam report](/help/using/content-management/spam-report.md)
+* Limits and guardrails: [Guardrails and limitations](/help/using/start/guardrails.md)
+* Other error code prefixes: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
 * Support options when an error persists: Getting support (building-journeys/error-codes-reference.md#getting-support)
 * Contacting Adobe Support: Support ticket guidelines (start/user-interface.md#support-ticket-guidelines)
 
@@ -163,7 +163,7 @@ Note the error code, the message, the request ID, and the campaign, journey, or 
 * **Level:** Intermediate
 * **First minimal step:** Find the error code, number, and HTTP status in the message, then locate it in the page's tables.
 * **Success check:** The row for that code shows the fix, and after applying it the content saves or publishes without the error reappearing.
-* **Next:** When the error has a different prefix than CJMMAS or CJMRT: Error codes reference (building-journeys/error-codes-reference.md); When an in-app message exceeds the size limit: Journey Optimizer guardrails and limitations (start/guardrails.md)
+* **Next:** When the error has a different prefix than CJMMAS or CJMRT: [Error codes reference](/help/using/building-journeys/error-codes-reference.md); When an in-app message exceeds the size limit: [Journey Optimizer guardrails and limitations](/help/using/start/guardrails.md)
 
 +++
 
