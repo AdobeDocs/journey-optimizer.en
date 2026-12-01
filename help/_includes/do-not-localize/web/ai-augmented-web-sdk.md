@@ -9,54 +9,62 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how the Adobe Experience Platform Web SDK delivers and renders personalized Adobe Journey Optimizer content to web surfaces, covering how to enable Journey Optimizer, render propositions, and debug the implementation.
+* **TL;DR:** Adobe Experience Platform Web SDK can deliver and render personalized experiences managed in Adobe Journey Optimizer to the web channel; this page explains how to enable Adobe Journey Optimizer with the Web SDK, render the personalized content and debug the implementation.
 
 **Intents:**
 
-* Enable [!DNL Adobe Journey Optimizer] delivery through the [!DNL Experience Platform Web SDK]
-* Render Journey Optimizer content propositions automatically on web page surfaces
-* Specify additional web surfaces in `sendEvent` requests
-* Add a prehiding snippet to hide portions of the page while fetching experiences
-* Debug Journey Optimizer personalization implementations
+* Add the `renderDecisions` option to your events and set it to `true` for automatic rendering of delivered Journey Optimizer content propositions on your web page surfaces.
+* Optionally specify additional surfaces in your events, in the `personalization.surfaces` option of the `sendEvent` command or in the corresponding Surfaces configuration of the Send event action of the Web SDK Extension.
+* Add a prehiding snippet to hide only certain portions of the page while fetching experiences.
+* Debug Adobe Journey Optimizer personalization implementations with Web SDK debugging, and with the Adobe Journey Optimizer debug traces available when troubleshooting using Adobe Experience Platform Assurance.
 
 **Glossary:**
 
-* **Surface**: A web page or location on a page identified by a URI where the [!DNL Adobe Journey Optimizer] experience content will be delivered *(product-specific)*
-* **Proposition**: In [!DNL Adobe Journey Optimizer], correlates to the experience selected from a [!DNL Journey Optimizer Campaign] *(product-specific)*
-* **`renderDecisions`**: A `sendEvent` option that, when set to `true`, automatically renders delivered Journey Optimizer content propositions on web page surfaces *(product-specific)*
-* **Prehiding snippet**: A snippet used to hide only certain portions of the page while fetching experiences *(product-specific)*
+* **Surface** *(product-specific)*: A web surface is a web page or location on a page identified by a URI where the Adobe Journey Optimizer experience content will be delivered.
+* **Propositions** *(product-specific)*: In Adobe Journey Optimizer, propositions correlate to the experience selected from a Journey Optimizer Campaign.
 
-**Guardrails:**
+**Prerequisites and permissions:**
 
-* Prerequisites must be completed: set up [!DNL Adobe Experience Cloud Visual Editing Helper], enable [!DNL Adobe Journey Optimizer] in your datastream, and enable the [!UICONTROL Active-On-Edge Merge Policy] option.
-* Automatic rendering of propositions requires `renderDecisions` to be set to `true` in the `sendEvent` command.
-* By default the Web SDK automatically generates the web surface for the current web page; additional surfaces must be specified in the `personalization.surfaces` option or the [!UICONTROL Surfaces] Send event action configuration.
-* Journey Optimizer debug traces are available through [!DNL Adobe Experience Platform Assurance]; check for events with the `AJO:` prefix.
+* Set up Adobe Experience Cloud Visual Editing Helper.
+* Enable Adobe Journey Optimizer in your datastream.
+* Enable the Active-On-Edge Merge Policy option.
 
 **Terminology:**
 
-* Canonical name: Surface — Acronym: n/a — variants: web surface
-* Synonyms: "propositions" = "experience selected from a Journey Optimizer Campaign"
-* Do not confuse: "Surface" (URI location where content is delivered) ≠ "Proposition" (the experience content selected for delivery)
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
+* Canonical name: Adobe Experience Platform Web SDK — variants: Experience Platform Web SDK, Web SDK
+* Canonical name: Adobe Experience Platform — Acronym: AEP — variants: Experience Platform, Platform
+* Do not confuse: "Web Channel" (a WYSIWYG editor) ≠ "Code-based Experience Channel" (a non-visual interface). Both can be used to create, activate, and deliver Journey Optimizer Web campaigns and personalization experiences.
 
 **FAQ:**
 
-* **Q: How do I turn on automatic rendering of Journey Optimizer content?** — Set the `renderDecisions` option to `true` in the `sendEvent` command.
-* **Q: Do I have to declare the web surface for the current page?** — No; by default the Web SDK automatically generates the web surface for the current web page. You only specify additional surfaces via `personalization.surfaces`.
-* **Q: How are Journey Optimizer web propositions rendered?** — They are processed similar to `__view__` decision scope propositions and, when `renderDecisions` is `true`, are automatically rendered by the Web SDK.
-* **Q: How do I debug the implementation?** — Use Web SDK debugging and [!DNL Adobe Experience Platform Assurance], checking for events with the `AJO:` prefix.
+* **How do I get delivered Journey Optimizer content rendered automatically on my web page?** Set the `renderDecisions` option to `true` in your events. When `renderDecisions` is set to `true` in the `sendEvent` command, Adobe Journey Optimizer propositions for web surfaces are automatically rendered by the Web SDK.
+* **Which surface does the Web SDK include in the request by default?** By default, the Web SDK automatically generates the web surface for the current web page and includes it in the request to the Edge Network.
+* **Where are event surfaces included in the request?** Event surfaces are included in the `query.personalization.surfaces` request field.
+* **How are Adobe Journey Optimizer propositions for web surfaces processed?** They are processed in a similar manner to the `__view__` decision scope propositions.
+* **How do I find Adobe Journey Optimizer debug traces in Assurance?** Check for events with the `AJO:` prefix.
+
+**Examples:**
+
+* Additional surfaces in the `sendEvent` command: `"personalization": { "surfaces": [ "web://my.site.com/about.html", "web://my.site.com/contact.html" ] }`.
+* Sample Journey Optimizer content proposition: `"scope": "web://ajostage.weebly.com/"`, `"decisionProvider": "AJO"` in `scopeDetails`, and an item with the schema `https://ns.adobe.com/personalization/dom-action` and `"type": "setHtml"`.
+
+**Related pages:**
+
+* To use a WYSIWYG editor to create, activate, and deliver Journey Optimizer Web campaigns: [Web Channel](/help/using/web/get-started-web.md)
+* To use a non-visual interface to create, activate, and deliver Journey Optimizer Web campaigns: [Code-based Experience Channel](/help/using/code-based/get-started-code-based.md)
+* To go through the prerequisites before using Adobe Journey Optimizer: [prerequisites](/help/using/web/web-prerequisites.md)
 
 **Personas:**
 
-* **developer:** Can set the renderDecisions option to true in the sendEvent command so delivered propositions render automatically. Can specify additional surfaces in the personalization.surfaces option, for example web://my.site.com/about.html. The page states that event surfaces are included in the query.personalization.surfaces request field. Where: "Enabling [!DNL Adobe Journey Optimizer]".
+* **developer:** Can set the `renderDecisions` option to `true` in the `sendEvent` command for automatic rendering of delivered Journey Optimizer content propositions. Can specify additional surfaces in the `personalization.surfaces` option of the `sendEvent` command. Can find event surfaces in the `query.personalization.surfaces` request field. Can check for events with the `AJO:` prefix when troubleshooting using Adobe Experience Platform Assurance. Where: "Intents".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** Add the renderDecisions option to your events and set it to true.
-* **Success check:** Journey Optimizer debug traces appear in Assurance for events with the AJO: prefix.
-* **Previous:** Complete prerequisites before enabling Journey Optimizer in the Web SDK: Web channel prerequisites (web/web-prerequisites.md); Create and activate a Journey Optimizer Web Channel campaign: Get started with web channel (web/get-started-web.md)
+* **First minimal step:** Go through the prerequisites, such as enabling Adobe Journey Optimizer in your datastream.
+* **Previous:** Before adding the `renderDecisions` option to your events, go through the prerequisites: [prerequisites](/help/using/web/web-prerequisites.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 0897546d -->
+<!-- ai-section-version: 1 | source-hash: 9d51706d -->

@@ -68,7 +68,7 @@ To be able to access and author views in the [!DNL Journey Optimizer] user inter
 
 ## Discover views in the web designer {#discover-views}
 
-Once SPAs setup is done in the Adobe Experience Platform Web SDK implementation, you need to navigate through all the views of your website that you want to apply modifications to. Follow the steps below.
+Once SPA setup is done in the Adobe Experience Platform Web SDK implementation, you need to navigate through all the views of your website that you want to apply modifications to. Follow the steps below.
 
 1. [Create a web journey or campaign](create-web.md) and access the [web designer](web-visual-editor.md).
 
@@ -86,7 +86,7 @@ Once SPAs setup is done in the Adobe Experience Platform Web SDK implementation,
 
 ## Apply modifications to other views {#apply-modifications-views}
 
-Once you added a modification while being in a specific view, you can apply it to other selected views. Follow the steps below.
+Once you have added a modification while being in a specific view, you can apply it to other selected views. Follow the steps below.
 
 >[!CAUTION]
 >

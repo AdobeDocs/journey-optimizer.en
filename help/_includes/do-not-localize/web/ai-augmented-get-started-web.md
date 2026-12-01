@@ -42,14 +42,13 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For more information on how to create and configure web campaigns and journeys: Create web experiences (web/create-web.md)
-* For the technical requirements and setup needed for web channel implementation: Web channel prerequisites (web/web-prerequisites.md)
-* To author web pages: Author web pages (web/web-visual-editor.md)
-* To modify pages in the web designer using visual or non-visual editing modes: Edit web content (web/create-web.md)
-* To organize, apply, and manage modifications across your web experiences: Manage web modifications (web/manage-web-modifications.md)
-* To track and analyze the performance of your web campaigns with detailed reporting: Monitor web experiences (web/monitor-web-experiences.md)
-* To create and optimize web content with text and images using AI: Generate web content with AI (content-management/generative-full-content.md)
-* To personalize web experiences with decision policies: Use Decisioning in web experiences (experience-decisioning/use-decision-policy.md)
+* For more information on how to create and configure web campaigns and journeys: [Create web experiences](/help/using/web/create-web.md)
+* For the technical requirements and setup needed for web channel implementation: [Web channel prerequisites](/help/using/web/web-prerequisites.md)
+* To author web pages: [Author web pages](/help/using/web/web-visual-editor.md)
+* To organize, apply, and manage modifications across your web experiences: [Manage web modifications](/help/using/web/manage-web-modifications.md)
+* To track and analyze the performance of your web campaigns with detailed reporting: [Monitor web experiences](/help/using/web/monitor-web-experiences.md)
+* To create and optimize web content with text and images using AI: [Generate web content with AI](/help/using/content-management/generative-full-content.md)
+* To personalize web experiences with decision policies: [Use Decisioning in web experiences](/help/using/experience-decisioning/use-decision-policy.md)
 
 **Personas:**
 
@@ -59,8 +58,8 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** Once you have created a journey or campaign, select Web as your action and define basic settings.
-* **Previous:** To understand the technical requirements and setup needed for web channel implementation: Web channel prerequisites (web/web-prerequisites.md)
-* **Next:** To create and configure web campaigns and journeys to modify web content: Create web experiences (web/create-web.md); To track and analyze the performance of your web campaigns with detailed reporting: Monitor web experiences (web/monitor-web-experiences.md)
+* **Previous:** To understand the technical requirements and setup needed for web channel implementation: [Web channel prerequisites](/help/using/web/web-prerequisites.md)
+* **Next:** To create and configure web campaigns and journeys to modify web content: [Create web experiences](/help/using/web/create-web.md); To track and analyze the performance of your web campaigns with detailed reporting: [Monitor web experiences](/help/using/web/monitor-web-experiences.md)
 
 +++
 

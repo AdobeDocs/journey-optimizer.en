@@ -29,7 +29,7 @@ level_v2:
 
 Adobe Experience Platform Web SDK provides rich features that equip your business to execute personalization on next-generation, client-side technologies, such as single-page applications (SPAs).
 
-Traditional websites work on "page-to-page" navigation models, otherwise known as multi-page applications, where website designs are tightly coupled to URLs and transitions from one web page to another requires a page load.
+Traditional websites work on "page-to-page" navigation models, otherwise known as multi-page applications, where website designs are tightly coupled to URLs and transitions from one web page to another require a page load.
 
 Modern web applications, such as single-page applications (SPAs), have instead adopted a model that propels rapid use of browser UI rendering, which is often independent of page reloads. These experiences can be triggered by customer interactions, such as scrolls, clicks, and cursor movements. As the paradigms of the modern web have evolved, the relevance of traditional generic events, such as a page load, to deploy personalization and experimentation no longer works.
 

@@ -9,54 +9,62 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to author single-page applications in the Journey Optimizer web designer by defining views in the Web SDK implementation, discovering them with [!UICONTROL Browse] mode, and applying modifications to selected views.
+* **TL;DR:** Single-page applications (SPAs) can be authored in the web designer visual editor, where you discover views in Browse mode and apply web page modifications to the views you select.
 
 **Intents:**
 
-* Author single-page applications (SPAs) in the web designer visual editor
-* Define views in the Adobe Experience Platform Web SDK implementation
-* Discover views in the web designer using [!UICONTROL Browse] mode
-* Apply a modification made in one view to other selected views
-* Perform bulk actions on modifications across views
+* Understand what a view is for single-page applications in Adobe Journey Optimizer.
+* Discover the views of a website by navigating through its pages in Browse mode in the web designer.
+* Identify the view you are currently in, displayed on top left of the web designer.
+* Apply a modification added in a specific view to other selected views with Apply to more views.
+* Check in Browse mode that the modifications are applied on the desired pages.
 
 **Glossary:**
 
-* **View**: A whole site or a group of visual elements on a site, such as the home page, the entirety of the products site, or the delivery preferences frame on all the checkout pages *(product-specific)*
-* **[!UICONTROL Browse] mode**: A web designer mode used to navigate through the pages of a website to discover its views *(product-specific)*
-* **[!UICONTROL Apply to more views]**: A [!UICONTROL More actions] option that applies a selected modification to other selected views *(product-specific)*
-* **[!UICONTROL Modifications] pane**: The left-side pane displaying modifications, from which more actions can be taken on each modification *(product-specific)*
+* **View** *(product-specific)*: A whole site or a group of visual elements on a site, such as the home page, the entirety of the products site or the delivery preferences frame on all the checkout pages.
 
 **Guardrails:**
 
-* A one-time developer setup is needed to define the views in the Adobe Experience Platform Web SDK implementation before views can be authored.
-* If you have not discovered views using [!UICONTROL Browse] mode, you will not be able to select them for applying your modifications.
-* Applying a modification to other views requires first adding a modification while in a specific view.
+* If you have not discovered views using the Browse mode, you will not be able to select them for applying your modifications.
+
+**Prerequisites and permissions:**
+
+* One-time developer setup is needed to define the views in the Adobe Experience Platform Web SDK implementation. This enables you to create and run Adobe Journey Optimizer web campaigns on SPAs.
+* To be able to access and author views in the Journey Optimizer user interface, make sure you follow the steps to implement XDM views listed in the Single-page application implementation page.
 
 **Terminology:**
 
-* Canonical name: View — Acronym: n/a — variants: SPA view
-* Synonyms: "single-page application" = "SPA"
-* Do not confuse: "[!UICONTROL Browse] mode" (used to discover and navigate to views) ≠ "[!UICONTROL Apply to more views]" (action that applies a modification to other selected views)
+* Canonical name: Single-page application — Acronym: SPA — variants: single-page applications, SPAs
+* Canonical name: Experience Data Model — Acronym: XDM
+* Canonical name: Adobe Experience Platform Web SDK — variants: Web SDK
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
+* Canonical name: web designer — variants: web designer visual editor, web visual editor
 
 **FAQ:**
 
-* **Q: How do I discover the views of my website?** — Access the web designer, swap to [!UICONTROL Browse] mode, and navigate between the different pages; the view name displayed on top changes as you go through each page.
-* **Q: Why can I not select views to apply my modifications to?** — You must first discover the views using [!UICONTROL Browse] mode; otherwise you cannot select them.
-* **Q: How do I apply a modification to other views?** — In the [!UICONTROL Modifications] pane, select the modification, click [!UICONTROL More actions], choose [!UICONTROL Apply to more views], select the target views, and click [!UICONTROL Apply].
-* **Q: What is the prerequisite for authoring SPAs?** — A one-time developer setup to define the views in the Adobe Experience Platform Web SDK implementation.
+* **What can a view be?** A view can be a whole site or a group of visual elements on a site, such as the home page, the entirety of the products site or the delivery preferences frame on all the checkout pages.
+* **What setup is needed before authoring SPAs?** One-time developer setup is needed to define the views in the Adobe Experience Platform Web SDK implementation.
+* **How do I discover the views of my website?** In the web designer, swap to Browse mode and navigate between the different pages of the website; the view name displayed on top changes when you go through another page.
+* **How do I apply a modification to other views?** In the Modifications pane, select the More actions button next to a modification, select Apply to more views, select the views you want to apply your changes to, and select Apply.
+* **Why can I not select a view for applying my modifications?** If you have not discovered views using the Browse mode, you will not be able to select them for applying your modifications.
+
+**Related pages:**
+
+* To learn how XDM views are leveraged and the steps to implement them: [Single-page application implementation](/help/using/web/web-spa-implementation.md)
+* To create a web journey or campaign: [Create a web journey or campaign](/help/using/web/create-web.md)
+* To access the web designer and learn about Browse mode: [web designer](/help/using/web/web-visual-editor.md)
 
 **Personas:**
 
-* **marketer:** Can select a modification in the Modifications pane, select More actions, select Apply to more views, select the target views, and select Apply. Can swap to Browse mode afterward to check the modifications are applied on the desired pages. The page states that views not discovered using Browse mode cannot be selected for applying modifications. Where: "Apply modifications to other views".
+* **marketer:** Can discover the views of a website by swapping to Browse mode in the web designer and navigating between its pages. Can apply a modification added in a specific view to other selected views with Apply to more views. Can select Apply and swap to Browse mode to check the modifications are applied on the desired pages. The page states that views not discovered using the Browse mode cannot be selected for applying modifications. Where: "Apply modifications to other views".
 
 **Onboarding:**
 
 * **Level:** Intermediate
 * **First minimal step:** Create a web journey or campaign and access the web designer.
-* **Success check:** The view name displayed on top changes when you go through another page.
-* **Previous:** Define views in the Adobe Experience Platform Web SDK implementation before authoring: Single-page application implementation (web/web-spa-implementation.md); Create a web journey or campaign to access the web designer: Create web experiences (web/create-web.md)
-* **Next:** Learn more about the web designer and Browse mode: Edit content using the web designer (web/web-visual-editor.md)
+* **Success check:** In Browse mode, the view name displayed on top changes when you go through another page.
+* **Previous:** To create the web journey or campaign in which you discover views, as the first step of the procedure: [Create a web journey or campaign](/help/using/web/create-web.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 946707f6 -->
+<!-- ai-section-version: 1 | source-hash: 68d77987 -->
