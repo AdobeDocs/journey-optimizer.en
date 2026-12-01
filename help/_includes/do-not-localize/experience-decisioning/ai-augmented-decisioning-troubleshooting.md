@@ -90,26 +90,21 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* If you are new to Decisioning, to see how decision items, collections, rules, ranking methods, selection strategies, and decision policies fit together: How Decisioning works (experience-decisioning/how-decisioning-works.md)
-* For more on eligibility: Learn more about eligibility (experience-decisioning/items.md)
-* For more on decision rules: decision rules (experience-decisioning/rules.md)
-* For more on capping rules: Learn more about capping rules (experience-decisioning/items.md)
-* To set the priority on each decision item (Offer priority ranking method): Create decision items (experience-decisioning/items.md)
-* To check the dates and status of a decision item: Manage decision items (experience-decisioning/items.md)
-* For the Ranking formula ranking method: Ranking formulas (experience-decisioning/ranking/ranking-formulas.md)
-* For the AI model ranking method: AI models (experience-decisioning/ranking/ai-models.md)
-* For the requirements and limitations of auto-optimization models: Auto-optimization (experience-decisioning/ranking/auto-optimization-model.md)
-* For the requirements and limitations of personalized optimization models: Personalized optimization (experience-decisioning/ranking/personalized-optimization-model.md)
-* For more on fallback items: Learn more about fallback items (experience-decisioning/create-decision-policy.md)
-* To see how often fallback items are displayed: Learn more about Decisioning KPIs (reports/campaign-global-report-cja-code.md)
-* To check that the collection contains the item: Manage item collections (experience-decisioning/collections.md)
-* To test a decision rule: Learn how to simulate a rule (experience-decisioning/rules.md)
-* To ask why an offer was or was not shown to a profile or segment: Decisioning Explainer (experience-decisioning/experience-decisioning-coworker-skills.md)
-* To measure how your items perform: Report on Decisioning (experience-decisioning/cja-reporting.md)
-* Listed under Learn more: Get started with Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* Listed under Learn more: Decisioning FAQ (experience-decisioning/decisioning-faq.md)
-* Listed under Learn more: Decisioning guardrails & limitations (experience-decisioning/decisioning-guardrails.md)
-* Listed under Learn more: Coworker for Decisioning (experience-decisioning/experience-decisioning-coworker-skills.md)
+* If you are new to Decisioning, to see how decision items, collections, rules, ranking methods, selection strategies, and decision policies fit together: [How Decisioning works](/help/using/experience-decisioning/how-decisioning-works.md)
+* For more on eligibility: [Learn more about eligibility](/help/using/experience-decisioning/items.md)
+* For more on decision rules: [decision rules](/help/using/experience-decisioning/rules.md)
+* For the Ranking formula ranking method: [Ranking formulas](/help/using/experience-decisioning/ranking/ranking-formulas.md)
+* For the AI model ranking method: [AI models](/help/using/experience-decisioning/ranking/ai-models.md)
+* For the requirements and limitations of auto-optimization models: [Auto-optimization](/help/using/experience-decisioning/ranking/auto-optimization-model.md)
+* For the requirements and limitations of personalized optimization models: [Personalized optimization](/help/using/experience-decisioning/ranking/personalized-optimization-model.md)
+* For more on fallback items: [Learn more about fallback items](/help/using/experience-decisioning/create-decision-policy.md)
+* To see how often fallback items are displayed: [Learn more about Decisioning KPIs](/help/using/reports/campaign-global-report-cja-code.md)
+* To check that the collection contains the item: [Manage item collections](/help/using/experience-decisioning/collections.md)
+* To ask why an offer was or was not shown to a profile or segment: [Decisioning Explainer](/help/using/experience-decisioning/experience-decisioning-coworker-skills.md)
+* To measure how your items perform: [Report on Decisioning](/help/using/experience-decisioning/cja-reporting.md)
+* Listed under Learn more: [Get started with Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* Listed under Learn more: [Decisioning FAQ](/help/using/experience-decisioning/decisioning-faq.md)
+* Listed under Learn more: [Decisioning guardrails & limitations](/help/using/experience-decisioning/decisioning-guardrails.md)
 
 **Personas:**
 
@@ -120,8 +115,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Check that the current date is within the start and end dates of the decision item, and check its status.
 * **Success check:** Preview collection lists the items that match the collection rules.
-* **Previous:** You are new to Decisioning: see how decision items, collections, rules, ranking methods, selection strategies, and decision policies fit together: How Decisioning works (experience-decisioning/how-decisioning-works.md)
-* **Next:** To measure how your items perform: Report on Decisioning (experience-decisioning/cja-reporting.md); To ask why an offer was or was not shown to a profile or segment: Decisioning Explainer (experience-decisioning/experience-decisioning-coworker-skills.md)
+* **Previous:** You are new to Decisioning: see how decision items, collections, rules, ranking methods, selection strategies, and decision policies fit together: [How Decisioning works](/help/using/experience-decisioning/how-decisioning-works.md)
+* **Next:** To measure how your items perform: [Report on Decisioning](/help/using/experience-decisioning/cja-reporting.md); To ask why an offer was or was not shown to a profile or segment: [Decisioning Explainer](/help/using/experience-decisioning/experience-decisioning-coworker-skills.md)
 
 +++
 

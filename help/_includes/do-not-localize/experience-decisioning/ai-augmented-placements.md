@@ -48,10 +48,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* When adding a decision policy to an email, to associate a placement to the component that will showcase the returned decision items: Learn how to associate a placement to an email component (experience-decisioning/create-decision.md)
-* For the Tags property of a placement: Learn how to work with tags (start/search-filter-categorize.md)
-* For the Channel configuration property of a placement: Learn how to set up channel configurations (configuration/channel-surfaces.md)
-* To create the decision policies that you add into an email: Learn how to create decision policies (experience-decisioning/create-decision.md)
+* When adding a decision policy to an email, to associate a placement to the component that will showcase the returned decision items: [Learn how to associate a placement to an email component](/help/using/experience-decisioning/create-decision.md)
+* For the Tags property of a placement: [Learn how to work with tags](/help/using/start/search-filter-categorize.md)
+* For the Channel configuration property of a placement: [Learn how to set up channel configurations](/help/using/configuration/channel-surfaces.md)
 
 **Personas:**
 
@@ -62,7 +61,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Browse to the Strategy setup menu, select Email, then select the Create placement button.
 * **Success check:** Once the placement is created, it displays in the placements list when you add a decision policy into an email. You can select it to display its properties and edit it.
-* **Next:** Once the placement is created, to create the decision policies that you add into an email: Learn how to create decision policies (experience-decisioning/create-decision.md)
+* **Next:** Once the placement is created, to create the decision policies that you add into an email: [Learn how to create decision policies](/help/using/experience-decisioning/create-decision.md)
 
 +++
 

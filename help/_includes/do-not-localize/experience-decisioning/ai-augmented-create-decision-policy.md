@@ -86,15 +86,14 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To work with the Custom channels where decision policies are available: Custom channels (custom-channel/get-started-custom-channel.md)
-* To add decision policies in Code your own mode: Learn how to code your own email content (email/code-content.md)
-* To add a decision policy in a custom channel payload: Learn how to author custom channel content (custom-channel/create-custom-experience.md)
-* To add a decision policy from a direct mail extraction file: Learn how to create a direct mail message (direct-mail/create-direct-mail.md)
-* To continue with personalization in direct mail extraction file columns: personalization (experience-decisioning/use-decision-policy.md)
-* To create a new selection strategy: Learn how to create selection strategies (experience-decisioning/selection-strategies.md)
-* For the decision policy limits: Learn more about Decisioning guardrails & limitations (experience-decisioning/decisioning-guardrails.md)
-* To assign a placement in an email: Learn how to work with placements (experience-decisioning/placements.md)
-* To use a decision policy after creating it: Learn how to use decision policies in messages (experience-decisioning/use-decision-policy.md)
+* To work with the Custom channels where decision policies are available: [Custom channels](/help/using/custom-channel/get-started-custom-channel.md)
+* To add decision policies in Code your own mode: [Learn how to code your own email content](/help/using/email/code-content.md)
+* To add a decision policy in a custom channel payload: [Learn how to author custom channel content](/help/using/custom-channel/create-custom-experience.md)
+* To add a decision policy from a direct mail extraction file: [Learn how to create a direct mail message](/help/using/direct-mail/create-direct-mail.md)
+* To continue with personalization in direct mail extraction file columns: [personalization](/help/using/experience-decisioning/use-decision-policy.md)
+* To create a new selection strategy: [Learn how to create selection strategies](/help/using/experience-decisioning/selection-strategies.md)
+* For the decision policy limits: [Learn more about Decisioning guardrails & limitations](/help/using/experience-decisioning/decisioning-guardrails.md)
+* To assign a placement in an email: [Learn how to work with placements](/help/using/experience-decisioning/placements.md)
 
 **Personas:**
 
@@ -104,7 +103,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Experienced
 * **First minimal step:** Access a configured channel action in your journey or campaign, and edit the content of your message.
-* **Next:** Once you have created a decision policy, to use it in Journey Optimizer channels to deliver offers: Learn how to use decision policies in messages (experience-decisioning/use-decision-policy.md)
+* **Next:** Once you have created a decision policy, to use it in Journey Optimizer channels to deliver offers: [Learn how to use decision policies in messages](/help/using/experience-decisioning/use-decision-policy.md)
 
 +++
 

@@ -51,8 +51,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* When choosing an item attribute to use as criterion in a rule: Learn more about the items' catalog (experience-decisioning/catalogs.md)
-* When you need the Decisioning guardrails and limitations that apply to item collections: Learn more about Decisioning guardrails & limitations (experience-decisioning/decisioning-guardrails.md)
+* When choosing an item attribute to use as criterion in a rule: [Learn more about the items' catalog](/help/using/experience-decisioning/catalogs.md)
+* When you need the Decisioning guardrails and limitations that apply to item collections: [Learn more about Decisioning guardrails & limitations](/help/using/experience-decisioning/decisioning-guardrails.md)
 
 **Personas:**
 
@@ -63,8 +63,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Navigate to Catalogs > Collections and select Create collection.
 * **Success check:** Once you select Create, the collection displays in the list of collections. Preview collection displays the items that meet the rules that you have defined.
-* **Previous:** To choose an item attribute to use as criterion in a rule: Learn more about the items' catalog (experience-decisioning/catalogs.md)
-* **Next:** For the Decisioning guardrails and limitations that apply to item collections: Learn more about Decisioning guardrails & limitations (experience-decisioning/decisioning-guardrails.md)
+* **Previous:** To choose an item attribute to use as criterion in a rule: [Learn more about the items' catalog](/help/using/experience-decisioning/catalogs.md)
+* **Next:** For the Decisioning guardrails and limitations that apply to item collections: [Learn more about Decisioning guardrails & limitations](/help/using/experience-decisioning/decisioning-guardrails.md)
 
 +++
 

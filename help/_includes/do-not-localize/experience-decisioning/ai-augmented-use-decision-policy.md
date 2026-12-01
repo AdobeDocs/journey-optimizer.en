@@ -74,16 +74,16 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For Custom channels: Custom channels (custom-channel/get-started-custom-channel.md)
-* Code-based experiences with a decision policy that contains decision items including fragments: Learn how to leverage fragments (experience-decisioning/fragments-decision-policies.md)
-* Inserting the decision policy code in Code your own mode of the Email Designer: Learn how to code your own email content (email/code-content.md)
-* Number of items to return, chosen when creating the decision: creating the decision (experience-decisioning/create-decision-policy.md)
-* For the Offers catalog schema: catalog schema (experience-decisioning/catalogs.md)
-* Working with personalization once the decision policy code is added: Learn how to work with personalization (personalization/personalize.md)
-* Previewing and testing content after building it: Learn how to preview and test content (content-management/preview-test.md)
-* Once your content is ready, publishing a journey: Publish a journey (building-journeys/publish-journey.md)
-* Once your content is ready, reviewing and activating a campaign: Review and activate a campaign (campaigns/review-activate-campaign.md)
-* Seeing how decisions are performing: Learn more about Decisioning reporting (experience-decisioning/cja-reporting.md)
+* For Custom channels: [Custom channels](/help/using/custom-channel/get-started-custom-channel.md)
+* Code-based experiences with a decision policy that contains decision items including fragments: [Learn how to leverage fragments](/help/using/experience-decisioning/fragments-decision-policies.md)
+* Inserting the decision policy code in Code your own mode of the Email Designer: [Learn how to code your own email content](/help/using/email/code-content.md)
+* Number of items to return, chosen when creating the decision: [creating the decision](/help/using/experience-decisioning/create-decision-policy.md)
+* For the Offers catalog schema: [catalog schema](/help/using/experience-decisioning/catalogs.md)
+* Working with personalization once the decision policy code is added: [Learn how to work with personalization](/help/using/personalization/personalize.md)
+* Previewing and testing content after building it: [Learn how to preview and test content](/help/using/content-management/preview-test.md)
+* Once your content is ready, publishing a journey: [Publish a journey](/help/using/building-journeys/publish-journey.md)
+* Once your content is ready, reviewing and activating a campaign: [Review and activate a campaign](/help/using/campaigns/review-activate-campaign.md)
+* Seeing how decisions are performing: [Learn more about Decisioning reporting](/help/using/experience-decisioning/cja-reporting.md)
 
 **Personas:**
 
@@ -94,8 +94,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** In email content, open the Personalization Editor, navigate to Decision policies, and select Insert syntax to add the code for your decision policy.
 * **Success check:** The decision policy code is added to your content, and attributes from the returned decision items become available for personalization.
-* **Previous:** You choose the number of decision items to return when creating the decision: creating the decision (experience-decisioning/create-decision-policy.md)
-* **Next:** Your content is ready and you are using a journey: Publish a journey (building-journeys/publish-journey.md); Your content is ready and you are using a campaign: Review and activate a campaign (campaigns/review-activate-campaign.md)
+* **Previous:** You choose the number of decision items to return when creating the decision: [creating the decision](/help/using/experience-decisioning/create-decision-policy.md)
+* **Next:** Your content is ready and you are using a journey: [Publish a journey](/help/using/building-journeys/publish-journey.md); Your content is ready and you are using a campaign: [Review and activate a campaign](/help/using/campaigns/review-activate-campaign.md)
 
 +++
 

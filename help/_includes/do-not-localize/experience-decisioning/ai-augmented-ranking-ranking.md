@@ -39,9 +39,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For detailed information on how to create ranking formulas: Ranking formulas (experience-decisioning/ranking/ranking-formulas.md)
-* For detailed information on how to create AI models: AI models (experience-decisioning/ranking/ai-models.md)
-* Once the formula or AI model is configured and saved, to use the ranking method in a selection strategy to rank eligible decision items: selection strategy (experience-decisioning/selection-strategies.md)
+* For detailed information on how to create ranking formulas: [Ranking formulas](/help/using/experience-decisioning/ranking/ranking-formulas.md)
+* For detailed information on how to create AI models: [AI models](/help/using/experience-decisioning/ranking/ai-models.md)
+* Once the formula or AI model is configured and saved, to use the ranking method in a selection strategy to rank eligible decision items: [selection strategy](/help/using/experience-decisioning/selection-strategies.md)
 
 **Personas:**
 
@@ -52,7 +52,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Navigate to the Strategy setup menu, then select the Formulas or AI models menu, depending on the type of ranking to use.
 * **Success check:** Once configured and saved, your ranking method is ready to be used in a selection strategy to rank eligible decision items.
-* **Next:** Once the formula or AI model is configured and saved, to use the ranking method in a selection strategy to rank eligible decision items: selection strategy (experience-decisioning/selection-strategies.md)
+* **Next:** Once the formula or AI model is configured and saved, to use the ranking method in a selection strategy to rank eligible decision items: [selection strategy](/help/using/experience-decisioning/selection-strategies.md)
 
 +++
 

@@ -132,18 +132,18 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create a decision rule before creating a decision item, or to learn more about decision rules when configuring eligibility: Learn how to create decision rules (experience-decisioning/rules.md)
-* To assign Adobe Experience Platform Unified Tags to decision items: Learn how to work with tags (start/search-filter-categorize.md)
-* To work with catalogs and the custom attributes defined in the decision items' catalog schema: Learn how to work with catalogs (experience-decisioning/catalogs.md)
-* To add personalization to a custom attribute defined with the Decisioning Content type: Learn more on adding personalization (personalization/personalization-build-expressions.md)
-* To use Journey Optimizer content fragments or AEM content fragments in decision policies, or to make a Journey Optimizer content fragment optional when it is temporarily unavailable on Edge: Leverage fragments in decision policies (experience-decisioning/fragments-decision-policies.md)
-* To learn more about AEM Content Fragments in Decisioning for customers integrating Adobe Experience Manager as a Cloud Service or Managed Services with Adobe Journey Optimizer: AEM Content Fragments (integrations/aem-fragments-gs.md)
-* For prerequisites and guardrails of AEM Content Fragments in Decisioning: Use AEM Content Fragments with Experience Decisioning (integrations/aem-fragments.md)
-* To use audiences to restrict which profiles are eligible to receive a decision item: Learn more about audiences (audience/about-audiences.md)
-* To reference attributes stored in Adobe Experience Platform datasets when defining capping thresholds: Learn how to use Adobe Experience Platform data for Decisioning (experience-decisioning/aep-data-exd.md)
-* For detailed information on data collection when capping events other than decision event are used: Decision management data collection (experience-decisioning/data-collection/data-collection.md)
-* Also for detailed information on data collection when capping events other than decision event are used: Configure data collection (experience-decisioning/data-collection/schema-requirement.md)
-* To learn more about placements when defining the capping scope: Learn more about placements (experience-decisioning/placements.md)
+* To create a decision rule before creating a decision item, or to learn more about decision rules when configuring eligibility: [Learn how to create decision rules](/help/using/experience-decisioning/rules.md)
+* To assign Adobe Experience Platform Unified Tags to decision items: [Learn how to work with tags](/help/using/start/search-filter-categorize.md)
+* To work with catalogs and the custom attributes defined in the decision items' catalog schema: [Learn how to work with catalogs](/help/using/experience-decisioning/catalogs.md)
+* To add personalization to a custom attribute defined with the Decisioning Content type: [Learn more on adding personalization](/help/using/personalization/personalization-build-expressions.md)
+* To use Journey Optimizer content fragments or AEM content fragments in decision policies, or to make a Journey Optimizer content fragment optional when it is temporarily unavailable on Edge: [Leverage fragments in decision policies](/help/using/experience-decisioning/fragments-decision-policies.md)
+* To learn more about AEM Content Fragments in Decisioning for customers integrating Adobe Experience Manager as a Cloud Service or Managed Services with Adobe Journey Optimizer: [AEM Content Fragments](/help/using/integrations/aem-fragments-gs.md)
+* For prerequisites and guardrails of AEM Content Fragments in Decisioning: [Use AEM Content Fragments with Experience Decisioning](/help/using/integrations/aem-fragments.md)
+* To use audiences to restrict which profiles are eligible to receive a decision item: [Learn more about audiences](/help/using/audience/about-audiences.md)
+* To reference attributes stored in Adobe Experience Platform datasets when defining capping thresholds: [Learn how to use Adobe Experience Platform data for Decisioning](/help/using/experience-decisioning/aep-data-exd.md)
+* For detailed information on data collection when capping events other than decision event are used: [Decision management data collection](/help/using/experience-decisioning/data-collection/data-collection.md)
+* Also for detailed information on data collection when capping events other than decision event are used: [Configure data collection](/help/using/experience-decisioning/data-collection/schema-requirement.md)
+* To learn more about placements when defining the capping scope: [Learn more about placements](/help/using/experience-decisioning/placements.md)
 
 **Personas:**
 
@@ -154,8 +154,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Navigate to Decisioning > Catalogs, then select Create item.
 * **Success check:** After you review and save the item, it appears in the list with the Draft status. Selecting Approve sets its status to Approved.
-* **Previous:** Before creating a decision item, if you set conditions to determine to whom the item can be shown: Learn how to create decision rules (experience-decisioning/rules.md); For the prerequisites and guardrails of AEM content fragments in Decisioning: Use AEM Content Fragments with Experience Decisioning (integrations/aem-fragments.md)
-* **Next:** To use the fragments added to a decision item in decision policies: Leverage fragments in decision policies (experience-decisioning/fragments-decision-policies.md)
+* **Previous:** Before creating a decision item, if you set conditions to determine to whom the item can be shown: [Learn how to create decision rules](/help/using/experience-decisioning/rules.md); For the prerequisites and guardrails of AEM content fragments in Decisioning: [Use AEM Content Fragments with Experience Decisioning](/help/using/integrations/aem-fragments.md)
+* **Next:** To use the fragments added to a decision item in decision policies: [Leverage fragments in decision policies](/help/using/experience-decisioning/fragments-decision-policies.md)
 
 +++
 

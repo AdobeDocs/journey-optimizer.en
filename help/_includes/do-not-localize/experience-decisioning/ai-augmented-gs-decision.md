@@ -40,11 +40,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For full details about the release cycle and availability phases: Journey Optimizer release cycle (rn/releases.md)
-* To start working with Decisioning: Get started with Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* To migrate from Decision management to Decisioning: migration documentation (experience-decisioning/migrate-to-decisioning.md)
-* To migrate from Decision management to Decisioning with the API: Migration API guide (experience-decisioning/decisioning-migration-api.md)
-* To start working with Decision management: Get started with Decision management (offers/get-started/starting-offer-decisioning.md)
+* For full details about the release cycle and availability phases: [Journey Optimizer release cycle](/help/using/rn/releases.md)
+* To start working with Decisioning: [Get started with Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* To migrate from Decision management to Decisioning: [migration documentation](/help/using/experience-decisioning/migrate-to-decisioning.md)
+* To migrate from Decision management to Decisioning with the API: [Migration API guide](/help/using/experience-decisioning/decisioning-migration-api.md)
+* To start working with Decision management: [Get started with Decision management](/help/using/offers/get-started/starting-offer-decisioning.md)
 
 **Personas:**
 
@@ -54,7 +54,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Experienced
 * **First minimal step:** Compare the Decisioning and Decision management capabilities to choose the right approach for delivering personalized offers across your channels.
-* **Next:** To start working with Decisioning: Get started with Decisioning (experience-decisioning/gs-experience-decisioning.md); To start working with Decision management: Get started with Decision management (offers/get-started/starting-offer-decisioning.md)
+* **Next:** To start working with Decisioning: [Get started with Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md); To start working with Decision management: [Get started with Decision management](/help/using/offers/get-started/starting-offer-decisioning.md)
 
 +++
 

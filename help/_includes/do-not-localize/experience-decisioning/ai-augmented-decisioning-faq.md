@@ -88,25 +88,17 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To learn more about Decisioning: Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* Where to start, to see how decision items, collections, rules, ranking methods, selection strategies, and decision policies fit together: How Decisioning works (experience-decisioning/how-decisioning-works.md)
-* Where to start, to check the prerequisites: prerequisites (experience-decisioning/gs-experience-decisioning.md)
-* Where to start, to set up decision items, collections, rules, ranking methods, selection strategies, and a decision policy: key steps (experience-decisioning/gs-experience-decisioning.md)
-* In the key concepts answer, to learn more about the building blocks of Decisioning: the building blocks of Decisioning (experience-decisioning/how-decisioning-works.md)
-* To learn more about how Decision management objects map to Decisioning: how Decision management objects map to Decisioning (experience-decisioning/how-decisioning-works.md)
-* To learn more about the benefits of migrating to Decisioning: benefits of migrating to Decisioning (experience-decisioning/migrate-to-decisioning.md)
-* To move Decision management objects: migration tooling (experience-decisioning/decisioning-migration-api.md)
-* To learn more about audiences and decision rules: audiences and decision rules (experience-decisioning/decisioning-troubleshooting.md)
-* To learn more about capping rules: capping rules (experience-decisioning/items.md)
-* To learn more about what happens when a decision is requested: what happens when a decision is requested (experience-decisioning/how-decisioning-works.md)
-* When configuring AI models with datasets and audiences: AI models (experience-decisioning/ranking/ai-models.md)
-* For personalized optimization models, in the answer on datasets and audiences: personalized optimization models (experience-decisioning/ranking/personalized-optimization-model.md)
-* To learn more about auto-optimization: auto-optimization (experience-decisioning/ranking/auto-optimization-model.md)
-* To learn more about personalized optimization: personalized optimization (experience-decisioning/ranking/personalized-optimization-model.md)
-* In the answer on minimum traffic requirements for AI models, to learn more about data collection requirements: data collection requirements (experience-decisioning/data-collection/data-collection.md)
-* When an item does not appear as expected or was not shown to a profile: troubleshooting checklist (experience-decisioning/decisioning-troubleshooting.md)
-* To learn when changes take effect: when changes take effect (experience-decisioning/decisioning-troubleshooting.md)
-* To ask why an offer was or was not shown to a profile or segment: Decisioning Explainer (experience-decisioning/experience-decisioning-coworker-skills.md)
+* To learn more about Decisioning: [Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* Where to start, to see how decision items, collections, rules, ranking methods, selection strategies, and decision policies fit together: [How Decisioning works](/help/using/experience-decisioning/how-decisioning-works.md)
+* To learn more about the benefits of migrating to Decisioning: [benefits of migrating to Decisioning](/help/using/experience-decisioning/migrate-to-decisioning.md)
+* To move Decision management objects: [migration tooling](/help/using/experience-decisioning/decisioning-migration-api.md)
+* To learn more about audiences and decision rules: [audiences and decision rules](/help/using/experience-decisioning/decisioning-troubleshooting.md)
+* To learn more about capping rules: [capping rules](/help/using/experience-decisioning/items.md)
+* When configuring AI models with datasets and audiences: [AI models](/help/using/experience-decisioning/ranking/ai-models.md)
+* For personalized optimization models, in the answer on datasets and audiences: [personalized optimization models](/help/using/experience-decisioning/ranking/personalized-optimization-model.md)
+* To learn more about auto-optimization: [auto-optimization](/help/using/experience-decisioning/ranking/auto-optimization-model.md)
+* In the answer on minimum traffic requirements for AI models, to learn more about data collection requirements: [data collection requirements](/help/using/experience-decisioning/data-collection/data-collection.md)
+* To ask why an offer was or was not shown to a profile or segment: [Decisioning Explainer](/help/using/experience-decisioning/experience-decisioning-coworker-skills.md)
 
 **Personas:**
 
@@ -116,8 +108,8 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Read How Decisioning works to see how decision items, collections, rules, ranking methods, selection strategies, and decision policies fit together.
-* **Previous:** To see how decision items, collections, rules, ranking methods, selection strategies, and decision policies fit together: How Decisioning works (experience-decisioning/how-decisioning-works.md); To check the prerequisites: prerequisites (experience-decisioning/gs-experience-decisioning.md)
-* **Next:** To set up decision items, collections, rules, ranking methods, selection strategies, and a decision policy: key steps (experience-decisioning/gs-experience-decisioning.md); When an item does not appear as expected: troubleshooting checklist (experience-decisioning/decisioning-troubleshooting.md)
+* **Previous:** To see how decision items, collections, rules, ranking methods, selection strategies, and decision policies fit together: [How Decisioning works](/help/using/experience-decisioning/how-decisioning-works.md); To check the prerequisites: [prerequisites](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* **Next:** To set up decision items, collections, rules, ranking methods, selection strategies, and a decision policy: [key steps](/help/using/experience-decisioning/gs-experience-decisioning.md); When an item does not appear as expected: [troubleshooting checklist](/help/using/experience-decisioning/decisioning-troubleshooting.md)
 
 +++
 

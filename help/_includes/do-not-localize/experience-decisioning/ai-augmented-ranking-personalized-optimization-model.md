@@ -106,8 +106,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To set up context data when your model uses context features: Learn how to set up context data (experience-decisioning/context-data.md)
-* To monitor training status and model performance: AI model monitoring (experience-decisioning/ranking/ai-model-observability.md)
+* To set up context data when your model uses context features: [Learn how to set up context data](/help/using/experience-decisioning/context-data.md)
+* To monitor training status and model performance: [AI model monitoring](/help/using/experience-decisioning/ranking/ai-model-observability.md)
 
 **Personas:**
 

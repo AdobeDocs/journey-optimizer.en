@@ -47,15 +47,15 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For complete details on setting up and using the direct mail channel: Get started with direct mail (direct-mail/get-started-direct-mail.md)
-* To create a direct mail message, configure the extraction file and enable decisioning: Create a direct mail message (direct-mail/create-direct-mail.md)
-* To add and configure a decision policy in direct mail (Direct Mail tab): Create decision policies (experience-decisioning/create-decision-policy.md)
-* To use decision policies in messages (Direct mail tab): Learn how to use decision policies in messages - Direct mail tab (experience-decisioning/use-decision-policy.md)
-* To preview and test your content: Learn how to preview and test your content (content-management/preview-test.md)
-* To review and activate a campaign: Learn how to review and activate a campaign (campaigns/review-activate-campaign.md)
-* To publish a journey: Learn how to publish a journey (building-journeys/publish-journey.md)
-* For file routing and channel configuration: Direct mail configuration (direct-mail/direct-mail-configuration.md)
-* For Decisioning concepts and guardrails: Get started with Decisioning (experience-decisioning/gs-experience-decisioning.md)
+* For complete details on setting up and using the direct mail channel: [Get started with direct mail](/help/using/direct-mail/get-started-direct-mail.md)
+* To create a direct mail message, configure the extraction file and enable decisioning: [Create a direct mail message](/help/using/direct-mail/create-direct-mail.md)
+* To add and configure a decision policy in direct mail (Direct Mail tab): [Create decision policies](/help/using/experience-decisioning/create-decision-policy.md)
+* To use decision policies in messages (Direct mail tab): [Learn how to use decision policies in messages - Direct mail tab](/help/using/experience-decisioning/use-decision-policy.md)
+* To preview and test your content: [Learn how to preview and test your content](/help/using/content-management/preview-test.md)
+* To review and activate a campaign: [Learn how to review and activate a campaign](/help/using/campaigns/review-activate-campaign.md)
+* To publish a journey: [Learn how to publish a journey](/help/using/building-journeys/publish-journey.md)
+* For file routing and channel configuration: [Direct mail configuration](/help/using/direct-mail/direct-mail-configuration.md)
+* For Decisioning concepts and guardrails: [Get started with Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
 
 **Personas:**
 
@@ -66,8 +66,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Create a direct mail campaign or journey, choose a direct mail configuration and define the audience.
 * **Success check:** When you activate the campaign or publish the journey, the file (CSV or text-delimited) is generated and exported to your configured server.
-* **Previous:** Before adding a decision policy, create the direct mail campaign or journey, choose a direct mail configuration and define the audience: Create a direct mail message (direct-mail/create-direct-mail.md)
-* **Next:** To generate and export the file from a campaign, activate the campaign: Learn how to review and activate a campaign (campaigns/review-activate-campaign.md); To generate and export the file from a journey, publish the journey: Learn how to publish a journey (building-journeys/publish-journey.md)
+* **Previous:** Before adding a decision policy, create the direct mail campaign or journey, choose a direct mail configuration and define the audience: [Create a direct mail message](/help/using/direct-mail/create-direct-mail.md)
+* **Next:** To generate and export the file from a campaign, activate the campaign: [Learn how to review and activate a campaign](/help/using/campaigns/review-activate-campaign.md); To generate and export the file from a journey, publish the journey: [Learn how to publish a journey](/help/using/building-journeys/publish-journey.md)
 
 +++
 

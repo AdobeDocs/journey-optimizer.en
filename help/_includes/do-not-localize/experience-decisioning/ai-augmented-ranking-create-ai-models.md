@@ -86,18 +86,16 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To learn more about the Manage Ranking Strategies permission: Permission levels (administration/high-low-permissions.md)
-* To set up context data for profile or context features in a Personalized optimization model: Learn how to set up context data (experience-decisioning/context-data.md)
-* To create the dataset where conversion events will be collected: Create a dataset to collect events (experience-decisioning/data-collection/create-dataset.md)
-* To set the correct value for each event type (offer displayed or offer clicked) in an experience event sent into Adobe Experience Platform: Configure events capture (experience-decisioning/data-collection/schema-requirement.md)
-* For the Auto-optimization model type: Auto-optimization models (experience-decisioning/ranking/auto-optimization-model.md)
-* For the Personalized optimization model type: Personalized optimization model (experience-decisioning/ranking/personalized-optimization-model.md)
-* For feature types of a Personalized optimization model: Learn more about feature types (experience-decisioning/ranking/personalized-optimization-model.md)
-* For a model that uses context features, to pass the context values in the decision request: Personalized optimization model (experience-decisioning/ranking/personalized-optimization-model.md)
-* To leverage Journey Optimizer data in Customer Journey Analytics before optimizing on custom metrics: Learn how to leverage Journey Optimizer data in Customer Journey Analytics (reports/cja-ajo.md)
-* Once the AI model is live: monitor its training status and performance (experience-decisioning/ranking/ai-model-observability.md)
-* To use the active AI model as the ranking method: selection strategy (experience-decisioning/selection-strategies.md)
-* To add the selection strategy to a decision policy: decision policy (experience-decisioning/create-decision-policy.md)
+* To learn more about the Manage Ranking Strategies permission: [Permission levels](/help/using/administration/high-low-permissions.md)
+* To set up context data for profile or context features in a Personalized optimization model: [Learn how to set up context data](/help/using/experience-decisioning/context-data.md)
+* To create the dataset where conversion events will be collected: [Create a dataset to collect events](/help/using/experience-decisioning/data-collection/create-dataset.md)
+* To set the correct value for each event type (offer displayed or offer clicked) in an experience event sent into Adobe Experience Platform: [Configure events capture](/help/using/experience-decisioning/data-collection/schema-requirement.md)
+* For the Auto-optimization model type: [Auto-optimization models](/help/using/experience-decisioning/ranking/auto-optimization-model.md)
+* For the Personalized optimization model type: [Personalized optimization model](/help/using/experience-decisioning/ranking/personalized-optimization-model.md)
+* To leverage Journey Optimizer data in Customer Journey Analytics before optimizing on custom metrics: [Learn how to leverage Journey Optimizer data in Customer Journey Analytics](/help/using/reports/cja-ajo.md)
+* Once the AI model is live: [monitor its training status and performance](/help/using/experience-decisioning/ranking/ai-model-observability.md)
+* To use the active AI model as the ranking method: [selection strategy](/help/using/experience-decisioning/selection-strategies.md)
+* To add the selection strategy to a decision policy: [decision policy](/help/using/experience-decisioning/create-decision-policy.md)
 
 **Personas:**
 
@@ -108,8 +106,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Create a dataset where conversion events will be collected.
 * **Success check:** Once your model is live, you can monitor its training status and performance.
-* **Previous:** To create the dataset where conversion events will be collected: Create a dataset to collect events (experience-decisioning/data-collection/create-dataset.md); To make sure the data is available before using profile or context features in a Personalized optimization model: Learn how to set up context data (experience-decisioning/context-data.md)
-* **Next:** To use the active AI model as the ranking method: selection strategy (experience-decisioning/selection-strategies.md); Once your model is live, to monitor its training status and performance: monitor its training status and performance (experience-decisioning/ranking/ai-model-observability.md)
+* **Previous:** To create the dataset where conversion events will be collected: [Create a dataset to collect events](/help/using/experience-decisioning/data-collection/create-dataset.md); To make sure the data is available before using profile or context features in a Personalized optimization model: [Learn how to set up context data](/help/using/experience-decisioning/context-data.md)
+* **Next:** To use the active AI model as the ranking method: [selection strategy](/help/using/experience-decisioning/selection-strategies.md); Once your model is live, to monitor its training status and performance: [monitor its training status and performance](/help/using/experience-decisioning/ranking/ai-model-observability.md)
 
 +++
 

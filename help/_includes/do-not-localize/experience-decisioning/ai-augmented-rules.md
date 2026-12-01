@@ -86,17 +86,16 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create, explain, simulate, and optimize rules conversationally with the Decisioning Rule Workflow skill: Coworker for Decisioning (experience-decisioning/experience-decisioning-coworker-skills.md)
-* To define your intended audience at the campaign level, in addition to item and selection strategy level decision rules: Create an Action campaign (campaigns/create-campaign.md)
-* For using targeting rules when creating content optimization targeting in journeys or campaigns: content optimization targeting (building-journeys/path-targeting.md)
-* For using targeting rules when building journey path optimization, including in the Optimize journey activity: journey path optimization (building-journeys/path-targeting.md)
-* To add a **Decision item** rule to a package in order to export it to another sandbox: export objects to another sandbox (configuration/copy-objects-to-sandbox.md)
-* For using data from Adobe Experience Platform to enrich decision logic with external data when you select **Enable dataset lookup**: Learn how to use Adobe Experience Platform data for decisioning (experience-decisioning/aep-data-exd.md)
-* For using context data coming from Adobe Experience Platform as a data source to build a rule: Learn how to leverage context data (experience-decisioning/context-data.md)
-* For the global process to build segment definitions, which the page says is valid to build rules in Journey Optimizer: Learn how to build segment definitions (audience/creating-a-segment-definition.md)
-* For eligibility rules guardrails and limitations, linked after the nesting depth and rule string size limits: Learn more about Eligibility rules Guardrails & limitations (experience-decisioning/decisioning-guardrails.md)
-* For populating a test variant with attributes from an Adobe Experience Platform test profile: Adobe Experience Platform test profile (audience/creating-test-profiles.md)
-* For access details on the **Generate Content** permission that AI-powered rule optimization relies on: Access Generate Content (content-management/gs-generative.md)
+* To create, explain, simulate, and optimize rules conversationally with the Decisioning Rule Workflow skill: [Coworker for Decisioning](/help/using/experience-decisioning/experience-decisioning-coworker-skills.md)
+* To define your intended audience at the campaign level, in addition to item and selection strategy level decision rules: [Create an Action campaign](/help/using/campaigns/create-campaign.md)
+* For using targeting rules when creating content optimization targeting in journeys or campaigns: [content optimization targeting](/help/using/building-journeys/path-targeting.md)
+* To add a **Decision item** rule to a package in order to export it to another sandbox: [export objects to another sandbox](/help/using/configuration/copy-objects-to-sandbox.md)
+* For using data from Adobe Experience Platform to enrich decision logic with external data when you select **Enable dataset lookup**: [Learn how to use Adobe Experience Platform data for decisioning](/help/using/experience-decisioning/aep-data-exd.md)
+* For using context data coming from Adobe Experience Platform as a data source to build a rule: [Learn how to leverage context data](/help/using/experience-decisioning/context-data.md)
+* For the global process to build segment definitions, which the page says is valid to build rules in Journey Optimizer: [Learn how to build segment definitions](/help/using/audience/creating-a-segment-definition.md)
+* For eligibility rules guardrails and limitations, linked after the nesting depth and rule string size limits: [Learn more about Eligibility rules Guardrails & limitations](/help/using/experience-decisioning/decisioning-guardrails.md)
+* For populating a test variant with attributes from an Adobe Experience Platform test profile: [Adobe Experience Platform test profile](/help/using/audience/creating-test-profiles.md)
+* For access details on the **Generate Content** permission that AI-powered rule optimization relies on: [Access Generate Content](/help/using/content-management/gs-generative.md)
 
 **Personas:**
 
@@ -107,8 +106,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Navigate to Decisioning > Strategy setup > Rules, then select the Create rule button.
 * **Success check:** The created rule appears in the list and, according to the entity you created, is available for use.
-* **Previous:** For details on the Generate Content permission that users must be granted on the AI Assistant resource for AI-powered rule optimization: Access Generate Content (content-management/gs-generative.md)
-* **Next:** To use targeting rules when creating content optimization targeting in journeys or campaigns, or when building journey path optimization: content optimization targeting (building-journeys/path-targeting.md); To export a Decision item rule to another sandbox by adding it to a package: export objects to another sandbox (configuration/copy-objects-to-sandbox.md)
+* **Previous:** For details on the Generate Content permission that users must be granted on the AI Assistant resource for AI-powered rule optimization: [Access Generate Content](/help/using/content-management/gs-generative.md)
+* **Next:** To use targeting rules when creating content optimization targeting in journeys or campaigns, or when building journey path optimization: [content optimization targeting](/help/using/building-journeys/path-targeting.md); To export a Decision item rule to another sandbox by adding it to a package: [export objects to another sandbox](/help/using/configuration/copy-objects-to-sandbox.md)
 
 +++
 

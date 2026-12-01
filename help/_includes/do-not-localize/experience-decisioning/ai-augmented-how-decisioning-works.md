@@ -89,32 +89,26 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To set up Decisioning (a task guide that lists the permissions you need and the order in which to create the objects, and links to the procedure for each one): Get started with Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* To find out why an item was or was not selected: Troubleshoot Decisioning (experience-decisioning/decisioning-troubleshooting.md)
-* To configure the item catalog: Configure the item catalog (experience-decisioning/catalogs.md)
-* To create decision items: Create decision items (experience-decisioning/items.md)
-* To manage item collections: Manage item collections (experience-decisioning/collections.md)
-* To create decision rules: Create decision rules (experience-decisioning/rules.md)
-* For ranking methods: Ranking methods (experience-decisioning/ranking/ranking.md)
-* To create selection strategies: Create selection strategies (experience-decisioning/selection-strategies.md)
-* To create decision policies: Create decision policies (experience-decisioning/create-decision-policy.md)
-* To work with placements: Work with placements (experience-decisioning/placements.md)
-* To add items and strategies to a policy: Learn how to add items and strategies to a policy (experience-decisioning/create-decision-policy.md)
-* For the activity that returns items in journeys: Content decision activity (building-journeys/content-decision.md)
-* For the activity in which the returned items can be used in journeys: Optimize activity (building-journeys/content-decision.md)
-* At the step where the request arrives: Learn more about context data (experience-decisioning/context-data.md)
-* At the step where each selection strategy keeps only the items that qualify: Learn more about eligibility (experience-decisioning/decisioning-troubleshooting.md)
-* At the step where the qualifying items are ranked: Learn more about ranking (experience-decisioning/decisioning-troubleshooting.md)
-* At the step where the best items are selected, including fallback items: Learn more about fallback items (experience-decisioning/decisioning-troubleshooting.md)
-* To use the attributes of the returned items as personalization variables: Personalize with decision item attributes (experience-decisioning/use-decision-policy.md)
-* At the step where events feed back into Decisioning: Learn more about data collection (experience-decisioning/data-collection/data-collection.md)
-* After the example of groups and scores: Learn more about strategy sequences (experience-decisioning/create-decision-policy.md)
-* For how the migration tooling maps Decision management objects to Decisioning objects: migration tooling (experience-decisioning/decisioning-migration-api.md)
-* For the benefits of Decisioning and the migration tooling: Benefits of migrating to Decisioning (experience-decisioning/migrate-to-decisioning.md)
-* Listed under Learn more: Decisioning FAQ (experience-decisioning/decisioning-faq.md)
-* Listed under Learn more: Decisioning guardrails & limitations (experience-decisioning/decisioning-guardrails.md)
-* Listed under Learn more: Coworker for Decisioning (experience-decisioning/experience-decisioning-coworker-skills.md)
-* Listed under Learn more: Report on Decisioning (experience-decisioning/cja-reporting.md)
+* To set up Decisioning (a task guide that lists the permissions you need and the order in which to create the objects, and links to the procedure for each one): [Get started with Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* To find out why an item was or was not selected: [Troubleshoot Decisioning](/help/using/experience-decisioning/decisioning-troubleshooting.md)
+* To configure the item catalog: [Configure the item catalog](/help/using/experience-decisioning/catalogs.md)
+* To create decision items: [Create decision items](/help/using/experience-decisioning/items.md)
+* To manage item collections: [Manage item collections](/help/using/experience-decisioning/collections.md)
+* To create decision rules: [Create decision rules](/help/using/experience-decisioning/rules.md)
+* For ranking methods: [Ranking methods](/help/using/experience-decisioning/ranking/ranking.md)
+* To create selection strategies: [Create selection strategies](/help/using/experience-decisioning/selection-strategies.md)
+* To create decision policies: [Create decision policies](/help/using/experience-decisioning/create-decision-policy.md)
+* To work with placements: [Work with placements](/help/using/experience-decisioning/placements.md)
+* For the activity that returns items in journeys: [Content decision activity](/help/using/building-journeys/content-decision.md)
+* At the step where the request arrives: [Learn more about context data](/help/using/experience-decisioning/context-data.md)
+* To use the attributes of the returned items as personalization variables: [Personalize with decision item attributes](/help/using/experience-decisioning/use-decision-policy.md)
+* At the step where events feed back into Decisioning: [Learn more about data collection](/help/using/experience-decisioning/data-collection/data-collection.md)
+* For how the migration tooling maps Decision management objects to Decisioning objects: [migration tooling](/help/using/experience-decisioning/decisioning-migration-api.md)
+* For the benefits of Decisioning and the migration tooling: [Benefits of migrating to Decisioning](/help/using/experience-decisioning/migrate-to-decisioning.md)
+* Listed under Learn more: [Decisioning FAQ](/help/using/experience-decisioning/decisioning-faq.md)
+* Listed under Learn more: [Decisioning guardrails & limitations](/help/using/experience-decisioning/decisioning-guardrails.md)
+* Listed under Learn more: [Coworker for Decisioning](/help/using/experience-decisioning/experience-decisioning-coworker-skills.md)
+* Listed under Learn more: [Report on Decisioning](/help/using/experience-decisioning/cja-reporting.md)
 
 **Personas:**
 
@@ -125,7 +119,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner, Intermediate
 * **First minimal step:** Use Get started with Decisioning to see the permissions you need and the order in which to create the objects.
 * **Success check:** Decisioning returns the first items of the ranked list, up to the number of items requested in the policy. The attributes of the returned items are available as personalization variables.
-* **Next:** To set up Decisioning, with a task guide that lists the permissions you need and the order in which to create the objects: Get started with Decisioning (experience-decisioning/gs-experience-decisioning.md); To find out why an item was or was not selected: Troubleshoot Decisioning (experience-decisioning/decisioning-troubleshooting.md)
+* **Next:** To set up Decisioning, with a task guide that lists the permissions you need and the order in which to create the objects: [Get started with Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md); To find out why an item was or was not selected: [Troubleshoot Decisioning](/help/using/experience-decisioning/decisioning-troubleshooting.md)
 
 +++
 

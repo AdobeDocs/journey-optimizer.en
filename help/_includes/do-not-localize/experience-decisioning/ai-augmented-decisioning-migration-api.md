@@ -176,12 +176,12 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To learn about the benefits and capabilities of Decisioning compared to Decision management: Migrate from Decision management to Decisioning (experience-decisioning/migrate-to-decisioning.md)
-* To learn how to assign Decisioning permissions: Get started with Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* For the full list of permissions: Built-in permissions (administration/ootb-permissions.md)
-* For more information about sandbox management: Use and assign sandboxes (administration/sandboxes.md)
-* For Decisioning guardrails and limitations: Decisioning guardrails and limitations (experience-decisioning/decisioning-guardrails.md)
-* For getting started with Decisioning APIs: Get started with Decisioning APIs (experience-decisioning/api-reference/getting-started.md)
+* To learn about the benefits and capabilities of Decisioning compared to Decision management: [Migrate from Decision management to Decisioning](/help/using/experience-decisioning/migrate-to-decisioning.md)
+* To learn how to assign Decisioning permissions: [Get started with Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* For the full list of permissions: [Built-in permissions](/help/using/administration/ootb-permissions.md)
+* For more information about sandbox management: [Use and assign sandboxes](/help/using/administration/sandboxes.md)
+* For Decisioning guardrails and limitations: [Decisioning guardrails and limitations](/help/using/experience-decisioning/decisioning-guardrails.md)
+* For getting started with Decisioning APIs: [Get started with Decisioning APIs](/help/using/experience-decisioning/api-reference/getting-started.md)
 
 **Personas:**
 
@@ -192,8 +192,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Start with a sandbox-level dependency analysis: send `POST /workflows/generate-dependencies?request-level=sandbox` with `imsOrgId`, `sourceSandboxDetails`, and `targetSandboxDetails` in the body.
 * **Success check:** When the dependency workflow `status` shows `Completed`, the dependency analysis is ready. When the migration workflow `status` shows `Completed`, the migration was successful and `result` includes mappings of migrated objects and any warnings.
-* **Previous:** To learn about the benefits and capabilities of Decisioning compared to Decision management: Migrate from Decision management to Decisioning (experience-decisioning/migrate-to-decisioning.md); To learn how to assign Decisioning permissions: Get started with Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* **Next:** For Decisioning guardrails and limitations: Decisioning guardrails and limitations (experience-decisioning/decisioning-guardrails.md); For getting started with Decisioning APIs: Get started with Decisioning APIs (experience-decisioning/api-reference/getting-started.md)
+* **Previous:** To learn about the benefits and capabilities of Decisioning compared to Decision management: [Migrate from Decision management to Decisioning](/help/using/experience-decisioning/migrate-to-decisioning.md); To learn how to assign Decisioning permissions: [Get started with Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* **Next:** For Decisioning guardrails and limitations: [Decisioning guardrails and limitations](/help/using/experience-decisioning/decisioning-guardrails.md); For getting started with Decisioning APIs: [Get started with Decisioning APIs](/help/using/experience-decisioning/api-reference/getting-started.md)
 
 +++
 

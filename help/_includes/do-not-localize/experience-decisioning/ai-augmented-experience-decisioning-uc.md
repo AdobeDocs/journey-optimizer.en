@@ -54,16 +54,16 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To configure the content experiment of the campaign: Content experiment (content-management/content-experiment.md)
-* For implementation details on testing and deduplication when using decisioning in code-based experiences: Deduplication of decision items in code-based implementations (code-based/code-based-decisioning-implementations.md)
-* To create a decision item and set its eligibility and capping rules: Decision items (experience-decisioning/items.md)
-* To create a collection where decision items are included: collection (experience-decisioning/collections.md)
-* To create a selection strategy and choose its ranking method: selection strategy (experience-decisioning/selection-strategies.md)
-* To create a campaign with the Code-base experience action and use the code editor: Create code-based experiences (code-based/create-code-based.md)
-* To add a decision policy and select a selection strategy: Get started with decisions policies (experience-decisioning/create-decision.md)
-* To publish the campaign: publish your code-based-experience campaign (code-based/publish-code-based.md)
-* To track how the campaign treatments are performing: experimentation campaign report (reports/campaign-global-report-cja-experimentation.md)
-* To interpret the results of the experiment: Get started with content experiment (content-management/get-started-experiment.md)
+* To configure the content experiment of the campaign: [Content experiment](/help/using/content-management/content-experiment.md)
+* For implementation details on testing and deduplication when using decisioning in code-based experiences: [Deduplication of decision items in code-based implementations](/help/using/code-based/code-based-decisioning-implementations.md)
+* To create a decision item and set its eligibility and capping rules: [Decision items](/help/using/experience-decisioning/items.md)
+* To create a collection where decision items are included: [collection](/help/using/experience-decisioning/collections.md)
+* To create a selection strategy and choose its ranking method: [selection strategy](/help/using/experience-decisioning/selection-strategies.md)
+* To create a campaign with the Code-base experience action and use the code editor: [Create code-based experiences](/help/using/code-based/create-code-based.md)
+* To add a decision policy and select a selection strategy: [Get started with decisions policies](/help/using/experience-decisioning/create-decision.md)
+* To publish the campaign: [publish your code-based-experience campaign](/help/using/code-based/publish-code-based.md)
+* To track how the campaign treatments are performing: [experimentation campaign report](/help/using/reports/campaign-global-report-cja-experimentation.md)
+* To interpret the results of the experiment: [Get started with content experiment](/help/using/content-management/get-started-experiment.md)
 
 **Personas:**
 
@@ -73,7 +73,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate, Experienced
 * **First minimal step:** Create a decision item, then set its Priority compared to other decision items.
-* **Next:** Publish the code-based experience campaign once the decision policies of both treatments are saved: publish your code-based-experience campaign (code-based/publish-code-based.md); After running the experiment, track how the campaign treatments are performing: experimentation campaign report (reports/campaign-global-report-cja-experimentation.md)
+* **Next:** Publish the code-based experience campaign once the decision policies of both treatments are saved: [publish your code-based-experience campaign](/help/using/code-based/publish-code-based.md); After running the experiment, track how the campaign treatments are performing: [experimentation campaign report](/help/using/reports/campaign-global-report-cja-experimentation.md)
 
 +++
 

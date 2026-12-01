@@ -72,12 +72,12 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For personalized optimization models, the only model type for which AI model monitoring is currently supported: Personalized optimization model (experience-decisioning/ranking/personalized-optimization-model.md)
-* To modify the properties of a model (Edit properties redirects you to the create AI model screen), or to select another dataset after a failed training job: Create AI models (experience-decisioning/ranking/create-ai-models.md)
-* For delivery-level metrics: campaign reports (reports/campaign-global-report-cja.md)
-* For delivery-level metrics: journey reports (reports/journey-global-report-cja.md)
-* Listed under Related documentation: About AI models (experience-decisioning/ranking/ai-models.md)
-* Listed under Related documentation: Create a dataset to collect events (experience-decisioning/data-collection/create-dataset.md)
+* For personalized optimization models, the only model type for which AI model monitoring is currently supported: [Personalized optimization model](/help/using/experience-decisioning/ranking/personalized-optimization-model.md)
+* To modify the properties of a model (Edit properties redirects you to the create AI model screen), or to select another dataset after a failed training job: [Create AI models](/help/using/experience-decisioning/ranking/create-ai-models.md)
+* For delivery-level metrics: [campaign reports](/help/using/reports/campaign-global-report-cja.md)
+* For delivery-level metrics: [journey reports](/help/using/reports/journey-global-report-cja.md)
+* Listed under Related documentation: [About AI models](/help/using/experience-decisioning/ranking/ai-models.md)
+* Listed under Related documentation: [Create a dataset to collect events](/help/using/experience-decisioning/data-collection/create-dataset.md)
 
 **Personas:**
 
@@ -88,8 +88,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Go to Decisioning > Strategy setup > AI models to open the AI model inventory.
 * **Success check:** For each Live AI model of the personalized optimization type, the AI model list shows when the last training job ran (Last trained). It also shows whether each model has successfully trained or not (Training result).
-* **Previous:** For personalized optimization models, the only model type for which monitoring is currently supported: Personalized optimization model (experience-decisioning/ranking/personalized-optimization-model.md)
-* **Next:** To modify the properties of a model, or to select another dataset when the last training job failed: Create AI models (experience-decisioning/ranking/create-ai-models.md)
+* **Previous:** For personalized optimization models, the only model type for which monitoring is currently supported: [Personalized optimization model](/help/using/experience-decisioning/ranking/personalized-optimization-model.md)
+* **Next:** To modify the properties of a model, or to select another dataset when the last training job failed: [Create AI models](/help/using/experience-decisioning/ranking/create-ai-models.md)
 
 +++
 
