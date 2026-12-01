@@ -185,13 +185,13 @@ Recreate your journeys by importing a screenshot of the journey flow, or by conn
 
 1. From the **[!UICONTROL Journeys]** tab, choose how you want to import your journeys:
 
-    * **[!UICONTROL Upload screenshots]**: Select one or more journeys screenshots from your computer.
+    * **[!UICONTROL Upload screenshots]**: Select one or more journey screenshots from your computer.
 
     * **[!UICONTROL Browse from connection]**: Browse and select journeys directly from your connected marketing platform, without needing to export and upload screenshots manually.
 
     ![Journeys tab with options to upload screenshots or browse from a connection](assets/onboarding-hub-11.png)
 
-1. For a screenshoot upload, browse for your file or drag and drop it into the upload area. Click **[!UICONTROL Upload]** once done.
+1. For a screenshot upload, browse for your file or drag and drop it into the upload area. Click **[!UICONTROL Upload]** once done.
     
     Files must be in .png, .jpg, .gif, .webp format and no larger than 5 MB.
 

@@ -42,7 +42,7 @@ Package availability and included capabilities may vary based on your agreement,
 
 >[!TIP]
 >
->**Not sure which model you're on?** If you purchased [!DNL Adobe Journey Optimizer] under the modular packaging model, the base offers and add-ons described on this page apply to you. If you see **Select**, **Prime**, or **Ultimate** referenced in your contract, you are on a legacy packaging model — contact your Adobe representative to confirm your current entitlements.
+>**Not sure which model you are on?** If you purchased [!DNL Adobe Journey Optimizer] under the modular packaging model, the base offers and add-ons described on this page apply to you. If you see **Select**, **Prime**, or **Ultimate** referenced in your contract, you are on a legacy packaging model — contact your Adobe representative to confirm your current entitlements.
 
 ## Quick answers {#quick-answers}
 
@@ -150,7 +150,7 @@ The **All Channels** add-on bundles Outbound Delivery + Mobile + Web in a single
 
 ### Additional channels {#additional-channels}
 
-Some channels aren't tied to a single channel add-on. Their availability depends on your licensed configuration, agreement, and — for partner channels — a third-party business account.
+Some channels are not tied to a single channel add-on. Their availability depends on your licensed configuration, agreement, and — for partner channels — a third-party business account.
 
 **📲 Mobile messages** — Send text and multimedia messages to mobile phone numbers. Transactional SMS (real-time, event-triggered) is supported with every base offer; broader marketing use of Mobile messages depends on your licensed configuration. [Learn how to send mobile messages](../mobile/get-started-mobile.md)
 
@@ -225,7 +225,7 @@ No. Decisioning is a distinct advanced capability add-on and is not included in 
 
 +++
 
-+++**I've heard of Select, Prime, or Ultimate. Are those still the current packaging model?**
++++**I have heard of Select, Prime, or Ultimate. Are those still the current packaging model?**
 
 [!DNL Adobe Journey Optimizer] is now offered through a modular packaging model built around base offers (Campaigns, Journeys, Campaigns & Journeys) and add-ons. If you are an existing customer using Select, Prime, or Ultimate terminology, see [Legacy packaging](#legacy-packaging) below for a capability reference, or contact your Adobe representative to confirm your current entitlements.
 
@@ -281,7 +281,7 @@ The sections above describe the current modular packaging model. If your agreeme
 
 ## Next steps {#next-steps}
 
-Now that you understand how [!DNL Adobe Journey Optimizer] is packaged, here's where to go next:
+Now that you understand how [!DNL Adobe Journey Optimizer] is packaged, here is where to go next:
 
 - **Get started with the product** — Set up your environment and learn the core concepts. [Get started with Journey Optimizer](get-started.md)
 - **Plan your implementation** — Follow the structured onboarding path for your project. [Onboarding project guide](onboarding-hub.md)

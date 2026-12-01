@@ -156,9 +156,9 @@ Each role begins with specific tasks tailored to its focus. Completing these ini
 
 ### For Marketers {#for-marketers}
 
-As a Marketer or Business Practitioner, you design customer journeys to deliver personal, contextual experiences across all touchpoints. You'll work in a unified interface to implement entire use cases from start to finish.
+As a Marketer or Business Practitioner, you design customer journeys to deliver personal, contextual experiences across all touchpoints. You will work in a unified interface to implement entire use cases from start to finish.
 
-**Key capabilities you'll use:**
+**Key capabilities you will use:**
 
 * **Journey Orchestration**: Create real-time, one-to-one customer engagement where each person moves through at their own pace, triggered by behavior or events across channels. Use the unified Action activity for all channel actions, the Content decision activity to integrate offers into journeys, and Coworker to create journeys from natural language prompts
 * **Campaign Orchestration**: Design and automate complex, multi-step batch campaigns at scale using a visual canvas. Perfect for brand-initiated campaigns like seasonal promotions, product launches, and account-based communications. Leverage multi-entity segmentation to create precise audiences by connecting customer data with related entities (accounts, purchases, bookings). Use wave sending to deliver messages in controlled batches
