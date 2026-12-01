@@ -54,7 +54,7 @@ For complete understanding, this information should be combined with the documen
 
 * First name in capital letters: `{%= upperCase(profile.person.name.firstName) %}`.
 * List of cart items: `{{#each context.journey.events.event_ID.productListItems as |product|}}` wraps an HTML table with the tokens `{{product.name}}`, `{{product.quantity}}` and `${{product.priceTotal}}`, closed by `{{/each}}`.
-* Product-specific note, where the product name is "Juno Jacket": ````{%#if context.journey.events.`event_ID`.productListItems.name = "Juno Jacket" %}```` followed by the note "Due to longer than usual lead times on the Juno Jacket, please expect item to ship two weeks after purchase." and `{%/if%}`. In the test, the email contains the note about the Juno Jacket because this product is in the cart.
+* Product-specific note, where the product name is "Juno Jacket": `` {%#if context.journey.events.`event_ID`.productListItems.name = "Juno Jacket" %} `` followed by the note "Due to longer than usual lead times on the Juno Jacket, please expect item to ship two weeks after purchase." and `{%/if%}`. In the test, the email contains the note about the Juno Jacket because this product is in the cart.
 
 **Related pages:**
 
