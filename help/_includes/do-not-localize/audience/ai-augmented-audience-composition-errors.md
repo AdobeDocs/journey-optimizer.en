@@ -9,13 +9,13 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page lists the errors that [!DNL Adobe Journey Optimizer] returns when you build, enrich, publish, or manage an audience composition, with the cause and the fix for each error family.
+* **TL;DR:** This page lists the errors that Adobe Journey Optimizer returns when you build, enrich, publish, or manage an audience composition, with the cause and the fix for each error family.
 
 **Intents:**
 
 * Find the cause and the fix for an error returned when validating or publishing an audience composition
 * Understand the parts of a composition error code: the CJMRT prefix, the error number, and the HTTP status
-* Fix an incomplete activity (split, **[!UICONTROL Rank]**, **[!UICONTROL Exclude]**, filter) in a composition
+* Fix an incomplete activity (split, Rank, Exclude, filter) in a composition
 * Fix enrichment dataset errors (dataset, join key, attribute, schema)
 * Understand the publication limit, permission, and evaluation errors
 * Know what to note and whom to contact when an error persists after the listed steps
@@ -29,7 +29,7 @@ For complete understanding, this information should be combined with the documen
 * **Error families, one per section of the page:**
 * **Composition structure** (CJMRT-170002, 170004, 170006, 170005, 170003, 170007, 170008, 170001, 170039; status 400): the workflow is not valid when validating or publishing, for example it does not begin with a single audience, has disconnected activities or a loop, does not end with a Save activity, is empty, or has an invalid reference.
 * **Audiences** (CJMRT-170011, 170016, 170025, 170029, 170045): no audience selected, audience name that already exists, audience not found, audience with a different merge policy than the composition, audience that cannot be used in the composition.
-* **Activities** (CJMRT-170015, 170033, 170013, 170012, 170014, 170027, 170023, 170030, 170031): an activity is not configured completely (split percentages, target dimension, **[!UICONTROL Rank]** limit, empty fields, **[!UICONTROL Exclude]** values, filter key and value).
+* **Activities** (CJMRT-170015, 170033, 170013, 170012, 170014, 170027, 170023, 170030, 170031): an activity is not configured completely (split percentages, target dimension, Rank limit, empty fields, Exclude values, filter key and value).
 * **Enrichment** (CJMRT-170034, 170060, 170035, 170036, 170037, 170050, 170040, 170041, 170048, 170058, 170051 to 170054, 170059, 170061): enrichment dataset, join key, attribute, schema, or size problems.
 * **Publication, limits, and permissions** (CJMRT-170042, 170043, 170046, 170047, 170056, 170017, 170024, 170028): publication limit, concurrent modification, performance warning, delete restriction, evaluation queue, and permissions.
 
@@ -38,7 +38,7 @@ For complete understanding, this information should be combined with the documen
 * A composition must begin with a single audience, or with a valid dataset or segment, and must end with a Save activity (add a Save activity to each path).
 * Every activity must be connected to the workflow, and the workflow cannot loop back on itself.
 * The percentages of the branches of a split must add up to 100.
-* The limit of the **[!UICONTROL Rank]** activity must be a positive number (greater than 0).
+* The limit of the Rank activity must be a positive number (greater than 0).
 * The audiences of a composition must use the merge policy of the composition.
 * The enrichment dataset must not be empty, and it must be 1 GB or smaller (hard limit). It must be associated with a schema, and the schema must have a primary identity.
 * The limit is 50 active compositions (hard limit; CJMRT-170042-400, "You have reached the limitation of 50 active compositions authorized in the inventory. You cannot add a new one."). Compositions created with federated audience composition are not counted.
@@ -78,8 +78,8 @@ For complete understanding, this information should be combined with the documen
 * Publication limit: [Journey Optimizer guardrails and limitations](/help/using/start/guardrails.md)
 * Compositions created with federated audience composition: [Federated audience composition](/help/using/audience/federated-audience-composition.md)
 * Other error code prefixes: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
-* Support options when an error persists: Getting support (building-journeys/error-codes-reference.md#getting-support)
-* Contacting Adobe Support: Support ticket guidelines (start/user-interface.md#support-ticket-guidelines)
+* Support options when an error persists: [Getting support](/help/using/building-journeys/error-codes-reference.md#getting-support)
+* Contacting Adobe Support: [Support ticket guidelines](/help/using/start/user-interface.md#support-ticket-guidelines)
 
 **Personas:**
 
