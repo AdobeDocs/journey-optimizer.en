@@ -9,59 +9,71 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** Audience composition lets you create composition workflows that combine existing Adobe Experience Platform audiences in a visual canvas and apply activities such as split, exclude, enrich, and rank to produce new audiences that are saved back into Adobe Experience Platform for use in Journey Optimizer campaigns and journeys.
+* **TL;DR:** Audience composition lets you create composition workflows that combine existing Adobe Experience Platform audiences in a visual canvas and apply activities such as split, exclude, enrich, and rank to create new audiences, which are saved back into Adobe Experience Platform and can be leveraged in Journey Optimizer campaigns and journeys.
 
 **Intents:**
 
-* Create a composition workflow that combines existing Adobe Experience Platform audiences
-* Add activities between the Audience and Save activities to build new audiences
-* Publish a composition to save the resulting audiences into Adobe Experience Platform
-* Access, duplicate, or delete existing compositions and track their status
+* Create a composition workflow from the Audiences menu by selecting Create Audience and Compose Audience.
+* Specify a title and a description for a composition in the composition properties.
+* Configure a composition by adding as many activities as needed between the Audience and Save activities.
+* Publish a composition to save the resulting audiences into Adobe Experience Platform.
+* Access existing compositions from the Compositions tab, and duplicate or delete them using the ellipsis button in the list.
+* Target the resulting audiences in Journey Optimizer campaigns and journeys.
 
 **Glossary:**
 
-* **Audience composition**: Capability to create composition workflows that combine existing Adobe Experience Platform audiences in a visual canvas to create new audiences *(product-specific)*
-* **Composition workflow**: A workflow on the composition canvas where audiences are combined and arranged using activities to create new audiences *(product-specific)*
-* **Resulting audiences**: The new audiences produced by a composition, saved back into Adobe Experience Platform once published *(product-specific)*
-* **Audience activity**: The starting-point activity that selects one or multiple audiences as the basis for the workflow *(product-specific)*
-* **Save activity**: The last-step activity that saves the result of the workflow into a new audience *(product-specific)*
+* **Composition workflow** *(product-specific)*: a workflow created with audience composition, where you combine existing Adobe Experience Platform audiences into a visual canvas and leverage various activities (split, exclude...) to create new audiences.
+* **Resulting audiences** *(product-specific)*: the audiences produced by a composition, saved back into Adobe Experience Platform along with existing audiences, and usable in Journey Optimizer campaigns and journeys to target customers.
+* **Audience activity** *(product-specific)*: one of the two default activities of the composition canvas; the starting point of a composition, which allows you to select one or multiple audiences as a basis for your workflow.
+* **Save activity** *(product-specific)*: one of the two default activities of the composition canvas; the last step of a composition, which allows you to save the result of your workflow into a new audience.
+* **Overview tab** (Audiences menu): provides a dedicated dashboard with key metrics related to your organization's audience data.
+* **Browse tab** (Audiences menu): lists all existing audiences stored into Adobe Experience Platform.
+* **Compositions tab** (Audiences menu): allows you to create composition workflows, and gives access to all created compositions.
+* **Draft** (composition status): the composition is in progress and has not been published.
+* **Published** (composition status): the composition has been published, resulting audiences have been saved and are available for use.
 
 **Guardrails:**
 
-* You can publish up to 50 compositions in a given sandbox (hard limit); compositions created with Federated audience composition are not counted; if you reach this threshold you must delete a composition to free up space before publishing a new one.
-* Audiences from audience composition are executed daily, so you may need to wait up to 24 hours before using them in Journey Optimizer.
-* Enriched attributes in audience composition audiences are as fresh as the last composition run, which can be up to 24 hours in the past.
-* The use of audiences and attributes from audience composition is currently unavailable with Healthcare Shield or Privacy and Security Shield.
-* Enrichment attributes are not yet integrated with the policy enforcement service, so data usage labels applied to enrichment attributes are not enforced in Journey Optimizer campaigns or journeys.
+* You can publish up to 50 compositions in a given sandbox. Compositions created with Federated audience composition are not counted. If you have reached this threshold, you need to delete a composition to free up space and publish a new one.
 * With the Enrich activity, the enrichment dataset must be 1 GB or smaller, and its schema must define a primary identity.
-* Audience composition is not integrated with the sandbox reset capability; you must delete compositions manually before a sandbox reset so associated audience data is cleaned up.
-* If any error occurs during publishing, alerts display with information on how to resolve the issue.
+* The use of audiences and attributes from audience composition is currently unavailable for use with Healthcare Shield or Privacy and Security Shield.
+* Enrichment attributes are not yet integrated with the policy enforcement service. Any data usage labels you apply to your enrichment attributes will not be enforced in Journey Optimizer campaigns or journeys.
+* Audiences from audience composition are executed daily, so you may need to wait up to 24 hours to use them in Journey Optimizer. Enriched attributes in audience composition audiences are as fresh as the last composition run, which can be up to 24 hours in the past.
+* Audience composition is currently not integrated with the sandbox reset capability. Before initiating a sandbox reset, you need to delete your compositions manually to ensure that the associated audience data is cleaned up properly.
 
 **Terminology:**
 
-* Canonical name: Audience composition — variants: composition, composition workflow
-* Do not confuse: "Draft" (composition in progress, not published) ≠ "Published" (composition published, resulting audiences saved and available)
-* Do not confuse: "Audience activity" (starting point of the composition) ≠ "Save activity" (last step that saves the result)
+* Canonical name: Adobe Experience Platform — Acronym: AEP — variants: Platform
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
+* Canonical name: Federated Audience Composition — Acronym: FAC — variants: Federated audience composition
+* Canonical name: Composition workflow — variants: composition
 
 **FAQ:**
 
-* **Q: How do I create a new audience with audience composition?** — Access the Audiences menu, select Create Audience then Compose Audience, add activities between the Audience and Save activities, then Publish.
-* **Q: How many compositions can I publish in a sandbox?** — Up to 50 in a given sandbox (compositions created with Federated audience composition are not counted); if you reach the threshold you must delete one to publish another.
-* **Q: How soon can I use an audience from a composition?** — Audiences from audience composition are executed daily, so it may take up to 24 hours.
-* **Q: What statuses can a composition have?** — Draft (in progress, not published) and Published (resulting audiences saved and available for use).
-* **Q: Can I use audience composition with Healthcare Shield or Privacy and Security Shield?** — No, use of audiences and attributes from audience composition is currently unavailable with Healthcare Shield or Privacy and Security Shield.
+* **How long do I need to wait before using an audience from audience composition in Journey Optimizer?** Audiences from audience composition are executed daily, so you may need to wait up to 24 hours to use them in Journey Optimizer.
+* **How many compositions can I publish in a sandbox?** You can publish up to 50 compositions in a given sandbox; compositions created with Federated audience composition are not counted. If you have reached this threshold, you need to delete a composition to free up space and publish a new one.
+* **What label does a composition get if no title is defined in its properties?** The composition's label is set to "Composition" followed by its creation date and time.
+* **What happens if an error occurs during publishing?** Alerts display with information on how to resolve the issue.
+* **What should I do with my compositions before a sandbox reset?** Delete your compositions manually before initiating a sandbox reset, to ensure that the associated audience data is cleaned up properly.
+
+**Related pages:**
+
+* To learn how to target the resulting audiences in Journey Optimizer campaigns and journeys: [Learn how to target audiences in Journey Optimizer](/help/using/audience/target-audiences.md)
+* To target the published resulting audiences in Journey Optimizer: [Learn how to target audiences in Journey Optimizer](/help/using/audience/about-audiences.md)
+* For compositions that are not counted in the 50 published compositions per sandbox: [Federated audience composition](/help/using/audience/federated-audience-composition.md)
+* When an audience composition returns an error code: [Audience composition errors](/help/using/audience/audience-composition-errors.md)
 
 **Personas:**
 
-* **marketer:** Can create a composition workflow by selecting Create Audience then Compose Audience from the Audiences menu. Can add activities such as Split, Exclude, Enrich, and Rank between the Audience and Save activities to build new audiences. The page states that up to 50 compositions can be published in a given sandbox. Where: "Create a composition workflow".
+* **marketer:** Can create a composition workflow from the Audiences menu by selecting Create Audience, then Compose Audience. Can specify a title and a description in the composition properties. Can add as many activities as needed between the Audience and Save activities. Can publish the composition to save the resulting audiences into Adobe Experience Platform. The page states that you can publish up to 50 compositions in a given sandbox. Where: "Create a composition workflow".
 
 **Onboarding:**
 
 * **Level:** Beginner
-* **First minimal step:** Access the Audiences menu and select Create Audience.
-* **Success check:** The composition's status shows Published, and the resulting audiences are saved into Adobe Experience Platform, ready to be targeted in Journey Optimizer.
-* **Next:** After publishing a composition, target the resulting audiences in Journey Optimizer campaigns and journeys: About Adobe Experience Platform audiences (audience/about-audiences.md); If an audience composition returns an error code: Audience composition errors (audience/audience-composition-errors.md)
+* **First minimal step:** Access the Audiences menu, select Create Audience, then select Compose Audience.
+* **Success check:** The composition is published, and the resulting audiences are saved into Adobe Experience Platform and are ready to be targeted in Journey Optimizer.
+* **Next:** Once the composition is published and the resulting audiences are ready to be targeted in Journey Optimizer: [Learn how to target audiences in Journey Optimizer](/help/using/audience/about-audiences.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 686fa503 -->
+<!-- ai-section-version: 1 | source-hash: 2b80bdad -->

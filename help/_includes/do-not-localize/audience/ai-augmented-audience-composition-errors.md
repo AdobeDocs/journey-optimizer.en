@@ -72,12 +72,12 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Creating a composition workflow: Create a composition workflow (audience/get-started-audience-orchestration.md)
-* Enrichment attributes: Leverage enrichment attributes (audience/enrichment-attributes.md)
-* Composition permissions: Built-in Roles (administration/ootb-permissions.md)
-* Publication limit: Journey Optimizer guardrails and limitations (start/guardrails.md)
-* Compositions created with federated audience composition: Federated audience composition (audience/federated-audience-composition.md)
-* Other error code prefixes: Error codes reference (building-journeys/error-codes-reference.md)
+* Creating a composition workflow: [Create a composition workflow](/help/using/audience/get-started-audience-orchestration.md)
+* Enrichment attributes: [Leverage enrichment attributes](/help/using/audience/enrichment-attributes.md)
+* Composition permissions: [Built-in Roles](/help/using/administration/ootb-permissions.md)
+* Publication limit: [Journey Optimizer guardrails and limitations](/help/using/start/guardrails.md)
+* Compositions created with federated audience composition: [Federated audience composition](/help/using/audience/federated-audience-composition.md)
+* Other error code prefixes: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
 * Support options when an error persists: Getting support (building-journeys/error-codes-reference.md#getting-support)
 * Contacting Adobe Support: Support ticket guidelines (start/user-interface.md#support-ticket-guidelines)
 
@@ -89,8 +89,8 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Find the cause and the fix for the errors that Adobe Journey Optimizer returns when you build, enrich, publish, or manage an audience composition.
-* **Previous:** Creating the composition workflow before encountering a composition error: Get started with audience composition (audience/get-started-audience-orchestration.md); Leveraging enrichment attributes before configuring an enrichment in the composition: About Adobe Experience Platform audiences (audience/enrichment-attributes.md)
-* **Next:** Checking the permissions and sandbox assigned to your role after a permission error: Built-in Roles (administration/ootb-permissions.md); Checking the publication limit after reaching the 50 active compositions limit: Journey Optimizer guardrails and limitations (start/guardrails.md)
+* **Previous:** Creating the composition workflow before encountering a composition error: [Get started with audience composition](/help/using/audience/get-started-audience-orchestration.md); Leveraging enrichment attributes before configuring an enrichment in the composition: [About Adobe Experience Platform audiences](/help/using/audience/enrichment-attributes.md)
+* **Next:** Checking the permissions and sandbox assigned to your role after a permission error: [Built-in Roles](/help/using/administration/ootb-permissions.md); Checking the publication limit after reaching the 50 active compositions limit: [Journey Optimizer guardrails and limitations](/help/using/start/guardrails.md)
 
 +++
 
