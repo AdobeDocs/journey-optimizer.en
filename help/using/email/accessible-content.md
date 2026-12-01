@@ -307,7 +307,7 @@ The screen readers read:
 
 ### Text for links {#links}
 
-Screen readers read out links using their text. If a link is labeled only 'Click here' or 'Read more,' users of assistive technologies won't know the destination. To ensure accessibility, they need descriptive text that clearly indicates the target or action.
+Screen readers read out links using their text. If a link is labeled only 'Click here' or 'Read more,' users of assistive technologies will not know the destination. To ensure accessibility, they need descriptive text that clearly indicates the target or action.
 
 Use the Email Designer to [add a link](message-tracking.md#insert-links) to your content and edit the label to make it discernible (visible) and descriptive (clear about purpose). Avoid vague labels like 'here' or 'more'.
 
@@ -371,7 +371,7 @@ Providing keyboard navigation and focus support allows people who cannot use a m
 
         ```
 
-        [tabindex="0"] : focus { 
+        [tabindex="0"]:focus { 
 
         outline: 2px solid #00AEEF;  /* Cyan border */ 
 

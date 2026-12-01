@@ -73,7 +73,7 @@ To define dynamic subdomains in an email channel configuration, follow the steps
 
 1. Before creating a configuration, set up the subdomains you want to use for sending emails according to your use case. [Learn how](../configuration/about-subdomain-delegation.md)
 
-    For example, let's say you want to use different subdomains for different countries: set up one subdomain specific to US, one specific to UK, etc.
+    For example, let us say you want to use different subdomains for different countries: set up one subdomain specific to US, one specific to UK, etc.
 
 1. Create a channel configuration. [Learn how](../configuration/channel-surfaces.md)
 
@@ -128,7 +128,7 @@ You can also use personalization for all the header parameters defined in a conf
 >* All **[!UICONTROL Header parameters]** and optional **[!UICONTROL Sender headers]** fields can be personalized, except the **[!UICONTROL Error email prefix]** field.
 >* When [editing an email configuration](../configuration/channel-surfaces.md#edit-channel-surface), you cannot add new [profile attributes](../personalization/personalization-build-expressions.md#sources) to header parameters — you must create a new channel configuration instead.
 
-For example, if you have multiple brands, you can create a single configuration and use personalized values for your email headers. This allows you to make sure that all emails sent from your different brands are addressed to each of your customers with the correct **From** names and emails. Similarly, when your recipients hit the **Reply** button in their email client software, you want the **Reply to** names and emails correspond to the correct brand for the right user.
+For example, if you have multiple brands, you can create a single configuration and use personalized values for your email headers. This allows you to make sure that all emails sent from your different brands are addressed to each of your customers with the correct **From** names and emails. Similarly, when your recipients hit the **Reply** button in their email client software, you want the **Reply to** names and emails to correspond to the correct brand for the right user.
 
 To use personalized variables for your configuration header parameters, follow the steps below.
 
@@ -190,7 +190,7 @@ When using a configuration with personalized settings in a campaign or a journey
 
     >[!NOTE]
     >
-    >All information on this screen are read-only.
+    >All information on this screen is read-only.
 
 1. Select **[!UICONTROL Expand]** to display the dynamic subdomains' details.
 
@@ -211,7 +211,7 @@ To preview your content using test profiles, follow these steps:
 
     ![](assets/campaign-simulate-config-error.png)
 
-1. Check the **[!UICONTROL Delivery settings]** screen for the errror details.
+1. Check the **[!UICONTROL Delivery settings]** screen for the error details.
 
     ![](assets/campaign-simulate-config-details.png)
 

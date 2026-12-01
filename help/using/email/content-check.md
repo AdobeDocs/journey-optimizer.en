@@ -62,9 +62,9 @@ When no issues are detected, the pane displays **No issues detected** and the co
 
 Depending on the issue, you can view more context, apply a one-click fix, or save your email to refresh a check result.
 
-* For some detected issue, you can click the **[!UICONTROL Show details]** button to see more context. Click **[!UICONTROL Hide details]** to collapse.
+* For some detected issues, you can click the **[!UICONTROL Show details]** button to see more context. Click **[!UICONTROL Hide details]** to collapse.
     ![Content check pane in the Email Designer with details](assets/content-check-details.png){width="80%"}
-* Similary, you can click the **[!UICONTROL Show fix]** button and apply a one-click fix where available. If the fix cannot be applied automatically, a messsage is displayed and you must manually solve the issue.
+* Similarly, you can click the **[!UICONTROL Show fix]** button and apply a one-click fix where available. If the fix cannot be applied automatically, a message is displayed and you must manually solve the issue.
     ![Content check pane in the Email Designer with Apply fix button](assets/content-check-fix.png){width="80%"}
 
 ### Recalculation of checks {#recalculation}

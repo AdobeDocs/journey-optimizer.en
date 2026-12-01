@@ -50,7 +50,7 @@ Typical questions recipients may ask in AI-assisted inbox experiences are *What 
 
 * Also, the assistants may proactively search for discounts or coupons related to the brand and fold those into the answer, so the user is no longer looking at only what your message actually promised. That behavior is useful to end users, but dilutes control for marketers who need answers to track the real terms in the send.
 
-To prevent these issues, [!DNL Journey Optimizer] creates an additional specific version of your messages so that coupons, discount ranges, call to actions, and other priorities appear up front in clear linear copy. <!--This version is different from the HTML view and default or custom plain text version of your messages.-->
+To prevent these issues, [!DNL Journey Optimizer] creates an additional specific version of your messages so that coupons, discount ranges, calls to action, and other priorities appear up front in clear linear copy. <!--This version is different from the HTML view and default or custom plain text version of your messages.-->
 
 The goal is for inbox AI to ground summaries and Q&A in your defined offers and actions—instead of leaning on a thin default text part or on unrelated web results.
 
@@ -104,7 +104,7 @@ To optimize the content of your email for AI inbox experiences with [!DNL Journe
 
 1. Once happy with your version, click the **[!UICONTROL Optimize Email]** button to confirm. You can also use the **[!UICONTROL Re-optimize]** button to generate a new version.
 
-1. You are redirect to the **[!UICONTROL HTML]** view and your email is now successfully optimized for AI inboxes. To access again or edit the optimized version, click the **[!UICONTROL Optimized for AI Inbox]** button.
+1. You are redirected to the **[!UICONTROL HTML]** view and your email is now successfully optimized for AI inboxes. To access again or edit the optimized version, click the **[!UICONTROL Optimized for AI Inbox]** button.
 
     ![Re-optimize button in the Email Designer](assets/optimize-ai-inbox-optimized-button.png){zoomable="yes" width="80%"}
 
