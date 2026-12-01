@@ -47,14 +47,14 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To learn more about Auto-optimization models: Auto-optimization models (experience-decisioning/ranking/auto-optimization-model.md)
-* To learn more about Personalized optimization models: Personalized optimization model (experience-decisioning/ranking/personalized-optimization-model.md)
-* For the step to create a dataset where conversion and impression events will be collected: Create a dataset to collect events (experience-decisioning/data-collection/create-dataset.md)
-* For the step to create an AI model that will leverage events from the dataset to rank offers: Create AI models (experience-decisioning/ranking/create-ai-models.md)
-* For the step to configure your offer schema to automatically capture events: Configure events capture (experience-decisioning/data-collection/schema-requirement.md)
-* For Decisioning data collection, linked from the Important note on feedback events: Learn more about Decisioning data collection (experience-decisioning/data-collection/data-collection.md)
-* For the step to assign the AI model to a selection strategy to rank eligible offers: Create selection strategies (experience-decisioning/selection-strategies.md)
-* For the step to monitor your AI model's training status and performance: AI model monitoring (experience-decisioning/ranking/ai-model-observability.md)
+* To learn more about Auto-optimization models: [Auto-optimization models](/help/using/experience-decisioning/ranking/auto-optimization-model.md)
+* To learn more about Personalized optimization models: [Personalized optimization model](/help/using/experience-decisioning/ranking/personalized-optimization-model.md)
+* For the step to create a dataset where conversion and impression events will be collected: [Create a dataset to collect events](/help/using/experience-decisioning/data-collection/create-dataset.md)
+* For the step to create an AI model that will leverage events from the dataset to rank offers: [Create AI models](/help/using/experience-decisioning/ranking/create-ai-models.md)
+* For the step to configure your offer schema to automatically capture events: [Configure events capture](/help/using/experience-decisioning/data-collection/schema-requirement.md)
+* For Decisioning data collection, linked from the Important note on feedback events: [Learn more about Decisioning data collection](/help/using/experience-decisioning/data-collection/data-collection.md)
+* For the step to assign the AI model to a selection strategy to rank eligible offers: [Create selection strategies](/help/using/experience-decisioning/selection-strategies.md)
+* For the step to monitor your AI model's training status and performance: [AI model monitoring](/help/using/experience-decisioning/ranking/ai-model-observability.md)
 
 **Personas:**
 
@@ -65,7 +65,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Create a dataset where conversion and impression events will be collected.
 * **Success check:** Monitor the training status and performance of your AI model. When you use the AI models in a decision, the trained model system will help you understand how they are impacting your goals.
-* **Next:** To learn more about Auto-optimization models: Auto-optimization models (experience-decisioning/ranking/auto-optimization-model.md); To learn more about Personalized optimization models: Personalized optimization model (experience-decisioning/ranking/personalized-optimization-model.md)
+* **Next:** To learn more about Auto-optimization models: [Auto-optimization models](/help/using/experience-decisioning/ranking/auto-optimization-model.md); To learn more about Personalized optimization models: [Personalized optimization model](/help/using/experience-decisioning/ranking/personalized-optimization-model.md)
 
 +++
 

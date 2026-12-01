@@ -59,10 +59,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To enable datasets for lookup before starting: Use Adobe Experience Platform data (data/lookup-aep-data.md)
-* To create a decision rule: Learn how to create a decision rule (experience-decisioning/rules.md)
-* To create a ranking formula: Learn how to create a ranking formula (experience-decisioning/ranking/ranking-formulas.md)
-* To set capping rules on a decision item: Learn how to set capping rules (experience-decisioning/items.md)
+* To enable datasets for lookup before starting: [Use Adobe Experience Platform data](/help/using/data/lookup-aep-data.md)
+* To create a decision rule: [Learn how to create a decision rule](/help/using/experience-decisioning/rules.md)
+* To create a ranking formula: [Learn how to create a ranking formula](/help/using/experience-decisioning/ranking/ranking-formulas.md)
+* To set capping rules on a decision item: [Learn how to set capping rules](/help/using/experience-decisioning/items.md)
 
 **Personas:**
 
@@ -72,7 +72,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Enable the datasets needed for decisioning for lookup.
-* **Previous:** Before starting, to enable the datasets needed for decisioning for lookup: Use Adobe Experience Platform data (data/lookup-aep-data.md)
+* **Previous:** Before starting, to enable the datasets needed for decisioning for lookup: [Use Adobe Experience Platform data](/help/using/data/lookup-aep-data.md)
 
 +++
 

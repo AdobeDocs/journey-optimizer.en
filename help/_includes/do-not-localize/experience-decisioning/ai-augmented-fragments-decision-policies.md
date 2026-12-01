@@ -95,12 +95,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For more on AJO content fragments: Learn more about AJO content fragments (content-management/fragments.md)
-* To tie an AEM Content Fragment to a decision item (prerequisite for leveraging AEM Content Fragments in a decision policy): Learn how to tie an AEM Content Fragment to a decision item (experience-decisioning/items.md)
-* To add fragments to a decision item (Journey Optimizer content fragments, as in the example for several mobile device models): Learn how to add fragments to a decision item (experience-decisioning/items.md)
-* For AEM Content Fragments in Decisioning, available to customers integrating Adobe Experience Manager as a Cloud Service or Managed Services with Adobe Journey Optimizer: AEM Content Fragments (integrations/aem-fragments-gs.md)
-* When tagging your Content Fragment in Adobe Experience Manager with `ajo-enabled:{OrgId}/{SandboxName}` so that it is discoverable by Journey Optimizer: Learn how to create and assign a tag (integrations/aem-fragments.md)
-* To preview how AEM Content Fragment field values will render before activating your campaign or journey: Learn more on simulating content (content-management/preview-test.md)
+* For more on AJO content fragments: [Learn more about AJO content fragments](/help/using/content-management/fragments.md)
+* To tie an AEM Content Fragment to a decision item (prerequisite for leveraging AEM Content Fragments in a decision policy): [Learn how to tie an AEM Content Fragment to a decision item](/help/using/experience-decisioning/items.md)
+* For AEM Content Fragments in Decisioning, available to customers integrating Adobe Experience Manager as a Cloud Service or Managed Services with Adobe Journey Optimizer: [AEM Content Fragments](/help/using/integrations/aem-fragments-gs.md)
+* When tagging your Content Fragment in Adobe Experience Manager with `ajo-enabled:{OrgId}/{SandboxName}` so that it is discoverable by Journey Optimizer: [Learn how to create and assign a tag](/help/using/integrations/aem-fragments.md)
+* To preview how AEM Content Fragment field values will render before activating your campaign or journey: [Learn more on simulating content](/help/using/content-management/preview-test.md)
 
 **Personas:**
 
@@ -111,8 +110,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Add your Journey Optimizer content fragments to the Fragments section of the decision item you use in the decision policy.
 * **Success check:** For the Email channel, expression fragments associated with a decision item display correctly when you use Send proof or when the campaign is activated.
-* **Previous:** Before leveraging Journey Optimizer content fragments in a decision policy, to add fragments to the decision item you are using: Learn how to add fragments to a decision item (experience-decisioning/items.md); Before leveraging AEM Content Fragments in a decision policy, to create and assign a tag so that the fragment is discoverable by Journey Optimizer: Learn how to create and assign a tag (integrations/aem-fragments.md)
-* **Next:** Before activating your campaign or journey, to preview how AEM Content Fragment field values will render: Learn more on simulating content (content-management/preview-test.md)
+* **Previous:** Before leveraging Journey Optimizer content fragments in a decision policy, to add fragments to the decision item you are using: [Learn how to add fragments to a decision item](/help/using/experience-decisioning/items.md); Before leveraging AEM Content Fragments in a decision policy, to create and assign a tag so that the fragment is discoverable by Journey Optimizer: [Learn how to create and assign a tag](/help/using/integrations/aem-fragments.md)
+* **Next:** Before activating your campaign or journey, to preview how AEM Content Fragment field values will render: [Learn more on simulating content](/help/using/content-management/preview-test.md)
 
 +++
 

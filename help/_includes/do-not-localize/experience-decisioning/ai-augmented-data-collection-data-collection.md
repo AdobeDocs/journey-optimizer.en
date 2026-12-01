@@ -40,11 +40,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To compose reports from collected decisioning feedback: Decisioning reports (experience-decisioning/cja-reporting.md)
-* To use capping rules with collected decisioning feedback: capping (experience-decisioning/items.md)
-* To build AI models that can be used as a ranking method: AI models (experience-decisioning/ranking/ai-models.md)
-* To create a dataset where the experience events will be collected: Create a dataset to collect events (experience-decisioning/data-collection/create-dataset.md)
-* To define experience events to send in feedback data: Configure data collection (experience-decisioning/data-collection/schema-requirement.md)
+* To compose reports from collected decisioning feedback: [Decisioning reports](/help/using/experience-decisioning/cja-reporting.md)
+* To use capping rules with collected decisioning feedback: [capping](/help/using/experience-decisioning/items.md)
+* To build AI models that can be used as a ranking method: [AI models](/help/using/experience-decisioning/ranking/ai-models.md)
+* To create a dataset where the experience events will be collected: [Create a dataset to collect events](/help/using/experience-decisioning/data-collection/create-dataset.md)
+* To define experience events to send in feedback data: [Configure data collection](/help/using/experience-decisioning/data-collection/schema-requirement.md)
 
 **Personas:**
 

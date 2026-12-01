@@ -56,8 +56,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create a decision policy: Learn how to create a decision policy (experience-decisioning/create-decision-policy.md)
-* To use decision policies in message content: Learn how to use decision policies in messages (experience-decisioning/create-decision-policy.md)
+* To create a decision policy: [Learn how to create a decision policy](/help/using/experience-decisioning/create-decision-policy.md)
 
 **Personas:**
 
@@ -67,7 +66,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Experienced
 * **First minimal step:** Add a decision policy in your message and configure the number of items to return, the selection strategy and fallback options.
-* **Next:** To create a decision policy in a message: Learn how to create a decision policy (experience-decisioning/create-decision-policy.md)
+* **Next:** To create a decision policy in a message: [Learn how to create a decision policy](/help/using/experience-decisioning/create-decision-policy.md)
 
 +++
 

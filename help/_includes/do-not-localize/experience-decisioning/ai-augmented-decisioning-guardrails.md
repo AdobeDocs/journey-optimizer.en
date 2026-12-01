@@ -70,8 +70,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the complete list of Journey Optimizer guardrails and limitations: Journey Optimizer guardrails and limitations (start/guardrails.md)
-* For the capping rules that make up the total configuration count: capping rules (experience-decisioning/items.md)
+* For the complete list of Journey Optimizer guardrails and limitations: [Journey Optimizer guardrails and limitations](/help/using/start/guardrails.md)
+* For the capping rules that make up the total configuration count: [capping rules](/help/using/experience-decisioning/items.md)
 
 **Personas:**
 

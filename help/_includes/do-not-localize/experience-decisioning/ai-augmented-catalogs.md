@@ -60,7 +60,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To find the new custom attributes in the decision item creation screen once the schema is saved: decision item creation (experience-decisioning/items.md)
+* To find the new custom attributes in the decision item creation screen once the schema is saved: [decision item creation](/help/using/experience-decisioning/items.md)
 
 **Personas:**
 
@@ -71,7 +71,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** From the items list, select the Edit schema button located next to the Create item button.
 * **Success check:** After you save the schema, the new field is available in the decision item creation screen, within the Custom attributes section.
-* **Next:** To find the new custom attribute in the decision item creation screen once the schema is saved: decision item creation (experience-decisioning/items.md)
+* **Next:** To find the new custom attribute in the decision item creation screen once the schema is saved: [decision item creation](/help/using/experience-decisioning/items.md)
 
 +++
 

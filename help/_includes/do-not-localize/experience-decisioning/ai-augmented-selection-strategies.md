@@ -56,15 +56,15 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* When a created selection strategy is ready to be used: decision policy (experience-decisioning/create-decision.md)
-* When selecting the collection that contains the offers to consider: collection (experience-decisioning/collections.md)
-* When restricting the selection of offers to the members of an Experience Platform audience: About Adobe Experience Platform audiences (audience/about-audiences.md)
-* When adding a selection constraint with a decision rule: Build rules (experience-decisioning/rules.md)
-* When creating a decision item: decision item (experience-decisioning/items.md)
-* To create a ranking formula: Ranking formulas (experience-decisioning/ranking/ranking-formulas.md)
-* To create an AI model: Create AI models (experience-decisioning/ranking/create-ai-models.md)
-* For the Lift Measurement report: Lift Measurement (experience-decisioning/ranking/auto-optimization-model.md)
-* For the Personalized optimization AI model: Personalized optimization (experience-decisioning/ranking/personalized-optimization-model.md)
+* When a created selection strategy is ready to be used: [decision policy](/help/using/experience-decisioning/create-decision.md)
+* When selecting the collection that contains the offers to consider: [collection](/help/using/experience-decisioning/collections.md)
+* When restricting the selection of offers to the members of an Experience Platform audience: [About Adobe Experience Platform audiences](/help/using/audience/about-audiences.md)
+* When adding a selection constraint with a decision rule: [Build rules](/help/using/experience-decisioning/rules.md)
+* When creating a decision item: [decision item](/help/using/experience-decisioning/items.md)
+* To create a ranking formula: [Ranking formulas](/help/using/experience-decisioning/ranking/ranking-formulas.md)
+* To create an AI model: [Create AI models](/help/using/experience-decisioning/ranking/create-ai-models.md)
+* For the Lift Measurement report: [Lift Measurement](/help/using/experience-decisioning/ranking/auto-optimization-model.md)
+* For the Personalized optimization AI model: [Personalized optimization](/help/using/experience-decisioning/ranking/personalized-optimization-model.md)
 
 **Personas:**
 
@@ -75,8 +75,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** From Decisioning > Strategy setup > Selection strategies, select Create selection strategy.
 * **Success check:** After you select Create, the selection strategy is ready to be used in a decision policy.
-* **Previous:** To create a ranking formula that you can use in a selection strategy once it is created: Ranking formulas (experience-decisioning/ranking/ranking-formulas.md); To create an AI model that you can use in a selection strategy once it has been created: Create AI models (experience-decisioning/ranking/create-ai-models.md)
-* **Next:** Once you select Create, the selection strategy is ready to be used in a decision policy: decision policy (experience-decisioning/create-decision.md)
+* **Previous:** To create a ranking formula that you can use in a selection strategy once it is created: [Ranking formulas](/help/using/experience-decisioning/ranking/ranking-formulas.md); To create an AI model that you can use in a selection strategy once it has been created: [Create AI models](/help/using/experience-decisioning/ranking/create-ai-models.md)
+* **Next:** Once you select Create, the selection strategy is ready to be used in a decision policy: [decision policy](/help/using/experience-decisioning/create-decision.md)
 
 +++
 

@@ -84,7 +84,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To maximize for an objective other than offer clicks, or to find personalized rankings for each customer: Personalized optimization (experience-decisioning/ranking/personalized-optimization-model.md)
+* To maximize for an objective other than offer clicks, or to find personalized rankings for each customer: [Personalized optimization](/help/using/experience-decisioning/ranking/personalized-optimization-model.md)
 
 **Personas:**
 
@@ -93,7 +93,7 @@ For complete understanding, this information should be combined with the documen
 **Onboarding:**
 
 * **Level:** Experienced
-* **Next:** To maximize for an objective other than offer clicks, or to find personalized rankings for each customer: Personalized optimization (experience-decisioning/ranking/personalized-optimization-model.md)
+* **Next:** To maximize for an objective other than offer clicks, or to find personalized rankings for each customer: [Personalized optimization](/help/using/experience-decisioning/ranking/personalized-optimization-model.md)
 
 +++
 

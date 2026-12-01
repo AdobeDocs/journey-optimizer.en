@@ -66,20 +66,20 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To learn more about Decisioning: Get started with Decisioning (experience-decisioning/gs-experience-decisioning.md)
-* For lift measurement in AI models: Auto-optimization models (experience-decisioning/ranking/auto-optimization-model.md)
-* For the AI formula builder: Ranking formulas (experience-decisioning/ranking/ranking-formulas.md)
-* For the decisioning dashboard: Report on Decisioning (experience-decisioning/cja-reporting.md)
-* For sandbox copy: Copy Journey Optimizer objects between sandboxes (configuration/copy-objects-to-sandbox.md)
-* For schema-based item catalog management: Decision items (experience-decisioning/items.md)
-* For location-agnostic decisioning: Create email placements (experience-decisioning/placements.md)
-* For reusable content fragments: Get started with fragments (content-management/fragments.md)
-* For consent within Decisioning: Consent (action/consent.md)
-* For native messaging channel support: Code-based experience (code-based/get-started-code-based.md), Web (web/get-started-web.md), Email (email/get-started-email.md), Mobile message (mobile/get-started-mobile.md), Push notifications (push/get-started-push.md), Custom channels (custom-channel/get-started-custom-channel.md), Direct mail (direct-mail/get-started-direct-mail.md)
-* For Experience Platform dataset lookup: Use Adobe Experience Platform data (data/lookup-aep-data.md)
-* For complete Migration Tooling API documentation: Decisioning Migration API (experience-decisioning/decisioning-migration-api.md)
-* For Decisioning guardrails and limitations: Decisioning guardrails and limitations (experience-decisioning/decisioning-guardrails.md)
-* For the Decisioning FAQ: Decisioning FAQ (experience-decisioning/decisioning-faq.md)
+* To learn more about Decisioning: [Get started with Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
+* For lift measurement in AI models: [Auto-optimization models](/help/using/experience-decisioning/ranking/auto-optimization-model.md)
+* For the AI formula builder: [Ranking formulas](/help/using/experience-decisioning/ranking/ranking-formulas.md)
+* For the decisioning dashboard: [Report on Decisioning](/help/using/experience-decisioning/cja-reporting.md)
+* For sandbox copy: [Copy Journey Optimizer objects between sandboxes](/help/using/configuration/copy-objects-to-sandbox.md)
+* For schema-based item catalog management: [Decision items](/help/using/experience-decisioning/items.md)
+* For location-agnostic decisioning: [Create email placements](/help/using/experience-decisioning/placements.md)
+* For reusable content fragments: [Get started with fragments](/help/using/content-management/fragments.md)
+* For consent within Decisioning: [Consent](/help/using/action/consent.md)
+* For native messaging channel support: [Code-based experience (code-based/get-started-code-based.md), Web (web/get-started-web.md), Email (email/get-started-email.md), Mobile message (mobile/get-started-mobile.md), Push notifications (push/get-started-push.md), Custom channels (custom-channel/get-started-custom-channel.md), Direct mail](/help/using/direct-mail/get-started-direct-mail.md)
+* For Experience Platform dataset lookup: [Use Adobe Experience Platform data](/help/using/data/lookup-aep-data.md)
+* For complete Migration Tooling API documentation: [Decisioning Migration API](/help/using/experience-decisioning/decisioning-migration-api.md)
+* For Decisioning guardrails and limitations: [Decisioning guardrails and limitations](/help/using/experience-decisioning/decisioning-guardrails.md)
+* For the Decisioning FAQ: [Decisioning FAQ](/help/using/experience-decisioning/decisioning-faq.md)
 
 **Personas:**
 

@@ -84,16 +84,15 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create, explain, simulate, and optimize ranking formulas conversationally using the Decisioning Rule Workflow skill: Coworker for Decisioning (experience-decisioning/experience-decisioning-coworker-skills.md)
-* For the selection strategy to which a ranking formula can be assigned once it has been created: selection strategy (experience-decisioning/selection-strategies.md)
-* For personalized optimization models, which the AI formula builder does not support when they use continuous metrics: personalized optimization models (experience-decisioning/ranking/personalized-optimization-model.md)
-* For the report in which data are not reflected when an AI model is used in a ranking formula: Conversion rate for Holdout and Model Driven traffic (reports/campaign-global-report-cja-code.md)
-* To learn how to use Adobe Experience Platform data for decisioning, as in the Dataset lookup section: Learn how to use Adobe Experience Platform data for decisioning (experience-decisioning/aep-data-exd.md)
-* For decision item attributes, which you select in Criterion 1 and can leverage in the code editor: decision item attribute (experience-decisioning/items.md)
-* For the decision item's priority, a value manually assigned when creating a decision item: creating a decision item (experience-decisioning/items.md)
-* For detailed information on how to pass context data: Leverage context data in Decisioning (experience-decisioning/context-data.md)
-* To populate a created or generated test variant with attributes from an existing Adobe Experience Platform test profile: Adobe Experience Platform test profile (audience/creating-test-profiles.md)
-* For details on the Generate Content permission on the AI Assistant resource, needed for AI-powered formula optimization: Access Generate Content (content-management/gs-generative.md)
+* To create, explain, simulate, and optimize ranking formulas conversationally using the Decisioning Rule Workflow skill: [Coworker for Decisioning](/help/using/experience-decisioning/experience-decisioning-coworker-skills.md)
+* For the selection strategy to which a ranking formula can be assigned once it has been created: [selection strategy](/help/using/experience-decisioning/selection-strategies.md)
+* For personalized optimization models, which the AI formula builder does not support when they use continuous metrics: [personalized optimization models](/help/using/experience-decisioning/ranking/personalized-optimization-model.md)
+* For the report in which data are not reflected when an AI model is used in a ranking formula: [Conversion rate for Holdout and Model Driven traffic](/help/using/reports/campaign-global-report-cja-code.md)
+* To learn how to use Adobe Experience Platform data for decisioning, as in the Dataset lookup section: [Learn how to use Adobe Experience Platform data for decisioning](/help/using/experience-decisioning/aep-data-exd.md)
+* For decision item attributes, which you select in Criterion 1 and can leverage in the code editor: [decision item attribute](/help/using/experience-decisioning/items.md)
+* For detailed information on how to pass context data: [Leverage context data in Decisioning](/help/using/experience-decisioning/context-data.md)
+* To populate a created or generated test variant with attributes from an existing Adobe Experience Platform test profile: [Adobe Experience Platform test profile](/help/using/audience/creating-test-profiles.md)
+* For details on the Generate Content permission on the AI Assistant resource, needed for AI-powered formula optimization: [Access Generate Content](/help/using/content-management/gs-generative.md)
 
 **Personas:**
 
@@ -104,7 +103,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Access the Strategy setup menu, then select the Ranking formulas tab.
 * **Success check:** After you select Create, you can access the ranking formula from the list to view its details, and edit or delete it. It is ready to be used in a selection strategy to rank eligible decision items.
-* **Next:** Once a ranking formula has been created, it can be assigned to a selection strategy: selection strategy (experience-decisioning/selection-strategies.md)
+* **Next:** Once a ranking formula has been created, it can be assigned to a selection strategy: [selection strategy](/help/using/experience-decisioning/selection-strategies.md)
 
 +++
 
