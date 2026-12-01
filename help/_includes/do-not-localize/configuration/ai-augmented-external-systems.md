@@ -85,14 +85,14 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To configure connections to external systems with data sources: Learn how to configure data sources (datasource/about-data-sources.md)
-* To configure connections to external systems with actions: Learn how to configure actions (action/action.md)
-* To check your Journey Optimizer cacheDuration setting against the external API's token expiration period: cacheDuration setting (datasource/external-data-sources.md)
-* For more information on how to work with the Capping API: Capping API (configuration/capping.md)
-* For more information on how to work with the Throttling API: Throttling API (configuration/throttling.md)
-* For more information on responses: Use API call responses in custom actions (action/action-response.md)
-* To configure the timeout duration in the properties of a journey: Define your journey's properties, Timeout in journey activities (building-journeys/journey-properties.md)
-* For more details on how to request capping increases: Configure a custom action (action/about-custom-action-configuration.md)
+* To configure connections to external systems with data sources: [Learn how to configure data sources](/help/using/datasource/about-data-sources.md)
+* To configure connections to external systems with actions: [Learn how to configure actions](/help/using/action/action.md)
+* To check your Journey Optimizer cacheDuration setting against the external API's token expiration period: [cacheDuration setting](/help/using/datasource/external-data-sources.md)
+* For more information on how to work with the Capping API: [Capping API](/help/using/configuration/capping.md)
+* For more information on how to work with the Throttling API: [Throttling API](/help/using/configuration/throttling.md)
+* For more information on responses: [Use API call responses in custom actions](/help/using/action/action-response.md)
+* To configure the timeout duration in the properties of a journey: [Define your journey's properties, Timeout in journey activities](/help/using/building-journeys/journey-properties.md)
+* For more details on how to request capping increases: [Configure a custom action](/help/using/action/about-custom-action-configuration.md)
 
 **Personas:**
 

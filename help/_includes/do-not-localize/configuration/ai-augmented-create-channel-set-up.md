@@ -39,7 +39,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For details on the resources created automatically: Learn more about the auto-generated resources (configuration/set-mobile-config.md)
+* For details on the resources created automatically: [Learn more about the auto-generated resources](/help/using/configuration/set-mobile-config.md)
 
 **Personas:**
 

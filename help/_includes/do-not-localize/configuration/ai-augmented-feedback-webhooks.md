@@ -58,7 +58,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To enable a feedback webhook when configuring a transactional API triggered campaign audience: Enable webhooks (campaigns/api-triggered-campaign-audience.md)
+* To enable a feedback webhook when configuring a transactional API triggered campaign audience: [Enable webhooks](/help/using/campaigns/api-triggered-campaign-audience.md)
 
 **Personas:**
 
@@ -68,7 +68,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Experienced
 * **First minimal step:** Navigate to Administration / Channels / Feedback webhook settings and select Create Feedback Webhook.
-* **Next:** Once a feedback webhook has been created, enable it when configuring a transactional API triggered campaign audience: Enable webhooks (campaigns/api-triggered-campaign-audience.md)
+* **Next:** Once a feedback webhook has been created, enable it when configuring a transactional API triggered campaign audience: [Enable webhooks](/help/using/campaigns/api-triggered-campaign-audience.md)
 
 +++
 

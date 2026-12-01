@@ -55,10 +55,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To learn more about the types of errors: Delivery failure types (reports/suppression-list.md)
-* For deliverability reputation issues, IP throttling or blocklisting by ISPs that an error threshold higher than 10 may cause: Get started with deliverability (reports/deliverability.md)
-* To change the retry time period: channel configuration (configuration/channel-surfaces.md)
-* To adjust the email retry parameters when creating a channel configuration: Configure email settings (email/email-settings.md)
+* To learn more about the types of errors: [Delivery failure types](/help/using/reports/suppression-list.md)
+* For deliverability reputation issues, IP throttling or blocklisting by ISPs that an error threshold higher than 10 may cause: [Get started with deliverability](/help/using/reports/deliverability.md)
+* To change the retry time period: [channel configuration](/help/using/configuration/channel-surfaces.md)
+* To adjust the email retry parameters when creating a channel configuration: [Configure email settings](/help/using/email/email-settings.md)
 
 **Personas:**
 

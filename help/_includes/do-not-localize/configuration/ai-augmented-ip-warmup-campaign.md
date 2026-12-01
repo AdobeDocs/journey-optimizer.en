@@ -52,23 +52,22 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create the email channel configuration for the warmup domain and IPs: configuration (configuration/channel-surfaces.md)
-* To select the domain and IPs in an email configuration: Configure email settings (email/email-settings.md)
-* About when an IP warmup plan has started: started (configuration/ip-warmup-execution.md)
-* To create a scheduled marketing campaign: campaign (campaigns/create-campaign.md)
-* To select the Email action in the campaign: Email (email/create-email.md)
-* About the campaign schedule: schedule (campaigns/campaign-schedule.md)
-* To define the campaign audience: audience (audience/about-audiences.md)
-* To define the email content: content (email/get-started-email-design.md)
-* About segment-based audiences: segment-based (audience/creating-a-segment-definition.md)
-* About CSV upload audiences: CSV upload audiences (audience/custom-upload.md)
-* For more information on how to configure a campaign: Get started with campaigns (campaigns/get-started-with-campaigns.md)
-* To add targeting rules from the Optimization section: Use targeting in message optimization (content-management/optimization-targeting.md)
-* To activate the campaign: Activate (campaigns/review-activate-campaign.md)
-* About business rules: Business rules (conflict-prioritization/rule-sets.md)
-* To use the live campaign in an IP warmup plan, including in several phases: Create an IP warmup plan (configuration/ip-warmup-plan.md)
-* To mark an IP warmup plan as completed: marked as completed (configuration/ip-warmup-execution.md)
-* About campaign statuses: status (campaigns/manage-campaigns.md)
+* To create the email channel configuration for the warmup domain and IPs: [configuration](/help/using/configuration/channel-surfaces.md)
+* To select the domain and IPs in an email configuration: [Configure email settings](/help/using/email/email-settings.md)
+* About when an IP warmup plan has started: [started](/help/using/configuration/ip-warmup-execution.md)
+* To create a scheduled marketing campaign: [campaign](/help/using/campaigns/create-campaign.md)
+* To select the Email action in the campaign: [Email](/help/using/email/create-email.md)
+* About the campaign schedule: [schedule](/help/using/campaigns/campaign-schedule.md)
+* To define the campaign audience: [audience](/help/using/audience/about-audiences.md)
+* To define the email content: [content](/help/using/email/get-started-email-design.md)
+* About segment-based audiences: [segment-based](/help/using/audience/creating-a-segment-definition.md)
+* About CSV upload audiences: [CSV upload audiences](/help/using/audience/custom-upload.md)
+* For more information on how to configure a campaign: [Get started with campaigns](/help/using/campaigns/get-started-with-campaigns.md)
+* To add targeting rules from the Optimization section: [Use targeting in message optimization](/help/using/content-management/optimization-targeting.md)
+* To activate the campaign: [Activate](/help/using/campaigns/review-activate-campaign.md)
+* About business rules: [Business rules](/help/using/conflict-prioritization/rule-sets.md)
+* To use the live campaign in an IP warmup plan, including in several phases: [Create an IP warmup plan](/help/using/configuration/ip-warmup-plan.md)
+* About campaign statuses: [status](/help/using/campaigns/manage-campaigns.md)
 
 **Personas:**
 
@@ -79,7 +78,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Create an email channel configuration for the domain and the IPs that you have identified for your warmup plan.
 * **Success check:** After you activate the campaign, its status changes to Live and the campaign is displayed in the Campaigns list.
-* **Previous:** To create the email channel configuration for the domain and the IPs identified for the warmup plan, before creating the campaign: configuration (configuration/channel-surfaces.md)
+* **Previous:** To create the email channel configuration for the domain and the IPs identified for the warmup plan, before creating the campaign: [configuration](/help/using/configuration/channel-surfaces.md)
 
 +++
 

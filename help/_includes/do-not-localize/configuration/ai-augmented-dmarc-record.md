@@ -78,10 +78,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To comply with the new requirement from Gmail and Yahoo!: Comply with new DMARC requirement (configuration/dmarc-record-update.md)
-* For subdomains fully delegated to Adobe: Fully delegated (configuration/delegate-subdomain.md)
-* For subdomains set up with CNAME: CNAME (configuration/delegate-subdomain.md)
-* To set up a new subdomain: Delegate a subdomain (configuration/delegate-subdomain.md)
+* To comply with the new requirement from Gmail and Yahoo!: [Comply with new DMARC requirement](/help/using/configuration/dmarc-record-update.md)
+* For subdomains fully delegated to Adobe: [Fully delegated](/help/using/configuration/delegate-subdomain.md)
 
 **Personas:**
 
@@ -91,7 +89,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Experienced
 * **First minimal step:** Access the Administration > Channels > Email settings > Subdomains menu and check the DMARC Record column for each delegated subdomain.
-* **Previous:** When setting up DMARC for a new subdomain, set up the new subdomain first: Delegate a subdomain (configuration/delegate-subdomain.md)
+* **Previous:** When setting up DMARC for a new subdomain, set up the new subdomain first: [Delegate a subdomain](/help/using/configuration/delegate-subdomain.md)
 
 +++
 

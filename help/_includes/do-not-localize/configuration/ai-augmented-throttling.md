@@ -92,7 +92,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To restrict the number of connections with the `maxHttpConnections` parameter of the Capping API: Learn how to work with the Capping API (configuration/capping.md)
+* To restrict the number of connections with the `maxHttpConnections` parameter of the Capping API: [Learn how to work with the Capping API](/help/using/configuration/capping.md)
 
 **Personas:**
 

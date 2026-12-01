@@ -60,20 +60,18 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To delegate subdomains directly from the interface: delegate your subdomains (configuration/delegate-subdomain.md)
-* To fully delegate a subdomain to Adobe: Delegate a subdomain, section "Set up a subdomain in Journey Optimizer" (configuration/delegate-subdomain.md)
-* To create a subdomain using CNAMEs to point to Adobe-specific records: Delegate a subdomain, section "Set up a subdomain with CNAMEs" (configuration/delegate-subdomain.md)
-* To use the custom delegation method: set up a custom subdomain (configuration/delegate-custom-subdomain.md)
-* When your subdomain currently uses CNAME: migrate from CNAME to custom delegation (configuration/custom-subdomain-migration.md)
-* To enhance email security and deliverability for your subdomains: set up DMARC records (configuration/dmarc-record.md)
-* To ensure the successful delivery of emails to Gmail addresses: add Google TXT records (configuration/google-txt.md)
-* To access the PTR records generated for your subdomains: access the PTR records (configuration/ptr-records.md)
-* To group IP addresses and manage subdomain reputation: create IP pools (configuration/ip-pools.md)
-* To configure subdomains for landing pages: landing pages (landing-pages/lp-subdomains.md)
-* To configure subdomains for web experiences: web experiences (web/web-delegated-subdomains.md)
-* To configure subdomains for mobile: mobile (mobile/mobile-subdomains.md)
-* To get started with deliverability: deliverability (reports/deliverability.md)
-* To manage the suppression list: manage the suppression list (configuration/manage-suppression-list.md)
+* To delegate subdomains directly from the interface: [delegate your subdomains](/help/using/configuration/delegate-subdomain.md)
+* To use the custom delegation method: [set up a custom subdomain](/help/using/configuration/delegate-custom-subdomain.md)
+* When your subdomain currently uses CNAME: [migrate from CNAME to custom delegation](/help/using/configuration/custom-subdomain-migration.md)
+* To enhance email security and deliverability for your subdomains: [set up DMARC records](/help/using/configuration/dmarc-record.md)
+* To ensure the successful delivery of emails to Gmail addresses: [add Google TXT records](/help/using/configuration/google-txt.md)
+* To access the PTR records generated for your subdomains: [access the PTR records](/help/using/configuration/ptr-records.md)
+* To group IP addresses and manage subdomain reputation: [create IP pools](/help/using/configuration/ip-pools.md)
+* To configure subdomains for landing pages: [landing pages](/help/using/landing-pages/lp-subdomains.md)
+* To configure subdomains for web experiences: [web experiences](/help/using/web/web-delegated-subdomains.md)
+* To configure subdomains for mobile: [mobile](/help/using/mobile/mobile-subdomains.md)
+* To get started with deliverability: [deliverability](/help/using/reports/deliverability.md)
+* To manage the suppression list: [manage the suppression list](/help/using/configuration/manage-suppression-list.md)
 
 **Personas:**
 

@@ -75,29 +75,29 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* If you are new to Adobe Journey Optimizer: quick start guide (start/quick-start.md)
-* If you are new to Adobe Journey Optimizer: journey configuration overview (configuration/get-started-configuration.md)
-* To connect to external systems via custom Data Sources and custom actions: integrate Journey Optimizer with external systems (configuration/external-systems.md)
-* For data sources: Get started with data sources (datasource/about-data-sources.md)
-* To configure data sources: Configure data sources (datasource/configure-data-sources.md)
-* For events: Get started with events (event/about-events.md)
-* To create a unitary event: Create a unitary event (event/about-creating.md)
-* For events from Adobe Analytics: Work with Adobe Analytics data (event/about-analytics.md)
-* For experience event lookup: Experience event lookup in journeys (building-journeys/exp-event-lookup.md)
-* For sources of events: Get started with source connectors (data/get-started-sources.md)
-* For built-in channels: Action activity (building-journeys/journey-action.md)
-* For custom actions: Get started with custom actions (action/action.md)
-* To use custom actions in journeys: Use custom actions (building-journeys/using-custom-actions.md)
-* To pass collections with custom actions: Pass collections dynamically with custom actions (building-journeys/collections.md)
-* To limit throughput: Limit throughput with External Data Sources and Custom Actions (building-journeys/limit-throughput.md)
-* For current guardrail values: Journey guardrails and limitations (start/guardrails.md)
-* To test journeys and messages: Create test profiles (audience/creating-test-profiles.md)
-* To build and publish a first journey: Create your first journey (building-journeys/journey-gs.md)
-* For selecting fields with display names: expression editor (building-journeys/expression/expressionadvanced.md)
-* For role-specific guidance: Get started as a Data Engineer (start/path/data-engineer.md)
-* For role-specific guidance: Get started as a Marketer (start/path/marketer.md)
-* For end-to-end examples: Send multi-channel messages (building-journeys/journeys-uc.md)
-* For all use cases: Browse all use cases (building-journeys/jo-use-cases.md)
+* If you are new to Adobe Journey Optimizer: [quick start guide](/help/using/start/quick-start.md)
+* If you are new to Adobe Journey Optimizer: [journey configuration overview](/help/using/configuration/get-started-configuration.md)
+* To connect to external systems via custom Data Sources and custom actions: [integrate Journey Optimizer with external systems](/help/using/configuration/external-systems.md)
+* For data sources: [Get started with data sources](/help/using/datasource/about-data-sources.md)
+* To configure data sources: [Configure data sources](/help/using/datasource/configure-data-sources.md)
+* For events: [Get started with events](/help/using/event/about-events.md)
+* To create a unitary event: [Create a unitary event](/help/using/event/about-creating.md)
+* For events from Adobe Analytics: [Work with Adobe Analytics data](/help/using/event/about-analytics.md)
+* For experience event lookup: [Experience event lookup in journeys](/help/using/building-journeys/exp-event-lookup.md)
+* For sources of events: [Get started with source connectors](/help/using/data/get-started-sources.md)
+* For built-in channels: [Action activity](/help/using/building-journeys/journey-action.md)
+* For custom actions: [Get started with custom actions](/help/using/action/action.md)
+* To use custom actions in journeys: [Use custom actions](/help/using/building-journeys/using-custom-actions.md)
+* To pass collections with custom actions: [Pass collections dynamically with custom actions](/help/using/building-journeys/collections.md)
+* To limit throughput: [Limit throughput with External Data Sources and Custom Actions](/help/using/building-journeys/limit-throughput.md)
+* For current guardrail values: [Journey guardrails and limitations](/help/using/start/guardrails.md)
+* To test journeys and messages: [Create test profiles](/help/using/audience/creating-test-profiles.md)
+* To build and publish a first journey: [Create your first journey](/help/using/building-journeys/journey-gs.md)
+* For selecting fields with display names: [expression editor](/help/using/building-journeys/expression/expressionadvanced.md)
+* For role-specific guidance: [Get started as a Data Engineer](/help/using/start/path/data-engineer.md)
+* For role-specific guidance: [Get started as a Marketer](/help/using/start/path/marketer.md)
+* For end-to-end examples: [Send multi-channel messages](/help/using/building-journeys/journeys-uc.md)
+* For all use cases: [Browse all use cases](/help/using/building-journeys/jo-use-cases.md)
 
 **Personas:**
 
@@ -108,8 +108,8 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner, Intermediate
 * **First minimal step:** Prepare schemas, datasets, and identities in Adobe Experience Platform.
-* **Previous:** If you are new to Adobe Journey Optimizer: quick start guide (start/quick-start.md); If you are new to Adobe Journey Optimizer: journey configuration overview (configuration/get-started-configuration.md)
-* **Next:** To configure and manage your data sources once you understand how Data Sources, Events, and Actions work together: Get started with data sources (datasource/about-data-sources.md); To build and publish your first journey once you understand how Data Sources, Events, and Actions work together: Create your first journey (building-journeys/journey-gs.md)
+* **Previous:** If you are new to Adobe Journey Optimizer: [quick start guide](/help/using/start/quick-start.md); If you are new to Adobe Journey Optimizer: [journey configuration overview](/help/using/configuration/get-started-configuration.md)
+* **Next:** To configure and manage your data sources once you understand how Data Sources, Events, and Actions work together: [Get started with data sources](/help/using/datasource/about-data-sources.md); To build and publish your first journey once you understand how Data Sources, Events, and Actions work together: [Create your first journey](/help/using/building-journeys/journey-gs.md)
 
 +++
 

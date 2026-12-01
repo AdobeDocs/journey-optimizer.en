@@ -47,7 +47,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For an overview of the Message Export feature, enablement steps, and supported use cases: Message export in Journey Optimizer (configuration/message-export.md)
+* For an overview of the Message Export feature, enablement steps, and supported use cases: [Message export in Journey Optimizer](/help/using/configuration/message-export.md)
 
 **Personas:**
 

@@ -58,7 +58,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the dataset where these email delivery errors can be found: AJO Message Feedback Event Dataset (data/datasets-query-examples.md)
+* For the dataset where these email delivery errors can be found: [AJO Message Feedback Event Dataset](/help/using/data/datasets-query-examples.md)
 
 **Personas:**
 

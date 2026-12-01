@@ -66,10 +66,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the alternative Fully delegated method: Fully delegated (configuration/about-subdomain-delegation.md)
-* For the alternative CNAME set up method: CNAME set up (configuration/about-subdomain-delegation.md)
-* To migrate a subdomain currently set up with CNAME to custom delegation: Migrate an email subdomain from CNAME to custom delegation (configuration/custom-subdomain-migration.md)
-* For the checks Adobe performs when you submit the subdomain: Delegate a subdomain, section "Submit your subdomain setup" (configuration/delegate-subdomain.md)
+* For the alternative Fully delegated method: [Fully delegated](/help/using/configuration/about-subdomain-delegation.md)
+* To migrate a subdomain currently set up with CNAME to custom delegation: [Migrate an email subdomain from CNAME to custom delegation](/help/using/configuration/custom-subdomain-migration.md)
+* For the checks Adobe performs when you submit the subdomain: [Delegate a subdomain, section "Submit your subdomain setup"](/help/using/configuration/delegate-subdomain.md)
 
 **Personas:**
 

@@ -72,16 +72,16 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Subdomain delegation basics: Get started with subdomain delegation (configuration/about-subdomain-delegation.md)
-* Subdomain validation and delegation steps: Delegate a subdomain (configuration/delegate-subdomain.md)
-* DMARC record: Set up a DMARC record (configuration/dmarc-record.md)
-* Google verification record: Add a Google TXT record to a subdomain (configuration/google-txt.md)
-* IP pools: Create IP pools (configuration/ip-pools.md)
-* Channel configuration failure reasons and editing: Set up channel configurations (configuration/channel-surfaces.md)
-* Seed lists: Seed lists (configuration/seed-lists.md)
-* Landing page subdomains: Set up landing page subdomains (landing-pages/lp-subdomains.md)
-* Web subdomains: Set up web subdomains (web/web-delegated-subdomains.md)
-* Other error code prefixes: Error codes reference (building-journeys/error-codes-reference.md)
+* Subdomain delegation basics: [Get started with subdomain delegation](/help/using/configuration/about-subdomain-delegation.md)
+* Subdomain validation and delegation steps: [Delegate a subdomain](/help/using/configuration/delegate-subdomain.md)
+* DMARC record: [Set up a DMARC record](/help/using/configuration/dmarc-record.md)
+* Google verification record: [Add a Google TXT record to a subdomain](/help/using/configuration/google-txt.md)
+* IP pools: [Create IP pools](/help/using/configuration/ip-pools.md)
+* Channel configuration failure reasons and editing: [Set up channel configurations](/help/using/configuration/channel-surfaces.md)
+* Seed lists: [Seed lists](/help/using/configuration/seed-lists.md)
+* Landing page subdomains: [Set up landing page subdomains](/help/using/landing-pages/lp-subdomains.md)
+* Web subdomains: [Set up web subdomains](/help/using/web/web-delegated-subdomains.md)
+* Other error code prefixes: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
 * Support options when an error persists: Getting support (building-journeys/error-codes-reference.md#getting-support)
 * Contacting Adobe Support: Support ticket guidelines (start/user-interface.md#support-ticket-guidelines)
 
@@ -94,8 +94,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Add the name server records displayed in the DNS record section at your DNS provider.
 * **Success check:** The subdomain or IP pool shows the Success status in the list.
-* **Previous:** Get started with subdomain delegation before delegating a subdomain: Subdomain delegation in [!DNL Journey Optimizer] (configuration/about-subdomain-delegation.md); Delegate a subdomain and validate it before these errors occur: Delegate a subdomain (configuration/delegate-subdomain.md)
-* **Next:** Set up a DMARC record after delegating the subdomain: DMARC record (configuration/dmarc-record.md); Set up channel configurations after delegating the subdomain: Set up channel configurations (configuration/channel-surfaces.md)
+* **Previous:** Get started with subdomain delegation before delegating a subdomain: Subdomain delegation in [!DNL Journey Optimizer] (configuration/about-subdomain-delegation.md); Delegate a subdomain and validate it before these errors occur: [Delegate a subdomain](/help/using/configuration/delegate-subdomain.md)
+* **Next:** Set up a DMARC record after delegating the subdomain: [DMARC record](/help/using/configuration/dmarc-record.md); Set up channel configurations after delegating the subdomain: [Set up channel configurations](/help/using/configuration/channel-surfaces.md)
 
 +++
 

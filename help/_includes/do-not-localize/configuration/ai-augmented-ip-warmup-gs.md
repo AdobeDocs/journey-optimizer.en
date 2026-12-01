@@ -44,10 +44,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Before implementing an IP warmup plan, to learn about deliverability fundamentals, reputation building, and best practices: IP warmup deliverability guide (configuration/ip-warmup-deliverability-guide.md)
-* To create campaigns with the IP warmup option enabled: Create IP warmup campaigns (configuration/ip-warmup-campaign.md)
-* To create an IP warmup plan and upload the Excel sheet: Create an IP warmup plan (configuration/ip-warmup-plan.md)
-* To select a campaign for each phase and activate the corresponding runs: Run the IP warmup plan (configuration/ip-warmup-execution.md)
+* Before implementing an IP warmup plan, to learn about deliverability fundamentals, reputation building, and best practices: [IP warmup deliverability guide](/help/using/configuration/ip-warmup-deliverability-guide.md)
+* To create campaigns with the IP warmup option enabled: [Create IP warmup campaigns](/help/using/configuration/ip-warmup-campaign.md)
+* To create an IP warmup plan and upload the Excel sheet: [Create an IP warmup plan](/help/using/configuration/ip-warmup-plan.md)
+* To select a campaign for each phase and activate the corresponding runs: [Run the IP warmup plan](/help/using/configuration/ip-warmup-execution.md)
 
 **Personas:**
 
@@ -57,7 +57,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Experienced
 * **First minimal step:** Create one or more campaigns with the IP warmup option enabled.
-* **Previous:** Before implementing your IP warmup plan, to learn about deliverability fundamentals, reputation building, and best practices: IP warmup deliverability guide (configuration/ip-warmup-deliverability-guide.md)
+* **Previous:** Before implementing your IP warmup plan, to learn about deliverability fundamentals, reputation building, and best practices: [IP warmup deliverability guide](/help/using/configuration/ip-warmup-deliverability-guide.md)
 
 +++
 

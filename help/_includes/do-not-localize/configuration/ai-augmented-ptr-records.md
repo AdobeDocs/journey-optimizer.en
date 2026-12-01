@@ -59,9 +59,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To delegate your first subdomain to Adobe, which creates the PTR records: delegate (configuration/delegate-subdomain.md)
-* To set up a subdomain fully delegated to Adobe: fully delegated (configuration/delegate-subdomain.md)
-* To set up a subdomain delegated to Adobe using the CNAME method: CNAME method (configuration/delegate-subdomain.md)
+* To delegate your first subdomain to Adobe, which creates the PTR records: [delegate](/help/using/configuration/delegate-subdomain.md)
 
 **Personas:**
 
@@ -72,7 +70,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Open the Administration > Channels > Email settings > PTR records menu to access your PTR records.
 * **Success check:** The PTR record update has the Success status, and the new subdomain is now associated with the IP address.
-* **Previous:** PTR records are automatically created once you delegate your first subdomain to Adobe: delegate (configuration/delegate-subdomain.md)
+* **Previous:** PTR records are automatically created once you delegate your first subdomain to Adobe: [delegate](/help/using/configuration/delegate-subdomain.md)
 
 +++
 

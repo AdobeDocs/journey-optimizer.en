@@ -89,18 +89,18 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For step-by-step instructions on implementing IP warmup plans: Get started with IP warmup plans (configuration/ip-warmup-gs.md)
-* To reserve fixed IPs and delegate subdomains: Delegate subdomains (configuration/delegate-subdomain.md)
-* For channel configuration creation: Set up channel configurations (configuration/channel-surfaces.md)
-* To check or set up the DMARC record of delegated subdomains: DMARC record (configuration/dmarc-record.md)
-* To add seed addresses for seed list monitoring: Use seed lists (configuration/seed-lists.md)
-* To create the Phase 1 high-engagement audience: Build segment definitions (audience/creating-a-segment-definition.md)
-* To create campaigns with the IP warmup plan activation option enabled: Create IP warmup campaigns (configuration/ip-warmup-campaign.md)
-* To set up your plan and upload your phased warmup template: Create an IP warmup plan (configuration/ip-warmup-plan.md)
-* To execute phases and monitor the plan: Execute the IP warmup plan (configuration/ip-warmup-execution.md)
-* For live reports from the Last 24hrs tab: Campaign live report (reports/campaign-live-report.md)
-* For all time reports with Customer Journey Analytics: Get started with all time report (reports/report-gs-cja.md)
-* To exclude chronic complainers: Manage suppression list (configuration/manage-suppression-list.md)
+* For step-by-step instructions on implementing IP warmup plans: [Get started with IP warmup plans](/help/using/configuration/ip-warmup-gs.md)
+* To reserve fixed IPs and delegate subdomains: [Delegate subdomains](/help/using/configuration/delegate-subdomain.md)
+* For channel configuration creation: [Set up channel configurations](/help/using/configuration/channel-surfaces.md)
+* To check or set up the DMARC record of delegated subdomains: [DMARC record](/help/using/configuration/dmarc-record.md)
+* To add seed addresses for seed list monitoring: [Use seed lists](/help/using/configuration/seed-lists.md)
+* To create the Phase 1 high-engagement audience: [Build segment definitions](/help/using/audience/creating-a-segment-definition.md)
+* To create campaigns with the IP warmup plan activation option enabled: [Create IP warmup campaigns](/help/using/configuration/ip-warmup-campaign.md)
+* To set up your plan and upload your phased warmup template: [Create an IP warmup plan](/help/using/configuration/ip-warmup-plan.md)
+* To execute phases and monitor the plan: [Execute the IP warmup plan](/help/using/configuration/ip-warmup-execution.md)
+* For live reports from the Last 24hrs tab: [Campaign live report](/help/using/reports/campaign-live-report.md)
+* For all time reports with Customer Journey Analytics: [Get started with all time report](/help/using/reports/report-gs-cja.md)
+* To exclude chronic complainers: [Manage suppression list](/help/using/configuration/manage-suppression-list.md)
 
 **Personas:**
 

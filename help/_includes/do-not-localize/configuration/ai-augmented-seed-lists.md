@@ -67,15 +67,15 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For different versions of a message from a content experiment: content experiment (content-management/get-started-experiment.md)
-* To create a configuration with the Email channel and select the seed list in it: Configure email settings (email/email-settings.md)
-* To select the configuration that includes the seed list: configuration (configuration/channel-surfaces.md)
-* To create a campaign: campaign (campaigns/create-campaign.md)
-* To create a journey: journey (building-journeys/journey-gs.md)
-* To activate a campaign: campaign (campaigns/review-activate-campaign.md)
-* To publish a journey: journey (building-journeys/publish-journey.md)
-* For Test mode journeys: Test mode (building-journeys/testing-the-journey.md)
-* To check your email content before sending your message: preview and test (content-management/preview-test.md)
+* For different versions of a message from a content experiment: [content experiment](/help/using/content-management/get-started-experiment.md)
+* To create a configuration with the Email channel and select the seed list in it: [Configure email settings](/help/using/email/email-settings.md)
+* To select the configuration that includes the seed list: [configuration](/help/using/configuration/channel-surfaces.md)
+* To create a campaign: [campaign](/help/using/campaigns/create-campaign.md)
+* To create a journey: [journey](/help/using/building-journeys/journey-gs.md)
+* To activate a campaign: [campaign](/help/using/campaigns/review-activate-campaign.md)
+* To publish a journey: [journey](/help/using/building-journeys/publish-journey.md)
+* For Test mode journeys: [Test mode](/help/using/building-journeys/testing-the-journey.md)
+* To check your email content before sending your message: [preview and test](/help/using/content-management/preview-test.md)
 
 **Personas:**
 
