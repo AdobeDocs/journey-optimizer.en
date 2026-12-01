@@ -39,7 +39,7 @@ level_v2:
 >title="Email spam report"
 >abstract="The Spam report lets you check your email content spam scoring. This score indicates if ISPs or Mailbox providers will consider your message as a spam or not. The lower the score, the better. If your email content score is above 2, you should consider fixing issues which are causing tests to fail."
 
-You can check your email content spam scoring in a dedicated Spam report. Using [SpamAssassin](https://spamassassin.apache.org/){target="_blank"}, Adobe Journey Optimizer can test your email content and give it a score to indicate if ISPs or Mailbox providers will consider it as a spam or not.
+You can check your email content spam scoring in a dedicated Spam report. Using [SpamAssassin](https://spamassassin.apache.org/){target="_blank"}, Adobe Journey Optimizer can test your email content and give it a score to indicate if ISPs or Mailbox providers will consider it as spam or not.
 
 When editing or previewing your email content, the **[!UICONTROL Spam report]** button provides a scoring and advice to improve scores for each individual item that is listed.
 
@@ -57,7 +57,7 @@ To access the **[!UICONTROL Spam report]**, follow the steps below.
     ![](assets/spam-report-check-score.png)
 -->
 
-1. An anti-spam checking is automatically performed and the **[!UICONTROL Spam report]** window displays the results. It shows how your content is doing in terms of body layout, structure, image size, spam trigger words if any, etc.
+1. An anti-spam check is automatically performed and the **[!UICONTROL Spam report]** window displays the results. It shows how your content is doing in terms of body layout, structure, image size, spam trigger words if any, etc.
 
     ![](assets/spam-report-high-score.png)
 
@@ -85,3 +85,5 @@ You can also check the message's alerts for warnings on potential risk of spam d
 
     ![](assets/spam-report-alert.png)
 -->
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-spam-report.md}}

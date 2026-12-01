@@ -106,3 +106,5 @@ To add contextual attributes to a published fragment, follow the steps below.
 * [Edit a fragment](manage-fragments.md#edit-fragments)
 * [API-triggered campaigns](../campaigns/api-triggered-campaigns.md)
 * [Personalization syntax](../personalization/personalization-syntax.md)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-manage-fragments-contextual-attributes.md}}

@@ -56,3 +56,5 @@ To check email rendering, follow these steps:
 >[!CAUTION]
 >
 >When connecting your **Litmus** account with [!DNL Journey Optimizer], you agree that test messages are sent to Litmus: once sent, these emails are no longer managed by Adobe. As a consequence, Litmus data retention email policy applies to these emails, including personalization data that may be included in these test messages.
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-rendering.md}}

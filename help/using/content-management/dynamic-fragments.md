@@ -219,3 +219,5 @@ To debug fragment resolution failures:
 1. Verify that the fragment ID passed at runtime matches a published fragment.
 1. Confirm that all profile attributes required by the fragment are present in the profile at send time.
 1. Use the [proofing API](#proof-validate) to test specific fragment IDs before activating the campaign.
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-dynamic-fragments.md}}

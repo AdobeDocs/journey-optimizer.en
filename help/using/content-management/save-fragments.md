@@ -44,7 +44,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-When editing content in [!DNL Journey Optimizer], you can save all or part of your content as fragment for future reuse. You can save content as fragment either [from the Email Designer](#save-as-visual-fragment), or [from the expression editor](#save-as-expression-fragment).
+When editing content in [!DNL Journey Optimizer], you can save all or part of your content as a fragment for future reuse. You can save content as a fragment either [from the Email Designer](#save-as-visual-fragment), or [from the expression editor](#save-as-expression-fragment).
 
 >[!NOTE]
 >
@@ -52,13 +52,13 @@ When editing content in [!DNL Journey Optimizer], you can save all or part of yo
 >
 >Content that contains a decision policy cannot be saved as a fragment. Remove the decision policy first.
 >
->When tracking is enabled in a journey or a campaign, if links are present in a saved fragment and if this fragment is used in a message, these links are tracked such as all other links included in the message. [Learn more on links and tracking](../email/message-tracking.md)
+>When tracking is enabled in a journey or a campaign, if links are present in a saved fragment and if this fragment is used in a message, these links are tracked like all other links included in the message. [Learn more on links and tracking](../email/message-tracking.md)
 
 ## Save as visual fragment {#save-as-visual-fragment}
 
-To save content from the Email Designer as fragment, follow these steps:
+To save content from the Email Designer as a fragment, follow these steps:
 
-1. In the [Email Designer](../email/get-started-email-design.md), click the ellipsis on top right of the screen.
+1. In the [Email Designer](../email/get-started-email-design.md), click the ellipsis on the top right of the screen.
 
 1. Select **[!UICONTROL Save as fragment]** from the drop-down menu.
 
@@ -68,7 +68,7 @@ To save content from the Email Designer as fragment, follow these steps:
     >
     >Visual fragments cannot exceed 100KB.
 
-1. The **[!UICONTROL Save as fragment]** screen displays. There select the elements you want to include into your fragment, including personalization fields and dynamic content.
+1. The **[!UICONTROL Save as fragment]** screen displays. There, select the elements you want to include in your fragment, including personalization fields and dynamic content.
 
     ![](assets/fragment-save-as-screen.png)
 
@@ -118,3 +118,5 @@ To save content as an expression fragment, follow the steps below.
 1. The fragment is added to the [fragment list](#access-manage-fragments) with the **Draft** status. It becomes a standalone fragment that can be used as any other expression fragment from that list. 
 
 1. In order to be able to use the fragment in your journeys and campaigns, you need to make it live. [Learn how to preview and publish a fragment](../content-management/create-fragments.md#publish)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-save-fragments.md}}
