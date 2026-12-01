@@ -72,11 +72,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the previously configured Sinch API credentials: previously configured API credentials (mobile/mobile-configuration-sinch.md)
-* For the previously configured Infobip API credentials: previously configured API credentials (mobile/mobile-configuration-infobip.md)
-* For the previously configured custom provider API credentials: previously configured API credentials (mobile/mobile-configuration-custom.md)
-* To create a new channel configuration: Learn more on channel configuration (mobile/mobile-configuration-surface.md)
-* For the Journey Optimizer system datasets: Get Started with datasets (data/get-started-datasets.md)
+* For the previously configured Sinch API credentials: [previously configured API credentials](/help/using/mobile/mobile-configuration-sinch.md)
+* For the previously configured Infobip API credentials: [previously configured API credentials](/help/using/mobile/mobile-configuration-infobip.md)
+* For the previously configured custom provider API credentials: [previously configured API credentials](/help/using/mobile/mobile-configuration-custom.md)
+* To create a new channel configuration: [Learn more on channel configuration](/help/using/mobile/mobile-configuration-surface.md)
+* For the Journey Optimizer system datasets: [Get Started with datasets](/help/using/data/get-started-datasets.md)
 
 **Personas:**
 
@@ -86,7 +86,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** In the left rail, navigate to Administration > Channels, select the SMS Webhooks menu under SMS settings, and select the Create Webhook button.
-* **Previous:** Configuring the Sinch API credentials chosen from the drop-down in the webhook settings: previously configured API credentials (mobile/mobile-configuration-sinch.md); Configuring the Infobip API credentials chosen from the drop-down in the webhook settings: previously configured API credentials (mobile/mobile-configuration-infobip.md)
+* **Previous:** Configuring the Sinch API credentials chosen from the drop-down in the webhook settings: [previously configured API credentials](/help/using/mobile/mobile-configuration-sinch.md); Configuring the Infobip API credentials chosen from the drop-down in the webhook settings: [previously configured API credentials](/help/using/mobile/mobile-configuration-infobip.md)
 
 +++
 

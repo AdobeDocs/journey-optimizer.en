@@ -52,11 +52,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create the webhook: Create Webhook (mobile/mobile-webhook.md)
-* To create a channel configuration for SMS and MMS messages or for RCS messages: Create Channel configuration (mobile/mobile-configuration-surface.md)
-* To create a journey or a campaign with the Mobile message channel: Create Journey or Campaign with SMS channel action (mobile/create-mobile-message.md)
-* To use a custom dataset for inbound SMS: Learn more about using a custom dataset for inbound keywords (mobile/custom-dataset-inbound-keywords.md)
-* To configure the SMS webhook and API credential for RCS messaging with Infobip: Custom SMS Provider (mobile/mobile-configuration-custom.md)
+* To create the webhook: [Create Webhook](/help/using/mobile/mobile-webhook.md)
+* To create a channel configuration for SMS and MMS messages or for RCS messages: [Create Channel configuration](/help/using/mobile/mobile-configuration-surface.md)
+* To create a journey or a campaign with the Mobile message channel: [Create Journey or Campaign with SMS channel action](/help/using/mobile/create-mobile-message.md)
+* To use a custom dataset for inbound SMS: [Learn more about using a custom dataset for inbound keywords](/help/using/mobile/custom-dataset-inbound-keywords.md)
+* To configure the SMS webhook and API credential for RCS messaging with Infobip: [Custom SMS Provider](/help/using/mobile/mobile-configuration-custom.md)
 
 **Personas:**
 
@@ -66,7 +66,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** In the left rail, browse to Administration > Channels, select the API Credentials menu and select Create new API credentials.
-* **Next:** After creating the Infobip API credential, as the next step of the Infobip setup: Create Webhook (mobile/mobile-webhook.md); After creating the webhook, to create a channel configuration for SMS and MMS messages: Create Channel configuration (mobile/mobile-configuration-surface.md)
+* **Next:** After creating the Infobip API credential, as the next step of the Infobip setup: [Create Webhook](/help/using/mobile/mobile-webhook.md); After creating the webhook, to create a channel configuration for SMS and MMS messages: [Create Channel configuration](/help/using/mobile/mobile-configuration-surface.md)
 
 +++
 

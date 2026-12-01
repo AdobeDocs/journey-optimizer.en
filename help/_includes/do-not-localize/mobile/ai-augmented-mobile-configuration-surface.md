@@ -58,10 +58,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To configure an SMS/RCS/MMS subdomain before selecting it: Configure SMS subdomains (mobile/mobile-subdomains.md)
-* To override the default execution field in the channel configuration: Manage the default execution fields (configuration/primary-email-addresses.md)
-* For the possible failure reasons when the checks are not successful: Set up channel configurations (configuration/channel-surfaces.md)
-* For using a custom dataset for inbound keywords: Learn more about using a custom dataset for inbound keywords (mobile/custom-dataset-inbound-keywords.md)
+* To configure an SMS/RCS/MMS subdomain before selecting it: [Configure SMS subdomains](/help/using/mobile/mobile-subdomains.md)
+* To override the default execution field in the channel configuration: [Manage the default execution fields](/help/using/configuration/primary-email-addresses.md)
+* For the possible failure reasons when the checks are not successful: [Set up channel configurations](/help/using/configuration/channel-surfaces.md)
+* For using a custom dataset for inbound keywords: [Learn more about using a custom dataset for inbound keywords](/help/using/mobile/custom-dataset-inbound-keywords.md)
 
 **Personas:**
 

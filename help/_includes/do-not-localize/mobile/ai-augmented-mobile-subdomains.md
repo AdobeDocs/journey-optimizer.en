@@ -71,10 +71,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To select the subdomain when creating an SMS configuration: creating an SMS configuration (mobile/mobile-configuration.md)
-* To learn more about delegating subdomains to Adobe and about subdomain statuses: Delegate a subdomain (configuration/delegate-subdomain.md)
-* For a domain delegated to Adobe with CNAMEs: CNAME method (configuration/delegate-subdomain.md)
-* To learn more about permissions: Permission levels (administration/high-low-permissions.md)
+* To select the subdomain when creating an SMS configuration: [creating an SMS configuration](/help/using/mobile/mobile-configuration.md)
+* To learn more about delegating subdomains to Adobe and about subdomain statuses: [Delegate a subdomain](/help/using/configuration/delegate-subdomain.md)
+* To learn more about permissions: [Permission levels](/help/using/administration/high-low-permissions.md)
 
 **Personas:**
 
@@ -85,7 +84,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Browse to the Administration > Channels menu, and select SMS settings > SMS subdomains.
 * **Success check:** Once the checks are successful, the subdomain gets the Success status. It is ready to be used to create SMS channel configurations.
-* **Next:** To select the subdomain you set up when creating an SMS configuration: creating an SMS configuration (mobile/mobile-configuration.md)
+* **Next:** To select the subdomain you set up when creating an SMS configuration: [creating an SMS configuration](/help/using/mobile/mobile-configuration.md)
 
 +++
 

@@ -63,16 +63,16 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To simulate content variations with sample input data or AI auto-generation: Learn how to simulate content variations (test-approve/simulate-sample-input.md)
-* For detailed information on how to preview and test content: Content Management (content-management/preview-test.md)
-* For best practices for minimizing SMS billing overages: SMS Best Practices for Character Optimization (mobile/mobile-cost-optimization.md)
-* To request approval when your campaign is subject to an approval policy: Get started with journeys & campaigns approval (test-approve/gs-approval.md)
-* To complete the configuration of a journey to send the message: journey (building-journeys/journey-gs.md)
-* To complete the configuration of a campaign to send the message: campaign (campaigns/create-campaign.md)
-* To configure the SMS channel: Configure SMS channel (mobile/mobile-configuration.md)
-* For SMS, RCS, and MMS reports: SMS/RCS/MMS reports (reports/journey-global-report-cja-sms.md)
-* To create a Mobile message: Create a Mobile message (mobile/create-mobile-message.md)
-* To add a message in a journey: Add a message in a journey (building-journeys/journey-action.md)
+* To simulate content variations with sample input data or AI auto-generation: [Learn how to simulate content variations](/help/using/test-approve/simulate-sample-input.md)
+* For detailed information on how to preview and test content: [Content Management](/help/using/content-management/preview-test.md)
+* For best practices for minimizing SMS billing overages: [SMS Best Practices for Character Optimization](/help/using/mobile/mobile-cost-optimization.md)
+* To request approval when your campaign is subject to an approval policy: [Get started with journeys & campaigns approval](/help/using/test-approve/gs-approval.md)
+* To complete the configuration of a journey to send the message: [journey](/help/using/building-journeys/journey-gs.md)
+* To complete the configuration of a campaign to send the message: [campaign](/help/using/campaigns/create-campaign.md)
+* To configure the SMS channel: [Configure SMS channel](/help/using/mobile/mobile-configuration.md)
+* For SMS, RCS, and MMS reports: [SMS/RCS/MMS reports](/help/using/reports/journey-global-report-cja-sms.md)
+* To create a Mobile message: [Create a Mobile message](/help/using/mobile/create-mobile-message.md)
+* To add a message in a journey: [Add a message in a journey](/help/using/building-journeys/journey-action.md)
 
 **Personas:**
 
@@ -82,7 +82,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** Select Simulate content to test content variations with sample input data or AI auto-generation.
-* **Next:** When your Mobile message is ready and you send it through a journey: journey (building-journeys/journey-gs.md); When your Mobile message is ready and you send it through a campaign: campaign (campaigns/create-campaign.md)
+* **Next:** When your Mobile message is ready and you send it through a journey: [journey](/help/using/building-journeys/journey-gs.md); When your Mobile message is ready and you send it through a campaign: [campaign](/help/using/campaigns/create-campaign.md)
 
 +++
 

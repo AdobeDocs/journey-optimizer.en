@@ -58,7 +58,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the permissions required to create credentials and configure reports: Learn more about permissions (administration/high-low-permissions.md)
+* For the permissions required to create credentials and configure reports: [Learn more about permissions](/help/using/administration/high-low-permissions.md)
 
 **Personas:**
 

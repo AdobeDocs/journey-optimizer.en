@@ -46,8 +46,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To configure credentials according to your SMS provider: Get started with SMS / MMS / RCS configuration (mobile/mobile-configuration.md)
-* For the default system dataset: Learn more about system datasets (data/get-started-datasets.md)
+* To configure credentials according to your SMS provider: [Get started with SMS / MMS / RCS configuration](/help/using/mobile/mobile-configuration.md)
+* For the default system dataset: [Learn more about system datasets](/help/using/data/get-started-datasets.md)
 
 **Personas:**
 
@@ -58,7 +58,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** In Adobe Experience Platform, from Data management, access Schemas and select Create schema.
 * **Success check:** After the credentials are saved, inbound keywords for that credential are recorded in the selected custom dataset.
-* **Previous:** To configure credentials according to your SMS provider before selecting the custom inbound dataset: Get started with SMS / MMS / RCS configuration (mobile/mobile-configuration.md)
+* **Previous:** To configure credentials according to your SMS provider before selecting the custom inbound dataset: [Get started with SMS / MMS / RCS configuration](/help/using/mobile/mobile-configuration.md)
 
 +++
 
