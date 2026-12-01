@@ -30,7 +30,7 @@ level_v2:
 
 >[!ENDSHADEBOX]
 
-You can use **Integrations** in Adobe Journey Optimizer to call **external systems over HTTP** when each system exposes an **API endpoint** that suits your use case and is compatible with how Integrations issues requests and consumes responses. For complete workflow, see [Work with Integrations](integrations.md).
+You can use **Integrations** in Adobe Journey Optimizer to call **external systems over HTTP** when each system exposes an **API endpoint** that suits your use case and is compatible with how Integrations issues requests and consumes responses. For the complete workflow, see [Work with Integrations](integrations.md).
 
 The list of third-party solutions described is illustrative, not exhaustive. Other platforms may be used where they satisfy product requirements.
 

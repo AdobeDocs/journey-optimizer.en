@@ -49,7 +49,7 @@ To learn more about Dynamic Media in Adobe Experience Manager as a Cloud Service
 
 >[!AVAILABILITY]
 >
->For Healthcare customer, the integration is enabled only upon licensing the Journey Optimizer Healthcare Shield and Adobe Experience Manager Extended Security for Healthcare add-on offerings.
+>For Healthcare customers, the integration is enabled only upon licensing the Journey Optimizer Healthcare Shield and Adobe Experience Manager Extended Security for Healthcare add-on offerings.
 
 ## Considerations
 
@@ -59,12 +59,12 @@ To learn more about Dynamic Media in Adobe Experience Manager as a Cloud Service
 
 * For Dynamic Media Scene7 assets, Journey Optimizer adds default modifiers (`bfc=off&fmt=png-alpha`) at the start of the URL. If your preset also sets `fmt` or `bfc`, it takes precedence, since Scene7 uses the last occurrence of a repeated parameter. To avoid unexpected results, remove `fmt`/`bfc` from the preset, or move it before the default modifiers in the URL.
 
-* By design, the asset selector returns a `/images`-based URL format. If you want to deliver an asset in its original formatm, for example, GIF or SVG, you need to manually update the URL to use the `/content` path instead. Learn more in [Dynamic Media best practices documentation](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/dynamicmedia/dm-journey/dm-best-practices#deliver-gif-images){target="_blank"}.
+* By design, the asset selector returns a `/images`-based URL format. If you want to deliver an asset in its original format, for example, GIF or SVG, you need to manually update the URL to use the `/content` path instead. Learn more in [Dynamic Media best practices documentation](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/assets/dynamicmedia/dm-journey/dm-best-practices#deliver-gif-images){target="_blank"}.
 
 
 ## Add and manage Dynamic media {#dynamic-media}
 
-Enhance and optimize your content for any screen or browser by inserting dynamic media from Adobe Experience Manager as a Cloud Service directly into your Journey Optimizer content.  You can then resize, crop, enhance, and make other adjustments as needed.
+Enhance and optimize your content for any screen or browser by inserting dynamic media from Adobe Experience Manager as a Cloud Service directly into your Journey Optimizer content. You can then resize, crop, enhance, and make other adjustments as needed.
 
 
 <!--
@@ -96,7 +96,7 @@ To add an Adobe Experience Manager asset in your HTML content, follow these step
 
 1. Adjust the image parameters (e.g., height, width, rotate, flip, brightness, hue, etc.) as needed to match your asset requirements.
 
-    For a comprehensive list of image parameters that can be added to the URL, refer to  [Experience Manager documentation](https://experienceleague.adobe.com/en/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/http-protocol-reference/command-reference/c-command-reference){target="_blank"}.
+    For a comprehensive list of image parameters that can be added to the URL, refer to [Experience Manager documentation](https://experienceleague.adobe.com/en/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/http-protocol-reference/command-reference/c-command-reference){target="_blank"}.
 
     ![](assets/dynamic-media-3.png)
 
@@ -132,7 +132,7 @@ To personalize your text overlay, follow these steps:
 
     ![](assets/do-not-localize/dynamic_media_layout.gif)
 
-1. Update the images parameters:
+1. Update the image parameters:
 
     * **Layer**: enter the base element where your text is placed.
     * **Size**: update the size of your text block.
@@ -288,7 +288,7 @@ Once you have performed your tests and validated the content, you can send your 
 
 Create urgency and maximize conversions with Dynamic Media countdown timers that update in real-time when recipients open your emails. This feature is ideal for flash sales, limited-time offers, and time-sensitive promotions.
 
-For example, as a marketer for a retail brand, you're running a 48-hour flash sale. By using the countdown timer in your promotional emails:
+For example, as a marketer for a retail brand, you are running a 48-hour flash sale. By using the countdown timer in your promotional emails:
 
 * Recipients who open immediately see "47 hours remaining"
 * Recipients who open 24 hours later see "23 hours remaining"  

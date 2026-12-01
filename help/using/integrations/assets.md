@@ -88,7 +88,7 @@ Before using **[!DNL Adobe Experience Manager Assets as a Cloud Service]**, you 
 
 ## Upload and insert assets{#add-asset}
 
-To import files to **[!DNL Assets Essentials]** or **[!DNL Assets as a Cloud Service]**, you first need to browse or create the folder it will be stored into. You will then be able to insert them to your email content.
+To import files to **[!DNL Assets Essentials]** or **[!DNL Assets as a Cloud Service]**, you first need to browse or create the folder they will be stored into. You will then be able to insert them to your email content.
 
 1. From [!DNL Adobe Journey Optimizer] home page, select the **[!UICONTROL Assets]** tab under the **[!UICONTROL Content management]** menu to access **[!DNL Assets Essentials]** or **[!DNL Assets as a Cloud Service]**.
 
@@ -176,7 +176,7 @@ If assets fail to load from an IP-restricted Adobe Experience Manager Assets rep
 
     ![](assets/media_library_8.png)
 
-1. Once in the selected or created folder, click **[!UICONTROL Add Assets]** to upload new asset to your folder.
+1. Once in the selected or created folder, click **[!UICONTROL Add Assets]** to upload a new asset to your folder.
 
     ![](assets/media_library_2.png)
 
@@ -210,7 +210,7 @@ Need more details? Use the feedback options at the bottom of this page to raise 
 
 +++ Can I continue using the Assets Essentials bundled repository within Journey Optimizer?
 
-If you are provisioned on **[!DNL Adobe Experience Manager Assets as a Cloud Service]**, you have access to both **[!DNL Adobe Experience Manager Assets Essentials]** and **[!DNL Adobe Experience Manager Assets as a Cloud Service]** repositories if user has the right permissions. These repositories are separate and not in sync. A user in Journey Optimizer will be able to see both of those repositories, including other environments that they are entitled to such as Stage, Dev, etc., and should be able to seamlessly switch between them with the repository selector.
+If you are provisioned on **[!DNL Adobe Experience Manager Assets as a Cloud Service]**, you have access to both **[!DNL Adobe Experience Manager Assets Essentials]** and **[!DNL Adobe Experience Manager Assets as a Cloud Service]** repositories if the user has the right permissions. These repositories are separate and not in sync. A user in Journey Optimizer will be able to see both of those repositories, including other environments that they are entitled to such as Stage, Dev, etc., and should be able to seamlessly switch between them with the repository selector.
 
 +++
 
@@ -226,7 +226,7 @@ Yes, you can use Dynamic Media URLs within Journey Optimizer email authoring. Si
 
 +++
 
-+++ Can Journey Optimizer user make changes to the Adobe Experience Manager Assets as a Cloud Service repository from Journey Optimizer interface?
++++ Can a Journey Optimizer user make changes to the Adobe Experience Manager Assets as a Cloud Service repository from Journey Optimizer interface?
 
 As long as the Journey Optimizer user is an entitled **[!DNL Adobe Experience Manager Assets as a Cloud Service]** standard user and has the Edit permission on the repository, the user is able to make edits to the **[!DNL Adobe Experience Manager Assets as a Cloud Service]** repository.
 
