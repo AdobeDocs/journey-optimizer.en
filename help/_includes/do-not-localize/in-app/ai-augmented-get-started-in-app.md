@@ -9,56 +9,77 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page introduces the In-app messaging channel in Adobe Journey Optimizer, explaining what In-app messages are, when they work best, and when to consider another channel.
+* **TL;DR:** The In-app messaging channel in Adobe Journey Optimizer lets you engage app users with notifications that promote features, offers, and onboarding.
 
 **Intents:**
 
-* Understand what In-app messages are and how they engage app users
-* Learn the purposes of In-app messages, such as promoting features, presenting offers, and onboarding
-* Identify use cases where In-app messages work best
-* Recognize situations where another channel is more appropriate
-* Navigate to configuring, creating, designing, and reporting on In-app messages
+* Understand what In-app messages are and how they differ from content cards.
+* Identify use cases where In-app messages work best, such as feature announcements, onboarding tips, and upsell or cross-sell offers.
+* Identify situations where another channel should be considered instead of In-app messages.
+* Find where to configure the In-app channel, create an In-app message, design In-app content, and access In-app reports.
 
 **Glossary:**
 
-* **In-app message**: A notification sent to users within your app, guiding them to specific points of interest such as new features, special offers, or onboarding *(product-specific)*
-* **Banner blindness**: The effect where users start ignoring messages that appear too often, a risk of overusing In-app messages *(product-specific)*
-* **Active session**: The condition In-app messages depend on; the user must be actively using the app for the message to be displayed *(product-specific)*
+* **In-app message** *(product-specific)*: A notification sent to users within your app that guides them to specific points of interest. In-app messages are temporary overlays, such as modals or banners, that display on top of the current screen when a trigger fires.
+* **Content card** *(product-specific)*: A persistent message displayed inline in your app, for example in a feed or inbox, until the user dismisses it or your delivery rules hide it.
+* **Banner blindness**: The situation where users start ignoring messages that appear too often.
 
 **Guardrails:**
 
-* In-app messages depend on an active session, so they are not suited to every scenario.
-* Consider another channel when the user is not actively using the app, since the message will never be displayed.
-* Consider another channel for critical or time-sensitive issues that require reaching users outside the app, such as an outage or security alert.
-* Consider another channel for regulatory or legal communications that require a read confirmation, which in-app messages cannot provide.
-* Consider another channel for account reactivation or win-back campaigns for inactive users who are unlikely to open the app, and for high-volume transactional updates, such as an order confirmation, that are better suited to email or mobile message.
-* Consider another channel when overuse could lead to banner blindness, or when users may be offline or without app connectivity when the message is meant to be delivered.
+* In-app messages depend on an active session: when the user is not actively using the app, the message will never be displayed.
+* Custom upload (CSV) audiences are not supported for In-app messages.
 
 **Terminology:**
 
-* Canonical name: In-app message — Acronym: n/a — variants: In-app notification, In-app messaging channel
-* Synonyms: "In-app message" = "In-app notification"
-* Do not confuse: "In-app messages" (delivered within the app during an active session) ≠ "push notifications" (In-app messages have no dependency on push tokens or external delivery services, and are independent of opt-in status for other channels)
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
+* Canonical name: In-app message — variants: In-app notification
+* Canonical name: In-app channel — variants: In-app messaging channel, In-app messaging
 
 **FAQ:**
 
-* **Q: What is an In-app message?** — A notification sent to users within your app, guiding them to specific points of interest such as new features, offers, or onboarding.
-* **Q: When do In-app messages work best?** — When you want to guide or influence users while they are already engaged with your app, taking advantage of that moment of active attention.
-* **Q: Can In-app messages reach users who opted out of push?** — Yes; they work entirely within the app, independent of opt-in status for other channels.
-* **Q: When should I use another channel instead?** — When the user is not in the app, for critical/time-sensitive alerts needing to reach users outside the app, for regulatory messages needing read confirmation, for account reactivation, or for high-volume transactional updates.
-* **Q: What is the risk of overusing In-app messages?** — Banner blindness, where users start ignoring messages that appear too often.
+* **What can In-app messages be used for?** They can be used for different purposes, such as promoting new features, presenting special offers, or facilitating user onboarding.
+* **Do In-app messages depend on push tokens or on opt-in status for other channels?** No. In-app messages have no dependency on push tokens or external delivery services, and work entirely within the app, independent of opt-in status for other channels.
+* **What can I configure when creating In-app notifications?** You can configure experience options, including the message layout and display, text, and button options.
+
+**Examples:**
+
+* Feature announcements and onboarding tips, which reach users while they are actively in an app session.
+* Highlighting a feature right after a user visits a related screen, as In-app messages can be triggered based on in-app behavior or location.
+* Time-sensitive prompts shown during the current session.
+* Reaching users who have opted out of push notifications.
+* Upsell or cross-sell offers and survey prompts, delivered at a moment of active attention.
+* Personalized onboarding flows for different user segments, with layout, text, and buttons tailored to specific audiences.
+* Banners or modals that align with the app's UI.
+
+**Best practices:**
+
+* In-app messages work best when you want to guide or influence users while they are already engaged with your app.
+* Consider another channel when the message is a critical or time-sensitive issue that requires reaching users outside the app, such as an outage or security alert.
+* Consider another channel when the communication is regulatory or legal and requires a read confirmation that In-app messages cannot provide.
+* Consider another channel when the goal is account reactivation or a win-back campaign for inactive users who are unlikely to open the app.
+* Consider another channel when the message is a high-volume transactional update, such as an order confirmation, that is better suited to email or mobile message.
+* Consider another channel when overuse could lead to banner blindness.
+* Consider another channel when users may be offline or without app connectivity when the In-app message is meant to be delivered.
+
+**Related pages:**
+
+* To configure the In-app channel: [Configure the In-app channel](/help/using/in-app/inapp-configuration.md)
+* To create an In-app message: [Create an In-app message](/help/using/in-app/create-in-app.md)
+* To design In-app content: [Design your In-app content](/help/using/in-app/design-in-app.md)
+* To access In-app reports: [Access In-app reports](/help/using/reports/campaign-global-report-cja-inapp.md)
+* To create and deliver In-app messages for web applications: [In-app for web](/help/using/in-app/create-in-app-web.md)
+* For persistent messages displayed inline in your app: [content cards](/help/using/content-card/get-started-content-card.md)
+* For the guardrails on custom upload (CSV) audiences: [Audience activation in Journey Optimizer](/help/using/audience/target-audiences.md#guardrails)
 
 **Personas:**
 
-* **marketer:** Can create In-app notifications in Journey Optimizer and configure the message layout, display, text, and button options. Can trigger messages based on in-app behavior or location, such as highlighting a feature after a user visits a related screen. Can tailor layout, text, and buttons to specific audiences for personalized onboarding flows. Where: "Use cases".
+* **marketer:** Can use Journey Optimizer to create In-app notifications and configure experience options, including the message layout and display, text, and button options. The page states that custom upload (CSV) audiences are not supported for In-app messages. Where: "FAQ".
 
 **Onboarding:**
 
 * **Level:** Beginner
-* **First minimal step:** Configure the In-app channel with proper mobile app configurations.
-* **Success check:** You can access In-app reports for the channel.
-* **Next:** Set up in-app channel prerequisites and configuration: In-app channel prerequisites and configuration (in-app/inapp-configuration.md); Create an In-app notification: Create an In-app notification in Journey Optimizer (in-app/create-in-app.md)
+* **First minimal step:** Use Journey Optimizer to create In-app notifications, and configure experience options, including the message layout and display, text, and button options.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 7053e275 -->
+<!-- ai-section-version: 1 | source-hash: cb407724 -->

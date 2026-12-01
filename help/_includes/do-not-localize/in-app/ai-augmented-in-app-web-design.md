@@ -62,8 +62,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Select the Edit content button from the Action menu of your Campaign.
 * **Success check:** Your In-app message content is defined and personalized, and you can review and activate it.
-* **Previous:** Create your Web In-app message campaign: Configure the Web In-app channel (in-app/create-in-app-web.md)
-* **Next:** Review and activate your In-app message once content is defined and personalized: Check and send your In-app notification (in-app/send-in-app.md)
+* **Previous:** Create your Web In-app message campaign: [Configure the Web In-app channel](/help/using/in-app/create-in-app-web.md)
+* **Next:** Review and activate your In-app message once content is defined and personalized: [Check and send your In-app notification](/help/using/in-app/send-in-app.md)
 
 +++
 
