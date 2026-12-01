@@ -79,7 +79,7 @@ To add an In-app message in a journey, follow these steps:
 
     >[!NOTE]
     >
-    >When a profile reaches the end of their journey, any in-app messages displayed to them will automatically expire. For that reason, a 3-days **Wait** activity is automatically added after your In-app action to ensure proper timing. [Learn more](../building-journeys/wait-activity.md#auto-wait-node)
+    >When a profile reaches the end of their journey, any in-app messages displayed to them will automatically expire. For that reason, a 3-day **Wait** activity is automatically added after your In-app action to ensure proper timing. [Learn more](../building-journeys/wait-activity.md#auto-wait-node)
 
 1. Enter a **[!UICONTROL Label]** to identify your action in the journey canvas.
 
@@ -183,13 +183,13 @@ To add an In-app message in a campaign, follow these steps:
 
 1. Access the **[!UICONTROL Campaigns]** menu, then click **[!UICONTROL Create campaign]**.
 
-1. Select the type of campaign that you want to execute
+1. Select the type of campaign that you want to execute:
 
     * **Scheduled - Marketing**: execute the campaign immediately or on a specified date. Scheduled campaigns are aimed at sending marketing messages. They are configured and executed from the user interface.
 
     * **API-triggered - Marketing/Transactional**: execute the campaign using an API call. API-triggered campaigns are aimed at sending either marketing, or transactional messages, i.e. messages sent out following an action performed by an individual: password reset, cart purchase etc.
 
-1. From the **[!UICONTROL Properties]** section, enter the **[!UICONTROL Title]** and the **[!UICONTROL Description]** description.
+1. From the **[!UICONTROL Properties]** section, enter the **[!UICONTROL Title]** and the **[!UICONTROL Description]**.
 
 1. To assign custom or core data usage labels to the In-app message, select **[!UICONTROL Manage access]**. [Learn more](../administration/object-based-access.md).
 
@@ -281,7 +281,7 @@ To add an In-app message in a campaign, follow these steps:
     * **[!UICONTROL Everytime]**: Always show the message when the events selected in the **[!UICONTROL Show message if]** section occur.
     * **[!UICONTROL Once]**: Only show this message the first time the events selected in the **[!UICONTROL Show message if]** section occur.
     * **[!UICONTROL Until click through]**: Show this message when the events selected in the **[!UICONTROL Show message if]** section occur until an interact event is sent by the SDK with an action of "clicked".
-    * **[!UICONTROL X number of times]**: Show this message X time.
+    * **[!UICONTROL X number of times]**: Show this message X times.
 
 1. If needed, choose which **[!UICONTROL Day of the week]** or **[!UICONTROL Time of day]** the In-app message will be displayed.
 

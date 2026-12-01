@@ -127,11 +127,11 @@ If the **[!UICONTROL Advanced formatting mode]** is switched on, you can check t
 >title="Add media to your In-app message to create a compelling experience for end user."
 >abstract="Provide either a direct link to content or use the asset selector to pick media in Asset Essentials to add to your message."
 
-The **[!UICONTROL Media]** field allows you to add media to your In-app message to create a compelling experience for end user.
+The **[!UICONTROL Media]** field allows you to add media to your In-app message to create a compelling experience for end users.
 
 ![](assets/in_app_web_design_3.png)
 
-Type-in your Media URL or click the **[!UICONTROL Select Assets]** icon to directly add assets stored in your Assets library to your In-app message. [Learn more about asset management](../integrations/assets.md).
+Type in your Media URL or click the **[!UICONTROL Select Assets]** icon to directly add assets stored in your Assets library to your In-app message. [Learn more about asset management](../integrations/assets.md).
 You can also add an **[!UICONTROL Alternative text]** for screen reading applications.
 
 +++More options with advanced formatting
@@ -178,7 +178,7 @@ To personalize your button:
 
 1. Edit the Button #1 text (primary) field. You can also use the **[!UICONTROL Personalization]** icon to define content and personalization data.
 
-1. Choose your **[!UICONTROL Interact event]** which defines your button's action after users interacted with it.
+1. Choose your **[!UICONTROL Interact event]** which defines your button's action after users interact with it.
 
 1. Enter your web URL or deep link in the **[!UICONTROL Target]** field.
 
@@ -272,15 +272,15 @@ If the **[!UICONTROL Advanced formatting mode]** is switched on, you can further
 
 * **[!UICONTROL Customize position]**: allows you to customize the position of your In-app messages on your users' screen. You can change the Vertical and Horizontal alignments.
 
-* **[!UICONTROL Customize animation]**: allows you to customize your Display and Dismiss animations, e.g. if you In-app notification appears from the left or top of your user's device.
+* **[!UICONTROL Customize animation]**: allows you to customize your Display and Dismiss animations, e.g. if your In-app notification appears from the left or top of your user's device.
 
-* **[!UICONTROL Message round corner]**: allows you to add round corner to your In-app notification by changing the **[!UICONTROL Corner radius]**.
+* **[!UICONTROL Message round corner]**: allows you to add round corners to your In-app notification by changing the **[!UICONTROL Corner radius]**.
 
 +++
 
 ## Data tab {#data-tab}
 
-From the **Data** tab, you can define a **[!UICONTROL Key]**​ and **[!UICONTROL Value]** to include custom variables in the payload. These key/value pairs allow you to pass additional data, depending on your specific configuration. 
+From the **Data** tab, you can define a **[!UICONTROL Key]** and **[!UICONTROL Value]** to include custom variables in the payload. These key/value pairs allow you to pass additional data, depending on your specific configuration. 
 
 For more information, refer to the [Developer documentation](https://developer.adobe.com/client-sdks/edge/adobe-journey-optimizer/in-app-message/tutorials/messaging-metadata).
 
@@ -288,7 +288,7 @@ For more information, refer to the [Developer documentation](https://developer.a
     
     ![](assets/in-app-data-menu.png)
 
-1. Fill in the **[!UICONTROL Key]**​ and **[!UICONTROL Value]** fields.
+1. Fill in the **[!UICONTROL Key]** and **[!UICONTROL Value]** fields.
 
     ![](assets/in-app-data-menu-1.png)
 
