@@ -63,9 +63,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For more on accessing your Campaign report: Get started with all time report (reports/report-gs-cja.md)
-* For how exclusions are counted in Outbound Exclusions: Learn more about how exclusions are counted (reports/exclusion-list.md)
-* For more on Targeting rules: Learn more on Targeting rules (content-management/optimization-targeting.md)
+* For more on accessing your Campaign report: [Get started with all time report](/help/using/reports/report-gs-cja.md)
+* For how exclusions are counted in Outbound Exclusions: [Learn more about how exclusions are counted](/help/using/reports/exclusion-list.md)
+* For more on Targeting rules: [Learn more on Targeting rules](/help/using/content-management/optimization-targeting.md)
 
 **Personas:**
 
@@ -75,7 +75,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Select the Reports button from your campaign, then select View all time report.
-* **Next:** To learn how exclusions are counted in the Outbound Exclusions metric: Learn more about how exclusions are counted (reports/exclusion-list.md); To learn more on the Targeting rules set up for your content: Learn more on Targeting rules (content-management/optimization-targeting.md)
+* **Next:** To learn how exclusions are counted in the Outbound Exclusions metric: [Learn more about how exclusions are counted](/help/using/reports/exclusion-list.md); To learn more on the Targeting rules set up for your content: [Learn more on Targeting rules](/help/using/content-management/optimization-targeting.md)
 
 +++
 

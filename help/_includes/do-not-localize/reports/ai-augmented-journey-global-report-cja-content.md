@@ -45,7 +45,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To learn more about accessing your Content card journey report: Get started with all time report (reports/report-gs-cja.md)
+* To learn more about accessing your Content card journey report: [Get started with all time report](/help/using/reports/report-gs-cja.md)
 
 **Personas:**
 

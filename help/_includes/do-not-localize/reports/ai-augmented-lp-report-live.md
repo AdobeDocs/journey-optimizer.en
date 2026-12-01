@@ -56,8 +56,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For public landing pages: public landing pages (landing-pages/lp-anonymous.md)
-* For more information on resizing and deleting widgets, and for a detailed list of every metric available in Adobe Journey Optimizer: Get started with live report (reports/live-report.md)
+* For public landing pages: [public landing pages](/help/using/landing-pages/lp-anonymous.md)
+* For more information on resizing and deleting widgets, and for a detailed list of every metric available in Adobe Journey Optimizer: [Get started with live report](/help/using/reports/live-report.md)
 
 **Personas:**
 

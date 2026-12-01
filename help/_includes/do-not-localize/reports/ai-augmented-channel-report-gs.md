@@ -54,7 +54,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To get started with the new reporting experience: Get started with Journey Optimizer new Reporting interface (reports/report-gs-cja.md)
+* To get started with the new reporting experience: [Get started with Journey Optimizer new Reporting interface](/help/using/reports/report-gs-cja.md)
 
 **Personas:**
 
@@ -65,7 +65,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Navigate to the Reports menu within the Journey Management section.
 * **Success check:** Your report is now available to view or share in a PDF file. A CSV file is automatically downloaded and can be located in your local files.
-* **Next:** To get started with the new reporting experience, which will become the standard after the current one is retired as of January 2025: Get started with Journey Optimizer new Reporting interface (reports/report-gs-cja.md)
+* **Next:** To get started with the new reporting experience, which will become the standard after the current one is retired as of January 2025: [Get started with Journey Optimizer new Reporting interface](/help/using/reports/report-gs-cja.md)
 
 +++
 

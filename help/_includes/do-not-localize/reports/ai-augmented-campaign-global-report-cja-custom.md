@@ -47,7 +47,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Accessing the report from your campaign: Get started with all time report (reports/report-gs-cja.md)
+* Accessing the report from your campaign: [Get started with all time report](/help/using/reports/report-gs-cja.md)
 
 **Personas:**
 

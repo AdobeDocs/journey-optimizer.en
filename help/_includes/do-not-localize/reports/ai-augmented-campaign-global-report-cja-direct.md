@@ -45,8 +45,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For more about accessing your campaign report: Get started with all time report (reports/report-gs-cja.md)
-* For the comprehensive list of exclusion reasons: Exclusion reasons (reports/exclusion-list.md)
+* For more about accessing your campaign report: [Get started with all time report](/help/using/reports/report-gs-cja.md)
+* For the comprehensive list of exclusion reasons: [Exclusion reasons](/help/using/reports/exclusion-list.md)
 
 **Personas:**
 

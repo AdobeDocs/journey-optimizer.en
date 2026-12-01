@@ -70,22 +70,21 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For a comprehensive reference of all available journey step event fields: Journey step event field list (reports/sharing-field-list.md)
-* For the fields shared across journeyStepEvent and journeyStepProfileEvent: Common fields (reports/sharing-common-fields.md)
-* For the fields specific to action execution tracking: Action execution fields (reports/sharing-execution-fields.md)
-* For journey-specific metadata and identifiers: Journey fields (reports/sharing-journey-fields.md)
-* For the profile ID and associated identities fields: Profile ID and associated identities (reports/sharing-identity-fields.md)
-* For ready-to-use SQL queries for common analytics scenarios: Journey step event query examples (reports/query-examples.md)
-* For examples of querying journey step event datasets: Dataset query samples (data/datasets-query-examples.md)
-* To choose the correct dataset for message-delivery feedback: choose the correct dataset (data/datasets-query-examples.md)
-* To understand how journey data flows to Adobe Experience Platform: Journey step sharing overview (reports/sharing-overview.md)
-* To analyze Journey Optimizer data in Customer Journey Analytics: Adobe Customer Journey Analytics (reports/cja-ajo.md)
-* To configure Customer Journey Analytics for Journey Optimizer data: configure Customer Journey Analytics (reports/report-gs-cja.md)
-* To monitor how profiles flow through journeys in real time: live reports (reports/live-report.md)
-* To identify and troubleshoot issues as they occur: monitoring and alerts (reports/alerts.md)
-* To access data through the Journey Optimizer built-in reporting: built-in reporting capabilities (reports/gs-reports.md)
-* For exporting and managing journey data: Data management (data/export-datasets.md)
-* When using `journeyVersionID` instead of `journeyVersionName` in queries: learn more about journey properties (building-journeys/expression/journey-properties.md)
+* For a comprehensive reference of all available journey step event fields: [Journey step event field list](/help/using/reports/sharing-field-list.md)
+* For the fields shared across journeyStepEvent and journeyStepProfileEvent: [Common fields](/help/using/reports/sharing-common-fields.md)
+* For the fields specific to action execution tracking: [Action execution fields](/help/using/reports/sharing-execution-fields.md)
+* For journey-specific metadata and identifiers: [Journey fields](/help/using/reports/sharing-journey-fields.md)
+* For the profile ID and associated identities fields: [Profile ID and associated identities](/help/using/reports/sharing-identity-fields.md)
+* For ready-to-use SQL queries for common analytics scenarios: [Journey step event query examples](/help/using/reports/query-examples.md)
+* For examples of querying journey step event datasets: [Dataset query samples](/help/using/data/datasets-query-examples.md)
+* To understand how journey data flows to Adobe Experience Platform: [Journey step sharing overview](/help/using/reports/sharing-overview.md)
+* To analyze Journey Optimizer data in Customer Journey Analytics: [Adobe Customer Journey Analytics](/help/using/reports/cja-ajo.md)
+* To configure Customer Journey Analytics for Journey Optimizer data: [configure Customer Journey Analytics](/help/using/reports/report-gs-cja.md)
+* To monitor how profiles flow through journeys in real time: [live reports](/help/using/reports/live-report.md)
+* To identify and troubleshoot issues as they occur: [monitoring and alerts](/help/using/reports/alerts.md)
+* To access data through the Journey Optimizer built-in reporting: [built-in reporting capabilities](/help/using/reports/gs-reports.md)
+* For exporting and managing journey data: [Data management](/help/using/data/export-datasets.md)
+* When using `journeyVersionID` instead of `journeyVersionName` in queries: [learn more about journey properties](/help/using/building-journeys/expression/journey-properties.md)
 
 **Personas:**
 
@@ -97,7 +96,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate, Experienced
 * **First minimal step:** Use SQL to query the `journey_step_events` dataset with Query Service.
-* **Next:** For ready-to-use SQL queries for common analytics scenarios: Journey step event query examples (reports/query-examples.md); To configure Customer Journey Analytics for Journey Optimizer data: configure Customer Journey Analytics (reports/report-gs-cja.md)
+* **Next:** For ready-to-use SQL queries for common analytics scenarios: [Journey step event query examples](/help/using/reports/query-examples.md); To configure Customer Journey Analytics for Journey Optimizer data: [configure Customer Journey Analytics](/help/using/reports/report-gs-cja.md)
 
 +++
 

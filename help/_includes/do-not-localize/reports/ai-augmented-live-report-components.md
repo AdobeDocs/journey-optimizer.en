@@ -81,8 +81,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Offer name metric, for more information: Create personalized offers (offers/offer-library/creating-personalized-offers.md)
-* Placement name metric, for more information on placement: Create placements (offers/offer-library/creating-placements.md)
+* Offer name metric, for more information: [Create personalized offers](/help/using/offers/offer-library/creating-personalized-offers.md)
+* Placement name metric, for more information on placement: [Create placements](/help/using/offers/offer-library/creating-placements.md)
 
 **Personas:**
 

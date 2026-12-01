@@ -79,16 +79,15 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For more information on resizing and deleting widgets: Live report, Customize dashboard section (reports/live-report.md)
-* For a detailed list of every metric available in Adobe Journey Optimizer: Live report (reports/live-report.md)
-* For more information on bounces: Suppression list (reports/suppression-list.md)
-* For the comprehensive list of exclusion reasons: Exclusions list (reports/exclusion-list.md)
-* For more information on Decision Management: Get started with Decision Management (offers/get-started/starting-offer-decisioning.md)
-* To get started with campaigns: Get started with campaigns (campaigns/get-started-with-campaigns.md)
-* To create a campaign: Create a campaign (campaigns/create-campaign.md)
-* To create API-triggered campaigns: Create API-triggered campaigns (campaigns/api-triggered-campaigns.md)
-* To modify or stop a campaign: Modify or stop a campaign (campaigns/manage-campaigns.md)
-* For the Campaign report: Campaign report (reports/campaign-global-report-cja.md)
+* For more information on resizing and deleting widgets: [Live report, Customize dashboard section](/help/using/reports/live-report.md)
+* For more information on bounces: [Suppression list](/help/using/reports/suppression-list.md)
+* For the comprehensive list of exclusion reasons: [Exclusions list](/help/using/reports/exclusion-list.md)
+* For more information on Decision Management: [Get started with Decision Management](/help/using/offers/get-started/starting-offer-decisioning.md)
+* To get started with campaigns: [Get started with campaigns](/help/using/campaigns/get-started-with-campaigns.md)
+* To create a campaign: [Create a campaign](/help/using/campaigns/create-campaign.md)
+* To create API-triggered campaigns: [Create API-triggered campaigns](/help/using/campaigns/api-triggered-campaigns.md)
+* To modify or stop a campaign: [Modify or stop a campaign](/help/using/campaigns/manage-campaigns.md)
+* For the Campaign report: [Campaign report](/help/using/reports/campaign-global-report-cja.md)
 
 **Personas:**
 
@@ -99,7 +98,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Select the Reports button from your campaign, then select View last 24hrs report.
 * **Success check:** The Campaign Live report page is displayed with the Campaign, Email, In-app, Push, Mobile, Web and Direct mail tabs.
-* **Next:** For more information on bounces: Suppression list (reports/suppression-list.md)
+* **Next:** For more information on bounces: [Suppression list](/help/using/reports/suppression-list.md)
 
 +++
 

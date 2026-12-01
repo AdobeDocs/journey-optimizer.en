@@ -65,7 +65,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To query the exclusions of a send: Exclusion reporting (configuration/allow-list.md)
+* To query the exclusions of a send: [Exclusion reporting](/help/using/configuration/allow-list.md)
 
 **Personas:**
 
@@ -75,7 +75,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Look up the exclusion reason, its error code and its channel in the Exclusion reasons list.
-* **Next:** To query the exclusions of a send: Exclusion reporting (configuration/allow-list.md)
+* **Next:** To query the exclusions of a send: [Exclusion reporting](/help/using/configuration/allow-list.md)
 
 +++
 

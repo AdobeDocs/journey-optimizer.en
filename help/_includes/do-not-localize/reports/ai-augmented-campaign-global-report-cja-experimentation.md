@@ -48,8 +48,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For a deep-dive in the Variant by success metrics results and how to interpret them: Get started with content experiments (content-management/get-started-experiment.md)
-* To learn more about Confidence and the Confidence interval graph: Understand statistical calculations (content-management/experiment-calculations.md)
+* For a deep-dive in the Variant by success metrics results and how to interpret them: [Get started with content experiments](/help/using/content-management/get-started-experiment.md)
+* To learn more about Confidence and the Confidence interval graph: [Understand statistical calculations](/help/using/content-management/experiment-calculations.md)
 
 **Personas:**
 

@@ -53,9 +53,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To learn more about accessing your Push notification journey report: Get started with all time report (reports/report-gs-cja.md)
-* For the detailed list of push error reasons: Push notification campaign report, Error reasons section (reports/campaign-global-report-cja-push.md)
-* For the comprehensive list of exclusion reasons: Exclusion reasons (reports/exclusion-list.md)
+* To learn more about accessing your Push notification journey report: [Get started with all time report](/help/using/reports/report-gs-cja.md)
+* For the detailed list of push error reasons: [Push notification campaign report, Error reasons section](/help/using/reports/campaign-global-report-cja-push.md)
+* For the comprehensive list of exclusion reasons: [Exclusion reasons](/help/using/reports/exclusion-list.md)
 
 **Personas:**
 

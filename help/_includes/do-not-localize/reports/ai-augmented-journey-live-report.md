@@ -68,13 +68,12 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Direct mail reporting delay: export frequency configured for journeys (direct-mail/direct-mail-configuration.md)
-* To resize or delete widgets: Get started with live report (reports/live-report.md)
-* For a detailed list of every metric available in Adobe Journey Optimizer: Get started with live report (reports/live-report.md)
-* For more information on bounces: Suppression list (reports/suppression-list.md)
-* For the comprehensive list of exclusion reasons: Exclusion reasons (reports/exclusion-list.md)
-* For more information on Decision Management: Get started with decision management (offers/get-started/starting-offer-decisioning.md)
-* For more information on Send-Time Optimization: Send-Time Optimization (building-journeys/send-time-optimization.md)
+* Direct mail reporting delay: [export frequency configured for journeys](/help/using/direct-mail/direct-mail-configuration.md)
+* To resize or delete widgets: [Get started with live report](/help/using/reports/live-report.md)
+* For more information on bounces: [Suppression list](/help/using/reports/suppression-list.md)
+* For the comprehensive list of exclusion reasons: [Exclusion reasons](/help/using/reports/exclusion-list.md)
+* For more information on Decision Management: [Get started with decision management](/help/using/offers/get-started/starting-offer-decisioning.md)
+* For more information on Send-Time Optimization: [Send-Time Optimization](/help/using/building-journeys/send-time-optimization.md)
 
 **Personas:**
 
@@ -85,7 +84,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Access the live Journey report from the Journeys menu by opening your journey's More actions menu and selecting View last 24hrs report.
 * **Success check:** The journey Live report page will be displayed with the Journey, Email, Push, Mobile and In-app tabs.
-* **Next:** For more information on bounces: Suppression list (reports/suppression-list.md); To see the export frequency configured for journeys, on which the Direct mail reporting delay depends: export frequency configured for journeys (direct-mail/direct-mail-configuration.md)
+* **Next:** For more information on bounces: [Suppression list](/help/using/reports/suppression-list.md); To see the export frequency configured for journeys, on which the Direct mail reporting delay depends: [export frequency configured for journeys](/help/using/direct-mail/direct-mail-configuration.md)
 
 +++
 

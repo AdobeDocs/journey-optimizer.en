@@ -74,8 +74,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To investigate Journey Capping and Conflicts exclusions at the Data Lake level using Adobe Experience Platform Query Service: Business rules queries (reports/query-examples.md)
-* To learn more about journey capping and arbitration: Learn more about journey capping & arbitration (conflict-prioritization/journey-capping.md)
+* To investigate Journey Capping and Conflicts exclusions at the Data Lake level using Adobe Experience Platform Query Service: [Business rules queries](/help/using/reports/query-examples.md)
+* To learn more about journey capping and arbitration: [Learn more about journey capping & arbitration](/help/using/conflict-prioritization/journey-capping.md)
 
 **Personas:**
 
@@ -86,7 +86,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Navigate to the Reports menu within the Journey Management section to access the Overview report.
 * **Success check:** The report page is displayed with the Journeys, Campaigns, Channels, Rule sets and Optimization models tabs.
-* **Next:** To investigate Journey Capping and Conflicts exclusions at the Data Lake level using Adobe Experience Platform Query Service: Business rules queries (reports/query-examples.md); To learn more about journey capping and arbitration: Learn more about journey capping & arbitration (conflict-prioritization/journey-capping.md)
+* **Next:** To investigate Journey Capping and Conflicts exclusions at the Data Lake level using Adobe Experience Platform Query Service: [Business rules queries](/help/using/reports/query-examples.md); To learn more about journey capping and arbitration: [Learn more about journey capping & arbitration](/help/using/conflict-prioritization/journey-capping.md)
 
 +++
 

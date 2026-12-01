@@ -70,7 +70,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To learn more about journey properties attributes: Journey properties attributes, List of fields (building-journeys/expression/journey-properties.md)
+* To learn more about journey properties attributes: [Journey properties attributes, List of fields](/help/using/building-journeys/expression/journey-properties.md)
 
 **Personas:**
 

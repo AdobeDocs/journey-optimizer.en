@@ -58,10 +58,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the Error Reason metric: Learn more about error reasons (reports/exclusion-list.md)
-* For how exclusions are counted: Learn more about how exclusions are counted (reports/exclusion-list.md)
-* For the Offer name metric: Create personalized offers (offers/offer-library/creating-personalized-offers.md)
-* For more information on placement: Create placements (offers/offer-library/creating-placements.md)
+* For the Error Reason metric: [Learn more about error reasons](/help/using/reports/exclusion-list.md)
+* For the Offer name metric: [Create personalized offers](/help/using/offers/offer-library/creating-personalized-offers.md)
+* For more information on placement: [Create placements](/help/using/offers/offer-library/creating-placements.md)
 
 **Personas:**
 
@@ -71,7 +70,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Read the definitions of the metrics in the table of the delivery type you use.
-* **Next:** To learn more about error reasons: Learn more about error reasons (reports/exclusion-list.md); To learn more about how exclusions are counted: Learn more about how exclusions are counted (reports/exclusion-list.md)
+* **Next:** To learn more about error reasons: [Learn more about error reasons](/help/using/reports/exclusion-list.md); To learn more about how exclusions are counted: [Learn more about how exclusions are counted](/help/using/reports/exclusion-list.md)
 
 +++
 
