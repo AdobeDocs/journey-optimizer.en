@@ -48,7 +48,7 @@ topic_v2:
 
 To manage your fragments, access the fragment list from the **[!UICONTROL Content Management]** > **[!UICONTROL Fragments]** left menu.
 
-All the fragments that were created on the current sandbox - either [from the **[!UICONTROL Fragments]** menu](create-fragments.md#create-fragments), either using the [Save as fragment](save-fragments.md) option - are displayed.
+All the fragments that were created on the current sandbox - either [from the **[!UICONTROL Fragments]** menu](create-fragments.md#create-fragments), or using the [Save as fragment](save-fragments.md) option - are displayed.
 
 The pane on the left allows you to organize fragments into folders. By default, all fragments are displayed. When selecting a folder, only the fragments and folders included in the selected folder are displayed. [Learn more](#folders)
 
@@ -107,7 +107,7 @@ To easily navigate your fragments, you can use folders to organize them more eff
 
 ![](assets/fragment-folders.png)
 
-1. Click the **[!UICONTROL All Fragments]** button to display all the items previsously created without the folder grouping.
+1. Click the **[!UICONTROL All Fragments]** button to display all the items previously created without the folder grouping.
 
 1. Click the **[!UICONTROL Root]** folder to display all the folders created.
 
@@ -174,7 +174,7 @@ To edit a fragment, follow the steps below.
 
 1. Click the desired fragment from the **[!UICONTROL Fragments]** list. The fragment properties screen opens with a preview of its content.
 
-1. You can check the list of journeys, campaigns and content templates where the fragment is currently being used. To do so, select the **[!UICONTROL Explore references]** option from the More action button. [Learn more](#explore-references)
+1. You can check the list of journeys, campaigns and content templates where the fragment is currently being used. To do so, select the **[!UICONTROL Explore references]** option from the More actions button. [Learn more](#explore-references)
 
 1. If the fragment being edited has the **[!UICONTROL Live]** status, click the **[!UICONTROL Modify]** button to create a draft version of the fragment. Click **[!UICONTROL Confirm]**.
 
@@ -194,7 +194,7 @@ To edit a fragment, follow the steps below.
     >
     >When editing a published fragment, you can remove any personalization field, but you cannot add new ones to the fragment content. If you want to add personalized attributes, you must duplicate the fragment. [Learn more](#adding-new-attributes)
 
-1. Once your changes are ready, save them, then go back to the framgent details screen and click the **[!UICONTROL Publish]** button to make your modifications live. [Learn more](create-fragments.md#publish)
+1. Once your changes are ready, save them, then go back to the fragment details screen and click the **[!UICONTROL Publish]** button to make your modifications live. [Learn more](create-fragments.md#publish)
 
 When you edit a fragment, the changes are automatically propagated to all contents using that fragment, including live journeys and campaigns - except for contents where you have broken inheritance from the original fragment.
 
@@ -265,6 +265,8 @@ To unarchive a fragment, filter on the **[!UICONTROL Archived]** items and selec
 
 Journey Optimizer allows you to copy a fragment from one sandbox to another. For example, you can copy a fragment from your Stage sandbox environment to your Production sandbox.
 
-The copy process is carried via a **package export and import** between the source and target sandboxes. Detailed information on how to export objects and import them into a target sandbox are available in this section: [Copy objects to another sandbox](../configuration/copy-objects-to-sandbox.md).
+The copy process is carried out via a **package export and import** between the source and target sandboxes. Detailed information on how to export objects and import them into a target sandbox is available in this section: [Copy objects to another sandbox](../configuration/copy-objects-to-sandbox.md).
 
 If a fragment returns an error code, see [Fragments and AEM content errors](fragments-errors.md).
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-manage-fragments.md}}

@@ -77,7 +77,7 @@ Once [your brand is set up and published](brands.md), assess your brand alignmen
 
 1. Open the **[!UICONTROL Brand Alignment]** menu in the Email Designer.
     
-    Your content automatically evaluates against your default brand. [Learn how to assign a default brand](brands.md).
+    Your content is automatically evaluated against your default brand. [Learn how to assign a default brand](brands.md).
 
     ![](assets/brand-score-1.png)
 
@@ -120,7 +120,7 @@ Once [your brand is set up and published](brands.md), assess your brand alignmen
 >
 >Content quality evaluation is independent of brand guidelines. Even if a brand is selected in the drop-down menu, its guidelines are not applied to the quality check. The brand selection is only relevant for brand alignment scoring.
 
-In addition to brand alignment, you can assess general content quality to identify potential issues with readability, content cohesiveness, and effectivenes, independent of your brand guidelines.
+In addition to brand alignment, you can assess general content quality to identify potential issues with readability, content cohesiveness, and effectiveness, independent of your brand guidelines.
 
 To evaluate your content quality:
 
@@ -159,10 +159,12 @@ To evaluate your content quality:
 
 ## How-to video {#video}
 
-The video below shows how how to create and customize your own brands to clearly define your visual and verbal identity across communications.
+The video below shows how to create and customize your own brands to clearly define your visual and verbal identity across communications.
 
 +++ See video
 
 >[!VIDEO](https://video.tv.adobe.com/v/3470544/?learn=on)
 
 +++
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-brands-score.md}}

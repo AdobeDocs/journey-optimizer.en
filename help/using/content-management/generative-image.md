@@ -36,8 +36,8 @@ level_v2:
 
 >[!IMPORTANT]
 >
->Before starting using this capability, read out related [Guardrails and Limitations](gs-generative.md#generative-guardrails).
-></br>
+>Before you start using this capability, read our related [Guardrails and Limitations](gs-generative.md#generative-guardrails).
+><br/>
 >
 >You must agree to a [user agreement](https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html) before you can use Generate Content in Journey Optimizer. For more information, contact your Adobe representative.
 
@@ -102,7 +102,7 @@ Learn how to craft effective prompts and configure image settings to generate vi
 
 After generating image variations, you can review the results, check brand alignment, edit in Adobe Express, and select the best option for your content.
 
-1. Browse the **[!UICONTROL Variation suggestions]** to find the desired Asset.
+1. Browse the **[!UICONTROL Variation suggestions]** to find the desired asset.
 
 1. Click the percentage icon to view your **[!UICONTROL Brand Alignment Score]** and identify any misalignments with your brand.
 
@@ -162,7 +162,7 @@ After accessing Generate Content, you can adjust the generation settings to crea
     
     ![Generate Content image generation for push](assets/push-gen-img.png){zoomable="yes"}
 
-1. Select **[!UICONTROL Image]** as field to generate.
+1. Select **[!UICONTROL Image]** as the field to generate.
 
 1. Choose your **[!UICONTROL Image settings]**:
 
@@ -204,3 +204,5 @@ After generating image variations for your push notifications, you can fine-tune
 1. Click **[!UICONTROL Select]** once you found the appropriate content.
 
 When you have defined your content, audience and schedule, you are ready to prepare your push campaign. [Learn more](../campaigns/review-activate-campaign.md)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-generative-image.md}}
