@@ -133,14 +133,14 @@ The following information is required:
 
 1. **Identity namespace**: The [identity namespace](../audience/get-started-identity.md) used to uniquely identify the test profiles. For example, if email is used to identify the test profiles, the identity namespace **Email** should be selected. If the unique identifier is the phone number, then the identity namespace **Phone** should be selected.
 
-2. **CSV file**: A comma separated file containing the list of test profiles to create. The use case expects a predefined format for the CSV file that contains the list of test profiles to create. Each row in the file should include the following fields in the correct order as follows:
+2. **CSV file**: A comma-separated file containing the list of test profiles to create. The use case expects a predefined format for the CSV file that contains the list of test profiles to create. Each row in the file should include the following fields in the correct order as follows:
 
     1. **Person Id**: Unique identifier of the test profile. The values of this field should reflect the identity namespace that was selected. (As an example, if **Phone** is selected for the identity namespace, then the values of this field should be phone numbers. Similarly if **Email** is selected, then the values of this field should be emails)
     1. **Email Address**: Test profile email address. (The **Person Id** field and the **Email Address** field could potentially contain the same values if **Email** is selected as the identity namespace)
     1. **First Name**: Test profile first name.
     1. **Last Name**: Test profile last name.
-    1. **City**: Test profile city of residence
-    1. **Country**: Test profile country of residence
+    1. **City**: Test profile city of residence.
+    1. **Country**: Test profile country of residence.
     1. **Gender**: Test profile gender. Available values are **male**, **female** and **non_specified**
 
 After selecting the identity namespace and providing the CSV file based on the format above, select the **[!UICONTROL Run]** button at the top right. The use case might take a few minutes to complete. Once the use case completes processing and creating the test profiles, a notification will be sent to notify the user.
@@ -220,7 +220,7 @@ Your test profiles are added and can now be used when testing a journey. Refer t
 >
 >For more information on csv imports, refer to the [Data Ingestion documentation](https://experienceleague.adobe.com/docs/experience-platform/ingestion/tutorials/map-a-csv-file.html#tutorials){target="_blank"}.
 
-## Create test profiles using API calls{#create-test-profiles-api}
+## Create test profiles using API calls {#create-test-profiles-api}
 
 You can also create test profiles via API calls. Learn more in [[!DNL Adobe Experience Platform] documentation](https://experienceleague.adobe.com/docs/experience-platform/profile/home.html){target="_blank"}.
 

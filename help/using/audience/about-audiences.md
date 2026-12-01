@@ -82,7 +82,7 @@ From the Audience Portal, you can easily manage, find, and explore audiences wit
 
 For more information on how to work with audiences in the Audience Portal, refer to the [Adobe Experience Platform Segmentation Service documentation](https://experienceleague.adobe.com/docs/experience-platform/segmentation/home.html){target="_blank"}.
 
-## Audiences types {#types}
+## Audience types {#types}
 
 Audiences can be generated using different methods:
 
