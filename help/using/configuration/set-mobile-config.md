@@ -433,3 +433,4 @@ For the **Initial configuration**, below is a comprehensive list of all the reso
 
 >[!ENDTABS]
 
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-set-mobile-config.md}}

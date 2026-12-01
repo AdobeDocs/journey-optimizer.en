@@ -141,3 +141,5 @@ Then select an item from the list of available email-type XDM fields.
 The execution field is updated and is then used as the primary address for the campaigns or journeys using this channel configuration. It overrides the [general setting](#admin-settings) defined at the sandbox level. 
 
 <!--[Learn more on the execution address in the email configuration ](../email/email-settings.md#execution-address)-->
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-primary-email-addresses.md}}

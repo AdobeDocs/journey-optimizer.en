@@ -184,3 +184,5 @@ Once you have completed your warmup plan and metrics have stabilized:
 * [Delegate subdomains](delegate-subdomain.md)
 * [Manage suppression list](manage-suppression-list.md)
 * [Deliverability Best Practice Guide](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/introduction.html)
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-ip-warmup-deliverability-guide.md}}

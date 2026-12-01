@@ -104,3 +104,5 @@ Explore these helpful blog posts for more in-depth guidance on IP warmup:
 * [Advanced features in IP warm-up plans](https://experienceleaguecommunities.adobe.com/t5/journey-optimizer-blogs/advanced-features-in-ajo-ip-warm-up-plans-granular-controls-for/ba-p/761958) - Discover advanced capabilities and granular controls for optimizing your IP warmup strategy.
 
 * [IP warm-up troubleshooting](https://experienceleaguecommunities.adobe.com/t5/journey-optimizer-blogs/ajo-ip-warm-up-troubleshooting-audience-delays-and-smart-retry/ba-p/761952) - Find solutions to common issues such as audience delays and learn about smart retry mechanisms.
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-ip-warmup-gs.md}}

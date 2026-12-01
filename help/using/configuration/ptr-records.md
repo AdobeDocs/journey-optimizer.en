@@ -186,3 +186,5 @@ The possible update error types are as follows:
 * Failure to re-onboard the affinities
 
 Upon update failing, the PTR record becomes editable again. You can click its name and update the subdomain again.
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-ptr-records.md}}

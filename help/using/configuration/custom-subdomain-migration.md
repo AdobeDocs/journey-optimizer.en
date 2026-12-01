@@ -216,3 +216,5 @@ If errors occur while trying to submit your custom subdomain, perform the troubl
 
 * [Set up a custom subdomain](delegate-custom-subdomain.md)
 * [Subdomain delegation methods](about-subdomain-delegation.md#subdomain-delegation-methods)
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-custom-subdomain-migration.md}}

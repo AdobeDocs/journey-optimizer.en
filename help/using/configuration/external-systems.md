@@ -199,3 +199,5 @@ Events dropped after 6 hours are logged as a step event with an `actionExecution
 Under sustained heavy backlog, an event can remain unread by the queue for around 24 hours, at which point the underlying queue infrastructure removes it directly, without generating a step event.
 
 +++
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-external-systems.md}}

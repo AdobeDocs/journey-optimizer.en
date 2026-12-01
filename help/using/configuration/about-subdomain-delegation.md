@@ -139,3 +139,4 @@ If you have any question regarding subdomain configuration methods, reach out to
 * Get started with [deliverability](../reports/deliverability.md), or learn how to [manage the suppression list](manage-suppression-list.md)
 
 
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-about-subdomain-delegation.md}}

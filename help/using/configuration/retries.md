@@ -113,3 +113,4 @@ For example, you may set the retry period to 24 hours for a transactional email 
 
 Learn how to adjust the email retry parameters when creating a channel configuration in [this section](../email/email-settings.md#email-retry).
 
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-retries.md}}

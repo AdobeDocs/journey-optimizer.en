@@ -237,3 +237,5 @@ Every incoming request also includes a unique `requestId` that is sent back to t
 ## Next steps {#next}
 
 Once a feedback webhook has been created, you can enable it when configuring a **transactional API triggered campaign** audience. Learn more in this section: [Enable webhooks](../campaigns/api-triggered-campaign-audience.md#webhook)
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-feedback-webhooks.md}}

@@ -284,3 +284,4 @@ When downloading the CSV file, you can choose to either:
 * Generate a new file in order to export the current suppression list.
 -->
 
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-manage-suppression-list.md}}

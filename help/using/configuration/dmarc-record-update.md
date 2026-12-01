@@ -109,3 +109,5 @@ The most recent timelines shared by Google and Yahoo! are as follows:
 * Read out the [Yahoo! announcement](https://blog.postmaster.yahooinc.com/post/730172167494483968/more-secure-less-spam){target="_blank"}
 
 <!--Find more guidance about these changes in the [Deliverability Best Practice Guide]-->
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-dmarc-record-update.md}}

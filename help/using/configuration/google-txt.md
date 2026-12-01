@@ -83,3 +83,5 @@ To update an existing Google TXT record, follow these steps:
 1. Click **[!UICONTROL Save]** again.
 
 1. Verify the updated record through [Google Workspace](https://support.google.com/a/answer/183895){target="_blank"}.
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-google-txt.md}}

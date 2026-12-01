@@ -286,3 +286,4 @@ Once the package is published, you need to import it into the target sandbox. Fo
 
 1. Access your target sandbox and perform a thorough check of all the copied objects.
 
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-copy-objects-to-sandbox.md}}

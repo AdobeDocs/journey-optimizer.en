@@ -72,3 +72,5 @@ These errors can be found in the [AJO Message Feedback Event Dataset](../data/da
 | **Auto-Reply** | Ignored | 60 | These messages are discarded by [!DNL Journey Optimizer] when received unless forwarding is enabled. |
 | **Transient Failure** | Ignored | 70 | The delivery will be retried at a throttled rate or might be deferred in case of suspension. |
 | **Challenge-Response** | Soft Bounce | 100 | The delivery might fail permanently as [!DNL Journey Optimizer] does not support a challenge-response authentication mechanism. |
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-email-error-types.md}}

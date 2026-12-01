@@ -218,3 +218,5 @@ API calls to use:
 1. **`deploy`** – Deploys the updated configuration.  
 
 +++
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-capping.md}}

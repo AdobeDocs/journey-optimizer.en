@@ -263,3 +263,5 @@ The key benefits or DMARC are as folllows:
 
 * This increased visibility allows for steps to be taken to mitigate further errors. It gives senders a degree of control over what happens with mail that does not pass either of these authentication methods.
 -->
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-dmarc-record.md}}

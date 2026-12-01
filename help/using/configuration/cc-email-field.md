@@ -119,3 +119,5 @@ If you [edit an email configuration](channel-surfaces.md#edit-channel-surface) a
 >[!CAUTION]
 >
 >Do not click the unsubscribe link in the emails sent to the CC address as you will immediately unsubscribe the **To** recipient of the email.
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-cc-email-field.md}}

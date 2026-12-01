@@ -333,3 +333,5 @@ To create an IP warmup plan, follow the steps below.
     >The **[!UICONTROL Targeted]** column shows the sum of all the profiles targeted for each run, meaning all the profiles from each domain group that you defined, including the **Others** column if any. 
 
 You are now ready to execute your IP warmup plan. [Learn more](ip-warmup-execution.md)
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-ip-warmup-plan.md}}

@@ -397,3 +397,5 @@ API calls to use:
 1. **`update`** – Modifies the configuration.
 
 +++
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-throttling.md}}

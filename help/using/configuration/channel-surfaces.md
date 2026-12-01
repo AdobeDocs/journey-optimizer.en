@@ -330,3 +330,5 @@ You cannot directly edit a deactivated channel configuration. However, you can d
 Learn what channel configurations are and how they are used in Adobe Journey Optimizer.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3433124/?learn=on)
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-channel-surfaces.md}}

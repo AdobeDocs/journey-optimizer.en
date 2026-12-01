@@ -314,3 +314,5 @@ If subdomain delegation returns an error code, see [Subdomain delegation and DNS
 Learn how to create a subdomain using CNAME to point to Adobe-specific records.
 
 >[!VIDEO](https://video.tv.adobe.com/v/339484?quality=12)
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-delegate-subdomain.md}}

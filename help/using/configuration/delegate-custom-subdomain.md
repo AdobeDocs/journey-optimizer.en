@@ -197,3 +197,5 @@ If errors occur while trying to submit your custom subdomain, perform the troubl
 * Verify that your certificate meets all technical requirements before uploading.
 
 * Make sure that your certificate is uploaded in the correct format.
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-delegate-custom-subdomain.md}}

@@ -308,3 +308,5 @@ WHERE
   bcc._experience.customerJourneyManagement.messageProfile.messageProfileID = '<x-message-profile-id>'
 ORDER BY mfe.timestamp DESC;
 ```
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-archiving-support.md}}

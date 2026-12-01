@@ -145,3 +145,4 @@ To check the IP pool update status, click the **[!UICONTROL More actions]** butt
 
 You can also use the **[!UICONTROL Delete]** button to delete an IP pool. Note that you cannot delete an IP pool that has been associated with a channel configuration.
 
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-ip-pools.md}}
