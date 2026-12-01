@@ -54,7 +54,7 @@ Code-based experience supports any type of customer implementation. On this page
 
 >[!IMPORTANT]
 >
->Follow [this link](https://github.com/adobe/alloy-samples/tree/main/ajo){target="_blank"} to find sample implementations for different personalization and experimentation use cases. Check them out and run them in order to better understand what are the implementation steps needed and how the end-to-end personalization flow works.
+>Follow [this link](https://github.com/adobe/alloy-samples/tree/main/ajo){target="_blank"} to find sample implementations for different personalization and experimentation use cases. Check them out and run them in order to better understand what implementation steps are needed and how the end-to-end personalization flow works.
 
 ➡️ Learn more about configuring the Web SDK for code-based experiences and decisioning in [these tutorials](code-based-decisioning-implementations.md#tutorials)
 
@@ -182,7 +182,7 @@ Requests to Adobe Experience Platform API are required to get propositions and s
 
 ## Server-side implementation {#server-side-implementation}
 
-If you have a server-side implementation, you can use one the AEP Edge Network API.
+If you have a server-side implementation, you can use the AEP Edge Network API.
 
 The steps below describe the process of fetching the content published on the edge by the code-based experience journeys and campaigns in a sample Edge Network API implementation for a webpage and displaying the personalized content.
 
@@ -270,7 +270,7 @@ The steps below describe the process of fetching the content published on the ed
       ).then((res) => res.json());
       ```
 
-1. The JSON experience from the code-based experience journeys and campaign is read from the response and used when producing the HTML response.
+1. The JSON experience from the code-based experience journeys and campaigns is read from the response and used when producing the HTML response.
 
 1. For code-based experience journeys and campaigns, display events must manually be sent in the implementation to indicate when the journey or campaign content has been displayed. In this example, the notification is sent server-side during the request lifecycle.
 
@@ -401,3 +401,5 @@ To help you get started with implementing code-based experiences, refer to the c
 
 * **Decisioning implementation**: To learn how to implement decisioning capabilities on a code-based campaign, follow [this use case tutorial](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/decisioning/experience-decisioning/experience-decisioning-uc){target="_blank"}.
 -->
+
+{{$include /help/_includes/do-not-localize/code-based/ai-augmented-code-based-implementation-samples.md}}

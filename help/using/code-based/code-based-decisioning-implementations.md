@@ -88,7 +88,7 @@ For any decisioning request, you can have one or more decision policies/placemen
 
   * If `allowDuplicateDecisionItems` is set to `false`: all items in the response are unique (regardless of which message/decision policy/placement the item is for).
 
-  * If `allowDuplicateDecisionItems` is set to `true` (default): items in the response can be duplicate (if multiple messages/decision policies/placements qualify for the same decision item for that request).
+  * If `allowDuplicateDecisionItems` is set to `true` (default): items in the response can be duplicates (if multiple messages/decision policies/placements qualify for the same decision item for that request).
 
 ### Apply deduplication in a request {#deduplication-in-request}
 
@@ -153,13 +153,13 @@ curl --location 'https://edge-int.adobedc.net/ee/v1/interact?configId=2f21d344-b
 
 ### Deduplication response {#deduplication-response}
 
-Let's say you have the same decision policy with header and footer placement in a single request.
+Let us say you have the same decision policy with header and footer placement in a single request.
 
 * Decisioning returns two propositions.
 
 * If `itemId-X` is the single decision item that qualifies for both decision policy and placement combination:
 
-  * If `allowDuplicateDecisionItems` is `true`(default): `itemId-X` is returned back for both propositions in a single response.
+  * If `allowDuplicateDecisionItems` is `true` (default): `itemId-X` is returned back for both propositions in a single response.
 
   * If `allowDuplicateDecisionItems` is `false`:
 
@@ -328,3 +328,4 @@ Learn how to use decisioning in Journey Optimizer to personalize content offers 
 Learn how to configure the Web SDK and use decisioning with code-based experiences to personalize offers using real-time weather data and contextual information in [this tutorial](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/introduction){target="_blank"}.
 
 
+{{$include /help/_includes/do-not-localize/code-based/ai-augmented-code-based-decisioning-implementations.md}}
