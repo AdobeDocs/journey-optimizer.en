@@ -9,55 +9,62 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page introduces actions and custom actions in Journey Optimizer, which let you deliver personalized real-time experiences and connect third-party systems through REST API calls.
+* **TL;DR:** This page explains how actions and custom actions let Journey Optimizer journeys connect to third-party systems through REST API calls, and where to view and configure actions.
 
 **Intents:**
 
-* Understand what actions and custom actions are and how they extend journeys
-* Distinguish built-in message capability from third-party custom actions
-* Identify when to use the Adobe Campaign v7/v8 integration versus a custom action
-* Access the action list from the Configurations Actions area
-* Learn who is responsible for configuring custom actions
+* Understand what actions are and how custom actions extend the built-in message capability of Journey Optimizer.
+* Connect a third-party system that sends messages, such as Epsilon, Facebook, Adobe Developer or Firebase, by creating and configuring a custom action.
+* Use an integration with Adobe Campaign v7 or v8, which is available upon request.
+* View the action list or configure a new action: select Configurations in the ADMINISTRATION menu section, then select Manage in the Actions section.
+* Find custom actions in a journey, in the Action category of the left palette.
+* Troubleshoot a custom action.
 
 **Glossary:**
 
-* **Action**: A connection through which you deliver personalized, real-time experiences to customers, such as push notifications, email, mobile messages, or other digital engagement *(product-specific)*
-* **Custom action**: A configured connection to a third-party system that sends messages or API calls, defined by technical users and made available to marketers *(product-specific)*
-* **Built-in message capability**: The messaging capability that comes with Journey Optimizer, distinct from custom actions *(product-specific)*
+* **Action** *(product-specific)*: A connection through which you deliver personalized, real-time experiences to customers, such as push notifications, email, mobile messages, or any other means of digital engagement you use in your business.
+* **Custom action** *(product-specific)*: An additional action defined by technical users and made available to marketers. A custom action enables you to configure the connection of a third-party system to send messages or API calls. An action can be configured with any service from any provider that can be called through a REST API with a JSON-formatted payload. Custom actions are one of three building blocks of journey configuration, alongside Data Sources and Events.
 
-**Guardrails:**
+**Prerequisites and permissions:**
 
 * The configuration of custom actions must be performed by a technical user.
-* An action can be configured with any service from any provider that can be called through a REST API with a JSON-formatted payload.
-* Once configured, custom actions appear in the left palette of your journey, in the Action category.
 
 **Terminology:**
 
-* Canonical name: Custom action — Acronym: n/a — variants: action, custom actions
-* Do not confuse: "built-in message capability" (native Journey Optimizer messaging) ≠ "custom action" (third-party connection through a REST API)
-* Do not confuse: "action" (the general connection concept) ≠ "custom action" (the configured third-party connection)
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
+* Canonical name: Adobe Campaign Classic (v7/v8) — Acronym: ACC — variants: Adobe Campaign v7, Adobe Campaign v8
 
 **FAQ:**
 
-* **Q: What is a custom action?** — A configured connection of a third-party system to send messages or API calls, usable with any provider callable through a REST API with a JSON-formatted payload.
-* **Q: Who must configure custom actions?** — The configuration of custom actions must be performed by a technical user.
-* **Q: How do I connect Adobe Campaign v7 or v8?** — An integration is available upon request; refer to the Adobe Campaign v7/v8 integration page.
-* **Q: Where do custom actions appear after configuration?** — In the left palette of your journey, in the Action category.
-* **Q: Where is the action list found?** — Select Configurations in the ADMINISTRATION menu section, then click Manage in the Actions section.
+* **What can an action be configured with?** Any service from any provider that can be called through a REST API with a JSON-formatted payload.
+* **What do I need to send messages through a third-party system such as Epsilon or Firebase?** You need to create and configure a custom action.
+* **Is an integration available for Adobe Campaign v7 or v8?** Yes. If you are using Adobe Campaign v7 or v8, an integration is available upon request.
+* **Who must configure custom actions?** The configuration of custom actions must be performed by a technical user.
+* **Where do custom actions appear once configured?** In the left palette of your journey, in the Action category.
+* **Where can I view the action list?** Select Configurations in the ADMINISTRATION menu section. In the Actions section, select Manage to display the list of actions.
+
+**Related pages:**
+
+* To integrate with Adobe Campaign v7 or v8: [Integrate with Adobe Campaign v7/v8](/help/using/action/acc-action.md)
+* To create and configure a custom action: [Configure your custom actions](/help/using/action/about-custom-action-configuration.md)
+* For a complete overview and configuration checklist of Data Sources, Events, and Actions: [Configure journeys: Data Sources, Events, and Actions](/help/using/configuration/about-data-sources-events-actions.md)
+* To learn more about the Action category of the journey palette: [Get started with journey activities](/help/using/building-journeys/about-journey-activities.md)
+* For more information on the interface: [Navigate the interface](/help/using/start/user-interface.md)
+* To use custom actions in your journeys: [Use custom actions](/help/using/building-journeys/using-custom-actions.md)
+* To pass a collection in custom action parameters that is dynamically populated at runtime: [Pass collections into custom action parameters](/help/using/building-journeys/collections.md)
+* To troubleshoot a custom action: [Custom action troubleshooting](/help/using/action/troubleshoot-custom-action.md)
 
 **Personas:**
 
-* **developer:** Can configure a custom action to connect third-party systems such as Epsilon, Facebook, Adobe Developer, or Firebase for sending messages or API calls. The page states that an action can use any service or provider through a REST API with a JSON-formatted payload. Where: "Get started with custom actions".
-* **admin:** Can access the action list by selecting Configurations in the ADMINISTRATION menu section. Can select Manage in the Actions section to display the list of actions. The page states that the configuration of custom actions must be performed by a technical user. Where: "Get started with custom actions".
+* **developer:** Can configure a custom action to connect a third-party system that sends messages or API calls. Can configure an action with any service from any provider that can be called through a REST API with a JSON-formatted payload. Where: "Get started with custom actions".
+* **admin:** Can view the action list or configure a new action by selecting Configurations in the ADMINISTRATION menu section, then Manage in the Actions section. The page states that the configuration of custom actions must be performed by a technical user. Where: "FAQ".
 
 **Onboarding:**
 
 * **Level:** Experienced
 * **First minimal step:** Select Configurations in the ADMINISTRATION menu section, then select Manage in the Actions section.
 * **Success check:** The list of actions is displayed.
-* **Previous:** For a complete overview and configuration checklist for Data Sources, Events, and Actions before configuring custom actions: Configure journeys – Data Sources, Events, and Actions (configuration/about-data-sources-events-actions.md)
-* **Next:** Using Adobe Campaign v7 or v8 for messaging: Integrate with Adobe Campaign v7/v8 (action/acc-action.md); Using a third-party system such as Epsilon, Facebook, Adobe Developer, or Firebase to send messages: Configure a custom action (action/about-custom-action-configuration.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 420dfa1f -->
+<!-- ai-section-version: 1 | source-hash: 90c62ed0 -->

@@ -86,7 +86,7 @@ The **[!UICONTROL Custom action]** Key Performance Indicators (KPIs) serve as a 
 
 The **[!UICONTROL Calls over time]** graph shows the HTTP call KPI trend over the time period selected for the report. The granularity of the time series depends on the selected time range. For example:
 
-* For a 7 day report, each data point will show the KPIs for one day. 
+* For a 7-day report, each data point will show the KPIs for one day. 
 * If you select a 1-day time range, the graph will show the KPIs per hour.
 * If you select a 1-hour time range, the graph will show the KPIs per minute.
 

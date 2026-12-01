@@ -124,12 +124,12 @@ Therefore, in this example, any [email](../email/create-email.md) using that con
 
 ### Important notes {#important-notes}
 
-In Journey Optimizer, consent can also be leveraged in custom actions. If you want to use it with the build-in message capabilities, you need to use a condition activity to filter customers in your journey.
+In Journey Optimizer, consent can also be leveraged in custom actions. If you want to use it with the built-in message capabilities, you need to use a condition activity to filter customers in your journey.
 
 With consent management, two journey activities are analyzed: 
 
 * Read audience: the retrieved audience is taken into account.
-* Custom action: consent management takes into account the attributes used ([action parameters](../action/about-custom-action-configuration.md#define-the-message-parameters)) as well as the  marketing action(s) defined (required marketing action and additional marketing action).
+* Custom action: consent management takes into account the attributes used ([action parameters](../action/about-custom-action-configuration.md#define-the-message-parameters)) as well as the marketing action(s) defined (required marketing action and additional marketing action).
 * Attributes that are part of a field group using the out-of-the-box Union Schema are not supported. These attributes will be hidden from the interface. You need to create another field group using a different schema.
 * Consent policies only apply when a marketing action (required or additional) is set at the custom action level. 
 
@@ -146,7 +146,7 @@ There are two types of latency regarding the use of consent policies:
 * **Consent policy latency**: the delay from the time a consent policy is created or updated to the moment it is applied. This can take up to 6 hours
 -->
 
-### Leverage consent policies when configuring a custom action{#consent-custom-action}
+### Leverage consent policies when configuring a custom action {#consent-custom-action}
 
 When configuring a custom action, two fields can be used for consent management.
 
@@ -174,7 +174,7 @@ You can define an **Additional marketing action** to set the type of custom acti
 
 ![](assets/consent3.png)
 
-Click the **Refresh policies** button, at the bottom of the screen, to update and check the list of policies taken into consideration for this custom action. This is for information purpose only, while building a journey. With live journeys, consent policies are retrieved and updated automatically every 6 hours.
+Click the **Refresh policies** button, at the bottom of the screen, to update and check the list of policies taken into consideration for this custom action. This is for information purposes only, while building a journey. With live journeys, consent policies are retrieved and updated automatically every 6 hours.
 
 ![](assets/consent5.png)
 

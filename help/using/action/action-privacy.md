@@ -61,11 +61,11 @@ After you have created the governance policies, you can apply the marketing acti
 >
 >DULE policy enforcement only applies to **profile attributes**. Event-based fields (context attributes), such as journey event fields, are not supported by DULE policies. Labels applied to event fields in the UI will have no effect and will not restrict data usage.
 
-When building a journey or campaign, after selecting a channel configuration or adding a custom action, the system verifies if the marketing action in the message channel configuration or the custom action is part of a data governance policy. If so, the systems checks whether any fields from the targeted audience or message personalization are labeled and restricted by the policy. If such a label is detected, publishing the journey or campaign is blocked. [Learn how to detect data governance policy violation](#violation)
+When building a journey or campaign, after selecting a channel configuration or adding a custom action, the system verifies if the marketing action in the message channel configuration or the custom action is part of a data governance policy. If so, the system checks whether any fields from the targeted audience or message personalization are labeled and restricted by the policy. If such a label is detected, publishing the journey or campaign is blocked. [Learn how to detect data governance policy violation](#violation)
 
 ## Create labels and marketing actions {#labels-marketing-actions}
 
-The first step to enforce data governance policy is to create label and attach them to fields for which you want to restrict usage, and marketing actions for each of your channels.
+The first step to enforce data governance policy is to create labels and attach them to fields for which you want to restrict usage, and marketing actions for each of your channels.
 
 1. In the left menu, under **Privacy**, click **Policies**.
 
@@ -81,7 +81,7 @@ The first step to enforce data governance policy is to create label and attach t
     >
     >Labels can only be applied to **profile attribute fields**. Event-based fields (e.g. journey context event fields) are not supported: labels applied to those fields will not restrict data usage.
 
-1. Go back to the **Policies** menu, select the **Marketing action** tab and click **Create marketing action**. We recommend that you create one marketing action for each channel and each third-party custom action used in your journeys. For example, let's create a _Slack marketing action_ which will be used for your Slack custom action.
+1. Go back to the **Policies** menu, select the **Marketing action** tab and click **Create marketing action**. We recommend that you create one marketing action for each channel and each third-party custom action used in your journeys. For example, let us create a _Slack marketing action_ which will be used for your Slack custom action.
 
     ![](assets/action-privacy4.png)
 
@@ -113,7 +113,7 @@ After you have created governance policies, you must apply the relevant marketin
 
 1. When creating a message in your journey or campaign, select the relevant channel configuration. Complete the configuration of your journey or campaign and save it.
 
-Before activating the journey or campaign, the system verifies if the marketing action in the selected channel configuration is part of a data governance policy. If so, the systems checks whether any fields from the targeted audience or message personalization are labeled and restricted by the policy. 
+Before activating the journey or campaign, the system verifies if the marketing action in the selected channel configuration is part of a data governance policy. If so, the system checks whether any fields from the targeted audience or message personalization are labeled and restricted by the policy. 
 
 If the system identifies a restricted field, an error is displayed preventing you from publishing the journey or the campaign. [Learn how to detect governance policy violation](#violation) 
 
@@ -127,7 +127,7 @@ If the system identifies a restricted field, an error is displayed preventing yo
 >
 >Campaign v7/v8 and Campaign Standard journeys actions are not supported.
 
-Let's take the example of the blood type field that you need to restrict from being exported to a third-party using custom actions. To do so, you need to apply the marketing action to your custom action, and then build your journey and add your custom action in it.
+Let us take the example of the blood type field that you need to restrict from being exported to a third-party using custom actions. To do so, you need to apply the marketing action to your custom action, and then build your journey and add your custom action in it.
 
 1. In the left menu, under **Administration**, click **Configurations** and select **Actions**.
 
@@ -151,7 +151,7 @@ Let's take the example of the blood type field that you need to restrict from be
 
     * You can define an **Additional marketing action** to set the type of custom action. This allows you to define the purpose of the custom action in this journey. In addition to the required marketing action, which is usually specific to a channel, you can define an additional marketing action which will be specific to the custom action in this particular journey. For example: a workout communication, a newsletter, a fitness communication, etc. Both the required marketing action and the additional marketing action will apply. In our example, we do not use an additional marketing action.
 
-If one of the fields labelled _ePHI1_ (the blood type field in our example) are detected in the action parameters, an error is displayed, preventing you from publishing the journey. [Learn how to detect governance policy violation](#violation)
+If one of the fields labelled _ePHI1_ (the blood type field in our example) is detected in the action parameters, an error is displayed, preventing you from publishing the journey. [Learn how to detect governance policy violation](#violation)
 
 ![](assets/governance-policy-custom-action-schema.png){zoomable="yes"}
 

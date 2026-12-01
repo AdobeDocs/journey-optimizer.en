@@ -73,7 +73,7 @@ Custom actions are additional actions defined by technical users and made availa
 
 Here are the main steps required to configure a custom action:
 
-1. In the ADMINISTRATION menu section, select **[!UICONTROL Configurations]**. In the  **[!UICONTROL Actions]** section, click **[!UICONTROL Manage]**. Click **[!UICONTROL Create Action]** to create a new action. The action configuration pane opens on the right side of the screen.
+1. In the ADMINISTRATION menu section, select **[!UICONTROL Configurations]**. In the **[!UICONTROL Actions]** section, click **[!UICONTROL Manage]**. Click **[!UICONTROL Create Action]** to create a new action. The action configuration pane opens on the right side of the screen.
 
     ![](assets/custom2.png)
 
@@ -84,9 +84,9 @@ Here are the main steps required to configure a custom action:
     >Only alphanumeric characters and underscores are allowed. The maximum length is 30 characters.
 
 1. Add a description to your action. This step is optional.
-1. The number of journeys that use this action is displayed in the **[!UICONTROL Used in]** field. You can click the **[!UICONTROL View journeys]** button to display the list of  journeys using this action.
+1. The number of journeys that use this action is displayed in the **[!UICONTROL Used in]** field. You can click the **[!UICONTROL View journeys]** button to display the list of journeys using this action.
 1. Define the different **[!UICONTROL URL Configuration]** parameters. See [this page](../action/about-custom-action-configuration.md#url-configuration).
-1. Configure the **[!UICONTROL Authentication]** section. This configuration is the same as for data sources.  See [this section](../datasource/external-data-sources.md#custom-authentication-mode).
+1. Configure the **[!UICONTROL Authentication]** section. This configuration is the same as for data sources. See [this section](../datasource/external-data-sources.md#custom-authentication-mode).
 
     >[!NOTE]
     >
@@ -111,7 +111,7 @@ Custom actions come with a few limitations listed on [this page](../start/guardr
 
 In custom action parameters, you can pass a simple collection, as well as a collection of objects. Learn more about collection limitations on [this page](../building-journeys/collections.md#limitations). 
 
-Also note that the custom actions parameters have an expected format (example: string, decimal, etc.). You must be careful to respect these expected formats. Learn more in this [use case](../building-journeys/collections.md).
+Also note that the custom action parameters have an expected format (example: string, decimal, etc.). You must be careful to respect these expected formats. Learn more in this [use case](../building-journeys/collections.md).
 
 Custom actions support JSON format only when using [request](../action/about-custom-action-configuration.md#define-the-message-parameters) or [response payloads](../action/action-response.md). 
 
@@ -125,7 +125,7 @@ Custom actions support JSON format only when using [request](../action/about-cus
 When choosing an endpoint to target using a custom action, be sure that:
 
 * This endpoint can support journey's throughput, using configurations from the [Throttling API](../configuration/throttling.md) or [Capping API](../configuration/capping.md) to limit it. Be cautious that a throttling configuration cannot go below 200 TPS. Any endpoint targeted will need to support at least 200 TPS. Learn more about journey processing rates in [this section](../building-journeys/entry-management.md#journey-processing-rate).
-* This endpoint needs to have a response time as low as possible. Depending of your expected throughput, having a high response time could impact the actual throughput.
+* This endpoint needs to have a response time as low as possible. Depending on your expected throughput, having a high response time could impact the actual throughput.
 
 A capping limit of 300,000 calls over one minute is defined for all custom actions. In addition, the default capping is performed per host and per sandbox. For example, on a sandbox, if you have two endpoints with the same host (e.g., `https://www.adobe.com/endpoint1` and `https://www.adobe.com/endpoint2`), the capping will apply for all endpoints under the adobe.com host. "endpoint1" and "endpoint2" will share the same capping configuration and having one endpoint reach the limit will have an impact on the other endpoint.
 
@@ -141,7 +141,7 @@ You should not target public endpoints with custom actions for various reasons:
 
 * Without proper capping or throttling, there is a risk of sending too many calls to a public endpoint that may not support such volume.
 * Profile data can be sent through custom actions, so targeting a public endpoint could lead to inadvertently sharing personal information externally.
-* You have no control on the data being returned by public endpoints. If an endpoint changes its API or starts sending incorrect information, those will be made available in communications sent, with potential negative impacts.
+* You have no control over the data being returned by public endpoints. If an endpoint changes its API or starts sending incorrect information, those will be made available in communications sent, with potential negative impacts.
 
 ## Consent and data governance {#privacy}
 
@@ -183,7 +183,7 @@ When configuring a custom action, you need to define the following **[!UICONTROL
 
 1. Define the headers and query parameters:
 
-   * In the **[!UICONTROL Headers]** section, click **[!UICONTROL Add a header field]** to define the HTTP headers of the request message to be sent to the external service. The **[!UICONTROL Content-Type]** and **[!UICONTROL Charset]** header fields are set by default. You cannot delete these fields. Only the **[!UICONTROL Content-Type]** header can by modified. Its value should respect the JSON format. Here is the default value:
+   * In the **[!UICONTROL Headers]** section, click **[!UICONTROL Add a header field]** to define the HTTP headers of the request message to be sent to the external service. The **[!UICONTROL Content-Type]** and **[!UICONTROL Charset]** header fields are set by default. You cannot delete these fields. Only the **[!UICONTROL Content-Type]** header can be modified. Its value should respect the JSON format. Here is the default value:
 
     ![](assets/content-type-header.png)
 
@@ -244,7 +244,7 @@ You can define the payload parameter as detailed below:
 
 1. In the **[!UICONTROL Request]** section, paste an example of the JSON payload to send to the external service. This field is optional and only available for POST and PUT calling methods. 
 
-    Enable the **[!UICONTROL Allow NULL values]** option to keep Null values in the external call. Note that sending arrays of int, string, etc. with Null values within is not fully supported. For example, the following array of integers `[1, null, 2, 3]` is sent as `[1, 2, 3]` even if this option is checked. In addition to that, if such array is null, it is sent as an empty array.
+    Enable the **[!UICONTROL Allow NULL values]** option to keep Null values in the external call. Note that sending arrays of int, string, etc. with Null values within is not fully supported. For example, the following array of integers `[1, null, 2, 3]` is sent as `[1, 2, 3]` even if this option is checked. In addition to that, if such an array is null, it is sent as an empty array.
 
     ![](assets/null-values.png){width="70%"}
 
@@ -263,13 +263,13 @@ You can define the payload parameter as detailed below:
 
 ![](assets/customactionpayloadmessage2.png)
 
-In these field configuration, you must: 
+In this field configuration, you must: 
 
 * Select the parameter type, e.g.: string, integer, etc.
 
 * Define a constant or a variable parameter:
 
-    * **Constant** means that the value of the parameter is defined in the action configuration pane by a technical persona. The value will be always the same across journeys. It does not vary and the marketer cannot see it when using the custom action in the journey. It could be for example an ID the third-party system expects. In that case, the constant value is set the field on the right of the toggle constant/variable.
+    * **Constant** means that the value of the parameter is defined in the action configuration pane by a technical persona. The value will be always the same across journeys. It does not vary and the marketer cannot see it when using the custom action in the journey. It could be for example an ID the third-party system expects. In that case, the constant value is set in the field on the right of the toggle constant/variable.
 
     * **Variable** means the value of the parameter can vary. Marketers using this custom action in a journey are free to pass the value they want or to specify where to retrieve the value for this parameter (e.g. from the event, from Adobe Experience Platform, etc.). In that case, the field on the right of the toggle constant/variable is the label marketers will see in the journey to name this parameter.
     
@@ -486,7 +486,7 @@ A comprehensive example integrating multiple concepts:
 
 Browse the sections below to learn more about configuring, using and troubleshooting your custom actions:
 
-* [Get started with custom actions](../action/action.md) - Learn what is a custom action and how they help you connect to your third-party systems
+* [Get started with custom actions](../action/action.md) - Learn what a custom action is and how it helps you connect to your third-party systems
 * [Use custom actions](../building-journeys/using-custom-actions.md) - Learn how to use custom actions in your journeys
 * [Custom action troubleshooting](../action/troubleshoot-custom-action.md) - Learn how to troubleshoot a custom action
 * [Pass collections into custom action parameters](../building-journeys/collections.md) - Learn how to pass a collection in custom action parameters that is dynamically populated at runtime

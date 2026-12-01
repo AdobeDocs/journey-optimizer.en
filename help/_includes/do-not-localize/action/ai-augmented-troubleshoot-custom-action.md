@@ -65,14 +65,14 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Learning what a custom action is: Get started with custom actions (action/action.md)
-* Creating and configuring a custom action: Configure your custom actions (action/about-custom-action-configuration.md)
-* Using custom actions in journeys: Use custom actions (building-journeys/using-custom-actions.md)
-* Passing a collection in custom action parameters: Pass collections into custom action parameters (building-journeys/collections.md)
-* IP (egress) proxy and enablement: Integrate with external systems (configuration/external-systems.md)
-* Configuring rule-based events: Configure rule-based events (event/about-creating.md)
-* Troubleshooting event reception in journey execution: Troubleshoot your live journey execution (building-journeys/troubleshooting-execution.md)
-* Journey permissions: Permission levels (administration/high-low-permissions.md)
+* Learning what a custom action is: [Get started with custom actions](/help/using/action/action.md)
+* Creating and configuring a custom action: [Configure your custom actions](/help/using/action/about-custom-action-configuration.md)
+* Using custom actions in journeys: [Use custom actions](/help/using/building-journeys/using-custom-actions.md)
+* Passing a collection in custom action parameters: [Pass collections into custom action parameters](/help/using/building-journeys/collections.md)
+* IP (egress) proxy and enablement: [Integrate with external systems](/help/using/configuration/external-systems.md)
+* Configuring rule-based events: [Configure rule-based events](/help/using/event/about-creating.md)
+* Troubleshooting event reception in journey execution: [Troubleshoot your live journey execution](/help/using/building-journeys/troubleshooting-execution.md)
+* Journey permissions: [Permission levels](/help/using/administration/high-low-permissions.md)
 
 **Personas:**
 
@@ -84,8 +84,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Navigate to the Actions configuration screen and select a custom action.
 * **Success check:** The response from the API, including headers and status codes, is displayed in the interface.
-* **Previous:** Configuring the custom action with a URL, headers, and authentication settings before testing it: Configure a custom action (action/about-custom-action-configuration.md); Obtaining the permission required to use the Send test request capability: Permission levels (administration/high-low-permissions.md)
-* **Next:** Using the validated custom action in a journey: Use custom actions (building-journeys/using-custom-actions.md)
+* **Previous:** Configuring the custom action with a URL, headers, and authentication settings before testing it: [Configure a custom action](/help/using/action/about-custom-action-configuration.md); Obtaining the permission required to use the Send test request capability: [Permission levels](/help/using/administration/high-low-permissions.md)
+* **Next:** Using the validated custom action in a journey: [Use custom actions](/help/using/building-journeys/using-custom-actions.md)
 
 +++
 
