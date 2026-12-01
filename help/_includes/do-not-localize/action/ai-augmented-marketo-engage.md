@@ -9,57 +9,61 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to configure and use the Marketo Engage custom action so you can sync person and custom object data from your journeys into Marketo Engage.
+* **TL;DR:** The page explains how to configure and use the Marketo Engage custom action so you can sync person and custom object data from your journeys into Marketo Engage.
 
 **Intents:**
 
-* Understand which data types the Marketo Engage custom action supports
-* Verify the prerequisites required for the integration
-* Configure a Marketo Engage custom action from the Configurations administration menu
-* Compose the Request and Response payloads and pass values dynamically
-* Use the Marketo Engage action activity on the journey canvas
+* Create a custom action for Marketo Engage by selecting Adobe Marketo Engage as the Action type in the Actions section of Configurations.
+* Compose the Request and Response payloads of the Marketo Engage custom action and paste them in the dedicated popup.
+* Pass payload values dynamically by changing Constant to Variable for each field.
+* Use the Marketo Engage action activity in a journey and select, for each request parameter, the dynamic values configured in the payload.
+* Ingest Persons (Profiles) and Custom Objects data into Marketo Engage from a journey.
 
 **Glossary:**
 
-* **Marketo Engage custom action**: A specific custom action available in your journeys to integrate Adobe Journey Optimizer and Marketo Engage *(product-specific)*
-* **Persons (Profiles)**: One of the two supported data types; Marketo transforms profiles into actionable insights *(product-specific)*
-* **Custom Objects**: One of the two supported data types, such as products, used for a personalized marketing approach *(product-specific)*
-* **munchkinID**: A field included in the Person and Custom Object payloads *(product-specific)*
-* **Constant / Variable**: The setting changed per field so values can be passed dynamically in the payload *(product-specific)*
+* **Marketo Engage custom action** *(product-specific)*: A specific custom action available in journeys to integrate Adobe Journey Optimizer and Marketo Engage. It supports the ingestion of two data types: Persons (Profiles) and Custom Objects.
+* **Persons (Profiles)**: A data type that the Marketo Engage custom action ingests. Marketo transforms profiles into actionable insights.
+* **Custom Objects**: A data type that the Marketo Engage custom action ingests, used to tailor data with custom objects, such as products, for a personalized marketing approach.
+* **Marketo Engage action activity** *(product-specific)*: The activity available in the journey designer palette for each Marketo Engage action configured.
 
-**Guardrails:**
+**Prerequisites and permissions:**
 
 * The customer instance of Marketo Engage must be IMS-enabled.
 * The Marketo Engage instance and the Adobe Experience Platform/Journey Optimizer instance must be in the same organization.
 * The customer must be provisioned with MktoSync: Ingestion Service access.
-* This custom action supports the ingestion of two data types: Persons (Profiles) and Custom Objects.
-* To pass values dynamically, each field must be changed from Constant to Variable.
 
 **Terminology:**
 
-* Canonical name: Adobe Marketo Engage — Acronym: n/a — variants: Marketo Engage, Marketo Engage action, Marketo Engage custom action
-* Do not confuse: "Persons (Profiles)" ≠ "Custom Objects" (the two supported data types)
-* Do not confuse: "Request" payload ≠ "Response" payload (both are edited when configuring the action)
+* Canonical name: Marketo Engage — variants: Adobe Marketo Engage, Marketo
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
+* Canonical name: Adobe Experience Platform — Acronym: AEP — variants: Platform
+* Canonical name: Persons — variants: Profiles, Person
+* Canonical name: Custom Objects — variants: Custom Object, CustomObject
 
 **FAQ:**
 
-* **Q: What data can the Marketo Engage custom action sync?** — It supports the ingestion of two data types: Persons (Profiles) and Custom Objects, such as products.
-* **Q: What are the prerequisites for this integration?** — The Marketo Engage instance must be IMS-enabled, the Marketo Engage and Adobe Experience Platform/Journey Optimizer instances must be in the same organization, and the customer must be provisioned with MktoSync: Ingestion Service access.
-* **Q: Which action type do I select when configuring the custom action?** — Select Adobe Marketo Engage as the Action type.
-* **Q: How do I pass values dynamically in the payload?** — For each field, change Constant to Variable.
-* **Q: How do I use the action in a journey?** — For each configured action a Marketo Engage action activity is available in the journey designer palette; drag it onto the canvas and, in the Request parameters section, select the dynamic values configured in the payload.
+* **Which data types does the Marketo Engage custom action support?** It supports the ingestion of Persons (Profiles) and Custom Objects.
+* **What are the prerequisites for the Marketo Engage integration?** The Marketo Engage instance must be IMS-enabled, the Marketo Engage and Adobe Experience Platform/Journey Optimizer instances must be in the same organization, and the customer must be provisioned with MktoSync: Ingestion Service access.
+* **Where do I configure the Marketo Engage custom action?** Select Configurations in the ADMINISTRATION menu section, select Create Action in the Actions section, and select Adobe Marketo Engage as the Action type.
+* **How do I pass payload values dynamically?** For each field, change Constant to Variable.
+* **How do I use the Marketo Engage custom action in a journey?** Drag the custom action onto the journey canvas, enter its label and description, and in the Request parameters section select the Edit icon for each parameter and select the dynamic values configured in the payload.
+
+**Examples:**
+
+* Person payload example (Marketo Engage custom action): `munchkinID` set to `388-KKG-245`, and a `person` object with `priority` set to `normal`, `partitionName` set to `XYZ`, `dedupeFields` with `field1` set to `email` and `field2` set to `firstName`, and an `objects` list with `email`, `firstName` and `lastName`.
+* Custom Object payload example (Marketo Engage custom action): `munchkinID` set to `388-KKG-245`, and a `customObject` object with `priority` set to `normal`, `objectName` set to `products`, and an `objects` list with `email`, `productName`, `productQty` and `priceTotal`.
 
 **Personas:**
 
-* **developer:** Can compose Request and Response payloads for Person and Custom Object data using fields such as munchkinID, email, firstName, lastName, productName, productQty, and priceTotal. Can select dynamic values for Request parameters on the journey canvas. The page states that to pass values dynamically, each field must be changed from Constant to Variable. Where: "Payload syntax".
-* **admin:** Can select Configurations in the ADMINISTRATION menu section and create a custom action by selecting Adobe Marketo Engage as Action type. Can enter the Name and Description, then edit the Request and Response payloads for the action. The page states that the Marketo Engage instance must be IMS-enabled, must be in the same organization as the Adobe Experience Platform/Journey Optimizer instance, and the customer must be provisioned with MktoSync: Ingestion Service access. Where: "Configure the action".
+* **developer:** Can compose a Person payload with a munchkinID and a person object holding priority, partitionName, dedupeFields and objects. Can compose a Custom Object payload with a munchkinID and a customObject object holding priority, objectName and objects. Where: "Payload syntax".
+* **admin:** Can configure the Marketo Engage custom action by selecting Create Action in the Actions section of Configurations and selecting Adobe Marketo Engage as the Action type. The page states that the customer must be provisioned with MktoSync: Ingestion Service access. Where: "FAQ".
 
 **Onboarding:**
 
 * **Level:** Intermediate
 * **First minimal step:** Select Configurations in the ADMINISTRATION menu section.
-* **Success check:** You can now use your custom action on your journey canvas.
+* **Success check:** For each action configured, a Marketo Engage action activity is available in the journey designer palette.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: ffa604d5 -->
+<!-- ai-section-version: 1 | source-hash: 535f482a -->
