@@ -68,3 +68,4 @@ To create a ranking method, follow these steps:
 Your ranking method is now ready to be used in a [selection strategy](../selection-strategies.md) to rank eligible decision items.
 
 
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-ranking-ranking.md}}

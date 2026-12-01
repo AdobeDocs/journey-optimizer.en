@@ -155,3 +155,5 @@ For a deeper dive on Thompson sampling bandits, refer to the following research 
 
 * [An Empirical Evaluation of Thompson Sampling](https://proceedings.neurips.cc/paper/2011/file/e53a0a2978c28872a4505bdb51db06dc-Paper.pdf){target="_blank"}
 * [Analysis of Thompson Sampling for the Multi-armed Bandit Problem](https://proceedings.mlr.press/v23/agrawal12/agrawal12.pdf){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-ranking-auto-optimization-model.md}}

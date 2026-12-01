@@ -404,3 +404,5 @@ To optimize a ranking formula:
 Learn how to use the AI Formula Builder in Adobe Journey Optimizer to create custom offer ranking strategies.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3464446/?learn=on&enablevpops)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-ranking-ranking-formulas.md}}
