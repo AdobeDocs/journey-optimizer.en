@@ -101,3 +101,5 @@ To send in feedback data, you need to create a dataset to collect events and, fo
 * Learn how to create a dataset where the experience events will be collected in [this section](create-dataset.md).
 
 * Learn how to define experience events to send in feedback data in [this section](schema-requirement.md).
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-data-collection-data-collection.md}}

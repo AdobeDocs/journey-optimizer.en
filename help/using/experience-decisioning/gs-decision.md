@@ -87,3 +87,5 @@ Our established feature in Journey Optimizer, Decision Management uses a central
 Decision Management supports the following channels: Email, In-App messaging, Push notifications, Mobile messages, and Direct mail.
 
 ➡️ [Get started with Decision management](../offers/get-started/starting-offer-decisioning.md)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-gs-decision.md}}

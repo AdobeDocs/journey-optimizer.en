@@ -123,3 +123,5 @@ Learn how to use Decisioning to personalize push notifications for your audience
 Learn how to use Decisioning to personalize Mobile messages for your audience.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3479529?quality=12)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-create-decision.md}}

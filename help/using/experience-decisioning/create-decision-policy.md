@@ -392,3 +392,5 @@ For emails, you need to define a placement for the component associated to the d
 Now that you understand how to create a decision policy, you are ready to use it in [!DNL Journey Optimizer] channels to deliver offers.
  
 ➡️ [Learn how to use decision policies in messages](../experience-decisioning/use-decision-policy.md)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-create-decision-policy.md}}

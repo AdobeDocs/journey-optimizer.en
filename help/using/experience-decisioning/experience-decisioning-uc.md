@@ -192,3 +192,5 @@ If the result is conclusive:
 Discover an end-to-end walkthrough showing how to use Decisioning in a code-based experience.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3451100/?learn=on&enablevpops)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-experience-decisioning-uc.md}}

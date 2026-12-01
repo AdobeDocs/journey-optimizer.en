@@ -199,3 +199,5 @@ To use Adobe Experience Platform data in capping rules expressions, follow these
     ![](assets/exd-lookup-capping-attribute.png)
 
 1. Complete the configuration of your capping and rule decision item as usual. [Learn how to set capping rules](../experience-decisioning/items.md#capping)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-aep-data-exd.md}}

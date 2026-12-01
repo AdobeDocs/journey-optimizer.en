@@ -111,3 +111,5 @@ When multiple decision requests arrive at the **exact same millisecond** with th
 The total number of configurations that Decisioning supports cannot exceed 20,000.
 
 The total configuration count is the total number of [capping rules](items.md#capping) that exist in your sandbox.
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-decisioning-guardrails.md}}

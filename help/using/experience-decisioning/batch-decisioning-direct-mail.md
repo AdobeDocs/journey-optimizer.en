@@ -116,3 +116,4 @@ This supports batch decisioning use cases through the direct mail channel with E
 * [Direct mail configuration](../direct-mail/direct-mail-configuration.md) – File routing and channel configuration
 * [Get started with Decisioning](gs-experience-decisioning.md) – Concepts and guardrails
 
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-batch-decisioning-direct-mail.md}}
