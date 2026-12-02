@@ -57,6 +57,14 @@ Each month, [!DNL Adobe Journey Optimizer] delivers usability improvements to ma
 
 >[!ENDSHADEBOX]
 
+## December '26 updates {#dec-26-release-notes}
+
+### Integrations {#dec-26-integrations}
+
+* **Vibes mobile passes integration** - You can now integrate Vibes with Journey Optimizer to deliver mobile passes for Apple Wallet and Google Wallet. Send pass installation links, and use custom channels to deliver personalized pass updates and wallet messages. [Learn more](../integrations/vendor-integration.md#vibes)
+
+  Availability date: December 2, 2026
+
 ## November '26 release notes {#nov-26-release-notes}
 
 ### Journeys {#nov-26-journeys}
