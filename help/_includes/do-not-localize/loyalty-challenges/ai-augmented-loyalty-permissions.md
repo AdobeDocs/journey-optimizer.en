@@ -70,8 +70,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For step-by-step instructions on managing roles, groups, and users: Manage users and roles (administration/permissions.md)
-* For step-by-step instructions on managing roles, groups, and users: Built-in permissions (administration/ootb-permissions.md)
+* For step-by-step instructions on managing roles, groups, and users: [Manage users and roles](/help/using/administration/permissions.md)
+* For step-by-step instructions on managing roles, groups, and users: [Built-in permissions](/help/using/administration/ootb-permissions.md)
 
 **Personas:**
 
@@ -82,7 +82,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Assign an appropriate role to each user who will use the service.
 * **Success check:** The assigned user can perform Loyalty operations and is not denied access to Loyalty service endpoints.
-* **Next:** For step-by-step instructions for managing roles, groups, and users: Manage users and roles (administration/permissions.md); For built-in permissions details for managing roles, groups, and users: Built-in Roles (administration/ootb-permissions.md)
+* **Next:** For step-by-step instructions for managing roles, groups, and users: [Manage users and roles](/help/using/administration/permissions.md); For built-in permissions details for managing roles, groups, and users: [Built-in Roles](/help/using/administration/ootb-permissions.md)
 
 +++
 

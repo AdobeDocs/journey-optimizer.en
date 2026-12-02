@@ -56,13 +56,13 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To configure reward providers, event mappings, product inventory, and exclusions: Learn how to configure loyalty challenges (loyalty-challenges/loyalty-admin.md)
-* To build and configure your first loyalty challenge: Learn how to create challenges (loyalty-challenges/create-challenges.md)
-* To track program KPIs, challenge results, and task-level metrics: Explore Loyalty performance (loyalty-challenges/loyalty-performance.md)
-* To configure Loyalty Challenges permissions: Learn how to configure Loyalty Challenges permissions (loyalty-challenges/loyalty-permissions.md)
-* To confirm a target audience exists before creating a challenge: Learn how to work with audiences (audience/about-audiences.md)
-* To create and manage loyalty challenges with natural language prompts: Coworker skills for loyalty (loyalty-challenges/loyalty-coworker-skills.md)
-* To see Loyalty Challenges in action: interactive demo (loyalty-challenges/loyalty-challenges-demo.md)
+* To configure reward providers, event mappings, product inventory, and exclusions: [Learn how to configure loyalty challenges](/help/using/loyalty-challenges/loyalty-admin.md)
+* To build and configure your first loyalty challenge: [Learn how to create challenges](/help/using/loyalty-challenges/create-challenges.md)
+* To track program KPIs, challenge results, and task-level metrics: [Explore Loyalty performance](/help/using/loyalty-challenges/loyalty-performance.md)
+* To configure Loyalty Challenges permissions: [Learn how to configure Loyalty Challenges permissions](/help/using/loyalty-challenges/loyalty-permissions.md)
+* To confirm a target audience exists before creating a challenge: [Learn how to work with audiences](/help/using/audience/about-audiences.md)
+* To create and manage loyalty challenges with natural language prompts: [Coworker skills for loyalty](/help/using/loyalty-challenges/loyalty-coworker-skills.md)
+* To see Loyalty Challenges in action: [interactive demo](/help/using/loyalty-challenges/loyalty-challenges-demo.md)
 
 **Personas:**
 
@@ -73,8 +73,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Select a challenge type: Standard, Streak, Sequential, or Bring your own data.
 * **Success check:** The challenge is live after you publish it and generate the auto-built journey.
-* **Previous:** Confirm you have the required Loyalty role permissions: Loyalty Challenges permissions (loyalty-challenges/loyalty-permissions.md); Ensure the target audience exists in Adobe Experience Platform: About Adobe Experience Platform audiences (audience/about-audiences.md)
-* **Next:** Build and configure your first loyalty challenge: Create loyalty challenges (loyalty-challenges/create-challenges.md); Track program KPIs, challenge results, and task-level metrics: Explore loyalty performance (loyalty-challenges/loyalty-performance.md)
+* **Previous:** Confirm you have the required Loyalty role permissions: [Loyalty Challenges permissions](/help/using/loyalty-challenges/loyalty-permissions.md); Ensure the target audience exists in Adobe Experience Platform: [About Adobe Experience Platform audiences](/help/using/audience/about-audiences.md)
+* **Next:** Build and configure your first loyalty challenge: [Create loyalty challenges](/help/using/loyalty-challenges/create-challenges.md); Track program KPIs, challenge results, and task-level metrics: [Explore loyalty performance](/help/using/loyalty-challenges/loyalty-performance.md)
 
 +++
 

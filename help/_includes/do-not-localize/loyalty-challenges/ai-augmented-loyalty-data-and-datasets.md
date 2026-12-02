@@ -9,64 +9,65 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page lists the Adobe Experience Platform identities, profile attributes, experience events, audiences, and datasets that Loyalty Challenges requires, and explains how dataset time-to-live affects data retention.
+* **TL;DR:** This page explains which Adobe Experience Platform identities, profiles, events, audiences, and datasets support Loyalty Challenges, and how dataset time-to-live (TTL) affects data retention.
 
 **Intents:**
 
-* Identify which Adobe Experience Platform profile attributes, experience events, audiences, and datasets support Loyalty Challenges.
-* Align the identity namespace used for Loyalty Challenges with how members are identified in profile data.
-* Configure event mappings so marketers can enter custom event values in the task builder.
-* Ingest external loyalty data into Adobe Experience Platform using Sources connectors.
-* Understand how dataset time-to-live affects retention of loyalty-related data.
+* Ingest loyalty data managed in an external rewards platform into Adobe Experience Platform using Sources connectors, then use it in Loyalty Challenges.
+* Align the identity namespace used for Loyalty Challenges with how members are identified in profile data and with the namespace selected in Global settings in the Loyalty configurations menu.
+* Ensure event payloads use the same identity namespace as the Loyalty Challenges configuration so progress can be attributed to the correct profile.
+* Use the Loyalty Details schema field group for standard loyalty attributes on the profile (points, tier, program, status, and related fields).
+* Select Platform audiences when configuring challenge eligibility.
+* Learn how dataset TTL affects the retention of Loyalty Challenges data.
 
 **Glossary:**
 
-* **Loyalty configurations**: the menu where reward fulfillment and event mapping are configured *(product-specific)*
-* **Global settings**: the area within the Loyalty configurations menu where the identity namespace is selected *(product-specific)*
-* **Loyalty Details**: the Experience Platform schema field group that defines the `loyalty` object and its properties (for example `points`, `tier`, `program`, and `status`) *(product-specific)*
-* **Purchase, Spend, Custom event tasks**: task types that depend on experience events ingested into Adobe Experience Platform *(product-specific)*
-* **Dataset time-to-live (TTL)**: controls how long data is retained in the data lake and, when applicable, in the Profile store *(product-specific)*
+* **Loyalty Details schema field group:** The Experience Platform schema field group for standard loyalty attributes on the profile. It defines the `loyalty` object and its properties (for example `points`, `tier`, `program`, and `status`).
+* **Dataset time-to-live (TTL):** Controls how long data is retained in the data lake and, when applicable, in the Profile store.
 
 **Guardrails:**
 
-* Event payloads must use the same identity namespace as the Loyalty Challenges configuration so progress can be attributed to the correct profile.
+* Journey Optimizer applies TTL guardrails to many system-generated datasets. Loyalty-related datasets follow the same Platform retention model for your sandbox.
 
 **Prerequisites and permissions:**
 
-* Matching event mappings (event name, Experience event schema, and field mappings) must be configured in the Loyalty configurations menu before marketers can enter custom event values in the task builder for Custom event tasks.
+* Purchase, Spend, and Custom event tasks depend on experience events ingested into Adobe Experience Platform.
+* For Custom event tasks, matching event mappings (event name, Experience event schema, and field mappings) must be configured in the Loyalty configurations menu before marketers can enter custom event values in the task builder.
 
 **Terminology:**
 
-* Acronym: TTL — Time-to-live
-* Do not confuse: "Loyalty configurations" (menu for reward fulfillment and event mapping) ≠ "Global settings" (sub-area for identity namespace selection)
+* Canonical name: Time-to-live — Acronym: TTL — variants: time-to-live (TTL), dataset TTL
+* Canonical name: Adobe Experience Platform — Acronym: AEP — variants: Experience Platform, Platform
+* Canonical name: Customer Journey Analytics — Acronym: CJA — variants: Adobe Customer Journey Analytics
 
 **FAQ:**
 
-* **Q: Which Experience Platform class do challenge audiences, personalization, and reporting use?** — Profiles in the XDM Individual Profile class.
-* **Q: What schema field group holds standard loyalty attributes on the profile?** — The Loyalty Details field group, which defines the `loyalty` object and properties such as `points`, `tier`, `program`, and `status`.
-* **Q: What must be configured before marketers can enter custom event values for Custom event tasks?** — Matching event mappings (event name, Experience event schema, and field mappings) in the Loyalty configurations menu.
-* **Q: How can external loyalty or rewards data be used in Loyalty Challenges?** — Ingest it into Adobe Experience Platform using Sources connectors.
-* **Q: How does dataset TTL affect Loyalty Challenges?** — Dataset time-to-live controls how long operational and reporting data is retained in the data lake and, when applicable, in the Profile store. Journey Optimizer applies TTL guardrails to many system-generated datasets, and loyalty-related datasets follow the same Platform retention model for your sandbox.
+* **Which loyalty and rewards connectors are listed in Journey Optimizer documentation?** The listed connectors include Talon.One, Capillary, Kobie, and LAVA.
+* **Which profile class do challenge audiences, personalization, and reporting use?** They use profiles in the XDM Individual Profile class.
+* **What do Loyalty performance dashboards use?** Loyalty performance dashboards use Adobe Customer Journey Analytics.
+* **Where does Loyalty Challenges store its data?** Loyalty Challenges stores operational and reporting data in Adobe Experience Platform datasets, including event and personalization-related datasets created for your program.
+* **How can I adjust retention for my organization?** Organization-level loyalty configuration can include archive and retention settings (for example, archive duration) managed through the Loyalty metadata service. Coordinate with your Adobe administrator if you need to adjust retention for your organization.
+* **Where are the REST endpoints and authentication for Loyalty Challenges documented?** See the Loyalty challenge metadata API reference and the Loyalty challenge state API reference.
 
 **Related pages:**
 
-* For configuring loyalty challenges and event mappings: Learn how to configure loyalty challenges (loyalty-challenges/loyalty-admin.md)
-* For connector onboarding and end-to-end setup: Get started with sources connectors (data/get-started-sources.md)
-* For selecting audiences when configuring challenge eligibility: audiences (audience/about-audiences.md)
-* For exploring loyalty performance dashboards: Explore Loyalty performance (loyalty-challenges/loyalty-performance.md)
-* For dataset retention guardrails: Datasets Time-to-live (TTL) guardrails in Journey Optimizer (data/datasets-ttl.md)
+* To configure reward fulfillment and event mapping: [Learn how to configure loyalty challenges](/help/using/loyalty-challenges/loyalty-admin.md)
+* To configure event mappings for Custom event tasks: [Learn how to configure event mappings](/help/using/loyalty-challenges/loyalty-admin.md#event-mappings)
+* For connector onboarding and end-to-end setup: [Get started with sources connectors](/help/using/data/get-started-sources.md)
+* For the Platform audiences selected for challenge eligibility: [Get started with audiences](/help/using/audience/about-audiences.md)
+* For Loyalty performance dashboards: [Explore Loyalty performance](/help/using/loyalty-challenges/loyalty-performance.md)
+* For TTL guardrails on Journey Optimizer datasets: [Datasets Time-to-live (TTL) guardrails in Journey Optimizer](/help/using/data/datasets-ttl.md)
 
 **Personas:**
 
-* **admin:** Can coordinate with the Adobe administrator to adjust organization-level archive and retention settings managed through the Loyalty metadata service. The page states that dataset time-to-live controls how long data is retained in the data lake and, when applicable, in the Profile store. Where: "Dataset time-to-live (TTL)".
-* **developer:** Can use the Loyalty Details schema field group, which defines the loyalty object and properties such as points, tier, program, and status. Can configure event mappings (event name, Experience event schema, and field mappings) in the Loyalty configurations menu for Custom event tasks, before marketers enter custom event values in the task builder. The page states that event payloads must use the same identity namespace as the Loyalty Challenges configuration so progress can be attributed to the correct profile. Where: "Experience events".
+* **admin:** Can review the TTL guardrails that Journey Optimizer applies to many system-generated datasets. Can coordinate with the Adobe administrator to adjust retention for the organization. The page states that loyalty-related datasets follow the same Platform retention model for the sandbox. Where: "Dataset time-to-live (TTL)".
+* **developer:** Can use the Loyalty Details schema field group, which defines the `loyalty` object and its properties, for example `points`, `tier`, `program`, and `status`. Can align the identity namespace used for Loyalty Challenges with how members are identified in profile data. Can align it with the namespace selected in Global settings in the Loyalty configurations menu. Where: "Profile attributes".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** Configure reward fulfillment and event mapping in the Loyalty configurations menu.
-* **Success check:** Marketers can enter custom event values in the task builder.
+* **First minimal step:** Align the identity namespace you use for Loyalty Challenges with how members are identified in your profile data.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 56b9bb02 -->
+<!-- ai-section-version: 1 | source-hash: 8b9c2060 -->

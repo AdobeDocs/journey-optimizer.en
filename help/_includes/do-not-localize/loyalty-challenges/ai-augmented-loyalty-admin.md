@@ -59,16 +59,12 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For focused guidance on reward definition design and payload strategy: Reward Definition guide (loyalty-challenges/reward-definition-guide.md)
-* For configuring challenge rewards after a reward provider is created: Learn how to configure challenge rewards (loyalty-challenges/create-challenges.md)
-* For creating Bring your own data challenges: Learn how to create Bring your own data challenges (loyalty-challenges/create-challenges.md)
-* For focused guidance on transformer authoring: Event Transformer guide (loyalty-challenges/event-transformer-guide.md)
-* For writing custom JSONata mapping expressions: Learn how to write JSONata expressions (loyalty-challenges/event-transformer-guide.md)
-* For creating Custom event tasks that reference event mappings: Learn how to create tasks (loyalty-challenges/create-tasks.md)
-* For configuring eligible items using product inventory groups: Learn how to create tasks (loyalty-challenges/create-tasks.md)
-* For defining eligible items and exclusions on tasks: Learn how to define eligible items and exclusions on tasks (loyalty-challenges/create-tasks.md)
-* For background on loyalty data and datasets: Loyalty data and datasets (loyalty-challenges/loyalty-data-and-datasets.md)
-* For more information about loyalty insights and performance monitoring: Explore loyalty performance (loyalty-challenges/loyalty-performance.md)
+* For focused guidance on reward definition design and payload strategy: [Reward Definition guide](/help/using/loyalty-challenges/reward-definition-guide.md)
+* For configuring challenge rewards after a reward provider is created: [Learn how to configure challenge rewards](/help/using/loyalty-challenges/create-challenges.md)
+* For focused guidance on transformer authoring: [Event Transformer guide](/help/using/loyalty-challenges/event-transformer-guide.md)
+* For creating Custom event tasks that reference event mappings: [Learn how to create tasks](/help/using/loyalty-challenges/create-tasks.md)
+* For background on loyalty data and datasets: [Loyalty data and datasets](/help/using/loyalty-challenges/loyalty-data-and-datasets.md)
+* For more information about loyalty insights and performance monitoring: [Explore loyalty performance](/help/using/loyalty-challenges/loyalty-performance.md)
 
 **Personas:**
 
@@ -79,8 +75,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Select the Loyalty configurations menu from the left navigation to open the configuration interface.
 * **Success check:** The interface is organized into tabs: Global settings, Performance settings, Reward providers, Event mapping, Product inventory, and Exclusions.
-* **Previous:** For background on loyalty data and datasets before configuring performance settings: Loyalty data and datasets (loyalty-challenges/loyalty-data-and-datasets.md)
-* **Next:** After creating a reward provider, configure challenge rewards: Create loyalty challenges (loyalty-challenges/create-challenges.md); After uploading product inventory, reference groups when creating tasks: Create tasks for loyalty challenges (loyalty-challenges/create-tasks.md)
+* **Previous:** For background on loyalty data and datasets before configuring performance settings: [Loyalty data and datasets](/help/using/loyalty-challenges/loyalty-data-and-datasets.md)
+* **Next:** After creating a reward provider, configure challenge rewards: [Create loyalty challenges](/help/using/loyalty-challenges/create-challenges.md); After uploading product inventory, reference groups when creating tasks: [Create tasks for loyalty challenges](/help/using/loyalty-challenges/create-tasks.md)
 
 +++
 
