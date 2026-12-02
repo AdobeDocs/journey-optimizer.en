@@ -33,6 +33,8 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## December 2026 {#december-2026}
 
+* The **Access & manage campaigns** page now explains where to follow the audience export and delivery jobs of Action campaigns that target a batch audience: the **Job schedules** view in Adobe Experience Platform. [Read more](../campaigns/manage-campaigns.md#statuses)
+
 * The **Work with AI**, **Get started with access control**, and **Permission levels** pages now state that administrators control who can use Coworker, and that Coworker respects your [!DNL Journey Optimizer] permissions. [Read more](../start/ai-features.md#about-cx-coworker)
 
 ## November 2026 {#november-2026}

@@ -82,6 +82,7 @@ For complete understanding, this information should be combined with the documen
 * To work with folders, tags and bulk actions: [Learn how to work with folders](/help/using/start/search-filter-categorize.md)
 * For the current release status of folders: [Journey Optimizer release cycle](/help/using/rn/releases.md)
 * To subscribe to campaign lifecycle system alerts: [Set up alerts](/help/using/reports/alerts.md)
+* To view the details and job runs of Action campaigns that target a batch audience, such as audience export and delivery jobs: [Job schedule details (Adobe Experience Platform)](https://experienceleague.adobe.com/en/docs/experience-platform/run-and-operate/job-schedules/job-schedules-details#campaign-details)
 * To add a campaign to a package and export it to another sandbox: [Export campaigns to other sandboxes](/help/using/configuration/copy-objects-to-sandbox.md)
 * To use Back to draft on an Orchestrated campaign: [Learn more about reverting campaigns](/help/using/orchestrated/start-monitor-campaigns.md)
 * For campaigns In review that wait for approval: [Approval workflows](/help/using/test-approve/gs-approval.md)

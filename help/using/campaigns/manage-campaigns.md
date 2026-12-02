@@ -164,6 +164,10 @@ Each campaign moves through a lifecycle that is reflected by its status in the i
 >
 >For Action and API-triggered campaigns, the "Open draft version" icon next to a **[!UICONTROL Live]** or **[!UICONTROL Scheduled]** status indicates that a new version has been created and has not been activated yet.
 
+>[!NOTE]
+>
+>For Action campaigns that target a batch audience, you can follow the audience export and delivery jobs, and check their details and runs, in the Adobe Experience Platform **Job schedules** view. [Learn about job schedule details](https://experienceleague.adobe.com/en/docs/experience-platform/run-and-operate/job-schedules/job-schedules-details#campaign-details){target="_blank"}
+
 ### Error indicators {#error-indicators}
 
 When an error occurs within one of your campaigns, a warning icon appears alongside the campaign's status. Click on it to display information regarding the alert. These alerts may occur in various situations, such as when the campaign message has not been published or if the chosen configuration is incorrect.
@@ -267,7 +271,7 @@ The campaign is created and added to the campaign list.
 
 * **Advanced features** - [Approval workflows](../test-approve/gs-approval.md) | [Conflict management & prioritization](../conflict-prioritization/gs-conflict-prioritization.md) | [Frequency capping by channel](../conflict-prioritization/channel-capping.md) | [Priority scores](../conflict-prioritization/priority-scores.md) | [Export campaigns to other sandboxes](../configuration/copy-objects-to-sandbox.md)
 
-* **Monitoring & optimization** - [Campaign reports (CJA)](../reports/campaign-global-report-cja.md) | [Set up alerts](../reports/alerts.md)
+* **Monitoring & optimization** - [Campaign reports (CJA)](../reports/campaign-global-report-cja.md) | [Set up alerts](../reports/alerts.md) | [Job schedules (Adobe Experience Platform)](https://experienceleague.adobe.com/en/docs/experience-platform/run-and-operate/job-schedules/job-schedules-details#campaign-details){target="_blank"}
 
 * **Organization** - [Work with tags](../start/search-filter-categorize.md) | [Manage permissions](../administration/ootb-product-profiles.md)
 
