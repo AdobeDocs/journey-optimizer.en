@@ -78,7 +78,7 @@ Refer to the following sections to configure the Web SDK tag extension according
 
 1. Select **[!UICONTROL Keep Changes]** to save the event configuration.
 
-1. You now need to add an action to the rule that you created, in the [!DNL Actions] section, select **[!UICONTROL Add]**.
+1. You now need to add an action to the rule that you created. In the [!DNL Actions] section, select **[!UICONTROL Add]**.
     
     Use the following **[!UICONTROL Action]** settings:
 

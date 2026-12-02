@@ -72,7 +72,7 @@ Once your in-app message has been defined, you can preview it using either simul
 
 Detailed information on how to select test profiles and preview your content is available in the [Content Management](../content-management/preview-test.md) section.
 
-## Review and activate your In-app notification{#in-app-review}
+## Review and activate your In-app notification {#in-app-review}
 
 >[!IMPORTANT]
 >

@@ -67,7 +67,7 @@ To set up your Web In-app channel, follow the steps below:
 
 ## Define your Web In-app message campaign {#configure-inapp}
 
-1. From the **[!UICONTROL Properties]** section, enter the **[!UICONTROL Title]** and the **[!UICONTROL Description]** description.
+1. From the **[!UICONTROL Properties]** section, enter the **[!UICONTROL Title]** and the **[!UICONTROL Description]**.
 
 1. To assign custom or core data usage labels to the In-app message, select **[!UICONTROL Manage access]**. [Learn more](../administration/object-based-access.md).
 
@@ -124,7 +124,7 @@ To set up your Web In-app channel, follow the steps below:
     * **[!UICONTROL Everytime]**: Always show the message when the events selected in the **[!UICONTROL Show message if]** section occur.
     * **[!UICONTROL Once]**: Only show this message the first time the events selected in the **[!UICONTROL Show message if]** section occur.
     * **[!UICONTROL Until click through]**: Show this message when the events selected in the **[!UICONTROL Show message if]** section occur until an interact event is sent by the SDK with an action of "clicked".
-    * **[!UICONTROL X number of times]**: Show this message X time.
+    * **[!UICONTROL X number of times]**: Show this message X times.
 
 1. If needed, choose which **[!UICONTROL Day of the week]** or **[!UICONTROL Time of day]** the In-app message will be displayed.
 

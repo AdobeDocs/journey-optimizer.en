@@ -9,60 +9,70 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to create a Web In-app message campaign in Adobe Journey Optimizer, from configuring the Web In-app channel to defining the audience, triggers, frequency, and content.
+* **TL;DR:** This page explains how to create a Web In-app message campaign in Adobe Journey Optimizer, from configuring the Web In-app channel to defining the audience, triggers, and content.
 
 **Intents:**
 
-* Configure the Web In-app channel by installing the Web SDK tag extension, customizing triggers, and creating a Web In-app configuration
-* Create a Web In-app message campaign and choose a Scheduled or API-triggered execution type
-* Define campaign properties, select an audience, and choose an Identity namespace
-* Create a content experiment to test treatments against a target audience
-* Edit triggers using Sent data to Platform or Manual trigger, add conditions, and apply traits
-* Set the message display frequency and schedule, then start designing content
+* Set up the Web In-app channel by installing the Web SDK tag extension, customizing triggers, and creating a Web In-app configuration.
+* Create a campaign with the Scheduled or API-triggered execution type and choose In-app message from the Actions drop-down.
+* Define the campaign properties, the audience to target, and the identity namespace used to identify the individuals from the selected audience.
+* Choose the events and criteria that trigger the Web In-app message, using conditions, traits, and groups.
+* Choose the frequency of the trigger, and if needed the Day of the week or Time of day when the In-app message is displayed.
+* Configure the campaign schedule and design the Web In-app message content.
 
 **Glossary:**
 
-* **Web In-app message campaign**: A campaign created in Journey Optimizer, from configuring the Web In-app channel to defining the audience, triggers, and content *(product-specific)*
-* **Sent data to Platform**: A Platform-package trigger fired when the mobile app issues an edge experience event to send data to Adobe Experience Platform, usually the sendEvent API call from the AEP Edge extension *(product-specific)*
-* **Manual trigger**: A Manual-package trigger defined by two associated data elements, a key (a constant defining the data set) and a value (a variable belonging to the set) *(product-specific)*
-* **Trait**: An And-condition refinement; available traits are XDM event type and XDM value *(product-specific)*
-* **Content experiment**: A configuration where you create treatments to measure performance and identify the best option for your target audience *(product-specific)*
-* **Identity namespace**: The namespace chosen to identify individuals from the selected audience *(product-specific)*
+* **Sent data to Platform** *(product-specific)*: A trigger of the Platform package, triggered when the website issues an Experience Event to send data to Adobe Experience Platform, usually the sendEvent command from the Web SDK.
+* **Manual trigger** *(product-specific)*: A trigger of the Manual package with two associated data elements: a key, which is a constant that defines the data set (for example gender, color, price), and a value, which is a variable that belongs to the set (for example male/female, green, 100).
+* **XDM event type** *(product-specific)*: A trait of the Platform package, triggered when the specified Event type is met.
+* **XDM value** *(product-specific)*: A trait of the Platform package, triggered when the specified XDM value is met.
+* **Rule builders**: Rule builders enable users to specify criteria and values that, when met, trigger a set of actions, such as sending an in-app message.
+* **Everytime** *(product-specific)*: A trigger frequency that always shows the message when the events selected in the Show message if section occur.
+* **Once** *(product-specific)*: A trigger frequency that only shows the message the first time the events selected in the Show message if section occur.
+* **Until click through** *(product-specific)*: A trigger frequency that shows the message when the events selected in the Show message if section occur, until an interact event is sent by the SDK with an action of "clicked".
+* **X number of times** *(product-specific)*: A trigger frequency that shows the message X times.
 
 **Guardrails:**
 
-* Install the Web SDK tag extension to support Web In-app Messaging.
-* Web In-app Messaging supports two types of triggers: Sent data to platform and Manual triggers.
-* You choose the campaign execution type: Scheduled or API-triggered.
-* Campaigns are executed on a specific date or on a recurring frequency, configured through the Schedule.
+* Custom upload (CSV) audiences are not supported for in-app messages.
 
 **Terminology:**
 
-* Canonical name: Web In-app message campaign — Acronym: n/a — variants: Web In-app message
-* Do not confuse: "Sent data to Platform" (Platform-package trigger) ≠ "Manual trigger" (Manual-package trigger using key/value data elements)
-* Do not confuse: "Or" condition (adds more Triggers to expand the rule) ≠ "And" condition (adds a custom Trait to fine-tune the rule)
+* Canonical name: Web In-app message
+* Canonical name: Experience Data Model — Acronym: XDM — variants: XDM
+* Canonical name: Adobe Experience Platform — Acronym: AEP — variants: Platform
 
 **FAQ:**
 
-* **Q: What are the two Web In-app trigger types?** — Sent data to platform and Manual triggers.
-* **Q: What campaign execution types can I choose?** — Scheduled or API-triggered.
-* **Q: What frequency options are available for the trigger?** — Everytime, Once, Until click through, and X number of times.
-* **Q: How do I identify individuals from my selected audience?** — Choose a namespace in the Identity namespace field.
-* **Q: What traits can I add with the And condition?** — XDM event type and XDM value.
-* **Q: How do I start designing the message content?** — Use the Edit content button after configuring the campaign.
+* **Which types of triggers does Web In-app Messaging support?** Web In-app Messaging supports two types of triggers: Sent data to Platform and Manual triggers.
+* **Which campaign execution types can I choose for a Web In-app message campaign?** You can choose Scheduled or API-triggered.
+* **Can I target a custom upload (CSV) audience with an in-app message?** No. Custom upload (CSV) audiences are not supported for in-app messages.
+* **How can I make the trigger consider multiple events or criteria?** Select Add condition. Choose the Or condition to add more Triggers and expand the rule, or the And condition to add a custom Trait and fine-tune the rule. Select Make group to group triggers together.
+* **How often is the Web In-app message shown when it is active?** It depends on the trigger frequency you choose: Everytime, Once, Until click through, or X number of times.
+* **Can I change the App configuration settings from the campaign?** Yes. In the Action menu, you can make changes to the settings previously configured as App configuration if necessary, or update your rule by selecting Edit Rule.
+
+**Related pages:**
+
+* To create or choose your Web In-app configuration: [In-app configuration](/help/using/in-app/inapp-configuration.md)
+* To learn about campaign types and configure the campaign schedule: [Work with Action campaigns](/help/using/campaigns/create-campaign.md)
+* To assign custom or core data usage labels with Manage access: [Object level access control](/help/using/administration/object-based-access.md)
+* To define the audience to target from the available Adobe Experience Platform audiences: [Get started with audiences](/help/using/audience/about-audiences.md)
+* For the custom upload (CSV) audience limitation: [Audience activation in Journey Optimizer](/help/using/audience/target-audiences.md)
+* To choose the identity namespace: [Configure a unitary event](/help/using/event/about-creating.md)
+* To configure a content experiment and create treatments: [Create a content experiment](/help/using/content-management/content-experiment.md)
+* To design the Web In-app message content: [Design your In-app content](/help/using/in-app/design-in-app.md)
+* To test and send the message: [Test and send your In-app message](/help/using/in-app/send-in-app.md)
+* For reporting: [In-app report](/help/using/reports/campaign-global-report-cja-inapp.md)
 
 **Personas:**
 
-* **marketer:** Can enter the Title and Description, select the audience, and choose the Identity namespace to identify individuals. Can select Create experiment to configure a content experiment, edit triggers with Sent data to Platform or Manual trigger, and set the trigger frequency. The page states that Custom upload (CSV) audiences are not supported for in-app messages. Where: "Define your Web In-app message campaign".
+* **marketer:** Can create a Web In-app message campaign with the Scheduled or API-triggered execution type and choose In-app message from the Actions drop-down. Can enter the Title and the Description in the Properties section. Can select an audience from the Audience tab and choose the Identity namespace used to identify the individuals from the selected audience. Can select Edit triggers to choose the events and criteria that will trigger the message, and use Add condition, Or, And and Make group. Can choose Everytime, Once, Until click through or X number of times as the frequency of the trigger. Can choose, if needed, which Day of the week or Time of day the In-app message will be displayed. Can access the Content tab to start designing the Web In-app message. The page states that custom upload (CSV) audiences are not supported for in-app messages. Where: "Define your Web In-app message campaign".
 
 **Onboarding:**
 
 * **Level:** Beginner
 * **First minimal step:** Install the Web SDK tag extension to support Web In-app Messaging.
-* **Success check:** You can find the settings previously configured as App configuration in the Action menu.
-* **Previous:** Setting up the Web In-app channel before creating a campaign: In-app channel prerequisites and configuration (in-app/inapp-configuration.md)
-* **Next:** Testing and sending the In-app notification after creating it: Check and send your In-app notification (in-app/send-in-app.md); Viewing the campaign report after sending the In-app message: Campaign report (reports/campaign-global-report-cja-inapp.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: fd20639f -->
+<!-- ai-section-version: 1 | source-hash: 15b7852a -->

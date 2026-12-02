@@ -9,60 +9,83 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to create an In-app message in Adobe Journey Optimizer and add it to a journey or a campaign, including configuring triggers, traits, and display frequency.
+* **TL;DR:** This page explains how to create an In-app message in Adobe Journey Optimizer and add it to a journey or a campaign, including configuring triggers and display frequency.
 
 **Intents:**
 
-* Add an In-app message to a journey using an Action activity with the In-app channel selected
-* Add an In-app message to a campaign after choosing a Scheduled or API-triggered campaign type
-* Select or create an in-app configuration and edit the message content
-* Edit triggers, add conditions with Or/And, and refine rules with traits
-* Set the display frequency for when the In-app message is active
-* Add one or more inbound actions to the in-app message
+* Add an In-app message to a journey with an Action activity that has In-app selected as the action type.
+* Add an In-app message to a Scheduled - Marketing or API-triggered - Marketing/Transactional campaign.
+* Choose the events and criteria that trigger an In-app message with Edit triggers, using Add condition, the Or and And conditions, and Make group.
+* Choose the display frequency of an In-app message: Everytime, Once, Until click through or X number of times.
+* Enable Re-evaluate before display to fetch the latest campaign data from the server before the In-app message is shown.
+* Add one or more inbound actions to an In-app message in a journey with Add action.
 
 **Glossary:**
 
-* **In-app channel**: The channel selected as the action type (In-app) in the Action activity of a journey *(product-specific)*
-* **Wait activity (auto)**: A 3-days Wait activity automatically added after an Action activity with the In-app channel so in-app messages have proper timing before profiles reach the end of their journey *(product-specific)*
-* **Sent data to Platform**: A trigger fired when the mobile app issues an edge experience event to send data to Adobe Experience Platform, usually the sendEvent API call from the AEP Edge extension *(product-specific)*
-* **Trait**: An And-condition refinement drawn from packages such as Device info, Application lifecycle, and Places *(product-specific)*
-* **Scheduled - Marketing campaign**: A campaign executed immediately or on a specified date, configured and executed from the user interface, aimed at marketing messages *(product-specific)*
-* **API-triggered - Marketing/Transactional campaign**: A campaign executed using an API call, aimed at marketing or transactional messages sent following an action performed by an individual *(product-specific)*
+* **Trigger** *(product-specific)*: The event that launches the check, such as the app opening or a button click (the "when"). Triggers are grouped in packages such as Platform, Core tracking, Application lifecycle and Places.
+* **Trait** *(product-specific)*: A filter, that is, a condition that must be satisfied before the In-app message displays, such as "the loyalty level of the user is Gold" (the "if"). Traits are added with the And condition.
+* **Re-evaluate before display** *(product-specific)*: An option that fetches the latest campaign data from the server before the message is shown. The SDK verifies that the campaign is still active and that its targeting rules have not changed, so users do not see outdated content or messages from closed campaigns.
+* **Everytime**: A frequency setting that always shows the message when the events selected in the Show message if section occur.
+* **Once**: In a journey, the message appears only once per user session and stays visible across all windows or activities until closed; to limit it to a certain screen or make it dismiss automatically, use custom logic with the messaging delegate. In a campaign, the message is shown only the first time the events selected in the Show message if section occur.
+* **Until click through**: A frequency setting that shows the message when the events selected in the Show message if section occur until an interact event is sent by the SDK with an action of "clicked".
+* **X number of times**: A frequency setting that shows the message X times. In a journey, the number of times is entered in the Times to display field.
+* **Scheduled - Marketing** *(product-specific)*: A campaign type that executes the campaign immediately or on a specified date. Scheduled campaigns are aimed at sending marketing messages and are configured and executed from the user interface.
+* **API-triggered - Marketing/Transactional** *(product-specific)*: A campaign type that executes the campaign using an API call. API-triggered campaigns are aimed at sending either marketing or transactional messages, that is, messages sent out following an action performed by an individual, such as a password reset or a cart purchase.
 
 **Guardrails:**
 
-* Legacy native channel activities (Email, Push, Mobile message, In-app, Web, Code-based experience, and Content Card) are deprecated as of the March 2026 release; existing journeys using these activities continue to work without any changes and no migration is required.
-* In a journey, a 3-days Wait activity is automatically added after the Action activity with the In-app channel, because in-app messages displayed to a profile automatically expire when the profile reaches the end of their journey.
 * In-app messages are not impacted by the user's choice to opt-in or opt-out of push notifications at the operating system.
-* To show an in-app message shortly after a push notification, a Wait activity is recommended; typically a 5–15 minute wait is recommended, though exact times vary with payload complexity and personalization needs.
+* When a profile reaches the end of their journey, any in-app messages displayed to them automatically expire. A 3-day Wait activity is automatically added after the Action activity with In-app selected, to ensure proper timing.
+* In a journey, frequency settings also apply to test profiles after the journey is published.
+* Custom upload (CSV) audiences are not supported for in-app messages.
+* Legacy native channel activities (Email, Push, Mobile message, In-app, Web, Code-based experience, and Content Card) are deprecated as of the March 2026 release. Existing journeys that use these activities continue to work without any changes, and no migration is required.
 
 **Terminology:**
 
-* Canonical name: In-app message — Acronym: n/a
-* Do not confuse: "Show every time" / "Show once" / "Show until click through" (journey frequency options) ≠ "Everytime" / "Once" / "Until click through" / "X number of times" (campaign frequency options)
-* Do not confuse: "Or" condition (adds more Triggers to expand the rule) ≠ "And" condition (adds Traits to fine-tune the rule)
+* Canonical name: Adobe Experience Platform — Acronym: AEP — variants: Platform
+* Canonical name: Point of Interest — Acronym: POI
 
 **FAQ:**
 
-* **Q: Where can I add an In-app message?** — In a campaign or in a journey.
-* **Q: Are the legacy native channel activities, such as In-app, still usable?** — They are deprecated as of the March 2026 release, but existing journeys using them continue to work without changes and no migration is required.
-* **Q: Why is a Wait activity added automatically in a journey?** — In-app messages expire when a profile reaches the end of their journey, so a 3-days Wait activity is added after the Action activity with the In-app channel to ensure proper timing.
-* **Q: Do OS push opt-out settings affect in-app messages?** — No; In-app messages are not impacted by the user's choice to opt-in or opt-out of push notifications at the operating system.
-* **Q: What campaign types can send an In-app message?** — Scheduled - Marketing (executed immediately or on a specified date) and API-triggered - Marketing/Transactional (executed using an API call).
-* **Q: How do I add more than one action to my in-app message?** — Click the Add action button to add one or more inbound actions.
+* **Are In-app messages affected by the push notification opt-in or opt-out at the operating system?** No. In-app messages are not impacted by the user's choice to opt-in or opt-out of push notifications at the operating system.
+* **Why is a Wait activity added after the In-app message in a journey?** Any in-app messages displayed to a profile automatically expire when the profile reaches the end of the journey, so a 3-day Wait activity is automatically added to ensure proper timing.
+* **Can a Custom upload (CSV) audience be used for in-app messages?** No. Custom upload (CSV) audiences are not supported for in-app messages.
+* **What is the difference between a trigger and a trait?** A trigger is the event that launches the check (the "when"). A trait is a condition that must be satisfied before the message displays (the "if"), added with the And condition.
+* **Do frequency settings apply to test profiles?** In a journey, frequency settings also apply to test profiles after the journey is published.
+* **How long should I wait after a push notification before showing an in-app message?** Use a Wait activity to allow the in-app message payload time to propagate. Typically a 5–15 minute wait is recommended, but exact times can vary depending on payload complexity and personalization needs.
+
+**Best practices:**
+
+* Recommendation: Enable Re-evaluate before display for time-sensitive campaigns.
+* Recommendation: To show an in-app message shortly after sending a push notification, use a Wait activity. Typically a 5–15 minute wait is recommended, but exact times can vary depending on payload complexity and personalization needs.
+
+**Related pages:**
+
+* To learn more about adding the Action activity to a journey: [Action activity](/help/using/building-journeys/journey-action.md)
+* For the Wait activity automatically added after the In-app message: [Wait activity](/help/using/building-journeys/wait-activity.md#auto-wait-node)
+* To select or create the in-app configuration: [In-app configuration](/help/using/in-app/inapp-configuration.md)
+* To create the In-app content and choose triggers: [Design In-app message](/help/using/in-app/design-in-app.md)
+* To add one or more inbound actions to the In-app message: [Add multiple inbound actions](/help/using/delivery/multiple-inbound-actions.md)
+* To complete the journey flow with additional actions or events: [Get started with journey activities](/help/using/building-journeys/about-journey-activities.md)
+* To create, configure and publish a journey: [Create your first journey](/help/using/building-journeys/journey-gs.md)
+* To assign custom or core data usage labels with Manage access: [Object level access control](/help/using/administration/object-based-access.md)
+* To define the audience to target from Adobe Experience Platform audiences: [Get started with audiences](/help/using/audience/about-audiences.md)
+* For audience guardrails, including Custom upload (CSV) audiences: [Audience activation in Journey Optimizer, Guardrails & limitations](/help/using/audience/target-audiences.md#guardrails)
+* To choose the identity namespace: [Configure a unitary event, Select the identity type](/help/using/event/about-creating.md#select-the-namespace)
+* To configure a content experiment and create treatments: [Create a content experiment](/help/using/content-management/content-experiment.md)
+* To create, configure and activate a campaign: [Get started with campaigns](/help/using/campaigns/get-started-with-campaigns.md)
+* To test and send the In-app message: [Test and send your In-app message](/help/using/in-app/send-in-app.md)
+* For In-app reporting: [In-app report](/help/using/reports/campaign-global-report-cja-inapp.md)
 
 **Personas:**
 
-* **marketer:** Can add an In-app message to a journey using the Action activity with the In-app action type selected. Can also add an In-app message to a Scheduled - Marketing campaign or an API-triggered - Marketing/Transactional campaign. Can edit triggers with Or and And conditions, add traits, and set the display frequency for the message. Where: "Create an In-app message".
+* **marketer:** Can add an In-app message to a journey with an Action activity that has In-app selected as the action type, or to a campaign. Can choose the events and criteria that trigger the message with Edit triggers, using Add condition, the Or and And conditions, and Make group. Can choose Everytime, Once, Until click through or X number of times as the frequency of the trigger. Can enable Re-evaluate before display to fetch the latest campaign data from the server before the message is shown. Can add one or more inbound actions to an In-app message in a journey with Add action. The page states that Custom upload (CSV) audiences are not supported for in-app messages. Where: "Create an In-app message".
 
 **Onboarding:**
 
 * **Level:** Beginner
-* **First minimal step:** Drag and drop an Action activity from the Actions section of the palette, then select In-app as the action type.
-* **Success check:** The In-app action is configured on the journey canvas, and a 3-days Wait activity is added automatically after it.
-* **Previous:** Creating your first journey before adding an In-app action to it: Create your first journey (building-journeys/journey-gs.md)
-* **Next:** Designing the content of the In-app message after creating the configuration: Design your In-app content (in-app/design-in-app.md); Testing and sending the In-app notification after it is created: Check and send your In-app notification (in-app/send-in-app.md)
+* **First minimal step:** Open your journey, then add an Action activity and select In-app as the action type.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 5b3100ff -->
+<!-- ai-section-version: 1 | source-hash: 966c120c -->

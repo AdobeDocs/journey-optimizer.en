@@ -65,7 +65,7 @@ Use Journey Optimizer to create In-app notifications, and configure experience o
 <a href="create-in-app.md">
 <img alt="Lead" src="../assets/do-not-localize/inapp-create.jpeg">
 </a>
-<div><a href="create-in-app.md"><strong>Create an In-app message</strong>
+<div><a href="create-in-app.md"><strong>Create an In-app message</strong></a>
 </div>
 <p>
 </td>

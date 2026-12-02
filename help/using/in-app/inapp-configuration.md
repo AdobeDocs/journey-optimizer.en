@@ -73,7 +73,7 @@ Once done, you can create, configure and send your first In-app message. Learn h
 
 For the In-app messages to be delivered correctly, the following settings must be defined:
 
-* In the [Adobe Experience Platform Data Collection](https://experienceleague.adobe.com/docs/experience-platform/edge/datastreams/overview.html){target="_blank"}, make sure you have a datastream defined such as under the **[!UICONTROL Adobe Experience Platform]** service you have the Adobe Experience Platform Edge and **[!UICONTROL Adobe Journey Optimizer]** option enabled.
+* In the [Adobe Experience Platform Data Collection](https://experienceleague.adobe.com/docs/experience-platform/edge/datastreams/overview.html){target="_blank"}, make sure you have a datastream defined such that under the **[!UICONTROL Adobe Experience Platform]** service you have the Adobe Experience Platform Edge and **[!UICONTROL Adobe Journey Optimizer]** option enabled.
 
     This ensures that the Journey Optimizer inbound events are correctly handled by the Adobe Experience Platform Edge. [Learn more](https://experienceleague.adobe.com/docs/experience-platform/edge/datastreams/configure.html){target="_blank"}
     
@@ -111,7 +111,7 @@ To create an In-app configuration in Journey Optimizer, follow these steps:
 
     >[!NOTE]
     >
-    > Names must begin with a letter (A-Z). Names can only contain alpha-numeric characters. You can also use underscore `_`, dot `.` and hyphen `-` characters.
+    > Names must begin with a letter (A-Z). Names can only contain alphanumeric characters. You can also use underscore `_`, dot `.` and hyphen `-` characters.
 
 1. To assign custom or core data usage labels to the configuration, you can select **[!UICONTROL Manage access]**. [Learn more about Object Level Access Control (OLAC)](../administration/object-based-access.md).
 
@@ -165,7 +165,7 @@ You can now select your configuration when creating your In-app message.
 
 ## Reporting prerequisites {#experiment-prerequisites}
 
-To enable reporting for In-app channel, you need to make sure the [dataset](../data/get-started-datasets.md) used in your In-app implementation [datastream](https://experienceleague.adobe.com/docs/experience-platform/datastreams/overview.html){target="_blank"} is also included in your reporting configuration. In other words, when configuring reporting, if you add a dataset that is not present in your app datastream, app data will not display in your reports. Learn how to add datasets for reporting in [this section](../reports/reporting-configuration.md#add-datasets).
+To enable reporting for the In-app channel, you need to make sure the [dataset](../data/get-started-datasets.md) used in your In-app implementation [datastream](https://experienceleague.adobe.com/docs/experience-platform/datastreams/overview.html){target="_blank"} is also included in your reporting configuration. In other words, when configuring reporting, if you add a dataset that is not present in your app datastream, app data will not display in your reports. Learn how to add datasets for reporting in [this section](../reports/reporting-configuration.md#add-datasets).
 
 If you are **not** using the following pre-defined [field groups](https://experienceleague.adobe.com/docs/experience-platform/xdm/tutorials/create-schema-ui.html#field-group){target="_blank"} for your dataset schema: `AEP Web SDK ExperienceEvent` and `Consumer Experience Event` (as defined on [this page](https://experienceleague.adobe.com/docs/platform-learn/implement-web-sdk/initial-configuration/configure-schemas.html#add-field-groups){target="_blank"}), make sure to add the following field groups: `Experience Event - Proposition Interactions`, `Application Details`, `Commerce Details`, and `Web Details`. These are needed by [!DNL Journey Optimizer] reporting as they are tracking which campaigns and journeys each profile is participating in.
 

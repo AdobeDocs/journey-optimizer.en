@@ -9,61 +9,72 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to design In-app message content in Adobe Journey Optimizer, including the message layout, close button, media, text, buttons, settings, and custom data, with additional options unlocked by Advanced formatting.
+* **TL;DR:** This page explains how to design In-app message content in Adobe Journey Optimizer: the message layout, the Close button, media, header and body text, buttons, the Settings tab options and the custom key/value data of the Data tab.
 
 **Intents:**
 
-* Open the In-app content editor from a campaign or a journey using the Edit content button
-* Choose a message layout: Fullscreen, Modal, Banner, or Custom
-* Configure the Close button style, add media, and enter Header and Body content
-* Add call-to-action buttons with an Interact event and a Target
-* Preview the message and set the UI takeover and background in the Settings tab
-* Define Key/Value pairs in the Data tab to include custom variables in the payload
+* Edit the In-app content from the Action menu of a campaign, or with the Configure action button from the advanced menu of the Action activity with the In-app channel selected in a journey.
+* Choose one of the four message layouts (Fullscreen, Modal, Banner or Custom) in the Message Layout section.
+* Compose or import custom HTML content with the Custom layout.
+* Define the Close button style, the media, the Header and Body text and the buttons of the message from the Content tab.
+* Preview the message, add a background and set the UI takeover and advanced message options from the Settings tab.
+* Add key/value pairs to include custom variables in the payload from the Data tab.
 
 **Glossary:**
 
-* **Advanced formatting**: A toggle that activates additional options to customize the experience across the content, close button, media, text, buttons, and message settings *(product-specific)*
-* **Fullscreen layout**: A layout that covers the entire screen of audience devices and supports media (image, video), text, and button components *(product-specific)*
-* **Modal layout**: A layout that appears in a large alert-style window with the application still visible in the background, supporting media, text, and button components *(product-specific)*
-* **Banner layout**: A layout that appears as a native OS alert message, to which you can only add a Header and a Body *(product-specific)*
-* **Custom layout**: A mode to import and edit pre-configured HTML messages, using Compose to enter/paste raw HTML or Import to import an HTML or .zip file *(product-specific)*
-* **Interact event**: The setting that defines a button's action after users interact with it *(product-specific)*
-* **UI takeover**: An option, enabled by default, that darkens the background behind the In-app message to emphasize the content *(product-specific)*
+* **Advanced formatting:** A toggle that activates additional options to customize the experience, such as color and opacity of the Close button, media size, fonts, and gesture, size, position and animation settings. *(product-specific)*
+* **Fullscreen:** A layout that covers the entire screen of the audience devices. It supports media (image, video), text and button components. *(product-specific)*
+* **Modal:** A layout that appears in a large alert-style window, with the application still visible in the background. It supports media (image, video), text and button components. *(product-specific)*
+* **Banner:** A layout that appears as a native OS alert message. *(product-specific)*
+* **Custom:** A message mode that allows you to directly import and edit one of your pre-configured HTML messages, with Compose (enter or paste raw HTML code) or Import (import the HTML or .zip file containing your HTML content). *(product-specific)*
+* **Interact event:** The setting that defines the action of a button after users interact with it. *(product-specific)*
+* **Target:** The field where you enter the web URL or deep link of a button. *(product-specific)*
+* **UI takeover:** An option, enabled by default, that allows you to darken the background behind the In-app message to emphasize the focus on the content. *(product-specific)*
+* **App Preview:** A Settings tab section that allows you to add a background behind the In-app message: a media from a URL link, an asset from the Assets library, or a background color. *(product-specific)*
+* **Background image:** A field that allows you to add a background to the In-app message: a media from a URL link or a background color. *(product-specific)*
+* **Key and Value:** The Data tab fields that define custom variables included in the payload. These key/value pairs allow you to pass additional data, depending on your specific configuration. *(product-specific)*
 
 **Guardrails:**
 
-* The Banner layout allows only a Header and a Body to be added.
+* With the Banner layout, you can only add a Header and a Body to the message.
 * Preview is only available for Mobile In-app messages.
-* The UI takeover option is enabled by default.
-* Additional customization options (close button color, media max height/width, font/size/color/alignment, button styling, gestures, size, position, animation, round corners) require the Advanced formatting mode to be switched on.
 
 **Terminology:**
 
-* Canonical name: In-app content — Acronym: n/a — variants: In-app message content
-* Synonyms: "Advanced formatting toggle" = "Advanced formatting mode"
-* Do not confuse: "Content tab" (define content, close button, media, and buttons) ≠ "Settings tab" (message layout, preview, and advanced formatting) ≠ "Data tab" (Key/Value pairs for the payload)
-* Do not confuse: "Message Layout" section (Fullscreen, Modal, Banner, Custom) ≠ "Layout" section in the Settings tab (background image for the message)
+* Canonical name: Advanced formatting — variants: Advanced formatting mode
+* Canonical name: In-app message — variants: In-app notification
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
 
 **FAQ:**
 
-* **Q: What message layout options are available?** — Fullscreen, Modal, Banner, and Custom.
-* **Q: What can I add to a Banner layout?** — Only a Header and a Body.
-* **Q: What are the Close button style options?** — Simple, Circle, and Custom image (from a Media URL or your Assets).
-* **Q: Is Preview available for all In-app messages?** — Preview is only available for Mobile In-app messages.
-* **Q: How do I unlock extra formatting options?** — Switch on the Advanced formatting mode.
-* **Q: What is the Data tab used for?** — To define Key and Value pairs that include custom variables in the payload.
+* **Where do I edit the In-app content?** In a campaign, from the Action menu. In a journey, from the advanced menu of the Action activity with the In-app channel selected, with the Configure action button.
+* **Which layouts support media and buttons?** The Fullscreen and Modal layouts support media (image, video), text and button components. With the Banner layout, you can only add a Header and a Body.
+* **How do I use my own HTML?** Select the Custom layout, then select Compose to enter or paste your raw HTML code, or Import to import the HTML or .zip file containing your HTML content.
+* **Which Close button styles are available?** Simple, Circle, and Custom image from a Media URL or your Assets. With Advanced formatting mode switched on, the Color option lets you choose the color and opacity of the button.
+* **How do I add media to the message?** Type in your Media URL or use the Select Assets icon to add assets stored in your Assets library. You can also add an Alternative text for screen reading applications.
+* **How do I add several buttons?** To add multiple buttons, select Add button. To personalize a button, choose its Interact event and enter your web URL or deep link in the Target field.
+* **What options does Advanced formatting mode add in the Message section of the Settings tab?** Customize gestures, Customize UI takeover, Customize size, Customize position, Customize animation and Message round corner.
+* **What happens after the content is defined?** Once the In-app message is created and its content defined and personalized, you can review and activate it. Notifications are then sent according to the campaign schedule.
+
+**Related pages:**
+
+* To review and activate the In-app message: [Check and send your In-app notification](/help/using/in-app/send-in-app.md)
+* To use Journey Optimizer personalization capabilities: [Personalize content in Journey Optimizer](/help/using/personalization/personalize.md)
+* For asset management: [Learn more about asset management](/help/using/integrations/assets.md)
+* To create an In-app message: [Create In-app message](/help/using/in-app/create-in-app.md)
+* For In-app reporting: [In-app report](/help/using/reports/campaign-global-report-cja-inapp.md)
+* For In-app configuration: [In-app configuration](/help/using/in-app/inapp-configuration.md)
+* If your in-app content returns an error code: [Content authoring errors](/help/using/content-management/content-authoring-errors.md)
 
 **Personas:**
 
-* **marketer:** Can open the In-app content editor from a Campaign or Journey using the Edit content button, then choose a Message Layout. Can configure the Close button, add Media, enter Header and Body content, and add Buttons with an Interact event and Target. The page states that the Banner layout allows only a Header and a Body to be added. Where: "Content tab".
+* **marketer:** Can edit the In-app content from the Action menu of a campaign, or with the Configure action button in a journey. Can select the Fullscreen, Modal, Banner or Custom layout in the Message Layout section. Can define the Close button style, the media, the Header and Body text and the buttons from the Content tab. Can add key/value pairs from the Data tab. The page states that with the Banner layout, you can only add a Header and a Body to the message. Where: "Intents".
 
 **Onboarding:**
 
 * **Level:** Beginner
-* **First minimal step:** Select the Edit content button to configure the message content.
-* **Success check:** You can review and activate the message; notifications are then sent according to the campaign schedule.
-* **Next:** After the message content is created, defined and personalized: Check and send your In-app notification (in-app/send-in-app.md); If your in-app content returns an error code: Content authoring errors (content-management/content-authoring-errors.md)
+* **First minimal step:** From the Message Layout section, select one of the four layout options depending on your messaging needs.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 56f44d9e -->
+<!-- ai-section-version: 1 | source-hash: 03d38f37 -->
