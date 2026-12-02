@@ -192,3 +192,5 @@ The table below shows the availability of each channel across different journeys
 >[!NOTE]
 >
 >Currently, in [custom channel configurations](../custom-channel/custom-channel-configuration.md), you cannot select a message type. Therefore, all messages sent through custom channels are treated as Marketing messages at send time. As a result, custom channels are not supported in Transactional campaigns (action or API-triggered).
+
+{{$include /help/_includes/do-not-localize/channels/ai-augmented-gs-channels.md}}
