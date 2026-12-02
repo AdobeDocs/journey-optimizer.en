@@ -65,7 +65,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Experienced
 * **First minimal step:** Select OAuth 2.0 as the authentication type while creating a custom channel.
-* **Previous:** Select OAuth 2.0 as the authentication type while creating a custom channel: Create a custom channel (custom-channel/create-custom-channel.md)
-* **Next:** Test the connection and activate your custom channel: Create a custom channel (custom-channel/create-custom-channel.md); Manage API credentials for your custom channel: Manage API credentials for custom channels (custom-channel/custom-channel-api-credentials.md)
+* **Previous:** Select OAuth 2.0 as the authentication type while creating a custom channel: [Create a custom channel](/help/using/custom-channel/create-custom-channel.md)
+* **Next:** Test the connection and activate your custom channel: [Create a custom channel](/help/using/custom-channel/create-custom-channel.md); Manage API credentials for your custom channel: [Manage API credentials for custom channels](/help/using/custom-channel/custom-channel-api-credentials.md)
 
 +++

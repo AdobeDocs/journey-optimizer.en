@@ -59,8 +59,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Go to Administration, Channels, Channel configurations, and select Create channel configuration.
 * **Success check:** The custom channel is fully configured, and marketers can start using it to build customer experiences.
-* **Previous:** Activate a custom channel before selecting it in the channel configuration: Create a custom channel (custom-channel/create-custom-channel.md); Set up API credentials before selecting them for this configuration: Manage API credentials for custom channels (custom-channel/custom-channel-api-credentials.md)
-* **Next:** Build customer experiences using the activated channel configuration: Create custom channel experiences (custom-channel/create-custom-experience.md); Test the custom channel after configuring it: Test your custom channel (custom-channel/test-custom-channel.md)
+* **Previous:** Activate a custom channel before selecting it in the channel configuration: [Create a custom channel](/help/using/custom-channel/create-custom-channel.md); Set up API credentials before selecting them for this configuration: [Manage API credentials for custom channels](/help/using/custom-channel/custom-channel-api-credentials.md)
+* **Next:** Build customer experiences using the activated channel configuration: [Create custom channel experiences](/help/using/custom-channel/create-custom-experience.md); Test the custom channel after configuring it: [Test your custom channel](/help/using/custom-channel/test-custom-channel.md)
 
 +++
 

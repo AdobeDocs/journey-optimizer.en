@@ -64,8 +64,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Create a journey, then drag an Action activity from the Actions section of the palette and select a custom channel in the Action drop-down.
 * **Success check:** The journey goes live and starts calling your external endpoint for qualifying profiles, or the campaign takes the Live status, or the Scheduled status if a future start date was defined.
-* **Previous:** Configure a custom channel before creating a custom channel experience: Configure a custom channel – overview (custom-channel/configure-custom-channel.md); Create a journey before adding a custom channel action: Create your first journey (building-journeys/journey-gs.md)
-* **Next:** Preview and test your custom channel payload before activating: Test your custom channel (custom-channel/test-custom-channel.md); Request approval before activation if the campaign or journey is subject to an approval policy: Get started with journeys & campaigns approval (test-approve/gs-approval.md)
+* **Previous:** Configure a custom channel before creating a custom channel experience: [Configure a custom channel – overview](/help/using/custom-channel/configure-custom-channel.md); Create a journey before adding a custom channel action: [Create your first journey](/help/using/building-journeys/journey-gs.md)
+* **Next:** Preview and test your custom channel payload before activating: [Test your custom channel](/help/using/custom-channel/test-custom-channel.md); Request approval before activation if the campaign or journey is subject to an approval policy: [Get started with journeys & campaigns approval](/help/using/test-approve/gs-approval.md)
 
 +++
 

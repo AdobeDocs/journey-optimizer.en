@@ -61,8 +61,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Access the custom channels monitoring dashboard from Administration, Channels, Channel Builder, Custom channels monitoring.
 * **Success check:** You can spot integration issues, latency, and throttling limits in the dashboard.
-* **Previous:** Create and activate a custom channel before monitoring its delivery performance: Create a custom channel (custom-channel/create-custom-channel.md)
-* **Next:** Learn more about live reports for custom channel delivery data: Live report (reports/live-report.md); Get details on reporting functionalities referenced for custom channel monitoring: Reporting (reports/report-cja-manage.md)
+* **Previous:** Create and activate a custom channel before monitoring its delivery performance: [Create a custom channel](/help/using/custom-channel/create-custom-channel.md)
+* **Next:** Learn more about live reports for custom channel delivery data: [Live report](/help/using/reports/live-report.md); Get details on reporting functionalities referenced for custom channel monitoring: [Reporting](/help/using/reports/report-cja-manage.md)
 
 +++
 

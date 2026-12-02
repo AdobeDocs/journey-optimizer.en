@@ -52,7 +52,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Activate a custom channel configured with an authentication type other than None.
 * **Success check:** An initial set of API credentials is automatically generated for the channel.
-* **Next:** Delegate a subdomain for link tracking: Configure subdomains for custom channels (custom-channel/custom-channel-subdomains.md); Create a channel configuration: Create a channel configuration for a custom channel (custom-channel/custom-channel-configuration.md)
+* **Next:** Delegate a subdomain for link tracking: [Configure subdomains for custom channels](/help/using/custom-channel/custom-channel-subdomains.md); Create a channel configuration: [Create a channel configuration for a custom channel](/help/using/custom-channel/custom-channel-configuration.md)
 
 +++
 
