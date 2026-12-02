@@ -74,7 +74,7 @@ All attributes used in your content for personalization are automatically detect
 
 >[!NOTE]
 >
->Variants only serve as testing purposes for your current content. They are not stored within Adobe Experience Platform, but into your user browser session, meaning that they won't display when logging off, or when working from another device.
+>Variants only serve testing purposes for your current content. They are not stored within Adobe Experience Platform, but into your user browser session, meaning that they will not display when logging off, or when working from another device.
 
 ## Guardrails & limitations {#limitations}
 
@@ -116,7 +116,7 @@ Once your variants are created, you can [preview your content and send proofs](#
 
 When accessing the content variations experience, all personalization fields used in your content are automatically detected and displayed in a blank variant.
 
-For example, if your email contains two personalization fields "First name' and "City", they will appear in the list. Initially, no values are entered, and no personalized content is shown in the preview pane.
+For example, if your email contains two personalization fields "First name" and "City", they will appear in the list. Initially, no values are entered, and no personalized content is shown in the preview pane.
 
 ![Sample input variants list](assets/simulate-custom-variants-list.png)
 
