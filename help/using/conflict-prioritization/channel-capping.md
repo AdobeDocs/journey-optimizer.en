@@ -56,7 +56,7 @@ Leveraging channel rule sets allows you to set frequency capping by communicatio
 >title="Define the channel(s) the rule applies to"
 >abstract="Select at least one channel. Capping applies across channels as a total count."
 
-To create a channel rule set, follow these steps :
+To create a channel rule set, follow these steps:
 
 >[!NOTE]
 >
@@ -123,7 +123,7 @@ To create a channel rule set, follow these steps :
 
 To apply a rule set to a message, follow these steps:
 
-1. When creating a journey or campaign message, select one of the channels you defined for your rule set and edit the content of your message
+1. When creating a journey or campaign message, select one of the channels you defined for your rule set and edit the content of your message.
 
 1. In the content edition screen, click the **[!UICONTROL Add Business Rule]** button.
 

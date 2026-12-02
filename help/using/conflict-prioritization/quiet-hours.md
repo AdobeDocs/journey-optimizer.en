@@ -53,7 +53,7 @@ You can apply quiet hours through **rule sets**, which can be assigned to indivi
 
 By streamlining these processes, you can enhance customer experience, save time, and ensure compliance with communication rules:
 
-* **Don't wake up your customer** - *The right customer, right channel, right time* is the mantra of many marketers, so it makes sense that timing is a critical part of the customer journey. By setting a Quiet hours rule, brands have better control over when contacts are receiving messages, ensuring they are getting them when they're more likely to take action on your message.
+* **Do not wake up your customer** - *The right customer, right channel, right time* is the mantra of many marketers, so it makes sense that timing is a critical part of the customer journey. By setting a Quiet hours rule, brands have better control over when contacts are receiving messages, ensuring they are getting them when they are more likely to take action on your message.
 * **Convenience** - Easily intercept communications across campaigns & journeys when you need to prevent an audience from receiving a message without needing to stop the entire journey or campaign. 
 * **Time Saving** - Manage exclusions in one place by creating a **time-based rule**, instead of adding multiple condition nodes with custom expressions.  
 <!--* **Extra Safeguard** - Benefit from an extra safeguard in case audience criteria or time-window configurations were incorrectly set, ensuring individuals are still excluded when they should be.--> 
@@ -109,7 +109,7 @@ To set quiet hours, create a rule inside a custom rule set. [Learn how to create
 
    1. In the **[!UICONTROL Time zone]** drop-down, apply a standard time zone to all recipients in the audience, regardless of their individual time zones.
 
-      To use the time zone field from each profile, select **[!UICONTROL Use recipients local time zone]** . [Learn more on time zone management in journeys](../building-journeys/timezone-management.md#timezone-from-profiles)
+      To use the time zone field from each profile, select **[!UICONTROL Use recipients local time zone]**. [Learn more on time zone management in journeys](../building-journeys/timezone-management.md#timezone-from-profiles)
 
       >[!IMPORTANT]
       >
@@ -183,7 +183,7 @@ Once your rule is saved and the rule set is activated, you can apply it to actio
 
 >[!BEGINTABS]
 
->[!TAB Apply Quiet hours channel actions in journeys]
+>[!TAB Apply Quiet hours to channel actions in journeys]
 
 1. Open your journey, select a [channel action](../building-journeys/journey-action.md) and edit the content of your message.
 1. Click the **[!UICONTROL Add Business Rule]** button and select the rule set containing the Quiet hours rule.
@@ -213,7 +213,7 @@ Once your rule is saved and the rule set is activated, you can apply it to actio
 
 ## Next steps
 
-Once your journey or campaigns has been activated and executed, you can view the number of profiles excluded from the communication in the [Customer Journey Analytics report](../reports/report-gs-cja.md), and in the [Live report](../reports/live-report.md), where Quiet hours rules will be listed as a possible reason for users excluded from delivery.
+Once your journey or campaign has been activated and executed, you can view the number of profiles excluded from the communication in the [Customer Journey Analytics report](../reports/report-gs-cja.md), and in the [Live report](../reports/live-report.md), where Quiet hours rules will be listed as a possible reason for users excluded from delivery.
 
    ![](assets/quiet-hours-report.png)
 
