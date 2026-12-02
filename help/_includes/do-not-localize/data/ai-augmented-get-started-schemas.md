@@ -57,8 +57,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Create relational schemas manually or import them via DDL.
 * **Success check:** You can send one message per entity, such as per booking or per subscription.
-* **Previous:** Learn how to manage relational schemas and datasets for Orchestrated campaigns: Configuration steps (orchestrated/gs-schemas.md); Get started with data management in Journey Optimizer: Get started with data management in Journey Optimizer (data/gs-data.md)
-* **Next:** Create a schema, a dataset, and ingest data to add Test profiles in Journey Optimizer: Create test profiles (audience/creating-test-profiles.md)
+* **Previous:** Learn how to manage relational schemas and datasets for Orchestrated campaigns: [Configuration steps](/help/using/orchestrated/gs-schemas.md); Get started with data management in Journey Optimizer: [Get started with data management in Journey Optimizer](/help/using/data/gs-data.md)
+* **Next:** Create a schema, a dataset, and ingest data to add Test profiles in Journey Optimizer: [Create test profiles](/help/using/audience/creating-test-profiles.md)
 
 +++
 
