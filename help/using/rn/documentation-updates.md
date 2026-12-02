@@ -31,6 +31,10 @@ level_v2:
 
 This page lists all the latest changes in [!DNL Journey Optimizer] documentation, in addition to the updates related to the Monthly release features and improvements.
 
+## December 2026 {#december-2026}
+
+* The **Work with AI** and **Get started with access control** pages now state that administrators control who can use Coworker, and that Coworker respects your [!DNL Journey Optimizer] permissions. [Read more](../start/ai-features.md#about-cx-coworker)
+
 ## November 2026 {#november-2026}
 
 * The **Frequency capping by channel and communication type** page now explains that hourly caps of several hours use fixed time windows that start at the hour (UTC) when the rule was created. [Read more](../conflict-prioritization/channel-capping.md)
