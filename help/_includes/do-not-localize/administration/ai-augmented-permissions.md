@@ -21,7 +21,7 @@ For complete understanding, this information should be combined with the documen
 **Glossary:**
 
 - **Role**: A collection of users sharing the same permissions and sandboxes, used to manage access within an organization *(product-specific)*
-- **Permissions product**: The [!DNL Permissions] product, where you navigate to the Roles tab to assign, edit, or create a Role *(product-specific)*
+- **Permissions product**: The Permissions product, where you navigate to the Roles tab to assign, edit, or create a Role *(product-specific)*
 - **Built-in role**: A pre-existing (out-of-the-box) Role with varying levels of permissions that you can assign to your users; the page links to the Built-in roles section for the list *(product-specific)*
 
 **Guardrails:**
