@@ -725,6 +725,7 @@ nudge: yes
     + [How Decisioning works](using/experience-decisioning/how-decisioning-works.md)
     + [Coworker for Decisioning](using/experience-decisioning/experience-decisioning-coworker-skills.md)
     + [Decisioning guardrails & limitations](using/experience-decisioning/decisioning-guardrails.md)
+    + [Decisioning activation and runtime behavior](using/experience-decisioning/activation-runtime-behavior.md)
     + [Decisioning FAQ](using/experience-decisioning/decisioning-faq.md)
     + [Understand and troubleshoot item selection](using/experience-decisioning/decisioning-troubleshooting.md)
     + Migrate to Decisioning {#migrate-to-decisioning}

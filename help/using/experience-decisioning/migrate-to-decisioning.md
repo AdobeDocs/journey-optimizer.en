@@ -94,6 +94,52 @@ Dashboard documenting performance of decision items and selection strategies aga
 
 * **Reusable content fragments**: Ability to define JSON or HTML content blocks (e.g., titles, headers, footers, CTAs) once and reference them within multiple offer objects. This streamlines content authoring and governance by allowing shared components to be centrally managed and automatically updated across offers. [Learn more](../content-management/fragments.md)
 
+### No republishing required: activation-based updates {#activation-no-republishing}
+
+Journey Optimizer Decisioning provides dynamic, activation-based decision management that removes the need to republish journeys or campaigns when decision logic changes. For details on how activation works, see [Decisioning activation and runtime behavior](activation-runtime-behavior.md).
+
+The following table compares how legacy Decision management and Decisioning behave in campaigns and journeys.
+
+| Aspect | Legacy Decision management | Decisioning |
+|---|-------------------------------------|----------------------|
+| **At publish time** | When using legacy Decision management in a campaign or journey, the decisioning package is **cached at publish time**.<br><br>The cached version includes: eligibility rules, ranking logic, offer collections, included offers. | Not applicable—no caching at publish time. Campaigns and journeys reference the **most recently activated** decisioning entities. Decisioning entities are not cached at publish time. |
+| **Impact of post-publish changes** | Updates to rules, ranking, collections, or included offers are **not reflected** in the live execution. The campaign or journey must be **republished** to use updated decision logic.<br><br>This behavior applies to scheduled or recurring campaigns, triggered campaigns, and real-time journeys. | No republication required. Once a decisioning change is activated, it is automatically respected in all referencing campaigns and journeys.|
+| **Result** | Decision logic and execution assets become tightly coupled at publish time. | The decisioning lifecycle is separate from the campaign and journey publishing lifecycle. |
+
+Key benefits of Decisioning:
+
+* **No republishing required**
+
+    Decision updates do not require republishing campaigns or journeys, reducing operational overhead and minimizing deployment risk.
+
+* **Real-time optimization**
+
+    * Unitary journey actions evaluate the latest activated logic as each profile arrives.
+    * Campaign executions use the most recently activated decisioning entities at runtime.
+    * Updates can be activated and reflected in live executions without interruption.
+
+* **Operational agility**
+
+    Marketing teams can update decision rules, modify ranking methods, adjust collections, and add or remove decision items without coordinating campaign or journey republish cycles.
+
+* **Reduced risk of outdated offers**
+
+    Because campaigns and journeys do not cache decision logic:
+
+    * There is less risk of delivering outdated offers.
+    * Offer updates can be activated independently of execution artifacts.
+    * Governance can focus on controlled activation rather than synchronized republishing.
+
+* **Decoupled decisioning and execution**
+
+    Journey Optimizer Decisioning separates the **decisioning lifecycle** from the **campaign and journey publishing lifecycle**.
+
+    This enables:
+
+    * Faster optimization cycles
+    * Reduced operational dependency between teams
+    * Cleaner governance boundaries
+
 ### Upcoming capabilities
 
 * **Channel decisioning**: Ability to use decision logic to determine the best channel for engagement (e.g., email vs. push vs. web), rather than just the best offer within a single channel. This enhances customer experience by optimizing where a message is delivered, not just what is delivered.
@@ -144,6 +190,7 @@ For complete API documentation, including authentication, endpoints, request/res
 ## Related topics {#related-topics}
 
 * [Get started with Decisioning](gs-experience-decisioning.md)
+* [Decisioning activation and runtime behavior](activation-runtime-behavior.md)
 * [Decisioning guardrails and limitations](decisioning-guardrails.md)
 * [Decisioning FAQ](decisioning-faq.md)
 

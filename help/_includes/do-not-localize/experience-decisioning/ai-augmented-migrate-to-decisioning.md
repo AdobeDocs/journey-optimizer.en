@@ -51,6 +51,7 @@ For complete understanding, this information should be combined with the documen
 * **Which messaging channels does Decisioning integrate with?** Code-based experience, Web, Email, Mobile message, Push notifications, Custom channels, and Direct mail, with UI support to insert decisioning components directly in message authoring workflows.
 * **Which capabilities does the page list as upcoming capabilities?** Channel decisioning, Message optimization, Journey path optimization, and Journey decisioning.
 * **Where does Decisioning compute decisions?** The Scalability & performance enhancement moves decision computation from the hub to the edge, reducing latency and improving throughput for high-traffic use cases.
+* **Do I need to republish a campaign or journey after changing Decisioning objects?** No. Campaigns and journeys reference the most recently activated Decisioning objects, so activated changes apply without republishing. With legacy Decision management, the decisioning package is cached at publish time, and the campaign or journey must be republished to use updated decision logic.
 
 **Examples:**
 
@@ -78,6 +79,7 @@ For complete understanding, this information should be combined with the documen
 * For native messaging channel support: [Code-based experience (code-based/get-started-code-based.md), Web (web/get-started-web.md), Email (email/get-started-email.md), Mobile message (mobile/get-started-mobile.md), Push notifications (push/get-started-push.md), Custom channels (custom-channel/get-started-custom-channel.md), Direct mail](/help/using/direct-mail/get-started-direct-mail.md)
 * For Experience Platform dataset lookup: [Use Adobe Experience Platform data](/help/using/data/lookup-aep-data.md)
 * For complete Migration Tooling API documentation: [Decisioning Migration API](/help/using/experience-decisioning/decisioning-migration-api.md)
+* For how changes to Decisioning objects are activated and used at runtime: [Decisioning activation and runtime behavior](/help/using/experience-decisioning/activation-runtime-behavior.md)
 * For Decisioning guardrails and limitations: [Decisioning guardrails and limitations](/help/using/experience-decisioning/decisioning-guardrails.md)
 * For the Decisioning FAQ: [Decisioning FAQ](/help/using/experience-decisioning/decisioning-faq.md)
 
