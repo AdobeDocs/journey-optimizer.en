@@ -59,7 +59,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Select the View Potential Conflicts button in the journey or campaign properties.
 * **Success check:** The Potential conflicts window opens and shows all elements overlapping the current journey or campaign.
-* **Next:** Refine the search for potential overlaps by filtering the list of campaigns and journeys: Search, filter, organize (start/search-filter-categorize.md)
+* **Next:** Refine the search for potential overlaps by filtering the list of campaigns and journeys: [Search, filter, organize](/help/using/start/search-filter-categorize.md)
 
 +++
 

@@ -62,8 +62,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Create a dataset where conversion events will be collected.
 * **Success check:** All journeys that use this rule set will be ranked with the formula referencing the selected AI model when the cap is applied.
-* **Previous:** Defining journey entry or concurrency caps using rule sets before applying AI model ranking: Work with rule sets (conflict-prioritization/rule-sets.md); Creating a dataset to collect conversion events before creating the AI model: Create a dataset to collect events (experience-decisioning/data-collection/create-dataset.md)
-* **Next:** Creating a ranking formula to reference the AI model after creating it: Journey arbitration ranking formulas (conflict-prioritization/journey-ranking-formulas.md)
+* **Previous:** Defining journey entry or concurrency caps using rule sets before applying AI model ranking: [Work with rule sets](/help/using/conflict-prioritization/rule-sets.md); Creating a dataset to collect conversion events before creating the AI model: [Create a dataset to collect events](/help/using/experience-decisioning/data-collection/create-dataset.md)
+* **Next:** Creating a ranking formula to reference the AI model after creating it: [Journey arbitration ranking formulas](/help/using/conflict-prioritization/journey-ranking-formulas.md)
 
 +++
 

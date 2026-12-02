@@ -58,7 +58,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Navigate to the Business rules menu to access the rule sets inventory.
 * **Success check:** Check the journey report's Journey Exclusions table to see if the rule set has led to any exclusion from the journey.
-* **Next:** Activate the rule set after adding the capping rule: Work with rule sets (conflict-prioritization/rule-sets.md); Check the journey report for rule set exclusions: Journey report (reports/journey-global-report-cja.md)
+* **Next:** Activate the rule set after adding the capping rule: [Work with rule sets](/help/using/conflict-prioritization/rule-sets.md); Check the journey report for rule set exclusions: [Journey report](/help/using/reports/journey-global-report-cja.md)
 
 +++
 

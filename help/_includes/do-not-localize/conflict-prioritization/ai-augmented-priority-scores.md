@@ -56,7 +56,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Enter a numeric value from 0-100 in the Priority score field located in the journey or campaign properties.
 * **Success check:** You can give a campaign a score of 100, as the page states this makes sure its content is shown.
-* **Next:** Assign a priority score to an inbound channel action within the Action activity: Use the Action activity (building-journeys/journey-action.md)
+* **Next:** Assign a priority score to an inbound channel action within the Action activity: [Use the Action activity](/help/using/building-journeys/journey-action.md)
 
 +++
 

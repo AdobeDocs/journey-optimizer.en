@@ -62,8 +62,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Access the Orchestration ranking section, then select the Ranking formulas tab.
 * **Success check:** You can select the created formula from the list to view its details, and edit or delete it.
-* **Previous:** Learn about the journey attributes referenced when defining a criterion: Define your journey's properties (building-journeys/journey-properties.md); Set up the rule sets that define caps on journey entry or concurrency: Work with rule sets (conflict-prioritization/rule-sets.md)
-* **Next:** Create the journey capping rules to add to the rule set: Journey capping & arbitration (conflict-prioritization/journey-capping.md); Create or open the journey to assign the rule set to: Create your first journey (building-journeys/journey-gs.md)
+* **Previous:** Learn about the journey attributes referenced when defining a criterion: [Define your journey's properties](/help/using/building-journeys/journey-properties.md); Set up the rule sets that define caps on journey entry or concurrency: [Work with rule sets](/help/using/conflict-prioritization/rule-sets.md)
+* **Next:** Create the journey capping rules to add to the rule set: [Journey capping & arbitration](/help/using/conflict-prioritization/journey-capping.md); Create or open the journey to assign the rule set to: [Create your first journey](/help/using/building-journeys/journey-gs.md)
 
 +++
 
