@@ -49,7 +49,7 @@ topic_v2:
 
     >[!NOTE]
     >
-    > Names must begin with a letter (A-Z). It can only contain alpha-numeric characters. You can also use underscore `_`, dot`.` and hyphen `-` characters.
+    > Names must begin with a letter (A-Z). They can only contain alpha-numeric characters. You can also use underscore `_`, dot `.` and hyphen `-` characters.
 
 1. To assign custom or core data usage labels to the configuration, you can select **[!UICONTROL Manage access]**. [Learn more on Object Level Access Control (OLAC)](../administration/object-based-access.md).
 
@@ -78,7 +78,7 @@ topic_v2:
     >
     >For an end-to-end example of unifying LINE user IDs with customer profiles using Identity Service, see the community article [Unifying LINE User IDs with Customer Profiles using AEP Identity Stitching](https://experienceleaguecommunities.adobe.com/adobe-journey-optimizer-15/unifying-line-user-ids-with-customer-profiles-in-adobe-journey-optimizer-using-aep-identity-stitching-248680){target="_blank"}.
 
-1. Type-in your **[!UICONTROL Sender Name]**, such as your brand's name.
+1. Type in your **[!UICONTROL Sender Name]**, such as your brand's name.
 
 1. Submit your changes.
 
