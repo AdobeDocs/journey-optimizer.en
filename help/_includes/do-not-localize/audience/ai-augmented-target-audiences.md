@@ -28,6 +28,8 @@ For complete understanding, this information should be combined with the documen
 **Guardrails:**
 
 * Only audiences generated using segment definition, composition workflows, custom upload (CSV file) and Federated Audience Composition can be targeted directly in Journey Optimizer journeys and campaigns.
+* Batch audiences can be used in journeys and campaigns. Streaming audiences are primarily used in journeys and can also be used in campaigns. Edge audiences are primarily used for inbound channels and surfaces (such as web, in-app, and Experience Decisioning) and can also be used in journeys and campaigns.
+* Custom upload audiences can be used in campaigns on outbound channels and in journeys with limitations, and are not supported on inbound channels. Data Distiller audiences are not supported.
 * The use of audiences and attributes from audience composition is currently unavailable with Healthcare Shield or Privacy and Security Shield.
 * Currently, preview and proof are not supported for audiences created using CSV upload or Federated Audience Composition.
 * For Custom upload and Federated Audience Composition audiences, when a match is not found between a record and a profile in Real-time Customer Profile, a new empty profile is created and linked to the enrichment attributes stored in the data lake. Targeting fields typically used in Journey Optimizer (for example personalEmail.address, mobilePhone.number) are empty on this profile and cannot be used for targeting.
@@ -49,6 +51,8 @@ For complete understanding, this information should be combined with the documen
 **FAQ:**
 
 * **Which audiences can I target in Journey Optimizer campaigns and journeys?** Audiences generated using segment definition, composition workflows, custom upload (CSV file) and Federated Audience Composition can be targeted directly.
+* **Where can I use batch, streaming, and edge audiences?** Batch audiences in journeys and campaigns. Streaming audiences primarily in journeys, and also in campaigns. Edge audiences primarily for inbound channels and surfaces (such as web, in-app, and Experience Decisioning), and also in journeys and campaigns.
+* **Can I use a Data Distiller or custom upload audience in a campaign?** Data Distiller audiences are not supported. Custom upload audiences can be used in campaigns on outbound channels, and in journeys with limitations. They are not supported on inbound channels.
 * **Can I use a custom upload audience with in-app messages, web or code-based experiences?** No. Custom upload (CSV) audiences are not supported for inbound channel actions; select an audience created using a segment definition instead.
 * **Can I use a composition, custom upload or Federated Audience Composition audience in an Audience Qualification activity?** No. Only audiences created using segment definitions can be leveraged in this activity.
 * **When are audiences ready for use?** After ingestion completes, typically within one hour, but timing can vary. Audiences resulting from compositions should be available 24 hours after publishing.

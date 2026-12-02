@@ -48,6 +48,21 @@ topic_v2:
 
 You can select in campaigns and journeys any audience generated using segment definitions, custom upload, composition workflows or Federated Audience Composition. Custom upload (CSV) audiences cannot be used with inbound channels (in-app messages, web and code-based experiences). [Learn more](#guardrails)
 
+## Audience types and where you can use them {#audience-types}
+
+Where you can use an audience depends on how it was created.
+
+| Audience type | Where you can use it |
+|---|---|
+| **Batch audience** (segment definition) | Journeys and campaigns |
+| **Streaming audience** (segment definition) | Journeys and campaigns<br>Primary use: journeys |
+| **Edge audience** (segment definition) | Journeys, campaigns, and inbound channels and surfaces (such as web, in-app, and Experience Decisioning)<br>Primary use: inbound channels and surfaces |
+| **Custom upload** (CSV file) | Campaigns on outbound channels, and journeys with [limitations](#guardrails). Not supported on inbound channels. |
+| **Composition workflow** | Journeys and campaigns |
+| **Federated Audience Composition** | Journeys and campaigns |
+| **Customer Journey Analytics audience** | Not directly supported. Wrap it in a segment definition first. |
+| **Data Distiller audience** | Not supported. |
+
 ## Guardrails & limitations {#guardrails}
 
 * **Healthcare Shield or Privacy and Security Shield** - The use of audiences and attributes from audience composition is currently unavailable with Healthcare Shield or Privacy and Security Shield. [Learn how to use audiences enrichment attributes in [!DNL Journey Optimizer]](../audience/about-audiences.md#enrichment)

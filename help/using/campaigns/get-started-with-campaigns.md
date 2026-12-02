@@ -202,6 +202,8 @@ Before working with campaigns, make sure you have the following in place:
 
 * **Audiences** - Audiences must be available in Adobe Experience Platform before creating campaigns. [Get started with audiences →](../audience/about-audiences.md)
 
+    Only audiences generated using segment definitions, custom upload, composition workflows, or Federated Audience Composition can be targeted. [Learn which audience types you can use →](../audience/target-audiences.md#audience-types)
+
     >[!NOTE]
     >
     >Every profile engaged by a campaign counts toward your organization's **Engageable Profiles** license metric (rolling 12-month window, counted once per sandbox). Activating a campaign to a large or new audience can cause a significant increase in this count. [Monitor your Engageable Profiles count](../audience/license-usage.md)

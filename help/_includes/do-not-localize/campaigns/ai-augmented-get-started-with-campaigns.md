@@ -37,7 +37,7 @@ For complete understanding, this information should be combined with the documen
 
 **Prerequisites and permissions:**
 
-* **Audiences**: available in Adobe Experience Platform before creating campaigns.
+* **Audiences**: available in Adobe Experience Platform before creating campaigns. Only audiences generated using segment definitions, custom upload, composition workflows, or Federated Audience Composition can be targeted.
 * **Channel configurations**: created and available for the channels you want to use.
 * **Permissions**: appropriate permissions based on the campaign type. Contact your administrator if you cannot access campaign functionalities.
     * Action campaigns and API triggered campaigns: Campaign administrator, Campaign approver, Campaign manager, Campaign viewer.
@@ -62,6 +62,7 @@ For complete understanding, this information should be combined with the documen
 * **Q: What is a campaign?** — Campaigns are coordinated marketing actions that deliver content to a specific audience across one or more channels. Unlike journeys where actions execute sequentially, campaigns perform actions simultaneously, either immediately or on a defined schedule.
 * **Q: Which campaign types are available?** — Three: Orchestrated campaigns (complex, multi-step marketing workflows), Action campaigns, also known as Scheduled campaigns (simple, scheduled batch communications), and API triggered campaigns (real-time, event-driven messaging with external systems).
 * **Q: What do I need before creating a campaign?** — Audiences available in Adobe Experience Platform, channel configurations (presets) for the channels you want to use, and the appropriate permissions for the campaign type.
+* **Q: Which audiences can I target in a campaign?** — Audiences generated using segment definitions, custom upload, composition workflows, or Federated Audience Composition.
 * **Q: Which permissions do I need?** — For Action campaigns and API triggered campaigns: Campaign administrator, Campaign approver, Campaign manager or Campaign viewer. For Orchestrated campaigns: Orchestrated Campaign Administrator, Orchestrated Campaign Approver, Orchestrated Campaign Manager or Orchestrated Campaign Viewer.
 * **Q: Which campaign type should I start with if I am not sure?** — Start with Action campaigns for scheduled batch communications or API-triggered campaigns for real-time messaging; these cover most common use cases.
 * **Q: What are the steps of the campaign creation workflow?** — Plan your campaign, configure campaign properties, design your content, review and test, activate your campaign, then monitor and analyze.
