@@ -65,8 +65,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Configure a datastream configured with Adobe Experience Platform as a service, with Journey Optimizer enabled and an event dataset selected.
 * **Success check:** The subscribeRulesetItems callback runs again with any newly qualified cards included alongside the existing ones.
-* **Previous:** Configure a Content Cards channel on the same surface: Content cards configuration (content-card/content-card-configuration.md); Configure an Inbox channel on the same surface: Inbox configuration (inbox/inbox-configuration.md)
-* **Next:** Create a Content Card campaign that uses the Content Cards channel: Create content cards (content-card/create-content-card.md); Create an Inbox campaign that uses the Inbox channel: Create Inbox (inbox/inbox-create.md)
+* **Previous:** Configure a Content Cards channel on the same surface: [Content cards configuration](/help/using/content-card/content-card-configuration.md); Configure an Inbox channel on the same surface: [Inbox configuration](/help/using/inbox/inbox-configuration.md)
+* **Next:** Create a Content Card campaign that uses the Content Cards channel: [Create content cards](/help/using/content-card/create-content-card.md); Create an Inbox campaign that uses the Inbox channel: [Create Inbox](/help/using/inbox/inbox-create.md)
 
 +++
 

@@ -56,8 +56,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Create a campaign.
 * **Success check:** You can now choose this Inbox when creating your Content card campaign.
-* **Previous:** Complete the Inbox configuration before creating an inbox: Inbox configuration (inbox/inbox-configuration.md); Create a campaign before adding the Inbox action: Create an Action campaign (campaigns/create-campaign.md)
-* **Next:** Design the message using the content designer: Design Inbox (inbox/inbox-design.md); Choose this Inbox when creating a Content card campaign: Create content cards (content-card/create-content-card.md)
+* **Previous:** Complete the Inbox configuration before creating an inbox: [Inbox configuration](/help/using/inbox/inbox-configuration.md); Create a campaign before adding the Inbox action: [Create an Action campaign](/help/using/campaigns/create-campaign.md)
+* **Next:** Design the message using the content designer: [Design Inbox](/help/using/inbox/inbox-design.md); Choose this Inbox when creating a Content card campaign: [Create content cards](/help/using/content-card/create-content-card.md)
 
 +++
 

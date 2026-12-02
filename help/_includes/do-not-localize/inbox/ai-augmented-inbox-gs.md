@@ -54,7 +54,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Add an Inbox channel configuration under Channel configurations.
 * **Success check:** Messages reach the inbox once the campaign is activated.
-* **Next:** Configure Adobe Journey Optimizer: Inbox configuration (inbox/inbox-configuration.md); Create your Inbox in Journey Optimizer: Create Inbox (inbox/inbox-create.md)
+* **Next:** Configure Adobe Journey Optimizer: [Inbox configuration](/help/using/inbox/inbox-configuration.md); Create your Inbox in Journey Optimizer: [Create Inbox](/help/using/inbox/inbox-create.md)
 
 +++
 
