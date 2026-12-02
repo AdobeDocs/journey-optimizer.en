@@ -39,14 +39,13 @@ For complete understanding, this information should be combined with the documen
 
 * Reentrance wait period maximum is 90 days
 * Global journey timeout is 91 days; after this period, profile data is deleted and the profile is exited
-* Journey payload default limit is 2 MB (2,000,000 bytes); the size reflects the saved configuration of the journey's activities and is not calculated from activity count alone; a warning appears at 90% of the limit and publication is blocked at 100% or more — contact your Adobe representative for a higher limit
+* Journey payload default limit is 2 MB (2,000,000 bytes); the size reflects the saved configuration of the journey's activities and is not calculated from activity count alone; a warning appears when the payload approaches the limit, and saving or publishing is blocked when it reaches or exceeds the limit — contact your Adobe representative for a higher limit
 * Exit criteria are only configurable in draft state (event/audience types); Profile Attribute exit criteria are only editable when the journey is paused
 * Only one Profile Attribute exit criteria rule is allowed per journey
 * Profile Attribute exit criteria are evaluated at action steps only, not globally
 * When an audience merge policy is updated, any active journey referencing that audience must be republished
 * Inconsistent merge policies in a journey block publication; inconsistencies in message personalization do not raise an alert
 * For live journeys, the properties panel shows only the publication date and publisher name
-* Holdout: minimum 5% of audience and 1,000 profiles recommended for statistical significance
 * Holdout: open and click metrics are not meaningful — use bottom-of-funnel conversion metrics instead
 * Holdout: only one success metric per journey; cross-journey holdout is not supported here
 * Holdout percentage changes in a new journey version apply to new entrants only

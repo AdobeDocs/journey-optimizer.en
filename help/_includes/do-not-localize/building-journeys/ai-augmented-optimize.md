@@ -43,7 +43,6 @@ For complete understanding, this information should be combined with the documen
 * **Q: What happened to the Condition activity?** — It has been replaced by the Optimize activity and removed from the UI. Existing journeys that used Condition activities continue to work unchanged; they now display with a new icon as Optimize activities using the Conditions method.
 * **Q: What are the three methods available in the Optimize activity?** — Path experimentation (random A/B splits to find the best-performing path), Path targeting (rule-based routing by audience or profile attributes), and Conditions (if/then conditional logic equivalent to the former Condition activity).
 * **Q: How does path experimentation differ from path targeting?** — Path experimentation randomly splits profiles to test and compare path performance against success metrics; path targeting routes specific audiences or profile types down designated paths based on defined criteria.
-* **Q: Is path targeting generally available?** — Yes, as of June 8, 2026.
 * **Q: What is a journey path?** — A path is a sequence within a journey that can include a combination of communications, wait periods, and message counts; profiles are evaluated and routed to the appropriate path by the Optimize activity criteria.
 
 **Personas:**

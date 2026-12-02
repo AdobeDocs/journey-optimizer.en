@@ -54,7 +54,7 @@ For complete understanding, this information should be combined with the documen
 * **Q: What should I do when I get a 500-series error?** — Retry after a short delay. If the error persists after following the resolution steps, contact Adobe Support with the complete error code, request ID (if available), steps to reproduce, and relevant configuration details.
 * **Q: Why does CJMMAS-2001-200 show an error banner even though the status is "success"?** — A required unsubscribe link is missing in an email variant; add the opt-out/unsubscribe link to all email variants and ensure it is present in every language version.
 * **Q: What information should I gather before contacting Adobe Support?** — Collect the error code, request ID, timestamps, and steps to reproduce.
-* **Q: What causes CJMRT-000071-400?** — A data usage policy violation: the journey or campaign configuration uses a field restricted by a data governance policy. Select the **[!UICONTROL Alerts]** button, open the error to see the policy violation, and use the data lineage diagram to find the configuration changes to make before you activate your journey or campaign.
+* **Q: What causes CJMRT-000071-400?** — A data usage policy violation: the journey or campaign configuration uses a field restricted by a data governance policy. Select the **Alerts** button, open the error to see the policy violation, and use the data lineage diagram to find the configuration changes to make before you activate your journey or campaign.
 * **Q: What causes CJMMAS-2073-400?** — The message body does not contain the required `to` property. Provide the `to` property in the message body and try again.
 
 **Related pages:**
