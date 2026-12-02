@@ -9,48 +9,74 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to define URL tracking parameters at the email channel configuration level so they are appended to your content links and captured in web analytics and performance reports.
+* **TL;DR:** When configuring a new email channel configuration, you can define URL tracking parameters that are appended to the end of the URLs included in your email message content, to measure the effectiveness of your marketing efforts across channels.
 
 **Intents:**
 
-* Define URL tracking parameters when configuring an email channel configuration
-* Enter parameter Name and Value fields, or personalize Value with contextual attributes
-* Use predefined contextual attributes in tracking parameters
-* Build Adobe Analytics or Google Analytics compatible tracking URLs
-* Preview how tracking parameters will be appended to content URLs
+* Define URL tracking parameters when configuring a new email channel configuration.
+* Add tracking parameters with Add new parameter and enter the desired values in the Name and Value fields.
+* Edit a Value field with the personalization editor, selecting the available contextual attributes and/or directly editing the text.
+* Capture the URL tracking parameters in web analytics tools such as Adobe Analytics or Google Analytics, and create various performance reports.
+* Dynamically preview the resulting tracking URL, which is automatically updated each time you add, edit or remove a parameter.
 
 **Glossary:**
 
-* **URL tracking parameters**: Parameters defined at the email channel configuration level that are appended to the end of the URLs in your email content, to be captured in web analytics tools and performance reports *(product-specific)*
-* **Message profile id**: Message-oriented attribute uniquely identifying each message sent to each targeted profile in a delivery *(product-specific)*
-* **Source action id / Source action name**: The ID / name of the Action activity with the Email channel added to the journey, or of the email in the campaign *(product-specific)*
-* **Source id / Source name / Source version id**: The ID / name / version ID of the journey or campaign the email was sent with *(product-specific)*
-* **Offer id**: The ID of the offer used in the email *(product-specific)*
+* **URL tracking parameters** *(product-specific)*: Parameters defined in the email channel configuration that are appended to the end of the URLs included in your email message content. Activating this feature is optional.
+* **Message profile id** *(product-specific)*: Predefined value of the personalization editor. Message-oriented attribute identifying uniquely each message sent to each targeted profile in a delivery.
+* **Offer id** *(product-specific)*: Predefined value of the personalization editor. ID of the offer used in the email.
+* **Source action id** *(product-specific)*: Predefined value of the personalization editor. ID of the action added to the journey or campaign to send the email (in a journey, an Action activity with the Email channel selected).
+* **Source action name** *(product-specific)*: Predefined value of the personalization editor. Name of the action added to the journey or campaign to send the email (in a journey, an Action activity with the Email channel selected).
+* **Source id** *(product-specific)*: Predefined value of the personalization editor. ID of the journey or campaign the email was sent with.
+* **Source name** *(product-specific)*: Predefined value of the personalization editor. Name of the journey or campaign the email was sent with.
+* **Source version id** *(product-specific)*: Predefined value of the personalization editor. ID of the journey or campaign version the email was sent with.
 
 **Guardrails:**
 
-* Activating URL tracking parameters is optional.
-* You can add up to 10 tracking parameters using the Add new parameter button.
+* You can add up to 10 tracking parameters.
 * Each Value field can contain a number of characters up to the limit of 5 KB.
-* The order of URL tracking parameters appended to the URL is random and cannot be controlled; if a specific order is required, parse and reorder them on your side.
-* Journeys that were closed or not republished after a product change may fail to populate `context.system.source.actionId`, resulting in empty placeholders; republish the affected journey or remove the reference for closed journeys.
+* The order of URL tracking parameters appended to the URL is random and cannot be controlled. If your system requires parameters in a specific order, you will need to parse and reorder them on your side.
 
 **Terminology:**
 
-* Canonical name: URL tracking — Acronym: n/a — variants: URL tracking parameters
-* Synonyms: "Source action id" = "ID of the Action activity with the Email channel"; "Source id" = "ID of the journey or campaign"
-* Do not confuse: "Source action id / name" (the Action activity with the Email channel) ≠ "Source id / name" (the journey or campaign)
-* Do not confuse: configuration-level "URL tracking parameters" (applied to all content URLs) ≠ dynamic personalized tracking parameters added to individual links in content
+* Canonical name: URL tracking parameters — variants: tracking parameters
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO
 
 **FAQ:**
 
-* **Q: How many tracking parameters can I add?** — Up to 10, using the Add new parameter button.
-* **Q: Is URL tracking mandatory?** — No; activating this feature is optional.
-* **Q: Can I control the order of appended parameters?** — No; the order is random and cannot be controlled — parse and reorder on your side if needed.
-* **Q: What is the character limit for a Value field?** — Up to 5 KB.
-* **Q: Which predefined attributes are available?** — Message profile id, Offer id, Source action id, Source action name, Source id, Source name, and Source version id.
-* **Q: Where can I capture these parameters?** — In web analytics tools such as Adobe Analytics or Google Analytics, and in performance reports.
+* **Is activating URL tracking parameters required?** No. Activating this feature is optional.
+* **Can I control the order of the URL tracking parameters appended to the URL?** No. The order is random and cannot be controlled; if your system requires a specific order, you will need to parse and reorder the parameters on your side.
+* **How many tracking parameters can I add?** You can add up to 10 tracking parameters using Add new parameter.
+* **Can I combine typed text and contextual attributes in a Value field?** Yes. You can combine typing text values and using contextual attributes from the personalization editor, up to the limit of 5 KB for each Value field.
+* **How do I check the resulting tracking URL?** You can dynamically preview the resulting tracking URL; the preview is automatically updated each time you add, edit or remove a parameter.
+* **Why do tracking URLs show empty placeholders for some journeys?** Journeys that were closed or not republished after a product change may fail to populate `context.system.source.actionId` in tracking URLs.
+
+**Troubleshooting:**
+
+* Empty placeholders in tracking URLs (for example, `cid=em-acou-adob{}`): journeys that were closed or not republished after a product change may fail to populate `context.system.source.actionId` in tracking URLs. To ensure tracking parameters are correctly populated, republish the affected journey or remove the reference to this context field for closed journeys.
+
+**Examples:**
+
+* Adobe Analytics compatible URL: `www.YourLandingURL.com?cid=email_AJO_{{context.system.source.id}}_image_{{context.system.source.name}}`
+* Google Analytics compatible URL: `www.YourLandingURL.com?utm_medium=email&utm_source=AJO&utm_campaign={{context.system.source.id}}&utm_content=image`
+
+**Related pages:**
+
+* To configure the email channel configuration where URL tracking parameters are defined: [email channel configuration](/help/using/email/email-settings.md)
+* To edit a Value field: [personalization editor](/help/using/personalization/personalization-build-expressions.md)
+* To ensure tracking parameters are correctly populated for an affected journey: [republish the affected journey](/help/using/building-journeys/publish-journey.md)
+* For tracking parameters in closed journeys: [Troubleshoot your live journey execution](/help/using/building-journeys/troubleshooting-execution.md)
+* To add dynamic personalized tracking parameters to the links present in your email content: [Personalize email configuration settings](/help/using/email/surface-personalization.md)
+
+**Personas:**
+
+* **admin:** Can define URL tracking parameters when configuring a new email channel configuration, adding them with Add new parameter. Can enter the desired values in the Name and Value fields, or edit each Value field using the personalization editor. Can dynamically preview the resulting tracking URL. The page states that up to 10 tracking parameters can be added, and each Value field can contain characters up to the limit of 5 KB. Where: "URL tracking".
+
+**Onboarding:**
+
+* **Level:** Experienced
+* **First minimal step:** Define URL tracking parameters when configuring a new email channel configuration.
+* **Success check:** The preview of the resulting tracking URL is automatically updated each time you add, edit or remove a parameter.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 02132b8a -->
+<!-- ai-section-version: 1 | source-hash: 50b89921 -->

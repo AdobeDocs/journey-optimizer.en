@@ -7,8 +7,6 @@ feature: Administration
 topic: Content Management
 role: Admin
 level: Intermediate
-hide: true
-hidefromtoc: true
 badge: label="Limited Availability" type="Informative"
 keywords: custom metadata, journey, campaign, orchestrated campaign, schema, reporting
 ---
@@ -22,15 +20,15 @@ keywords: custom metadata, journey, campaign, orchestrated campaign, schema, rep
 
 >[!AVAILABILITY]
 >
->This capability is available in Limited Availability. Contact your Adobe representative to gain access.
+>This capability is available in Limited Availability. Submit this [request form](https://forms.cloud.microsoft/r/WWZGnxTaCV) or contact your Adobe representative to gain access.
 
 Custom metadata lets you create your own business fields and display them in the properties of your journeys, Action campaigns and Orchestrated campaigns. Use them to track information that goes beyond what [tags](../start/search-filter-categorize.md#tags) and descriptions can capture, such as line of business, promotional region, product line, cost center, or project ID.
 
-The values you enter are recorded in the entity datasets. You can use them for downstream reporting, to export data, or to build audiences from the profiles who received a given journey or campaign.
+The values you enter are recorded in a dataset for each entity type (see [Use custom metadata for reporting](#reporting)). You can use them for downstream reporting, to export data, or to build audiences from the profiles who received a given journey or campaign.
 
 ## How custom metadata works {#how-it-works}
 
-Custom metadata fields are defined in the [!DNL Adobe Experience Platform] [schemas](../data/get-started-schemas.md) based on the **AJO Entity Class**. Currently, [!DNL Journey Optimizer] automatically provisions a record-based schema for each of three entities — Action campaigns, journeys and Orchestrated campaigns:
+Custom metadata fields are defined in the [!DNL Adobe Experience Platform] [schemas](../data/get-started-schemas.md) based on the **AJO Entity Class**, a record-based [!DNL Journey Optimizer] class. Currently, [!DNL Journey Optimizer] automatically provisions a record-based schema for each of three entities — Action campaigns, journeys and Orchestrated campaigns:
 
 * **AJO Campaign Custom Metadata Schema**
 * **AJO Journey Custom Metadata Schema**
@@ -113,7 +111,7 @@ Once your fields are defined in the schemas, use the **[!UICONTROL Metadata]** c
 
     ![Metadata card in the Configurations dashboard](assets/metadata-card.jpg)
 
-1. The **[!UICONTROL Metadata]** configuration screen contains one tab per entity type: **[!UICONTROL Journeys]**, **[!UICONTROL Campaigns]** and **[!UICONTROL Orchestrated Campaigns]**.
+1. The **[!UICONTROL Metadata]** configuration screen contains one tab per entity type: **[!UICONTROL Journeys]**, **[!UICONTROL Campaigns]** (for Action campaigns) and **[!UICONTROL Orchestrated Campaigns]**.
 
     ![Metadata configuration screen showing the Journeys, Campaigns and Orchestrated Campaigns tabs](assets/metadata-campaign-tab.jpg){width="80%" zoomable="yes"}
 
@@ -167,7 +165,8 @@ When a journey, Action campaign or Orchestrated campaign is activated, its metad
 * **AJO Journey Custom Metadata Dataset**
 * **AJO Orchestrated Campaign Custom Metadata Dataset**
 
-Learn more about datasets in [this section](../data/get-started-datasets.md).
+Learn more in [Get Started with datasets](../data/get-started-datasets.md).
 
 You can use these datasets to export the data for downstream reporting, or to build audiences based on the metadata of the journeys and campaigns that profiles received.
 
+{{$include /help/_includes/do-not-localize/administration/ai-augmented-custom-metadata.md}}

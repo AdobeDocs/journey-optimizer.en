@@ -59,9 +59,9 @@ To combine both targeting and experiments in a journey or campaign, follow the s
 
 1. Back in the **[!UICONTROL Actions]** tab, select **[!UICONTROL Edit content]**.
 
-1. For the group defined by your first targeting rule, you can define a specific content for each variant of your experiment.
+1. For the group defined by your first targeting rule, you can define specific content for each variant of your experiment.
 
-    If you added more than one inbound action to your journey or campaign, the same combination of targeting and experiment applies to each action. However, you need to define a specific content for each variant of each action.
+    If you added more than one inbound action to your journey or campaign, the same combination of targeting and experiment applies to each action. However, you need to define specific content for each variant of each action.
 
     ![](../campaigns/assets/msg-optimization-targeting-experiment-design.png){width=85%}
 
@@ -76,3 +76,5 @@ Once the journey/campaign is live, users from each targeted group are randomly a
 
 E.g. explaining how a marketer can look at the report to determine which treatment (e.g. which message content) is performing the best for the targeting audience
 -->
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-optimization-combination.md}}

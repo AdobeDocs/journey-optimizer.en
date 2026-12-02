@@ -39,9 +39,11 @@ level_v2:
 ---
 # Configure offers selection in decisions {#offers-selection-in-decisions}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers offer selection in decisions for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Create selection strategies](../../experience-decisioning/selection-strategies.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
 If several offers are eligible for a given placement, you can choose the method that will select the best offer for each profile when configuring a decision. You can rank offers by:
 
@@ -83,7 +85,7 @@ Once a formula has been created, you can assign it to a placement in a decision.
 
     ![](../assets/ranking-selection.png)
 
-The ranking formula is now associated to the placement.
+The ranking formula is now associated with the placement.
 
 If multiple offers are eligible to be presented in this placement, the decision will use the selected formula to calculate which offer to deliver first.
 
@@ -93,7 +95,7 @@ If multiple offers are eligible to be presented in this placement, the decision 
 
 You can also use a trained model system that automatically ranks offers to display for a given profile by selecting an AI model. Learn how to create an AI model in [this section](../ranking/create-ranking-strategies.md).
 
-Once an AI model has been created, you can assign it to a placement in a decision. To do this this, follow the steps below:
+Once an AI model has been created, you can assign it to a placement in a decision. To do this, follow the steps below:
 
 1. Create a decision or edit an existing one. See [Create decisions](../offer-activities/create-offer-activities.md).
 
@@ -113,3 +115,4 @@ Once an AI model has been created, you can assign it to a placement in a decisio
 
 If multiple offers are eligible, the trained model system will determine which offer should be presented first for a given placement.
 
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-activities-configure-offer-selection.md}}

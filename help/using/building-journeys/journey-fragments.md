@@ -63,7 +63,7 @@ To save journey nodes as a fragment directly from the journey canvas:
 1. Open a journey and select one or more connected nodes on the canvas.
 1. Click the **[!UICONTROL Save as Fragment]** icon in the toolbar.
 
-    ![Icon to insert a journey fragment](assets/journey-fragment-icon.png)
+    ![Icon to save the selected nodes as a journey fragment](assets/journey-fragment-icon.png)
 
 1. Enter a unique name for the fragment within your sandbox.
 
@@ -214,7 +214,7 @@ A timed welcome sequence — such as a series of three messages introducing a pr
 
 **Reaction-based wait and reminder**
 
-A fragment can encapsulate an Email activity followed by a [Reaction](reaction-events.md), waiting for the profile to open the email within a set number of days and sending a reminder if they did not. This logic is commonly reused in nurturing journeys and trial conversion flows. The fragment can include the Email and Reaction activities.
+A fragment can encapsulate an Action activity with the Email channel selected, followed by a [Reaction](reaction-events.md), waiting for the profile to open the email within a set number of days and sending a reminder if they did not. This logic is commonly reused in nurturing journeys and trial conversion flows. The fragment can include the Action and Reaction activities.
 
 ![Reaction-based reminder fragment example](assets/journey-fragments-uc-reminder.png)
 
@@ -231,3 +231,5 @@ A fragment can encapsulate an Email activity followed by a [Reaction](reaction-e
 **If I update a Journey Fragment, do existing journeys update too?**
 
 No. Journey fragments use a **copy behavior**: inserting a fragment creates a static copy of its nodes. Any updates made to the original fragment are not reflected in journeys that have already used it.
+
+{{$include /help/_includes/do-not-localize/building-journeys/ai-augmented-journey-fragments.md}}

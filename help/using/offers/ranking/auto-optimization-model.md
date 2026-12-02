@@ -47,9 +47,11 @@ topic_v2:
 ---
 # Auto-optimization models {#auto-optimization-model}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers auto-optimization models for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Auto-optimization models](../../experience-decisioning/ranking/auto-optimization-model.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
 [!DNL Adobe Journey Optimizer]'s Auto-optimization model is a reinforcement learning model which maximizes offer click-through rate (CTR) by exploring all offers (or content), then ranking items based on predicted CTR, after eligibility rules and frequency caps are applied.
 
@@ -115,11 +117,11 @@ Our approach of combining multiple bandits and allocating some dedicated traffic
 
 [Thompson sampling](https://en.wikipedia.org/wiki/Thompson_sampling){target="_blank"}, or Bayesian bandits, is a Bayesian approach to the multi-armed bandit problem. The model treats average reward 𝛍 from each offer as a random variable and uses the data we have collected so far to update our "belief" about the average reward. This "belief" is represented mathematically by a posterior probability distribution – essentially a range of values for the average reward, along with the plausibility (or probability) that the reward has that value for each offer. Then, for every decision, we will sample a point from each of these posterior reward distributions and select the offer whose sampled reward had the highest value.
 
-This process is illustrated in the figure below, where we have 3 different offers. Initially we have no evidence from the data, and we assume all offers have a uniform posterior reward distribution. We draw a sample from each offer's posterior reward distribution. The sample selected from Offer 2's distribution has the highest value. This is an example of exploration. After showing Offer 2, we collect any potential reward (for example conversion/no-conversion) and update the posterior distribution of Offer 2 using Bayes Theorem as explained below. We continue this process and update the posterior distributions each time an offer is shown and the reward is collected. In the second figure, Offer 3 is selected – despite Offer 1 having the highest average reward (its posterior reward distribution is furthest to the right), the process of sampling from each distribution has led to us choosing an apparently suboptimal Offer 3. In doing so, we give ourselves the opportunity to learn more about Offer 3's true reward distribution.
+This process is illustrated in the figure below, where we have 3 different offers. Initially we have no evidence from the data, and we assume all offers have a uniform posterior reward distribution. We draw a sample from each offer's posterior reward distribution. The sample selected from Offer 2's distribution has the highest value. This is an example of exploration. After showing Offer 2, we collect any potential reward (for example conversion/no-conversion) and update the posterior distribution of Offer 2 using Bayes' Theorem as explained below. We continue this process and update the posterior distributions each time an offer is shown and the reward is collected. In the second figure, Offer 3 is selected – despite Offer 1 having the highest average reward (its posterior reward distribution is furthest to the right), the process of sampling from each distribution has led to us choosing an apparently suboptimal Offer 3. In doing so, we give ourselves the opportunity to learn more about Offer 3's true reward distribution.
 
 As more samples are collected, the confidence increases, and a more accurate estimate of the possible reward is obtained (corresponding to narrower reward distributions). This process of updating our beliefs as more evidence becomes available is known as **Bayesian Inference**.
 
-Eventually, if one offer (e.g. Offer 1) is a clear winner, its posterior reward distribution will be separated from others. At this point, for each decision, the sampled reward from Offer 1 is likely to be the highest, and we will choose it with a higher probability. This is exploitation – we have a strong belief that Offer 1 is the best, and so it's being chosen to maximize rewards.
+Eventually, if one offer (e.g. Offer 1) is a clear winner, its posterior reward distribution will be separated from others. At this point, for each decision, the sampled reward from Offer 1 is likely to be the highest, and we will choose it with a higher probability. This is exploitation – we have a strong belief that Offer 1 is the best, and so it is being chosen to maximize rewards.
 
 ![](../assets/ai-ranking-thompson-sampling.png)
 
@@ -129,7 +131,7 @@ Eventually, if one offer (e.g. Offer 1) is a clear winner, its posterior reward 
 
 To calculate/update distributions, we use **Bayes' Theorem**. For each offer ***i***, we want to calculate their ***P(𝛍i | data)***, i.e. for each offer ***i***, how likely a reward value **𝛍i** is, given the data we have collected so far for that offer.
 
-From Bayes Theorem:
+From Bayes' Theorem:
 
 ***Posterior = Likelihood * Prior***
 
@@ -159,3 +161,5 @@ For a deeper dive on Thompson sampling bandits, refer to the following research 
 
 * [An Empirical Evaluation of Thompson Sampling](https://proceedings.neurips.cc/paper/2011/file/e53a0a2978c28872a4505bdb51db06dc-Paper.pdf){target="_blank"}
 * [Analysis of Thompson Sampling for the Multi-armed Bandit Problem](https://proceedings.mlr.press/v23/agrawal12/agrawal12.pdf){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-ranking-auto-optimization-model.md}}

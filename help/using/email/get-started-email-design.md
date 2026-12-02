@@ -107,7 +107,7 @@ Once you have created an email, you can start designing your email content.
 
 ## Email design best practices {#best-practices}
 
-When sending emails, it's important to consider that recipients may forward them, which can sometimes cause issues with the email's rendering. This is particularly true when using CSS classes that may not be supported by the email provider used for forwarding, for example, if you are using the "is-desktop-hidden" CSS class to hide an image on mobile devices.
+When sending emails, it is important to consider that recipients may forward them, which can sometimes cause issues with the email's rendering. This is particularly true when using CSS classes that may not be supported by the email provider used for forwarding, for example, if you are using the "is-desktop-hidden" CSS class to hide an image on mobile devices.
 
 To minimize these rendering issues, we recommend keeping your email design structure as simple as possible. Try to use a single design that works well for both desktop and mobile devices, and avoid using complex CSS classes or other design elements that may not be fully supported by all email clients.
 
@@ -121,7 +121,7 @@ Refer to the table below for best practices for email design:
 
 | Recommended|Use with care|Not recommended|
 |-|-|-|
-| <ul><li><b>Static, table-based layouts</b> for structure</li> <li><b>HTML tables and nested tables</b> for layout consistency</li> <li><b>Template widths</b> between 600px and 800px </li> <li><b>Simple, inline CSS</b> for styling </li> <li><b>Web-safe fonts</b> for universal compatibility</li>| <ul><li><b>Background images</b> may not appear on certain email platforms.</li><li><b>Custom web fonts</b> lack universal support.</li><li><b>Wide layouts</b> can display poorly on smaller screens.</li><li><b>Image maps</b> offer limited functionality.</li><li><b>Embedded CSS</b> is sometimes removed during email delivery.</li>| <ul><li><b>JavaScript</b> is generally unsupported in email environments.</li> <li> <b>`<iframe>`</b> tags are blocked on most platforms. </li> <li><b>Flash</b> is outdated and no longer supported.</li> <li><b>Embedded audio</b> often fails to play.</li> <li><b>Embedded video</b> is incompatible with many email platforms.</li> <li> <b>Forms</b> do not work within emails.</li> <li> `<div>` layering can lead to rendering issues.</li>|
+| <ul><li><b>Static, table-based layouts</b> for structure</li> <li><b>HTML tables and nested tables</b> for layout consistency</li> <li><b>Template widths</b> between 600px and 800px </li> <li><b>Simple, inline CSS</b> for styling </li> <li><b>Web-safe fonts</b> for universal compatibility</li></ul>| <ul><li><b>Background images</b> may not appear on certain email platforms.</li><li><b>Custom web fonts</b> lack universal support.</li><li><b>Wide layouts</b> can display poorly on smaller screens.</li><li><b>Image maps</b> offer limited functionality.</li><li><b>Embedded CSS</b> is sometimes removed during email delivery.</li></ul>| <ul><li><b>JavaScript</b> is generally unsupported in email environments.</li> <li> <b>`<iframe>`</b> tags are blocked on most platforms. </li> <li><b>Flash</b> is outdated and no longer supported.</li> <li><b>Embedded audio</b> often fails to play.</li> <li><b>Embedded video</b> is incompatible with many email platforms.</li> <li> <b>Forms</b> do not work within emails.</li> <li> `<div>` layering can lead to rendering issues.</li></ul>|
 
 >[!NOTE]
 >
@@ -130,6 +130,13 @@ Refer to the table below for best practices for email design:
 ## Specific guardrails and limitations {#email-guardrails}
 
 Even well-structured emails can render differently depending on the client or environment where they are opened. The sections below document known limitations and client-specific behaviors to keep in mind when designing your emails.
+
+For guardrails specific to an Email Designer feature, refer to:
+
+* [Advanced HTML editor](email-expert-mode.md#guardrails)
+* [Dark mode](dark-mode.md#guardrails)
+* [Enhanced email authoring experience](apply-email-themes.md#themes-guardrails)
+* [Custom CSS with imported content](custom-css.md#guardrails-imported-content)
 
 ### Mobile web browser limitations {#mobile-web-limitations}
 
@@ -156,11 +163,16 @@ Outlook has a number of rendering quirks that can affect your email layout if no
 * Use even numbers for padding, font sizes, and widths. Outlook converts pixels to points internally, which can introduce uneven spacing and unwanted white lines when odd numbers are used.
 * Set table widths in pixels, not percentages. Percentage-based widths can break the layout in Outlook. Apply width values directly in the style attribute of each table.
 * Always set image widths using the `width` attribute. Outlook ignores CSS `width` and `height` properties on images and falls back to the file's native dimensions if no HTML attribute is present.
+* Set the width of images with personalized URLs yourself, in the image properties. The Email Designer cannot measure an image that is resolved only at send time, so Outlook for Windows can display it much smaller than intended. To avoid repeating this step, save the image in a [visual fragment](use-visual-fragments.md).
 * Include Alt text on all images. This prevents display and security issues when images are blocked.
 * Apply borders to table cells, not to the table element itself. If a border is not rendering as expected, move it from the `<table>` to the `<td>`.
 * Avoid rounded corners. CSS `border-radius` is not reliably supported in Outlook — square corners are the safe default.
 
 For dark mode design considerations, including how to use media queries and Outlook.com-specific image swap techniques, refer to [this page](dark-mode.md).
+
+### Browser extensions {#browser-extensions}
+
+Browser extensions that modify web pages, such as Grammarly or WalkMe, can inject HTML, CSS, or JavaScript into the Email Designer. That content can be saved with the email and appear in the delivered message as duplicated content, invisible elements, or unexpected spacing. Author emails in a browser profile without such extensions, or disable them for experience.adobe.com.
 
 ## How-to videos {#video}
 
@@ -168,7 +180,7 @@ Learn how to create email content with the message editor.
 
 >[!VIDEO](https://video.tv.adobe.com/v/334150?quality=12)
 
-Learn how to configure content experiments to A/B test and explore email content best drives your business objectives.
+Learn how to configure content experiments to A/B test and explore which email content best drives your business objectives.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3419893)
 

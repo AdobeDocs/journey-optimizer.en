@@ -49,4 +49,14 @@ For complete understanding, this information should be combined with the documen
 * **Q: Does `"" has null` return true?** — No; an empty string is not considered null, so the result is false.
 * **Q: Why does `3 * 4.0` cause an error?** — The `*` operator requires both operands to be the same numeric type; mixing integer and decimal is not allowed.
 
+**Personas:**
+
+* **developer:** Can join boolean expressions with `and` or `or`, and negate a boolean expression with `not`. Can test whether an expression is null with `is null` or `is not null`, where null means the expression has no evaluated value. Can identify that a list contains at least one null value with `has null`, where `""` is not considered as null. Can compare two expressions with `==` or `!=`, with no data type control. Can compare Datetime with Datetime, Datetimeonly with Datetimeonly, and integer or decimal with integer or decimal, using `>`, `>=`, `<` and `<=`. Can apply `+`, `-`, `/`, `*` and `%` to two expressions that must be numeric (integer or decimal), with a numeric result. Can check the type of an expression with `is numeric`, `is integer` and `is decimal`. Can concatenate two expressions with `+`, where one expression must be a chained string. Can append a duration to a dateTime, a dateTimeOnly or a duration with `+`. The page states that both `*` operation fields must have the same type, and that a `+` expression needs to be encapsulated in parentheses. Where: "Operators".
+
+**Onboarding:**
+
+* **Level:** Experienced
+* **First minimal step:** Combine two boolean expressions with `and` or `or`, for example `3.14 > 2 and 3.15 < 1`.
+* **Success check:** The result of the expression is boolean.
+
 +++

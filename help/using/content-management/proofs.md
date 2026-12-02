@@ -36,7 +36,7 @@ A proof is a specific message that allows you to test a message before sending i
 You can send proofs using either simulation method:
 
 * Click **[!UICONTROL Simulate content]**, then select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown to send proofs with test profiles.
-* Click **[!UICONTROL Simulate content]** to send proofs for content variations created with sample input data or AI auto-generation. [Learn how to simulate content variations](../test-approve/simulate-sample-input.md#proofs)
+* Click **[!UICONTROL Simulate content]** to send proofs for content variations created with sample input data or AI auto-generation. [Learn how to send proofs for content variations](../test-approve/simulate-content-variations.md#email-capabilities)
 
 For API-triggered and Action (scheduled) campaigns, you can also send proofs programmatically using the [Simulations API](https://developer.adobe.com/journey-optimizer-apis/references/simulations){target="_blank"}. This is not supported for Orchestrated campaigns.
 
@@ -76,10 +76,12 @@ To send email proofs using test profiles data, you must first select [test profi
 
     ![Select test profiles and send the proof](../email/assets/send-proof-select.png)
 
-1. Back in the **[!UICONTROL Simulate]** screen, click the  **[!UICONTROL View proofs]** button to check status.
+1. Back in the **[!UICONTROL Simulate]** screen, click the **[!UICONTROL View proofs]** button to check status.
 
     ![View proofs button to check delivery status](../email/assets/send-proof-view.png)
 
 It is recommended to send proofs after each modification to the message content.
 
 If sending a proof returns an error code, see [Proof and simulation errors](proof-simulation-errors.md).
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-proofs.md}}

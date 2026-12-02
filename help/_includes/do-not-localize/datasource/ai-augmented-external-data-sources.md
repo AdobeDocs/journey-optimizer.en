@@ -32,7 +32,7 @@ For complete understanding, this information should be combined with the documen
 **Guardrails:**
 
 * Use custom actions instead of data sources for external data source use cases now that responses are supported (recommended). Custom Actions without Data Lake persistence are the right choice when the data is only useful inside the journey and the external system is accessible via an API endpoint.
-* REST APIs using POST or GET and returning JSON are supported; API Key, basic, and custom authentication modes are supported.
+* REST APIs using POST or GET and returning JSON are supported; the supported authentication modes are no authentication, API key, basic, and custom.
 * The use of Adobe addresses that are not publicly available and the use of IP addresses is not allowed; HTTPS is strongly recommended for security reasons.
 * Data source name: only alphanumeric characters and underscores are allowed, maximum length 30 characters (hard limit).
 * Field group name: only alphanumeric characters and underscores are allowed, maximum length 30 characters (hard limit).
@@ -59,12 +59,25 @@ For complete understanding, this information should be combined with the documen
 
 **FAQ:**
 
-* **Q: What kinds of APIs are supported for external data sources?** — REST APIs using POST or GET and returning JSON, with API Key, basic, or custom authentication modes.
+* **Q: What kinds of APIs are supported for external data sources?** — REST APIs using POST or GET and returning JSON, with no authentication, API key, basic, or custom authentication modes.
 * **Q: What is the maximum length of a data source or field group name?** — 30 characters, using only alphanumeric characters and underscores.
 * **Q: How do I verify that my custom authentication payload is configured correctly?** — Use the [!UICONTROL Click to check the authentication] button; when the test is successful, the button turns green.
 * **Q: What is the default token cache duration and can I change it?** — The default cache duration is 1 hour, and you can adapt it by specifying another retention duration in the `cacheDuration` parameter of the custom authentication payload.
 * **Q: Do I need to upload a certificate for certificate-based custom authentication?** - For the default RS256 option, Adobe manages the certificate and private key; you register Adobe's leaf certificate in your Identity Provider, retrieved from the mTLS Public Certificate API. HMAC signing requires no Adobe certificate registration.
 * **Q: Are nested JSON objects allowed when configuring custom authentication for a custom action?** — Yes, nested JSON objects such as sub-objects within `bodyParams` are supported.
+
+**Personas:**
+
+* **developer:** Can configure field groups with Method, Dynamic Values, Response Payload, and Sent Payload fields for each API parameter set. Can pass parameters in a GET call through Dynamic Values, or match them in a POST call body using the param syntax. The page states that the Sent Payload field is only available when you select the POST method. Where: "Create and configure an external data source".
+* **admin:** Can create an external data source with a name limited to alphanumeric characters and underscores, maximum 30 characters. Can select No authentication, Basic, Custom, or API key authentication modes, and set the cache duration for custom authentication tokens. The page states that Adobe addresses that are not publicly available and IP addresses are not allowed, and HTTPS is strongly recommended. Where: "Guardrails".
+
+**Onboarding:**
+
+* **Level:** Intermediate, Experienced
+* **First minimal step:** From the list of data sources, select Create Data Source to create a new external data source.
+* **Success check:** Once your changes are saved, the data source is configured and ready to be used in your journeys.
+* **Previous:** Comparing all data access options before choosing an external data source: Get started with data sources (datasource/about-data-sources.md); Checking guardrails for external systems before configuring a connection: Integrate Journey Optimizer with external systems (configuration/external-systems.md)
+* **Next:** Using custom actions instead of data sources now that responses are supported: Custom action enhancements (action/action-response.md); Learning more about expressions for Dynamic Values parameters defined in journeys: Work with the advanced expression editor (building-journeys/expression/expressionadvanced.md)
 
 +++
 

@@ -65,11 +65,11 @@ When building use cases consider the following:
 
 1. The brand wants to re-engage a site visitor 30 minutes after abandonment (e.g., abandoned cart email): 
 
-   Use the identity with the data - ECID. If you'd like to capture 100% of visitors who gave their email address/app install within the last 30 mins, you should use the cookie-based identity to launch this journey (ECID). This assumes that your email address or push token or other address for the experience is associated to the ECID.
+   Use the identity with the data - ECID. If you would like to capture 100% of visitors who gave their email address/app install within the last 30 mins, you should use the cookie-based identity to launch this journey (ECID). This assumes that your email address or push token or other address for the experience is associated to the ECID.
 
 1. Omnichannel engagement on web, email, push, etc.: 
 
-   * You must have the addresses for communication available on the profile at time of engagement. To ensure this happens consistently and timely, make sure your data is associated to the identity you'd like to use.
+   * You must have the addresses for communication available on the profile at time of engagement. To ensure this happens consistently and timely, make sure your data is associated to the identity you would like to use.
    * If you need to use information from a newly installed app or browser session combined with known or logged in information, this communication needs to be sent out after the stitching of these identities has occurred. This can vary per customer and we encourage waiting at a minimum 30 minutes to get highest volume of profiles. 
 
 ## Scale with Journey guardrails {#scale}
@@ -100,7 +100,7 @@ There are a number of best practices that you can adopt, that will help you stay
 * If your **Read audience** journey has just one action, no waits/decisions, or send time optimization, consider moving them to Journey Optimizer Campaigns. Campaigns are better suited for single step engagement. One of the key differences between Campaign and Journeys is whether you feel it is important to actively listen to user engagement to determine the next step and engage with another action. 
 * To lower the number of activities within a journey, check the condition steps. There will be many instances where you can move the conditions into segment definition or audience composition. 
 * If the same conditions are repeated across multiple journeys (consent checks, suppressions), consider moving them as part of segment definition. For example, if you have a condition to check "email address is not empty" across multiple journeys, have that condition included as part of segment definition.
-* If your journey has several conditions splitting the audience to see the numbers at each step, consider using Customer Journey Analytics or other reporting solution that are better suited for analysis.
+* If your journey has several conditions splitting the audience to see the numbers at each step, consider using Customer Journey Analytics or other reporting solutions that are better suited for analysis.
 * If you are nearing the limit of nodes on the canvas, consider consolidation of actions with dynamic parameters or content to serve the right content instead of explicit nodes.
 
 * If you have a **Read Audience** journey with batch segment (A) and you are using an inAudience streaming segment (B) within the journey to exclude (i.e., perform A-B), consider moving that logic to the segmentation logic and use the exclusion as part of the segmentation logic itself.

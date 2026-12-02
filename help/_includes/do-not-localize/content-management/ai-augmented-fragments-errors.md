@@ -97,16 +97,26 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Prerequisites for fragment permissions: Get started with fragments (content-management/fragments.md)
-* Fragment statuses: Fragments' statuses (content-management/manage-fragments.md)
-* Publishing a fragment: Publish a fragment (content-management/create-fragments.md)
-* Fragment limits: Fragments guardrails (start/guardrails.md)
-* Fragment reference syntax: Use expression fragments (personalization/use-expression-fragments.md)
-* AEM content fragment symptoms such as a fragment not visible in the selector: Considerations and troubleshooting (integrations/aem-fragments-limitations.md)
-* AEM assets: Create and manage assets (integrations/assets.md)
-* Other error code prefixes: Error codes reference (building-journeys/error-codes-reference.md)
-* Support options when an error persists: Getting support (building-journeys/error-codes-reference.md)
-* Contacting Adobe Support: Support ticket guidelines (start/user-interface.md)
+* Prerequisites for fragment permissions: [Get started with fragments](/help/using/content-management/fragments.md)
+* Fragment statuses: [Fragments' statuses](/help/using/content-management/manage-fragments.md)
+* Publishing a fragment: [Publish a fragment](/help/using/content-management/create-fragments.md)
+* Fragment limits: [Fragments guardrails](/help/using/start/guardrails.md)
+* Fragment reference syntax: [Use expression fragments](/help/using/personalization/use-expression-fragments.md)
+* AEM content fragment symptoms such as a fragment not visible in the selector: [Considerations and troubleshooting](/help/using/integrations/aem-fragments-limitations.md)
+* AEM assets: [Create and manage assets](/help/using/integrations/assets.md)
+* Other error code prefixes: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
+* Contacting Adobe Support: [Support ticket guidelines](/help/using/start/user-interface.md)
+
+**Personas:**
+
+* **marketer:** Can find the cause and the fix for errors returned when publishing or referencing fragments in content. Can also find fixes for errors from Adobe Experience Manager content fragments and assets. The page states that content can use up to 60 unique fragments per variant, and 120 across the variants of a message. Where: "References and limits".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Identify the error code's prefix, error number, and HTTP status.
+* **Previous:** You are getting started with fragments and need the prerequisites for permissions: [Get started with fragments](/help/using/content-management/fragments.md); You are creating and publishing a fragment: [Create a fragment](/help/using/content-management/create-fragments.md)
+* **Next:** A permission or access error occurs when managing, simulating, or publishing a fragment: [Built-in Roles](/help/using/administration/ootb-permissions.md); The error persists after you follow the steps and you need to contact Adobe Support: [Navigate the interface](/help/using/start/user-interface.md)
 
 +++
 

@@ -63,9 +63,9 @@ In this <!--Email Designer -->dark mode view, you can also define specific custo
 
 ## What is dark mode? {#what-is-dark-mode}
 
-The way dark mode is rendered in the various email clients is complex. Let's first define dark mode.
+The way dark mode is rendered in the various email clients is complex. Let us first define dark mode.
 
-Dark mode allows the supporting email clients and apps to display emails with darker backgrounds and lighter colors for text, buttons and other UI elements. It enables to reduce eye strain, save battery life, and improve readability in low-light environments for a more comfortable viewing experience.
+Dark mode allows the supporting email clients and apps to display emails with darker backgrounds and lighter colors for text, buttons and other UI elements. It helps to reduce eye strain, save battery life, and improve readability in low-light environments for a more comfortable viewing experience.
 
 <!--Dark Mode uses a dark color palette with light text and UI elements to reduce eye strain, save battery life, and improve readability in low-light environments.-->
 
@@ -106,7 +106,7 @@ These clients are for example:
 * Outloook Windows
 * Outlook Windows Mail
 
-In this case, if you define custom dark mode settings in the Email Designer, those settings are overriden with the email client settings.
+In this case, if you define custom dark mode settings in the Email Designer, those settings are overridden with the email client settings.
 
 It is important to understand that these email clients do handle dark mode, but your specific dark mode design will not be rendered.
 
@@ -133,7 +133,7 @@ In this case, the specific settings you define in the Email Designer should be d
 >
 >Learn how to define custom dark mode settings with the Email Designer in [this section](#define-custom-dark-mode).
 
-However, some restrictions may apply according to each email client. For example, some clients such as Apple Mail 16 (macOs 13) will not generate dark mode if images are present in the email content.
+However, some restrictions may apply according to each email client. For example, some clients such as Apple Mail 16 (macOS 13) will not generate dark mode if images are present in the email content.
 
 For optimal results, test your content with the email clients you are targeting. To see a simulation that comes as close as possible to the final result for each client, use the [Email rendering](../content-management/rendering.md) option in the Email Designer.
 
@@ -284,7 +284,7 @@ The best practices for designing accesible content in dark mode are listed in [t
 
 * Use accessible color combinations with high contrast to improve readability and meet Web Content Accessibility Guidelines (WCAG) standards. Use tools like WebAIM's Contrast Checker to verify color contrast.
 
-* Avoid thin fonts as it can impact readability. If your brand requires a thin font, bold it in dark mode.
+* Avoid thin fonts as they can impact readability. If your brand requires a thin font, bold it in dark mode.
 
 * Skip pure white on pure black as it can cause eye strain and might be automatically inverted by some email clients.
 

@@ -146,3 +146,5 @@ For complete API documentation, including authentication, endpoints, request/res
 * [Get started with Decisioning](gs-experience-decisioning.md)
 * [Decisioning guardrails and limitations](decisioning-guardrails.md)
 * [Decisioning FAQ](decisioning-faq.md)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-migrate-to-decisioning.md}}

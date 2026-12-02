@@ -89,14 +89,23 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Create language settings and multilingual content manually: Create multilingual content with manual translation (content-management/multilingual-manual.md)
-* Translation projects and review of translation jobs: Create multilingual content with automated translation (content-management/multilingual-automated.md)
-* Other error code prefixes: Error codes reference (building-journeys/error-codes-reference.md)
-* Overview of multilingual content: Get started with multilingual content (content-management/multilingual-gs.md)
-* Locales: Create a locale (content-management/multilingual-locale.md)
-* Language providers: Create a language provider (content-management/multilingual-provider.md)
-* Support options when an error persists: Getting support (building-journeys/error-codes-reference.md)
-* Contacting Adobe Support: Support ticket guidelines (start/user-interface.md)
+* Create language settings and multilingual content manually: [Create multilingual content with manual translation](/help/using/content-management/multilingual-manual.md)
+* Translation projects and review of translation jobs: [Create multilingual content with automated translation](/help/using/content-management/multilingual-automated.md)
+* Other error code prefixes: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
+* Overview of multilingual content: [Get started with multilingual content](/help/using/content-management/multilingual-gs.md)
+* Locales: [Create a locale](/help/using/content-management/multilingual-locale.md)
+* Language providers: [Create a language provider](/help/using/content-management/multilingual-provider.md)
+* Contacting Adobe Support: [Support ticket guidelines](/help/using/start/user-interface.md)
+
+**Personas:**
+
+* **marketer:** Can find the cause and fix for errors in language settings, translation projects, translation jobs, and multilingual messages. The page states that a language setting can have up to 50 locales, and error CJMRT-080906-400 is returned when this limit is reached. Where: "Multilingual content errors".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Note the error code, the message, the request ID, and the campaign, journey, or activity concerned.
+* **Previous:** Creating or editing a language setting: [Create multilingual content with manual translation](/help/using/content-management/multilingual-manual.md); Creating a translation project for automated translation: [Create multilingual content with automated translation](/help/using/content-management/multilingual-automated.md)
 
 +++
 

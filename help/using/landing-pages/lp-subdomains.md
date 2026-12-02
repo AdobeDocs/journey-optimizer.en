@@ -71,7 +71,9 @@ To be able to [create landing page presets](lp-presets.md), you must set up the 
 
 >[!NOTE]
 >
->Once a landing page subdomain is delegated, you can configure a WAF IP allowlist to enforce that all inbound traffic to that subdomain flows exclusively through your Web Application Firewall. [Learn how to configure a WAF IP allowed list](../configuration/waf-ip-allowlist.md)
+>Once a landing page subdomain is delegated, you can manage allowed IPs to enforce that all inbound traffic to that subdomain flows exclusively through your Web Application Firewall. [Learn how to manage allowed IPs](../configuration/waf-ip-allowlist.md).
+>
+>This is currently not supported for subdomains used for [public landing pages](lp-anonymous.md).
 
 You can use a subdomain that is already delegated to Adobe, or you can configure another subdomain. Learn more about delegating subdomains to Adobe in [this section](../configuration/delegate-subdomain.md).
 
@@ -97,7 +99,7 @@ To use a subdomain that is already delegated to Adobe, follow the steps below:
 
 1. Enter the prefix that will display in your landing page URL.
 
-    Only alpha-numeric characters and hyphens are allowed.
+    Only alphanumeric characters and hyphens are allowed.
 
     >[!CAUTION]
     >
@@ -105,7 +107,7 @@ To use a subdomain that is already delegated to Adobe, follow the steps below:
 
 1. Select a delegated subdomain from the list.
 
-    You cannot select a subdomain that is already used as landing page subdomain.
+    You cannot select a subdomain that is already used as a landing page subdomain.
     
     <!--Capital letters are not allowed in subdomains. TBC by PM-->
 
@@ -174,6 +176,52 @@ To configure a new subdomain, follow the steps below.
 
     Note that the subdomain will be marked as **[!UICONTROL Failed]** if you fail to create the validation record on your hosting solution.
 
+## Migrate an existing subdomain to Cloudflare {#lp-migrate-cloudflare}
+
+>[!AVAILABILITY]
+>
+>This migration is required to use [public landing pages](lp-anonymous.md), which are available in Limited Availability. Contact your Adobe representative to request access.
+
+<!-- DRAFT - DOCAC-16207. Steps copied from "3. Migration Plan - Existing LP Subdomains From EdgeCert -> Cloudflare" of the ALP Cloudflare wiki page, which labels them "tentative". Confirm the final process, wording and any customer-facing timelines with PM/engineering before publication. -->
+
+To reuse a landing page subdomain that you already configured for public landing pages, the subdomain must be migrated to Cloudflare. Cloudflare provides edge caching and security, for faster page delivery and improved resilience against high-volume traffic and DDoS attacks.
+
+To request the migration of your landing page subdomains to Cloudflare, contact your Adobe representative.
+
+The migration depends on how your subdomain was delegated to Adobe:
+
+* Subdomains fully delegated to Adobe: once you have requested the migration, Adobe performs it. No other action is required on your side.
+* Subdomains delegated using the [CNAME method](../configuration/delegate-subdomain.md#cname-subdomain-setup): once you have requested the migration, Adobe prepares it, then provides the DNS records that you must create or update on your hosting platform. [Learn more](#lp-migrate-cloudflare-cname)
+
+>[!NOTE]
+>
+>[Managing allowed IPs](../configuration/waf-ip-allowlist.md) is currently not supported for subdomains used for public landing pages.
+
+### Complete the migration for CNAME-delegated subdomains {#lp-migrate-cloudflare-cname}
+
+>[!IMPORTANT]
+>
+>This section only applies to subdomains delegated using the [CNAME method](../configuration/delegate-subdomain.md#cname-subdomain-setup).
+
+Once you have requested the migration, Adobe creates the certificates in Cloudflare, then provides you with the DNS records to create or update on your hosting platform.
+
+For each subdomain, Adobe provides you with the following two CNAME records:
+
+| Record type | Host | Value |
+| --- | --- | --- |
+| CNAME | `_acme-challenge.<hostname>` | `cf-validation.<hostname>.cname.cjm.adobe.com` |
+| CNAME | `<hostname>` | Value provided by Adobe |
+
+Where `<hostname>` is your landing page subdomain.
+
+<!-- TBC (engineering): "Value provided by Adobe" = the Cloudflare custom origin server (wiki: "custom origin server"). Confirm how it is shared with customers. -->
+
+Create or update the DNS records on your hosting platform.
+
+<!-- TBC (engineering): the wiki flags a possible CAA conflict (EdgeCert signs with DigiCert whereas Cloudflare uses Google as signing authority). If confirmed, add a note asking customers using CAA records to allow the new certificate authority. -->
+
+<!-- TBC (engineering): how does the customer confirm the migration is complete, and what happens to the existing EdgeCert setup (grace period, rollback)? Is there a deadline for CNAME-delegated subdomains? -->
+
 ## Undelegate a subdomain {#undelegate-subdomain}
 
 If you wish to undelegate a landing page subdomain, follow the steps below.
@@ -188,6 +236,6 @@ If you wish to undelegate a landing page subdomain, follow the steps below.
 
 1. Reach out to your Adobe representative with the subdomain you want to undelegate.
 
-After you request is handled by Adobe, the undelegated domain is no longer displayed on the subdomain inventory page.
+After your request is handled by Adobe, the undelegated domain is no longer displayed on the subdomain inventory page.
 
 {{$include /help/_includes/do-not-localize/landing-pages/ai-augmented-lp-subdomains.md}}

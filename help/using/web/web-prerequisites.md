@@ -159,7 +159,7 @@ For pages under authentication, if the login page fails to load, or if after try
 
 For the web experience to be delivered correctly, the following settings must be defined:
 
-* In the [Adobe Experience Platform Data Collection](https://experienceleague.adobe.com/docs/experience-platform/edge/datastreams/overview.html){target="_blank"}, make sure you have a datastream defined such as under the **[!UICONTROL Adobe Experience Platform]** service you have the **[!UICONTROL Adobe Journey Optimizer]** option enabled.
+* In the [Adobe Experience Platform Data Collection](https://experienceleague.adobe.com/docs/experience-platform/edge/datastreams/overview.html){target="_blank"}, make sure you have a datastream defined such that under the **[!UICONTROL Adobe Experience Platform]** service you have the **[!UICONTROL Adobe Journey Optimizer]** option enabled.
 
     This ensures that the Journey Optimizer inbound events are correctly handled by the Adobe Experience Platform Edge. [Learn more](https://experienceleague.adobe.com/docs/experience-platform/edge/datastreams/configure.html){target="_blank"}
 
@@ -191,11 +191,11 @@ If you are **not** using the following pre-defined [field groups](https://experi
 
 >[!NOTE]
 >
->* The dataset is used read-only by the [!DNL Journey Optimizer] reporting system and doesn't affect data collection or data ingestion.
+>* The dataset is used read-only by the [!DNL Journey Optimizer] reporting system and does not affect data collection or data ingestion.
 >* Adding the required field groups is additive only — it applies to pages where a campaign or journey is running and leaves all other tracking untouched.
 
 ## Branded domains for assets {#branded-domains-for-assets}
 
-When authoring web experiences, if you add content coming from the [Adobe Experience Manager Assets](../integrations/assets.md) library, you  must set up the subdomain that will be used to publish this content. [Learn more](web-delegated-subdomains.md)
+When authoring web experiences, if you add content coming from the [Adobe Experience Manager Assets](../integrations/assets.md) library, you must set up the subdomain that will be used to publish this content. [Learn more](web-delegated-subdomains.md)
 
 {{$include /help/_includes/do-not-localize/web/ai-augmented-web-prerequisites.md}}

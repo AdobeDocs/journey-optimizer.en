@@ -46,7 +46,7 @@ Use [!DNL Journey Optimizer] to send mobile messages to your customers across th
 
 * **SMS (Short Message Service)**: Send text-only messages of up to 160 characters, supported across all mobile devices.
 * **MMS (Multimedia Message Service)**: Enrich your messages with images, videos, audio clips, and GIFs, plus up to 1,600 characters of text. [Learn more about MMS limitations](../start/guardrails.md#sms-guardrails)
-* **RCS (Rich Communication Services)**:Deliver branded, interactive content directly in your customers' native messaging app, with no additional app download required.
+* **RCS (Rich Communication Services)**: Deliver branded, interactive content directly in your customers' native messaging app, with no additional app download required.
 
 >[!IMPORTANT]
 >
@@ -56,7 +56,7 @@ Mobile messages can be created and sent in a journey or in a campaign using the 
 
 * In a **Journey**: Add a Mobile message action to your journey, define basic settings, then compose your content in the Mobile message Actions pane on the right. [Learn how to create a journey](../building-journeys/journey-gs.md) 
 
-* In a **Campaign**:Create a campaign, select Mobile message as your action, define basic settings, then edit the message content. Learn how to create [an action campaign](../campaigns/campaign-action.md#action-campaign-action) | [an API-triggered campaign](../campaigns/api-triggered-campaigns.md) | [an orchestrated campaign](../orchestrated/create-orchestrated-campaign.md#create)
+* In a **Campaign**: Create a campaign, select Mobile message as your action, define basic settings, then edit the message content. Learn how to create [an action campaign](../campaigns/campaign-action.md#action-campaign-action) | [an API-triggered campaign](../campaigns/api-triggered-campaigns.md) | [an orchestrated campaign](../orchestrated/create-orchestrated-campaign.md#create)
 
 ## Use cases {#use-cases}
 
@@ -109,7 +109,7 @@ The following prerequisites are required to use RCS in Journey Optimizer:
 * **Mobile Message channel configuration**: An administrator must create a channel configuration with an RCS-enabled credential selected, so messages are delivered as RCS rather than SMS. [Learn more](mobile-configuration.md)
 * **Fallback SMS**: Strongly recommended. Recipients whose devices do not support RCS will not receive the message unless SMS fallback is available. Customers without existing SMS volume should purchase SMS and a short code. [Learn more](design-mobile.md#rcs-content)
 * **Supported vendor**: Native RCS authoring requires Sinch RCS (Adobe resell or direct). Twilio, Infobip, and other providers must use a custom provider integration.
-* **Device support**: RCS delivery is supported on Android and iOS devices. Carrier and regional availability varies, RCS is not universally available globally.
+* **Device support**: RCS delivery is supported on Android and iOS devices. Carrier and regional availability varies; RCS is not universally available globally.
 
 ## Additional resources {#additional-resources}
 

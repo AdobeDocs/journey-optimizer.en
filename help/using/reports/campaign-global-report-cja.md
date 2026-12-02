@@ -81,7 +81,7 @@ The KPIs will vary based on the channels used in your campaign.
 
 ![](assets/cja-campaign-overview.png)
 
-The **[!UICONTROL Campaign overview]** table serve as a comprehensive dashboard, offering a detailed breakdown of key metrics related to your campaign. This includes essential information such as the number of profiles and the actions delivered, providing a thorough understanding of your campaign's performance and engagement.
+The **[!UICONTROL Campaign overview]** table serves as a comprehensive dashboard, offering a detailed breakdown of key metrics related to your campaign. This includes essential information such as the number of profiles and the actions delivered, providing a thorough understanding of your campaign's performance and engagement.
 
 Note that metrics will vary based on the channels used in your campaign.
 
@@ -157,3 +157,5 @@ If you set up **[!UICONTROL Targeting rules]** for your content, the **[!UICONTR
 * **[!UICONTROL Unique click rate]**: Percentage of targeted profiles who clicked at least once.
 
 +++
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-campaign-global-report-cja.md}}

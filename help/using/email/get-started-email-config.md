@@ -49,7 +49,7 @@ topic_v2:
 
 Configuring the email channel in Adobe Journey Optimizer is your gateway to creating impactful, personalized email experiences that effectively engage your audience.
 
-This section guides you through the essential configuration steps you need to follow to send emails through [!DNL Journey Optimizer]. You'll also discover how to set up email headers, personalize settings for multiple brands, enable URL tracking for analytics, and even add one-click unsubscribe links for user convenience. Each topic builds on the last, giving you the tools to fine-tune your email strategy while maintaining control and precision.
+This section guides you through the essential configuration steps you need to follow to send emails through [!DNL Journey Optimizer]. You will also discover how to set up email headers, personalize settings for multiple brands, enable URL tracking for analytics, and even add one-click unsubscribe links for user convenience. Each topic builds on the last, giving you the tools to fine-tune your email strategy while maintaining control and precision.
 
 To be able to send emails through journeys and campaigns in [!DNL Journey Optimizer], you need to go through a number of configuration steps. These steps are listed below:
 
@@ -77,6 +77,8 @@ To be able to send emails through journeys and campaigns in [!DNL Journey Optimi
     ![](assets/preset-header.png)
 
 1. Complete your email channel configuration by setting up other advanced parameters such as enabling BCC, defining URL tracking for analytics, or adding one-click unsubscribe links for user convenience. [Learn more](email-settings.md)
+
+    * **List-unsubscribe** adds an unsubscribe link to the email header so recipients can opt out in one click. It complements the opt-out link in the message content. [Learn more](list-unsubscribe.md) | Related: [Manage email opt-out](email-opt-out.md)
 
 1. Determine which **execution fields** to use in priority for your recipients when several addresses are available in Adobe Experience Platform. [Learn more](../configuration/primary-email-addresses.md)
 

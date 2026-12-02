@@ -44,4 +44,13 @@ For complete understanding, this information should be combined with the documen
 - **Q: What permissions are required on the Adobe Developer Console project?** — Developer and API access control must be granted with the right permissions after the project is created, as described in the AEP API authentication documentation.
 - **Q: What is the purpose of the cacheDuration setting in the authentication payload?** — It controls how long the fetched Bearer token is cached and reused (28,000 seconds in the example) before the custom action requests a new token.
 
+**Personas:**
+
+* **developer:** Can select OAuth Server-to-Server in the Credentials section of an IO project, then copy the cURL command and store the client_id, client_secret, grant_type and scope. Can create an HTTP API source in Adobe Experience Platform with authentication enabled and select the dataset where the data is written. Can copy the schema payload of the newly created dataflow. Can set the custom action URL `https://dcs.adobedc.net/collection/<collection_id>?syncValidation=false` with the Post method, and make sure that the Content-Type, Charset and sandbox-name headers are configured. Can select the Type as Custom and paste the client_secret, client_id, scope and grant_type in the authentication payload. Can use the `https://ims-na1.adobelogin.com/ims/token/v3` endpoint and a `cacheDuration` of 28000 seconds in that payload. Can test the connection with the Click to test the authentication button. Can paste the payload from the source connection in the Request and Response fields. Can change the Field Configuration from Constant to Variable for fields which will be populated dynamically. Can use the custom action in a journey to write the custom journey events. Can populate the Journey Version Id, Node Id, Node Name and other attributes according to the use case. The page states to be sure to grant developer and API access control with the right permissions after creating your project on the Adobe Developer Console. Where: "Configure the custom action".
+
+**Onboarding:**
+
+* **Level:** Experienced
+* **First minimal step:** From the Adobe Developer Console, select Project and open your IO project.
+
 +++

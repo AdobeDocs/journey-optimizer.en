@@ -49,4 +49,16 @@ For complete understanding, this information should be combined with the documen
 * **Q: Does the profile cap counter reset on a recurring journey?** — No, the counter does not reset between recurrences; it only resets when the journey is duplicated or a new version is created.
 * **Q: How does the Percentage Split work in test mode?** — In test mode, the top branch is always chosen regardless of the configured split percentages.
 
+**Personas:**
+
+* **marketer:** Can add a Condition activity to route profiles to different paths with a Data Source condition, Time condition, Percentage split, Date condition or Profile cap. Can select Add a path to define several conditions and define labels for each condition to identify them more easily. Can check Show path for other cases than the one(s) above, except in split conditions. Can check Add an alternative path in case of a timeout or an error, so the journey of an individual continues when an error occurs. Can use an audience in a Data Source Condition by selecting the Expression field, unfolding the Audiences node and dragging and dropping the audience. The page states that when several paths are defined after a condition, only the first eligible path will be executed. Where: "Add and manage condition paths".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Open a journey, drop a Condition activity and choose the Data Source Condition.
+* **Success check:** For each condition, a new path is added in the canvas after the activity.
+* **Previous:** To create and manage audiences in the Audiences menu: [Build and target audiences](/help/using/audience/about-audiences.md)
+* **Next:** To segment, exclude, or merge branches using conditions after a Read Audience activity: [Audience targeting in journeys](/help/using/building-journeys/read-audience.md); If a condition cannot access a custom-upload enrichment attribute: [Learn more about troubleshooting custom-upload enrichment attributes](/help/using/audience/enrichment-attributes.md)
+
 +++

@@ -114,7 +114,7 @@ Channel, content, and platform features marked **All base offers** are available
 | Generate content for journey expressions | Beta | Journeys; Campaigns & Journeys | June 3, 2026 | Public Beta |
 | Journey arbitration | LA | Journeys; Campaigns & Journeys | February 24, 2026 | Contact your Adobe representative |
 | Journey arbitration – AI models | LA | Journeys; Campaigns & Journeys | April 2026 | Contact your Adobe representative |
-| Dataset lookup support in journeys | LA | Journeys; Campaigns & Journeys | March 2026 | For customers entitled to dataset lookup |
+| Dataset lookup support in journeys | LA | Journeys; Campaigns & Journeys | March 2026 | Available to all customers without a request |
 | Wave sending of outbound messages (journeys) | LA | Journeys; Campaigns & Journeys | March 16, 2026 | GA in campaigns; LA in journeys |
 | Automated (event-triggered) journeys | GA | Journeys; Campaigns & Journeys | Core capability | Real-time, 1:1 orchestration |
 | Real-time event triggers | GA | Journeys; Campaigns & Journeys | Core capability | — |
@@ -163,6 +163,8 @@ All Decisioning features require the **Decisioning** add-on. See [Packages and c
 
 | Feature | Status | Applies to | Available since | Notes |
 |---------|--------|-----------|-----------------|-------|
+| Decisioning support in Custom channels | GA | All base offers | October 2, 2026 | Decision policies in the custom channel payload, through the Personalization Editor |
+| Decisioning support in Web channel | GA | All base offers | September 22, 2026 | Decision policies in the web visual editor |
 | Decisioning support in Direct Mail channel | GA | All base offers | June 3, 2026 | Supports batch decisioning |
 | Decisioning rules and ranking formula AI optimization | GA | All base offers | May 5, 2026 | AI-suggested simplifications |
 | Decisioning support in email channel | GA | All base offers | April 6, 2026 | Mirror pages supported |
@@ -170,6 +172,7 @@ All Decisioning features require the **Decisioning** add-on. See [Packages and c
 | Decisioning support in SMS channel | GA | All base offers | February 2, 2026 | — |
 | Decisioning support in Push channel | GA | All base offers | January 30, 2026 | — |
 | Adobe Experience Manager content fragments in Decisioning | LA | All base offers | May 20, 2026 | Contact your Adobe representative |
+| Decisioning support in Code-based experience channel | GA | All base offers | Core capability | — |
 | Offer decisioning (decision policies) | GA | All base offers | Core capability | Real-time best-offer selection |
 | AI-powered ranking | GA | All base offers | Core capability | Machine-learning offer optimization |
 

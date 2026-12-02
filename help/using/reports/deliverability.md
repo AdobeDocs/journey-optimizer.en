@@ -48,11 +48,11 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-Deliverability is a measure of the success of your deliveries reaching your recipients inboxes.
+Deliverability is a measure of the success of your deliveries reaching your recipients' inboxes.
 
 >[!NOTE]
 >
->For customers licensing Healthcare Shield, Adobe uses Transport Layer Security (TLS) 1.2 to secure the data exchange between users' systems (recipients) and Journey Optimizer (sender). If the receiving mail server doesn't support TLS 1.2, customers will experience deliverability issues including email bouncing back to the originating sender.
+>For customers licensing Healthcare Shield, Adobe uses Transport Layer Security (TLS) 1.2 to secure the data exchange between users' systems (recipients) and Journey Optimizer (sender). If the receiving mail server does not support TLS 1.2, customers will experience deliverability issues including email bouncing back to the originating sender.
 
 **Email deliverability** refers to the set of characteristics that determine a message's ability to reach its destination, via a personal e-mail address, within a short time, and with the expected quality in terms of content and format. These characteristics fall into four main categories: data quality, message and content, sending infrastructure, and reputation. Together, they form the foundation of a successful email deliverability program.
 
@@ -113,7 +113,7 @@ If you recently moved to another email service provider, IP address, or email do
 
 When sending email on a brand new IP address, you can now easily perform IP warmup workflows directly from the user interface. 
 
-Adobe Journey Optimizer offers a standardized and efficient way to warm up your IP adresses that follows the best practices for optimal deliverability.
+Adobe Journey Optimizer offers a standardized and efficient way to warm up your IP addresses that follows the best practices for optimal deliverability.
 
 [Learn more about IP warmup plans](../configuration/ip-warmup-gs.md)
 
@@ -121,7 +121,7 @@ Adobe Journey Optimizer offers a standardized and efficient way to warm up your 
 
 ## Implement DMARC {#dmarc}
 
-To help you mitigate the risk of legitimate emails being marked as spam or rejected, and prevent deliverability issues, [!DNL Journey Optimizer] allows you to set up DMARC record for all the subdomains that you delegate to Adobe.
+To help you mitigate the risk of legitimate emails being marked as spam or rejected, and prevent deliverability issues, [!DNL Journey Optimizer] allows you to set up a DMARC record for all the subdomains that you delegate to Adobe.
 
 Domain-based Message Authentication, Reporting, and Conformance (DMARC) is an email authentication method that allows domain owners to protect their domain from unauthorized use by malicious actors.
 
@@ -224,8 +224,10 @@ Together, these providers represent the majority of consumer and business inboxe
 
 [!DNL Journey Optimizer] uses Adobe-owned Mail Transfer Agents (MTAs) and IPs to deliver your emails to the Internet Service Providers (ISPs). However, in some cases you may want to route final email deliveries through your own MTAs and IPs, or to perform final validations on the emails before sending them to your recipients.
 
-In this cas, you can choose to have your emails relayed to SMTP servers hosted by your organization instead of being sent directly from Journey Optimizer to ISPs. 
+In this case, you can choose to have your emails relayed to SMTP servers hosted by your organization instead of being sent directly from Journey Optimizer to ISPs. 
 
 >[!AVAILABILITY]
 >
 >The SMTP relay capacity is available on demand - contact your Adobe representative.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-deliverability.md}}

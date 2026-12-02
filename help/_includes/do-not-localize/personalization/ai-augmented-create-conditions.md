@@ -9,47 +9,70 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to build conditional rules from profile attributes, contextual events, and audiences in the personalization editor, and how to save them to the library for reuse across message content.
+* **TL;DR:** This page explains how to build conditional rules from profile attributes, contextual events and audiences in the personalization editor, and how to save them to the library for reuse across your content.
 
 **Intents:**
 
-* Access the conditional rule builder from the personalization editor or Email Designer
-* Build a conditional rule by combining profile attributes, audience membership, and contextual journey fields
-* Add a conditional rule to a message to create dynamic content
-* Save a conditional rule to the conditions library for reuse across the organization
-* Edit or delete a saved conditional rule
+* Access the conditional rule builder from the Conditions menu of the personalization editor, which is accessible from the Email Designer when enabling dynamic content for a component in the email body, or in any field where you can add personalization.
+* Build a conditional rule by dragging and dropping attributes from the Profile, Contextual and Audiences tabs into the canvas.
+* Add a conditional rule to a message to create dynamic content.
+* Save a conditional rule to the conditions library for further reuse.
+* Delete a saved conditional rule using the ellipsis button.
+* Create a new rule from a conditional rule saved to the library.
 
 **Glossary:**
 
-* **Conditional rule**: A set of rules that defines which content should be displayed in messages, based on criteria such as profile attributes, audience membership, or contextual events. *(product-specific)*
-* **Conditions library**: A shared repository within an organization where saved conditional rules are stored and accessible to all users. *(product-specific)*
-* **Dynamic content**: Message content whose display is governed by conditional rules. *(product-specific)*
-* **Contextual fields**: Journey-specific fields available in the rule builder when a message is used in a journey; rules using these fields cannot be saved to the library.
-* **XDM Individual profiles**: Profile attributes associated to the Experience Data Model (XDM) schema defined in Adobe Experience Platform, available as rule criteria.
+* Conditional rule *(product-specific)*: A set of rules that defines which content should be displayed in your messages, depending on various criteria like profiles' attributes, audience membership or contextual events.
+* Conditions library *(product-specific)*: The library where conditional rules are saved for reuse. Saved conditions are available for use by all users within an organization.
+* Profile tab *(product-specific)*: The tab of the conditional rule builder that contains Audiences (audience attributes, such as status and version, for Adobe Experience Platform Segmentation service), XDM Individual profiles (the profile attributes associated to the Experience Data Model (XDM) schema defined in Adobe Experience Platform) and, in Orchestrated campaigns, Target.
+* Target *(product-specific)*: In Orchestrated campaigns, the folder of the Profile tab that lists incoming audience and enrichment attributes from the campaign worktable, including data from relational schemas.
+* Contextual tab *(product-specific)*: The tab of the conditional rule builder through which contextual journey fields are available when your message is used in a journey.
+* Audiences tab *(product-specific)*: The tab of the conditional rule builder that lists all the audiences generated from segment definitions created in Adobe Experience Platform Segmentation service.
 
 **Guardrails:**
 
-* Conditional rules that leverage journey contextual attributes cannot be saved to the conditions library.
-* Only users with the **Manage Library Items** permission can save or delete conditional rules from the library.
-* Saved conditions are shared and accessible to all users within the organization.
-* Conditional rules saved to the library cannot be directly modified; open the rule, make the desired changes, and save it to the library.
-* Variant names must use only alphanumeric characters (A–Z, a–z, 0–9); special characters such as `<`, `>`, `=`, `{`, `}` can cause the template editor to break or hide components.
+* Conditional rules that leverage journey contextual attributes cannot be saved to the library.
+* Conditional rules saved to the library cannot be modified.
+* When naming conditional content variants, use only alphanumeric characters (A-Z, a-z, 0-9). The use of special characters (such as `<`, `>`, `=`, `{`, `}`) in variant names can cause the template editor to break or hide components.
+
+**Prerequisites and permissions:**
+
+* The Manage Library Items permission is needed to save or delete conditional rules.
 
 **Terminology:**
 
-* **Canonical name:** conditional rule — variants: condition, conditions, conditional content rule
-* **Synonyms:** "conditional rule" = "condition" (as labeled in the UI)
-* **Do not confuse:** "Profile" tab (contains both Audiences attributes and XDM Individual profiles sub-sections) ≠ "Audiences" tab (lists all audiences generated from segment definitions in AEP Segmentation service)
-* **Do not confuse:** "save a condition" (storing a rule to the shared library) ≠ "create a condition" (building a new rule in the editor)
+* Canonical name: Conditional rule — variants: condition, condition rule
+* Canonical name: Experience Data Model — Acronym: XDM
+* Canonical name: Adobe Experience Platform — Acronym: AEP — variants: Platform
 
 **FAQ:**
 
-* **Q: What criteria can I use to build a conditional rule?** — Profile attributes, audience membership, and contextual journey fields (when the message is used in a journey).
-* **Q: Can I save a conditional rule that uses journey contextual attributes?** — No. Conditional rules that leverage journey contextual attributes cannot be saved to the conditions library.
-* **Q: Who can save or delete conditional rules in the library?** — Only users with the **Manage Library Items** permission can save or delete conditional rules.
-* **Q: Can I modify a conditional rule that is already saved to the library?** — Conditional rules saved to the library cannot be directly modified. You can open a saved rule, make the desired changes, and save it to the library.
-* **Q: Are there restrictions on naming conditional content variants?** — Yes. Variant names must contain only alphanumeric characters (A–Z, a–z, 0–9). Special characters such as `<`, `>`, `=`, `{`, `}` can cause the template editor to break or hide components.
+* **Where are conditional rules created?** From the Conditions menu within the personalization editor, which is accessible from the Email Designer when enabling dynamic content for a component in the email body, or in any field where you can add personalization using the personalization editor.
+* **How do I build a conditional rule?** Drag and drop and arrange the desired attributes from the left menu into the canvas. The steps are similar to the segment building experience.
+* **Can I modify a conditional rule saved to the library?** No. You can still use it to create a new rule: open the conditional rule, make the desired changes, then save it to the library.
+* **Can I save a conditional rule that uses journey contextual attributes?** No. Conditional rules that leverage journey contextual attributes cannot be saved to the library.
+* **Who can use saved conditional rules?** Saved conditions are available for use by all users within an organization.
+* **What permission do I need to save or delete conditional rules?** The Manage Library Items permission.
+
+**Related pages:**
+
+* To add dynamic content into emails from the Email Designer: [Learn how to add dynamic content into emails](/help/using/personalization/dynamic-content.md)
+* To add personalization in a field: [personalization editor](/help/using/personalization/personalization-build-expressions.md)
+* To find the permission needed to save or delete conditional rules: [Manage Library Items](/help/using/administration/ootb-product-profiles.md)
+* For Profile and Target attributes in Orchestrated campaigns: [Learn more about Profile and target attributes in Orchestrated campaigns](/help/using/orchestrated/add-personalization.md)
+
+**Personas:**
+
+* **developer:** Can build a conditional rule by dragging and dropping attributes from the Profile, Contextual and Audiences tabs into the canvas. Can use the XDM Individual profiles folder, which lists the profile attributes associated to the Experience Data Model (XDM) schema defined in Adobe Experience Platform. Can use contextual journey fields through the Contextual tab when the message is used in a journey. The page states that conditional rules that leverage journey contextual attributes cannot be saved to the library. Where: "Create a conditional rule".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Access the Conditions menu from the personalization editor or the Email Designer, then select Create new.
+* **Success check:** The conditional rule is saved to the library.
+* **Previous:** Individuals will need the Manage Library Items permission to save or delete conditional rules: [Manage Library Items](/help/using/administration/ootb-product-profiles.md)
+* **Next:** Once your conditional rule is ready, you can add it to your message to create dynamic content: [Learn how to add dynamic content](/help/using/personalization/dynamic-content.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: f375658d -->
+<!-- ai-section-version: 1 | source-hash: b12e6508 -->

@@ -238,7 +238,7 @@ Events are Experience Events ingested into Adobe Experience Platform through Str
 
 In the **Events** configuration, you define **how [!DNL Journey Optimizer] interprets those events** (schema, identity, and conditions) so that they can trigger journeys.
 
-Learn more about sources: [Get started with source connectors](../start/get-started-sources.md)
+Learn more about sources: [Get started with source connectors](../data/get-started-sources.md)
 
 +++
 
@@ -311,3 +311,5 @@ For role-specific guidance:
 * [Get started as a Marketer](../start/path/marketer.md)
 
 **Learn through use cases:** See end-to-end examples that combine Events, Data Sources, and Actions in real journeys: [Send multi-channel messages](../building-journeys/journeys-uc.md) | [Browse all use cases](../building-journeys/jo-use-cases.md)
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-about-data-sources-events-actions.md}}

@@ -49,4 +49,15 @@ For complete understanding, this information should be combined with the documen
 * **Q: How do I stop over-communicating with customers across multiple journeys?** — Use frequency capping rules and journey capping and arbitration to enforce cross-journey message limits.
 * **Q: What is audience disqualification as an exit trigger?** — When a profile no longer meets the target audience segment criteria, it is automatically removed from the journey to keep communications relevant.
 
+**Personas:**
+
+* **marketer:** Can define journey entry with an event or an Audience Qualification event from the Events palette, or with a Read Audience activity. Can use audience-based entry as a one-time batch or on a recurring schedule, and refine entry with conditions using AND/OR logic. Can select the Show exit criteria icon, then Add exit criteria, and choose an Event or Audience as the exit trigger. Can configure Re-entrance settings in journey Properties to set wait periods, enable forced re-entrance, or use supplemental identifiers for context-specific re-entrance. Can test entry and exit criteria with various profile scenarios before launching, and track entry rate, exit rate, and completion rate with journey reports. Where: "Intents".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Document your entry and exit logic before building journeys, to align marketing and analytics teams.
+* **Previous:** Configure the event in Administration > Events before adding it from the Events palette in the journey designer: [Configure events](/help/using/event/about-creating.md); Create the audience in the Audiences menu before adding a Read Audience activity: [Create audiences](/help/using/audience/creating-a-segment-definition.md)
+* **Next:** Test entry and exit criteria with various profile scenarios before launching: [Test entry and exit criteria](/help/using/building-journeys/testing-the-journey.md); Browse all available use cases for more patterns and implementations: [Journey use cases library](/help/using/building-journeys/jo-use-cases.md)
+
 +++

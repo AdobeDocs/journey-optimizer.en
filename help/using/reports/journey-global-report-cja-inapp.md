@@ -108,7 +108,7 @@ The **[!UICONTROL Tracking data]** table offers a detailed snapshot of profile a
 
 * **[!UICONTROL Click through rate (CTR)]**: Percentage of users who interacted with the In-app messages.
 
-* **[!UICONTROL Click through open rate (CTOR)]**: Number of times the In-app messages was opened.
+* **[!UICONTROL Click through open rate (CTOR)]**: Number of times the In-app message was opened.
 
 * **[!UICONTROL Clicks]**: Number of times the user interacted with the In-app messages.
 
@@ -148,7 +148,7 @@ The **[!UICONTROL Tracked link labels]** table offers a comprehensive overview o
 
 ![](assets/cja-inapp-tracked-link-urls.png)
 
-The **[!UICONTROL Tracked link URLs]** table provide a comprehensive overview of the URLs within your In-app messages that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your In-app messages.
+The **[!UICONTROL Tracked link URLs]** table provides a comprehensive overview of the URLs within your In-app messages that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your In-app messages.
 
 +++ Learn more about Tracked link URLs metrics
 
@@ -157,3 +157,5 @@ The **[!UICONTROL Tracked link URLs]** table provide a comprehensive overview of
 * **[!UICONTROL Clicks]**: Number of times the user interacted with the In-app messages.
 
 +++
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-journey-global-report-cja-inapp.md}}

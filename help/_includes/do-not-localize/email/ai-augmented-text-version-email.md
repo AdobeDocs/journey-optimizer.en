@@ -9,46 +9,76 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to use the auto-synced default plain text version of an email or create a custom one by disabling sync, and when each approach works best.
+* **TL;DR:** The page explains how to use the default plain text version of an email, which the Email Designer generates and synchronizes with the HTML version, or create a custom plain text version, and when each approach works best.
 
 **Intents:**
 
-* Access the default, auto-generated plain text version of an email
-* Create and edit a custom plain text version by disabling synchronization
-* Decide when to use custom plain text versus auto-sync
-* Understand how personalization fields behave in the plain text version
-* Test the plain text version
+* Access the default text version of an email by selecting the Plain text icon from the email content.
+* Create a custom plain text version by using the Sync with HTML toggle to disable synchronization, selecting the check mark to confirm, and editing the plain text content.
+* Decide whether to use a custom plain text version (sync disabled) or auto-sync (default) for an email.
+* Test the plain text version in Plain text view in the Email Designer and by sending test emails to text-only email clients.
 
 **Glossary:**
 
-* **Plain text version**: A text version of the email body, used when HTML content cannot be displayed *(product-specific)*
-* **Default (auto-synced) plain text**: The Plain text version the Email Designer generates automatically, including personalization fields, and keeps synchronized with the HTML content *(product-specific)*
-* **Sync with HTML**: The toggle that enables or disables synchronization between the Plain text and HTML versions *(product-specific)*
-* **Custom plain text version**: A plain text version you edit independently after disabling Sync with HTML *(product-specific)*
+* Plain text version *(product-specific)*: The text version of the email body, used when HTML content cannot be displayed. By default, the Email Designer creates it, including personalization fields, and it is automatically generated and synchronized with the HTML version of the content.
+* Sync with HTML *(product-specific)*: The toggle used to disable synchronization between the plain text version and the HTML version of the email.
+* Auto-sync: The default approach, in which the plain text version stays synchronized with the HTML version.
+* Custom plain text version: A plain text version with content different from the HTML version, edited after synchronization is disabled.
 
 **Guardrails:**
 
 * When synchronization is disabled, changes made in Plain text view are not reflected in HTML view.
-* If you re-enable Sync with HTML after updating your plain text content, your changes are lost and replaced with text content generated from the HTML version.
-* If you do not create a plain text version, the system automatically generates one from your HTML, which may not be optimally formatted but ensures delivery to text-only clients.
-* Plain text does not support images; describe what the image shows or link to view it online.
-* Personalization fields work identically in both HTML and plain text versions; once sync is disabled you can use different personalization in each.
+* If the Sync with HTML option is re-enabled after the plain text content is updated, the changes are lost and replaced with text content generated from the HTML version.
 
 **Terminology:**
 
-* Canonical name: text version of an email — Acronym: n/a — variants: plain text version, Plain text, custom plain text
-* Synonyms: "auto-sync" = "Sync with HTML enabled"
-* Do not confuse: "default (auto-synced) plain text" (generated from and synchronized with HTML) ≠ "custom plain text version" (edited independently after disabling sync)
+* Canonical name: Plain text version — variants: text version, plain text
+* Canonical name: Custom plain text version — variants: custom text version, custom plain text (disable sync)
+* Canonical name: Auto-sync — variants: sync, synchronization
 
 **FAQ:**
 
-* **Q: How do I create a custom plain text version?** — Select the Plain text icon, use the Sync with HTML toggle to disable synchronization and confirm, then edit the custom plain text as desired.
-* **Q: What happens to my custom text if I re-enable sync?** — Your changes are lost and replaced with text content generated from the HTML version.
-* **Q: Do personalization fields work in plain text?** — Yes; personalization fields work identically in both HTML and plain text versions.
-* **Q: What if I forget to create a plain text version?** — The system automatically generates one from your HTML, ensuring delivery to text-only clients.
-* **Q: When should I use custom plain text instead of auto-sync?** — For complex HTML layouts, visual-heavy content, a different messaging structure, accessibility requirements, legacy email clients, or specific ASCII formatting.
-* **Q: How do I test my plain text version?** — Toggle to Plain text view in the Email Designer, and send test emails to text-only clients.
+* **Will personalization fields work in plain text?** Yes, personalization fields like `{{profile.firstName}}` work identically in both HTML and plain text versions.
+* **How do I test my plain text version?** Toggle to Plain text view in the Email Designer, and send test emails to text-only email clients like old versions of Pine or basic mobile email apps.
+* **What happens if I forget to create a plain text version?** The system automatically generates a plain text version from your HTML, which may not be optimally formatted but will ensure delivery to text-only clients.
+* **Can I use different personalization in HTML and plain text?** Yes, once you disable sync, you can customize each version independently, including using different personalization fields or content.
+* **Can I include links in plain text emails?** Yes. Include full URLs (for example https://example.com/page) and most email clients will automatically make them clickable.
+* **Should I include images in plain text?** No, plain text does not support images. Instead, describe what the image shows or provide a link to view it online.
+
+**Examples:**
+
+* Marketing newsletter with complex layout (multi-column newsletter with images, styled buttons, and color-coded sections): use custom plain text (disable sync), to restructure the content into a linear, easy-to-scan format with clear section headers and properly formatted links.
+* Transactional order confirmation (order number, items, prices, shipping details): use auto-sync. Order confirmations have a simple, linear structure that translates naturally from HTML to plain text.
+* Event invitation with rich media (background images, embedded videos, and interactive elements): use custom plain text (disable sync), to provide clear event details, speaker information, and direct registration links in a well-organized format that works without visual elements.
+* Product catalog emails, where the HTML shows a grid of products with images, prices, and buy buttons: the custom plain text version is a structured list with clear product names, prices, and direct links.
+* Welcome email series, with a branded welcome email that has a company logo and styled formatting: the custom plain text version uses ASCII art or text formatting to create visual hierarchy.
+* Survey or feedback request, where the HTML includes styled buttons and form elements: the custom plain text version provides clear text links with instructions.
+
+**Best practices:**
+
+* It is recommended to create a text version of your email body.
+* From a security standpoint, offering a plain text version is important because HTML emails can carry risks such as malicious scripts, tracking pixels, or phishing attempts. Providing both versions lets recipients choose the format that fits their security and privacy requirements.
+* Use custom plain text (disable sync) when the HTML email includes multi-column layouts, tables, or complex CSS that do not translate well to plain text.
+* Use custom plain text (disable sync) when the email relies heavily on images and you want to provide descriptive text alternatives for image-disabled clients.
+* Use custom plain text (disable sync) when you want to provide a simplified or reorganized message structure optimized for plain text readers.
+* Use custom plain text (disable sync) when you need specific plain text formatting to meet accessibility standards.
+* Use custom plain text (disable sync) when the audience includes users on older email clients (for example Outlook 2003, text-only mobile clients) that need specially formatted content.
+* Use custom plain text (disable sync) when you want to include specific plain-text formatting like ASCII art, tables, or specific line breaks.
+* Use auto-sync (default) when the HTML email has a simple, linear structure that translates well to plain text.
+* Use auto-sync (default) when you want to maintain exact consistency between HTML and plain text versions.
+* Use auto-sync (default) when you regularly update email content and want to avoid manual duplication.
+* Use auto-sync (default) when your personalization fields function properly in both formats.
+* Use auto-sync (default) when you need to quickly launch emails without additional plain text customization.
+
+**Personas:**
+
+* **marketer:** Can access the default text version of an email by selecting the Plain text icon from the email content. Can use the Sync with HTML toggle to disable synchronization, select the check mark to confirm, and then edit the custom plain text version. The page states that when synchronization is disabled, changes made in Plain text view are not reflected in HTML view. Where: "Use a custom text version".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** From your email, select the Plain text icon.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: c9dccb84 -->
+<!-- ai-section-version: 1 | source-hash: 289412d8 -->

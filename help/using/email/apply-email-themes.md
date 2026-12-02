@@ -48,6 +48,8 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
+<!-- **When to use this approach:** To apply reusable, brand-consistent styling to your emails and fragments. Compare all methods on the [Start creating content](../../rp_landing_pages/start-creating-content-landing-page.md#choose-method) page. -->
+
 >[!CONTEXTUALHELP]
 >id="ajo_use_theme"
 >title="Apply a theme to your email"
@@ -65,7 +67,7 @@ This feature empowers marketers to leverage visually appealing, brand-consistent
 
 * When creating an email from scratch, you can choose to start building your content using a theme to quickly apply a specific styling that fits your brand and design.
 
-   If you choose the Manual Styling mode, you won't be able to apply any themes unless you reset your email.
+   If you choose the Manual Styling mode, you will not be able to apply any themes unless you reset your email.
 
 * [Fragments](../content-management/fragments.md) are not cross-compatible between the Use Themes and Manual Styling modes.
 
@@ -189,7 +191,7 @@ To apply default or custom styling themes to a content template or an email, fol
 
       >[!CAUTION]
       >
-      >If you choose the Manual Styling mode, you won't be able to apply any themes unless you reset your design.
+      >If you choose the Manual Styling mode, you will not be able to apply any themes unless you reset your design.
       >
       >To leverage a [fragment](../content-management/fragments.md) in a themed content, this fragment must have been created itself using themes. [Learn more](#leverage-themes-fragment)
 
@@ -269,7 +271,7 @@ To create a fragment compatible with themes, follow the steps below.
 
       >[!CAUTION]
       >
-      >If you choose the Manual Styling mode, you won't be able to apply any themes unless you reset your fragment design.
+      >If you choose the Manual Styling mode, you will not be able to apply any themes unless you reset your fragment design.
 
 1. Once in the Email Designer, you can start building your fragment.
 

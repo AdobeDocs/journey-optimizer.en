@@ -144,7 +144,7 @@ The **[!UICONTROL Tracked link labels]** table offers a comprehensive overview o
 
 ![](assets/cja-web-tracked-link-urls.png)
 
-The **[!UICONTROL Tracked link URLs]** table provide a comprehensive overview of the URLs within your Web pages that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your Web pages.
+The **[!UICONTROL Tracked link URLs]** table provides a comprehensive overview of the URLs within your Web pages that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your Web pages.
 
 +++ Learn more about Tracked link URLs metrics
 
@@ -157,3 +157,5 @@ The **[!UICONTROL Tracked link URLs]** table provide a comprehensive overview of
 * **[!UICONTROL Unique displays]**: Number of times the message was opened, multiple interactions of one profile are not taken into account.
 
 +++
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-journey-global-report-cja-web.md}}

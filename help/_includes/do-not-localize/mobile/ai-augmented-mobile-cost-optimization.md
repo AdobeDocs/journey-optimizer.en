@@ -9,52 +9,74 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains best practices to reduce SMS costs in Journey Optimizer by keeping messages short, avoiding special characters and UCS-2 encoding, and checking character counts before sending.
+* **TL;DR:** This page gives best practices to reduce SMS costs in Adobe Journey Optimizer by keeping messages short, avoiding special characters and UCS-2 encoding, and checking character counts before sending.
 
 **Intents:**
 
-* Keep SMS messages short to be billed as a single SMS part
-* Avoid special characters that increase message length in GSM encoding
-* Prevent UCS-2 encoding that reduces the per-SMS character allowance
-* Check the character count before sending using Simulate content
-* Interpret the difference between Journey Optimizer reporting and provider reporting
+* Keep an SMS message short enough to be billed as a single SMS part.
+* Identify the characters that are counted as two characters in GSM encoding.
+* Prevent an SMS message from being encoded using UCS-2.
+* Verify the character count of an SMS message before sending it.
+* Understand how Journey Optimizer reporting and provider reporting count SMS messages.
+* Anticipate the effect of dynamic personalization on message length.
 
 **Glossary:**
 
-* **GSM 7-bit encoding**: Encoding supported by most SMS providers where a single SMS can contain up to 160 characters *(product-specific)*
-* **UCS-2 encoding**: Encoding applied by the provider when a message includes non-GSM characters; it supports only 70 characters per SMS *(product-specific)*
-* **Concatenation**: The automatic splitting of a message that exceeds 160 characters into multiple SMS parts *(product-specific)*
-* **Simulate content**: The feature whose simulation methods let you verify character counts before sending *(product-specific)*
-* **x/1500 count**: The visual indicator of the technical payload limit, not the per-message limit *(product-specific)*
-* **Journey Optimizer reporting**: Reporting that counts the full message as one send, regardless of SMS parts *(product-specific)*
-* **Provider reporting**: Reporting that reflects the actual number of SMS message parts used for delivery *(product-specific)*
+* **GSM 7-bit encoding:** The encoding that most SMS providers support, where a single SMS can contain up to 160 characters.
+* **UCS-2 encoding:** The encoding the provider uses when the message includes non-GSM characters, such as Chinese or Arabic text, trademark symbols, or hard returns from rich-formatting tools.
+* **Concatenation:** The automatic split of an SMS message that exceeds the single-SMS length into multiple SMS parts.
+* **SMS part:** One unit of a message split by concatenation.
+* **Simulate content:** *(product-specific)* The option of Journey Optimizer that offers simulation methods. During content simulation, Journey Optimizer displays a character count, including spaces.
+* **Journey Optimizer reporting:** *(product-specific)* Counts the full SMS message as one send, regardless of SMS parts.
+* **Provider reporting:** Reflects the actual number of SMS message parts used for delivery and should be referenced to confirm billing and any potential overages.
 
 **Guardrails:**
 
-* Journey Optimizer allows up to 1,500 characters in an SMS message body; a warning appears when you exceed this limit, and messages beyond this threshold trigger an error (hard limit — enforced with an error).
-* SMS messages are typically billed by providers based on a 160-character limit per message; GSM 7-bit encoding allows up to 160 characters per single SMS, and messages exceeding this length are automatically split into multiple SMS parts.
-* Concatenation part counts: less than 160 characters is 1 SMS part; 161-306 characters is 2 SMS parts; 307-459 characters is 3 SMS parts.
-* Special characters such as `| ^ € { } [ ] ~ \` are counted as two characters in GSM encoding, so they reach the 160-character limit more quickly.
-* Non-GSM characters cause UCS-2 encoding, which supports only 70 characters per SMS.
-* The x/1500 count is the technical payload limit, not the per-message limit (for example, the 160-character GSM 7-bit limit), and it does not include characters from dynamic personalization or certain special characters.
-* Adobe supports UTF-8 encoding in the editor, which differs from GSM 7-bit encoding.
+* Journey Optimizer allows up to 1,500 characters in an SMS message body (hard limit). A warning appears when you exceed this limit, and messages beyond this threshold trigger an error.
+* SMS messages are typically billed by providers based on a 160-character limit per message.
+* With GSM 7-bit encoding, messages of less than 160 characters use 1 SMS part, messages of 161-306 characters use 2 SMS parts, and messages of 307-459 characters use 3 SMS parts.
+* Characters such as `|`, `^`, `€`, `{`, `}`, `[`, `]`, `~` and `\` are counted as two characters in GSM encoding, so they can cause a message to exceed the 160-character limit more quickly.
+* UCS-2 encoding supports only 70 characters per SMS. Using UCS-2 encoding may increase the character count and affect message billing with your service provider.
+* The character count displayed during content simulation does not include characters generated through dynamic personalization or certain special characters.
+* Dynamic personalization may increase the length of a message, for instance when a variable is substituted with a long first name.
 
 **Terminology:**
 
-* Canonical name: SMS cost optimization — variants: SMS cost best practices (SMS is a variant of Mobile message; this page covers the SMS message type)
-* Do not confuse: "Journey Optimizer reporting" (counts the full message as one send regardless of SMS parts) ≠ "Provider reporting" (reflects the actual number of SMS parts used for delivery)
-* Do not confuse: "x/1500 count" (technical payload limit) ≠ "160-character limit" (GSM 7-bit per-message billing limit)
-* Do not confuse: "GSM 7-bit encoding" (160 characters per SMS) ≠ "UCS-2 encoding" (70 characters per SMS) ≠ "UTF-8 encoding" (supported in the editor)
+* Canonical name: Mobile message — variants: SMS, SMS message
+* Canonical name: GSM 7-bit encoding — variants: GSM encoding
+* Canonical name: Concatenation — variants: split into multiple SMS parts
+* Do not confuse: "x/1500 count" ≠ "per-message limit". The x/1500 count is a visual indicator of the technical payload limit, not the per-message limit, for example the 160-character GSM 7-bit limit.
+* Do not confuse: "UTF-8 encoding" ≠ "GSM 7-bit encoding". Adobe supports UTF-8 encoding in the editor, which differs from GSM 7-bit encoding.
 
 **FAQ:**
 
-* **Q: What is the maximum SMS length in Journey Optimizer?** — Up to 1,500 characters in the SMS message body; a warning appears when you exceed this limit, and messages beyond this threshold trigger an error.
-* **Q: Why is my single message billed as multiple SMS?** — GSM 7-bit encoding allows up to 160 characters per SMS part, so longer messages are automatically split (concatenation) into multiple parts, and a 1,600-character message could consume 10 SMS credits even though it appears as a single message.
-* **Q: How do special characters affect message length?** — Characters such as `| ^ € { } [ ] ~ \` are counted as two characters in GSM encoding, so they reach the 160-character limit more quickly.
-* **Q: What triggers UCS-2 encoding and why does it matter?** — Non-GSM characters such as Chinese or Arabic text, trademark symbols, or hard returns from rich-formatting tools trigger UCS-2 encoding, which supports only 70 characters per SMS and can increase billing.
-* **Q: How can I check the character count before sending?** — Use plain-text applications or either simulation method in Simulate content; note that the displayed count does not include characters from dynamic personalization or certain special characters.
-* **Q: Why do the Journey Optimizer and provider reports differ?** — Journey Optimizer reporting counts the full message as one send regardless of SMS parts, while provider reporting reflects the actual number of SMS parts used for delivery.
+* **How many characters can an SMS message body contain in Journey Optimizer?** Up to 1,500 characters. A warning appears when you exceed this limit, and messages beyond this threshold trigger an error.
+* **Why can one SMS message in Journey Optimizer cost more than one SMS?** Messages exceeding 160 characters in GSM 7-bit encoding are automatically split into multiple SMS parts (concatenation), and SMS messages are typically billed by providers based on a 160-character limit per message.
+* **What causes UCS-2 encoding?** Non-GSM characters in the message, such as Chinese or Arabic text, trademark symbols, or hard returns from rich-formatting tools. Rich-text applications may also introduce hidden characters or line breaks that trigger UCS-2 encoding.
+* **Does the character count in Simulate content include personalization?** No. The character count does not include characters generated through dynamic personalization or certain special characters.
+* **Which report should be used to confirm SMS billing?** Provider reporting, which reflects the actual number of SMS message parts used for delivery. Journey Optimizer reporting counts the full message as one send, regardless of SMS parts.
+* **How is the billing report received when Adobe is the SMS provider?** If Adobe is your SMS provider via Sinch, you receive the billing report separately on a monthly basis.
+
+**Examples:**
+
+* With UCS-2 encoding, a 200-character Unicode message is delivered in 3 SMS parts.
+
+**Best practices:**
+
+* To minimize costs, aim to keep SMS messages under 160 characters so they are billed as a single SMS part.
+* Compose the final SMS message directly within Journey Optimizer or paste it from plain-text applications.
+* Avoid using rich-text applications, as they may introduce hidden characters or line breaks that trigger UCS-2 encoding, potentially increasing both the number of SMS parts and associated costs.
+* Use plain-text applications or either simulation method in Simulate content to verify character counts before sending.
+
+**Personas:**
+
+* **marketer:** Can use plain-text applications or either simulation method in Simulate content to verify character counts. Can view the character count, including spaces, that Journey Optimizer displays during content simulation. The page states that this count does not include characters generated through dynamic personalization or certain special characters. Where: "Check character count before sending".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Compose the final SMS message directly within Journey Optimizer or paste it from plain-text applications.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 1aa8a940 -->
+<!-- ai-section-version: 1 | source-hash: df0e59a3 -->

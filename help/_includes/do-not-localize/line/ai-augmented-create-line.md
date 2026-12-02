@@ -33,7 +33,7 @@ For complete understanding, this information should be combined with the documen
 * The configuration field is pre-filled, by default, with the last configuration used for that channel by the user.
 * The LINE message is sent to the audience once you have performed your tests and validated the content.
 * When creating a LINE campaign, the campaign type is either Scheduled - Marketing or API-triggered - Marketing/Transactional.
-* In the Action triggers menu, the Frequency of the LINE message can be Once, Daily, Weekly, or Month.
+* In the Action triggers menu, the Frequency of the LINE message can be Once, Daily, Weekly, or Monthly.
 
 **Terminology:**
 
@@ -47,6 +47,18 @@ For complete understanding, this information should be combined with the documen
 * **Q: How is LINE content configured?** — The message types are configured by editing the JSON content directly, and personalization and dynamic content are added in the personalization editor.
 * **Q: How can the LINE message be previewed before sending?** — Use Simulate content to preview the LINE message content and its personalized content.
 * **Q: Where can the impact of a sent LINE message be measured?** — Within the Campaign or Journey reports.
+
+**Personas:**
+
+* **marketer:** Can add an Action activity with the LINE channel to a journey from the Actions section of the palette, or add a LINE action to a campaign. Can choose or create a LINE configuration, then define content as text, stickers, images, videos, locations, templates, or Flex Messages by editing the JSON content. Can add personalization and dynamic content in the personalization editor, and preview the message with Simulate content. The page states that the configuration field is pre-filled, by default, with the last configuration used for that channel by the user. Where: "Define your LINE content".
+
+**Onboarding:**
+
+* **Level:** Beginner
+* **First minimal step:** Open your journey, then drag and drop an Action activity from the Actions section of the palette, then select LINE as the action type.
+* **Success check:** The message appears in the preview after you select Save, and Simulate content shows the personalized content.
+* **Previous:** Creating your journey before adding a LINE action: Create your first journey (building-journeys/journey-gs.md); Selecting the audience to target before configuring the LINE action in a campaign: About Adobe Experience Platform audiences (audience/about-audiences.md)
+* **Next:** Previewing, validating and sending your LINE message: Preview, validate, and send your LINE message (line/send-line.md); Measuring the impact of your sent LINE message in reports: Campaign report (reports/campaign-global-report-cja.md)
 
 +++
 

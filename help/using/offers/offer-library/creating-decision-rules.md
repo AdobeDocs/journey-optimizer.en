@@ -41,7 +41,7 @@ level_v2:
 
 >[!IMPORTANT]
 >
->This page covers decision rules for the legacy **Decision Management** capability. If you are using **Decisioning** — [!DNL Adobe Journey Optimizer]'s current decisioning capability available via code-based experience and email channels — refer to [Build rules](../../experience-decisioning/rules.md) instead.
+>This page covers decision rules for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Build rules](../../experience-decisioning/rules.md).
 >
 >Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
@@ -82,7 +82,7 @@ To create a decision rule, follow these steps:
 
     >[!NOTE]
     >
-    >The Segment Builder provided to create decision rules presents some specificities compared to the one used with the **[!UICONTROL Segmentation]** service. However, the global process described in the [Segment Builder](../../audience/creating-a-segment-definition.md) documentation is still valid to build offers decisions rules. Learn more in the [Adobe Experience Platform Segmentation Service documentation](https://experienceleague.adobe.com/docs/experience-platform/segmentation/ui/segment-builder.html).
+    >The Segment Builder provided to create decision rules presents some specificities compared to the one used with the **[!UICONTROL Segmentation]** service. However, the global process described in the [Segment Builder](../../audience/creating-a-segment-definition.md) documentation is still valid to build offer decision rules. Learn more in the [Adobe Experience Platform Segmentation Service documentation](https://experienceleague.adobe.com/docs/experience-platform/segmentation/ui/segment-builder.html).
 
 1. As you are adding and configuring new fields in the workspace, the **[!UICONTROL Audience properties]** pane displays information on the estimated profiles belonging to the audience. Click **[!UICONTROL Refresh estimate]** to update data.
 
@@ -105,3 +105,5 @@ To create a decision rule, follow these steps:
 ## Tutorial video {#video}
 
 >[!VIDEO](https://video.tv.adobe.com/v/329373?quality=12)
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-library-creating-decision-rules.md}}

@@ -48,9 +48,11 @@ topic_v2:
 ---
 # Create AI models {#ai-rankings}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers AI models for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Create AI models](../../experience-decisioning/ranking/create-ai-models.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
 [!DNL Journey Optimizer] enables you to create **AI models** to rank offers based on your business goals.
 
@@ -88,13 +90,13 @@ To create an AI model, follow the steps below:
     >
     >The **[!UICONTROL Optimization metric]** section provides information on the conversion event used by the AI model to calculate offers' ranking.
     >
-    >[!DNL Journey Optimizer] rank offers based on the **conversion rate** (Conversion rate = Total number of conversion events / Total number of impression events). The conversion rate is calculated using two types of metrics:
+    >[!DNL Journey Optimizer] ranks offers based on the **conversion rate** (Conversion rate = Total number of conversion events / Total number of impression events). The conversion rate is calculated using two types of metrics:
     >* **Impression events** (offers that are displayed)
     >* **Conversion events** (offers that result in clicks via email or web).
     >
     >These events are automatically captured using the Web SDK or the Mobile SDK that has been provided. Learn more about this in [Adobe Experience Platform Web SDK overview](https://experienceleague.adobe.com/docs/experience-platform/edge/home.html).
 
-1. Select the dataset(s) where the conversion and impression events are collected. Learn how to create such dataset in [this section](../data-collection/create-dataset.md). <!--This dataset needs to be associated with a schema that must have the **[!UICONTROL Proposition Interactions]** field group (previously known as mixin) associated with it.-->
+1. Select the dataset(s) where the conversion and impression events are collected. Learn how to create such a dataset in [this section](../data-collection/create-dataset.md). <!--This dataset needs to be associated with a schema that must have the **[!UICONTROL Proposition Interactions]** field group (previously known as mixin) associated with it.-->
 
     ![](../assets/ai-ranking-dataset-id.png)
     
@@ -133,3 +135,5 @@ To be able to send in event types (offer displayed or offer clicked), you must s
 Learn how to create a personalized optimization model and how to apply it to a decision.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3419954?quality=12)
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-ranking-create-ranking-strategies.md}}

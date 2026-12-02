@@ -54,7 +54,7 @@ In this example, we will adjust padding and vertical alignment inside a structur
 
    ![](assets/alignment_3.png)
 
-1. Under **[!UICONTROL Padding]**, define the padding for all side. 
+1. Under **[!UICONTROL Padding]**, define the padding for all sides. 
 
    Select **[!UICONTROL Different padding for each side]** if you want to fine tune the padding. Click the lock icon to break synchronization.
 

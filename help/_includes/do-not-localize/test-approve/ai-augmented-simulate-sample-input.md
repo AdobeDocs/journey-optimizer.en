@@ -13,19 +13,19 @@ For complete understanding, this information should be combined with the documen
 
 **Intents:**
 
-* Open the classic experience by clicking **[!UICONTROL Simulate content]**
+* Open the classic experience by clicking **[!UICONTROL Simulate content]**, then **[!UICONTROL Old experience]** in the bottom action bar
 * Rely on automatic attribute detection and create variants manually with **[!UICONTROL Create sample]** or by uploading a file (**[!UICONTROL Upload data]** / **[!UICONTROL Download sample]**)
 * Auto-generate variants with AI using **[!UICONTROL Generate]**
 * Select variants from reusable simulated users
 * Preview variant rendering and send email proofs with **[!UICONTROL Send Proof]** / **[!UICONTROL View proofs]**
-* Access the previous interface with **[!UICONTROL Simulate content (AEP profiles)]** for inbox rendering and spam reports
+* Use inbox rendering and spam reports in the new experience or with **[!UICONTROL Simulate content (AEP profiles)]**, since they are not available in the classic experience
 
 **Glossary:**
 
 * **[!UICONTROL Simulate content variations]** (classic experience): The experience that lets you test multiple content variants from a single screen before sending. *(product-specific)*
 * **Variant**: A version of the content with different values for its automatically detected attributes; stored in the browser session, not in Adobe Experience Platform. *(product-specific)*
 * **Simulated users**: Temporary, profile-like entities created for testing without using persistent profiles in Adobe Experience Platform; saved and reusable across journeys and by other users. *(product-specific)*
-* **[!UICONTROL Simulate content (AEP profiles)]**: A dropdown option under **[!UICONTROL Simulate content]** that opens the previous user interface, needed for inbox rendering and spam reports. *(product-specific)*
+* **[!UICONTROL Simulate content (AEP profiles)]**: A dropdown option under **[!UICONTROL Simulate content]** that opens the previous user interface for test profiles, where inbox rendering and spam reports are available. *(product-specific)*
 * **[!UICONTROL Send Proof]**: Sends proofs to email addresses while impersonating one or more of the added variants. *(product-specific)*
 
 **Guardrails:**
@@ -53,9 +53,21 @@ For complete understanding, this information should be combined with the documen
 * **Q: Are variants stored in Adobe Experience Platform?** — No. Variants are stored in your browser session, not in Adobe Experience Platform; they do not display when you log off or work from another device.
 * **Q: How many variants can I create?** — Up to 30 when adding manually or from a file; AI auto-generation creates a system-determined number up to a maximum of 40.
 * **Q: Which channels support content simulation?** — The Email, Mobile message, and Push notification channels; all inbound channels (Web, Code-based experience, In-app, Content cards); and Orchestrated campaigns.
-* **Q: How do I get inbox rendering and spam reports?** — Click **[!UICONTROL Simulate content]**, then select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown to access the previous user interface.
+* **Q: How do I get inbox rendering and spam reports?** — They are not available in the classic experience. Use the new experience, or select **[!UICONTROL Simulate content (AEP profiles)]** from the **[!UICONTROL Simulate content]** dropdown.
 * **Q: How many recipients can receive a proof?** — Up to 10 proof recipients.
 * **Q: What data types can I enter for variants?** — Number (integer and decimal), string, boolean, and date; any other data type shows an error.
+
+**Personas:**
+
+* **marketer:** Can select Simulate content to open the content variations experience and create variants manually with Create sample or by uploading a file with Upload data. Can also auto-generate variants with Generate, select variants from simulated users, and send proofs to up to 10 recipients with Send Proof. The page states that manual or file-based variants are limited to 30, while AI auto-generation creates up to a maximum of 40 variants. Where: "Create content variants".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Select Simulate content to create variations for your content.
+* **Success check:** The preview pane updates to show how your content renders with the entered values.
+* **Previous:** To create simulated users before selecting them as variants in the content variations experience: Simulate your journey (building-journeys/simulate-journey.md)
+* **Next:** Explore the redesigned simulation experience with a side-by-side variant grid: Simulate content variations (test-approve/simulate-content-variations.md); Check mirror page activation after sending the final message, since it is not active in proofs: Track your messages (email/message-tracking.md)
 
 +++
 

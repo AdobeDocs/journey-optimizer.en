@@ -39,9 +39,11 @@ level_v2:
 ---
 # Key steps to create & manage offers {#key-steps-to-manage-offers}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers the key steps to create and manage offers in the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Get started with Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
+>
+>Not sure which capability you are using? [Compare Decision management and Decisioning](../../experience-decisioning/gs-decision.md).
 
 The main steps to create, configure and manage offers, as well as use them in a decision, are presented below.
 
@@ -53,11 +55,11 @@ For a full end-to-end example showing how to configure offers, use them in a dec
 
 Before starting to create offers, you must define several components that you will use in your offers.
 
-1. [Create placements](creating-placements.md), which are containers that will be used to showcase your offers. You can, for example, create a placement that will be dedicated to offers in the image format only, and situated to the top of your messages.
+1. [Create placements](creating-placements.md), which are containers that will be used to showcase your offers. You can, for example, create a placement that will be dedicated to offers in the image format only, and situated at the top of your messages.
 
 1. [Create decision rules](creating-decision-rules.md) that will specify the conditions under which the offers will be presented.
 
-1. [Create collection qualifiers](creating-tags.md) (previously known as "tags") that you will associate to the offers, allowing you to easily organize and search them into the library.
+1. [Create collection qualifiers](creating-tags.md) (previously known as "tags") that you will associate to the offers, allowing you to easily organize and search them in the library.
 
 1. If you want to define rules that will determine which offer should be presented first for a given placement (rather than taking into account the offers' priority scores), you can [create a ranking formula](../ranking/create-ranking-formulas.md).
 
@@ -166,3 +168,5 @@ Before starting to create offers, you must define several components that you wi
 </tr>
 </table>
 -->
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-library-key-steps.md}}

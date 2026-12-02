@@ -50,7 +50,9 @@ topic_v2:
 
 API triggered campaigns allow either for marketing communications to reach out to an audience at the right time, or for transactional/operational messages to an individual like a password reset, where the need may involve personalization not just using profile attributes but also real-time context data in the trigger, which is a REST API payload.
 
-To do this, you first need to create an API triggered campaign in Journey Optimizer, and then launch its execution through an API call using the [Interactive Message Execution REST API](https://developer.adobe.com/journey-optimizer-apis/references/messaging#tag/execution).
+To do this, you first need to create an API triggered campaign in Journey Optimizer, and then launch its execution through an API call using the [Interactive Message Execution REST API](https://developer.adobe.com/journey-optimizer-apis/references/messaging#tag/execution). To find other Journey Optimizer APIs, see [Work with Journey Optimizer APIs](../configuration/ajo-apis.md).
+
+To view API-triggered campaign schedules, use the unified **[!UICONTROL Calendar]** menu. [Learn how to use the Calendar](../start/calendar.md).
 
 ➡️ [Discover this feature in video](#video) 
 
@@ -79,3 +81,5 @@ Learn more about the [complete campaign creation workflow with type-specific gui
 Learn how to create a campaign and trigger it from an external system based on user interactions, using the Interactive Message Execution REST API.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3425358?quality=12)
+
+{{$include /help/_includes/do-not-localize/campaigns/ai-augmented-api-triggered-campaigns.md}}

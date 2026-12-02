@@ -60,7 +60,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-Designing message content in Adobe Journey Optimizer empowers you to create engaging, personalized communications across all channels. Whether you're crafting emails with rich visual layouts, building mobile-optimized push notifications, designing interactive in-app experiences, or sending mobile messages, this section provides comprehensive guidance on content creation best practices. Learn how to leverage templates and fragments for reusable content, apply personalization and dynamic content to tailor messages for each recipient, and ensure accessibility compliance. From understanding design principles to implementing advanced formatting options, you will master the tools needed to deliver compelling, on-brand experiences that drive engagement and conversions.
+Designing message content in Adobe Journey Optimizer empowers you to create engaging, personalized communications across all channels. Whether you are crafting emails with rich visual layouts, building mobile-optimized push notifications, designing interactive in-app experiences, or sending mobile messages, this section provides comprehensive guidance on content creation best practices. Learn how to leverage templates and fragments for reusable content, apply personalization and dynamic content to tailor messages for each recipient, and ensure accessibility compliance. From understanding design principles to implementing advanced formatting options, you will master the tools needed to deliver compelling, on-brand experiences that drive engagement and conversions.
 
 ## Design message content
 
@@ -144,3 +144,5 @@ Create reusable content with templates, save content blocks as visual and expres
 - **[Asset Management](../integrations/assets.md)** - Leverage Adobe Experience Manager Assets Essentials to enrich your messages, manage brand assets, and maintain a centralized content library.
 - **[Adobe Stock Integration](../integrations/stock.md)** - Access millions of royalty-free photos, videos, and illustrations directly within Journey Optimizer to enhance your content design.
 - **[Multilingual Content](../content-management/multilingual-gs.md)** - Create and manage multilingual campaigns and journeys to reach audiences in multiple languages with localized content variations.
+
+{{$include /help/_includes/do-not-localize/start/ai-augmented-message-content-design.md}}

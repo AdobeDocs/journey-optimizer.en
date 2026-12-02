@@ -204,7 +204,7 @@ Type: string
 
 ## inTest {#intest-field}
 
-Indicated if this journey is in test mode or not.
+Indicates if this journey is in test mode or not.
 
 Type: boolean
 
@@ -242,24 +242,26 @@ Type: string
 
 ## batchInstanceID {#batchinstanceid-field}
 
-this is the batch instance ID.
+This is the batch instance ID.
 
 Type: string
 
 ## batchUnitaryBranchID {#batchunitarybranchid-field}
 
-if the instance has been triggered from a batch instance, unitary branch ID.
+If the instance has been triggered from a batch instance, unitary branch ID.
 
 Type: string
 
 ## exitCriteriaID
 
-ID of the exitCriteria
+ID of the exitCriteria.
 
 Type: string
 
 ## exitCriteriaName
 
-Name of the exitCriteria
+Name of the exitCriteria.
 
 Type: string
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-sharing-common-fields.md}}

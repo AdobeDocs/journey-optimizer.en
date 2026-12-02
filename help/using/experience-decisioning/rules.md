@@ -59,7 +59,7 @@ In [!DNL Journey Optimizer], you can create two types of reusable rules:
 
 >[!TIP]
 >
->You can also create, explain, simulate, and optimize rules conversationally using the **Rules & Ranking** skill in [Coworker for Decisioning](experience-decisioning-coworker-skills.md#rules-ranking).
+>You can also create, explain, simulate, and optimize rules conversationally using the **Decisioning Rule Workflow** skill in [Coworker for Decisioning](experience-decisioning-coworker-skills.md#rules-ranking).
 
 ### Decision rules {#decision-rules}
 
@@ -281,3 +281,5 @@ To optimize a rule:
 Learn how to create, duplicate, and apply reusable **targeting rules** in Adobe Journey Optimizer to efficiently personalize campaigns based on customer attributes like region, language, and behavior—saving time while enhancing audience precision.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3476127/?quality=12)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-rules.md}}

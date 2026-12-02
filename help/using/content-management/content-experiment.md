@@ -103,7 +103,7 @@ The goal here is to see if recipients will interact with the email depending on 
 >
 >Direct Mail supports the Holdout functionality but does not currently support Treatments.
 
-For you content experiment, you can choose between three types of experiment:
+For your content experiment, you can choose between three types of experiment:
 
 * **[!UICONTROL A/B experiment]**: define the traffic split between treatments at the start of the test. Performance is evaluated based on your chosen primary metric, the Experimentation Accelerator, then, reports the observed lift between treatments.
 
@@ -127,7 +127,7 @@ For you content experiment, you can choose between three types of experiment:
 
     ![](assets/content_experiment_11.png)
 
-1. When setting up an experiment using the In-app or Web channel and choosing the **[!UICONTROL Inbound Clicks]**, **[!UICONTROL Unique Inbound Clicks]**, **[!UICONTROL Page Views]** , or **[!UICONTROL Unique Page Views metrics]** , the **[!UICONTROL Dimensions]** field enables you to precisely track and monitor clicks and views on specific pages.
+1. When setting up an experiment using the In-app or Web channel and choosing the **[!UICONTROL Inbound Clicks]**, **[!UICONTROL Unique Inbound Clicks]**, **[!UICONTROL Page Views]**, or **[!UICONTROL Unique Page Views]** metrics, the **[!UICONTROL Dimensions]** field enables you to precisely track and monitor clicks and views on specific pages.
 
 1. If you created an API-triggered campaign, select **[!UICONTROL A/B Experiment]** from the **[!UICONTROL Experiment type]** drop-down.
 
@@ -137,7 +137,7 @@ For you content experiment, you can choose between three types of experiment:
 
     >[!CAUTION]
     >
-    >When creating a Code-based experiment, note following limitations:
+    >When creating a Code-based experiment, note the following limitations:
     >* **Treatment count**: Creating more than 3-5 treatments may cause performance and interface issues. If you encounter errors when adding treatments, try reducing the number of treatments or add them incrementally until the issue is resolved.
     >* **Reserved keywords**: Avoid using reserved keywords such as "holdout" in your treatment names, as this may cause decision node mapping errors and prevent the experiment from working correctly.
 
@@ -308,7 +308,7 @@ To enable auto-scale in your experiments:
 
 1. Choose the fallback behavior if no winner is found by scale time:
 
-    * Continue experiment till its ends as scheduled.
+    * Continue experiment till it ends as scheduled.
     * Scale the alternative treatment after a specified time.
 
 Once all parameters are met, your winning or alternative treatment is sent to your audience.
@@ -341,3 +341,4 @@ To manually scale the winner of your experiments:
 
 Note that scaling the treatment may take up to one hour. You will receive a notification once the manual scaling process is finished.
 
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-content-experiment.md}}

@@ -44,9 +44,11 @@ topic_v2:
 ---
 # Create simulations {#create-simulations}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers simulations for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Get started with Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
+>
+>Not sure which capability you are using? [Compare Decision management and Decisioning](../../experience-decisioning/gs-decision.md).
 
 >[!CONTEXTUALHELP]
 >id="ajo_decisioning_simulation"
@@ -203,7 +205,7 @@ For instance, let's say the customer has an offer for a discount on ice cream. I
 
 ## View simulation results {#simulation-results}
 
-Once you added a decision scope and selected a test profile, you can view the results.
+Once you have added a decision scope and selected a test profile, you can view the results.
 
 1. Click **[!UICONTROL View results]**.
 
@@ -249,3 +251,4 @@ Once you added a decision scope and selected a test profile, you can view the re
     >
     >When copying the request or response payloads into your own code, make sure you replace {USER_TOKEN} and {API_KEY} with valid values. Learn how to retrieve these values in the [Adobe Experience Platform APIs](https://experienceleague.adobe.com/docs/experience-platform/landing/platform-apis/api-authentication.html){target="_blank"} documentation.
 
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-activities-simulation.md}}

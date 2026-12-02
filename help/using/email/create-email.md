@@ -88,9 +88,9 @@ To create an email in [!DNL Journey Optimizer], add an **[!UICONTROL Email]** ac
 
     ![](assets/email-action-config.png)
 
-1. Additionnally:
+1. Additionally:
 
-    * You can apply capping rules to your email action by selecting a rule set in the **[!UICONTROL Business rules]** drop-down list. [Learn more](../conflict-prioritization/channel-capping.md)
+    * You can apply capping rules to your Action activity with the Email channel selected by selecting a rule set in the **[!UICONTROL Business rules]** drop-down list. [Learn more](../conflict-prioritization/channel-capping.md)
 
     * You can use the **[!DNL Send time optimization]** option to predict the best time to send the message to maximize engagement based on historical open and click rates. [Learn how](../building-journeys/send-time-optimization.md)
 
@@ -123,6 +123,44 @@ For more information on how to create, configure and activate a campaign, refer 
 
 >[!ENDTABS]
 
+### Override email channel configuration {#override-email-channel-configuration}
+
+When building your email campaign or journey, you can override specific values inherited from the selected channel configuration directly at the action level.
+
+This enables you to **change only specific fields** in your settings without creating a new channel configuration, allowing for targeted adjustments while maintaining the overall setup.
+
+For more precise control, you can also [personalize](../personalization/personalization-build-expressions.md) these override fields **using contextual data**, in addition to profile attributes and helper functions.
+
+>[!NOTE]
+>
+>As opposed to channel configuration which is defined at setup time, the email action runs in a journey or campaign execution context where contextual attributes are available.
+
+After selecting the email configuration, enable **[!UICONTROL Override email channel configuration]**.
+
+![Email action with Override email channel configuration toggle enabled](../campaigns/assets/create-campaign-action-override.png){width=80%}
+
+You can override:
+
+* Email header fields: **[!UICONTROL From name]**, **[!UICONTROL From email prefix]**, **[!UICONTROL Reply to name]**, and **[!UICONTROL Reply to email]**. Overriding these fields allows sender details to reflect information such as the relevant advisor, location, or branch for each recipient, rather than routing all sends through a single corporate address. [Learn more on header parameters](header-parameters.md)
+
+  ![Email header override fields including From and Reply-to parameters](../campaigns/assets/create-campaign-action-override-header.png){width=70%}
+
+  For example, a customer visits one of your stores, discusses selected items with a relationship manager, and shares their email address. A few days later, you can send a personalized follow-up email and override the sender name and email address so the message appears to come from that same relationship manager, creating a more consistent and relevant experience.
+
+* Execution address: **[!UICONTROL Delivery address]**. When several email addresses are available for a given profile, [!DNL Journey Optimizer] uses the execution field set in the [general settings](../configuration/primary-email-addresses.md) or in the [channel configuration](email-settings.md#execution-address) to determine which email address to use from the profile service in priority. In some cases, you may want to override the delivery address set globally and define a different value at the action level.
+
+  ![Execution address override field in the email action](../campaigns/assets/create-campaign-action-override-exec-address.png){width=70%}
+
+* List-unsubscribe values: **[!UICONTROL Mailto (unsubscribe)]** and **[!UICONTROL One-click unsubscribe URL]**. The one-click [List unsubscribe](list-unsubscribe.md) URL is an unsubscribe link or button displayed next to the email sender information and lets recipients instantly opt out of your mailing lists with a single click. Here you can replace the unsubscribe address and one-click unsubscribe URL set at the channel configuration level.
+
+  ![List unsubscribe override fields in the email action](../campaigns/assets/create-campaign-action-override-list.png){width=70%}
+
+The configured value displays under each override field. To keep the configured value for a setting, leave that field empty.
+
+>[!CAUTION]
+>
+>For API-triggered campaigns, as the context is generated from the API payload at runtime, contextual attributes are not available in the personalization editor when defining the email action, so they must be entered manually. The expression path must match the API payload structure exactly as no check is performed by [!DNL Journey Optimizer]. [Learn more on contextual data syntax](../campaigns/api-triggered-campaign-content.md#contextual)
+
 ## Define your email content {#define-email-content}
 
 <!-- update the quarry component with right ID value-->
@@ -143,10 +181,6 @@ After adding the email action to your journey or campaign, you need to define th
    Decision policies are containers for your offers that leverage the Decisioning engine to dynamically return the best content to deliver for each audience member. [Learn how to add a decision policy in an email](../experience-decisioning/create-decision.md#create-decision)
 
     ![](assets/../../experience-decisioning/assets/decision-policy-enable.png)
-
-    >[!AVAILABILITY]
-    >
-    >For now, decision policy creation in emails is available in Limited Availability. Contact your Adobe representative to gain access.
 
 1. In the **[!UICONTROL Header]** section, check the **[!UICONTROL From name]**, **[!UICONTROL From email]** and **[!UICONTROL BCC]** fields. They are configured in the email configuration that you selected. [Learn more](email-settings.md) <!--check if same for journey-->
 
@@ -279,7 +313,7 @@ When your email is ready, complete the configuration of your [journey](../buildi
 
 >[!NOTE]
 >
->To track the behavior of your recipients through email openings and/or interactions, make sure that the dedicated options in the **[!UICONTROL Tracking]** section are enabled in the journey's [email activity](../building-journeys/journey-action.md) or in the email [campaign](../campaigns/create-campaign.md).<!--to move?-->
+>To track the behavior of your recipients through email openings and/or interactions, make sure that the dedicated options in the **[!UICONTROL Tracking]** section are enabled in the journey's [Action activity with the Email channel selected](../building-journeys/journey-action.md) or in the email [campaign](../campaigns/create-campaign.md).<!--to move?-->
 
 ### Test HTML size optimization {#optimize-html-proof}
 

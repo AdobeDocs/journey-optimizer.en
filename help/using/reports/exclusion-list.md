@@ -74,7 +74,7 @@ The exclusion reason is stored in the `messageExclusion.reason` field of the mes
 | NamespaceErrorForExperimentation | 050017 | All Channels | An exclusion event is generated when Namespace in Experiment is different from the namespace of the profile. |
 | ExperimentationHoldoutExclusion | 050018 | All Channels | This exclusion event is generated when the qualified Treatment for an Experiment is "Holdout". |
 | ExcludedForControlRules | 050002 | All Channels | This exclusion event is generated when delivery of the current message results in violation of control rules, e.g. the number of emails allowed in one month. |
-| DirectMailNoVariantDefined | 050062 | DirectMail | An exclusion event is generated when in direct mail variant is not defined. |
+| DirectMailNoVariantDefined | 050062 | DirectMail | An exclusion event is generated when the direct mail variant is not defined. |
 | DirectMailNoMessageFoundForTreatment | 050061 | DirectMail  | An exclusion event is generated when the experiment is enabled for the message and no message is found for the qualified treatment. |
 | EmailNoConsent | 050101 | Email | An exclusion event is generated when the user has opted out of receiving Marketing emails. |
 | Suppressed | 050107 | Email | Exclusion due to one of the Suppression reasons. |
@@ -107,3 +107,5 @@ The exclusion reason is stored in the `messageExclusion.reason` field of the mes
 | SMSNoMessageFoundForTreatment | 050155 | SMS | An exclusion event is generated when the experiment is enabled for the message and no message is found for the qualified treatment. |
 | WebNoVariantDefined | 050041 | Web | An exclusion event is generated when no variant is defined for a web message. |
 | WebNoMessageFoundForTreatment | 050042 | Web | An exclusion event is generated when the experiment is enabled for the message and no message is found for the qualified treatment. |
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-exclusion-list.md}}

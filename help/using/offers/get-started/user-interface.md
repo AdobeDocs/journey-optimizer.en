@@ -44,9 +44,11 @@ topic_v2:
 ---
 # Offer library user interface {#user-interface}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers the user interface of the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Get started with Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
+>
+>Not sure which capability you are using? [Compare Decision management and Decisioning](../../experience-decisioning/gs-decision.md).
 
 The **[!UICONTROL Decision management]** section in the left rail provides two menus that give you access to decision management capabilities: 
 
@@ -77,7 +79,7 @@ Use the **[!UICONTROL Components]** menu to create and manage components that ar
 
 ## Overview {#overview}
 
-When you are new to [!DNL decision management], the **[!UICONTROL Overview]** tab guides you through the main steps needed to start building your first offer decision. Follow the on-screen steps to start creating placements, offers, and collections. Once you are done with these first steps, you are prompted to created offer decisions.
+When you are new to [!DNL decision management], the **[!UICONTROL Overview]** tab guides you through the main steps needed to start building your first offer decision. Follow the on-screen steps to start creating placements, offers, and collections. Once you are done with these first steps, you are prompted to create offer decisions.
 
 >[!NOTE]
 >
@@ -95,7 +97,7 @@ Click the **[!UICONTROL View all]** button to access the offer, collection, or d
 
 Use the **search bar** to find a specific item.
 
-**Filters** can also be accessed by clicking the filter icon on the top left of the list. They allows you to filter the displayed elements according to different criteria. You can, for example, filter the placements that have been created for the email communication channel and image-type contents.
+**Filters** can also be accessed by clicking the filter icon on the top left of the list. They allow you to filter the displayed elements according to different criteria. You can, for example, filter the placements that have been created for the email communication channel and image-type contents.
 
 ![](../assets/filters.png)
 
@@ -117,8 +119,10 @@ In the different lists, select an element to display an information pane that wi
 
 The offers and decisions lists also allow you to perform bulk actions on several elements. To do this, select the desired offers or decisions, then select the action you want to perform from the information pane. 
 
-Note that you can also duplicate an existing offer or decisions in order to create a copy with the **[!UICONTROL Draft]** status. This can be performed either from the information pane or from an offer or a decision's detailed view.
+Note that you can also duplicate an existing offer or decision in order to create a copy with the **[!UICONTROL Draft]** status. This can be performed either from the information pane or from an offer or a decision's detailed view.
 
 ## Offers and decisions change logs {#changes-logs}
 
 [!DNL Journey Optimizer] allows you to visualize all the changes that have been made to an offer or a decision. To do this, access the **[!UICONTROL Audits]** menu from the left menu. [Learn how to audit actions on resources](../../privacy/audit-logs.md)
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-get-started-user-interface.md}}

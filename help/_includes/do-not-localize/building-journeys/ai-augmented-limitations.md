@@ -52,4 +52,14 @@ For complete understanding, this information should be combined with the documen
 * **Q: Why might my journey not work when triggered at the same time as a profile is created?** — Profile creation via API has a latency before data is available in Unified Profile (SLT < 1 minute at 95th percentile). Adding a Wait activity after the first event gives Platform time to complete ingestion.
 * **Q: Are streaming audiences always current in journeys?** — Yes; streaming audiences are always up-to-date. Batch audiences, however, are only evaluated once per day at the daily batch evaluation time, not at the moment of retrieval.
 
+**Personas:**
+
+* **marketer:** Can use the built-in Reaction event to react to out-of-the-box actions. Can add a wait activity after the first event of a journey triggered simultaneously to a profile creation. Can leverage external data sources within a customer journey to look up external data in real-time. The page states that Reaction activities must be placed immediately after a channel action activity in the journey canvas. Where: "Guardrails".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Place Reaction activities immediately after a channel action activity in the journey canvas.
+* **Next:** For the channel action activity that a Reaction activity must immediately follow in the journey canvas: [channel action activity](/help/using/building-journeys/journey-action.md)
+
 +++

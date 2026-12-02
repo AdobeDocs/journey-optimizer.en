@@ -60,7 +60,7 @@ To create a web channel configuration, follow the steps below.
 
     >[!NOTE]
     >
-    > Names must begin with a letter (A-Z). It can only contain alpha-numeric characters. You can also use underscore `_`, dot`.` and hyphen `-` characters.
+    > Names must begin with a letter (A-Z). They can only contain alpha-numeric characters. You can also use underscore `_`, dot `.` and hyphen `-` characters.
 
 1. To assign custom or core data usage labels to the configuration, you can select **[!UICONTROL Manage access]**. [Learn more about Object Level Access Control (OLAC)](../administration/object-based-access.md)
 
@@ -132,8 +132,8 @@ When creating a [rule that matches multiple pages](#web-page-matching-rule), you
     |---|---|---|
     | Equals  | Exact match of the domain.  | |
     | Starts with  | Matches all the domains (including sub-domains) which start with the string entered.  | Ex: "Starts with: dev" -> matches all the domains and subdomains that start with "dev", like: dev.example.com, dev.products.example.com, developer.example.com   |
-    | Ends with  | Matches all the domains (including sub-domains) which end with the string entered.  | Ex: "Ends with: example.com" -> matches all the domains and subdomains that ends with "example.com", like: stage.example.com, prod.example.com, myexample.com   |
-    | Wildcard matching  | "Wildcard matching" operator allows the user to define a wildcard match in the middle of the the string, like "dev.*.example.com". The validation rules are that the value must contain one and only one wildcard (asterisk) when the operator is "wildcard matching".  | Ex: "Wildcard matching: dev.*.example.com" -> matches domains like: dev.products.example.com, dev.mytest.products.example.com, dev.blog.example.com   |
+    | Ends with  | Matches all the domains (including sub-domains) which end with the string entered.  | Ex: "Ends with: example.com" -> matches all the domains and subdomains that end with "example.com", like: stage.example.com, prod.example.com, myexample.com   |
+    | Wildcard matching  | "Wildcard matching" operator allows the user to define a wildcard match in the middle of the string, like "dev.*.example.com". The validation rules are that the value must contain one and only one wildcard (asterisk) when the operator is "wildcard matching".  | Ex: "Wildcard matching: dev.*.example.com" -> matches domains like: dev.products.example.com, dev.mytest.products.example.com, dev.blog.example.com   |
     | Any  | Matches all the domains – useful when testing a particular path across domains  ||
 
 
@@ -142,9 +142,9 @@ When creating a [rule that matches multiple pages](#web-page-matching-rule), you
 <table>
     <thead>
     <tr>
-        <th><strong>Operator</th>
-        <th><strong>Description</th>
-        <th><strong>Examples</th>
+        <th><strong>Operator</strong></th>
+        <th><strong>Description</strong></th>
+        <th><strong>Examples</strong></th>
     </tr>
     </thead>
     <tbody>

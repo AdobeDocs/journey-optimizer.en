@@ -55,7 +55,7 @@ You can access your Live activity campaign report by clicking the **[!UICONTROL 
 
 ![](assets/sending-statistics-mobile-live.png)
 
-The **[!UICONTROL Sending Statistics]** table provides a detailed overview of key metrics related to your Live activity campaign. It displays essential information such as the size of the targeted audience and the number of live activity successfully delivered, helping you assess the overall reach and performance of your live activity.
+The **[!UICONTROL Sending Statistics]** table provides a detailed overview of key metrics related to your Live activity campaign. It displays essential information such as the size of the targeted audience and the number of live activities successfully delivered, helping you assess the overall reach and performance of your live activity.
 
 +++ Learn more about Sending Statistics metrics
 
@@ -81,7 +81,7 @@ The reporting differs depending on whether you are using Transactional or Market
 
 ![](assets/activity-lifecycle.png)
 
-For Transactional campaign, the Live activity campaign report shows all lifecycle events including remote starts, local starts, updates, and ends.
+For Transactional campaigns, the Live activity campaign report shows all lifecycle events including remote starts, local starts, updates, and ends.
 
 +++ Learn more about Live activity lifecycle metrics with Transactional campaigns
 
@@ -157,3 +157,5 @@ The **[!UICONTROL Error Reasons]** table allows you to identify the specific err
 ![](assets/excluded-activity.png)
 
 The **[!UICONTROL Excluded Reasons]** table visually depicts the diverse factors that led to the exclusion of user profiles from the targeted audience, preventing them from receiving your Live activity.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-campaign-global-report-cja-activity.md}}

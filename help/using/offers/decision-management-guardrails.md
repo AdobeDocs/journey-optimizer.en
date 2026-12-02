@@ -40,11 +40,13 @@ level_v2:
 
 >[!IMPORTANT]
 >
->This page covers guardrails for the legacy **Decision Management** capability. If you are using **Decisioning** — [!DNL Adobe Journey Optimizer]'s current decisioning capability available via code-based experience and email channels — refer to [Decisioning guardrails & limitations](../experience-decisioning/decisioning-guardrails.md) instead.
+>This page covers guardrails for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Decisioning guardrails & limitations](../experience-decisioning/decisioning-guardrails.md).
 >
 >Not sure which capability you are using? [Learn about Decisioning](../experience-decisioning/gs-experience-decisioning.md).
 
 This page applies to users still working with the legacy Decision Management system. To ensure optimal use, keep the following guardrails and limitations in mind.
+
+Decision management is not available with the Web and code-based experience channels. To personalize content in these channels with decision policies, use [Decisioning](../experience-decisioning/gs-experience-decisioning.md).
 
 The complete list of [!DNL Journey Optimizer] guardrails & limitations is available in [this section](../start/guardrails.md).
 
@@ -124,3 +126,5 @@ The delivery throughput corresponds to the number of decision responses that can
 The total number of configurations that Decision management supports cannot exceed 20,000.
 
 The total configuration count is the total number of [capping rules](offer-library/add-constraints.md#capping) that exist in your sandbox. For each capping rule that is applied across all [placements](offer-library/creating-placements.md), the rule must be multiplied across all placements associated with the specified offer.
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-decision-management-guardrails.md}}

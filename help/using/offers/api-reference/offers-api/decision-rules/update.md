@@ -41,14 +41,20 @@ level_v2:
 ---
 # Update a decision rule {#update-decision-rule}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers the legacy **Decision Management** APIs. If you are using the new **Decisioning** capability, refer to the [Decisioning API developer guide](../../../../experience-decisioning/api-reference/getting-started.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../../../../experience-decisioning/gs-experience-decisioning.md).
 
 
 You can modify or update decision rules by making a PATCH request to the [!DNL Offer Library] API.
 
 For more information on JSON Patch, including available operations, see the official [JSON Patch documentation](https://jsonpatch.com/).
+
+>[!IMPORTANT]
+>
+>To change a decision rule, update only `condition.value` through the API, or make the change in the user interface. Editing the `segmentModel` through the API is not supported: it can leave the rule disabled and inaccessible in the user interface, because the user interface model no longer matches the rule logic. A rule updated through the API cannot be reliably reopened or edited in the user interface.
 
 ## Accept and Content-Type headers {#accept-and-content-type-headers}
 

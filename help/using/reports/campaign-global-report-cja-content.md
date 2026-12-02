@@ -105,3 +105,5 @@ The **[!UICONTROL Tracked labels]** table offers a comprehensive overview of the
 * **[!UICONTROL Unique displays]**: Number of times the message was opened, multiple interactions of one profile are not taken into account.
 
 +++
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-campaign-global-report-cja-content.md}}

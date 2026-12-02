@@ -45,4 +45,16 @@ For complete understanding, this information should be combined with the documen
 * **Q: Can I change the email subject line of a live journey?** — You can update message content in a live journey, but you cannot change personalization attributes or contextual data used in that content.
 * **Q: How do I apply frequency capping to a channel action?** — Use the Business rules drop-down in the action configuration to select a rule set that applies capping rules for the selected channel.
 
+**Personas:**
+
+* **marketer:** Can drag an Action activity from the Actions section of the palette into the canvas, select the channel, add a label and select Configure action. Can select Multi action as the action type to deliver several inbound actions to different locations at the same time. Can use the Optimization section to run content experiments or leverage targeting rules, and the Languages section to create content in multiple languages. Can select a rule set in the Business rules drop-down list to apply capping rules for the Email, Push and Mobile message channels. Can update the content of a built-in channel action in a live journey by selecting the activity and selecting Edit content. The page states that, in a live journey, the attributes used in personalization cannot be changed, whether profile attributes or contextual data. Where: "Add a built-in channel action to a journey".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** From the Actions section of the palette, drag and drop an Action activity into the canvas.
+* **Success check:** After you select Configure action, you are directed to the Actions tab of the journey action configuration screen.
+* **Previous:** To start the journey with an Event activity before adding an Action activity: [Event](/help/using/building-journeys/general-events.md); To start the journey with a Read Audience activity before adding an Action activity: [Read Audience](/help/using/building-journeys/read-audience.md)
+* **Next:** To define several inbound actions inside a single journey action: [Learn how to add multiple inbound actions](/help/using/delivery/multiple-inbound-actions.md); For the detailed steps to create an outbound action with the Email channel selected: [Create emails](/help/using/email/create-email.md)
+
 +++

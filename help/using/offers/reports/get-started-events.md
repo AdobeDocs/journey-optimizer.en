@@ -54,13 +54,15 @@ topic_v2:
 ---
 # Get started with Decision management events {#monitor-offer-events}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers Decision Management events for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Report on Decisioning](../../experience-decisioning/cja-reporting.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
-Each time Decision management makes a decision for a given profile, information related to these events are automatically sent to Adobe Experience Platform. 
+Each time Decision management makes a decision for a given profile, information related to these events is automatically sent to Adobe Experience Platform. 
 
-This allows you yo gain insights on your decisions, for example, to know which offer was presented to a given profile. You can export these data to analyze them into your own reporting system, or leverage Adobe Experience Platform [Query Service](https://experienceleague.adobe.com/docs/experience-platform/query/home.html) in combination with other tools for enhanced analysis and reporting purposes.
+This allows you to gain insights on your decisions, for example, to know which offer was presented to a given profile. You can export these data to analyze them into your own reporting system, or leverage Adobe Experience Platform [Query Service](https://experienceleague.adobe.com/docs/experience-platform/query/home.html) in combination with other tools for enhanced analysis and reporting purposes.
 
 ## Key information available in datasets {#key-information}
 
@@ -88,3 +90,5 @@ These datasets are based on the **[!UICONTROL ODE DecisionEvents]** schema, whic
 >[!NOTE]
 >
 >Note that ODE DecisionEvents datasets are **non-profile datasets**, meaning that they cannot be ingested into Experience Platform for use by Real-time Customer Profile.
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-reports-get-started-events.md}}

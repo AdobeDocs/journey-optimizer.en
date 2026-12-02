@@ -154,7 +154,7 @@ Each campaign moves through a lifecycle that is reflected by its status in the i
 | **[!UICONTROL Scheduled]** | ✅ | ✅ | ✅ | Configured for specific start date | Wait for launch, [modify if needed](#modify), or [view in calendar](#calendar) |
 | **[!UICONTROL Live]** | ✅ | ✅ | ✅ | Activated and running | [Monitor performance](../reports/campaign-global-report-cja.md), [create new version](#modify) if needed. For Orchestrated campaigns: [revert to draft](../orchestrated/start-monitor-campaigns.md#back-to-draft) for scheduled campaigns not yet started or campaigns with execution errors before any messages are sent |
 | **[!UICONTROL In review]** | ✅ | ✅ | — | Submitted for approval | Wait for [approval](../test-approve/gs-approval.md) or modify |
-| **[!UICONTROL Stopped]** | ✅ | ✅ | ✅ | Manually stopped, cannot reactivate | [Duplicate to reuse](#duplicate-a-campaign) |
+| **[!UICONTROL Stopped]** | ✅ | ✅ | ✅ | Manually stopped, cannot reactivate (a one-time campaign can be [resumed once](#stop)) | [Duplicate to reuse](#duplicate-a-campaign) |
 | **[!UICONTROL Completed]** | ✅ | ✅ | ✅ | Execution complete (auto-assigned 3 days after activation or at end date for recurring) | [View reports](../reports/campaign-global-report-cja.md), [archive](#archive-a-campaign), or [duplicate](#duplicate-a-campaign) |
 | **[!UICONTROL Failed]** | ✅ | ✅ | — | Execution failed | Check logs, fix issues, [duplicate to retry](#duplicate-a-campaign) |
 | **[!UICONTROL Archived]** | ✅ | ✅ | ✅ | Archived (auto-deleted after 30 days) | [Retrieve using filter](#access) if needed |
@@ -174,62 +174,9 @@ When an error occurs within one of your campaigns, a warning icon appears alongs
 >
 >Assets/Images are accessible in delivered content for up to 2 years (730 days) since their first publication in any fragment/inline message. Re-publishing is required after this expiry period (any time after 730 days) to keep them accessible for another 2 years. Any re-publication done within 730 days of the first publication will not extend the expiry of assets/images to the next 730 days.
 
-## Campaigns calendar {#calendar}
+## Calendar
 
->[!CONTEXTUALHELP]
->id="ajo_campaigns_view"
->title="Campaigns list and calendar views"
->abstract="In addition to the campaigns list, [!DNL Journey Optimizer] provides a calendar view of your campaigns, offering a clear visual representation of their schedules. You can switch between the list and calendar views at any times using these buttons."
-
-In addition to the campaigns list, [!DNL Journey Optimizer] provides a calendar view of your campaigns, offering a clear visual representation of their schedules.
-
-### How the calendar works
-
-How campaigns are represented:
-
-* By default, the calendar grid shows all live and scheduled campaigns for the selected week. Additional filter options can show completed, stopped and finished activations or activations of a certain type or channel.
-* Draft campaigns are not displayed.
-* Campaigns spanning multiple days appear at the top of the calendar grid.
-* If no start time is specified, the closest manual activation time is used to position it in the calendar.
-* Campaigns are displayed as 1-hour timespans, but this does not reflect actual send or completion time.
-
-### Navigate the calendar
-
-1. Click the ![calendar](assets/do-not-localize/Smock_Calendar_18_N.svg) icon to access your Campaigns calendar.
-
-1. Use the arrow buttons or the date selector above the calendar to move between weeks.
-
-    The calendar displays all campaigns scheduled for the current week. 
-
-    ![calendar view showing live campaigns](assets/campaigns-timeline.png)
-
-1. Click the ![gear](assets/do-not-localize/Smock_Gears_18_N.png) icon to toggle the display of items that span multiple days or weeks.
-
-    ![calendar view showing live campaigns](assets/campaign-long-term.png)
-
-1. Click the ![add calendar](assets/do-not-localize/Smock_CalendarAdd_18_N.svg) icon to manage and add up to three external calendars.
-
-    ![calendar view showing external calendars](assets/campaign-external-calendar.png)
-
-1. Drag and drop your CSV files containing event names, start dates, and end dates.
-
-    Uploaded events appear for all users in your organization and display on both Journey and Campaign calendars.
-
-    +++CSV format should be as follows:
-
-    | Column1 | Column2 | Column3 |
-    |-|-|-|
-    | Event name | Start date in mm/dd/yy format | End date in mm/dd/yy format |
-    
-    +++
-
-1. If needed, you can hide, unhide, or remove added external calendars.
-
-    ![calendar view showing external calendars](assets/campaign-manage-calendar.png)
-
-1. For more details on a campaign, click its visual block to open details on it. An information pane will open with various information on the campaign such as its type, access to the reports, or the tags that have been assigned.
-
-    ![campaign list with the information pane opened](assets/campaign-rail.png)
+Campaign schedules are shown in the unified **[!UICONTROL Calendar]** menu with journey schedules. [Learn how to use the Calendar](../start/calendar.md).
 
 ## Modify and stop recurring Action campaigns {#modify}
 
@@ -282,6 +229,8 @@ To stop a recurring campaign, open it then click the **[!UICONTROL Stop campaign
 >
 >Stopping a campaign will not stop an ongoing sending but it will stop a scheduled sending or the next occurrences if sending is already ongoing.
 
+A stopped one-time campaign can be resumed only once, within a limited time after it is stopped. If you stop it again after resuming it, you cannot resume it a second time.
+
 ## Archive a campaign {#archive-a-campaign}
 
 With time, the list of campaigns keeps growing and eventually makes it more difficult to browse completed and stopped campaigns.
@@ -321,3 +270,5 @@ The campaign is created and added to the campaign list.
 * **Monitoring & optimization** - [Campaign reports (CJA)](../reports/campaign-global-report-cja.md) | [Set up alerts](../reports/alerts.md)
 
 * **Organization** - [Work with tags](../start/search-filter-categorize.md) | [Manage permissions](../administration/ootb-product-profiles.md)
+
+{{$include /help/_includes/do-not-localize/campaigns/ai-augmented-manage-campaigns.md}}

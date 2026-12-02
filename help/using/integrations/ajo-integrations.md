@@ -4,7 +4,7 @@ product: journey optimizer
 title: Integrate with other solutions
 description: Learn more how to integrate Journey Optimizer with other solutions
 feature: Integrations
-role: User
+role: User, Developer
 level: Intermediate
 exl-id: 700dc66e-ae2d-418f-b75e-ece15af57ab3
 TQID: https://experienceleague.adobe.com/i5xKfvLh9J1Ec3ux19XJhWDGhAdQ2ZVIbvyMk2W6UW4
@@ -17,6 +17,8 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
+  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
@@ -39,15 +41,15 @@ subfeature_v2:
   - id: d16f7424-4847-4b90-a37c-4b52cbdabee5
     internal-label: Intelligent Services integration
 ---
-# Integrations with other solutions {#integration}
+# Integrate with other solutions {#integration}
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Discover how connecting Adobe Journey Optimizer to other Adobe solutions and third-party systems — such as Customer Journey Analytics, Experience Manager, Stock, GenStudio, Campaign, and Workfront — extends its functional scope and helps you address your specific use cases.
+**On this page:** Discover how connecting Adobe Journey Optimizer to other Adobe solutions and third-party systems — such as Customer Journey Analytics, Experience Manager, Stock, GenStudio, Campaign, Marketo Engage, and Workfront — extends its functional scope and helps you address your specific use cases.
 
 >[!ENDSHADEBOX]
 
-With Adobe Journey Optimizer, you can easily manage, retain, and export this data to platforms or systems that are part of your technology stack. These integrations help you address your specific use cases, and extend Adobe Journey Optimizer functional scope.
+Each section below describes one integration and links to its setup guide.
 
 >[!NOTE]
 >
@@ -122,14 +124,14 @@ Learn more about [Journey Optimizer + Adobe Express](../integrations/express.md)
 
 ## GenStudio for performance marketing
 
-Adobe GenStudio for Performance Marketing is a generative AI-first application that lets marketing teams create their own ads and emails to drive impactful, personalized marketing campaigns that adhere to your brand standards and complies with your enterprise policies. By leveraging Adobe AI technology, it provides a comprehensive suite of tools that simplify the complexities of content creation and management so that creatives can focus on innovation.
+Adobe GenStudio for Performance Marketing is a generative AI-first application that lets marketing teams create their own ads and emails to drive impactful, personalized marketing campaigns that adhere to your brand standards and comply with your enterprise policies. By leveraging Adobe AI technology, it provides a comprehensive suite of tools that simplify the complexities of content creation and management so that creatives can focus on innovation.
 
 Learn more about [Journey Optimizer + GenStudio for Performance Marketing](../integrations/genstudio.md).
 
 
 ## Adobe intelligent services {#integration-intelligent-service}
 
-Adobe Intelligent Services that are native to Real Time Customer Data Platform allows you to leverage the power of artificial intelligence and machine learning in customer experience use cases. This allows for marketing analysts to set up predictions specific to a company's needs using business-level configurations without the need for data science expertise.
+Adobe Intelligent Services that are native to Real Time Customer Data Platform allow you to leverage the power of artificial intelligence and machine learning in customer experience use cases. This allows marketing analysts to set up predictions specific to a company's needs using business-level configurations without the need for data science expertise.
 
 Customer AI allows brands to create churn or conversion machine learning based scores that will be available as profile attributes in Adobe Experience Platform and that can be used to personalize a journey.
 
@@ -138,23 +140,25 @@ Learn more about [Journey Optimizer + Adobe Intelligent Services](intelligent-se
 
 ## Adobe Campaign {#integration-ac}
 
-An integration is available if you have Adobe Campaign v7 or v8. Use this integration to send emails, push notifications and mobile messages using Adobe Campaign Transactional Messaging capabilities. 
+If you have Adobe Campaign v7, v8, or Campaign Standard, call it from a journey to send transactional emails, push notifications, and mobile messages.
 
-Learn more about [Journey Optimizer + Campaign](../building-journeys/ajo-ac.md).
+Learn more in [Send with Adobe solutions](../../rp_landing_pages/adobe-solutions-landing-page.md).
 
-You can also set up an integration with Adobe Campaign Standard to send messages in your journeys.
+## Marketo Engage {#integration-marketo}
 
-Learn more about [Journey Optimizer + Campaign Standard](../building-journeys/using-adobe-campaign-standard.md).
+Use a dedicated custom action to sync person and custom object data from your journeys into Marketo Engage.
+
+Learn more about [Journey Optimizer + Marketo Engage](../action/marketo-engage.md).
 
 ## Adobe Workfront {#integration-workfront}
 
 Use the Adobe Journey Optimizer modules in Adobe Workfront to create, read, update, or delete records, or perform a custom API call to the Adobe Journey Optimizer API.
 
-An overview of the key step of this integration is available [in this blog post](https://experienceleaguecommunities.adobe.com/t5/journey-optimizer-blogs/accelerating-go-to-market-how-workfront-workfront-fusion-aep-and/ba-p/653685){target="_blank"}.
+An overview of the key steps of this integration is available [in this blog post](https://experienceleaguecommunities.adobe.com/t5/journey-optimizer-blogs/accelerating-go-to-market-how-workfront-workfront-fusion-aep-and/ba-p/653685){target="_blank"}.
 
 Learn more about Journey Optimizer + Adobe Workfront [in Adobe Workfront documentation](https://experienceleague.adobe.com/docs/workfront/using/adobe-workfront-fusion/fusion-apps-and-modules/adobe-journey-optimizer-modules.html){target="_blank"}.
 
-## Custom channels {#integration-custom}
+## Custom actions {#integration-custom}
 
 If you are using a third-party system to send messages or if you want journeys to send API calls to a third-party system, use custom actions to connect to your journey. For example, you can connect to the following systems with custom actions: Epsilon, Slack, [Adobe Developer](https://developer.adobe.com){target="_blank"}, Firebase, etc.
 
@@ -175,3 +179,5 @@ Learn how to use external data sources to define a connection to a third-party s
 
 Learn more about [Journey Optimizer + MCP](../integrations/ajo-mcp.md).
 -->
+
+{{$include /help/_includes/do-not-localize/integrations/ai-augmented-ajo-integrations.md}}

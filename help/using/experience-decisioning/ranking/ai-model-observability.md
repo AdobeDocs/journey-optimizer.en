@@ -198,3 +198,5 @@ Learn how to monitor your AI ranking models and interpret training status and pe
 * [Personalized optimization model](personalized-optimization-model.md)
 * [Create AI models](create-ai-models.md)
 * [Create a dataset to collect events](../data-collection/create-dataset.md)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-ranking-ai-model-observability.md}}

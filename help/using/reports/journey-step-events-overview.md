@@ -108,7 +108,7 @@ Journey step events provide critical value for organizations using Adobe Journey
 
 ### Real-time analytics and monitoring {#real-time-analytics}
 
-- **Journey performance tracking**: Monitor how profiles flow through your journeys in real-time using [live reports](live-report.md)
+- **Journey performance tracking**: Monitor how profiles flow through your journeys in real time using [live reports](live-report.md)
 - **Conversion analysis**: Understand drop-off points and successful conversion paths with [journey analytics](journey-global-report-cja.md)
 - **Error detection**: Identify and troubleshoot issues as they occur through [monitoring and alerts](alerts.md)
 
@@ -136,6 +136,8 @@ Journey step event data is automatically stored in Adobe Experience Platform and
 4. **APIs**: Programmatically access event data for custom applications
 
 Learn more about [accessing datasets](../data/datasets-query-examples.md).
+
+When you ingest query results into a custom schema, select only the fields that you need instead of using `SELECT *`. Learn more about the [INSERT INTO syntax](https://experienceleague.adobe.com/en/docs/experience-platform/query/sql/syntax){target="_blank"}.
 
 ### Key data points available {#key-data-points}
 
@@ -208,7 +210,7 @@ This query reports execution details on the Journey Optimizer side only. A succe
 - Identify where profiles most commonly exit the journey
 - Measure time spent in different journey phases
 
-Learn more [query techniques for funnel analysis](query-examples.md#common-queries).
+Learn more about [query techniques for funnel analysis](query-examples.md#common-queries).
 
 ## Samples and resources {#samples-resources}
 
@@ -279,3 +281,5 @@ Learn how to [configure Customer Journey Analytics](report-gs-cja.md) for Journe
 - Start with [creating your first journey reports](sharing-overview.md)
 - Explore [query examples](query-examples.md) for specific use cases  
 - Learn about [journey management best practices](../building-journeys/journey.md)
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-journey-step-events-overview.md}}

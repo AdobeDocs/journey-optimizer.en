@@ -44,7 +44,7 @@ With batch decisioning, Decisioning selects the best decision item or items for 
 Batch decisioning in direct mail supports two main use cases:
 
 * **Direct mail with decisioning** – Personalize physical mail per recipient. For example, choose the best image or offer for each profile using eligibility rules and ranking (priority or formulas). The extraction file includes profile data plus attributes from the selected decision item or items (for example, offer image URL) for your direct mail provider. 
-* **Batch export for downstream systems** – Export profiles and their decisioning results (for example, offer IDs, attributes) to use in another system. You run batch decisioning and export the file to your server; downstream tools (for example, a third party email service provider) consume that data for their own campaigns or processes.
+* **Batch export for downstream systems** – Export profiles and their decisioning results (for example, offer IDs, attributes) to use in another system. You run batch decisioning and export the file to your server; downstream tools (for example, a third-party email service provider) consume that data for their own campaigns or processes.
 
 >[!NOTE]
 >
@@ -116,3 +116,4 @@ This supports batch decisioning use cases through the direct mail channel with E
 * [Direct mail configuration](../direct-mail/direct-mail-configuration.md) – File routing and channel configuration
 * [Get started with Decisioning](gs-experience-decisioning.md) – Concepts and guardrails
 
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-batch-decisioning-direct-mail.md}}

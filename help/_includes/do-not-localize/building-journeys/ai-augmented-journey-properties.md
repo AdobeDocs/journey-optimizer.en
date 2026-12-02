@@ -67,4 +67,15 @@ For complete understanding, this information should be combined with the documen
 * **Q: How is the merge policy determined for a journey?** — It depends on the journey type: Read Audience and Audience Qualification journeys use the audience's merge policy; Unitary event journeys use the default merge policy; Business event journeys use the merge policy from the targeted audience in the subsequent Read Audience activity.
 * **Q: How does the holdout group work?** — The holdout group is a configurable percentage of your target audience excluded from entering the journey. Assignment is deterministic (the same profile always maps to holdout for the same journey) and evaluated at entry time. Holdout profiles do not receive any communication but are tracked via exclusion events in the dataset for downstream CJA lift reporting. See [Measure journey lift with a holdout group](#performance-management).
 
+**Personas:**
+
+* **marketer:** Can define the journey name, add a description, assign Unified Tags, and select journey success metrics in the right rail. Can uncheck the Allow reentrance option for one shot journeys. Can set the Reentrance wait period in unitary journeys when Allow reentrance is activated; the default is 5 minutes and the maximum is 90 days. Can select the Manage access labels icon and one or several labels to limit access to the journey. Can enter a fixed time zone or use Adobe Experience Platform profiles to define the journey time zone. Can define a custom Start date and End date, which appear in the journey header next to the status badge. Can monitor the Current journey payload size field during authoring, for example 1.5 MB out of 2 MB, to avoid publishing errors. Can define exit criteria in draft state only, from the Show Exit Criteria icon, with a Label and an Event or an Audience. Can add or edit one Profile Attribute exit criteria per journey, only when the journey is paused. Can apply a Rule Set, assign a priority score from 0 to 100, and view conflicts in the Conflict management section. Can select a Success metric, toggle Measure lift using a holdout, and enter a Holdout percentage in the Performance measurement section (Limited Availability). The page states that a global journey timeout stops the progress of individuals 91 days after they enter and cannot be changed. Where: "Access the properties of a journey".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** For an existing journey, select the pencil icon next to the journey's name to open its properties in the right rail.
+* **Success check:** Configured start and end dates appear in the journey header, next to the status badge, without opening the properties panel.
+* **Next:** To configure and track the success metrics selected for the journey: [Learn how to configure and track your journey success metrics](/help/using/building-journeys/success-metrics.md); For practical guidance and real-world use cases with both entry and exit configurations, and best practices: [Journey entry and exit criteria guide](/help/using/building-journeys/entry-exit-criteria-guide.md)
+
 +++

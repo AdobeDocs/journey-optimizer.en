@@ -80,7 +80,7 @@ For code-based experiences, you can add a new decision policy using either the *
 
 +++Add a decision policy from the code editor
 
-1. Open the code editor editor using the **[!UICONTROL Edit code]** button.
+1. Open the code editor using the **[!UICONTROL Edit code]** button.
 
 1. Navigate to the **[!UICONTROL Decision policy]** menu then click the **[!UICONTROL Add decision policy]** button.
 
@@ -238,7 +238,7 @@ After you have added a new decision policy into your content, the decision polic
 
     ![](assets/decision-code-based-details.png)
 
-1. The **[!UICONTROL Number of items]** field allows you to define the number of decision items to return with decision policy. For example, if you select 2, the best 2 eligible offers will be presented for the current configuration.
+1. The **[!UICONTROL Number of items]** field allows you to define the number of decision items to return with the decision policy. For example, if you select 2, the best 2 eligible offers will be presented for the current configuration.
 
     >[!NOTE]
     >
@@ -270,13 +270,13 @@ The **[!UICONTROL Strategy sequence]** section allows you to select the decision
 
     ![](assets/decision-code-based-strategy-sequence.png)
 
-    * **[!UICONTROL Selection strategy]** - Decision strategies leverage collections associated with eligibility constraints and ranking methods to determine the items to be shown. You can select one or multiple existing selection strategy, or create a new one using the **[!UICONTROL Create selection strategy]** button. [Learn how to create selection strategies](selection-strategies.md)
+    * **[!UICONTROL Selection strategy]** - Decision strategies leverage collections associated with eligibility constraints and ranking methods to determine the items to be shown. You can select one or multiple existing selection strategies, or create a new one using the **[!UICONTROL Create selection strategy]** button. [Learn how to create selection strategies](selection-strategies.md)
 
     * **[!UICONTROL Decision item]** - Select single decision items without having to run through a selection strategy. You can only select one decision item at a time. Any eligibility constraints set for the item will apply.
 
     >[!NOTE]
     >
-    >A decision policy supports up to 10 selection strategies and decision items combined. [Learn more about Decisioning guardrails & limitations](gs-experience-decisioning.md#guardrails)
+    >A decision policy supports up to 10 selection strategies and decision items combined. [Learn more about Decisioning guardrails & limitations](decisioning-guardrails.md#decision-policy)
 
 1. When adding several decision items and/or strategies, they will be evaluated in a specific order. The first object that was added to the sequence will be evaluated first, and so on. To change the default sequence, drag and drop the objects and/or the groups to reorder them as wanted. Expand the section below for more details.
 
@@ -290,7 +290,7 @@ The **[!UICONTROL Strategy sequence]** section allows you to select the decision
 
     >[!NOTE]
     >
-    >Only selection strategies can be dragged and drop within a sequence. To change the position of a decision item, you need to remove it and add it back using the **[!UICONTROL Add]** button after adding the other items you want to evaluate before.
+    >Only selection strategies can be dragged and dropped within a sequence. To change the position of a decision item, you need to remove it and add it back using the **[!UICONTROL Add]** button after adding the other items you want to evaluate before.
 
     You can also **combine** multiple selection strategies into groups so they are evaluated together and not separately. To do this, click the **`+`** button under a selection strategy to combine it with another one. You can also drag and drop a selection strategy on another one to group the two strategies into a group.
 
@@ -300,19 +300,19 @@ The **[!UICONTROL Strategy sequence]** section allows you to select the decision
 
     Multiple strategies and their grouping determine the priority of the strategies and ranking of eligible offers. The first strategy has the highest priority and the strategies combined within the same group have the same priority.
 
-    For example, you have two collections, one in strategy A and one in strategy B. The request is for two decision items to be sent back. Let's say there are two eligible offers from strategy A and three eligible offers from strategy B.
+    For example, you have two collections, one in strategy A and one in strategy B. The request is for two decision items to be sent back. Let us say there are two eligible offers from strategy A and three eligible offers from strategy B.
 
-    * If the two strategy are **not combined** or in sequential order (1 and 2), the top two eligible offers from the first strategy will be returned in the first row. If there are not two eligible offers for the first strategy, the decision engine will move on to the next strategy in sequence to find as many offers are still needed, and ultimately will return a fallback if needed.
+    * If the two strategies are **not combined** or in sequential order (1 and 2), the top two eligible offers from the first strategy will be returned in the first row. If there are not two eligible offers for the first strategy, the decision engine will move on to the next strategy in sequence to find as many offers as are still needed, and ultimately will return a fallback if needed.
 
         ![](assets/decision-code-based-consecutive-strategies.png)
 
-    * If the two collections are **evaluated at the same time**, as there are two eligible offers from strategy A and three eligible offers from strategy B, the five offers will all be stack ranged together based on the value determined by the respective ranking methods. Two offers are requested, therefore the top two eligible offers from these five offers will be returned.
+    * If the two collections are **evaluated at the same time**, as there are two eligible offers from strategy A and three eligible offers from strategy B, the five offers will all be stack ranked together based on the value determined by the respective ranking methods. Two offers are requested, therefore the top two eligible offers from these five offers will be returned.
 
         ![](assets/decision-code-based-combined-strategies.png)
 
     **Example with multiple strategies**
 
-    Now let's consider an example where you have multiple strategies divided into different groups. You defined three strategies. Strategy 1 and Strategy 2 are combined together in Group 1 and Strategy 3 is independent (Group 2). The eligible offers for each strategy and their priority (used in the ranking function evaluation) are as follows:
+    Now let us consider an example where you have multiple strategies divided into different groups. You defined three strategies. Strategy 1 and Strategy 2 are combined together in Group 1 and Strategy 3 is independent (Group 2). The eligible offers for each strategy and their priority (used in the ranking function evaluation) are as follows:
 
     * Group 1:
         * Strategy 1 - (Offer 1, Offer 2, Offer 3) - Priority 1
@@ -321,7 +321,7 @@ The **[!UICONTROL Strategy sequence]** section allows you to select the decision
     * Group 2:
         * Strategy 3 - (Offer 5, Offer 6) - Priority 0
 
-    The highest priority strategy offers is evaluated first and added to the ranked offers list.
+    The highest priority strategy offers are evaluated first and added to the ranked offers list.
 
     * **Iteration 1:**
 
@@ -342,7 +342,7 @@ The **[!UICONTROL Strategy sequence]** section allows you to select the decision
         * Offer 5 - Will not be evaluated since it already exists in the result above.
         * Offer 6 - 60
 
-        The ranked offers are now as follows: Offer 5 , Offer 3, Offer 4, Offer 2, Offer 1, Offer 6.
+        The ranked offers are now as follows: Offer 5, Offer 3, Offer 4, Offer 2, Offer 1, Offer 6.
 
     +++
 
@@ -389,6 +389,8 @@ For emails, you need to define a placement for the component associated to the d
 
 ## Next steps {#next-steps}
 
-Now that you understand how to create a decision policy, you're ready to use it into [!DNL Journey Optimizer] channels to deliver offers.
+Now that you understand how to create a decision policy, you are ready to use it in [!DNL Journey Optimizer] channels to deliver offers.
  
 ➡️ [Learn how to use decision policies in messages](../experience-decisioning/use-decision-policy.md)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-create-decision-policy.md}}

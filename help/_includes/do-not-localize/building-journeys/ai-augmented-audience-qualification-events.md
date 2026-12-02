@@ -47,4 +47,15 @@ For complete understanding, this information should be combined with the documen
 * **Q: What data is available in the AudienceQualification payload?** — The payload includes the behavior (entrance or exit), the timestamp of qualification, and the audience ID.
 * **Q: Can I use audiences created from composition workflows in an Audience Qualification activity?** — No, only audiences created using segment definitions are supported in this activity.
 
+**Personas:**
+
+* **marketer:** Can drop an Audience Qualification activity into the canvas from the Events category and select the audiences to leverage in the Audience field. Can choose in the Behaviour field whether to listen to audience entrances, exits or both. Can select a people-based identity namespace, which is only needed if the event is positioned as the first step of the journey. Can access the AudienceQualification node in the expression editor of a condition or action that follows the activity, and choose Last qualification time or status. The page states that a new journey that includes an Audience Qualification event becomes operational ten minutes after it is published. Where: "Configure the activity".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Unfold the Events category and drop an Audience Qualification activity into your canvas.
+* **Success check:** Once the audience is added, the Copy button allows you to copy its name and ID.
+* **Next:** For information about conditions, in which the AudienceQualification node is available after an Audience Qualification activity: [Conditions](/help/using/building-journeys/conditions.md); If profiles are not entering the journey as expected, for additional diagnostic steps: [troubleshooting guide](/help/using/building-journeys/troubleshooting-execution.md)
+
 +++

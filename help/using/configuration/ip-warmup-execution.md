@@ -103,7 +103,7 @@ To define the phases of your IP warmup plan, you need to select a campaign for e
         >
         >Once the IP warmup plan is running, if you update the [execution address](../email/email-settings.md#execution-address) in the email channel [configuration](channel-surfaces.md) that is used in the IP warmup campaign, the domain exclusion could fail. Do not edit the email channel configuration after the IP warmup plan has started.
 
-    1. From the **[!UICONTROL Campaign for exclusion of profiles]** section, select the campaigns which audiences you want to exclude from the current phase.
+    1. From the **[!UICONTROL Campaign for exclusion of profiles]** section, select the campaigns whose audiences you want to exclude from the current phase.
 
         ![](assets/ip-warmup-plan-exclude-campaigns.png)
 
@@ -120,9 +120,9 @@ To define the phases of your IP warmup plan, you need to select a campaign for e
         1. From the **Schemas** menu, select the **AJO Message Feedback Event Schema**, and navigate to the **_messageID** field. Select **Add relationship** and choose **AJO Entity Record Schema** as the **Reference schema** and your previously created namespace as the **Reference Identity namespace**.
         +++
 
-    1. In the **[!UICONTROL Profiles targeted in previous runs]** section, you can see that the profiles from the previous runs of that phase are always excluded (this section is read-only). For example, if in Run #1 a profile got covered in the first 4800 people being targeted, the system will automatically ensure that the same profile doesn't receive the email in Run #2.
+    1. In the **[!UICONTROL Profiles targeted in previous runs]** section, you can see that the profiles from the previous runs of that phase are always excluded (this section is read-only). For example, if in Run #1 a profile got covered in the first 4800 people being targeted, the system will automatically ensure that the same profile does not receive the email in Run #2.
 
-1. If needed, you can replace the campaign using the **[!UICONTROL Replace]** button. You can also **[!UICONTROL Clear]** the selected campaign using the **[!UICONTROL Clear]** button. This action will not only clear the campaign but also the other phase-level properties (domain groups excludes, Campaign, Journey Exclusion, and others. After clearing, you can choose a new campaign either immediately or at a later time.
+1. If needed, you can replace the campaign using the **[!UICONTROL Replace]** button. You can also **[!UICONTROL Clear]** the selected campaign using the **[!UICONTROL Clear]** button. This action will not only clear the campaign but also the other phase-level properties (domain groups excludes, Campaign, Journey Exclusion, and others). After clearing, you can choose a new campaign either immediately or at a later time.
 
     ![](assets/ip-warmup-plan-replace-campaign.png)
 
@@ -175,7 +175,7 @@ After defining the phases of your IP warmup plan, you need to configure the indi
 
     ![](assets/ip-warmup-plan-send-time.png)
 
-1. Optionally, you can define a time window during which the IP warmup campaign can be executed in case there is any delays in the [audience evaluation](https://experienceleague.adobe.com/docs/experience-platform/segmentation/home.html#how-segmentation-works){target="_blank"}. To do so, click the Properties icon on top left, next to the name of the plan, and use the **[!UICONTROL Retry run time]** drop-down list to select a duration - up to 240 minutes (4 hours).
+1. Optionally, you can define a time window during which the IP warmup campaign can be executed in case there are any delays in the [audience evaluation](https://experienceleague.adobe.com/docs/experience-platform/segmentation/home.html#how-segmentation-works){target="_blank"}. To do so, click the Properties icon on top left, next to the name of the plan, and use the **[!UICONTROL Retry run time]** drop-down list to select a duration - up to 240 minutes (4 hours).
 
     >[!NOTE]
     >
@@ -205,7 +205,7 @@ After defining the phases of your IP warmup plan, you need to configure the indi
 
 1. **[!UICONTROL Activate]** the run. [Learn more](#activate-run)
 
-1. The status ot this run changes to **[!UICONTROL Live]**, meaning that the system has accepted the request to schedule the run.
+1. The status of this run changes to **[!UICONTROL Live]**, meaning that the system has accepted the request to schedule the run.
 
     >[!NOTE]
     >
@@ -297,10 +297,10 @@ The IP warmup plan itself serves as a consolidated report at one single place. Y
 
 A run can have the following statuses:
 
-* **[!UICONTROL Draft]** : whenever a run is created, either when [creating a new plan](ip-warmup-plan.md) or [adding a run](#define-runs) from the user interface, it takes the **[!UICONTROL Draft]** status.
+* **[!UICONTROL Draft]**: whenever a run is created, either when [creating a new plan](ip-warmup-plan.md) or [adding a run](#define-runs) from the user interface, it takes the **[!UICONTROL Draft]** status.
 * **[!UICONTROL Live]**: whenever you activate a run, it takes the **[!UICONTROL Live]** status. It means that the system has accepted the request to schedule the run - not that the sending has started. At this stage you can observe the live run's status by clicking on the **[!UICONTROL View status]** button within the table. This allows you to track how many targeted profiles actually qualified.
-* **[!UICONTROL Completed]**: the campaign execution for this run is completed. You can access a detailed run report by clicking the **[!UICONTROL View report]** button in the table. This option enables you to track the email delivery status of the run, including breakdowns specific to domain groups for enhanced monitoring. Note that the Campaign associated with it will be set as Stopped.[Learn more](#reports)
-* **[!UICONTROL Cancelled]**: a **[!UICONTROL Live]** run was canceled using the **[!UICONTROL Cancel]** button.[Learn more](#define-runs)
+* **[!UICONTROL Completed]**: the campaign execution for this run is completed. You can access a detailed run report by clicking the **[!UICONTROL View report]** button in the table. This option enables you to track the email delivery status of the run, including breakdowns specific to domain groups for enhanced monitoring. Note that the Campaign associated with it will be set as Stopped. [Learn more](#reports)
+* **[!UICONTROL Cancelled]**: a **[!UICONTROL Live]** run was canceled using the **[!UICONTROL Cancel]** button. [Learn more](#define-runs)
 * **[!UICONTROL Failed]**: an error was encountered by the system or the campaign used for the current phase was stopped, or you enabled the **[!UICONTROL Cancel activated runs in case of errors]** option and an error happened. If a run fails, you can schedule another run for the next day.
 
 ### Use reports {#reports}
@@ -352,11 +352,11 @@ Follow the steps [above](#define-phases) to define the phases from the new plan.
 >
 >The IP warmup plan details will change as per the newly uploaded file. The previously executed runs (no matter their [status](#monitor-plan)) are not affected.
 
-Let's take an example:
+Let us take an example:
 
 * With the initial IP warmup plan, Phase 2 had 9 runs.
 
-* 4 runs were executed (not matter if failed, completed or canceled<!--as long as a run has been attempted, it is an executed run-->).
+* 4 runs were executed (no matter if failed, completed or canceled<!--as long as a run has been attempted, it is an executed run-->).
 
 * If you re-upload a new plan, Phase 2 with the first 4 executed runs will go into read-only mode.
 
@@ -375,3 +375,5 @@ This option is only available if all the runs in the plan are in **[!UICONTROL C
 The different run statuses are listed in [this section](#monitor-plan).
 
 If an IP warmup plan returns an error code, see [IP warmup plan errors](ip-warmup-plan-errors.md).
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-ip-warmup-execution.md}}

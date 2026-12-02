@@ -580,7 +580,7 @@ Example pattern: `https://{domain}/magnoliaAuthor/.rest/delivery/...` or public 
 | --- | --- | --- | --- |
 | API Key | Authorization | `<bearer_token>` | Header |
 
-Note: Delivery API is to use the rest-anonymous role for content that doesn't require a login. For secure access to protected data, a more robust method like API tokens or OAuth 2.0 is preferred.
+Note: Delivery API is to use the rest-anonymous role for content that does not require a login. For secure access to protected data, a more robust method like API tokens or OAuth 2.0 is preferred.
 
 +++
 
@@ -1099,7 +1099,7 @@ Use the procedure below to configure this integration in Journey Optimizer. See 
 
 1. Configure authentication (API key or OAuth per Stensul API documentation).
 
-1. Define path variables , e.g. template ID.
+1. Define path variables, e.g. template ID.
 
 1. Paste a sample JSON response for field detection.
 
@@ -1281,7 +1281,7 @@ The table below lists example values for this integration request.
 | Parameter | Name | Type | Value | Mandatory |
 | --- | --- | --- | --- | --- |
 | client | client | Variable | `<customer_client_code>` | Yes (on) |
-| sessionId | sessionId | Variable | ` <session_identifier>` | Yes (on) |
+| sessionId | sessionId | Variable | `<session_identifier>` | Yes (on) |
 
 **Authentication**
 
@@ -1621,7 +1621,7 @@ The following **Get Timer** example illustrates one ShipStation automation timin
 | --- | --- | --- | --- |
 | API Key | apiKey | `<your_api_key>` | Header |
 
-**Requet payload**
+**Request payload**
 
 ```Sample Request Payload
 

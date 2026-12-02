@@ -52,6 +52,18 @@ For complete understanding, this information should be combined with the documen
 * **Q: What do the Defined duration and Actual duration values mean in the Results log for Wait activities?** — Defined duration is the duration specified on the Wait activity for the published journey; Actual duration is the elapsed time the simulated user remained on the Wait activity, set from the Test settings tab.
 * **Q: What should I do when errors appear in the Results log?** — Leave Simulation, apply the required journey changes, click Validate again and resolve configuration errors before rerunning Simulation; publish when testing is complete and validation is current and passed.
 
+**Personas:**
+
+* **marketer:** Can run Quick simulation on any journey in Simulation, with generated users, event values and pre-filled settings. Can choose Manual simulation to pick each simulated user, control send order, configure event payloads and override Wait durations. Can populate the Test users list with Generate users with AI, Browse inventory, Create from form or Create from JSON. Can select Send all to send every simulated user in the list into the journey. Can select a unitary event in Select event type and set its payloads with Generate event values or Edit event data. Can review timestamps, branch decisions and errors in the Results tab, per simulated user or with All selected. Can use Reset simulation to start a new simulation from scratch, or Stop simulation to exit the current simulation session. The page states that sending a simulated user triggers a real message send. Where: "Intents".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Before entering Simulation, select Validate in the journey header.
+* **Success check:** The message "Simulated users have entered the journey successfully." appears when the simulated users successfully enter the journey.
+* **Previous:** Validating the journey before entering Simulation: [Learn about journey validation](/help/using/building-journeys/publish-journey.md)
+* **Next:** Testing is complete and validation is current and passed: [publish your journey](/help/using/building-journeys/publish-journey.md); Previewing content on the canvas during a simulation: [Learn how to preview content in the canvas](/help/using/building-journeys/using-the-journey-designer.md)
+
 +++
 
 <!-- ai-section-version: 1 | source-hash: 3773651d -->

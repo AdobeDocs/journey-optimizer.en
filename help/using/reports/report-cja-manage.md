@@ -90,7 +90,7 @@ You can easily export your different reports to PDF or CSV formats, which enable
 
 >[!TAB Export your report as a PDF file]
 
-1. From your report, click **[!UICONTROL Share]** and select **[!UICONTROL Downalod PDF]**.
+1. From your report, click **[!UICONTROL Share]** and select **[!UICONTROL Download PDF]**.
 
    ![](assets/export_cja_pdf.png)
 
@@ -100,7 +100,7 @@ You can easily export your different reports to PDF or CSV formats, which enable
 
 1. Your file will automatically open in your browser.
 
-Your report is now available to view, download or share in a pdf file.
+Your report is now available to view, download or share in a PDF file.
 
 >[!ENDTABS]
 
@@ -139,7 +139,7 @@ The **Schedule export** lets you automate the delivery of up to 10 reports at we
 
 1. Click **[!UICONTROL Send on schedule]**.
 
-1. To edit previously created scheduled export, click **[!UICONTROL Share]** and select **[!UICONTROL Manage schedules]**.
+1. To edit a previously created scheduled export, click **[!UICONTROL Share]** and select **[!UICONTROL Manage schedules]**.
 
    ![](assets/export-schedule-3.png)
 
@@ -284,4 +284,6 @@ To create a template, follow the steps below:
 
    ![](assets/cja_template_4.png)
 
-To directly create a template from your Journey optimizer report, simply access your campaign or journey report, select **[!UICONTROL Analyze in CJA]** and customize the default template by following the steps outlined above.
+To directly create a template from your Journey Optimizer report, simply access your campaign or journey report, select **[!UICONTROL Analyze in CJA]** and customize the default template by following the steps outlined above.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-report-cja-manage.md}}

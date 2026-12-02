@@ -59,7 +59,7 @@ As a **Developer**, you are responsible for implementing and integrating [!DNL A
 
 ## Your role in the Journey Optimizer ecosystem
 
-While other team members configure Journey Optimizer through the user interface, you'll focus on:
+While other team members configure Journey Optimizer through the user interface, you will focus on:
 
 * **Implementing SDKs** in mobile and web applications
 * **Sending events** from your applications to trigger journeys
@@ -69,7 +69,7 @@ While other team members configure Journey Optimizer through the user interface,
 
 Your [Data Engineer](data-engineer.md) will handle data schemas, event configurations, and data sources. Your [Administrator](administrator.md) will set up permissions and channel configurations. [Marketers](marketer.md) will design the journeys and content that use your implementations.
 
-This guide covers the essential technical implementation steps to get you started with Journey Optimizer. Whether you're building mobile apps, web experiences, or API integrations, follow the sections below to set up your implementation.
+This guide covers the essential technical implementation steps to get you started with Journey Optimizer. Whether you are building mobile apps, web experiences, or API integrations, follow the sections below to set up your implementation.
 
 ## Prerequisites {#prerequisites}
 
@@ -87,7 +87,7 @@ Before diving into implementation, familiarize yourself with the core technical 
 
 1. **Adobe Experience Platform integration**: Journey Optimizer is built natively on Adobe Experience Platform. Understanding the underlying architecture will help you build more effective implementations. Learn more about [how Journey Optimizer works](../understanding-ajo.md).
 
-1. **XDM data models**: Journey Optimizer uses Experience Data Model (XDM) to structure event and profile data. As a developer, you'll need to understand how to send data that conforms to the schemas configured by your [Data Engineer](data-engineer.md). Learn about [XDM schemas](../../data/get-started-schemas.md).
+1. **XDM data models**: Journey Optimizer uses Experience Data Model (XDM) to structure event and profile data. As a developer, you will need to understand how to send data that conforms to the schemas configured by your [Data Engineer](data-engineer.md). Learn about [XDM schemas](../../data/get-started-schemas.md).
 
 1. **Authentication and security**: All implementations require proper authentication. Understand how to set up authentication for SDKs and APIs. Learn about [API authentication](https://developer.adobe.com/journey-optimizer-apis/references/authentication){target="_blank"}.
 
@@ -120,7 +120,7 @@ Code-based experiences let you deliver personalized content to any surface in yo
 
 ### Set up the Adobe Experience Platform Web SDK
 
-The Web SDK (`alloy.js`) is a single JavaScript library that replaces the patchwork of separate Adobe tags your site might otherwise need. It collects behavioral data, streams it to Adobe Experience Platform through a datastream you configure, and receives personalization instructions back — all in one network round-trip. Once it's in place, Journey Optimizer can identify visitors, trigger journeys from their actions, and deliver tailored content to your pages immediately.
+The Web SDK (`alloy.js`) is a single JavaScript library that replaces the patchwork of separate Adobe tags your site might otherwise need. It collects behavioral data, streams it to Adobe Experience Platform through a datastream you configure, and receives personalization instructions back — all in one network round-trip. Once it is in place, Journey Optimizer can identify visitors, trigger journeys from their actions, and deliver tailored content to your pages immediately.
 
 1. **Install the Web SDK**: Follow the [Web SDK implementation guide](https://experienceleague.adobe.com/docs/platform-learn/implement-web-sdk/overview.html){target="_blank"} to set up the SDK on your website.
 
@@ -150,7 +150,7 @@ Learn more about [getting started with code-based experiences](../../code-based/
 
 Journeys run on events — a user logs in, adds an item to a cart, completes a purchase, abandons a form. Your job is to emit those events from your application at exactly the right moment. Each event is an XDM-structured JSON payload sent to the Experience Platform Streaming Ingestion API; Journey Optimizer picks it up within milliseconds and routes the profile into any matching journey. The event schema and payload structure are defined by your [Data Engineer](data-engineer.md) — coordinate with them before you start coding.
 
-1. **Understand the event payload**: Work with your Data Engineer to get the event schema and required payload structure. The payload must conform to the XDM schema they've configured. Learn about [event schema requirements](../../event/experience-event-schema.md).
+1. **Understand the event payload**: Work with your Data Engineer to get the event schema and required payload structure. The payload must conform to the XDM schema they have configured. Learn about [event schema requirements](../../event/experience-event-schema.md).
 
 1. **Implement event streaming**: Send events to Adobe Experience Platform using the [Streaming Ingestion APIs](https://experienceleague.adobe.com/docs/experience-platform/ingestion/streaming/overview.html){target="_blank"}. Learn the [steps to send events](../../event/additional-steps-to-send-events-to-journey.md).
 
@@ -204,7 +204,7 @@ When a journey reaches a custom action step, Journey Optimizer makes an outbound
 
 1. **Understand custom action capabilities**: Custom actions can connect to third-party systems like Epsilon, Slack, Firebase, or your own services. Learn more about [custom actions](../../action/action.md).
 
-1. **Work with action configurations**: Your [Administrator](administrator.md) or [Data Engineer](data-engineer.md) will configure the custom action in Journey Optimizer, defining the API endpoint URL, authentication method, and parameters. You'll provide them with your API specification. Learn about [custom action configuration](../../action/about-custom-action-configuration.md). You can define an optional **error response payload** for richer fallback logic in timeout/error branches.
+1. **Work with action configurations**: Your [Administrator](administrator.md) or [Data Engineer](data-engineer.md) will configure the custom action in Journey Optimizer, defining the API endpoint URL, authentication method, and parameters. You will provide them with your API specification. Learn about [custom action configuration](../../action/about-custom-action-configuration.md). You can define an optional **error response payload** for richer fallback logic in timeout/error branches.
 
 1. **Return actionable data**: Design your API to return data that can be used in subsequent journey steps. Learn about [action responses](../../action/action-response.md).
 
@@ -218,9 +218,9 @@ When a journey reaches a custom action step, Journey Optimizer makes an outbound
 
 Not everything needs to happen through the Journey Optimizer UI. Sometimes you need to trigger a campaign from your own backend, suppress an email address after a privacy request, or sync content templates from an external CMS. Journey Optimizer's REST APIs give you programmatic access to the platform's core capabilities. All calls use OAuth Server-to-Server authentication — the older JWT method is deprecated.
 
-1. **Understand API capabilities**: Journey Optimizer APIs allow you to create, read, update, and delete various resources programmatically. Learn about [Journey Optimizer APIs](../../configuration/ajo-apis.md).
+1. **Find the API for your task**: Journey Optimizer APIs let you create, read, update, and delete various resources programmatically. Use [Work with Journey Optimizer APIs](../../configuration/ajo-apis.md#apis-by-task) to go from a task to the matching API reference and guide.
 
-1. **Authentication**: Follow [this tutorial](https://developer.adobe.com/journey-optimizer-apis/references/authentication){target="_blank"} to set up API authentication using Adobe Developer Console.
+1. **Authentication**: Follow [this tutorial](https://developer.adobe.com/journey-optimizer-apis/references/authentication){target="_blank"} to set up API authentication using Adobe Developer Console. Then [make your first API call](../../configuration/first-api-call.md) to confirm your setup.
 
 1. **Explore API references**: Browse the complete API documentation and try APIs directly in the [Adobe Journey Optimizer API reference](https://developer.adobe.com/journey-optimizer-apis){target="_blank"}.
 
@@ -310,21 +310,9 @@ When journeys call external systems via custom actions or data sources, the Capp
 
 ### More REST APIs {#more-rest-apis}
 
-Beyond messaging and capping, Journey Optimizer exposes REST endpoints for suppression management, content templating, campaign retrieval, proofing, and orchestrated campaign execution. Use these when you need to automate operations that would otherwise require manual steps in the UI — for example, bulk-suppressing addresses after a data pull, or syncing templates from an external content pipeline.
+Journey Optimizer also exposes REST endpoints for suppression management, content templates and fragments, campaign retrieval, proofing, journey retrieval, and Orchestrated campaign execution. Use them to automate operations that would otherwise require manual steps in the user interface.
 
-| What you need to do | API reference |
-| ------------------- | ------------- |
-| Programmatically exclude email addresses or domains from sending | [Suppression API](https://developer.adobe.com/journey-optimizer-apis/references/suppression){target="_blank"} · [Manage the suppression list](../../configuration/manage-suppression-list.md) |
-| Retrieve journey metadata for auditing or external sync | [Journeys API](https://developer.adobe.com/journey-optimizer-apis/references/journeys-retrieve){target="_blank"} |
-| Create and manage content templates and fragments from an external pipeline | [Content API](https://developer.adobe.com/journey-optimizer-apis/references/content){target="_blank"} · [Templates](../../content-management/content-templates.md) · [Fragments](../../content-management/fragments.md) |
-| Retrieve and filter Action campaigns | [Campaigns API](https://developer.adobe.com/journey-optimizer-apis/references/campaigns-retrieve){target="_blank"} |
-| Preview campaigns and send proofs programmatically | [Simulations API](https://developer.adobe.com/journey-optimizer-apis/references/simulations){target="_blank"} |
-
->[!NOTE]
->
->The Simulations API is available for API-triggered and Action (scheduled) campaigns. It is **not supported for Orchestrated campaigns**: use the preview and proof workflow in the Orchestrated campaigns user interface for those instead.
-
-| Validate datasets and trigger Orchestrated campaign execution | [Dataset validation](https://developer.adobe.com/journey-optimizer-apis/references/orchestrated-campaign-dataset){target="_blank"} · [Trigger](https://developer.adobe.com/journey-optimizer-apis/references/oc-trigger){target="_blank"} · [Enable datasets](../../orchestrated/manual-schema.md) |
+Find the right API for your task, with its API reference and user guide, in [Work with Journey Optimizer APIs](../../configuration/ajo-apis.md#apis-by-task).
 
 ## Additional resources {#additional-resources}
 
@@ -352,7 +340,7 @@ Collaborate with [Data Engineers](data-engineer.md) on data and event configurat
 
 Collaborate with [Administrators](administrator.md) on access and channel configurations. Journeys can only reach users through channels the Administrator has set up — coordinate early so your SDK work and their configuration stay in sync.
 
-* Provide API specifications for [custom actions](../../action/about-custom-action-configuration.md) they'll configure in Journey Optimizer
+* Provide API specifications for [custom actions](../../action/about-custom-action-configuration.md) they will configure in Journey Optimizer
 * Request necessary permissions and API credentials via [Adobe Developer Console](https://developer.adobe.com){target="_blank"}
 * Coordinate on channel configuration requirements — push certificates for [iOS](../../push/push-configuration.md) and Android, [web push](../../push/push-configuration-web.md) settings, [SMS webhook](../../mobile/mobile-webhook.md) endpoints
 * Align on sandbox strategy and testing environments before running [journey test mode](../../building-journeys/testing-the-journey.md)

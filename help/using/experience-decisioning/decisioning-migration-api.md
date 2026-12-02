@@ -70,7 +70,7 @@ Typical permissions include:
 
 >[!NOTE]
 >
->Learn how to assign Decisioning permissions in [this section](gs-experience-decisioning.md#steps). For the full list of permissions, refer to the [Built-in permissions](../administration/ootb-permissions.md#ootb-permissions) page.
+>Learn how to assign Decisioning permissions in [this section](gs-experience-decisioning.md#prerequisites). For the full list of permissions, refer to the [Built-in permissions](../administration/ootb-permissions.md#ootb-permissions) page.
 
 ### Prepare your target sandbox {#target-sandbox-preparation}
 
@@ -884,3 +884,5 @@ These events enable frequency capping, out-of-the-box reporting, and AI-driven r
 * [Get started with Decisioning](gs-experience-decisioning.md)
 * [Decisioning guardrails and limitations](decisioning-guardrails.md)
 * [Get started with Decisioning APIs](api-reference/getting-started.md)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-decisioning-migration-api.md}}

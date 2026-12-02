@@ -221,3 +221,5 @@ For custom events, the schema used in the dataset must also have the **[!UICONTR
 >
 >If you are using the [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/home.html){target="_blank"} or [Adobe Experience Platform Mobile SDK](https://experienceleague.adobe.com/docs/platform-learn/data-collection/mobile-sdk/overview.html){target="_blank"}, the connection is made automatically.
 -->
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-data-collection-schema-requirement.md}}

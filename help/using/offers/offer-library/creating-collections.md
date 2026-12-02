@@ -41,9 +41,11 @@ level_v2:
 ---
 # Create collections {#create-collections}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers collections for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Collections](../../experience-decisioning/collections.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
 >[!CONTEXTUALHELP]
 >id="ajo_decisioning_decision_collection"
@@ -70,7 +72,7 @@ level_v2:
 >title="Dynamic collection preview"
 >abstract="Dynamic collections collect offers based on collection qualifiers. These collections are updated automatically. For example, if a new offer is created with the "sports" collection qualifier, it will automatically be added to the corresponding collection."
 
-Collections allows you to organize your offers by regrouping them into categories of your choice. You can, for example, create a "sport" collection that will contain sport-related offers only. 
+Collections allow you to organize your offers by regrouping them into categories of your choice. You can, for example, create a "sport" collection that will contain sport-related offers only. 
 
 ➡️ [Discover this feature in video](#video)
 
@@ -121,3 +123,4 @@ To create a collection, follow these steps:
 >[!VIDEO](https://video.tv.adobe.com/v/329376?quality=12)
 
 
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-library-creating-collections.md}}

@@ -63,4 +63,15 @@ For complete understanding, this information should be combined with the documen
 * **Q: My Audience Qualification journey is not triggering in real time. Why?** — Audience Qualification journeys require a streaming-evaluated audience. Using a batch-evaluated audience is deprecated and will be blocked from August 2026. [See the migration guide](../../../using/building-journeys/aq-batch-audiences-migration.md)
 * **Q: What is the throughput difference between Unitary event and Read Audience journeys?** — Unitary event journeys share a 5,000 TPS limit with Audience Qualification journeys at the organization level. Read Audience journeys support up to 20,000 TPS per sandbox, making them better suited for large-scale batch campaigns.
 
+**Personas:**
+
+* **marketer:** Can compare the Unitary event, Read Audience, Audience Qualification and Business event journey types in the decision guide and feature compatibility matrix. Can match a goal to a recommended journey type, for example Unitary event to recover an abandoned cart or Read Audience for a monthly newsletter. Can use the incremental read option on recurring Read Audience journeys to process only profiles who joined the audience since the last execution. Can use Force reentrance on recurrence on scheduled runs of a Read Audience journey, where re-entrance is once per execution by default. The page states that starting August 2026, journeys using a batch audience in an Audience Qualification activity cannot be published. Where: "Feature compatibility by journey type".
+
+**Onboarding:**
+
+* **Level:** Beginner
+* **First minimal step:** Use the decision guide table to match your goal to the recommended journey type.
+* **Previous:** When you are not sure whether Journeys or Campaigns is the right tool, step back up to that higher-level decision first: [Journeys vs Campaigns](/help/using/start/journeys-vs-campaigns.md)
+* **Next:** After choosing a journey type, follow the step-by-step guide from entry to publish: [Create your first journey](/help/using/building-journeys/journey-gs.md); After choosing a journey type, review entry rules, re-entrance and throughput by type: [Profile entrance in journeys](/help/using/building-journeys/entry-management.md)
+
 +++

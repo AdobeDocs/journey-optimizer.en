@@ -9,45 +9,63 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to use the Email Designer's ready-to-use modules — predefined, reusable layout blocks such as headers, hero sections, cards, and footers — to assemble emails faster and promote design consistency.
+* **TL;DR:** The Email Designer includes a library of modules, ready-to-use and fully structured content blocks such as headers, hero sections, product cards and footers, that you drag and drop onto the email canvas and customize to speed up email creation.
 
 **Intents:**
 
-* Access modules from the Modules tab in the left pane of the Email Designer
-* Drag and drop a ready-to-use module variant onto the email canvas
-* Customize a module's content inline and adjust it from the Settings and Styles tabs
-* Add content components into a module from the Components tab
-* Save a customized module as a visual fragment to reuse it across other emails and messages
-* Choose among the available module categories and their layout variants
+* Open the Modules tab in the left pane of the Email Designer and browse the module categories, or use the search bar to filter modules by name.
+* Expand a module category with the > arrow to view its layout variants, then drag and drop a variant onto the email canvas.
+* Edit the default content of an inserted module inline: type directly in a text area, or replace an image using your asset library.
+* Adjust the properties and styling of a module with the Settings and Styles tabs in the right pane, as for any other email element.
+* Add content components to a module from the Components tab in the left pane.
+* Save a customized module as a visual fragment to reuse it across other emails and messages.
 
 **Glossary:**
 
-* **Module**: A ready-to-use, fully structured content block — a predefined, reusable email layout block — that you drag and drop into the email canvas and customize through the WYSIWYG interface *(product-specific)*
-* **[!UICONTROL Modules] tab**: The tab in the left pane of the Email Designer where you browse, search, and insert modules *(product-specific)*
-* **Content component**: An empty placeholder that you configure from scratch, in contrast to a pre-built module *(product-specific)*
-* **Visual fragment**: A saved, reusable piece of content that a customized module can be saved as, so it can be reused across other emails and messages *(product-specific)*
-
-**Guardrails:**
-
-* Modules are not fragments — they exist within the email you are designing; to reuse a customized module elsewhere, save it as a visual fragment.
-* When email themes are applied to your content, theme styles are inherited automatically by modules.
-* Content components added to a module inherit the module's styling by default, but you can override it as needed.
-* Footers include required opt-out and mirror-page links.
+* **Modules** *(product-specific)*: Ready-to-use, fully structured content blocks of the Email Designer, designed to accelerate email assembly and promote design consistency across your communications. A module is inserted with its default content and customized on the canvas.
+* **Layout variants** *(product-specific)*: The versions available for each module category, for example single-column, two-column and three-column grids.
+* **Headers** *(product-specific)*: Module category for a branded email header with your logo, navigation links and introductory text.
+* **Hero** *(product-specific)*: Module category for a full-width banner section, ideal for promotions, announcements or campaign openers.
+* **Testimonial** *(product-specific)*: Module category for customer quotes or social proof in a consistent, styled format.
+* **Cards** *(product-specific)*: Module category for products, articles or content items in single- or multi-column grid layouts.
+* **Teams** *(product-specific)*: Module category for team members, authors or speakers with a photo, name and role.
+* **Footers** *(product-specific)*: Module category for a complete email footer with navigation links, social media icons, legal copy, and required opt-out and mirror-page links.
 
 **Terminology:**
 
-* Canonical name: module — Acronym: n/a — variants: modules, email layout modules, layout blocks, content blocks
-* Synonyms: "module" = "ready-to-use content block"
-* Do not confuse: "module" (pre-built, fully structured section) ≠ "content component" (empty placeholder configured from scratch); "module" ≠ "fragment"
+* Canonical name: Modules — variants: module, ready-to-use modules
+* Do not confuse: "modules" ≠ "content components". Content components are empty placeholders that you configure from scratch; modules are pre-built sections that you drop onto your canvas and customize from there.
+* Do not confuse: "modules" ≠ "fragments". Modules are not fragments: they exist within the email you are designing.
 
 **FAQ:**
 
-* **Q: How do modules differ from content components?** — Content components are empty placeholders you configure from scratch, whereas modules are pre-built sections you drop onto the canvas and customize from there.
-* **Q: Are modules the same as fragments?** — No. Modules are not fragments and exist within the email you are designing, but you can save a customized module as a visual fragment to reuse it.
-* **Q: Which module categories are available out of the box?** — Headers, Hero, Testimonial, Cards, Teams, and Footers, each with multiple layout variants such as single-column, two-column, and three-column grids.
-* **Q: Can I add content components inside a module?** — Yes. Switch to the Components tab in the left pane and drag and drop a component into the module; it inherits the module's styling by default.
-* **Q: Do modules follow my email theme?** — Yes. When email themes are applied, theme styles are inherited automatically by modules.
+* **Where do I find the modules in the Email Designer?** In the left pane, in the Modules tab. You can browse the module categories or use the search bar to filter by name.
+* **Which module categories are available out of the box?** Headers, Hero, Testimonial, Cards, Teams and Footers, each with multiple layout variants.
+* **Can I reuse a customized module in other emails?** Yes. Once you have customized a module to your needs, you can save it as a visual fragment to reuse it across other emails and messages.
+* **Do modules follow my email theme?** When email themes are applied to your content, theme styles are inherited automatically by modules, ensuring brand consistency across your design.
+* **Can I add content components to a module?** Yes. Switch to the Components tab in the left pane and drag and drop a component into the module. The component inherits the module's styling by default, but you can override it as needed.
+
+**Related pages:**
+
+* To open your email before inserting modules: [Email Designer](/help/using/email/get-started-email-design.md)
+* To add content components to a module: [content components](/help/using/email/content-components.md)
+* To reuse a customized module across other emails and messages: [visual fragment](/help/using/email/use-visual-fragments.md)
+* To save a customized module as a fragment: [Learn how to save content as a fragment](/help/using/content-management/save-fragments.md)
+* For the theme styles that modules inherit: [Learn more about email themes](/help/using/email/apply-email-themes.md)
+* To adjust the styling of a module in the Styles tab: [styling](/help/using/email/get-started-email-style.md)
+
+**Personas:**
+
+* **marketer:** Can open the Modules tab in the left pane, browse the module categories, or use the search bar to filter by name. Can expand a category with the > arrow and drag and drop a module variant onto the email canvas. Can edit the default content inline by typing in a text area or replacing an image using the asset library. Can adjust properties and styling in the Settings and Styles tabs of the right pane. Can drag and drop content components into a module from the Components tab, and override the module styling they inherit by default. Can save a customized module as a visual fragment to reuse it across other emails and messages. Where: "Access and insert modules".
+
+**Onboarding:**
+
+* **Level:** Beginner, Intermediate
+* **First minimal step:** In the left pane of the Email Designer, select the Modules tab.
+* **Success check:** The module is inserted with its default content.
+* **Previous:** Before inserting modules, open your email in the Email Designer: [Email Designer](/help/using/email/get-started-email-design.md)
+* **Next:** Once you have customized a module to your needs, to save it as a visual fragment: [Learn how to save content as a fragment](/help/using/content-management/save-fragments.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: c8b0d67e -->
+<!-- ai-section-version: 1 | source-hash: f5553c0d -->

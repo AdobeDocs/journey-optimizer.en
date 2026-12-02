@@ -136,7 +136,8 @@ This documentation provides detailed information on how to work with audience co
 
 Audience composition allows you to create **composition workflows**, where you can combine existing Adobe Experience Platform audiences into a visual canvas and leverage various activities (split, exclude...) to create new audiences.
 
-Once done, the **resulting audiences** are saved back into Adobe Experience Platform along with existing audiences and can be leveraged in Journey Optimizer campaigns and journeys to target customers. Learn how to target audiences in Journey Optimizer
+Once done, the **resulting audiences** are saved back into Adobe Experience Platform along with existing audiences and can be leveraged in Journey Optimizer campaigns and journeys to target customers. [Learn how to target audiences in Journey Optimizer](target-audiences.md).
+
 ![](assets/audiences-process.png)
 
 >[!IMPORTANT]
@@ -145,7 +146,7 @@ Once done, the **resulting audiences** are saved back into Adobe Experience Plat
 >
 >* Enrichment attributes are not yet integrated with the policy enforcement service. Therefore, any data usage labels you apply to your enrichment attributes will not be enforced in Journey Optimizer campaigns or journeys.
 
-Audience composition is accessible from Adobe Journey Optimizer **[!UICONTROL Audiences]** menu:
+Audience composition is accessible from the Adobe Journey Optimizer **[!UICONTROL Audiences]** menu:
 
 ![](assets/audiences-browse.png)
 
@@ -167,13 +168,13 @@ To create a composition workflow, follow these steps:
 
 1. The composition canvas displays with two default activities:
 
-    * **[!UICONTROL Audience]**: the starting point of your composition. This activity allows you to select one or multiple audiences as a basis for your workflow,
+    * **[!UICONTROL Audience]**: the starting point of your composition. This activity allows you to select one or multiple audiences as a basis for your workflow.
 
     * **[!UICONTROL Save]**: the last step of your composition. This activity allows you to save the result of your workflow into a new audience.
 
 1. Open the composition properties to specify a title and a description. 
 
-    If no title is defined in the properties, the composition's label is set to  "Composition" followed by its creation date and time.
+    If no title is defined in the properties, the composition's label is set to "Composition" followed by its creation date and time.
 
     ![](assets/audiences-properties.png)
 
@@ -193,7 +194,7 @@ To create a composition workflow, follow these steps:
 
     ![](assets/audiences-alerts.png)
 
-1. The composition is published. The resulting audiences are saved into Adobe Experience Platform and are ready to be targeted in Journey Optimizer. [Learn how to target audiences in Journey Optimizer](../audience/about-audiences.md#about-segments)
+1. The composition is published. The resulting audiences are saved into Adobe Experience Platform and are ready to be targeted in Journey Optimizer. [Learn how to target audiences in Journey Optimizer](../audience/about-audiences.md#about-segments).
 
 >[!NOTE]
 >
@@ -212,7 +213,7 @@ Compositions can have multiple statuses:
 
 >[!NOTE]
 >
->Audience composition is currently not integrated with the sandbox reset capability. Before initiating a sandbox reset, you need to delete your compositions manually to ensure that the associated audience data is cleaned up properly. Detailed information is available in Adobe Experience Platform [Sandbox documentation](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/user-guide.html#delete-audience-compositions)
+>Audience composition is currently not integrated with the sandbox reset capability. Before initiating a sandbox reset, you need to delete your compositions manually to ensure that the associated audience data is cleaned up properly. Detailed information is available in Adobe Experience Platform [Sandbox documentation](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/user-guide.html#delete-audience-compositions).
 
 If an audience composition returns an error code, see [Audience composition errors](audience-composition-errors.md).
 

@@ -295,7 +295,7 @@ context.journey.datasetLookup.<activityID>.entities
 
 ### Example: Product details from a dataset
 
-If you're using a Dataset Lookup activity to retrieve product information based on SKUs, see sample below.
+If you are using a Dataset Lookup activity to retrieve product information based on SKUs, see sample below.
 
 +++ View example code
 
@@ -526,7 +526,7 @@ To combine multiple context sources (profile data, event data, custom actions, a
 
 ## Other context types {#other-contexts}
 
-While this guide focuses on iteration over arrays, other context types are available for personalization that typically don't require iteration. These are accessed directly rather than looped over:
+While this guide focuses on iteration over arrays, other context types are available for personalization that typically do not require iteration. These are accessed directly rather than looped over:
 
 * **[Profile attributes](https://experienceleague.adobe.com/docs/experience-platform/profile/home.html){target="_blank"}** (`profile.*`): Individual profile fields from Adobe Experience Platform
 * **[Audiences](../audience/about-audiences.md)** (`inAudience()`): Audience membership checks
@@ -746,7 +746,7 @@ Large arrays can impact journey performance:
 
 ### Complete example: Event array to custom action {#complete-example}
 
-Here's a complete workflow showing how to use an event array with a custom action.
+Here is a complete workflow showing how to use an event array with a custom action.
 
 **Scenario**: When a user abandons their cart, send cart data to an external recommendation API to get personalized suggestions, then display them in an email.
 
@@ -852,7 +852,7 @@ Follow these best practices when iterating over contextual data to create mainta
 
 ### Use descriptive variable names
 
-Choose variable names that clearly indicate what you're iterating over. This makes your code more readable and easier to maintain. Learn more about [personalization syntax](personalization-syntax.md):
+Choose variable names that clearly indicate what you are iterating over. This makes your code more readable and easier to maintain. Learn more about [personalization syntax](personalization-syntax.md):
 
 +++ View example code
 
@@ -888,7 +888,7 @@ When using [expression fragments](use-expression-fragments.md) within `{{#each}}
 {{/each}}
 ```
 
-The fragment can reference `globalDiscount` because it's defined globally in the message.
+The fragment can reference `globalDiscount` because it is defined globally in the message.
 
 **Not supported - Passing loop variables:**
 
@@ -992,7 +992,7 @@ Having issues with iteration? This section covers common problems and solutions.
 
 ### Array not displaying
 
-**Issue**: Your array iteration isn't showing any content.
+**Issue**: Your array iteration is not showing any content.
 
 +++ View possible causes and solutions
 
@@ -1011,7 +1011,7 @@ Having issues with iteration? This section covers common problems and solutions.
 
 ### Syntax errors
 
-**Issue**: Expression validation fails or message doesn't render.
+**Issue**: Expression validation fails or message does not render.
 
 +++ View common mistakes
 
@@ -1037,15 +1037,15 @@ Having issues with iteration? This section covers common problems and solutions.
    
    * Define global variables in your message that the fragment can access
    * Include the personalization logic directly in your loop instead of using a fragment
-   * Call the fragment outside of the loop if it doesn't need loop-specific data
+   * Call the fragment outside of the loop if it does not need loop-specific data
 
-2. **Fragment expects a parameter that isn't available**: If your fragment was designed to receive specific input parameters, it won't work correctly when those parameters can't be passed from within a loop.
+2. **Fragment expects a parameter that is not available**: If your fragment was designed to receive specific input parameters, it will not work correctly when those parameters can't be passed from within a loop.
 
    **Solution**: Restructure your approach to use global variables that the fragment can access. See [Best practices - Expression fragments in loops](#best-practices) for examples.
 
 3. **Incorrect variable scope**: The fragment might be trying to reference a variable that only exists within the loop scope.
 
-   **Solution**: Define any variables the fragment needs at the message level (outside the loop) so they're globally accessible.
+   **Solution**: Define any variables the fragment needs at the message level (outside the loop) so they are globally accessible.
 
 Learn more about [using expression fragments inside loops](use-expression-fragments.md#fragments-in-loops), including detailed explanations, examples, and recommended patterns.
 

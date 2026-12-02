@@ -51,4 +51,14 @@ For complete understanding, this information should be combined with the documen
 * **Q: Can STO send push notifications at night?** — Yes, if a user's behavior suggests night-time engagement or if an exploration send time is selected. To avoid this, use a morning send time with a short maximum wait window.
 * **Q: What is the expected benefit of Send-Time Optimization?** — Approximately 2–10% improvement in email click rate or push open rate across all optimized messages, though benefits may not be observable on individual small-volume sends.
 
+**Personas:**
+
+* **marketer:** Can turn on the Send-Time Optimization switch from the Configure action menu of an Action activity with the Email or Push channel selected. Can choose to optimize email messages for opens or for click-throughs, while push messages are always optimized for opens. Can set Send within next to the maximum number of hours, from 2 to 100, that the system will wait before sending the message. Can also apply Send-Time Optimization to a Wait activity, which can then be followed by any activity, such as a Custom action. The page states that Send-Time Optimization should not be used for urgent, time-sensitive operational messages, such as an order confirmation. Where: "Use send-time optimization".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** From your journey, open the Configure action menu.
+* **Next:** To configure Send-Time Optimization in a Wait activity: [Learn how to configure Send-Time Optimization in a Wait activity](/help/using/building-journeys/wait-activity.md); To monitor your journey's performance: [Overview page](/help/using/reports/channel-report-cja.md)
+
 +++

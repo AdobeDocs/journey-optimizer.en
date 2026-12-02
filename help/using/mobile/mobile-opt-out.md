@@ -65,7 +65,7 @@ These keywords typically trigger an automatic standard reply from your third par
 
 When using Infobip, ensure that the Forwarding action is set to Pull configuration.
 
-No steps are required to ensure that SMS opt-out capabilities are working in Adobe Journey Optimizer as the keyword responses STOP, UNSTOP, START, QUIT, CANCEL, END, and UNSUBSCRIBE are automatically recognized. Profiles opt-out statuses are updated in real time in Adobe Journey Optimizer.
+No steps are required to ensure that SMS opt-out capabilities are working in Adobe Journey Optimizer as the keyword responses STOP, UNSTOP, START, QUIT, CANCEL, END, and UNSUBSCRIBE are automatically recognized. Profile opt-out statuses are updated in real time in Adobe Journey Optimizer.
 
 If you define custom opt-out keywords in your SMS API credentials, they override the default inbound keywords listed above. To keep the default keywords, such as STOP, QUIT, CANCEL, END, and UNSUBSCRIBE, functional, include them explicitly along with your custom keywords in the Opt-Out Keywords field of your SMS configuration. Otherwise, only your custom keywords are recognized, and the default keywords no longer trigger opt-out actions.
 
@@ -84,7 +84,7 @@ In addition to Adobe Journey Optimizer stopping the send based on the opt-out st
 
 ## Short Codes {#short-codes}
 
-By default, opt-in or help keywords for short code numbers are not handled by Adobe Journey Optimizer. To ensure compliance with industry regulations and rules for opt-out handling, it's essential to verify that your short code adheres to all guidelines. 
+By default, opt-in or help keywords for short code numbers are not handled by Adobe Journey Optimizer. To ensure compliance with industry regulations and rules for opt-out handling, it is essential to verify that your short code adheres to all guidelines. 
 
 However, Journey Optimizer does support global opt-outs based on incoming keywords with different sender-IDs.
 

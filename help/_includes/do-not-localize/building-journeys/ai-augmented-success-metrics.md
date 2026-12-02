@@ -9,45 +9,81 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to configure and track journey success metrics in Adobe Journey Optimizer by assigning a KPI to a journey and reviewing its performance in journey reports.
+* **TL;DR:** This page explains how to assign a journey metric to a journey and track it in the journey report, which metrics are available depending on the field groups of the dataset, and how the attribution of the metrics works with a Journey Optimizer license only or with both Journey Optimizer and Customer Journey Analytics licenses.
 
 **Intents:**
-* Add the required Adobe Experience Platform dataset field groups (Commerce Details, Web, Mobile) as a prerequisite for journey metrics
-* Assign a journey metric (KPI) to a journey during journey creation or configuration
-* Understand which metrics are available based on the configured dataset field groups
-* Interpret attribution models for journey metrics under Journey Optimizer and Customer Journey Analytics licenses
-* Create custom success metrics using a Customer Journey Analytics license
-* Track journey performance against the assigned KPI in journey reports
+
+* Assign a journey metric to a journey by choosing its Journey metrics when creating the journey.
+* Check which metrics are available, depending on the field groups included in the dataset.
+* With both Journey Optimizer and Customer Journey Analytics licenses, create custom metrics with specific attribution settings or change the built-in metrics' attributions.
+* Track the performance of the assigned success metrics in the journey report, where the chosen metrics are displayed in the report's KPIs and Journey Stats table.
 
 **Glossary:**
-* **Journey metrics**: KPIs assigned to a journey to measure its effectiveness, visible in journey reports *(product-specific)*
-* **Last Touch attribution**: With Journey Optimizer license only, the default attribution model that credits the most recent interaction before a conversion
-* **Commerce Details field group**: A built-in field group enabling commerce-related metrics such as Purchases, Checkouts, and Cart Adds *(product-specific)*
-* **Lookback window**: The time range over which attribution is evaluated; set to a maximum of 7 days (hard limit) with Journey Optimizer license only
+
+* **Journey metrics** *(product-specific)*: metrics used to measure the effectiveness of a journey and to track performance against defined KPIs.
+* **Attribution**: each metric comes with a set attribution, which determines which touchpoints or interactions contributed to a specific outcome.
+* **Last Touch**: attribution model; the most recent interaction before conversion.
 
 **Guardrails:**
-* The journey must be validated before testing or publishing. Errors in the Alerts panel must be resolved and validation rerun before continuing.
-* Only one journey metric is allowed per journey (hard limit)
-* Dataset field groups (Commerce Details, Web, Mobile) must be selected from built-in options, not custom groups, and added under Configuration > Reporting in Adobe Experience Platform
-* Without a configured dataset, only **[!UICONTROL Click]**, **[!UICONTROL Unique Click]**, **[!UICONTROL Clickthrough Rate]**, and **[!UICONTROL Open Rate]** are available
-* The maximum lookback window is 7 days (hard limit) with a Journey Optimizer license only
-* Custom metrics and custom attribution settings require a Customer Journey Analytics license
+
+* Only one journey metric is allowed per journey (hard limit).
+* With a Journey Optimizer license only, the maximum available lookback window for any selected metric is set to 7 days.
+* With a Journey Optimizer license only, the attribution model of the metrics is set by default to Last Touch.
+
+**Prerequisites and permissions:**
+
+* Before using journey metrics, a dataset that includes the Commerce Details, Web and Mobile field groups must be added under Configuration > Reporting in Adobe Experience Platform.
+* The Commerce Details, Web and Mobile field groups must be selected from the built-in options, not from custom groups.
+* Clicks, Unique clicks, Clickthrough rate (CTR) and Clickthrough open rate (CTOR): no field group required.
+* Page Views: the related field group is the Web field group.
+* App Launches, First App Launches, App Installs and App Upgrades: the related field group is the Mobile field group.
+* Purchases, Checkouts, Cart Adds, Cart Opens, Cart Views, Cart Removes, Product Views and Save For Laters: the related field group is the Commerce Details field group.
+
+**Applicability:**
+
+* Journey metrics apply to the journey itself and are applicable across all elements of the journey.
 
 **Terminology:**
-* Canonical name: Journey metrics
+
+* Synonyms: "journey metrics" = "success metrics"
 * Canonical name: Clickthrough rate — Acronym: CTR
 * Canonical name: Clickthrough open rate — Acronym: CTOR
-* Synonyms: "journey metrics" = "success metrics"
-* Do not confuse: With Journey Optimizer license only, attribution defaults to Last Touch; with both Journey Optimizer and Customer Journey Analytics licenses, custom metrics can have specific attribution settings and built-in metrics' attributions can be changed.
+* Canonical name: Customer Journey Analytics — Acronym: CJA
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
+* Canonical name: Adobe Experience Platform — Acronym: AEP — variants: Platform
 
 **FAQ:**
-* **Q: How many journey metrics can I assign to a single journey?** — Only one journey metric is allowed per journey (hard limit).
-* **Q: What metrics are available if I have not configured a dataset with field groups?** — Only **[!UICONTROL Click]**, **[!UICONTROL Unique Click]**, **[!UICONTROL Clickthrough Rate]**, and **[!UICONTROL Open Rate]** are available without a configured dataset.
-* **Q: What field groups do I need to enable purchase and commerce metrics?** — You need to add the Commerce Details field group to your reporting dataset in Adobe Experience Platform.
-* **Q: What is the default attribution model for journey metrics with Journey Optimizer license only?** — Last Touch, which credits the most recent interaction before conversion, with a maximum 7-day lookback window (hard limit).
-* **Q: Can I create custom success metrics?** — Yes, but only with a Customer Journey Analytics license.
-* **Q: Where can I see the journey metrics results after publishing?** — In the journey report's KPIs and Journey Stats table.
+
+* **How many journey metrics are allowed per journey?** Only one journey metric is allowed per journey.
+* **What must be added before using journey metrics?** A dataset that includes the Commerce Details, Web and Mobile field groups, under Configuration > Reporting in Adobe Experience Platform. The Commerce Details, Web and Mobile field groups must be selected from the built-in options, not from custom groups.
+* **How does metrics attribution work with a Journey Optimizer license only?** The maximum available lookback window for any selected metric is set to 7 days, and the attribution model is set by default to Last Touch, the most recent interaction before conversion.
+* **What can you do with both Journey Optimizer and Customer Journey Analytics licenses?** You can create custom metrics with specific attribution settings or change the built-in metrics' attributions.
+* **Where are the chosen metrics displayed?** In the journey report: the chosen metrics are displayed in the report's KPIs and Journey Stats table.
+* **What do journey metrics apply to?** The metrics apply to the journey itself and are applicable across all elements of the journey.
+
+**Examples:**
+
+* Metrics attribution with a Journey Optimizer license: you can track whether a purchase was made after a customer interacted with your journey within the last 7 days.
+
+**Related pages:**
+
+* To add datasets for journey metrics: [Add datasets](/help/using/reports/reporting-configuration.md)
+* To set the properties of the journey: [Set your journey properties](/help/using/building-journeys/journey-properties.md)
+* To learn about journey validation: [Learn about journey validation](/help/using/building-journeys/publish-journey.md)
+* To test the journey: [Test](/help/using/building-journeys/choose-validation-method.md)
+
+**Personas:**
+
+* **marketer:** Can choose the Journey metrics when creating a journey and track the performance of the assigned success metrics in the journey report. Can view the chosen metrics in the report's KPIs and Journey Stats table. Can create custom metrics with specific attribution settings or change the built-in metrics' attributions, with both Journey Optimizer and Customer Journey Analytics licenses. The page states that only one journey metric is allowed per journey. Where: "Assign your journey metrics".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** From your Journeys menu, select Create Journey.
+* **Success check:** The chosen metrics are displayed in the journey report's KPIs and Journey Stats table.
+* **Previous:** To add a dataset that includes the Commerce Details, Web and Mobile field groups before using journey metrics: [Add datasets](/help/using/reports/reporting-configuration.md)
+* **Next:** To test your journey: [Test](/help/using/building-journeys/choose-validation-method.md); To publish your journey: [publish](/help/using/building-journeys/publish-journey.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: ae86a5c2 -->
+<!-- ai-section-version: 1 | source-hash: 98debe29 -->

@@ -46,4 +46,15 @@ For complete understanding, this information should be combined with the documen
 * **Q: Is path targeting generally available?** — Yes, as of June 8, 2026.
 * **Q: What is a journey path?** — A path is a sequence within a journey that can include a combination of communications, wait periods, and message counts; profiles are evaluated and routed to the appropriate path by the Optimize activity criteria.
 
+**Personas:**
+
+* **marketer:** Can use the Optimize activity, which replaces the former Condition activity, to create multiple paths based on criteria including experimentation, targeting and specific conditions. Can run path experiments, based on random splits, to determine which path performs best against predefined success metrics such as conversion rate, revenue or engagement. Can define targeting rules, based on audience segments, profile attributes or contextual data, that a customer must meet to be eligible to enter a path. Can apply conditions to create conditional paths based on criteria such as data sources, time, date, percentage splits or profile caps. Can continue to use Condition activities in existing journeys as before, now appearing with a new icon as Optimize activities using the Condition method. The page states that the Condition activity has been removed from the UI and that any custom label set on the activity is preserved. Where: "Three ways to optimize your journeys".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Select the optimization method that best fits your use case: path experimentation, path targeting or conditions.
+* **Success check:** Once the journey is live, profiles are evaluated against the defined criteria and sent down the appropriate path.
+* **Next:** To test and learn which path performs best: [Path experimentation](/help/using/building-journeys/path-experimentation.md); To send different audiences down specific paths: [Path targeting](/help/using/building-journeys/path-targeting.md)
+
 +++

@@ -39,9 +39,11 @@ level_v2:
 ---
 # Create decisions {#create-offer-activities}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers decisions for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Create decision policies](../../experience-decisioning/create-decision-policy.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
 Decisions are containers for your offers that will leverage the Offer Decision Engine in order to pick the best offer to deliver, depending on the target of the delivery.
 
@@ -100,11 +102,11 @@ Before creating a decision, make sure that the components below have been create
 
     ![](../assets/activities-evaluation-criteria.png)
 
-    Each criteria consists in an offer collection associated with an eligibility constraint and a ranking method to determine the offers to be shown in the placement.
+    Each criterion consists of an offer collection associated with an eligibility constraint and a ranking method to determine the offers to be shown in the placement.
     
     >[!NOTE]
     >
-    >At least one evaluation criteria is required.
+    >At least one evaluation criterion is required.
 
 1. Select the offer collection that contains the offers to consider, then click **[!UICONTROL Add]**.
 
@@ -194,9 +196,9 @@ As described above, an evaluation criteria consists of a collection, eligibility
 
 Inside a single decision scope, multiple criteria and their grouping determine the priority of the criteria and ranking of eligible offers. The first criteria has the highest priority and the criteria combined within the same 'group' have the same priority.
 
-For example, you have two collections, one in evaluation criteria A and one in evaluation criteria B. The request is for two offers to be sent back. Let's say there are two eligible offers from evaluation criteria A and three eligible offers from evaluation criteria B.
+For example, you have two collections, one in evaluation criteria A and one in evaluation criteria B. The request is for two offers to be sent back. Let us say there are two eligible offers from evaluation criteria A and three eligible offers from evaluation criteria B.
 
-* If the two evaluation criteria are **not combined** and/or in sequential order (1 and 2), the top two eligible offers from the evaluation criteria will be returned in the first row. If there are not two eligible offers for the first evaluation criteria, the decision engine will move on to the next evaluation criteria in sequence to find as many offers are still needed, and ultimately will return a fallback if needed.
+* If the two evaluation criteria are **not combined** and/or in sequential order (1 and 2), the top two eligible offers from the evaluation criteria will be returned in the first row. If there are not two eligible offers for the first evaluation criteria, the decision engine will move on to the next evaluation criteria in sequence to find as many offers as are still needed, and ultimately will return a fallback if needed.
 
     ![](../assets/activity_consecutive-rank-collections.png)
 
@@ -206,7 +208,7 @@ For example, you have two collections, one in evaluation criteria A and one in e
 
 +++ **Example with multiple criteria**
 
-Now let's consider an example where you have multiple criteria for a single scope divided into different groups.
+Now let us consider an example where you have multiple criteria for a single scope divided into different groups.
 
 You defined three criteria. Criteria 1 and Criteria 2 are combined together in Group 1 and Criteria 3 is independent (Group 2).
 
@@ -219,11 +221,11 @@ The eligible offers for each criteria and their priority (used in the ranking fu
 * Group 2:
     * Criteria 3 - (Offer 5, Offer 6) - Priority 0
 
-The highest priority criteria offers is evaluated first and added to the ranked offers list.
+The highest priority criteria offers are evaluated first and added to the ranked offers list.
 
 **Iteration 1:**
 
-Criteria 1 and Criteria 2 offers are evaluated together (Offer 1, Offer 2, Offer 3, Offer 4, Offer 5). Let's say the result is:
+Criteria 1 and Criteria 2 offers are evaluated together (Offer 1, Offer 2, Offer 3, Offer 4, Offer 5). Let us say the result is:
 
 Offer 1 - 10
 Offer 2 - 20
@@ -231,16 +233,16 @@ Offer 3 - 30 from Criteria 1, 45 from Criteria 2. The highest of both will be co
 Offer 4 - 40
 Offer 5 - 50
 
-The ranked offer are now as follows: Offer 5, Offer 3, Offer 4, Offer 2, Offer 1.
+The ranked offers are now as follows: Offer 5, Offer 3, Offer 4, Offer 2, Offer 1.
 
 **Iteration 2:**
 
-Criteria 3 offers are evaluated (Offer 5, Offer 6). Let's say the result is:
+Criteria 3 offers are evaluated (Offer 5, Offer 6). Let us say the result is:
 
 * Offer 5 - Will not be evaluated since it already exists in the result above.
 * Offer 6 - 60
 
-The ranked offers are now as follows: Offer 5 , Offer 3, Offer 4, Offer 2, Offer 1, Offer 6.
+The ranked offers are now as follows: Offer 5, Offer 3, Offer 4, Offer 2, Offer 1, Offer 6.
 
 +++
 
@@ -254,7 +256,7 @@ When you add several decision scopes to a decision, and if duplication is not al
 >
 >The **[!UICONTROL Allow Duplicates across placements]** parameter is set at the placement level. If duplication is set to false for any placement in a decisioning request, all placements in the request will inherit the false setting. [Learn more about duplication parameter](../offer-library/creating-placements.md)
 
-Let's take an example where you added two decision scopes such as:
+Let us take an example where you added two decision scopes such as:
 
 * Scope 1: There are four eligible offers (Offer 1, Offer 2, Offer 3, Offer 4) and the request is for two offers to be sent back.
 * Scope 2: There are four eligible offers (Offer 1, Offer 2, Offer 3, Offer 4) and the request is for two offers to be sent back.
@@ -294,7 +296,7 @@ The selection is as follows:
 
 When duplication is allowed across all placements, the same offer can be proposed multiple times across different placements. If enabled, the system will consider the same offer for multiple placements. [Learn more about duplication parameter](../offer-library/creating-placements.md)
 
-Let's take the same example as above where you added two decision scopes such as:
+Let us take the same example as above where you added two decision scopes such as:
 
 * Scope 1: There are four eligible offers (Offer 1, Offer 2, Offer 3, Offer 4) and the request is for two offers to be sent back.
 * Scope 2: There are four eligible offers (Offer 1, Offer 2, Offer 3, Offer 4) and the request is for two offers to be sent back.
@@ -357,7 +359,7 @@ You can click the **[!UICONTROL Open offer library]** link to display the list o
 
 If everything is configured properly, a summary of the decision properties displays. 
 
-1. Make sure the decision is ready to be used to  present offers to customers. All the decision scopes and the fallback offer it contains are displayed.
+1. Make sure the decision is ready to be used to present offers to customers. All the decision scopes and the fallback offer it contains are displayed.
 
     ![](../assets/review-decision.png)
 
@@ -386,7 +388,7 @@ Select the **[!UICONTROL Edit]** button to go back to the decision edition mode,
 
 >[!IMPORTANT]
 >
->If changes are made to an offer decision which is being used in a journey's message, you need to unpublish the journey and republish it.  This will ensure that the changes are incorporated into the journey's message and that the message is consistent with the latest updates.
+>If changes are made to an offer decision which is being used in a journey's message, you need to unpublish the journey and republish it. This will ensure that the changes are incorporated into the journey's message and that the message is consistent with the latest updates.
 
 Select a live decision and click **[!UICONTROL Deactivate]** to set the decision status back to **[!UICONTROL Draft]**.
 
@@ -428,10 +430,11 @@ This enables you to access detailed information for that decision. Select the **
 
 ![](../assets/decision_information.png)
 
-## How-to video{#video}
+## How-to video {#video}
 
 Learn how to create offer activities in decision management.
 
 >[!VIDEO](https://video.tv.adobe.com/v/329606?quality=12)
 
 
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-activities-create-offer-activities.md}}

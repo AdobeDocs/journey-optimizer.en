@@ -76,3 +76,5 @@ No. [Message Export](message-export.md) provides sent message content and metada
 Use [Message Export](message-export.md) when you need structured sent-message content and metadata in an external system. Use [BCC](archiving-support.md#bcc-email) when you only need a hidden copy of an outbound email retained in a mailbox. Neither option retrieves the original mirror page URL.
 
 +++
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-archiving-overview.md}}

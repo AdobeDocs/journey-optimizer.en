@@ -65,7 +65,7 @@ Use these grouped links to jump to the feature you need:
 
 * **Conversational AI & Coworker:** [Coworker skills in Journey Optimizer](#cx-coworker), [MCP server](#mcp-server), [AI Assistant and Agents](#ai-assistant)
 * **Content creation:** [AI-powered content generation](#content-generation)
-* **AI-related capabilities:** [AI features across Journey Optimizer](#ajo-ai-features): Formula optimization, Content experimentation, Send-Time optimization, Image to HTML, GenStudio for Performance Marketing, Brand alignment, AI models for decisioning)
+* **AI-related capabilities:** [AI features across Journey Optimizer](#ajo-ai-features): Formula optimization, Content experimentation, Send-Time optimization, Image to HTML, GenStudio for Performance Marketing, Brand alignment, AI models for decisioning
 * **Help:** [FAQ](#faq)
 
 ## Coworker {#cx-coworker}
@@ -87,10 +87,12 @@ Learn more in the Coworker documentation:
 
 In Adobe Journey Optimizer, Coworker provides dedicated skills across these capabilities:
 
-* **Journeys**: Build journeys with natural language prompts, generate channel-specific message copy and designs, simulate journey logic with journey simulation, compare journey versions, and diagnose journey drop-offs, scheduling overlaps, execution anomalies, and journey inventory hygiene issues. [See all Coworker skills for journeys](../building-journeys/journeys-coworker-skills.md).
+* **Journeys**: Build journeys with natural language prompts, generate channel-specific message copy and designs, simulate journey logic with journey simulation, compare journey versions, get the end-to-end execution timeline of Read Audience journey batches, and diagnose journey drop-offs, scheduling overlaps, execution anomalies, and journey inventory hygiene issues, and trace profiles through a journey. [See all Coworker skills for journeys](../building-journeys/journeys-coworker-skills.md).
 * **Loyalty**: Create and configure loyalty challenges, and query loyalty points, tier distributions, and revenue metrics. [See all Coworker skills for loyalty](../loyalty-challenges/loyalty-coworker-skills.md).
 * **Content Management**: Discover, create, update, clone, and publish templates, fragments, landing pages, and inline message variants using 15 read/write MCP tools. [See all Coworker content management tools](../content-management/content-management-coworker-skills.md).
-* **Decisioning**: Understand why a specific offer was or wasn't shown to a profile or segment, tracing eligibility, ranking, and capping; create, explain, simulate, and optimize eligibility rules and ranking formulas in natural language. [See all Coworker skills for Decisioning](../experience-decisioning/experience-decisioning-coworker-skills.md).
+* **Decisioning**: Understand why a specific offer was or was not shown to a profile or segment, tracing eligibility, ranking, and capping; create, explain, simulate, optimize, and manage eligibility rules, ranking formulas, and frequency capping expressions in natural language; create, update, and manage decision items by describing them in chat. [See all Coworker skills for Decisioning](../experience-decisioning/experience-decisioning-coworker-skills.md).
+* **Channels**: View, list, and inspect your channel configurations and credentials, and create, test, and manage custom channels in chat. [See all Coworker skills for channels](../channels/channels-coworker-skills.md).
+* **Orchestrated campaigns**: List, browse, filter, and count Orchestrated campaigns, and inspect the details, lifecycle history, execution history, and activity graph of a specific campaign. [See all Coworker skills for Orchestrated campaigns](../orchestrated/orchestrated-campaigns-coworker-skills.md).
 
 ## MCP server {#mcp-server}
 
@@ -283,7 +285,7 @@ Adobe Journey Optimizer can automatically analyze [Decisioning rules](../experie
 
 **Eligibility**
 
-Only rules and ranking formulas whose PQL expression is larger than **2 KB** (UTF-8 encoded) are targeted for analysis, smaller expressions are not analyzed.
+Only rules and ranking formulas whose PQL expression is larger than **2 KB** (UTF-8 encoded) are targeted for analysis; smaller expressions are not analyzed.
 
 **Permissions**
 
@@ -369,7 +371,7 @@ Create intelligent ranking models that rank offers by conversion rate (conversio
 Minimum data requirements differ by model type:
 
 * **Auto-optimization** - At least 2 offers with 100+ display events and 5+ click events each within the last 14 days. Offers below this threshold are treated as new and only served through exploration traffic.
-* **Personalized optimization** - Uses a rolling 30-day window. Adobe recommends at least 1,000 impressions and 100 conversion events per offer per week; by default, offers with fewer than 1,000 impressions or 50 conversions won't get a model trained for them. Up to 5 audiences can be selected to train a single model.
+* **Personalized optimization** - Uses a rolling 30-day window. Adobe recommends at least 1,000 impressions and 100 conversion events per offer per week; by default, offers with fewer than 1,000 impressions or 50 conversions will not get a model trained for them. Up to 5 audiences can be selected to train a single model.
 
 [Learn more about AI models for decisioning](../experience-decisioning/ranking/ai-models.md) | [Create AI ranking models](../experience-decisioning/ranking/create-ai-models.md)
 

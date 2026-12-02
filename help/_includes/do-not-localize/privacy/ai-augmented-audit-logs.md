@@ -42,6 +42,19 @@ For complete understanding, this information should be combined with the documen
 * **Q: Where are audit logs accessible?** — In Adobe Experience Platform.
 * **Q: How do you access audit logs related to decision management?** — They are only visible from the CSV file downloaded using the [!UICONTROL Download log] button.
 * **Q: Which resource actions are captured?** — Actions such as Create, Delete, Update, Activate, Stop, and Publish on resources including campaigns, journeys, landing pages, and others listed in the event types table.
+* **Q: Which journey actions are captured?** — Approve, Cancel Approval Request, Create, Delete, Pause, Publish, Reject, Request Approval, Request Changes, Reset Simulation, Resume, Simulate, Start Simulation, Stop, Stop Simulation, and Update. Campaigns also record the approval actions: Approve, Cancel Approval Request, Reject, Request Approval, and Request Changes.
+* **Q: How are the categories and actions named on this page?** — With the names displayed in the Category and Action filters of audit logs, grouped by area: journeys, campaigns, content, landing pages, channel configuration, subdomains and IPs, decisioning, decision management, loyalty, business rules and experimentation.
+
+**Personas:**
+
+* **marketer:** Can review audit logs that record actions such as Create, Delete, Update, Activate, Stop, and Publish on resources including journeys, AJO campaigns, and landing pages. The page states that the View User Activity Log permission must be granted to view and export audit logs. Where: "About audit logs".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Review the audit logs that record user actions on Journey Optimizer resources.
+* **Success check:** Each action is recorded with metadata in audit logs, accessible in Adobe Experience Platform.
+* **Previous:** Grant the View User Activity Log permission before viewing and exporting audit logs: Journey Optimizer built-in Roles (administration/ootb-product-profiles.md)
 
 +++
 

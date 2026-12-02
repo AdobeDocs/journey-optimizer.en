@@ -90,7 +90,7 @@ Review these notes before running tests in your journey.
 * **Disabling test mode** - When you disable test mode, all profiles currently in or previously entered in the journey are removed, and reporting is cleared.  
 * **Reactivation flexibility** - You can enable and disable test mode as many times as needed.  
 * **Automatic deactivation** — Journeys that remain inactive in test mode for **over a week** automatically exit test mode and return to Draft status. No journey content is lost; only the test mode session ends.
-* **Editing and publishing** -  While test mode is active, you cannot modify the journey. You can, however, directly publish the journey, no need to deactivate the test mode before.
+* **Editing and publishing** -  While test mode is active, you cannot modify the journey. You can, however, directly publish the journey; there is no need to deactivate the test mode before.
 * **Message delivery** - In test mode, messages are sent to the actual inboxes of test profiles using the same delivery pipeline as production. This differs from [Journey Dry Run](journey-dry-run.md), which simulates journey execution without delivering messages or triggering real channel actions. Neither method replicates every aspect of a live send; use a staging environment for full end-to-end validation.
 
 ### Execution
@@ -110,6 +110,8 @@ Review these notes before running tests in your journey.
 ## Activate the test mode
 
 Use the **[!UICONTROL Test mode]** method when you want to test your journey with pre-existing test profiles that you have already created in Adobe Experience Platform.
+
+Note that **[!UICONTROL Simulation]** is available in production sandboxes only. In non-production sandboxes, use **[!UICONTROL Test mode]** to test your journey.
 
 1. [Validate the journey](publish-journey.md#validate) and resolve any errors before activating test mode.
 
@@ -133,7 +135,7 @@ Use the **[!UICONTROL Test mode]** method when you want to test your journey wit
 
     ![Event configuration fields with Profile Identifier input](assets/journeyuctest1-bis.png)
 
-1. After the events are received, click the **[!UICONTROL Show log]** button to view the test result and verify them. See [this section](#viewing_logs).
+1. After the events are received, click the **[!UICONTROL Show log]** button to view the test results and verify them. See [this section](#viewing_logs).
 
     ![Show log button to view test results](assets/journeyuctest2.png)
 
@@ -243,7 +245,7 @@ When triggering an event, the **Event configuration** screen allows you to defin
 
 When using a [business event](../event/about-events.md), use the test mode to trigger a single test profile entrance in the journey, simulate the event and pass the right profile ID. You have to pass the event parameters and the identifier of the test profile that will enter the journey in test. In test mode, there is no "Code view" mode available for journeys based on business events.
 
-Note that when you first trigger a business event, you cannot change the business event definition in the same test session. You can only make the same individual or a different individual enter the journey passing the same or another identifier. If you want to change business event parameters, you must stop and start again test mode.
+Note that when you first trigger a business event, you cannot change the business event definition in the same test session. You can only make the same individual or a different individual enter the journey passing the same or another identifier. If you want to change business event parameters, you must stop and start test mode again.
 
 ## View logs {#viewing_logs}
 
@@ -261,7 +263,7 @@ The **[!UICONTROL Show log]** button allows you to view the test results. This p
 >
 >In the test logs, in case of an error when calling a third-party system (data source or action), the error code and error response are displayed.
 
-The number of individuals (technically called instances) currently inside the journey are displayed. The following information is displayed for each individual:
+The number of individuals (technically called instances) currently inside the journey is displayed. The following information is displayed for each individual:
 
 * _Id_: the individual's internal ID in the journey. This can be used for debugging purposes.
 * _currentstep_: the step where the individual is at in the journey. We recommend adding labels to your activities to identify them more easily.
@@ -271,7 +273,7 @@ The number of individuals (technically called instances) currently inside the jo
 * _externalKeys_: the value for the key formula defined in the event.
 * _enrichedData_: the data that the journey has retrieved if the journey uses data sources.
 * _transitionHistory_: the list of steps that the individual followed. For events, the payload is displayed.
-* _actionExecutionErrors_ : information on the errors that occurred.
+* _actionExecutionErrors_: information on the errors that occurred.
 
 >[!NOTE]
 >
@@ -286,6 +288,6 @@ Here are the different statuses of an individual's journey:
 
 When an event is triggered using the test mode, a dataset is automatically generated with the name of the source.
 
-The test mode automatically creates an Experience Event and sends it to [!DNL Adobe Experience Platform]. The name of the source for this experience Event is "Journey Orchestration Test Events".
+The test mode automatically creates an Experience Event and sends it to [!DNL Adobe Experience Platform]. The name of the source for this Experience Event is "Journey Orchestration Test Events".
 
 {{$include /help/_includes/do-not-localize/building-journeys/ai-augmented-testing-the-journey.md}}

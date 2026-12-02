@@ -98,7 +98,7 @@ If there are condition rules that you will frequently reuse, you can save them t
 
 >[!NOTE]
 >
->Conditional rules that leverage journeys contextual attributes cannot be saved to the library.
+>Conditional rules that leverage journey contextual attributes cannot be saved to the library.
 
 1. In the condition edition screen, click the **[!UICONTROL Save condition]** button.
 

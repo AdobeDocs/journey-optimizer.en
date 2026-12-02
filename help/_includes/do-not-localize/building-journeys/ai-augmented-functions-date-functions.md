@@ -51,4 +51,15 @@ For complete understanding, this information should be combined with the documen
 * **Q: Can the timezone parameter in `nowWithDelta` be a profile field?** — No, the timezone ID must be a string constant; field references are not supported.
 * **Q: What happens when `nowWithDelta()` is used with months and the current date is a month-end date?** — The function uses calendar-month arithmetic and normalizes the result to the last valid day of the target month. For example, adding 1 month to January 31 returns February 28 (not March 3).
 
+**Personas:**
+
+* **developer:** Can get the current time with `now`, the current datetime including an offset with `nowWithDelta`, or the current time in epoch milliseconds with `currentTimeInMillis`. Can calculate the difference between two dates or date-times with `dateDiff`, in days for `dateOnly` parameters and in milliseconds for `dateTimeOnly` and `dateTime` parameters. Can use literal date values, functions such as `now()`, or contextual attributes typed as `dateOnly`, `dateTimeOnly`, or `dateTime` as `dateDiff` parameters. Can check if a date falls within a specific time range with `inLastDays`, `inLastHours`, `inLastMonths`, `inLastYears`, `inNextDays`, `inNextHours`, `inNextMonths` and `inNextYears`. Can set the hours or the day of a `dateTime` or `dateTimeOnly` value with `setHours` and `setDays`. Can use `updateTimeZone` to return a new date time with a new time zone on the same instant. The page states that both `dateDiff` parameters must use the same data type, and that mixing types is not supported. Where: "Date functions".
+
+**Onboarding:**
+
+* **Level:** Experienced
+* **First minimal step:** Use `currentTimeInMillis()` in a journey expression to return the current time in epoch milliseconds.
+* **Success check:** `currentTimeInMillis()` returns an integer, for example 1544712617131.
+* **Next:** For more on the time zone id parameter of `nowWithDelta`: [Data types](/help/using/building-journeys/expression/data-types.md); For the different `dateDiff` function available in the personalization editor: [personalization editor](/help/using/personalization/functions/dates.md)
+
 +++

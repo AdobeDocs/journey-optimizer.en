@@ -53,7 +53,7 @@ This approach allows you to dynamically adjust offer ranking based on any combin
 
 >[!TIP]
 >
->You can also create, explain, simulate, and optimize ranking formulas conversationally using the **Rules & Ranking** skill in [Coworker for Decisioning](../experience-decisioning-coworker-skills.md#rules-ranking).
+>You can also create, explain, simulate, and optimize ranking formulas conversationally using the **Decisioning Rule Workflow** skill in [Coworker for Decisioning](../experience-decisioning-coworker-skills.md#rules-ranking).
 
 Once a ranking formula has been created, you can assign it to a [selection strategy](../selection-strategies.md). If multiple offers are eligible to be presented when using this selection strategy, the decisioning engine will use the selected formula to calculate which offer to deliver first.
 
@@ -253,6 +253,18 @@ Given this, for a profile such as:
 }
 ```
 
+The decision items would contain a custom attribute, *propensityType*, that matches the category from the scores.
+
+Your ranking formula can then set the score of each decision item to equal the customer's *propensityScore* for that *propensityType*. If no score is found, use the static priority set on the decision item.
+
+**Ranking formula:**
+
+```
+let score = (select _Individual_Scoring1 from _salesvelocity.individualScoring
+             where _Individual_Scoring1.core.category.equals(offer.characteristics.get("propensityType"), false)).head().core.propensityScore
+in if(score.isNotNull(), score, offer.rank.priority)
+```
+
 +++
 
 +++Boost offers based on a profile's ZIP code and annual income
@@ -392,3 +404,5 @@ To optimize a ranking formula:
 Learn how to use the AI Formula Builder in Adobe Journey Optimizer to create custom offer ranking strategies.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3464446/?learn=on&enablevpops)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-ranking-ranking-formulas.md}}

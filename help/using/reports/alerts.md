@@ -88,6 +88,8 @@ Alert lifecycle:
 3. **Monitoring**: The alert continues to monitor the condition at regular intervals
 4. **Resolution**: When the condition is resolved, subscribers receive a "Resolved" notification
 
+For the **Journey Anomaly Detected** and **Custom action error rate exceeded** alerts, [AI Recommendations](../start/user-interface.md#cx-enterprise-coworker) can also surface a card on the Journey Optimizer home page, with the analysis already prepared in Coworker (Limited Availability).
+
 System alerts can be managed from the **[!UICONTROL Alerts]** menu under **[!UICONTROL Administration]**. Adobe Experience Platform provides several predefined alert rules that you can enable, including [!DNL Adobe Journey Optimizer]-specific alerts for journeys and channel configurations.
 
 ## Prerequisites
@@ -126,7 +128,7 @@ All journey notifications available in the user interface are listed in this tab
 
 +++ Read Audience trigger unsuccessful
 
-This alert warns you if a **Read Audience** activity has not processed any profile 10 mins after scheduled time of execution. This failure can be caused by technical issues, or because the audience is empty. If this failure is caused by technical issues, be aware that retries can still happen, depending of the type of issue (eg: if the export job creation has failed, we will retry every 10mn for 1h max).
+This alert warns you if a **Read Audience** activity has not processed any profile 10 mins after scheduled time of execution. This failure can be caused by technical issues, or because the audience is empty. If this failure is caused by technical issues, be aware that retries can still happen, depending on the type of issue (e.g., if the export job creation has failed, we will retry every 10mn for 1h max).
 
 Alerts on **Read Audience** activities only apply to recurring journeys. **Read Audience** activities in live journeys that have a schedule to run **Once** or **As soon as possible** are ignored.
 
@@ -164,7 +166,7 @@ There are several reasons a profile could be discarded, which will inform the me
 
 +++ Custom action error rate exceeded
 
-This alert warns you if the ratio of custom action errors to successful HTTP calls over the last 5 minutes exceeded threshold. The default threshold is set to 20% but you can define a custom threshold.
+This alert warns you if the ratio of custom action errors to successful HTTP calls over the last 5 minutes exceeded threshold. The default threshold is set to 1% but you can define a custom threshold.
 
 >[!NOTE]
 >
@@ -172,7 +174,7 @@ This alert warns you if the ratio of custom action errors to successful HTTP cal
 
 Click the name of the alert to check the alert details and configuration.
 
-Custom actions errors can happen for a variety of reasons. To troubleshoot these errors, you can:
+Custom action errors can happen for a variety of reasons. To troubleshoot these errors, you can:
 
 * Check your custom action using test mode on another journey.
 * Check your journey report to see error reasons on action.
@@ -211,7 +213,7 @@ To troubleshoot profile error, you can query the data in step events to understa
 
 This alert notifies you when a journey has been published by a practitioner in the journey canvas.
 
-This is an informational alert that helps you keep track of journey lifecycle events in your organization. There is no resolution criteria as this is a one-time notification.
+This is an informational alert that helps you keep track of journey lifecycle events in your organization. There are no resolution criteria as this is a one-time notification.
 
 ➡️ [Publish a journey](../building-journeys/publish-journey.md)
 
@@ -223,7 +225,7 @@ This is an informational alert that helps you keep track of journey lifecycle ev
 
 This alert notifies you when a journey has finished. The definition of "finished" varies depending on the journey type.
 
-This is an informational alert that helps you keep track of journey completion. There is no resolution criteria as this is a one-time notification.
+This is an informational alert that helps you keep track of journey completion. There are no resolution criteria as this is a one-time notification.
 
 ➡️ [Understand when a journey is finished](../building-journeys/end-journey.md#journey-finished-definition)
 
@@ -268,6 +270,78 @@ Note that this alert applies only to live journeys of type **unitary event**, **
 >[!IMPORTANT]
 >
 >This alert is currently available in production sandboxes only, and is not available in development or staging sandboxes.
+
++++
+
++++ Journey Message Bounce Rate Exceeded
+
+>[!AVAILABILITY]
+>
+>Available in Limited Availability for a set of customers. Contact your Adobe representative to request access.
+
+This alert notifies you when a journey's message bounce rate exceeds the configured threshold.
+
+Only sandbox-level subscription is supported, covering all journeys in the sandbox. Individual journey subscription is not available.
+
+The default threshold is 5%, which you can override on the **[!UICONTROL Alerts]** screen. For more information, see [Define a custom alert threshold](#custom-threshold).
+
++++
+
++++ Journey Message Error Rate Exceeded
+
+>[!AVAILABILITY]
+>
+>Available in Limited Availability for a set of customers. Contact your Adobe representative to request access.
+
+This alert notifies you when a journey's message delivery error rate exceeds the configured threshold.
+
+Only sandbox-level subscription is supported, covering all journeys in the sandbox. Individual journey subscription is not available.
+
+The default threshold is 1%, which you can override on the **[!UICONTROL Alerts]** screen. For more information, see [Define a custom alert threshold](#custom-threshold).
+
++++
+
++++ Read Audience Export Started
+
+>[!AVAILABILITY]
+>
+>Available in Limited Availability for a set of customers. Contact your Adobe representative to request access.
+
+This alert notifies you when a journey begins processing its **Read Audience** export. It is an event notification: it has no threshold.
+
+You can subscribe at the journey level or at the sandbox level. Learn more in [Subscribe to alerts](#subscribe-alerts).
+
++++
+
++++ Read Audience Export Completed
+
+>[!AVAILABILITY]
+>
+>Available in Limited Availability for a set of customers. Contact your Adobe representative to request access.
+
+This alert notifies you when a journey completes processing its **Read Audience** export. It is an event notification: it has no threshold.
+
+You can subscribe at the journey level or at the sandbox level. Learn more in [Subscribe to alerts](#subscribe-alerts).
+
+>[!NOTE]
+>
+>The completion of a **Read Audience** export does not mean that message sending or the journey has completed.
+
++++
+
++++ Journey Event Throughput Guardrail Exceeded
+
+>[!AVAILABILITY]
+>
+>Available in Limited Availability for a set of customers. Contact your Adobe representative to request access.
+
+This alert notifies you when the organization-wide journey event throughput guardrail has been exceeded and the resulting event queueing time exceeds the configured threshold, measured in seconds.
+
+It is not tied to a single journey. When the event throughput guardrail is exceeded for the organization as a whole, the events of the affected lane, for all journeys in all sandboxes, are queued and processed at 5,000 events per second for as long as the throughput exceeds the limit. A single alert is sent when the queueing time exceeds the configured alert threshold.
+
+➡️ [Learn more about journey event throughput limits](../event/about-events.md#event-throughput)
+
+The default threshold is 600 seconds of queueing time, which you can override on the **[!UICONTROL Alerts]** screen. For more information, see [Define a custom alert threshold](#custom-threshold).
 
 +++
 
@@ -445,7 +519,7 @@ The **AJO Domain DNS record missing** alert is triggered when the system detects
    >
    >Make sure that all the records are properly created on your domain hosting solution before proceeding.
 
-1. If you are unsure of the correct values, you can create a new subdomain in [!DNL Journey Optimizer] with the same name as the impacted subdomain. [Learn how to set up a new a subdomain](../configuration/delegate-subdomain.md#set-up-subdomain)
+1. If you are unsure of the correct values, you can create a new subdomain in [!DNL Journey Optimizer] with the same name as the impacted subdomain. [Learn how to set up a new subdomain](../configuration/delegate-subdomain.md#set-up-subdomain)
 
 If the changes do not resolve the issue, the same alert will be triggered again the next day.
 
@@ -587,6 +661,8 @@ Journey-specific subscriptions allow you to monitor individual high-priority jou
    * [Journey Published](#available-alerts)
    * [Journey Finished](#available-alerts)
    * [Custom Action Capping Triggered](#available-alerts)
+   * [Read Audience Export Started](#available-alerts) (Limited Availability)
+   * [Read Audience Export Completed](#available-alerts) (Limited Availability)
 
 1. Click **[!UICONTROL Save]** to confirm your subscriptions.
 
@@ -596,7 +672,7 @@ Open the same dialog, deselect the alert(s), and click **[!UICONTROL Save]**.
 
 >[!NOTE]
 >
->The [Read Audience Trigger Unsuccessful](#available-alerts) alert is only available through global subscription, not per-journey subscription.
+>The [Read Audience Trigger Unsuccessful](#available-alerts) alert is only available through sandbox-level subscription, not per-journey subscription. The same applies to the [Journey Message Bounce Rate Exceeded](#available-alerts) and [Journey Message Error Rate Exceeded](#available-alerts) alerts, which support sandbox-level subscription only, and to the [Journey Event Throughput Guardrail Exceeded](#available-alerts) alert, which applies to the organization as a whole.
 
 >[!TAB Campaign-specific subscription]
 
@@ -639,7 +715,14 @@ For Journey alerts, use the **[!UICONTROL More actions]** button to edit them. Y
 
 ### Define a custom threshold {#custom-threshold}
 
-You can set thresholds for the [Journey alerts](#available-alerts). The threshold alerts above default to 20%. 
+You can set thresholds for the [Journey alerts](#available-alerts). Each alert has its own default threshold, and you can override all of them:
+
+* [Profile discard rate](#available-alerts): 20%
+* [Profile error rate](#available-alerts): 20%
+* [Custom action error rate](#available-alerts): 1%
+* [Journey Message Bounce Rate Exceeded](#available-alerts): 5%
+* [Journey Message Error Rate Exceeded](#available-alerts): 1%
+* [Journey Event Throughput Guardrail Exceeded](#available-alerts): 600 seconds. For this alert, the threshold is the event queueing time. 
 
 To change the threshold:
 
@@ -655,7 +738,7 @@ To change the threshold:
 
 ### Disable an alert
 
-By default, all alerts are enabled. To disable an alert, select the the **[!UICONTROL Disable alert]** option: all subscribers to this alert will no longer receive the related notifications.
+By default, all alerts are enabled. To disable an alert, select the **[!UICONTROL Disable alert]** option: all subscribers to this alert will no longer receive the related notifications.
 
 ### Alert statuses
 
@@ -691,3 +774,5 @@ To remove subscribers, delete their email address from the current subscribers, 
 * [Manage alerts in the UI](https://experienceleague.adobe.com/docs/experience-platform/observability/alerts/ui.html){target="_blank"} - View, subscribe, and manage alerts
 * [Subscribe to alerts via I/O Events](https://experienceleague.adobe.com/docs/experience-platform/observability/alerts/subscribe.html){target="_blank"} - Advanced integration options
 * [Standard alert rules](https://experienceleague.adobe.com/docs/experience-platform/observability/alerts/rules.html){target="_blank"} - Complete list of available Platform alerts
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-alerts.md}}

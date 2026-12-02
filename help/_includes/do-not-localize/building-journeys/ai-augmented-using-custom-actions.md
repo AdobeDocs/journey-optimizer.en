@@ -45,4 +45,15 @@ For complete understanding, this information should be combined with the documen
 * **Q: Where do I map the values for dynamic headers?** — In the URL Configuration section of the activity pane, click inside the dynamic header field or use the pencil icon to select the desired field from events or datasources.
 * **Q: What types of values can I assign to action parameters?** — You can map parameters to event fields, datasource fields, pass values manually, or use the advanced expression editor for data manipulation.
 
+**Personas:**
+
+* **marketer:** Can use custom actions to connect a journey to a third-party system to send messages or API calls. Can apply data governance and consent policies to custom actions to prevent specific fields from being exported to third-party systems. Can also use these policies to exclude customers who have not consented to receive email, push or mobile communication. Where: "Consent and data governance".
+* **developer:** Can specify the path in the Path field if the URL includes a dynamic path. Can concatenate fields and plain text strings with the String functions or the Plus sign (+) in the advanced expression editor. Can specify the value of dynamic header and query parameter fields by selecting the field or the pencil icon, then selecting the desired field. Can use the advanced expression editor for message parameters defined as Variable, in advanced use cases such as data manipulation and other function usage. The page states that the static part of the URL is set up in the global configuration of the custom action, not in the journey. Where: "URL configuration".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** In the configuration pane of the Custom action activity, specify the path in the Path field if the URL includes a dynamic path.
+* **Next:** For more information on applying data governance policies to custom actions: [Data governance](/help/using/action/action-privacy.md); For more information on applying consent policies to custom actions: [Consent](/help/using/action/consent.md)
+
 +++

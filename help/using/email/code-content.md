@@ -45,6 +45,8 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
+<!-- **When to use this approach:** When you need full control over markup and have HTML skills. You stay in the code editor and cannot switch to the visual editor. Compare all methods on the [Start creating content](../../rp_landing_pages/start-creating-content-landing-page.md#choose-method) page. -->
+
 **[!UICONTROL Code your own]** lets you write or paste raw HTML to build email content directly in the [!DNL Journey Optimizer] Email Designer. Use this mode when you need full control over markup or when importing existing HTML.
 
 You must have HTML skills, and once you choose this mode, you stay in the code editor—you cannot switch to the visual editor.
@@ -64,6 +66,10 @@ To create or edit email content using the code editor, follow these steps.
     ![](assets/code-your-own.png)
 
 1. Enter or paste your raw HTML code. 
+
+    >[!NOTE]
+    >
+    >Unlike when you design your email from scratch, the code editor does not offer a **[!UICONTROL Preheader]** field. To define a preheader, add the preheader text directly in your HTML code. [Learn more about email metadata](email-metadata.md)
 
 1. Use the left pane to leverage [!DNL Journey Optimizer] personalization capabilities. [Learn more](../personalization/personalize.md)
 

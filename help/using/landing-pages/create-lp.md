@@ -107,11 +107,13 @@ To create a landing page, you must select a preset, then configure the primary p
 
     ![](assets/lp_add-subpage.png)
 
-Once you configured and designed the [primary page](#configure-primary-page), and the [subpages](#configure-subpages) if any, you can [test](#test-landing-page) and [publish](#publish-landing-page) your landing page.
+Once you have configured and designed the [primary page](#configure-primary-page), and the [subpages](#configure-subpages) if any, you can [test](#test-landing-page) and [publish](#publish-landing-page) your landing page.
 
 >[!CAUTION]
 >
 >You cannot access your landing page by simply copy-pasting the defined URL into a web browser, even if published. Instead you can test it using the preview function such as described in [this section](#test-landing-page).
+>
+>This does not apply to [public landing pages](lp-anonymous.md), which are publicly accessible once published.
 
 ## Configure the primary page {#configure-primary-page}
 
@@ -147,10 +149,12 @@ To define the primary page settings, follow the steps below. The primary page ne
     >The landing page URL must be unique.
     >
     >You cannot access your landing page by simply copy-pasting this URL into a web browser, even if published. Instead you can test it using the preview function such as described in [this section](#test-landing-page).
+    >
+    >This does not apply to [public landing pages](lp-anonymous.md), which are publicly accessible once published.
 
     ![](assets/lp_access-url.png)
 
-1. If you want the landing page to preload the form data that is already available, select the **[!UICONTROL Pre-fill form fields with profile information]**.
+1. If you want the landing page to preload the form data that is already available, select the **[!UICONTROL Pre-fill form fields with profile information]** option.
 
     ![](assets/lp_prefill-form-fields.png)
 
@@ -265,7 +269,7 @@ Once your landing page settings and content have been defined, you can use test 
 
 While you are creating your landing page, alerts warn you when you must take important actions before publishing.
 
-Alerts are displayed on top right of the screen, as shown below:
+Alerts are displayed on the top right of the screen, as shown below:
 
 ![](assets/lp_alerts.png)
 
@@ -313,7 +317,11 @@ It is now live and ready to be used in a [!DNL Journey Optimizer] message that w
 >[!NOTE]
 >
 >You cannot access your landing page by simply copy-pasting into a web browser the URL defined when [creating the page](#create-landing-page), even if published. Instead you can test it using the preview function such as described in [this section](#test-landing-page).
+>
+>This does not apply to [public landing pages](lp-anonymous.md), which are publicly accessible once published.
 
 You can monitor your landing page impacts through specific reports. [Learn more](../reports/lp-report-live.md)
 
 If a landing page returns an error code, see [Landing page errors](landing-page-errors.md).
+
+{{$include /help/_includes/do-not-localize/landing-pages/ai-augmented-create-lp.md}}

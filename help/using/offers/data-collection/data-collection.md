@@ -48,9 +48,11 @@ topic_v2:
 ---
 # Decision management data collection {#data-collection}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers data collection for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Data collection](../../experience-decisioning/data-collection/data-collection.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
 ## Understanding data collection
 
@@ -126,3 +128,5 @@ Add the `dryRun` flag into the XDM event `data` block in your client implementat
     }
 }
 ```
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-data-collection-data-collection.md}}

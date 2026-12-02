@@ -41,9 +41,11 @@ topic_v2:
 ---
 # Leverage Custom upload audiences for decisioning {#custom-upload-decisioning}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../experience-decisioning/gs-experience-decisioning.md)
+>This page covers Custom upload audiences for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Use Adobe Experience Platform data for decisioning](../experience-decisioning/aep-data-exd.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../experience-decisioning/gs-experience-decisioning.md).
 
 With [!DNL Journey Optimizer] you can leverage data from audiences created using Custom upload (CSV file) into [!DNL Adobe Experience Platform]. This data supports your Decision Management workflows. This is particularly useful when the data is not needed on the profile but is still essential for decisioning purposes.
 
@@ -65,7 +67,7 @@ For more information on Custom upload audiences, refer to the sections:
 
 ## Use a custom upload audience as eligibility criteria {#eligibilty}
 
-You can use a Custom upload audience as eligibility criteria at both the offer or decision level. Once added, these criteria can exclude offers or collections of offers from eligibility. Here are the various locations where you can leverage Custom upload audiences to refine offers and decisions eligibility:
+You can use a Custom upload audience as eligibility criteria at both the offer and decision level. Once added, these criteria can exclude offers or collections of offers from eligibility. Here are the various locations where you can leverage Custom upload audiences to refine offers and decisions eligibility:
 
 * Create a decision rule using a Custom upload audience:
 
@@ -94,7 +96,7 @@ You can use a Custom upload audience as eligibility criteria at both the offer o
 
 Custom upload audiences can also be used to personalize the content of offer representations by referencing data from the CSV file. [Learn how to add representations to an offer](../offers/offer-library/add-representations.md)
 
-To leverage a Custom upload audience's attributes for personalization, you first need to add the custom audience as a constraint. To do this, while authoring an offer, in the **Add Constraints** step, add the audience as constraints or select a rule leveraging the Custom upload audience.
+To leverage a Custom upload audience's attributes for personalization, you first need to add the custom audience as a constraint. To do this, while authoring an offer, in the **Add Constraints** step, add the audience as a constraint or select a rule leveraging the Custom upload audience.
 
 ![Custom upload audience constraint options](assets/csv-offer.png)
 
@@ -103,3 +105,5 @@ Once the audience is added as a constraint, you can use its attributes to person
 In Decision management, only certain functions are supported when personalizing content—see [Supported functions in the personalization editor](offer-library/personalization-editor-supported-functions.md).
 
 ![Profile attributes personalization interface](assets/csv-perso.png)
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-custom-upload-decisioning.md}}

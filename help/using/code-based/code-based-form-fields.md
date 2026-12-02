@@ -269,7 +269,7 @@ You will be able to easily edit the form fields from a code-based experience jou
     >
     >In both cases, you can only edit one field at a time, and you cannot edit the rest of the code-based experience content.
 
-1. If a [decision policy was added](#decision-policy-in-form-fields) to the content template, it comes with all the attributes available in the [offers catalog schema](../experience-decisioning/catalogs.md). You can edit the decision item inline or using the expression editor.
+1. If a [decision policy was added](#decision-policy-in-form-fields) to the content template, it comes with all the attributes available in the [offers catalog schema](../experience-decisioning/catalogs.md). You can edit the decision item inline or using the expression editor. You can also change or edit the decision policy from the **[!UICONTROL Decisioning]** section in the right rail, without opening the code editor. [Learn more](create-code-based.md#edit-code)
 
 1. To edit the rest of the code, click the **[!UICONTROL Edit code]** button and update your full code-based experience content, including the editable form fields. [Learn more](create-code-based.md#edit-code)
 

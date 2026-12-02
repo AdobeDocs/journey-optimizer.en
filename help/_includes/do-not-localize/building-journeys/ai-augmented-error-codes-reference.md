@@ -59,17 +59,26 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Journey errors: Journey validation errors (building-journeys/journey-validation-errors.md)
-* Campaign errors: Campaign errors (campaigns/campaign-errors.md); Orchestrated campaign errors (orchestrated/orchestrated-campaign-errors.md); Relational schema and dataset errors (orchestrated/relational-schema-errors.md); Audience composition errors (audience/audience-composition-errors.md)
-* Content errors: Content authoring errors (content-management/content-authoring-errors.md); Fragments and AEM content errors (content-management/fragments-errors.md); Multilingual content errors (content-management/multilingual-errors.md); Landing page errors (landing-pages/landing-page-errors.md); Proof and simulation errors (content-management/proof-simulation-errors.md); Personalization errors (personalization/personalization-errors.md)
-* Configuration errors: Subdomain delegation and DNS errors (configuration/subdomain-delegation-errors.md); IP warmup plan errors (configuration/ip-warmup-plan-errors.md); Custom channel, inbound action, and reporting dataset errors (configuration/channel-reporting-errors.md)
-* Error codes by feature area: Troubleshooting overview (rp_landing_pages/troubleshooting-overview-landing-page.md)
-* Troubleshooting errors before testing or publishing a journey: Journey troubleshooting (building-journeys/troubleshooting.md)
-* Troubleshooting a live journey execution: Execution troubleshooting (building-journeys/troubleshooting-execution.md)
-* Troubleshooting inbound actions: Inbound activities troubleshooting (building-journeys/troubleshooting-inbound.md)
-* Troubleshooting custom actions: Custom actions troubleshooting (action/troubleshoot-custom-action.md)
-* Journey questions: Journey FAQs (building-journeys/journey-faq.md)
-* Limits and constraints: Guardrails and limitations (start/guardrails.md)
+* Journey errors: [Journey validation errors](/help/using/building-journeys/journey-validation-errors.md)
+* Campaign errors: [Campaign errors (campaigns/campaign-errors.md); Orchestrated campaign errors (orchestrated/orchestrated-campaign-errors.md); Relational schema and dataset errors (orchestrated/relational-schema-errors.md); Audience composition errors](/help/using/audience/audience-composition-errors.md)
+* Content errors: [Content authoring errors (content-management/content-authoring-errors.md); Fragments and AEM content errors (content-management/fragments-errors.md); Multilingual content errors (content-management/multilingual-errors.md); Landing page errors (landing-pages/landing-page-errors.md); Proof and simulation errors (content-management/proof-simulation-errors.md); Personalization errors](/help/using/personalization/personalization-errors.md)
+* Configuration errors: [Subdomain delegation and DNS errors (configuration/subdomain-delegation-errors.md); IP warmup plan errors (configuration/ip-warmup-plan-errors.md); Custom channel, inbound action, and reporting dataset errors](/help/using/configuration/channel-reporting-errors.md)
+* Troubleshooting errors before testing or publishing a journey: [Journey troubleshooting](/help/using/building-journeys/troubleshooting.md)
+* Troubleshooting a live journey execution: [Execution troubleshooting](/help/using/building-journeys/troubleshooting-execution.md)
+* Troubleshooting inbound actions: [Inbound activities troubleshooting](/help/using/building-journeys/troubleshooting-inbound.md)
+* Troubleshooting custom actions: [Custom actions troubleshooting](/help/using/action/troubleshoot-custom-action.md)
+* Journey questions: [Journey FAQs](/help/using/building-journeys/journey-faq.md)
+* Limits and constraints: [Guardrails and limitations](/help/using/start/guardrails.md)
+
+**Personas:**
+
+* **marketer:** Can use test mode to identify issues before publishing a journey and dry run to validate audience reach and branch logic before going live. Can ensure all referenced audiences, events, data sources, and custom actions are properly configured before journey activation. Can add unsubscribe links to all email variants and test all dynamic content with sample profiles when creating messages. Can understand approval requirements before attempting to activate a campaign, and allow sufficient time for DNS propagation when updating domains. The page states that overly complex templates may cause rendering issues. Where: "Best practices to avoid common errors".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** When an error occurs, note the complete error code and any accompanying request ID.
+* **Next:** For errors returned when validating, testing, or publishing a journey: [Journey validation errors](/help/using/building-journeys/journey-validation-errors.md); If the error persists after following the resolution steps: [contact Adobe Support](/help/using/start/user-interface.md)
 
 +++
 

@@ -46,4 +46,15 @@ For complete understanding, this information should be combined with the documen
 * **Q: How long does it take for a consent policy update to apply to a decision policy?** — Up to 48 hours after the consent policy is updated.
 * **Q: What decisioning data is available in journey step events?** — Each step event includes exdRequestID, propositionEventType, and an array of propositions — each containing an id, scopeDetails (decision provider, correlationID, decision policy), and an items array with id, name, score, and itemSelection details.
 
+**Personas:**
+
+* **marketer:** Can drop a Content decision activity from the Orchestration category into the canvas and add a decision policy. Can select the number of items to return and select decision items and/or selection strategies in the Strategy sequence section. Can drag and drop decision items and strategies to change the evaluation order, and can add an optional fallback offer. Can use the output in an Optimize activity with the Condition method, using `listSize(@decision{ContentdecisionName.items})>0` in Advanced mode to check if any offer was returned. Can map parameters in the Request parameters section of a custom action to attributes from the retrieved offers, to send them to an external system. The page states that the output of a content decision activity cannot be used in native channel activities. Where: "Configure a content decision activity".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Unfold the Orchestration category and drop a Content decision activity into your canvas.
+* **Success check:** When a content decision activity is executed in a journey, decisioning data, including an array of propositions, is made available in the journey step events.
+* **Next:** For more condition types and options: [Conditions](/help/using/building-journeys/conditions.md); When adding custom actions to the journey to target audiences with the personalized offers: [custom actions](/help/using/action/about-custom-action-configuration.md)
+
 +++

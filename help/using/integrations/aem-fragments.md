@@ -80,6 +80,8 @@ Journey Optimizer displays a Content Fragment in the Content Fragment selector o
 
 Assign a tag whose ID follows `ajo-enabled:{AJO-OrgId}/{AJO-SandboxName}`, using your Journey Optimizer organization ID and sandbox name in place of the placeholders, for example, `ajo-enabled:123A12A123A123A12A@AdobeOrg/prod`.
 
+Apply the tag to every Content Fragment that you use, including the child fragments referenced inside a parent fragment. Journey Optimizer ignores the publication events of untagged fragments, so publishing an untagged child fragment does not refresh the parent fragment, which keeps displaying the previous child content.
+
 To create the tag in Experience Manager:
 
 1. Go to **Tools** > **Tagging**.
@@ -106,7 +108,7 @@ To create the tag in Experience Manager:
 
 ## Add Experience Manager Content fragments {#aem-add}
 
-After creating and personalizing your AEM Content Fragments, you can now import it to your Journey optimizer campaign or journey.
+After creating and personalizing your AEM Content Fragments, you can now import them to your Journey Optimizer campaign or journey.
 
 1. Create your [Campaign](../campaigns/create-campaign.md) or [Journey](../building-journeys/journey-gs.md).
 
@@ -124,7 +126,7 @@ After creating and personalizing your AEM Content Fragments, you can now import 
     >
     > If the fragment has one or more **published** variations, a **[!UICONTROL Variation]** dropdown appears in the selector. If no **[!UICONTROL Variation]** is selected, the **Main** variation is used automatically. Learn more in [Working with Content Fragment variations](#aem-variations).
 
-1. Click **[!UICONTROL Show filters]** to fine tune your Content Fragments list. 
+1. Click **[!UICONTROL Show filters]** to fine-tune your Content Fragments list. 
 
     By default, the Content Fragment filter is preset to display only approved Content.
 
@@ -165,7 +167,7 @@ After creating and personalizing your AEM Content Fragments, you can now import 
 
     >[!NOTE]
     >
-    >Relative image URLs from Adobe Experience Manager are not supported, use **absolute** URLs.
+    >Relative image URLs from Adobe Experience Manager are not supported; use **absolute** URLs.
 
 1. Select **Pills: Off** to enable the pills experience to improve readability by hiding long attribute paths. 
 
@@ -182,7 +184,7 @@ After creating and personalizing your AEM Content Fragments, you can now import 
     1. **Static String Mapping**: Assign a fixed string value by placing it within double quotes, e.g. name = "John".
 
     1. **Variable Mapping**: Reference a variable declared earlier within the same HTML, e.g. name = 'variableName'.
-    In this case, ensure **_variableName_** is declared before adding the fragment ID, using following syntax:
+    In this case, ensure **_variableName_** is declared before adding the fragment ID, using the following syntax:
 
         ```html
         {% let variableName = attribute name %} 
@@ -192,6 +194,8 @@ After creating and personalizing your AEM Content Fragments, you can now import 
 
     ![](assets/aem_campaign_9.png){zoomable="yes"}
 
+    You can also use attribute paths such as `profile.person.name.firstName` directly in fragment fields. Learn more in [Use attribute paths in Content Fragments](#aem-attribute-paths).
+
 1. Click **[!UICONTROL Save]**. You can now test and check your message content as detailed in [this section](../content-management/preview.md).
 
     Note that the Content Fragment you selected stays active for this message. When you open the Personalization Editor in another field or content block, you can keep working with the same fragment from the **[!UICONTROL AEM Content Fragment]** section and add more fields without reopening **[!UICONTROL Open AEM Content Advisor]**.
@@ -200,14 +204,62 @@ Once you have performed your tests and validated the content, you can [send your
 
 Adobe Experience Manager allows you to identify the Journey Optimizer campaigns or journeys where a Content Fragment is being used. Learn more in [Adobe Experience Manager documentation](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/sites/administering/content-fragments/extension-content-fragment-ajo-external-references){target="_blank"}. 
 
-## Use AEM Content Fragments with Experience Decisioning {#aem-decisioning}
+### Use attribute paths in Content Fragments {#aem-attribute-paths}
 
+>[!AVAILABILITY]
+>
+>This capability is available for organizations where it has been enabled. Contact your Adobe representative to request access.
+
+>[!NOTE]
+>
+>This capability supports only Adobe Experience Manager fragments that you add directly to a message. Adobe Experience Manager fragments selected dynamically by decisioning at send time are not supported.
+
+Content Fragment fields can contain attribute paths from the `profile`, `context`, and `item` namespaces, for example `{{profile.person.name.firstName}}`. These resolve automatically when the message is sent, with no token map needed, and you can mix them with flat tokens in the same field.
+
+Attribute paths written directly inside Adobe Experience Manager fragments, such as `{{profile.person.name.firstName}}`, are resolved only for fragments added directly to a message. They are not supported for Adobe Experience Manager fragments served through Experience Decisioning.
+
+Use the full attribute path as it appears in the schema. Helpers, expressions, conditional blocks, and PQL are not supported inside Content Fragments.
+
+To render profile attributes, add an **Expression fragment** to the same message as an inline fragment (`mode="inline"`). Declare each profile attribute used in the Content Fragment with the `let` syntax only. The variable name in `let` can be anything, but the Content Fragment must still use the full attribute path, for example `{{profile.person.name.firstName}}`, not the variable name. Attributes that are not declared render as empty. Context and decision item attributes do not need this fragment.
+
+
+>[!BEGINSHADEBOX]
+
+**Example**
+
+
+The `headline` field in the Content Fragment contains:
+
+```html
+Hi {{profile.person.name.firstName}}, use code {{promoCode}}!
+```
+
+The Expression fragment declares the profile attribute:
+
+```html
+{% let firstName = profile.person.name.firstName %}
+```
+
+The message contains both references:
+
+```html
+{{fragment id="ajo:<helperFragmentId>" mode="inline"}}
+{{fragment id="aem:…" promoCode="SAVE10"}}
+```
+
+The first name resolves from the profile, and `promoCode` comes from the token map.
+
+>[!ENDSHADEBOX]
+
+## Use AEM Content Fragments with Experience Decisioning {#aem-decisioning}
 
 >[!AVAILABILITY]
 >
 >This feature is available for channels with Decisioning support.
 
 AEM Content Fragments can also be used as offer item attributes in **Experience Decisioning**. By mapping Content Fragment fields to decision item attributes, you can use Journey Optimizer decisioning models, formulas, and ranking criteria to optimize which fragment is served to each profile.
+
+Attribute paths written directly inside Experience Manager fragments, such as `{{profile.person.name.firstName}}`, are not supported for fragments served through Experience Decisioning. Learn more in [Use attribute paths in Content Fragments](#aem-attribute-paths).
 
 >[!NOTE]
 >
@@ -239,7 +291,7 @@ Once the AEM Content Fragment has been created and published, you need to:
 In Adobe Experience Manager, each Content Fragment is made up of the following:
 
 * **Main**: the core content of the fragment which always exists, cannot be deleted, and is the basis for all variations.
-* **Variations**: one or more permutations of **Main** that authors create for specific channels or scenarios. Variations live inside the fragment not as separate assets and can be compared and synchronized with **Main**.
+* **Variations**: one or more permutations of **Main** that authors create for specific channels or scenarios. Variations live inside the fragment, not as separate assets, and can be compared and synchronized with **Main**.
 
 Examples of variation use cases:
 
@@ -267,7 +319,7 @@ To select a variation:
 
 1. Select your **[!UICONTROL Content Fragment]**.
 
-1. Click the ![information icon](assets/do-not-localize/info-icon.svg) to open **[!UICONTROL Details]** menu. If the fragment has one or more published variations, a **[!UICONTROL Variation]** dropdown appears next to the fragment details.
+1. Click the ![information icon](assets/do-not-localize/info-icon.svg) to open the **[!UICONTROL Details]** menu. If the fragment has one or more published variations, a **[!UICONTROL Variation]** dropdown appears next to the fragment details.
 
     ![](assets/cf-variation-5.png)
 

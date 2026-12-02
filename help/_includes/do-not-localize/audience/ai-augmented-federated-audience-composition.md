@@ -9,53 +9,70 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how Federated Audience Composition in Journey Optimizer queries an enterprise data warehouse to build and enrich Adobe Experience Platform audiences without duplicating sensitive data.
+* **TL;DR:** Federated Audience Composition in Adobe Journey Optimizer queries a data warehouse for data or profile attributes to compose federated audiences, which you can then select in journeys and campaigns like any other audience.
 
 **Intents:**
 
-* Query a data warehouse for data or profile attributes to use in composing audiences
-* Enrich Adobe Experience Platform audiences for deeper personalization using enterprise data warehouse and trusted partner data
-* Compose audiences from both profile-based and non-profile data while leaving sensitive data in the warehouse
-* Use an audience created through Federated Audience Composition (a federated audience) in a journey or a campaign
+* Enrich audiences for deeper personalization with data from an enterprise data warehouse and trusted partners.
+* Compose audiences from data warehouse data or profile attributes while leaving sensitive data in the warehouse and avoiding data duplication.
+* Select a federated audience in a journey or a campaign, like any other audience.
+* Use a federated audience in Read audience and Condition activities of a journey.
 
 **Glossary:**
 
-* **Federated Audience Composition**: A Journey Optimizer capability that queries a data warehouse for data or profile attributes to compose audiences, leaving sensitive data in the warehouse and avoiding data duplication; using it requires the Federated Audience Composition add-on *(product-specific)*
-* **Federated audience**: An audience created using Federated Audience Composition (federated data), in which audiences are queried and composed from external data warehouses without copying data into Adobe Experience Platform; it can be selected in journeys and campaigns *(product-specific)*
+* **Federated Audience Composition** *(product-specific)*: A capability available in Adobe Journey Optimizer that can query a data warehouse for data or profile attributes to use in composing audiences. The data can include both profile-based data and non-profile data.
+* **Federated audience** *(product-specific)*: An audience created using Federated Audience Composition. After you run the composition, the federated audience is saved in Adobe Experience Platform as an external audience.
 
 **Guardrails:**
 
-* Federated Audience Composition leaves sensitive data in the warehouse and avoids data duplication.
-* Using Federated Audience Composition audiences requires the Federated Audience Composition add-on.
-* The performance of a federated audience depends on the query capabilities of the external data warehouse.
-* You can select a federated audience in campaigns and journeys.
-* In journeys, a federated audience is supported in Read Audience and Condition activities. It is not supported in Audience Qualification activities, because of the batch nature of these audiences; only audiences created using segment definitions can be used in an Audience Qualification activity.
-* A federated audience is a static composition, updated when the federated audience composition is executed: its members stay the same until the next execution.
-* The identity namespace of the audience must match the journey namespace.
-* Preview and proof are currently not supported for audiences created using Federated Audience Composition.
-* Incremental read is not functionally supported for Federated Audience Composition audiences: on each recurrence of a Read Audience activity, the entire audience is processed, regardless of the Incremental read toggle.
+* A federated audience is static: its members stay the same until the next composition run.
+* The identity namespace of a federated audience must match the journey namespace.
+* Preview and proof are not supported for federated audiences.
+* Incremental read is not functionally supported for federated audiences.
+
+**Prerequisites and permissions:**
+
+* Federated audiences require the Federated Audience Composition add-on.
+
+**Applicability:**
+
+* Applies: journeys and campaigns, where a federated audience can be selected like any other audience.
+* Applies: Read audience and Condition activities in journeys.
+* Does not apply: Audience Qualification activities in journeys.
 
 **Terminology:**
 
-* Canonical name: Federated Audience Composition — Acronym: FAC — variants: Federated Audience Composition add-on
-* Canonical name: Federated audience — variants: Federated Data Audience, FAC audience
-* Do not confuse: "Federated Audience Composition" (FAC; the capability that queries the data warehouse and composes audiences) ≠ "federated audience" (an audience created using that capability, which you select in a journey or campaign)
+* Canonical name: Federated Audience Composition — Acronym: FAC
+* Canonical name: Adobe Experience Platform — Acronym: AEP — variants: Platform
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
 
 **FAQ:**
 
-* **Q: What does Federated Audience Composition do?** — It queries a data warehouse for data or profile attributes to use in composing audiences, leaving sensitive data in the warehouse and avoiding data duplication.
-* **Q: What kinds of data can it use?** — Both profile-based data and non-profile data.
-* **Q: How does it help with sensitive data?** — It leaves sensitive data in the warehouse and avoids data duplication.
-* **Q: What is the difference between Federated Audience Composition and a federated audience?** — Federated Audience Composition (FAC) is the capability that queries the data warehouse and composes audiences. A federated audience is an audience created using it, which you can then select in a journey or campaign.
-* **Q: Where can I use a federated audience in a journey?** — In Read Audience and Condition activities. It cannot be used in an Audience Qualification activity.
-* **Q: When is a federated audience updated?** — It is a static composition that is updated when the federated audience composition is executed, so its members stay the same until the next execution.
-* **Q: Can I use enrichment attributes from a federated audience?** — Yes. When targeting an audience created using Federated Audience Composition, you can use its enrichment attributes to build your journey and personalize your messages.
+* **What is a federated audience?** An audience created using Federated Audience Composition. After the composition runs, it is saved in Adobe Experience Platform as an external audience.
+* **Can I use a federated audience in journeys and campaigns?** Yes. You can select a federated audience in journeys and campaigns, like any other audience.
+* **Which journey activities can use a federated audience?** Read audience and Condition activities. A federated audience cannot be used in Audience Qualification activities.
+* **When do the members of a federated audience change?** A federated audience is static. Its members stay the same until the next composition run.
+* **Does Federated Audience Composition copy sensitive data out of the data warehouse?** No. It leaves sensitive data in the warehouse and avoids data duplication.
+* **Can I preview or proof with a federated audience?** No. Preview and proof are not supported.
 
 **Examples:**
 
-* A quick-service restaurant group enriches the profiles of customers that recently placed orders online with each customer's preferred restaurant location, and sends them offers that can be used at those preferred locations.
-* Federated audiences are best for enterprise data warehouse integration, audience composition using external data sources, and scenarios requiring data to remain in external systems.
+* A quick-service restaurant group could use Federated Audience Composition to enrich profiles of customers that recently placed orders online with each customer's preferred restaurant location. This enables the restaurant group to send customers offers that can be used at those preferred locations.
+
+**Related pages:**
+
+* For audience guardrails, including the activities that support federated audiences: [Audience activation in Journey Optimizer](/help/using/audience/target-audiences.md)
+* For incremental read: [Learn more about incremental read](/help/using/building-journeys/read-audience.md)
+
+**Personas:**
+
+* **marketer:** Can select a federated audience in journeys and campaigns, like any other audience. Can use a federated audience in Read audience and Condition activities in journeys, but not in Audience Qualification activities. The page states that a federated audience is static, and its members stay the same until the next composition run. Where: "Use federated audiences in journeys and campaigns".
+
+**Onboarding:**
+
+* **Level:** Beginner
+* **First minimal step:** Select a federated audience in a journey or a campaign, like any other audience.
 
 +++
 
-<!-- ai-section-version: 2 | source-hash: 557cbac8 | related: audience/target-audiences.md, building-journeys/journey-faq.md, building-journeys/read-audience.md, audience/enrichment-attributes.md -->
+<!-- ai-section-version: 1 | source-hash: d9ca4fa9 -->

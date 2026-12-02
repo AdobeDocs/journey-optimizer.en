@@ -63,7 +63,7 @@ When your content includes personalization or conditional logic, you need to ver
 
 The **[!UICONTROL Simulate content variations]** experience in [!DNL Journey Optimizer] solves this by letting you test multiple variants of your content from a single screen, generated automatically with AI, entered manually, imported from a file, or based on reusable simulated users. You can preview how each variant renders and send proofs, all without creating persistent profiles in Adobe Experience Platform beforehand.
 
-From your content, click **[!UICONTROL Simulate content]** to open a single experience where you can:
+From your content, select **[!UICONTROL Simulate content]**, then select **[!UICONTROL Old experience]** in the bottom action bar to open the classic experience, where you can:
 
 * **Auto-generate variants** using AI to cover personalization and conditional branches
 * **Add variants manually** or from a CSV or JSON file
@@ -92,7 +92,7 @@ Before starting testing your content using sample input data, consider the follo
 
     >[!NOTE]
     >
-    >For now, inbox rendering and spam reports are not available in the current experience. To use these features, click **[!UICONTROL Simulate content]**, then select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown to access the previous user interface.
+    >Inbox rendering and spam reports are not available in the classic experience. They are available in the [new experience](simulate-content-variations.md#email-capabilities) and with **[!UICONTROL Simulate content (AEP profiles)]**, which you select from the **[!UICONTROL Simulate content]** dropdown.
 
 * **Attributes** - Both profile and contextual attributes are supported.
 
@@ -137,7 +137,12 @@ To add a new variant, click the **[!UICONTROL Create sample]** button. A new bla
 You can upload a file with predefined variants and values to speed up the process.
 
 1. Click the **[!UICONTROL Upload data]** button to open the file upload screen.
-1. Select **[!UICONTROL Download sample]** to download a a CSV, JSON, or JSONLINES file template.
+1. Select **[!UICONTROL Download sample]** to download a CSV, JSON, or JSONLINES file template.
+
+    >[!NOTE]
+    >
+    >To upload multiple variants in a single file, you must use the JSONLINES (JSONL) format, with one variant per line. Other file formats do not support multiple variants.
+
 1. Open the template file and fill in your desired values for each profile attribute. The template includes a column for each profile attribute used in your content for personalization.
 
     Example JSON syntax:

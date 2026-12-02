@@ -48,7 +48,7 @@ topic_v2:
 
 This field group will be shared by the journeyStepEvent and journeyStepProfileEvent.
 
-During a step processing, we can have N data fetch on field groups.
+During a step processing, we can have N data fetches on field groups.
 
 ## fetchTotalTime {#fetchtotaltime-field}
 
@@ -88,7 +88,7 @@ Type: string
 
 ## fetchOriginError {#fetchoriginerror-field}
   
-A timeout can occur, in two cases:
+A timeout can occur in two cases:
 
 * at the first attempt the action is executed. In this case, the execution is not finished, so there is no underlying error
 * on a retry: in this case, the actionExecOrigError/actionExecOrigErrorCode describes the error encountered on the attempt before the retry.
@@ -108,7 +108,7 @@ Type: string
 
 ## fetchOriginErrorCode {#fetchoriginerrorcode-field}
 
-The Error code provided by the system [!DNL Journey Optimizer] is querying. For example it can be a 404, 500, etc.
+The error code provided by the system [!DNL Journey Optimizer] is querying. For example, it can be a 404, 500, etc.
 
 Type: string
   
@@ -132,7 +132,7 @@ Type: long
 
 ## fetchCustomTotalTime {#fetchcustomtotaltime-field}
 
-Amount of time to fetch the custom data in millis. Remark: this amount of time is computed from the time the engine sends the enrichment event to the enrichment service and receives the response
+Amount of time to fetch the custom data in millis. Remark: this amount of time is computed from the time the engine sends the enrichment event to the enrichment service and receives the response.
 
 Type: long
 
@@ -141,3 +141,5 @@ Type: long
 How many times the custom data is fetched from external systems.
 
 Type: long
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-sharing-fetch-fields.md}}

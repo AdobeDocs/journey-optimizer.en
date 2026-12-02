@@ -56,7 +56,7 @@ If you are using inbound actions, learn how to troubleshoot them in [Troubleshoo
 
 The starting point of a journey is always an event. You can perform tests using tools such as Postman.
 
-You can check if the API call you send through these tools is sent correctly or not. If you get an error back, it means that your call has an issue. Check the payload again, the header (and especially the organization ID) and the destination URL. You can ask your administrator what is the right URL to hit.
+You can check if the API call you send through these tools is sent correctly or not. If you get an error back, it means that your call has an issue. Check the payload again, the header (and especially the organization ID) and the destination URL. You can ask your administrator what the right URL to hit is.
 
 Events are not pushed directly from the source to journeys. Indeed, journeys rely on [!DNL Adobe Experience Platform]'s streaming ingestion APIs. As a result, in case of event related issues, you can refer to [[!DNL Adobe Experience Platform] documentation](https://experienceleague.adobe.com/docs/experience-platform/ingestion/streaming/troubleshooting.html){target="_blank"} for Streaming ingestion APIs troubleshooting.
 
@@ -89,7 +89,7 @@ You can start troubleshooting with the questions below:
 * **Event discarded – qualification condition not met** - For rule-based events, if the **qualification condition** is not satisfied by the event payload (for example, a required field is empty or missing, or a condition such as `isNotEmpty` on a field fails), the event is **received but discarded** and the journey is not triggered. Logs and Splunk traces can show that the event was received but discarded because it did not meet the qualification condition, with discard codes such as `notSuitableInitialEvent`. This is expected behavior: if the qualification condition is not met, the event will be discarded and the journey will not be triggered for that profile. Verify your event payload contains the expected fields and values, and that the rule in the event configuration matches the data you send. If the event is triggered by a **custom action** from another journey, see [Handling discard events and idle-timeouts](../action/troubleshoot-custom-action.md#handling-discard-events-and-idle-timeouts) in custom action troubleshooting.
 
 >
->**For Audience Qualification journeys with streaming audiences**: If you're using an Audience Qualification activity as the journey entry point, be aware that not all profiles qualifying for the audience will necessarily enter the journey due to timing factors, quick exits from the audience, or if profiles were already in the audience before publishing. Learn more about [streaming audience qualification timing considerations](audience-qualification-events.md#streaming-entry-caveats).
+>**For Audience Qualification journeys with streaming audiences**: If you are using an Audience Qualification activity as the journey entry point, be aware that not all profiles qualifying for the audience will necessarily enter the journey due to timing factors, quick exits from the audience, or if profiles were already in the audience before publishing. Learn more about [streaming audience qualification timing considerations](audience-qualification-events.md#streaming-entry-caveats).
 
 ### Verify event identity {#verify-event-identity-and-rule-data-types}
 
@@ -134,12 +134,16 @@ If you encounter persistent transition issues:
 
 ## Check how people navigate through the journey {#checking-how-people-navigate-through-the-journey}
 
-Journey reporting measures the progress of individuals inside a journey. It's easy to identify where and why a person got stopped.
+Journey reporting measures the progress of individuals inside a journey. It is easy to identify where and why a person got stopped.
 
 Check the following:
 
 * Is it due to a condition excluding the person? For example, the condition is "gender = male" and the person is a woman. This check can be performed by a business user if the condition is not too complex.
 * Is it due to a call to a data source not responding? When the journey is in test, this information can be seen in test mode logs. When the journey is live, an administrator can test direct calls to the data source and check the answer received. An administrator can also duplicate the journey and test it.
+
+>[!TIP]
+>
+>You can also use the **Trace Journey Profile** skill in Coworker to investigate a published journey. Ask how many profiles entered each node and how they split across branches, which profiles errored and why, or what path a single profile followed. [Learn more about Coworker skills for journeys](journeys-coworker-skills.md#trace-journey-profile).
 
 ## Events discarded due to a blocked journey instance {#max-instance-stack-events-reached}
 
@@ -201,7 +205,7 @@ This is an expected system behavior and is **working as designed**.
 * Actions are executed only once
 * Journey execution proceeds correctly
 
-You can verify this by querying the `ajo_message_feedback_event_dataset` or checking action execution logs - you'll see that only one message was actually sent, despite the duplicate journey step event entries.
+You can verify this by querying the `ajo_message_feedback_event_dataset` or checking action execution logs - you will see that only one message was actually sent, despite the duplicate journey step event entries.
 
 ### How can I identify these cases in my queries? {#duplicate-entries-queries}
 
@@ -238,7 +242,7 @@ When analyzing journey step events data:
 
 This is normal system behavior and **no action is required**. The duplicate logging does not indicate a problem with your journey configuration or message delivery. 
 
-If you're building reports or analytics based on journey step events:
+If you are building reports or analytics based on journey step events:
 
 * Use `_id` as the primary key for counting unique events
 * Cross-reference with message feedback datasets when analyzing message delivery

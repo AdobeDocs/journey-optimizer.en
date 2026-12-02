@@ -47,6 +47,7 @@ You define the number of waves, their size (as a percentage of the audience or a
 The following limitations apply to wave sending in any context:
 
 * Wave sending applies to **outbound** channels only (Email, Mobile message, Push).
+* **Direct mail is not currently supported** for wave sending. You cannot send direct mail messages in waves.
 * You must define at least **2 waves** and you can add up to **10 waves**.
 * The minimum interval between the start of two waves is **30 minutes**.
 * A wave start cannot be set in the past.
@@ -199,17 +200,13 @@ Select **[!UICONTROL Schedule each wave]** to define a specific start date and t
 
 Wave sending helps you control when and how many messages go out, which improves deliverability, protects sender reputation, and aligns sends with your operational capacity. Consider using waves in these scenarios:
 
-* **Call center or response management:** Limit how many messages go out per day or per hour so that downstream teams (for example, customer care) can handle responses at a manageable rate.
+* **Call center or response management:** Limit how many messages go out per day or per hour so that downstream teams (for example, customer care) can handle responses at a manageable rate. For example, if your call center handles 200 inbound calls per hour, send five waves of 1,000 mobile messages, one hour apart.
 
    ![Wave sending example: 20 messages per day configured to match call center response capacity](assets/journey-waves-ex-call-center.png){width="30%"}
 
-* **High volume and deliverability:** Avoid sending a very large audience in one shot. Spreading delivery over time helps maintain sender reputation and reduces the risk of being flagged as spam.
-
-   ![Wave sending example: delivery spread across multiple days to support sender reputation for a high-volume send](assets/journey-waves-ex-high-volume.png){width="30%"}
+* **High volume and deliverability:** Avoid sending a very large audience in one shot. Spreading delivery over time helps maintain sender reputation and reduces the risk of being flagged as spam. For example, split an audience of 2,000,000 profiles into four equal waves of 500,000 profiles, started two hours apart.
 
 * **IP warm-up:** When using a new platform or IP address, progressively increase volume (for example, 10% in the first wave, then 15%, 20%, and so on) to build sending reputation gradually.
-
-   ![Wave sending example: progressive volume increase across waves for IP warm-up, starting at 10% and growing each wave](assets/journey-waves-ex-ramp-up.png){width="30%"}
 
 ## Frequently asked questions {#faq}
 
@@ -242,6 +239,12 @@ In summary: *who* is included is fixed upfront, but *the data used to personaliz
 +++ Does wave sending work with inbound channels?
 
 No. Wave sending applies to **outbound** channel actions only: Email, Mobile message, and Push notifications. Inbound channels (such as Web, In-app, or Code-based experiences) are not affected by wave sending configuration.
+
++++
+
++++ Does wave sending work with direct mail?
+
+No. Wave sending is not currently supported for the **Direct mail** channel. Direct mail messages cannot be sent in waves.
 
 +++
 

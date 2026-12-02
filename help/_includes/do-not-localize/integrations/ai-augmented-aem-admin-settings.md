@@ -9,49 +9,62 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how an administrator connects a sandbox to an Adobe Experience Manager repository in the AEM Integration menu, choosing author-only or publish access, custom domains, and authentication, so marketers can use AEM Content Fragments in journeys and campaigns.
+* **TL;DR:** Administrators configure an Adobe Experience Manager repository per sandbox in the AEM Integration menu, with author-only or publish access, a custom domain and authentication, so that Content Fragments can be used in journeys and campaigns.
 
 **Intents:**
 
-* Connect a sandbox to an Adobe Experience Manager as a Cloud Service or Managed Service repository
-* Create a repository configuration from Administration > Channels > AEM Integration
-* Choose between Author only setup and Publish instance setup
-* Enable authentication by sending service credentials to the publish instance
-* Provide a custom domain when the default AEM publish host is blocked
-* Confirm the integration by testing with a Content Fragment
+* Create a repository configuration from Administration > Channels > AEM Integration with Create configuration.
+* Configure an Adobe Experience Manager Managed Services repository by entering a repository hostname ending with `adobecqms.net` in the AMS repository hostname field.
+* Choose Author only setup or Publish instance setup for the repository.
+* Set up an authenticated publish instance by enabling Send token to publish instance and pasting a valid Service Credential JSON, and optionally provide a custom domain if your organization cannot reach the default AEM publish host (`publish-XX-XX.adobeaemcloud.com`) to fetch content.
+* Confirm that the integration works by selecting a test Content Fragment in the Content Advisor window, then saving the configuration.
+* Edit or disable a repository integration by accessing the previously created configuration from the AEM Integration menu.
 
 **Glossary:**
 
-* **AEM Integration**: The Administration menu where repository settings are created, edited, or disabled; saves settings per sandbox *(product-specific)*
-* **Author only setup**: A configuration where Journey Optimizer reads Content Fragments from the Adobe Experience Manager author environment only *(product-specific)*
-* **Publish instance setup**: The configuration that turns on publish instance settings, used when the publish instance is authenticated or requires a custom publish domain *(product-specific)*
-* **Send token to publish instance**: An option that includes service credentials with requests to the publish instance *(product-specific)*
-* **Service Credential JSON**: The Adobe Experience Manager service credential pasted for authentication of publish instance requests *(product-specific)*
-* **Content Advisor**: The selector window used to pick the Content Fragment that confirms the integration works *(product-specific)*
+* **AEM Integration** *(product-specific)*: The menu under Administration > Channels where administrators create repository configurations.
+* **Author only setup** *(product-specific)*: The setup in which Journey Optimizer reads Content Fragments from the Adobe Experience Manager author environment only.
+* **Publish instance setup** *(product-specific)*: The setup that turns on publish instance settings.
+* **Send token to publish instance** *(product-specific)*: The setting that, when enabled, includes service credentials with requests to the publish instance.
 
 **Guardrails:**
 
-* AEM Integration saves repository settings per sandbox; each sandbox keeps its own integrations and they do not apply across sandboxes.
-* Only one integration is stored per organization, sandbox, and Adobe Experience Manager repository; saving a new integration for the same combination replaces the previous settings and only the latest configuration is kept.
+* Journey Optimizer stores one integration per organization, sandbox, and Adobe Experience Manager repository. Saving a new integration for that same combination replaces the previous settings, and only the latest configuration is kept.
+* For Adobe Experience Manager as a Cloud Service, saving a new configuration for the same organization, sandbox, and repository replaces the default configuration, which is the publish repository.
 * With Author only setup, replication from author to publish and live publish updates are not supported.
-* For an Adobe Experience Manager Managed Services repository, the AMS repository hostname must end with `adobecqms.net`.
-* Authenticating the publish instance requires enabling Send token to publish instance and pasting a valid Service Credential JSON.
-* When you save with a test Content Fragment selected, validation runs automatically; if validation fails, an error list is displayed so you can fix the configuration.
+
+**Applicability:**
+
+* Repository integrations saved in AEM Integration apply to their own sandbox and do not apply across sandboxes.
 
 **Terminology:**
 
-* Canonical name: AEM Integration — Acronym: n/a — variants: Adobe Experience Manager Configuration, repository configuration
-* Synonyms: "author-only" = "Author only setup"
-* Do not confuse: "Author only setup" (reads Content Fragments from the author environment only) ≠ "Publish instance setup" (uses the publish instance, the default for AEM as a Cloud Service)
+* Canonical name: Adobe Experience Manager — Acronym: AEM — variants: Experience Manager
+* Canonical name: Adobe Experience Manager Managed Service — variants: Adobe Experience Manager Managed Services
 
 **FAQ:**
 
-* **Q: Where are repository settings configured?** — In Administration > Channels > AEM Integration, using Create configuration.
-* **Q: Do repository settings apply across sandboxes?** — No; AEM Integration saves settings per sandbox and they do not apply across sandboxes.
-* **Q: What happens if I save a new configuration for the same repository?** — It replaces the previous settings for that organization, sandbox, and repository, and only the latest configuration is kept.
-* **Q: When do I need Publish instance setup?** — When your publish instance is authenticated or you must use a custom publish domain; otherwise the default publish configuration can be used without changes.
-* **Q: How do I confirm the integration works?** — Pick a Content Fragment in the Content Advisor window and save; validation runs automatically and shows an error list if it fails.
+* **Where are Content Fragments read from by default?** From the Adobe Experience Manager publish repository. Administrators can switch to author-only or adjust publish access in the AEM Integration menu.
+* **What do I do if my publish instance is authenticated?** Select Publish instance setup, enable Send token to publish instance, and paste a valid Service Credential JSON for authentication.
+* **Do I have to change the publish instance settings for an Adobe Experience Manager as a Cloud Service repository?** No. By default, every Adobe Experience Manager as a Cloud Service repository is configured to use the publish instance, and you can continue to the Content Fragment test step without changing these settings. Follow the Publish instance setup steps only if your publish instance is authenticated or you must use a custom publish domain.
+* **What happens when I save with a test Content Fragment selected?** Validation runs automatically. If validation fails, an error list is displayed so you can fix the configuration.
+* **How is the saved configuration used?** Journey Optimizer stores it for that repository in the current sandbox. You can then use that repository and its settings when browsing and selecting content in the Content Advisor selector.
+
+**Related pages:**
+
+* For authoring and selection tasks in Journey Optimizer once the repository is configured: [Work with Experience Manager Content Fragments](/help/using/integrations/aem-fragments.md)
+
+**Personas:**
+
+* **admin:** Can create a repository configuration per sandbox from Administration > Channels > AEM Integration with Create configuration. Can choose Author only setup or Publish instance setup for the repository. Can enable Send token to publish instance and paste a valid Service Credential JSON for authentication. Can optionally provide a custom domain if the organization cannot reach the default AEM publish host to fetch content. The page states that Journey Optimizer stores one integration per organization, sandbox, and Adobe Experience Manager repository, and only the latest configuration is kept. Where: "Configure repositories".
+
+**Onboarding:**
+
+* **Level:** Experienced
+* **First minimal step:** Access Administration > Channels > AEM Integration and select Create configuration.
+* **Success check:** When you save this configuration, Journey Optimizer stores it for that repository in the current sandbox. You can then use that repository and its settings when browsing and selecting content in the Content Advisor selector.
+* **Next:** When the repository is configured, for authoring and selection tasks in Journey Optimizer: [Work with Experience Manager Content Fragments](/help/using/integrations/aem-fragments.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 7b3f420c -->
+<!-- ai-section-version: 1 | source-hash: 362ccba0 -->
