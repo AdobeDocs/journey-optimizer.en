@@ -59,7 +59,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Select an inbound action in the Actions tab of your campaign, or add an Action activity with the Multi action type to your journey, then use the Add action button to add another inbound action.
 * **Success check:** The configuration lists several inbound actions, each with its own content, and all of them are activated simultaneously when the journey or campaign goes live.
-* **Previous:** Create a journey or an action campaign before adding inbound actions: Use the Action activity (building-journeys/journey-action.md); Create an action campaign (campaigns/create-campaign.md); Define the campaign properties (campaigns/campaign-properties.md); Configure the campaign action (campaigns/campaign-action.md)
-* **Next:** Publish the journey or activate the campaign: Publish your journey (building-journeys/publish-journey.md); Review and activate an Action campaign (campaigns/review-activate-campaign.md)
+* **Previous:** Create a journey or an action campaign before adding inbound actions: [Use the Action activity](/help/using/building-journeys/journey-action.md); Create an action campaign (campaigns/create-campaign.md); Define the campaign properties (campaigns/campaign-properties.md); Configure the campaign action (campaigns/campaign-action.md)
+* **Next:** Publish the journey or activate the campaign: [Publish your journey](/help/using/building-journeys/publish-journey.md); Review and activate an Action campaign (campaigns/review-activate-campaign.md)
 
 +++
