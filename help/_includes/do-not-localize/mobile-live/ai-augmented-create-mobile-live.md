@@ -23,7 +23,7 @@ For complete understanding, this information should be combined with the documen
 
 * **API-triggered Marketing**: The campaign type used for audience-based campaigns *(product-specific)*
 * **API-triggered Transactional**: The campaign type used for individual campaigns *(product-specific)*
-* **[!UICONTROL High Throughput]**: An option that should not be enabled for API-triggered Transactional Live activity campaigns *(product-specific)*
+* **High Throughput**: An option that should not be enabled for API-triggered Transactional Live activity campaigns *(product-specific)*
 * **Live activity**: The action chosen in the Actions section, tied to a selected or newly created configuration *(product-specific)*
 * **executionMetadata**: An optional field that attaches custom data to a profile, stored alongside the execution and retrievable from the Live activity feedback dataset *(product-specific)*
 * **Live activity feedback dataset**: The dataset from which stored `executionMetadata` values can be retrieved to match delivery results to your own records *(product-specific)*
@@ -31,7 +31,7 @@ For complete understanding, this information should be combined with the documen
 
 **Guardrails:**
 
-* For API-triggered Transactional campaigns, the **[!UICONTROL High Throughput]** option should not be enabled.
+* For API-triggered Transactional campaigns, the **High Throughput** option should not be enabled.
 * `executionMetadata` is only available for API-triggered Transactional campaigns.
 * `executionMetadata` accepts only string keys and string values; convert any non-string value to a string before sending.
 * `executionMetadata` does not support personalization expressions, so any `{{...}}` expression is treated as literal text rather than resolved.
@@ -50,8 +50,8 @@ For complete understanding, this information should be combined with the documen
 **FAQ:**
 
 * **Q: Which campaign type do I use for Live activities?** — API-triggered Marketing for audience-based campaigns; API-triggered Transactional for individual campaigns.
-* **Q: Should High Throughput be enabled for API-triggered Transactional?** — No; for API-triggered Transactional, the **[!UICONTROL High Throughput]** option should not be enabled.
-* **Q: How do I trigger start, update, or end events after activation?** — Use the provided cURL request as a template, update the sample payload with your specific data, and copy the **[!UICONTROL Campaign ID]** into your payload.
+* **Q: Should High Throughput be enabled for API-triggered Transactional?** — No; for API-triggered Transactional, the **High Throughput** option should not be enabled.
+* **Q: How do I trigger start, update, or end events after activation?** — Use the provided cURL request as a template, update the sample payload with your specific data, and copy the **Campaign ID** into your payload.
 * **Q: What is `executionMetadata` for?** — Attaching your own custom data, such as an order ID, loyalty tier, or region code, to a profile; it is stored alongside the execution and retrievable from the Live activity feedback dataset. It is only available for API-triggered Transactional campaigns.
 * **Q: What are the `executionMetadata` limits?** — Up to 50 key/value pairs per profile with a combined 2 KB size limit; only string keys and values are accepted, and personalization expressions are not resolved. Metadata exceeding the limit is discarded, but the Live activity is still delivered.
 

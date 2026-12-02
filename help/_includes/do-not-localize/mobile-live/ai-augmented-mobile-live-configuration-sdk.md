@@ -13,7 +13,7 @@ For complete understanding, this information should be combined with the documen
 
 **Intents:**
 
-* Import the required modules **[!DNL AEPMessaging]**, **[!DNL AEPMessagingLiveActivity]**, and **[!DNL ActivityKit]**
+* Import the required modules **AEPMessaging**, **AEPMessagingLiveActivity**, and **ActivityKit**
 * Define Live activity attributes conforming to `LiveActivityAttributes`, including `LiveActivityData` and a `ContentState`
 * Register Live activity types with `Messaging.registerLiveActivity()` after SDK initialization
 * Create a widget configuration (`ActivityConfiguration`) for both the Lock Screen and Dynamic Island
@@ -46,7 +46,7 @@ For complete understanding, this information should be combined with the documen
 
 **FAQ:**
 
-* **Q: Which modules must I import?** — **[!DNL AEPMessaging]**, **[!DNL AEPMessagingLiveActivity]**, and **[!DNL ActivityKit]**.
+* **Q: Which modules must I import?** — **AEPMessaging**, **AEPMessagingLiveActivity**, and **ActivityKit**.
 * **Q: What is the minimum iOS version?** — iOS 16.1 or later for basic functionality; iOS 17.2 or later for push-to-start; iOS 18 or later for broadcast channel support.
 * **Q: Which AEP Mobile SDK version is required?** — iOS Messaging 5.11.0 or later.
 * **Q: How do I register Live activity types?** — Use `Messaging.registerLiveActivity()` in your `AppDelegate` after SDK initialization; you can register multiple Live activity types.
@@ -61,7 +61,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Import the AEPMessaging, AEPMessagingLiveActivity, and ActivityKit modules.
 * **Success check:** The app can display real-time Live activity updates on the Lock Screen and Dynamic Island.
-* **Next:** Experiencing issues with token registration, payload alignment, or Live activity delivery: Troubleshoot Live activities (mobile-live/troubleshoot-mobile-live.md)
+* **Next:** Experiencing issues with token registration, payload alignment, or Live activity delivery: [Troubleshoot Live activities](/help/using/mobile-live/troubleshoot-mobile-live.md)
 
 +++
 

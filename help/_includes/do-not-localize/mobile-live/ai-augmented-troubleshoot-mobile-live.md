@@ -9,84 +9,103 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page provides a systematic approach to diagnose why Live activities fail to appear, update, or end even when the API returns HTTP 200, covering profile and token, campaign configuration, payload, and delivery issues for unitary and broadcast use cases on iOS and Android.
+* **TL;DR:** This page explains how to diagnose why Live activities fail to appear, update, or end, covering profile token, campaign configuration, payload, and delivery issues for unitary and broadcast use cases on iOS and Android.
 
 **Intents:**
 
-* Distinguish the unitary (API-triggered Transactional) and broadcast (API-triggered Marketing) debugging paths
-* Verify profile existence and Live activity push token sync (Scenario 1)
-* Validate campaign surface, Activity type, and API payload structure (Scenario 2)
-* Analyze delivery failures via campaign reports and `message.feedback` events (Scenario 3)
-* Diagnose unsynced iOS update tokens (Scenario 4) and check unitary execution status via the GET Message Execution API (Scenario 5)
-* Troubleshoot broadcast payload and audience-freshness issues (Scenarios 6 and 7) and query the feedback dataset directly (Advanced)
+* Verify that the profile exists in Adobe Experience Platform and that the required push token is synced to the profile: a Live activity push token on iOS or the standard FCM registration token on Android.
+* Check the Live activity configuration of the campaign and validate the API payload structure for unitary and broadcast Live activities.
+* Use campaign reports, `message.feedback` profile events, and Assurance to analyze Live activity delivery failures.
+* Verify that the per-instance Live activity update token is synced for iOS unitary update and end events.
+* Check the processing status of a unitary Live activity request with the GET Message Execution API.
+* Investigate production issues or historical delivery by querying the AJO Message Feedback Event Dataset with Adobe Experience Platform Query Service.
 
 **Glossary:**
-* **`pushNotificationDetails`**: The AEP profile attribute used for Android FCM registration-token details, including `appId`, `platform`, and `denylisted` *(product-specific)*
-* **`topic_name`**: The FCM topic subscribed to by target Android devices for broadcast Live activities *(product-specific)*
 
-* **Push-to-start token**: An iOS APNs token used for remote start; registered by the mobile SDK and stored on the AEP profile *(product-specific)*
-* **Update token**: A per-instance APNs token generated when an iOS Live activity starts; required for iOS unitary `update` and `end` events. Android uses the same FCM registration token for start, update, and end; no separate update token is required *(product-specific)*
-* **`input-push-channel`**: A unique channel identifier created on the Apple Developer Portal for iOS broadcast Live activities *(product-specific)*
-* **`liveActivityData`**: A required property on the Adobe SDK `LiveActivityAttributes` protocol; the iOS examples include `liveActivityID` for unitary or `channelID` for broadcast *(product-specific)*
-* **`channelID`**: The value in `liveActivityData.channelID`; must exactly match `input-push-channel` for iOS broadcasts *(product-specific)*
-* **attributeType / attributes-type**: The name of the Swift `ActivityAttributes` struct; stored as `attributeType` (camelCase) on the profile and sent as `attributes-type` (hyphenated) in APS JSON — the same value in different representations *(product-specific)*
-* **`liveActivityPushNotificationDetails`**: The AEP profile attribute that stores a device's push-to-start token, `appId`, `platform`, and `attributeType` *(product-specific)*
-* **APS payload**: The iOS JSON structure sent under `context.requestPayload.aps`, containing the event, `content-state`, and control fields; `attributes` includes the iOS struct fields for start events *(product-specific)*
-* **Assurance**: A debugging tool limited to test devices connected during an active session; use dataset queries for production end-user diagnostics *(product-specific)*
-* **`topic_name`** (Android): The shared FCM topic through which subscribed devices receive broadcast events; the Android equivalent of iOS `input-push-channel`
-* **`notification_id`** (Android): Client-generated identifier for a Live activity instance; keep it unchanged across start, update, and end events to target the same instance
-* **`timestamp`** (Android): Message ordering key, expressed in epoch seconds
-* **`when`** (Android): Optional notification display time, expressed in epoch seconds; it does not control message ordering
-* **`dismiss_after`** (Android): Used only for end events; specifies how many seconds the completed Live activity remains visible before removal
+* **Live activity update token:** A unique token that iOS generates for a specific Live activity instance when the Live activity starts on a device. It is required for sending updates to the Live activity and for ending the Live activity remotely. The `liveActivity.updateToken` event carries it.
+* **`liveActivityData`:** A property required by the Adobe SDK `LiveActivityAttributes` protocol, which extends iOS `ActivityAttributes`. It must be included in all implementations. *(product-specific)*
+* **`input-push-channel`:** For iOS broadcast Live activities, a unique identifier for a specific broadcast instance. It must exactly match the `channelID` in `liveActivityData`, and it must be created for the `appID` in the Apple Developer Portal.
+* **`topic_name`:** For Android broadcast Live activities, the FCM topic subscribed to by the target devices.
+* **`executionId`:** The message ID returned in the trigger response, used with the GET Message Execution API. For unitary executions, it is prefixed with `HUOC-`. *(product-specific)*
+* **Style provider:** On Android, the app's style provider determines how `content_state` values render in the Live activity notification.
 
 **Guardrails:**
-* Android audience membership does not subscribe a device to the FCM topic; verify topic subscription separately from audience evaluation.
 
-* Use API-triggered Transactional campaigns for unitary Live activities and API-triggered Marketing campaigns for broadcasts.
-* The **High Throughput** option must not be enabled, since it is incompatible with Live activity.
-* Assurance sessions are for test and QA devices only; end-user production devices are not connected to Assurance.
-* Android: unitary Live activities use the same regular FCM push token to start, update, and end, and no separate activity tokens are required; broadcast events reach subscribed devices through the shared FCM topic identified by `topic_name`.
-* Android `timestamp` must strictly increase for every event with the same `notification_id` (or `topic_name` for broadcasts); updates are displayed only if their timestamp is newer than the last processed value, and older or equal timestamps are ignored.
-* Android `action_type` / `action_uri` are not read by the current Android SDK.
-* iOS requirements: a physical iOS device on iOS 16.1 or later; the Xcode Simulator supports local start only (remote push via APNs is not supported on Simulator); remote start from Assurance requires iOS 17.1 or later, a valid push-to-start token, and a valid channel configuration; Adobe Experience Platform Mobile SDK 5.11.0 or later.
-* Batch audiences may be up to 24 hours stale (batch evaluation, once daily); this audience-freshness risk is not applicable to unitary use cases.
-* The first time a Live activity starts on a device, iOS shows a one-time permission prompt; the user must tap "Allow" for update tokens to be generated and synced.
-* For iOS broadcasts, `input-push-channel` must exactly match `liveActivityData.channelID`; a mismatch causes delivery failures.
-* For iOS, a `feedbackStatus` of `sent` confirms hand-off to APNs only, not device rendering; device-side failures and the 8-hour Live activity duration limit are not observable from the dataset.
+* Keep High Throughput disabled for the Live activity campaign: it is incompatible with Live activities.
+* The 8-hour Live activity duration limit applies to iOS only, not Android.
+* On iOS, `timestamp` must always be the current Unix epoch time in seconds, for `start`, `update`, and `end` events. A stale or reused timestamp causes update and end requests to fail or be ignored by the device.
+* On iOS, the optional `dismissal-date` must be a future timestamp, later than `timestamp`.
+* On Android, `timestamp` is in epoch seconds and must strictly increase for each event targeting the same instance or broadcast topic. Older or equal timestamps are ignored.
+* For Android broadcasts, a missing or empty `topic_name` is rejected as malformed.
+* Batch audiences are evaluated once per day, and the audience snapshot may be up to 24 hours old.
+* The AJO Message Feedback Event Dataset stores only ECID in its `identityMap`.
+
+**Prerequisites and permissions:**
+
+* iOS app: iOS 16.1+, `NSSupportsLiveActivities` set to `YES` in `Info.plist`, and `ActivityAttributes` properly implemented.
+* iOS Mobile SDK integration: Adobe Experience Platform Mobile SDK (messaging SDK 5.11.0+), with `Messaging.registerLiveActivities` implemented and called with the Live activity push token.
+* Android app: Android 16.1 (API level 36.1) or later with `targetSdk` set to `36`, the `POST_NOTIFICATIONS` and `POST_PROMOTED_NOTIFICATIONS` permissions granted, and the notification channel used by the Live activity created.
+* Android Mobile SDK integration: Adobe Experience Platform Mobile SDK with Messaging and the Live Activities extension, with the FCM registration token forwarded to the SDK using `MobileCore.setPushIdentifier(token)`.
+* Campaign type: API-triggered Transactional for unitary Live activities, API-triggered Marketing for broadcast Live activities.
+* For iOS update tokens to be generated and synced, the user must tap "Allow" on the system prompt that iOS displays the first time a Live activity starts on a device. This is a one-time permission per app.
+* Dataset queries require SQL access to Journey Optimizer datasets via Adobe Experience Platform Query Service.
+
+**Applicability:**
+
+* Scenario 1 (profile or push token issues), Scenario 2 (campaign configuration and payload issues) and Scenario 3 (delivery failures and error analysis): apply to both unitary and broadcast use cases.
+* Scenario 4 (Live activity update token not synced): applies to unitary use cases only, and to iOS only.
+* Scenario 5 (checking execution status via the API): applies to unitary use cases only.
+* Scenario 6 (broadcast campaign configuration and payload issues) and Scenario 7 (profile not in audience or stale audience snapshot): apply to broadcast use cases only.
+* For broadcasts on iOS, profile-token checks apply to remote start events, not to channel-based update or end events.
+* The dataset queries apply to both iOS and Android.
 
 **Terminology:**
 
-* Canonical name: API Triggered Campaign — Acronym: n/a — campaign types used for Live activities: API-triggered Transactional (unitary), API-triggered Marketing (broadcast)
-* Synonyms: "attributeType" = "attributes-type" (the same value; camelCase on the profile, hyphenated in APS JSON)
-* Do not confuse: `input-push-channel` (in the iOS APS payload) ≠ `liveActivityData.channelID` (in the iOS attributes); their values must match for broadcasts.
-* Do not confuse: "Push-to-start token" (starts an iOS Live activity, stored on the profile) ≠ "Update token" (updates or ends an iOS unitary instance, per instance)
-* Do not confuse: "Unitary" (API-triggered Transactional, individual profile) ≠ "Broadcast" (API-triggered Marketing, audience segment)
-* Do not confuse: execution statuses "`PENDING`" ≠ "`INPROGRESS`" ≠ "`COMPLETED`" ≠ "`FAILED`"
-* Do not confuse: `feedbackStatus` "`sent`" ≠ "`error`" ≠ "`exclude`" ≠ "`delay`"
-* Do not confuse: "`timestamp`" (iOS: the current Unix epoch time in seconds for every call; Android: the ordering key that must strictly increase per `notification_id` or `topic_name`) ≠ "`when`" (Android: optional notification display time that does not control ordering)
-* Do not confuse: `la_event` value "`remotestart`" (recorded in the dataset for initial delivery) ≠ "`start`" (the `event` field value in the payload)
+* Canonical name: Adobe Experience Platform — Acronym: AEP
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
+* Canonical name: Apple Push Notification service — Acronym: APNs
+* Do not confuse: `liveActivityPushNotificationDetails` (iOS profile token details, with an `attributeType` field) ≠ `pushNotificationDetails` (used by Android instead; does not require an `attributeType` field).
+* Do not confuse: `dismissal-date` (iOS, Unix epoch time in seconds) ≠ `dismiss_after` (Android, a number of seconds the completed Live activity remains visible: a duration, not an epoch timestamp).
+* Do not confuse: `timestamp` (Android, epoch seconds, must strictly increase for each event targeting the same instance or broadcast topic) ≠ `when` (Android, optional, the notification's displayed time in epoch seconds; it does not control message ordering).
 
 **FAQ:**
 
-* **Q: Why does the API return 200 OK but the Live activity does not appear?** — A successful response (200 OK) does not guarantee the Live activity appears; the delivery can fail at multiple points, from API request validation through device rendering, so work through Scenarios 1 to 3.
-* **Q: Can I use Assurance for production end-user devices?** — No; Assurance sessions are for test and QA devices only. For production diagnostics, use the dataset queries.
-* **Q: Why do update and end calls fail after the Live activity started?** — The per-instance update token may not be synced; the user must have tapped "Allow" on the one-time permission prompt for update tokens to be generated (Scenario 4).
-* **Q: How do I check execution status programmatically?** — Use the GET Message Execution API; for unitary executions the `executionId` is prefixed with `HUOC-`, and the `status` field returns `PENDING`, `INPROGRESS`, `COMPLETED`, or `FAILED`.
-* **Q: What does a `feedbackStatus` of `sent` mean on iOS?** — It confirms Journey Optimizer successfully handed the notification to APNs; it does not confirm that the Live activity was rendered on the device.
-* **Q: Why are some audience members not receiving a broadcast?** — The profile may not be in the audience, or a batch audience snapshot may be up to 24 hours stale; trigger on-demand evaluation or ensure a streaming update occurs (Scenario 7).
+* **Does an accepted trigger API request confirm that the Live activity was delivered?** No. Acceptance of the request (HTTP 202 on Android) does not confirm delivery or device rendering.
+* **What does a `feedbackStatus` of `sent` mean?** Journey Optimizer handed the notification to the push provider (APNs on iOS, FCM on Android). It does not confirm that the Live activity was rendered on the device.
+* **Why does an iOS unitary Live activity start but not update or end?** A possible cause is that the per-instance Live activity update token has not synced to Adobe's system. If the user taps "Do not Allow" on the iOS system prompt, no update tokens are created and update and end requests fail.
+* **Does Android require a separate update token?** No. Android uses the same FCM registration token for the start, update, and end events. To update or end an activity, change `event_type` while keeping `notification_id` unchanged.
+* **Why do some audience profiles not receive the broadcast?** This typically occurs when the profile is not a member of the audience linked to the campaign, when the audience is a batch audience with an outdated snapshot, or when the profile's push-token details were updated recently and are not reflected in the audience snapshot yet. Audience membership does not subscribe an Android device to the FCM topic.
+* **Which `la_event` value does the dataset record for the initial delivery event?** The dataset records `remotestart`, not `start`, for initial delivery events.
+
+**Troubleshooting:**
+
+* Profile not found in Customer > Profiles: the profile does not exist or ingestion has not completed. Create the profile or wait for ingestion to complete before triggering the Live activity.
+* No `liveActivity.pushToStart` events found (iOS): the app is not calling `Messaging.registerLiveActivities` correctly. Fix the SDK integration.
+* `liveActivityPushNotificationDetails` (iOS) or `pushNotificationDetails` (Android) missing on the profile: the token has not synced yet. After confirming token registration in Assurance, wait 5-10 minutes, then re-check.
+* `liveActivity.updateToken` event not found in the profile (iOS): the event may not have been ingested to the profile yet. Wait 5-10 minutes and re-check; if it is still missing after 15 minutes, there may be an event ingestion issue.
+* No `message.feedback` event found: the push notification may not have been attempted. Check whether the profile was excluded in the campaign report.
+* `input-push-channel` does not match `channelID` (iOS broadcast): the Live activity will not start. Make sure that both values are identical.
+* Changed `notification_id` (Android): the update or end event does not target the original notification. Keep the ID unchanged throughout the lifecycle.
+* `DATATYPE_MISMATCH` error in a dataset query: string functions such as `LIKE` were used on `identityMap`, which is a structured MAP type. Use the array and struct accessor syntax.
+
+**Best practices:**
+
+* In iOS payloads, `requestId` is an optional field, recommended as a unique identifier for tracking.
+
+**Related pages:**
+
+* For more payload examples, including Android broadcast payload examples: [Create Live activities](/help/using/mobile-live/create-mobile-live.md)
+* To learn more about the Live activity campaign report: [Live activity campaign report page](/help/using/reports/campaign-global-report-cja-activity.md)
 
 **Personas:**
 
-* **marketer:** Can open the Reports button on a Live activity Campaign and select View all time report to check Sending Statistics metrics. Can review the Live activity lifecycle section for Remote starts, Updates, Ends, and Totals count figures. The page states that if Send errors are greater than 0, check the Error Reasons table. Where: "Check campaign reports".
+* **marketer:** Can open the Live activity campaign report and select View all time report. Can check the Sending Statistics metrics to understand delivery success. Can check the Error Reasons table when Send errors is greater than 0. Can check the Excluded Reasons table when Send exclusions is greater than 0. Can review the Live activity lifecycle section of the report. The page states that High Throughput is incompatible with Live activities. Where: "Check campaign reports".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** Navigate to Customer, then Profiles, in Journey Optimizer to search for a profile using the namespace and identity value from the API request.
-* **Success check:** The profile is found, and you can continue with the token checks for your platform.
-* **Previous:** Creating the Live activity message before triggering it: Create a Live activity message (mobile-live/create-mobile-live.md)
-* **Next:** Learning more about Live activity campaign reporting metrics: Campaign Live activity report (reports/campaign-global-report-cja-activity.md)
+* **First minimal step:** In Journey Optimizer, navigate to Customer > Profiles and search using the namespace and identity value from your API request.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: b489cefe -->
+<!-- ai-section-version: 1 | source-hash: fdea19c8 -->

@@ -54,7 +54,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Set up your environment by creating a mobile configuration.
 * **Success check:** You can start measuring the impact of your Live activity with built-in reports.
-* **Next:** Integrate with the Adobe Experience Platform Mobile SDK to enable real-time, dynamic updates on the Lock Screen and Dynamic Island: Configure the Live activities channel (mobile-live/mobile-live-configuration-sdk.md); Use API-triggered campaigns in Journey Optimizer to start your Live activity: Create a Live activity message (mobile-live/create-mobile-live.md)
+* **Next:** Integrate with the Adobe Experience Platform Mobile SDK to enable real-time, dynamic updates on the Lock Screen and Dynamic Island: [Configure the Live activities channel](/help/using/mobile-live/mobile-live-configuration-sdk.md); Use API-triggered campaigns in Journey Optimizer to start your Live activity: [Create a Live activity message](/help/using/mobile-live/create-mobile-live.md)
 
 +++
 

@@ -79,7 +79,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Create a widget extension in your Xcode project and implement the ActivityConfiguration.
 * **Success check:** You can track delivery rates, failures, and engagement metrics in your campaign analytics.
-* **Next:** For detailed steps to build the widget extension and ActivityConfiguration for Live activities: Configure the Live activities channel (mobile-live/mobile-live-configuration-sdk.md); To track delivery rates, failures, and engagement metrics for a Live activity campaign: Campaign Live activity report (reports/campaign-global-report-cja-activity.md)
+* **Next:** For detailed steps to build the widget extension and ActivityConfiguration for Live activities: [Configure the Live activities channel](/help/using/mobile-live/mobile-live-configuration-sdk.md); To track delivery rates, failures, and engagement metrics for a Live activity campaign: [Campaign Live activity report](/help/using/reports/campaign-global-report-cja-activity.md)
 
 +++
 
