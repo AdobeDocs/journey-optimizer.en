@@ -54,7 +54,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Review the audit logs that record user actions on Journey Optimizer resources.
 * **Success check:** Each action is recorded with metadata in audit logs, accessible in Adobe Experience Platform.
-* **Previous:** Grant the View User Activity Log permission before viewing and exporting audit logs: Journey Optimizer built-in Roles (administration/ootb-product-profiles.md)
+* **Previous:** Grant the View User Activity Log permission before viewing and exporting audit logs: [Journey Optimizer built-in Roles](/help/using/administration/ootb-product-profiles.md)
 
 +++
 
