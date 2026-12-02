@@ -832,7 +832,7 @@ For update and end events to work, the following must occur:
    * Check the `liveActivityID` matches your Live activity instance.
    * Confirm the `activityType` matches your `attributes-type`.
 
-1. If event is not found:
+1. If the event is not found:
  
    * The update token was not generated or captured by the SDK.
    * Check whether the user granted Live activity permissions.
@@ -855,7 +855,7 @@ For update and end events to work, the following must occur:
    * Confirm the `token` and `liveActivityID` are present.
    * Ensure the `activityType` is correct.
 
-1. If event is not found in profile:
+1. If the event is not found in the profile:
 
    * The update token event may not have been ingested to the profile yet.
    * Wait 5-10 minutes and re-check.
@@ -873,8 +873,8 @@ For update and end events to work, the following must occur:
    * Push notification sent to APNs.
    * Response from APNs (success or error).
    * Delivery confirmation.
-1. If APNs delivery event is present: The push notification was sent. If the device still does not update, the issue may be on the device side (app not handling the push, network issues, etc.).
-1. If APNs delivery event is missing: The update token may not be properly stored or associated with the profile in Adobe's system.
+1. If the APNs delivery event is present: The push notification was sent. If the device still does not update, the issue may be on the device side (app not handling the push, network issues, etc.).
+1. If the APNs delivery event is missing: The update token may not be properly stored or associated with the profile in Adobe's system.
 1. If error events are present: Inspect the error details for specific failure reasons (invalid token, APNs rejected, etc.).
 
 +++
@@ -1395,7 +1395,7 @@ Follow the appropriate troubleshooting steps based on the evaluation method:
 
 1. Enable the **Show system datasets** toggle, and open **AJO Message Feedback Event Dataset**. 
 
-Note the exact table name shown on the detail page. The queries below use `ajo_message_feedback_event_dataset`,  replace it with your actual table name if it differs. For the fields of this dataset, see the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}.
+Note the exact table name shown on the detail page. The queries below use `ajo_message_feedback_event_dataset`, replace it with your actual table name if it differs. For the fields of this dataset, see the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}.
 
 ### Query by Live activity ID
 
