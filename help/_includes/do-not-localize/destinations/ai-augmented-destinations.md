@@ -64,8 +64,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Create and configure the Facebook Custom Audiences destination in Adobe Experience Platform by selecting the People lists option from the filters pane and selecting Configure new destination.
 * **Success check:** Journey Optimizer reports show the number of profiles processed by the Destination action. Facebook-specific metrics, such as delivery or audience performance, are not in these reports and are viewed in Facebook reporting.
-* **Previous:** Start your journey with an Event activity before adding the Action activity: Event (building-journeys/general-events.md); Start your journey with a Read Audience activity before adding the Action activity: Read Audience (building-journeys/read-audience.md)
-* **Next:** After configuring the Destinations action, complete the remaining configuration of your journey: journey (building-journeys/journey-gs.md); After configuring the Destinations action, complete the remaining configuration of your campaign: campaign (campaigns/create-campaign.md)
+* **Previous:** Start your journey with an Event activity before adding the Action activity: [Event](/help/using/building-journeys/general-events.md); Start your journey with a Read Audience activity before adding the Action activity: [Read Audience](/help/using/building-journeys/read-audience.md)
+* **Next:** After configuring the Destinations action, complete the remaining configuration of your journey: [journey](/help/using/building-journeys/journey-gs.md); After configuring the Destinations action, complete the remaining configuration of your campaign: [campaign](/help/using/campaigns/create-campaign.md)
 
 +++
 
