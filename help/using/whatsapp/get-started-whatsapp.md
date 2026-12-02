@@ -91,7 +91,7 @@ The following limitations apply to the WhatsApp channel:
 
 * Note that automated or predefined response messages are not yet supported.
 
-* Starting April 2025, delivery of all marketing template messages to WhatsApp users who have a United States phone number (a number composed of a +1 dialing code and a US area code) has been temporally suspended. [Learn more in Meta documentation](https://developers.facebook.com/docs/whatsapp/cloud-api/guides/send-message-templates#per-user-marketing-template-message-limits)
+* Starting April 2025, delivery of all marketing template messages to WhatsApp users who have a United States phone number (a number composed of a +1 dialing code and a US area code) has been temporarily suspended. [Learn more in Meta documentation](https://developers.facebook.com/docs/whatsapp/cloud-api/guides/send-message-templates#per-user-marketing-template-message-limits)
 
 * The native integration functionality does not allow integration with third-party Business Service Provider (BSP).
 

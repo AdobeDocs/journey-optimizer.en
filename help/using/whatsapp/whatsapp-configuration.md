@@ -95,7 +95,7 @@ These steps must be performed by an Adobe Journey Optimizer [System Administrato
 
 1. Select the **Sender name** used to send your WhatsApp messages.
 
-1. Your phone number settings is automatically filled:
+1. Your phone number settings are automatically filled:
 
     * **Quality Rating**: reflects customer feedback on messages sent in the past 24 hours.
         * Green: High quality
@@ -106,7 +106,7 @@ These steps must be performed by an Adobe Journey Optimizer [System Administrato
 
     * **Throughput**: indicates the rate at which your phone number can send messages.
 
-1. Click **[!UICONTROL Submit]** when you finished the configuration of your API credentials.
+1. Click **[!UICONTROL Submit]** when you have finished the configuration of your API credentials.
 
 After creating and configuring your API credential, you now need to create your Webhook for WhatsApp messages. [Learn more](#whatsapp-webhook)
 
@@ -191,7 +191,7 @@ Meta allows only one webhook, callback URL, and Verify Token per **WhatsApp Busi
 -->
 1. Click ![add](assets/do-not-localize/Smock_AddCircle_18_N.svg) to add additional **[!UICONTROL Inbound keyword]**.
 
-1. Click **[!UICONTROL Submit]** when you finished the configuration of your WhatsApp Webhook.
+1. Click **[!UICONTROL Submit]** when you have finished the configuration of your WhatsApp Webhook.
 
 1. In the **[!UICONTROL Webhooks]** menu, click the ![bin icon](assets/do-not-localize/Smock_Delete_18_N.svg) to delete your WhatsApp Webhook.
 
@@ -217,7 +217,7 @@ Now that your Webhook is configured, you can create your WhatsApp configuration.
 
     >[!NOTE]
     >
-    > Names must begin with a letter (A-Z). It can only contain alpha-numeric characters. You can also use underscore `_`, dot`.` and hyphen `-` characters.
+    > Names must begin with a letter (A-Z). They can only contain alpha-numeric characters. You can also use underscore `_`, dot `.` and hyphen `-` characters.
 
 1. Select **[!DNL WhatsApp]** as your channel.
 
@@ -229,7 +229,7 @@ Now that your Webhook is configured, you can create your WhatsApp configuration.
 
     ![](assets/whatsapp-config-3.png){width=80%}
 
-1. Enter the **[!UICONTROL Sender Phone Number]** ​you want to use for your communications. Do not include a '+' sign before the number, as this can prevent the opt-out flow from working correctly.
+1. Enter the **[!UICONTROL Sender Phone Number]** you want to use for your communications. Do not include a '+' sign before the number, as this can prevent the opt-out flow from working correctly.
 
 1. Use the **[!UICONTROL WhatsApp Execution Field]** to select amongst the profile attributes the phone number that you want to use in priority if several numbers are available in the database. [Learn more](../configuration/primary-email-addresses.md#override-execution-address-channel-config)
 
