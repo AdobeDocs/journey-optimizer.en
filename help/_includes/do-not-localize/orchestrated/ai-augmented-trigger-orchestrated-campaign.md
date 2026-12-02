@@ -61,8 +61,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Open the schedule configuration and select Triggered by a signal.
 * **Success check:** In the Tasks tab of the campaign logs, you can access the event variables passed in the trigger signal.
-* **Previous:** Opening the schedule configuration to set up the Orchestrated campaign: Create and schedule Orchestrated campaigns with Journey Optimizer (orchestrated/create-orchestrated-campaign.md); Adding and connecting activities on the campaign canvas: Create Orchestrated campaigns with Adobe Journey Optimizer (orchestrated/orchestrate-activities.md)
-* **Next:** Using signal parameters as variables in targeting, conditions, or expressions: Use variables in Orchestrated campaigns (orchestrated/variables-orchestrated-campaigns.md); Publishing and monitoring the campaign after testing it: Start and monitor Orchestrated campaigns with Adobe Journey Optimizer (orchestrated/start-monitor-campaigns.md)
+* **Previous:** Opening the schedule configuration to set up the Orchestrated campaign: [Create and schedule Orchestrated campaigns with Journey Optimizer](/help/using/orchestrated/create-orchestrated-campaign.md); Adding and connecting activities on the campaign canvas: [Create Orchestrated campaigns with Adobe Journey Optimizer](/help/using/orchestrated/orchestrate-activities.md)
+* **Next:** Using signal parameters as variables in targeting, conditions, or expressions: [Use variables in Orchestrated campaigns](/help/using/orchestrated/variables-orchestrated-campaigns.md); Publishing and monitoring the campaign after testing it: [Start and monitor Orchestrated campaigns with Adobe Journey Optimizer](/help/using/orchestrated/start-monitor-campaigns.md)
 
 +++
 

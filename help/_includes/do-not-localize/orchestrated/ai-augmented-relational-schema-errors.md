@@ -120,15 +120,14 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Files and formats and Identity errors, see also: Guardrails and limitations (orchestrated/guardrails.md)
-* DDL upload and relationships: Create relational schemas using a DDL file (orchestrated/file-upload-schema.md)
-* Primary key, version descriptor, and dataset enablement: Create relational schemas manually (orchestrated/manual-schema.md)
-* Change data capture: Ingest data (orchestrated/ingest-data.md)
-* Overview of data modeling: Data modeling overview (orchestrated/gs-schemas.md)
-* Other error code prefixes: Error codes reference (building-journeys/error-codes-reference.md)
-* Permissions for 403 errors: Built-in Roles (administration/ootb-permissions.md)
-* Support options when an error persists: Getting support (building-journeys/error-codes-reference.md)
-* Contacting Adobe Support: Support ticket guidelines (start/user-interface.md)
+* Files and formats and Identity errors, see also: [Guardrails and limitations](/help/using/orchestrated/guardrails.md)
+* DDL upload and relationships: [Create relational schemas using a DDL file](/help/using/orchestrated/file-upload-schema.md)
+* Primary key, version descriptor, and dataset enablement: [Create relational schemas manually](/help/using/orchestrated/manual-schema.md)
+* Change data capture: [Ingest data](/help/using/orchestrated/ingest-data.md)
+* Overview of data modeling: [Data modeling overview](/help/using/orchestrated/gs-schemas.md)
+* Other error code prefixes: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
+* Permissions for 403 errors: [Built-in Roles](/help/using/administration/ootb-permissions.md)
+* Contacting Adobe Support: [Support ticket guidelines](/help/using/start/user-interface.md)
 
 **Personas:**
 
@@ -139,8 +138,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Note the error code, the message, the request ID, and the campaign, journey, or activity concerned, and keep the logs or screenshots.
 * **Success check:** The message states the orchestrated campaign extension is already enabled on the dataset, so you can continue by ingesting data into it.
-* **Previous:** Creating relational schemas using a DDL file or Excel template: Configuration steps (orchestrated/file-upload-schema.md); Creating relational schemas manually: Configuration steps (orchestrated/manual-schema.md)
-* **Next:** After the orchestrated campaign extension is enabled on the dataset: Configuration steps (orchestrated/ingest-data.md)
+* **Previous:** Creating relational schemas using a DDL file or Excel template: [Configuration steps](/help/using/orchestrated/file-upload-schema.md); Creating relational schemas manually: [Configuration steps](/help/using/orchestrated/manual-schema.md)
+* **Next:** After the orchestrated campaign extension is enabled on the dataset: [Configuration steps](/help/using/orchestrated/ingest-data.md)
 
 +++
 

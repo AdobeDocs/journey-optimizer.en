@@ -92,15 +92,14 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Campaign logs, test, lifecycle, and Back to draft: Start and monitor the campaign (orchestrated/start-monitor-campaigns.md)
-* Activity limits: Guardrails and limitations (orchestrated/guardrails.md)
-* Questions about Orchestrated campaigns: Orchestrated campaigns FAQ (orchestrated/orchestrated-campaigns-faq.md)
-* Permissions: Built-in permissions (administration/ootb-permissions.md)
-* Signals and chained campaigns: Trigger Orchestrated campaigns using a signal (orchestrated/trigger-orchestrated-campaign.md)
-* Date field of the Incremental query activity (CJMOC-5027-400): Incremental query (orchestrated/activities/incremental-query.md)
-* Other error code prefixes: Error codes reference (building-journeys/error-codes-reference.md)
-* Support options when an error persists: Getting support (building-journeys/error-codes-reference.md)
-* Contacting Adobe Support: contact Adobe Support (start/user-interface.md)
+* Campaign logs, test, lifecycle, and Back to draft: [Start and monitor the campaign](/help/using/orchestrated/start-monitor-campaigns.md)
+* Activity limits: [Guardrails and limitations](/help/using/orchestrated/guardrails.md)
+* Questions about Orchestrated campaigns: [Orchestrated campaigns FAQ](/help/using/orchestrated/orchestrated-campaigns-faq.md)
+* Permissions: [Built-in permissions](/help/using/administration/ootb-permissions.md)
+* Signals and chained campaigns: [Trigger Orchestrated campaigns using a signal](/help/using/orchestrated/trigger-orchestrated-campaign.md)
+* Date field of the Incremental query activity (CJMOC-5027-400): [Incremental query](/help/using/orchestrated/activities/incremental-query.md)
+* Other error code prefixes: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
+* Contacting Adobe Support: [contact Adobe Support](/help/using/start/user-interface.md)
 
 **Personas:**
 
@@ -111,8 +110,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Open the campaign logs to find the activity concerned by the error.
 * **Success check:** The campaign logs and the alerts on the canvas show the error code and the message.
-* **Previous:** Adding activities to the canvas before testing the campaign: Create Orchestrated campaigns with Adobe Journey Optimizer (orchestrated/orchestrate-activities.md); Scheduling the campaign before it runs: Create and schedule Orchestrated campaigns with Journey Optimizer (orchestrated/create-orchestrated-campaign.md)
-* **Next:** Monitoring the campaign after fixing the error: Start and monitor Orchestrated campaigns with Adobe Journey Optimizer (orchestrated/start-monitor-campaigns.md); Checking the activity limits and other guardrails: Orchestrated campaigns guardrails and limitations (orchestrated/guardrails.md)
+* **Previous:** Adding activities to the canvas before testing the campaign: [Create Orchestrated campaigns with Adobe Journey Optimizer](/help/using/orchestrated/orchestrate-activities.md); Scheduling the campaign before it runs: [Create and schedule Orchestrated campaigns with Journey Optimizer](/help/using/orchestrated/create-orchestrated-campaign.md)
+* **Next:** Monitoring the campaign after fixing the error: [Start and monitor Orchestrated campaigns with Adobe Journey Optimizer](/help/using/orchestrated/start-monitor-campaigns.md); Checking the activity limits and other guardrails: [Orchestrated campaigns guardrails and limitations](/help/using/orchestrated/guardrails.md)
 
 +++
 

@@ -41,7 +41,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To use defined global variables in rules and Test conditions: Use variables in Orchestrated campaigns (orchestrated/variables-orchestrated-campaigns.md)
+* To use defined global variables in rules and Test conditions: [Use variables in Orchestrated campaigns](/help/using/orchestrated/variables-orchestrated-campaigns.md)
 
 **Personas:**
 
@@ -52,7 +52,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Open the Orchestrated campaign.
 * **Success check:** The variable becomes available to use in rules and Test conditions.
-* **Next:** Use the defined global variables in rules and Test conditions: Use variables in Orchestrated campaigns (orchestrated/variables-orchestrated-campaigns.md)
+* **Next:** Use the defined global variables in rules and Test conditions: [Use variables in Orchestrated campaigns](/help/using/orchestrated/variables-orchestrated-campaigns.md)
 
 +++
 
