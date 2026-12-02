@@ -198,6 +198,10 @@ To set capping rules for the decision item, follow the steps detailed below.
 
     +++
 
+    >[!IMPORTANT]
+    >
+    >If you use the Adobe Experience Platform Web SDK to render offers on your web pages, impression and click events are not collected automatically. Your implementation must send `decisioning.propositionDisplay` and `decisioning.propositionInteract` events and include the tracking token in each event payload. [Learn how to configure data collection](data-collection/schema-requirement.md)
+
 1. Use the **[!UICONTROL Capping scope]** section to define how the capping rule applies across placements. [Learn more about placements](placements.md#about)
 
     ![Capping scope section showing Offer level, Each placement, and Specific placement radio options](assets/item-capping-scope.png){width="70%"}
@@ -265,6 +269,8 @@ To set capping rules for the decision item, follow the steps detailed below.
 1. You can create up to 10 rules for a single decision item. To do so, click the **[!UICONTROL Create capping]** button and repeat the steps above.
 
     ![Decision item showing multiple capping rules listed with a Create capping button to add more](assets/item-capping-rules.png)
+
+To follow an end-to-end example of impression-based capping on a web page, see the [frequency capping tutorial](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/frequency-capping-in-ajod/introduction){target="_blank"}.
 
 <!--
 * Identifying how many times a given customer has been shown a decision item. 

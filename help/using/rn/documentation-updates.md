@@ -33,6 +33,8 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## December 2026 {#december-2026}
 
+* The **Create your first decision item** page now clarifies that impression and click events are not collected automatically when you render offers on web pages with the Adobe Experience Platform Web SDK. [Read more](../experience-decisioning/items.md#capping)
+
 * The **Audience activation in Journey Optimizer** page now includes a table that shows where you can use each audience type, and states that Data Distiller audiences are not supported. [Read more](../audience/target-audiences.md#audience-types)
 
 * The **Create your first decision item** page now explains that daily capping works only when the journey or campaign uses the highest priority identity namespace defined in the sandbox. [Read more](../experience-decisioning/items.md#capping)
