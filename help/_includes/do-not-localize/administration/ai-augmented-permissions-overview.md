@@ -56,7 +56,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Learn more about the available built-in roles on this page.
-* **Next:** Learn more about the available built-in roles: Journey Optimizer built-in Roles (administration/ootb-product-profiles.md); Learn more about permission levels: Permission levels (administration/high-low-permissions.md)
+* **Next:** Learn more about the available built-in roles: [Journey Optimizer built-in Roles](/help/using/administration/ootb-product-profiles.md); Learn more about permission levels: [Permission levels](/help/using/administration/high-low-permissions.md)
 
 +++
 <!-- ai-accordion-version: 1 | source-hash: d4984095 | related: administration/object-based-access.md -->

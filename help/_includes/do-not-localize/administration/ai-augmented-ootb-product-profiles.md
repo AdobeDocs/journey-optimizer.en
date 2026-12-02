@@ -54,7 +54,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Explore the built-in roles and the permissions each one includes.
-* **Next:** Building a custom role from individual permissions: Built-in Roles (administration/ootb-permissions.md)
+* **Next:** Building a custom role from individual permissions: [Built-in Roles](/help/using/administration/ootb-permissions.md)
 
 +++
 <!-- ai-accordion-version: 1 | source-hash: b07363a6 -->

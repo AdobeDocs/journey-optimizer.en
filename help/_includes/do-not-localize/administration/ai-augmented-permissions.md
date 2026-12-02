@@ -51,8 +51,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Navigate to the Roles tab in the Permissions product and select the desired role.
 * **Success check:** The user receives an email redirecting them to your instance.
-* **Previous:** Choosing which built-in role to assign before completing the assignment: Journey Optimizer built-in Roles (administration/ootb-product-profiles.md)
-* **Next:** Assigning sandboxes to a newly created role: Use and assign sandboxes (administration/sandboxes.md)
+* **Previous:** Choosing which built-in role to assign before completing the assignment: [Journey Optimizer built-in Roles](/help/using/administration/ootb-product-profiles.md)
+* **Next:** Assigning sandboxes to a newly created role: [Use and assign sandboxes](/help/using/administration/sandboxes.md)
 
 +++
 <!-- ai-accordion-version: 1 | source-hash: 783bd0b0 -->
