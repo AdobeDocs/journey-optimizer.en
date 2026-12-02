@@ -90,7 +90,7 @@ For complete understanding, this information should be combined with the documen
 **Related pages:**
 
 * To set up Decisioning (a task guide that lists the permissions you need and the order in which to create the objects, and links to the procedure for each one): [Get started with Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
-* To find out why an item was or was not selected: [Troubleshoot Decisioning](/help/using/experience-decisioning/decisioning-troubleshooting.md)
+* To find out why an item was or was not selected: [Understand and troubleshoot item selection](/help/using/experience-decisioning/decisioning-troubleshooting.md)
 * To configure the item catalog: [Configure the item catalog](/help/using/experience-decisioning/catalogs.md)
 * To create decision items: [Create decision items](/help/using/experience-decisioning/items.md)
 * To manage item collections: [Manage item collections](/help/using/experience-decisioning/collections.md)
@@ -119,7 +119,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner, Intermediate
 * **First minimal step:** Use Get started with Decisioning to see the permissions you need and the order in which to create the objects.
 * **Success check:** Decisioning returns the first items of the ranked list, up to the number of items requested in the policy. The attributes of the returned items are available as personalization variables.
-* **Next:** To set up Decisioning, with a task guide that lists the permissions you need and the order in which to create the objects: [Get started with Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md); To find out why an item was or was not selected: [Troubleshoot Decisioning](/help/using/experience-decisioning/decisioning-troubleshooting.md)
+* **Next:** To set up Decisioning, with a task guide that lists the permissions you need and the order in which to create the objects: [Get started with Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md); To find out why an item was or was not selected: [Understand and troubleshoot item selection](/help/using/experience-decisioning/decisioning-troubleshooting.md)
 
 +++
 

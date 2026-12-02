@@ -97,7 +97,7 @@ For authentication and permission errors, see [Fix common errors](first-api-call
 | Content templates and fragments | [Content authoring errors](../content-management/content-authoring-errors.md) · [Fragments and AEM content errors](../content-management/fragments-errors.md) |
 | Simulations and proofs | [Proof and simulation errors](../content-management/proof-simulation-errors.md) |
 | Orchestrated campaigns | [Orchestrated campaign errors](../orchestrated/orchestrated-campaign-errors.md) |
-| Experience Decisioning | [Troubleshoot Decisioning](../experience-decisioning/decisioning-troubleshooting.md) |
+| Experience Decisioning | [Understand and troubleshoot item selection](../experience-decisioning/decisioning-troubleshooting.md) |
 
 For other errors, start from the [Troubleshooting overview](../../rp_landing_pages/troubleshooting-overview-landing-page.md).
 
