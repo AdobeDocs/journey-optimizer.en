@@ -50,7 +50,7 @@ This feature enables marketers to present relevant, rich media content to users,
 <a href="content-card-configuration.md">
 <img alt="Lead" src="../assets/do-not-localize/sms-config.jpg">
 </a>
-<div><a href="content-card-configuration.md"><strong>Configure content cards channel</strong>
+<div><a href="content-card-configuration.md"><strong>Configure content cards channel</strong></a>
 </div>
 <p>
 </td>
