@@ -60,7 +60,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate, Experienced
 * **First minimal step:** Define an XDM schema and create a dataset to record event instances on Adobe Experience Platform.
-* **Next:** For alternatives after losing access to experience event attribute expressions in journey conditions: Experience events lookup in journeys (building-journeys/exp-event-lookup.md); For the event data available for profile: Use Adobe Experience Platform data (data/lookup-aep-data.md)
+* **Next:** For alternatives after losing access to experience event attribute expressions in journey conditions: [Experience events lookup in journeys](/help/using/building-journeys/exp-event-lookup.md); For the event data available for profile: [Use Adobe Experience Platform data](/help/using/data/lookup-aep-data.md)
 
 +++
 

@@ -56,8 +56,8 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate, Experienced
 * **First minimal step:** Get the inlet URL from Adobe Experience Platform APIs.
-* **Previous:** Configure the event's payload fields: Configure a unitary event (event/about-creating.md)
-* **Next:** Check event requirements and limitations for streaming, Query Service, and batch ingestion: Journey Optimizer guardrails and limitations (start/guardrails.md)
+* **Previous:** Configure the event's payload fields: [Configure a unitary event](/help/using/event/about-creating.md)
+* **Next:** Check event requirements and limitations for streaming, Query Service, and batch ingestion: [Journey Optimizer guardrails and limitations](/help/using/start/guardrails.md)
 
 +++
 
