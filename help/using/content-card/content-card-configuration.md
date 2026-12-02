@@ -46,7 +46,7 @@ topic_v2:
 
 ## What is a configuration? {#surface-definition}
 
-A **content card experience configuration** is any entity designed for user or system interaction, which is uniquely identified by an **URI**.
+A **content card experience configuration** is any entity designed for user or system interaction, which is uniquely identified by a **URI**.
 
 In other words, a surface can be seen as a container at any level of hierarchy with an entity (touchpoint) that exists.
 
@@ -99,7 +99,7 @@ The tables below list some surface URI definition examples for various devices.
 
     >[!NOTE]
     >
-    > Names must begin with a letter (A-Z). It can only contain alpha-numeric characters. You can also use underscore `_`, dot`.` and hyphen `-` characters.
+    > Names must begin with a letter (A-Z). They can only contain alpha-numeric characters. You can also use underscore `_`, dot `.` and hyphen `-` characters.
 
 1. To assign custom or core data usage labels to the configuration, you can select **[!UICONTROL Manage access]**. [Learn more about Object Level Access Control (OLAC)](../administration/object-based-access.md).
 

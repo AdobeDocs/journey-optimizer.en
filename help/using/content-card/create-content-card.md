@@ -73,7 +73,7 @@ To add a Content card to a journey, follow these steps:
 
     >[!NOTE]
     >
-    >As **Card** is an inbound experience activity, it comes with a 3-days **Wait** activity. [Learn more](../building-journeys/wait-activity.md#auto-wait-node)
+    >As **Card** is an inbound experience activity, it comes with a 3-day **Wait** activity. [Learn more](../building-journeys/wait-activity.md#auto-wait-node)
 
 1. Enter a **[!UICONTROL Label]** to identify your action in the journey canvas.
 
@@ -148,7 +148,7 @@ To start building your content cards through a campaign, follow the steps below.
 
 1. Create a campaign. [Learn more](../campaigns/create-campaign.md)
 
-1. Select the type of campaign that you want to execute
+1. Select the type of campaign that you want to execute.
 
     * **[!UICONTROL Scheduled - Marketing]**: execute the campaign immediately or on a specified date. Scheduled campaigns are aimed at sending **marketing** messages. They are configured and executed from the user interface.
 

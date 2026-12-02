@@ -9,58 +9,56 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to design a content card's layout, text, media, buttons, dismiss behavior, on-click behavior, and custom data, including personalization with loyalty challenge metadata.
+* **TL;DR:** This page explains how to design the content of a content card: the image layout, the Title and Body text, personalization, media, buttons, the dismiss button style, the on click behavior and custom data.
 
 **Intents:**
 
-* Choose a content card layout from the three image layout options
-* Enter Title and Body text and personalize loyalty challenge content with challenge metadata
-* Add media by URL or from the Assets library
-* Add and configure action buttons
-* Choose a style for the dismiss button
-* Define on-click behavior and pass custom data
+* Choose one of the three image layout options in the Content card layout section.
+* Enter the message text in the Title and Body fields of the Content tab and add personalized elements with the Personalization icon.
+* Personalize the content of a content card for a loyalty challenge with challenge metadata, by selecting Challenge Data, then Add loyalty challenge data, in the personalization editor.
+* Add media to a content card by typing the URL of the media or by choosing an asset from the Assets library with the Open Assets picker icon.
+* Add buttons with a Title, an Interact event and a Target, and choose the Style of the Dismiss button.
+* Enter a Target URL for the on click behavior and add key/value pairs in the Custom data section of the Data tab.
 
 **Glossary:**
 
-* **Content card layout**: Section offering three image layout options — Small image, Large image, and Image only *(product-specific)*
-* **Small image**: Displays a compact image alongside text, prioritizing content over visuals *(product-specific)*
-* **Large image**: Features a prominent image above or beside the text, making visuals the main focus *(product-specific)*
-* **Image only**: Shows the image without accompanying text *(product-specific)*
-* **Advanced formatting mode**: A mode that, when switched on, lets you add Alternative text for screen reading applications and a Dark Mode Media URL *(product-specific)*
-* **Interact event**: The setting that defines what action is triggered when users click or interact with a button *(product-specific)*
-* **Dismiss button**: The button whose Style you customize, with options None, Simple, and Circle *(product-specific)*
-* **Custom data**: A section where you add Key/Value pairs to include custom variables in the payload *(product-specific)*
-* **[!UICONTROL Challenge Data]**: Selected in the content card personalization editor before clicking **[!UICONTROL Add loyalty challenge data]** to make challenge fields available for personalization *(product-specific)*
-
-**Guardrails:**
-
-* When Advanced formatting mode is switched on, you can add Alternative text for screen reading applications and another asset in the Dark Mode Media URL field.
-* The authoring construct provides marketers with basic inputs that can be rendered by developers.
+* **Authoring construct for Cards:** A form-based authoring experience that provides marketers with basic inputs that can be rendered by developers. *(product-specific)*
+* **Small image:** A content card layout option that displays a compact image alongside text, ideal for messages where content takes priority over visuals. *(product-specific)*
+* **Large image:** A content card layout option that features a prominent image above or beside the text, making visuals the main focus of the message. *(product-specific)*
+* **Image only:** A content card layout option that shows the image without accompanying text, for visual-driven messages or standalone imagery. *(product-specific)*
+* **Interact event:** The setting of a button that defines what action will be triggered when users click or interact with the button. *(product-specific)*
+* **Custom data:** The section where key/value pairs are added to include custom variables in the payload, to pass additional data depending on the specific configuration, such as personalized or dynamic content or tracking information. *(product-specific)*
 
 **Terminology:**
 
-* Content card layout options: Small image, Large image, Image only
-* Dismiss button styles: "None", "Simple", "Circle"
-* Do not confuse: the button **Target** field (destination after interacting with a button) ≠ the **Target URL** field in On Click behavior (destination after interacting with the content card)
+* Canonical name: Content card — variants: content cards, Cards
 
 **FAQ:**
 
-* **Q: Which layout options are available?** — Small image, Large image, and Image only.
-* **Q: How do I add media to a content card?** — Type in the URL of the media, or click the **Select Assets** icon to choose from your Assets library.
-* **Q: How do I add alternative text or a dark mode image?** — Switch on Advanced formatting mode, then add Alternative text and use the Dark Mode Media URL field.
-* **Q: What styles are available for the dismiss button?** — None, Simple, and Circle.
-* **Q: How do I pass additional data with the content card?** — In the Custom data section, click **Add Key/Value pair** to include custom variables in the payload.
-* **Q: How do I personalize loyalty challenge content with challenge metadata?** — In the personalization editor, **[!UICONTROL Challenge Data]** provides **[!UICONTROL Add loyalty challenge data]** to make challenge fields available for personalizing the content.
+* **Which image layouts can a content card use?** From the Content card layout section, you can choose one of three image layout options: Small image, Large image and Image only.
+* **How do I add media to a content card?** In the Media field, either type in the URL of the media or select the Open Assets picker icon to choose from assets stored in your Assets library.
+* **What can I add when Advanced formatting mode is switched on for media?** You can add an Alternative text for screen reading applications and another asset in the Dark Mode Media URL field.
+* **Where do users go after they interact with a button?** To the web URL or deep link entered in the Target field of the button.
+* **Which styles are available for the Dismiss button?** None, Simple and Circle.
+* **What can I enter in the Target URL field of the On Click behavior section?** The web URL or deep link that directs users to the desired destination after they interact with the content card, such as an external website or a specific page within your app.
+* **What happens once the content is defined and personalized?** You can review and activate it, and your campaign will be sent according to the set schedule.
+
+**Related pages:**
+
+* To review and activate the campaign once the content is defined: [Review and activate an Action campaign](/help/using/campaigns/review-activate-campaign.md)
+* For detailed instructions on the personalization features: [Personalize content in Journey Optimizer](/help/using/personalization/personalize.md)
+* To design a content card for a loyalty challenge: [loyalty challenge](/help/using/loyalty-challenges/create-challenges.md)
+* To learn about asset management for the Media field: [Learn more about asset management](/help/using/integrations/assets.md)
 
 **Personas:**
 
-* **marketer:** Can enter text in the Title and Body fields, and personalize the content using the Personalization icon. Can add media by URL or from the Assets library, and add buttons with a Title, Interact event, and Target field. Can choose a Dismiss button style of None, Simple, or Circle, and enter a Target URL for On Click behavior. Where: "Content tab".
+* **marketer:** Can choose the Small image, Large image or Image only layout option in the Content card layout section. Can enter the message text in the Title and Body fields and add personalized elements with the Personalization icon. Can personalize a content card for a loyalty challenge by selecting Challenge Data, then Add loyalty challenge data, in the personalization editor. Can add media by typing the URL of the media or by selecting the Open Assets picker icon to choose from the Assets library. Can add a button with a Title, an Interact event and a Target web URL or deep link. Can choose the None, Simple or Circle Style for the Dismiss button. Can enter a web URL or deep link in the Target URL field of the On Click behavior section. Can add key/value pairs in the Custom data section to include custom variables in the payload. Where: "Content tab".
 
 **Onboarding:**
 
 * **Level:** Beginner
-* **First minimal step:** Choose one of the three image layout options from the Content card layout section.
+* **First minimal step:** From the Content card layout section, choose one of the three image layout options.
 
 +++
 
-<!-- ai-section-version: 4 | source-hash: 2f1ad411 -->
+<!-- ai-section-version: 1 | source-hash: cce93315 -->

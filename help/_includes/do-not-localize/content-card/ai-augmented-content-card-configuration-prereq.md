@@ -60,7 +60,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Experienced
 * **First minimal step:** Create a datastream and enable the Edge Segmentation and Adobe Journey Optimizer options.
-* **Next:** add datasets for content experiment reporting: Configure Journey Optimizer reporting for experimentation (reports/reporting-configuration.md); manage engageable profile count with a TTL for pseudonymous profiles: Journey Optimizer guardrails and limitations (start/guardrails.md)
+* **Next:** add datasets for content experiment reporting: [Configure Journey Optimizer reporting for experimentation](/help/using/reports/reporting-configuration.md); manage engageable profile count with a TTL for pseudonymous profiles: [Journey Optimizer guardrails and limitations](/help/using/start/guardrails.md)
 
 +++
 

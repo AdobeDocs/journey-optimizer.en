@@ -9,59 +9,64 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page walks through a sample that uses the Adobe Experience Platform Web SDK to fetch and render Adobe Journey Optimizer content cards entirely on the client side of a web page.
+* **TL;DR:** This page explains how to set up and run the sample that retrieves content cards from Adobe Journey Optimizer and fetches and renders them entirely on the client side with the Adobe Experience Platform Web SDK.
 
 **Intents:**
 
-* Set up and run the Web SDK content card sample locally over HTTPS
-* Configure the Web SDK (alloy) on a page and fetch personalized content with the sendEvent command
-* Subscribe to content cards for a surface using the subscribeRulesetItems command
-* Render content cards and send display and interact events
-* Trigger additional content cards client side using evaluateRulesets and a decisionContext
-* Persist qualified content cards across user sessions with personalizationStorageEnabled
+* Set up local SSL certificates with `mkcert`, install the dependencies with `npm install` and start the sample with `npm start`.
+* Include and configure the Web SDK on the page using settings from the `.env` file in the sample folder.
+* Fetch personalized content with the `sendEvent` command.
+* Subscribe to content cards for a specific surface with the `subscribeRulesetItems` command.
+* Manage the rendering of content cards and send `interact` and `display` events with the `contentCardsManager` object found in `script.js`.
+* Display additional content cards through client-side trigger rules with the `evaluateRulesets` command and a `decisionContext`.
 
 **Glossary:**
 
-* **Surface**: The identifier a content card subscription and events are scoped to, for example `web://alloy-samples.adobe.com/#content-cards-sample` *(product-specific)*
-* **subscribeRulesetItems**: The Web SDK command used to subscribe to content cards for a surface; its callback returns propositions containing content card data *(product-specific)*
-* **evaluateRulesets**: The Web SDK command triggered on client-side actions to evaluate rulesets using a decisionContext *(product-specific)*
-* **decisionContext**: The context passed with evaluateRulesets that supplies the values needed to satisfy a campaign's client-side trigger rules *(product-specific)*
-* **collectEvent**: A convenience function provided in the subscribeRulesetItems callback used to send Experience Edge events to track displays, interactions, and other user actions *(product-specific)*
-* **personalizationStorageEnabled**: A configure option that, when set to true, stores previously qualified content cards so they continue to be displayed across user sessions *(product-specific)*
-* **Trigger rule**: A client-side condition that, when met, causes additional content cards to be displayed *(product-specific)*
+* **personalizationStorageEnabled:** Option of the `configure` command. When it is set to `true`, previously qualified content cards are stored and continue to be displayed across user sessions.
+* **subscribeRulesetItems:** Command that subscribes to content cards for a specific surface. Each time rulesets are evaluated, the callback receives a result object that contains `propositions` with content card data.
+* **collectEvent:** Convenience function provided when the `subscribeRulesetItems` callback is invoked. It is used to send Experience Edge events to track interactions, displays, and other user actions.
+* **Trigger rule:** Custom trigger of content cards, evaluated on the client side. When a trigger rule is met, additional content cards are displayed. *(product-specific)*
+* **decisionContext:** Set by each button of the sample in the `personalization` option of the `evaluateRulesets` command to fulfill the rules defined for the respective campaigns.
 
-**Guardrails:**
+**Prerequisites and permissions:**
 
-* To use disqualification rules with content cards, Web SDK version 2.28.0 or later is required.
-* You need to install node and npm to run the sample.
+* You need to install node and npm.
 * The samples require locally signed SSL certificates to serve content over HTTPS.
-* In this sample, four campaigns are used, one per content card, all sharing the same surface `web://alloy-samples.adobe.com/#content-cards-sample`.
+* To use disqualification rules with content cards, Web SDK version 2.28.0 or later is required.
 
 **Terminology:**
 
-* Canonical name: Configure content cards support in Web SDK — Acronym: SDK — variants: Web SDK content card sample, Content cards configuration Web SDK
-* Synonyms: "Web SDK" = "alloy"
-* Do not confuse: "sendEvent" (fetch personalized content) ≠ "subscribeRulesetItems" (subscribe to content cards for a surface) ≠ "evaluateRulesets" (evaluate rulesets on a client-side action)
-* Do not confuse: "display" event (content card shown) ≠ "interact" event (content card clicked)
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
+* Canonical name: Adobe Experience Platform — Acronym: AEP — variants: Platform
+* Canonical name: Adobe Experience Platform Web SDK — variants: Web SDK
+* Canonical name: Content cards — variants: Content Cards
 
 **FAQ:**
 
-* **Q: What Web SDK version is needed for disqualification rules?** — Web SDK version 2.28.0 or later is required to use disqualification rules with content cards.
-* **Q: Why do the samples require SSL certificates?** — The samples serve content over HTTPS, so they require locally signed SSL certificates; the page uses `mkcert` to create and install them.
-* **Q: How are qualified content cards kept across sessions?** — Setting `personalizationStorageEnabled` to true in the configure command stores previously qualified content cards so they continue to be displayed across user sessions.
-* **Q: How are additional content cards triggered?** — Content cards support custom triggers evaluated on the client side; the sample calls `evaluateRulesets` with a `decisionContext` when the Deposit Funds or Share on social media buttons are clicked.
-* **Q: What happens when a content card button is clicked?** — The `collectEvent` function tracks the interaction, and if the button is an anchor, the browser is directed to the `actionUrl` specified by the campaign.
+* **Where are content cards fetched and rendered in this sample?** Entirely on the client side, with the Adobe Experience Platform Web SDK.
+* **Why do additional content cards appear after interacting with the Deposit Funds or Share on social media buttons?** These cards are triggered by client-side conditions. The `evaluateRulesets` command is triggered when these buttons are selected, and each button specifies the relevant `decisionContext` to fulfill the rules defined for the respective campaigns.
+* **How do previously qualified content cards continue to be displayed across user sessions?** The `personalizationStorageEnabled` option is set to `true` in the `configure` command.
+* **Which Web SDK version is required to use disqualification rules with content cards?** Web SDK version 2.28.0 or later.
+* **What happens when a content card is selected in this sample?** `collectEvent` sends an `interact` event. If the button on the content card is selected, the browser is directed to the `actionUrl` specified by the campaign.
+* **Where do I open the sample once it is started?** Go to `https://localhost` in your web browser.
+
+**Examples:**
+
+* Upon the initial page load, the sample page displays its default state. Interacting with the Deposit Funds or Share on social media buttons makes additional content cards appear.
+* The sample uses four different campaigns, one for each content card, all sharing the same surface: `web://alloy-samples.adobe.com/#content-cards-sample`. For two cards the trigger rule is None: the way to satisfy it is the `sendEvent` command, with no client side rule to satisfy.
+* In the sample code, the click on `action-button-1` calls `evaluateRulesets` with the `decisionContext` `action: "deposit-funds"`, and the click on `action-button-2` calls it with `action: "social-media"`.
+* Each card includes a `title`, `body`, `imageUrl`, and other custom data values, rendered based on the details defined for each campaign.
 
 **Personas:**
 
-* **admin:** Can configure the Web SDK on the page using settings from the .env file, including edgeDomain, edgeConfigId, and orgId. Can enable personalizationStorageEnabled so previously qualified content cards continue to be displayed across user sessions. The page states that Web SDK version 2.28.0 or later is required to use disqualification rules with content cards. Where: "How it works".
+* **admin:** Can install node and npm, then set up local SSL certificates with `mkcert` to serve the sample over HTTPS. Can install the dependencies with `npm install`, start the sample with `npm start` and open `https://localhost` in a web browser. The page states that to use disqualification rules with content cards, Web SDK version 2.28.0 or later is required. Where: "Running the sample".
 
 **Onboarding:**
 
 * **Level:** Experienced
-* **First minimal step:** Install mkcert on your computer to set up local SSL certificates for HTTPS.
-* **Success check:** The page displays its default state, and selecting Deposit Funds or Share on social media shows additional content cards.
+* **First minimal step:** Set up local SSL certificates for HTTPS by installing `mkcert` on your computer and running `mkcert -install`.
+* **Success check:** Upon the initial page load, the page displays its default state. If you interact with the Deposit Funds or Share on social media buttons, additional content cards will appear.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: cf6e51d8 -->
+<!-- ai-section-version: 1 | source-hash: 80b00ed2 -->

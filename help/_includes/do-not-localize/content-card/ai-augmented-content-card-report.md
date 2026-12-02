@@ -9,56 +9,59 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to read the content cards report and interpret its engagement metrics across the Display & click trend, Tracking data, Tracked labels, and Tracked link URLs sections.
+* **TL;DR:** The Content cards report shows content card metrics such as displays, clicks, and tracked links, so you can measure engagement and improve your campaign's effectiveness.
 
 **Intents:**
 
-* Open the content cards report from a campaign
-* Interpret Display & click trend metrics for reach and unique engagement
-* Analyze profile activity in the Tracking data table
-* Identify the link labels that generate the highest traffic in the Tracked labels table
-* Identify the URLs that attract the highest traffic in the Tracked link URLs table
+* Open the Content cards report from your campaign with the Reports button.
+* Use the Display & click trend graphs to understand the overall reach of the message and the number of unique profiles engaging with it.
+* Use the Tracking data table to review profile activity tied to your Content cards.
+* Use the Tracked labels table to identify and prioritize the link labels within your Content cards that generate the highest visitor traffic.
+* Use the Tracked link URLs table to identify and prioritize the URLs within your Content cards that attract the highest visitor traffic.
 
 **Glossary:**
 
-* **Displays**: Number of times the message was opened *(product-specific)*
-* **Unique displays**: Number of times the message was opened, where multiple interactions by one profile are not taken into account *(product-specific)*
-* **Clicks**: Number of times a content was clicked on in your content card *(product-specific)*
-* **Unique Clicks**: Number of profiles who clicked on a content in your content card *(product-specific)*
-* **People**: Number of user profiles who qualify as target profiles for your content cards *(product-specific)*
-* **Click through rate (CTR)**: Percentage of users who interacted with the content card *(product-specific)*
-* **Tracked labels**: Table listing the link labels within your content cards, highlighting those that generate the highest visitor traffic *(product-specific)*
-* **Tracked link URLs**: Table listing the URLs within your content cards that attract the highest visitor traffic *(product-specific)*
-
-**Guardrails:**
-
-* The content cards report is accessed directly from your campaign with the **Reports** button.
+* **Campaign report** *(product-specific)*: A dashboard providing a detailed analysis of key metrics associated with your campaign, including data such as click counts, delivered messages, profile numbers, and actions taken.
+* **Display & click trend** *(product-specific)*: Graphs that help you understand both the overall reach of the message and the number of unique profiles engaging with it.
+* **Tracking data** *(product-specific)*: A table that offers a detailed snapshot of profile activity tied to your Content cards.
+* **Tracked labels** *(product-specific)*: A table that offers an overview of the link labels within your Content cards, highlighting those that generate the highest visitor traffic.
+* **Tracked link URLs** *(product-specific)*: A table that provides an overview of the URLs within your Content cards that attract the highest visitor traffic.
+* **People**: Number of user profiles who qualify as target profiles for your Content cards.
+* **Click through rate (CTR)**: Percentage of users who interacted with the Content card.
+* **Clicks**: Number of times a content was clicked on in your Content card.
+* **Unique Clicks**: Number of profiles who clicked on a content in your Content card.
+* **Displays**: Number of times the message was opened.
+* **Unique displays**: Number of times the message was opened, where multiple interactions of one profile are not taken into account.
 
 **Terminology:**
 
-* Canonical name: Content cards report — Acronym: CTR (Click through rate) — variants: Campaign report
-* Do not confuse: "Displays" (every time the message was opened) ≠ "Unique displays" (multiple interactions by one profile are not counted)
-* Do not confuse: "Clicks" (number of times a content was clicked) ≠ "Unique Clicks" (number of profiles who clicked)
+* Canonical name: Clickthrough rate — Acronym: CTR — variants: Click through rate
 
 **FAQ:**
 
-* **Q: How do I open the content cards report?** — Access it directly from your campaign with the **Reports** button.
-* **Q: What is the difference between Displays and Unique displays?** — Displays counts every time the message was opened, while Unique displays does not count multiple interactions by one profile.
-* **Q: What does Click through rate (CTR) measure?** — The percentage of users who interacted with the content card.
-* **Q: Which table identifies the most popular link labels?** — The Tracked labels table, which highlights the link labels that generate the highest visitor traffic.
-* **Q: What does the People metric count?** — The number of user profiles who qualify as target profiles for your content cards.
+* **Where can I access the Content cards report?** Content cards report can be accessed directly from your Campaign with the Reports button.
+* **Which metrics does the Display & click trend show?** Clicks, Displays, and Unique displays.
+* **What is the difference between Clicks and Unique Clicks?** Clicks is the number of times a content was clicked on in your Content card. Unique Clicks is the number of profiles who clicked on a content in your Content card.
+* **What is the difference between Displays and Unique displays?** Both count the number of times the message was opened. Unique displays does not take into account multiple interactions of one profile.
+* **What does the People metric count?** The number of user profiles who qualify as target profiles for your Content cards.
+* **Which metrics does the Tracked link URLs table show?** Unique Clicks and Clicks.
+
+**Related pages:**
+
+* For the prerequisites of content cards: [Content cards prerequisites](/help/using/content-card/content-card-configuration-prereq.md)
+* To configure the content cards channel: [Configure content cards channel in Journey Optimizer](/help/using/content-card/content-card-configuration.md)
+* To create content cards: [Create content cards](/help/using/content-card/create-content-card.md)
+* To design content cards: [Design content cards](/help/using/content-card/design-content-card.md)
 
 **Personas:**
 
-* **marketer:** Can open the content cards report from a campaign by selecting Reports. Can interpret Displays, Unique displays, Clicks, and Unique Clicks in the Display & click trend and Tracking data tables. Can review People and Click through rate (CTR), then identify the highest-traffic link labels and URLs in Tracked labels and Tracked link URLs tables. Where: "Tracking data".
+* **marketer:** Can access the Content cards report directly from the campaign with the Reports button. Can use the Display & click trend graphs to understand the overall reach of the message and the number of unique profiles engaging with it. Can use the Tracking data table for a detailed snapshot of profile activity tied to the Content cards. Can use the Tracked labels table to identify and prioritize the most popular links. Can use the Tracked link URLs table to identify and prioritize the most popular links. Where: "Intents".
 
 **Onboarding:**
 
 * **Level:** Beginner
-* **First minimal step:** Access the content cards report directly from your campaign by selecting Reports.
-* **Success check:** The Display & click trend graphs show the message reach and the unique profiles engaging with it.
-* **Previous:** Create a content card before reviewing its report: Create content cards (content-card/create-content-card.md); Design a content card before reviewing its report: Design content cards (content-card/design-content-card.md)
+* **First minimal step:** Access the Content cards report directly from your campaign with the Reports button.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: e10cc78b -->
+<!-- ai-section-version: 1 | source-hash: 51230da7 -->

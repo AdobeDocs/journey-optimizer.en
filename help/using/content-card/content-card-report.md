@@ -117,7 +117,7 @@ The **[!UICONTROL Tracked labels]** table offers a comprehensive overview of the
 
 ## Tracked link URLs {#tracked-link-url}
 
-The **[!UICONTROL Tracked link URLs]** table provide a comprehensive overview of the URLs within your Content cards that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your Content cards.
+The **[!UICONTROL Tracked link URLs]** table provides a comprehensive overview of the URLs within your Content cards that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your Content cards.
 
 +++ Learn more about Tracked link URLs metrics
 
