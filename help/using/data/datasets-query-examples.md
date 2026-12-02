@@ -100,7 +100,7 @@ If the dataset should contain data and the table remains unavailable, collect th
 
 ## Email tracking Experience event dataset{#email-tracking-experience-event-dataset}
 
-_Name in the interface : AJO Email Tracking Experience Event Dataset_
+_Name in the interface: AJO Email Tracking Experience Event Dataset_
 
 System dataset for ingesting email tracking experience events from Journey Optimizer.     
 
@@ -192,7 +192,7 @@ ORDER BY
 
 This query groups message feedback records by test-execution indicator and delivery-feedback status. The result preserves null or missing `isTestExecution` values so that records without a recorded test-execution value can be reviewed separately.
 
-This query shows the counts of different email feedback status (sent, bounce, etc) for a given message:
+This query shows the counts of different email feedback status (sent, bounce, etc.) for a given message:
 
 ```sql
 select
@@ -205,7 +205,7 @@ group by
     _experience.customerJourneyManagement.messageDeliveryfeedback.feedbackStatus;
 ```
 
-This query shows the breakdown of counts of different email feedback status (sent, bounce, etc) by message for a given journey:
+This query shows the breakdown of counts of different email feedback status (sent, bounce, etc.) by message for a given journey:
 
 ```sql
 select
@@ -267,7 +267,7 @@ SELECT _experience.customerjourneymanagement.messagedeliveryfeedback.messagefail
 
 ### Identify quarantined addresses after an ISP outage{#isp-outage-query}
 
-In case of an Internet Service Provider (ISP) outage, you need to idenfity email addresses wrongly maked as bounces (quarantined) for specific domains, during a timeframe. To get those adresses, use the following query:
+In case of an Internet Service Provider (ISP) outage, you need to identify email addresses wrongly marked as bounces (quarantined) for specific domains, during a timeframe. To get those addresses, use the following query:
 
 ```sql
 SELECT
@@ -285,7 +285,7 @@ ORDER BY timestamp DESC;
 
 where the format of dates is: `YYYY-MM-DD HH:MM:SS`.
 
-Once identified, remove those addresses from Journey Optimizer suppression list. [Learn more](../configuration/manage-suppression-list.md#remove-from-suppression-list).
+Once identified, remove those addresses from the Journey Optimizer suppression list. [Learn more](../configuration/manage-suppression-list.md#remove-from-suppression-list).
 
 >[!NOTE]
 >
@@ -406,7 +406,7 @@ GROUP BY date_format(Decision.Timestamp, 'MM/dd/yyyy')
 ORDER BY 1, 2 DESC;
 ```
 
-This query  shows the number of times offers were proposed over the last 30 days of a particular activity/decision and its associated offer priority.
+This query shows the number of times offers were proposed over the last 30 days of a particular activity/decision and its associated offer priority.
 
 ```sql
 select proposedOffers.id,proposedOffers.name, po._experience.decisioning.ranking.priority, count(proposedOffers.id) as ProposedCount from (
@@ -502,7 +502,7 @@ This dataset gives you access to marketer defined metadata which allows you to g
 
 **Important notes**
 
-* An entry for a message is created only after journey or campaign is published.
+* An entry for a message is created only after the journey or campaign is published.
 
 * You may see the entry 30 minutes after the publication of the campaign/journey.
 
@@ -510,7 +510,7 @@ This dataset gives you access to marketer defined metadata which allows you to g
 >
 >For the time being, there are two entries for each message publication in the entity dataset for future compatibility reasons. This does not impact your ability to use join queries as needed across datasets to fetch the desired information.
 
-If you want to sort, in your reports, the emails sent by a specific journey according to the action that sent them. you can join the Message Feedback dataset with the Entity dataset. The fields to use are: `_experience.decisioning.propositions.scopeDetails.correlationID` and `_id field in entity dataset`.
+If you want to sort, in your reports, the emails sent by a specific journey according to the action that sent them, you can join the Message Feedback dataset with the Entity dataset. The fields to use are: `_experience.decisioning.propositions.scopeDetails.correlationID` and `_id field in entity dataset`.
 
 >[!NOTE]
 >
