@@ -58,7 +58,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Access the Channels, General settings, Channel configurations menu, then select Create channel configuration.
 * **Success check:** You can now select your configuration when creating your Inbox experience.
-* **Next:** create your Inbox experience using this configuration: Create Inbox (inbox/inbox-create.md)
+* **Next:** create your Inbox experience using this configuration: [Create Inbox](/help/using/inbox/inbox-create.md)
 
 +++
 

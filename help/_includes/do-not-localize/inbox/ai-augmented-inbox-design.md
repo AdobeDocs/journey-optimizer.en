@@ -60,8 +60,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Open the Content tab of the Inbox campaign you created.
 * **Success check:** After activation, you can use the inbox with Content cards.
-* **Previous:** Creating the inbox campaign before configuring its design: Create Inbox (inbox/inbox-create.md)
-* **Next:** Using the activated inbox with content cards: Create content cards (content-card/create-content-card.md)
+* **Previous:** Creating the inbox campaign before configuring its design: [Create Inbox](/help/using/inbox/inbox-create.md)
+* **Next:** Using the activated inbox with content cards: [Create content cards](/help/using/content-card/create-content-card.md)
 
 +++
 
