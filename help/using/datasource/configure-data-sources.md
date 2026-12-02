@@ -57,7 +57,7 @@ topic_v2:
 
 To configure a data source, follow the steps below:
 
-1. In the ADMINISTRATION menu section, select **[!UICONTROL Configurations]**. In the  **[!UICONTROL Data Sources]** section, click **[!UICONTROL Manage]**. The list of data sources is displayed. See [this page](../start/user-interface.md) for more information on the interface. 
+1. In the ADMINISTRATION menu section, select **[!UICONTROL Configurations]**. In the **[!UICONTROL Data Sources]** section, click **[!UICONTROL Manage]**. The list of data sources is displayed. See [this page](../start/user-interface.md) for more information on the interface. 
 
     ![](assets/journey18.png)
 
@@ -77,7 +77,7 @@ For each data source, you can define several field groups.
 
 For example, you can create a field group with the telephone number, the email, the first name and the address of the profile. You will then be able to use this data in your journey to create conditions. For example, you can decide to send a push notification only if the customer has installed the mobile application. If it is empty, you can send an email.
 
-Even though a default name is automatically added, we recommend that you give a name to  your field group. Indeed, the field group name will be visible to other users in [!DNL Journey Optimizer]. Giving a relevant name to field groups is a best practice.
+Even though a default name is automatically added, we recommend that you give a name to your field group. Indeed, the field group name will be visible to other users in [!DNL Journey Optimizer]. Giving a relevant name to field groups is a best practice.
 
 When a data source field is used in a journey, the system will retrieve all the fields defined for that field group. Therefore, selecting only the fields that you need for your journeys is a best practice. This will reduce the request latency in your journeys thus increasing performance. Note that you can easily add more fields in field groups later.
 
@@ -93,9 +93,9 @@ The number of journeys that use a field group is displayed in the **[!UICONTROL 
 
 You can add or remove fields from a field group that is not used in any draft or live journey.
 
-If the field group is used in one or more draft or live journeys, you can incrementally add new fields from the selected schema, but cannot deselect/remove/modify fields that have already been selected. Updates to a field group are not permitted if existing fields of schema already in use by draft or live journeys are modified — for example, changing the data type of an field. This will avoid breaking journeys
+If the field group is used in one or more draft or live journeys, you can incrementally add new fields from the selected schema, but cannot deselect/remove/modify fields that have already been selected. Updates to a field group are not permitted if existing fields of schema already in use by draft or live journeys are modified — for example, changing the data type of a field. This will avoid breaking journeys.
 
-To delete a field from a field group used in one or more journeys, follow these steps. Let's use an example of a field group named "Field Group A".
+To delete a field from a field group used in one or more journeys, follow these steps. Let us use an example of a field group named "Field Group A".
 
 1. In the list of field groups, place the cursor on "Field Group A" and click on the **[!UICONTROL Duplicate]** icon located on the right. Name the duplicated field group "Field Group B", for example.
 1. In "Field Group B", remove the fields you no longer want.
@@ -103,6 +103,6 @@ To delete a field from a field group used in one or more journeys, follow these 
 1. Open all the journeys which use "Field Group A".
 1. Create new versions of each of these journeys. Edit all activities using "Field Group A" and select "Field Group B".
 1. Stop old versions of journeys that use "Field Group A". You should then have no journey using "Field Group A".
-1. Remove "Field Group A" as is it not used anymore.
+1. Remove "Field Group A" as it is not used anymore.
 
 {{$include /help/_includes/do-not-localize/datasource/ai-augmented-configure-data-sources.md}}
