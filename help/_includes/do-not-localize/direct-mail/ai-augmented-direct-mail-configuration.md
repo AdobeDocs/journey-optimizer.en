@@ -66,8 +66,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Access the Administration, Channels, Direct mail settings, File routing menu, then select Create file routing config.
 * **Success check:** The file routing configuration is created with the Active status.
-* **Previous:** Learn the basics of direct mail before configuring the channel: Get started with direct mail (direct-mail/get-started-direct-mail.md)
-* **Next:** Create a direct mail message after configuring the direct mail channel: Create a direct mail message (direct-mail/create-direct-mail.md); Check and send a direct mail message after creating it: Check & send a direct mail message (direct-mail/test-send-direct-mail.md)
+* **Previous:** Learn the basics of direct mail before configuring the channel: [Get started with direct mail](/help/using/direct-mail/get-started-direct-mail.md)
+* **Next:** Create a direct mail message after configuring the direct mail channel: [Create a direct mail message](/help/using/direct-mail/create-direct-mail.md); Check and send a direct mail message after creating it: [Check & send a direct mail message](/help/using/direct-mail/test-send-direct-mail.md)
 
 +++
 
