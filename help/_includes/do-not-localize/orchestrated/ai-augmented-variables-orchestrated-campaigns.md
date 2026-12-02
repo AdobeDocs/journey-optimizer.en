@@ -49,10 +49,10 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To trigger an Orchestrated campaign using a signal and pass parameters that become variables: Learn how to trigger an Orchestrated campaign using a signal (orchestrated/trigger-orchestrated-campaign.md)
-* To define global variables directly on the campaign: Learn how to define global variables in Orchestrated campaigns (orchestrated/global-variables.md)
-* To use the event variables picker and insert a variable reference into a rule expression: Learn how to edit expressions (orchestrated/edit-expressions.md)
-* To use a variable as the condition type in a Test activity: Learn how to configure the Test activity (orchestrated/activities/test.md)
+* To trigger an Orchestrated campaign using a signal and pass parameters that become variables: [Learn how to trigger an Orchestrated campaign using a signal](/help/using/orchestrated/trigger-orchestrated-campaign.md)
+* To define global variables directly on the campaign: [Learn how to define global variables in Orchestrated campaigns](/help/using/orchestrated/global-variables.md)
+* To use the event variables picker and insert a variable reference into a rule expression: [Learn how to edit expressions](/help/using/orchestrated/edit-expressions.md)
+* To use a variable as the condition type in a Test activity: [Learn how to configure the Test activity](/help/using/orchestrated/activities/test.md)
 
 **Personas:**
 
@@ -63,7 +63,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Set the campaign schedule to Triggered by a signal and pass parameters, or define global variables on the campaign using the Edit variables menu.
 * **Success check:** The variable is listed in the event variables picker or in the Test activity Condition type drop-down, available for use in the canvas.
-* **Next:** To pass parameters through a signal so they become variables for a triggered run: Trigger an Orchestrated campaign using a signal (orchestrated/trigger-orchestrated-campaign.md); To define global variables directly on the campaign using the Edit variables menu: Define global variables in Orchestrated campaigns (orchestrated/global-variables.md)
+* **Next:** To pass parameters through a signal so they become variables for a triggered run: [Trigger an Orchestrated campaign using a signal](/help/using/orchestrated/trigger-orchestrated-campaign.md); To define global variables directly on the campaign using the Edit variables menu: [Define global variables in Orchestrated campaigns](/help/using/orchestrated/global-variables.md)
 
 +++
 
