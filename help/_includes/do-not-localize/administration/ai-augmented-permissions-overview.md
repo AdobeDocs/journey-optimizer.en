@@ -30,6 +30,7 @@ For complete understanding, this information should be combined with the documen
 
 * Configuring access control requires system or product administrator privileges (prerequisite); system administrators have no restrictions
 * The minimum role that can grant or withdraw permissions is a product administrator (as stated on the page)
+* Coworker administrators decide which users and user groups can use Coworker; Coworker then applies each user's Journey Optimizer permissions
 
 **Terminology:**
 
@@ -44,6 +45,7 @@ For complete understanding, this information should be combined with the documen
 * **Q: What is the minimum administrator level required to grant or withdraw permissions?** — Product administrator.
 * **Q: Are sandboxes managed independently of roles?** — The page states that Sandboxes are assigned through roles in Permissions.
 * **Q: Where is access control for Journey Optimizer managed?** — Through Permissions in Adobe CX Enterprise; this functionality leverages roles and policies, which link users with permissions and sandboxes.
+* **Q: Who decides which users can use Coworker?** — Coworker administrators decide which users and user groups can use Coworker. Coworker then applies each user's Journey Optimizer permissions.
 
 **Personas:**
 

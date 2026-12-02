@@ -56,6 +56,7 @@ For complete understanding, this information should be combined with the documen
 
 **Prerequisites and permissions:**
 
+* Administrators control who can use Coworker, and Coworker respects your Journey Optimizer permissions.
 * You must agree to the Adobe Experience Cloud Generative AI User Guidelines before using AI Assistant.
 * Journey Agent, View Journeys permission: to view insights into journeys directly in AI Assistant.
 * Journey Agent, Manage Journeys permission: to create new journeys directly in AI Assistant.
@@ -80,6 +81,7 @@ For complete understanding, this information should be combined with the documen
 **FAQ:**
 
 * **Is AI Assistant being succeeded by Coworker?** Yes. AI Assistant is being succeeded by Coworker. Organizations are being transitioned from AI Assistant to Coworker on a rolling basis, and some organizations may retain access to AI Assistant until they are enabled for Coworker.
+* **Who controls who can use Coworker?** Administrators control who can use Coworker, and Coworker respects your Journey Optimizer permissions.
 * **Can the MCP server change data in Journey Optimizer?** All operations of the MCP server are currently read-only.
 * **What data do Operational insights reflect?** Operational insights are currently only available for Journeys and reflect data from your current sandbox.
 * **How do I access the documentation related to an AI Assistant response?** Select Show sources. You can also use thumbs up/down to rate the response quality.
