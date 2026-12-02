@@ -27,7 +27,7 @@ For complete understanding, this information should be combined with the documen
 
 **Guardrails:**
 
-* Journey Optimizer supports a maximum of 500 active inbound actions across live campaigns and live journeys (CJMIAS-0024-400). Stop the campaigns or journeys that use inbound actions you no longer need, then publish again.
+* Journey Optimizer limits the number of live inbound actions across campaigns and journeys (CJMIAS-0024-400). Stop the campaigns or journeys that use inbound actions you no longer need, then publish again.
 * A new or updated edge audience can take up to one hour to activate. Until then, eligible profiles can be excluded (CJMIAS-0027-400, warning).
 * A merge policy with the Active-On-Edge option enabled is needed to publish an inbound action (CJMIAS-0028-400).
 * Credentials that are used by an active channel configuration cannot be deactivated (CJMRT-081517-403).
@@ -66,12 +66,12 @@ For complete understanding, this information should be combined with the documen
 * Merge policy for inbound actions: [Code-based experience prerequisites](/help/using/code-based/code-based-prerequisites.md)
 * Decision policies: [Create decisions policies](/help/using/experience-decisioning/create-decision-policy.md)
 * Other error code prefixes: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
-* Support options when an error persists: Getting support (building-journeys/error-codes-reference.md#getting-support)
-* Contacting Adobe Support: Support ticket guidelines (start/user-interface.md#support-ticket-guidelines)
+* Support options when an error persists: [Getting support](/help/using/building-journeys/error-codes-reference.md#getting-support)
+* Contacting Adobe Support: [Support ticket guidelines](/help/using/start/user-interface.md#support-ticket-guidelines)
 
 **Personas:**
 
-* **admin:** Can fix CJMRT, CJMIAS, and CJMRPS errors when managing custom channel credentials, publishing inbound actions, and adding reporting datasets. The page states that Journey Optimizer supports a maximum of 500 active inbound actions across live campaigns and journeys. Where: "Guardrails".
+* **admin:** Can fix CJMRT, CJMIAS, and CJMRPS errors when managing custom channel credentials, publishing inbound actions, and adding reporting datasets. The page states that Journey Optimizer limits the number of live inbound actions across campaigns and journeys. Where: "Guardrails".
 
 **Onboarding:**
 
