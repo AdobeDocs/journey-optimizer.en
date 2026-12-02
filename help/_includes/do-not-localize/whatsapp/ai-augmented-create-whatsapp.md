@@ -67,8 +67,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Drag and drop a WhatsApp activity from the Actions section of the palette.
 * **Success check:** You can preview your WhatsApp message content, shortened URLs, and personalized content with Simulate content.
-* **Previous:** Configuring the WhatsApp channel configuration used in the action: Configure the WhatsApp channel (whatsapp/whatsapp-configuration.md); Configuring a journey while adding the WhatsApp activity: Create your first journey (building-journeys/journey-gs.md)
-* **Next:** Testing and sending the WhatsApp message after creating its content: Check and test your WhatsApp messages (whatsapp/send-whatsapp.md); Monitoring WhatsApp message performance through reporting: Campaign report (reports/campaign-global-report-cja.md)
+* **Previous:** Configuring the WhatsApp channel configuration used in the action: [Configure the WhatsApp channel](/help/using/whatsapp/whatsapp-configuration.md); Configuring a journey while adding the WhatsApp activity: [Create your first journey](/help/using/building-journeys/journey-gs.md)
+* **Next:** Testing and sending the WhatsApp message after creating its content: [Check and test your WhatsApp messages](/help/using/whatsapp/send-whatsapp.md); Monitoring WhatsApp message performance through reporting: [Campaign report](/help/using/reports/campaign-global-report-cja.md)
 
 +++
 

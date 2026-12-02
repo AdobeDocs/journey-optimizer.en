@@ -58,8 +58,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Select Simulate content to preview your WhatsApp message content.
 * **Success check:** You can check warnings and errors in the upper section of the editor.
-* **Previous:** Learn how to simulate content variations before previewing your message: Simulate content variations (test-approve/simulate-sample-input.md); Learn more about previewing and testing content: Preview and test your content (content-management/preview-test.md)
-* **Next:** Request approval before sending if your campaign is subject to an approval policy: Get started with journeys & campaigns approval (test-approve/gs-approval.md); Complete the journey configuration to send the message: Publish the journey (building-journeys/publish-journey.md)
+* **Previous:** Learn how to simulate content variations before previewing your message: [Simulate content variations](/help/using/test-approve/simulate-sample-input.md); Learn more about previewing and testing content: [Preview and test your content](/help/using/content-management/preview-test.md)
+* **Next:** Request approval before sending if your campaign is subject to an approval policy: [Get started with journeys & campaigns approval](/help/using/test-approve/gs-approval.md); Complete the journey configuration to send the message: [Publish the journey](/help/using/building-journeys/publish-journey.md)
 
 +++
 
