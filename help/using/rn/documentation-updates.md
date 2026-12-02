@@ -33,7 +33,7 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## December 2026 {#december-2026}
 
-* The **Work with AI** and **Get started with access control** pages now state that administrators control who can use Coworker, and that Coworker respects your [!DNL Journey Optimizer] permissions. [Read more](../start/ai-features.md#about-cx-coworker)
+* The **Work with AI**, **Get started with access control**, and **Permission levels** pages now state that administrators control who can use Coworker, and that Coworker respects your [!DNL Journey Optimizer] permissions. [Read more](../start/ai-features.md#about-cx-coworker)
 
 ## November 2026 {#november-2026}
 

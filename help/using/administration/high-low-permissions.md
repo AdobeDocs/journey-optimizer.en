@@ -574,6 +574,10 @@ The **[!DNL Manage web subdomain]** high-level permission allows users to read, 
 
   +++
 
+>[!NOTE]
+>
+>Coworker administrators decide who can use Coworker, and Coworker respects the permissions listed on this page. Learn more about [access control for Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/administration/access-control){target="_blank"}.
+
 ## Orchestrated campaign resource {#ai-orchestrated-campaign} 
 
 * **[!DNL Manage orchestrated campaigns]** high-level permission allows users to create new and edit/delete Orchestrated campaigns.
