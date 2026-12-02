@@ -56,7 +56,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Experienced
 * **First minimal step:** Create the custom channel by defining the endpoint URL, headers, throttling policy, authentication type, and message payload structure in the Channel Builder.
 * **Success check:** Marketers can immediately select the custom channel in campaigns and journeys, just like any native Journey Optimizer channel.
-* **Next:** Define the endpoint URL, headers, throttling policy, authentication type, and message payload structure: Create a custom channel (custom-channel/create-custom-channel.md); Create and manage the sets of credentials used to authenticate requests to your endpoint: Manage API credentials for custom channels (custom-channel/custom-channel-api-credentials.md)
+* **Next:** Define the endpoint URL, headers, throttling policy, authentication type, and message payload structure: [Create a custom channel](/help/using/custom-channel/create-custom-channel.md); Create and manage the sets of credentials used to authenticate requests to your endpoint: [Manage API credentials for custom channels](/help/using/custom-channel/custom-channel-api-credentials.md)
 
 +++
 

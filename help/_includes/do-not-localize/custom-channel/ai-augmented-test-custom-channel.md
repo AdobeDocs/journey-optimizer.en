@@ -62,8 +62,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Use the Test button in the Channel Builder to send a test request to your endpoint while the custom channel is in Draft status.
 * **Success check:** Your external system's logs confirm that the test request was received with the expected headers and payload structure.
-* **Previous:** Creating the custom channel that needs to be tested: Create a custom channel (custom-channel/create-custom-channel.md); Creating test profiles to use when simulating content: Create test profiles (audience/creating-test-profiles.md)
-* **Next:** Activating the custom channel experience once testing is complete: Create custom channel experiences (custom-channel/create-custom-experience.md)
+* **Previous:** Creating the custom channel that needs to be tested: [Create a custom channel](/help/using/custom-channel/create-custom-channel.md); Creating test profiles to use when simulating content: [Create test profiles](/help/using/audience/creating-test-profiles.md)
+* **Next:** Activating the custom channel experience once testing is complete: [Create custom channel experiences](/help/using/custom-channel/create-custom-experience.md)
 
 +++
 

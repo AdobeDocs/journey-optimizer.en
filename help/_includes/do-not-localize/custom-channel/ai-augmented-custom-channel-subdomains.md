@@ -62,7 +62,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Browse to Administration > Channels > Channel Builder > Subdomains, then select Create custom channel subdomain.
 * **Success check:** The subdomain gets the Success status once the checks are successful.
-* **Next:** After the subdomain status is Success and ready to use: Create a channel configuration for a custom channel (custom-channel/custom-channel-configuration.md)
+* **Next:** After the subdomain status is Success and ready to use: [Create a channel configuration for a custom channel](/help/using/custom-channel/custom-channel-configuration.md)
 
 +++
 
