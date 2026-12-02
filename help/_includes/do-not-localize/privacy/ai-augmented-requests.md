@@ -22,10 +22,10 @@ For complete understanding, this information should be combined with the documen
 **Glossary:**
 
 * **Privacy Service**: Adobe Experience Platform service that provides a RESTful API and user interface to manage customer requests to access and delete personal customer data *(product-specific)*
-* **Privacy request**: a data access or data deletion request submitted for Adobe Journey Optimizer, created and managed from the [!UICONTROL Requests] menu *(product-specific)*
+* **Privacy request**: a data access or data deletion request submitted for Adobe Journey Optimizer, created and managed from the Requests menu *(product-specific)*
 * **CJM**: the Adobe product code for Adobe Journey Optimizer, used in the API `include` field *(product-specific)*
 * **Upstream services**: Profile (`profileService`), AEP Data Lake (`AdobeCloudPlatform`), and Identity (`identity`), to which delete requests must also be submitted to prevent Journey Optimizer from reinjecting the deleted data *(product-specific)*
-* **[!UICONTROL Requests]**: the menu from which privacy requests can be created and managed *(product-specific)*
+* **Requests**: the menu from which privacy requests can be created and managed *(product-specific)*
 
 **Guardrails:**
 

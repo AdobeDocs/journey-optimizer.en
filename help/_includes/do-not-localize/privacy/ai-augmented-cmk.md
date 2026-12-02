@@ -20,14 +20,14 @@ For complete understanding, this information should be combined with the documen
 
 **Glossary:**
 
-* **[!DNL Customer Managed Keys] (CMK)**: Azure customer managed keys that Healthcare Shield and Privacy & Security Shield customers can leverage and apply to their data to encrypt Adobe Journey Optimizer data with their own keys *(product-specific)*
+* **Customer Managed Keys (CMK)**: Azure customer managed keys that Healthcare Shield and Privacy & Security Shield customers can leverage and apply to their data to encrypt Adobe Journey Optimizer data with their own keys *(product-specific)*
 * **Healthcare Shield**: add-on offering; the Customer Managed Keys functionality is currently available only for organizations that have purchased the Healthcare Shield or Privacy & Security Shield add-on offering *(product-specific)*
 * **Privacy & Security Shield**: add-on offering; the Customer Managed Keys functionality is currently available only for organizations that have purchased the Healthcare Shield or Privacy & Security Shield add-on offering *(product-specific)*
 * **Customer Journey Analytics (CJA)**: certain components are used in the background during CMK setup, so the CJA portion of the setup must be completed even if CJA has not been purchased *(product-specific)*
 
 **Guardrails:**
 
-* [!DNL Customer Managed Keys] functionality is currently available only for organizations that have purchased the Healthcare Shield or Privacy & Security Shield add-on offering (availability constraint)
+* Customer Managed Keys functionality is currently available only for organizations that have purchased the Healthcare Shield or Privacy & Security Shield add-on offering (availability constraint)
 * The setup process involves two parts, leveraging technology from both Adobe Experience Platform and Customer Journey Analytics (CJA)
 * Completing the Customer Journey Analytics portion of the setup is necessary even if CJA has not been purchased, because certain CJA components are used in the background
 * Data is encrypted in transit and at rest, and remains protected regardless of whether Customer Managed Keys are used

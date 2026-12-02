@@ -22,15 +22,15 @@ For complete understanding, this information should be combined with the documen
 **Glossary:**
 
 * **Audit logs**: records that capture actions performed by users in the system on services and capabilities such as journeys, messages, and landing pages, recorded with metadata and accessible in Adobe Experience Platform *(product-specific)*
-* **[!DNL View User Activity Log]**: the permission that must be granted to view and export audit logs *(product-specific)*
-* **[!UICONTROL Download log]**: the button used to download the CSV file *(product-specific)*
+* **View User Activity Log**: the permission that must be granted to view and export audit logs *(product-specific)*
+* **Download log**: the button used to download the CSV file *(product-specific)*
 * **Decision management audit logs**: audit logs related to decision management, which are only visible from the downloaded CSV file *(product-specific)*
 
 **Guardrails:**
 
-* To view and export audit logs, you must have the [!DNL View User Activity Log] permission granted (prerequisite)
+* To view and export audit logs, you must have the View User Activity Log permission granted (prerequisite)
 * Each action is recorded with metadata in audit logs, which are accessible in Adobe Experience Platform
-* Audit logs related to decision management are only visible from the CSV file that can be downloaded using the [!UICONTROL Download log] button (constraint)
+* Audit logs related to decision management are only visible from the CSV file that can be downloaded using the Download log button (constraint)
 
 **Terminology:**
 
@@ -38,9 +38,9 @@ For complete understanding, this information should be combined with the documen
 
 **FAQ:**
 
-* **Q: What permission is required to view and export audit logs?** — The [!DNL View User Activity Log] permission must be granted.
+* **Q: What permission is required to view and export audit logs?** — The View User Activity Log permission must be granted.
 * **Q: Where are audit logs accessible?** — In Adobe Experience Platform.
-* **Q: How do you access audit logs related to decision management?** — They are only visible from the CSV file downloaded using the [!UICONTROL Download log] button.
+* **Q: How do you access audit logs related to decision management?** — They are only visible from the CSV file downloaded using the Download log button.
 * **Q: Which resource actions are captured?** — Actions such as Create, Delete, Update, Activate, Stop, and Publish on resources including campaigns, journeys, landing pages, and others listed in the event types table.
 * **Q: Which journey actions are captured?** — Approve, Cancel Approval Request, Create, Delete, Pause, Publish, Reject, Request Approval, Request Changes, Reset Simulation, Resume, Simulate, Start Simulation, Stop, Stop Simulation, and Update. Campaigns also record the approval actions: Approve, Cancel Approval Request, Reject, Request Approval, and Request Changes.
 * **Q: How are the categories and actions named on this page?** — With the names displayed in the Category and Action filters of audit logs, grouped by area: journeys, campaigns, content, landing pages, channel configuration, subdomains and IPs, decisioning, decision management, loyalty, business rules and experimentation.
@@ -54,7 +54,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Review the audit logs that record user actions on Journey Optimizer resources.
 * **Success check:** Each action is recorded with metadata in audit logs, accessible in Adobe Experience Platform.
-* **Previous:** Grant the View User Activity Log permission before viewing and exporting audit logs: Journey Optimizer built-in Roles (administration/ootb-product-profiles.md)
+* **Previous:** Grant the View User Activity Log permission before viewing and exporting audit logs: [Journey Optimizer built-in Roles](/help/using/administration/ootb-product-profiles.md)
 
 +++
 

@@ -51,7 +51,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Use Adobe Experience Platform Privacy Service to manage customer requests to access and delete personal data.
-* **Next:** Manage customer requests to access and delete personal data: Privacy requests (privacy/requests.md); Identify actions performed by users in the system: Audit actions on Journey Optimizer resources (privacy/audit-logs.md)
+* **Next:** Manage customer requests to access and delete personal data: [Privacy requests](/help/using/privacy/requests.md); Identify actions performed by users in the system: [Audit actions on Journey Optimizer resources](/help/using/privacy/audit-logs.md)
 
 +++
 

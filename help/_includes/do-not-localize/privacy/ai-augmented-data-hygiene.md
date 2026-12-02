@@ -21,9 +21,9 @@ For complete understanding, this information should be combined with the documen
 
 **Glossary:**
 
-* **Data lifecycle operations**: operations configured and scheduled from the [!UICONTROL Data Lifecycle] menu to keep records accurate, used as intended, and deleted per organizational policies *(product-specific)*
+* **Data lifecycle operations**: operations configured and scheduled from the Data Lifecycle menu to keep records accurate, used as intended, and deleted per organizational policies *(product-specific)*
 * **Data hygiene operations**: operations such as deleting identities or datasets *(product-specific)*
-* **[!UICONTROL Data Lifecycle]**: the menu used to configure and schedule data lifecycle operations *(product-specific)*
+* **Data Lifecycle**: the menu used to configure and schedule data lifecycle operations *(product-specific)*
 * **Message Feedback Event Dataset**: dataset that can be queried to access recent data if reconciliation is needed after data hygiene *(product-specific)*
 
 **Guardrails:**
