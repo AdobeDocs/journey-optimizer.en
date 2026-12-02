@@ -65,8 +65,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate, Experienced
 * **First minimal step:** In the ADMINISTRATION menu section, select Configurations, then select Manage in the Events section.
 * **Success check:** The event is now configured and ready to be dropped into a journey.
-* **Previous:** Learn more about business events in general before configuring one: Work with journey events (event/about-events.md)
-* **Next:** Configure additional steps to send events to the journey after creating the event: Additional steps to send events to a journey (event/additional-steps-to-send-events-to-journey.md); Test the business event by passing event parameters and a single test profile: Test your journey (building-journeys/testing-the-journey.md)
+* **Previous:** Learn more about business events in general before configuring one: [Work with journey events](/help/using/event/about-events.md)
+* **Next:** Configure additional steps to send events to the journey after creating the event: [Additional steps to send events to a journey](/help/using/event/additional-steps-to-send-events-to-journey.md); Test the business event by passing event parameters and a single test profile: [Test your journey](/help/using/building-journeys/testing-the-journey.md)
 
 +++
 

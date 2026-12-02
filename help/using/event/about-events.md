@@ -100,7 +100,7 @@ You can configure three types of events: **Unitary events**, **Business events**
 
 ## Business events {#business-events}
 
-**Business** events are not linked to a specific profile. For example, it can be a news alert, a sports update, a flight change or cancelation, an inventory update, weather events, etc. While these events are not specific to a profile, they may be of interest to any number of profiles: individuals subscribed to particular news topics, passengers on a flight, shoppers interested in an out-of-stock product, etc. Business events are always rule-based. When you drop a business event in a journey, it automatically adds a **Read audience** activity right after. [Learn how to create a business event](../event/about-creating-business.md).
+**Business** events are not linked to a specific profile. For example, it can be a news alert, a sports update, a flight change or cancellation, an inventory update, weather events, etc. While these events are not specific to a profile, they may be of interest to any number of profiles: individuals subscribed to particular news topics, passengers on a flight, shoppers interested in an out-of-stock product, etc. Business events are always rule-based. When you drop a business event in a journey, it automatically adds a **Read audience** activity right after. [Learn how to create a business event](../event/about-creating-business.md).
 
 **Schema requirement:** A time-series XDM schema with a non-person primary identity, and the `_id` and `timestamp` fields populated. Plan for the **Read Audience** activity to take up to one hour to process after the event is received.
 
@@ -274,7 +274,7 @@ No — audience qualification events are not configured in **Administration > Ev
 **Can I use batch-ingested data to trigger a journey?**
 No — only streamed events can trigger journeys. For batch data, build an audience and use a **Read Audience** activity instead.
 
-**My journey isn't triggering — what should I check?**
+**My journey is not triggering — what should I check?**
 
 * Verify that your event schema has **Real-Time Customer Profile** enabled.
 * Confirm that events are streamed — batch-ingested events cannot trigger journeys.

@@ -66,8 +66,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate, Experienced
 * **First minimal step:** Select Create Event to create a new event.
 * **Success check:** The event is now configured and ready to be dropped into a journey.
-* **Previous:** Understand what a unitary event is before configuring one: Work with journey events (event/about-events.md)
-* **Next:** After saving the event, complete the additional steps to send events to a journey: Additional steps to send events to a journey (event/additional-steps-to-send-events-to-journey.md); Use the configured key to perform queries on Adobe Experience Platform in journey activities: Get started with journey activities (building-journeys/about-journey-activities.md)
+* **Previous:** Understand what a unitary event is before configuring one: [Work with journey events](/help/using/event/about-events.md)
+* **Next:** After saving the event, complete the additional steps to send events to a journey: [Additional steps to send events to a journey](/help/using/event/additional-steps-to-send-events-to-journey.md); Use the configured key to perform queries on Adobe Experience Platform in journey activities: [Get started with journey activities](/help/using/building-journeys/about-journey-activities.md)
 
 +++
 

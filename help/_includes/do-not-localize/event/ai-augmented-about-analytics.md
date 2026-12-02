@@ -60,8 +60,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate, Experienced
 * **First minimal step:** Browse to the Sources menu.
 * **Success check:** Whenever the data comes in, it is transformed into an Experience event and sent into Adobe Experience Platform.
-* **Previous:** Learn about event types and the Event ID type before configuring the event: Work with journey events (event/about-events.md); Learn how to define the payload fields before configuring the event: Configure a unitary event (event/about-creating.md)
-* **Next:** Open or create a journey to add the configured event: Create your first journey (building-journeys/journey-gs.md); Test and publish the journey: Publish the journey (building-journeys/publish-journey.md)
+* **Previous:** Learn about event types and the Event ID type before configuring the event: [Work with journey events](/help/using/event/about-events.md); Learn how to define the payload fields before configuring the event: [Configure a unitary event](/help/using/event/about-creating.md)
+* **Next:** Open or create a journey to add the configured event: [Create your first journey](/help/using/building-journeys/journey-gs.md); Test and publish the journey: [Publish the journey](/help/using/building-journeys/publish-journey.md)
 
 +++
 
