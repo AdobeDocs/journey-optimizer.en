@@ -72,6 +72,7 @@ For complete understanding, this information should be combined with the documen
 * After publishing a decision item, you will not be able to change the time period (monthly, weekly or daily) you selected for the frequency. You can still edit the frequency capping if the item has the Draft status and was never published before with frequency capping enabled.
 * The capping counter value can take up to 3 seconds to update. For example, with a web banner showcasing an offer, if a given user browses to the next page of the website in less than 3 seconds, the counter value will not be incremented for that user.
 * There may be a buffer time of up to 15 minutes before events are counted toward frequency capping constraints, either when the decision item is approved, or when the capping is created, whichever occurs last.
+* Daily capping works only when the journey or campaign uses the highest priority identity namespace defined in the sandbox; with another namespace, profiles can receive the offer more often than the daily cap allows.
 * Once a decision item is deleted, it and its content are not accessible anymore, and this action cannot be undone. Approved offer items cannot be deleted if they are used in a collection or a decision; to delete them, change their status to "Draft" (Undo approve).
 * An Archived decision item cannot have its status set back to Draft or Approved; you can only duplicate or delete it.
 
@@ -108,6 +109,7 @@ For complete understanding, this information should be combined with the documen
 * **Can I use Clicks or Impression capping for the Push channel?** No. Standard Clicks and Impression capping are not supported for the Push channel; to cap offers delivered via Push, use Custom event capping and set the event type to Push Tracking Application Opened or Push Tracking Custom Action.
 * **Why can I not delete an approved decision item that is used in a collection or a decision?** Approved offer items cannot be deleted if they are used in a collection or a decision; to delete them, change their status to "Draft" by clicking the ellipsis button and selecting Undo approve.
 * **Can I change the time period of the frequency capping after publishing a decision item?** No. After publishing your decision item, you will not be able to change the time period (monthly, weekly or daily) you selected for the frequency; you can still edit the frequency capping if the item has the Draft status and was never published before with frequency capping enabled.
+* **Does daily capping work with any identity namespace?** No. Daily capping works only when the journey or campaign uses the highest priority identity namespace defined in the sandbox; with another namespace, profiles can receive the offer more often than the daily cap allows.
 
 **Troubleshooting:**
 
