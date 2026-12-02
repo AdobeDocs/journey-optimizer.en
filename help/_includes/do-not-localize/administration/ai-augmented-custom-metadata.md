@@ -66,13 +66,13 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For tags: tags (start/search-filter-categorize.md)
-* For the Adobe Experience Platform schemas in which custom metadata fields are defined: schemas (data/get-started-schemas.md)
-* For permissions: Learn more about permissions (administration/ootb-permissions.md)
-* For where to fill in custom metadata fields in an Action campaign: Action campaign properties (campaigns/campaign-properties.md)
-* For where to fill in custom metadata fields in a journey: Journey properties (building-journeys/journey-properties.md)
-* For where to fill in custom metadata fields in an Orchestrated campaign: Orchestrated campaign properties (orchestrated/create-orchestrated-campaign.md)
-* For datasets: Get Started with datasets (data/get-started-datasets.md)
+* For tags: [tags](/help/using/start/search-filter-categorize.md)
+* For the Adobe Experience Platform schemas in which custom metadata fields are defined: [schemas](/help/using/data/get-started-schemas.md)
+* For permissions: [Learn more about permissions](/help/using/administration/ootb-permissions.md)
+* For where to fill in custom metadata fields in an Action campaign: [Action campaign properties](/help/using/campaigns/campaign-properties.md)
+* For where to fill in custom metadata fields in a journey: [Journey properties](/help/using/building-journeys/journey-properties.md)
+* For where to fill in custom metadata fields in an Orchestrated campaign: [Orchestrated campaign properties](/help/using/orchestrated/create-orchestrated-campaign.md)
+* For datasets: [Get Started with datasets](/help/using/data/get-started-datasets.md)
 
 **Personas:**
 
@@ -83,8 +83,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** In Adobe Experience Platform, browse to Data Management > Schemas and, from the Browse tab, open one of the custom metadata schemas.
 * **Success check:** The defined and selected fields appear in the Metadata fields section of the properties of each entity.
-* **Previous:** For the Manage schemas permission needed to edit the custom metadata schemas: Learn more about permissions (administration/ootb-permissions.md)
-* **Next:** For where to fill in the custom metadata fields in an Action campaign: Action campaign properties (campaigns/campaign-properties.md); For where to fill in the custom metadata fields in a journey: Journey properties (building-journeys/journey-properties.md)
+* **Previous:** For the Manage schemas permission needed to edit the custom metadata schemas: [Learn more about permissions](/help/using/administration/ootb-permissions.md)
+* **Next:** For where to fill in the custom metadata fields in an Action campaign: [Action campaign properties](/help/using/campaigns/campaign-properties.md); For where to fill in the custom metadata fields in a journey: [Journey properties](/help/using/building-journeys/journey-properties.md)
 
 +++
 

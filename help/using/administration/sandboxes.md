@@ -99,7 +99,7 @@ Note that for your content to sync with the correct sandbox, you must follow the
 
 [Learn how to manage shared folders](https://helpx.adobe.com/enterprise/admin-guide.html/enterprise/using/manage-adobe-storage.ug.html){target="_blank"}.
 
-## How-to video{#video}
+## How-to video {#video}
 
 Understand what sandboxes are and how to distinguish between development and production sandboxes. Learn how to create, reset, and delete sandboxes.
 

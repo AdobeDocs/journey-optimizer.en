@@ -48,7 +48,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Experienced
 * **First minimal step:** Grant roles the specific high-level permissions needed for each resource, such as Manage journeys or Publish journeys.
-* **Next:** For the detailed list of high-level permissions and the default roles that include them: Built-in Roles (administration/ootb-permissions.md)
+* **Next:** For the detailed list of high-level permissions and the default roles that include them: [Built-in Roles](/help/using/administration/ootb-permissions.md)
 
 +++
 <!-- ai-accordion-version: 1 | source-hash: e0430508 -->

@@ -53,7 +53,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Review the built-in permissions available for each capability.
 * **Success check:** You can assign roles the precise rights your users need to work in Journey Optimizer.
-* **Next:** For more detail on how high-level permissions relate to low-level permissions: Permission levels (administration/high-low-permissions.md); To manage the Allowed list IPs feature referenced by the Manage Allowed IPs permission: Manage allowed IPs (configuration/waf-ip-allowlist.md)
+* **Next:** For more detail on how high-level permissions relate to low-level permissions: [Permission levels](/help/using/administration/high-low-permissions.md); To manage the Allowed list IPs feature referenced by the Manage Allowed IPs permission: [Manage allowed IPs](/help/using/configuration/waf-ip-allowlist.md)
 
 +++
 <!-- ai-accordion-version: 1 | source-hash: e69cffd6 -->
