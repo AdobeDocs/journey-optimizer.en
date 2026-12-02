@@ -9,7 +9,7 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page lists the errors that [!DNL Adobe Journey Optimizer] returns when you send proofs, preview content with test profiles, or create the simulated users of a journey simulation, with the cause and the fix of each.
+* **TL;DR:** This page lists the errors that Adobe Journey Optimizer returns when you send proofs, preview content with test profiles, or create the simulated users of a journey simulation, with the cause and the fix of each.
 
 **Intents:**
 * Know what to note and whom to contact when an error persists after the listed steps
@@ -70,8 +70,8 @@ For complete understanding, this information should be combined with the documen
 * **CJMPTS-1023-500** — The message says the proof job could not continue because of a missing IMS user token. Log out and log in again, then send the proof again.
 * **CJMPTS-1503-400** — "Message publishing is in progress." The message is still being published. Wait until the publication completes, then send the proof again.
 * **CJMPTS-1504-400** — "Errors during message publication." Fix the errors reported on the message, then try again.
-* **AJOTDS-000001-404** — No simulated user exists with the ID in the message. Check the ID against the simulated users in **[!UICONTROL Browse inventory]**, or create the simulated user.
-* **AJOTDS-000002-404** — No simulated user exists with the namespace and identity value in the message. Check them against the simulated users in **[!UICONTROL Browse inventory]**, or create the simulated user.
+* **AJOTDS-000001-404** — No simulated user exists with the ID in the message. Check the ID against the simulated users in **Browse inventory**, or create the simulated user.
+* **AJOTDS-000002-404** — No simulated user exists with the namespace and identity value in the message. Check them against the simulated users in **Browse inventory**, or create the simulated user.
 * **AJOTDS-000015-400** — The audience ID is missing. Select the audience for the simulated user.
 * **AJOTDS-000016-400** — The audience type is missing. Select the audience type for the simulated user.
 * **AJOTDS-000019-400** — The same audience is listed more than once. Remove the duplicate entries so each audience appears once.
