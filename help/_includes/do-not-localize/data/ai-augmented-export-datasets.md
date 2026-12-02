@@ -33,11 +33,11 @@ For complete understanding, this information should be combined with the documen
 * Required access control permissions: **Manage and Activate Dataset Destinations** (Destinations), **View Datasets** (Data Management), and **View Destinations** (Destinations).
 * AJO Message Export Dataset data is retained for 7 calendar days from ingestion.
 * The AJO Message Feedback Event Dataset uses batch ingestion; expect a data latency of up to 2 hours.
-* Cloud storage destinations are accessed from the **[!UICONTROL Destinations]** menu, in the **[!UICONTROL Catalog]** tab.
+* Cloud storage destinations are accessed from the **Destinations** menu, in the **Catalog** tab.
 
 **Terminology:**
 
-* Do not confuse: the **[!UICONTROL Export datasets]** button (dataset export) ≠ the **Activate** button (which, when Real-Time Customer profiles are used, exports datasets and activates audiences)
+* Do not confuse: the **Export datasets** button (dataset export) ≠ the **Activate** button (which, when Real-Time Customer profiles are used, exports datasets and activates audiences)
 
 **FAQ:**
 
@@ -56,7 +56,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Set up your cloud storage destination by connecting to it from the destinations catalog.
 * **Success check:** The content of your dataset is deposited on your cloud storage location according to the schedule you configured.
-* **Next:** To join exported data for custom reporting using documented join keys: Dataset query examples (data/datasets-query-examples.md)
+* **Next:** To join exported data for custom reporting using documented join keys: [Dataset query examples](/help/using/data/datasets-query-examples.md)
 
 +++
 
