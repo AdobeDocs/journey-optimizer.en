@@ -80,11 +80,11 @@ You must check alerts in the upper section of the editor. Some of them are simpl
 >
 > For better deliverability, you should always use the phone numbers in the formats supported by the provider. For example, Twilio and Sinch only support phone numbers in E.164 format.
 
-## Send your push notification{#push-send}
+## Send your push notification {#push-send}
 
 >[!IMPORTANT]
 >
-> If your campaign is subject to an approval policy, you will need to request approval in order to be able to send your Push notification. [Learn more](../test-approve/gs-approval.md)
+> If your campaign is subject to an approval policy, you will need to request approval in order to be able to send your push notification. [Learn more](../test-approve/gs-approval.md)
 
 When your push message is ready, complete the configuration of your [journey](../building-journeys/journey-gs.md) or [campaign](../campaigns/create-campaign.md) to send it.
 

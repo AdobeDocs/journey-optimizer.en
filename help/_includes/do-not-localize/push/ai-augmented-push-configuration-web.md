@@ -61,8 +61,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Access the Admin Console.
 * **Success check:** Subscriptions are properly registered and notifications are delivered correctly to your users' browsers.
-* **Previous:** Understand the Push Notifications data flow before configuring web push: Push Notification flow in Adobe Journey Optimizer (push/push-gs.md); Use the Mobile onboarding quick start workflow to rapidly configure the Mobile SDK: Mobile onboarding quick start workflow (push/mobile-onboarding-wf.md)
-* **Next:** Learn more about Object Level Access Control to manage access for the channel configuration: Object level access control (administration/object-based-access.md); Refer to the testing workflow applicable to both mobile and web push channels: Push notification configuration (push/push-configuration.md)
+* **Previous:** Understand the Push Notifications data flow before configuring web push: [Push Notification flow in Adobe Journey Optimizer](/help/using/push/push-gs.md); Use the Mobile onboarding quick start workflow to rapidly configure the Mobile SDK: [Mobile onboarding quick start workflow](/help/using/push/mobile-onboarding-wf.md)
+* **Next:** Learn more about Object Level Access Control to manage access for the channel configuration: [Object level access control](/help/using/administration/object-based-access.md); Refer to the testing workflow applicable to both mobile and web push channels: [Push notification configuration](/help/using/push/push-configuration.md)
 
 +++
 

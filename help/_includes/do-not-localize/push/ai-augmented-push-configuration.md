@@ -62,8 +62,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Access the Admin Console to assign Property and Company rights for push configuration.
 * **Success check:** Your event is triggered and you receive your push notification on your mobile app.
-* **Previous:** Understand the Push Notifications data flow before configuring the channel: Push Notification flow in Adobe Journey Optimizer (push/push-gs.md); Use the Mobile onboarding quick start workflow to rapidly configure the Mobile SDK instead: Mobile onboarding quick start workflow (push/mobile-onboarding-wf.md)
-* **Next:** Create push notifications using the channel configuration you just created: Configure a push notification (push/create-push.md); Edit the journey's properties when building a journey to test the push notification: Define your journey's properties (building-journeys/journey-properties.md)
+* **Previous:** Understand the Push Notifications data flow before configuring the channel: [Push Notification flow in Adobe Journey Optimizer](/help/using/push/push-gs.md); Use the Mobile onboarding quick start workflow to rapidly configure the Mobile SDK instead: [Mobile onboarding quick start workflow](/help/using/push/mobile-onboarding-wf.md)
+* **Next:** Create push notifications using the channel configuration you just created: [Configure a push notification](/help/using/push/create-push.md); Edit the journey's properties when building a journey to test the push notification: [Define your journey's properties](/help/using/building-journeys/journey-properties.md)
 
 +++
 
