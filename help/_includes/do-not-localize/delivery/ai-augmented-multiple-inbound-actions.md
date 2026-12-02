@@ -25,11 +25,6 @@ For complete understanding, this information should be combined with the documen
 * **Multi action**: The action type of a journey Action activity that groups several inbound actions in a single node *(product-specific)*
 * **Multi-action group**: The set of inbound actions defined inside one journey Action activity *(product-specific)*
 
-**Contexts where multiple inbound actions are available:**
-
-* Journeys, in an Action activity with the Multi action type, started with an Event or Read Audience activity
-* Action campaigns, in the Actions tab of the campaign, after creating the campaign and defining its properties
-
 **Guardrails:**
 
 * Available for inbound channels only; outbound channels (Email, Push, Mobile message) are not supported
@@ -39,6 +34,11 @@ For complete understanding, this information should be combined with the documen
 * The targeting rules and content experiment configured in a journey action or campaign apply to all its inbound actions, not to a single action
 * Customers are assigned to the same variant across all the inbound actions
 * The content must be defined for each variant of each action
+
+**Applicability:**
+
+* Journeys, in an Action activity with the Multi action type, started with an Event or Read Audience activity
+* Action campaigns, in the Actions tab of the campaign, after creating the campaign and defining its properties
 
 **FAQ:**
 
@@ -52,7 +52,7 @@ For complete understanding, this information should be combined with the documen
 
 **Personas:**
 
-* **marketer:** Can select **Multi action** as the action type of a journey Action activity, or open the Actions tab of an action campaign after creating it and defining its properties, then select an inbound action. Can use the Add action button to add up to 10 inbound actions, each with its own channel configuration and content. Where: "Open the actions configuration" and "Add the inbound actions".
+* **marketer:** Can select **Multi action** as the action type of a journey Action activity, or open the Actions tab of an action campaign after creating it and defining its properties, then select an inbound action. Can use the Add action button to add up to 10 inbound actions, each with its own channel configuration and content. Where: "Open the actions configuration".
 
 **Onboarding:**
 
