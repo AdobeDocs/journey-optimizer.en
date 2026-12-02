@@ -172,7 +172,7 @@ In Adobe Journey Optimizer, you can leverage communication channels in two prima
 
 - **Campaigns**: Deploy specific marketing campaigns that utilize a given channel to achieve targeted objectives. Whether promoting a new product or driving seasonal sales, campaigns enable you to craft focused messaging strategies tailored to your audience. [Learn how to create and execute a campaign](../campaigns/get-started-with-campaigns.md).
 
-The table below shows the availability of each channel across different journeys and campaign, indicating where they are supported.
+The table below shows the availability of each channel across different journeys and campaigns, indicating where they are supported.
 
 | Channel              | Journeys | Action campaigns (Marketing) | Action campaigns (Transactional) | API-triggered campaigns | Orchestrated campaigns |
 |----------------------|----------|------------------------------|----------------------------------|-------------------------|------------------------|
@@ -192,3 +192,5 @@ The table below shows the availability of each channel across different journeys
 >[!NOTE]
 >
 >Currently, in [custom channel configurations](../custom-channel/custom-channel-configuration.md), you cannot select a message type. Therefore, all messages sent through custom channels are treated as Marketing messages at send time. As a result, custom channels are not supported in Transactional campaigns (action or API-triggered).
+
+{{$include /help/_includes/do-not-localize/channels/ai-augmented-gs-channels.md}}
