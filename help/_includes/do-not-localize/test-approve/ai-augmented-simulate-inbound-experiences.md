@@ -57,8 +57,8 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the full campaign review flow, including content preview and simulation context: Review and activate an Action campaign (campaigns/review-activate-campaign.md)
-* For more details on creating and managing simulated users: Create and manage simulated users (building-journeys/simulate-journey.md)
+* For the full campaign review flow, including content preview and simulation context: [Review and activate an Action campaign](/help/using/campaigns/review-activate-campaign.md)
+* For more details on creating and managing simulated users: [Create and manage simulated users](/help/using/building-journeys/simulate-journey.md)
 
 **Personas:**
 

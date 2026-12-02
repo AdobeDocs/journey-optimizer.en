@@ -9,66 +9,84 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains the classic **[!UICONTROL Simulate content variations]** experience, where you test content variants generated with AI, entered manually, imported from a file, or based on simulated users, then preview them and send email proofs without creating persistent Adobe Experience Platform profiles.
+* **TL;DR:** In the classic experience of Simulate content variations, you can create content variants manually, from a file, with AI auto-generation or from simulated users, then preview your content with them and send email proofs.
 
 **Intents:**
 
-* Open the classic experience by clicking **[!UICONTROL Simulate content]**, then **[!UICONTROL Old experience]** in the bottom action bar
-* Rely on automatic attribute detection and create variants manually with **[!UICONTROL Create sample]** or by uploading a file (**[!UICONTROL Upload data]** / **[!UICONTROL Download sample]**)
-* Auto-generate variants with AI using **[!UICONTROL Generate]**
-* Select variants from reusable simulated users
-* Preview variant rendering and send email proofs with **[!UICONTROL Send Proof]** / **[!UICONTROL View proofs]**
-* Use inbox rendering and spam reports in the new experience or with **[!UICONTROL Simulate content (AEP profiles)]**, since they are not available in the classic experience
+* Add variants manually with the Edit and Create sample buttons, or from a CSV, JSON or JSONLINES file with the Upload data button.
+* Auto-generate content variants with AI with the Generate button to cover personalization fields and conditional branches.
+* Select variants from existing simulated users with the Select variants button.
+* Preview your content in the preview pane by selecting a variant from the list.
+* Send email proofs to one or more recipients for one or more selected variants with the Send Proof button.
+* Track the proof sending with the View proofs button in the simulate content screen.
 
 **Glossary:**
 
-* **[!UICONTROL Simulate content variations]** (classic experience): The experience that lets you test multiple content variants from a single screen before sending. *(product-specific)*
-* **Variant**: A version of the content with different values for its automatically detected attributes; stored in the browser session, not in Adobe Experience Platform. *(product-specific)*
-* **Simulated users**: Temporary, profile-like entities created for testing without using persistent profiles in Adobe Experience Platform; saved and reusable across journeys and by other users. *(product-specific)*
-* **[!UICONTROL Simulate content (AEP profiles)]**: A dropdown option under **[!UICONTROL Simulate content]** that opens the previous user interface for test profiles, where inbox rendering and spam reports are available. *(product-specific)*
-* **[!UICONTROL Send Proof]**: Sends proofs to email addresses while impersonating one or more of the added variants. *(product-specific)*
+* **Variant:** A version of the content with different values for its attributes. *(product-specific)*
+* **Classic experience:** The experience you open by selecting Simulate content from your content, then Old experience in the bottom action bar. *(product-specific)*
+* **Auto-generate content variants:** AI-based simulation in Journey Optimizer that analyzes your content, identifies personalization fields and conditional branches, and creates as many variants as needed to cover them with meaningful values. *(product-specific)*
+* **Simulated users:** Temporary, profile-like entities created for testing without using persistent profiles in Adobe Experience Platform. Simulated users are saved and can be reused across journeys and by other users, and are created and managed from the journey Simulation feature. *(product-specific)*
 
 **Guardrails:**
 
-* Available for the Email, Mobile message, and Push notification channels; all inbound channels (Web, Code-based experience, In-app, Content cards); and Orchestrated campaigns.
-* Supported data types when entering variant data: number (integer and decimal), string, boolean, and date; any other data type shows an error.
-* Both profile and contextual attributes are supported.
+* Variants are not stored within Adobe Experience Platform but in your user browser session: they do not display when you log off or when you work from another device.
+* Only the following data types are supported when entering data for your variants: number (integer and decimal), string, boolean and date type. Any other data type shows an error.
 * You can add up to 30 variants when adding them using a file or manually.
-* AI auto-generation creates a system-determined number of variants, up to a maximum of 40 variants (hard limit — page states "maximum of 40 variants").
-* Clicking **[!UICONTROL Generate]** replaces all existing content variants, including any added manually or from a file.
-* Variants are not stored in Adobe Experience Platform; they live in the browser session and do not display when logging off or when working from another device.
+* When using AI auto-generation, the system determines how many variants to create based on your content (personalization fields and conditional branches), up to a maximum of 40 variants (hard limit).
+* To upload multiple variants in a single file, you must use the JSONLINES (JSONL) format, with one variant per line. Other file formats do not support multiple variants.
+* Selecting Generate replaces all existing content variants in the list, including any you added manually or from a file, with the AI-generated variants.
+* Changes you make manually to the values of a variant based on a simulated user are not saved back to the simulated user.
 * You can add up to 10 proof recipients.
-* Editing a simulated-user variant's values is for testing and is not saved back to the simulated user.
+* The mirror page link is not active in proofs sent for variants. It only activates in the final message.
+
+**Applicability:**
+
+* Simulating content variations applies to the Email, Mobile messages and Push notification channels.
+* Simulating content variations applies to all inbound channels (Web, Code-based experience, In-app, Content cards).
+* Simulating content variations applies to Orchestrated campaigns.
+* Simulating content variations applies to Journey Optimizer multilingual content and content experiment capabilities, and to testing your content templates.
+* Simulating content variations applies to both profile and contextual attributes.
+* Inbox rendering and spam reports do not apply to the classic experience. They are available in the new experience and with Simulate content (AEP profiles), which you select from the Simulate content dropdown.
 
 **Terminology:**
 
-* Canonical name: Simulate content variations (classic experience) — variants: sample input, custom profiles
-* Do not confuse: "[!UICONTROL Simulate content]" (button that opens the experience) ≠ "[!UICONTROL Simulate content (AEP profiles)]" (dropdown option that opens the previous user interface)
-* Do not confuse: "[!UICONTROL Create sample]" (add a new blank variant) ≠ "[!UICONTROL Upload data]" (import variants from a file) ≠ "[!UICONTROL Generate]" (AI auto-generation)
-* Do not confuse: "variants" (browser-session test data, not stored in Adobe Experience Platform) ≠ "simulated users" (saved, reusable test entities)
-* Do not confuse: "[!UICONTROL Send Proof]" (send email proofs) ≠ "[!UICONTROL View proofs]" (track sent proofs) ≠ "[!UICONTROL View profile details]" (display a variant's entered information)
+* Canonical name: Adobe Experience Platform — Acronym: AEP — variants: Platform
+* Canonical name: JSONLINES — Acronym: JSONL
+* Canonical name: classic experience
+* Do not confuse: "classic experience" ≠ "new experience" (the redesigned simulation experience, with all variants in a scrollable side-by-side grid and a consolidated bottom action bar)
 
 **FAQ:**
 
-* **Q: Are variants stored in Adobe Experience Platform?** — No. Variants are stored in your browser session, not in Adobe Experience Platform; they do not display when you log off or work from another device.
-* **Q: How many variants can I create?** — Up to 30 when adding manually or from a file; AI auto-generation creates a system-determined number up to a maximum of 40.
-* **Q: Which channels support content simulation?** — The Email, Mobile message, and Push notification channels; all inbound channels (Web, Code-based experience, In-app, Content cards); and Orchestrated campaigns.
-* **Q: How do I get inbox rendering and spam reports?** — They are not available in the classic experience. Use the new experience, or select **[!UICONTROL Simulate content (AEP profiles)]** from the **[!UICONTROL Simulate content]** dropdown.
-* **Q: How many recipients can receive a proof?** — Up to 10 proof recipients.
-* **Q: What data types can I enter for variants?** — Number (integer and decimal), string, boolean, and date; any other data type shows an error.
+* **How many variants can I add?** Up to 30 when adding them using a file or manually. With AI auto-generation, the system determines the number based on your content, up to a maximum of 40 variants.
+* **Are my variants saved?** Variants are not stored within Adobe Experience Platform but in your user browser session, so they do not display when you log off or when you work from another device. Simulated users, by contrast, are saved and can be reused.
+* **What happens to my manual variants when I select Generate?** Generate replaces all existing content variants in the list, including any you added manually or from a file, with the AI-generated variants.
+* **Which file format do I use to upload several variants in one file?** The JSONLINES (JSONL) format, with one variant per line.
+* **Are inbox rendering and spam reports available in the classic experience?** No. They are available in the new experience and with Simulate content (AEP profiles).
+* **What happens when I select several variants for a proof?** The email includes as many proofs as selected variants.
+
+**Examples:**
+
+* In Add variants manually or from a file, an email that contains the two personalization fields "First name" and "City" shows them in the list of a blank variant, with no values entered and no personalized content in the preview pane.
+* In Add variants from a file, the example JSON syntax sets `profile.attributes.person.name.lastName` to "Doe" and `profile.attributes.person.name.firstName` to "John".
+
+**Related pages:**
+
+* To explore the redesigned simulation experience: [Explore the new experience](/help/using/test-approve/simulate-content-variations.md)
+* For inbox rendering and spam reports: [new experience](/help/using/test-approve/simulate-content-variations.md#email-capabilities)
+* For the full procedure to create, save, and reuse simulated users: [Create and manage simulated users](/help/using/building-journeys/simulate-journey.md#test-users)
+* To learn more about the mirror page link: [Add links & track messages](/help/using/email/message-tracking.md#mirror-page)
 
 **Personas:**
 
-* **marketer:** Can select Simulate content to open the content variations experience and create variants manually with Create sample or by uploading a file with Upload data. Can also auto-generate variants with Generate, select variants from simulated users, and send proofs to up to 10 recipients with Send Proof. The page states that manual or file-based variants are limited to 30, while AI auto-generation creates up to a maximum of 40 variants. Where: "Create content variants".
+* **marketer:** Can add variants manually with the Edit and Create sample buttons. Can upload variants from a file with the Upload data button, using a CSV, JSON or JSONLINES template. Can auto-generate content variants with AI with the Generate button to cover personalization fields and conditional branches. Can select variants from existing simulated users with the Select variants button. Can preview content in the preview pane by selecting a variant from the list. Can send email proofs for one or more selected variants to up to 10 proof recipients with the Send Proof button. Can track the proof sending with the View proofs button. The page states that selecting Generate replaces all existing content variants in the list, including any added manually or from a file. Where: "Create content variants".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** Select Simulate content to create variations for your content.
+* **First minimal step:** From your content, select Simulate content, then select Old experience in the bottom action bar to open the classic experience.
 * **Success check:** The preview pane updates to show how your content renders with the entered values.
-* **Previous:** To create simulated users before selecting them as variants in the content variations experience: Simulate your journey (building-journeys/simulate-journey.md)
-* **Next:** Explore the redesigned simulation experience with a side-by-side variant grid: Simulate content variations (test-approve/simulate-content-variations.md); Check mirror page activation after sending the final message, since it is not active in proofs: Track your messages (email/message-tracking.md)
+* **Previous:** Before selecting variants from simulated users, create them from the journey Simulation feature: [Create and manage simulated users](/help/using/building-journeys/simulate-journey.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 49334644 -->
+<!-- ai-section-version: 1 | source-hash: 39d6460e -->
