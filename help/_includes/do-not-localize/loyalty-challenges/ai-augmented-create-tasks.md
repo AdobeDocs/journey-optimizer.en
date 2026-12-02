@@ -68,9 +68,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To configure the Custom event event mappings referenced by this page: Learn how to configure event mappings (loyalty-challenges/loyalty-admin.md)
-* To configure the product inventory used for eligible items: Learn how to configure product inventory (loyalty-challenges/loyalty-admin.md)
-* To configure organization-wide exclusions applied automatically to tasks: exclusions (loyalty-challenges/loyalty-admin.md)
+* To configure the Custom event event mappings referenced by this page: [Learn how to configure event mappings](/help/using/loyalty-challenges/loyalty-admin.md)
 
 **Personas:**
 
@@ -81,7 +79,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Select the Tasks tab and select Create Task.
 * **Success check:** The task is saved to your Tasks inventory and, if created from within a challenge, is automatically added to that challenge.
-* **Previous:** Configure event mappings, product inventory, or exclusions used when building tasks: Configure loyalty challenges (loyalty-challenges/loyalty-admin.md)
+* **Previous:** Configure event mappings, product inventory, or exclusions used when building tasks: [Configure loyalty challenges](/help/using/loyalty-challenges/loyalty-admin.md)
 
 +++
 
