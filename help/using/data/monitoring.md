@@ -23,7 +23,7 @@ level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
 ---
-# Monitor inbound data{#monitoring-edge}
+# Monitor inbound data {#monitoring-edge}
 
 >[!BEGINSHADEBOX]
 

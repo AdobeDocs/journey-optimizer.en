@@ -43,7 +43,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For the datasets in which data ingested into Experience Platform is stored in the Data Lake: datasets (orchestrated/gs-schemas.md)
+* For the datasets in which data ingested into Experience Platform is stored in the Data Lake: [datasets](/help/using/orchestrated/gs-schemas.md)
 
 **Personas:**
 

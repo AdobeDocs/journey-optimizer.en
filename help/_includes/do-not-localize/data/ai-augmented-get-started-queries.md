@@ -48,7 +48,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Write a query in the Query Editor within the Journey Optimizer user interface.
 * **Success check:** The query is validated and runs, and a non-interactive query populates a dataset.
-* **Next:** After running a non-interactive query to populate a dataset: Get Started with datasets (data/get-started-datasets.md)
+* **Next:** After running a non-interactive query to populate a dataset: [Get Started with datasets](/help/using/data/get-started-datasets.md)
 
 +++
 

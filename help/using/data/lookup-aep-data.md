@@ -58,7 +58,7 @@ topic_v2:
 >
 >The data lookup capability is in Limited Availability and is available to all Journey Optimizer customers.
 
-Learn more on how to access and work with datasets in this section : [Get started with datasets](../data/get-started-datasets.md)
+Learn more on how to access and work with datasets in this section: [Get started with datasets](../data/get-started-datasets.md)
 
 ## Must-read
 
@@ -148,7 +148,7 @@ Follow the directions detailed in [this documentation](https://developer.adobe
 
 * You must have manage datasets permission as part of your role.
 
-* The schema for which the dataset is based on must contain a primary identity that can act as the lookup key. 
+* The schema on which the dataset is based must contain a primary identity that can act as the lookup key. 
 
 #### API call structure 
 
