@@ -61,7 +61,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Import the AEPMessaging, AEPMessagingLiveActivity, and ActivityKit modules.
 * **Success check:** The app can display real-time Live activity updates on the Lock Screen and Dynamic Island.
-* **Next:** Experiencing issues with token registration, payload alignment, or Live activity delivery: Troubleshoot Live activities (mobile-live/troubleshoot-mobile-live.md)
+* **Next:** Experiencing issues with token registration, payload alignment, or Live activity delivery: [Troubleshoot Live activities](/help/using/mobile-live/troubleshoot-mobile-live.md)
 
 +++
 
