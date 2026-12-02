@@ -36,13 +36,13 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To learn how to create a journey: Create your first journey (building-journeys/journey-gs.md)
-* To learn how to create an action campaign: an action campaign (campaigns/campaign-action.md)
-* To learn how to create an API-triggered campaign: an API-triggered campaign (campaigns/api-triggered-campaigns.md)
-* To learn how to create an orchestrated campaign: an orchestrated campaign (orchestrated/create-orchestrated-campaign.md)
-* To configure your LINE channel: Configure LINE channel (line/line-configuration.md)
-* To create your LINE message: Create your LINE message (line/create-line.md)
-* To send a LINE message: Send a LINE message (line/send-line.md)
+* To learn how to create a journey: [Create your first journey](/help/using/building-journeys/journey-gs.md)
+* To learn how to create an action campaign: [an action campaign](/help/using/campaigns/campaign-action.md)
+* To learn how to create an API-triggered campaign: [an API-triggered campaign](/help/using/campaigns/api-triggered-campaigns.md)
+* To learn how to create an orchestrated campaign: [an orchestrated campaign](/help/using/orchestrated/create-orchestrated-campaign.md)
+* To configure your LINE channel: [Configure LINE channel](/help/using/line/line-configuration.md)
+* To create your LINE message: [Create your LINE message](/help/using/line/create-line.md)
+* To send a LINE message: [Send a LINE message](/help/using/line/send-line.md)
 
 **Personas:**
 
@@ -52,8 +52,8 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** Configure your LINE channel with Journey Optimizer before creating your LINE message.
-* **Previous:** Before creating your LINE message, configure your LINE channel with Journey Optimizer: Configure LINE channel (line/line-configuration.md)
-* **Next:** To create your LINE message: Create your LINE message (line/create-line.md); To send a LINE message: Send a LINE message (line/send-line.md)
+* **Previous:** Before creating your LINE message, configure your LINE channel with Journey Optimizer: [Configure LINE channel](/help/using/line/line-configuration.md)
+* **Next:** To create your LINE message: [Create your LINE message](/help/using/line/create-line.md); To send a LINE message: [Send a LINE message](/help/using/line/send-line.md)
 
 +++
 
