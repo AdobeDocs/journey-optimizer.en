@@ -9,7 +9,7 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** The page explains the cause and the fix for the errors and warnings that [!DNL Adobe Journey Optimizer] returns when you validate or publish the content of an email, push, mobile message (SMS), in-app, or direct mail message, grouped by theme.
+* **TL;DR:** The page explains the cause and the fix for the errors and warnings that Adobe Journey Optimizer returns when you validate or publish the content of an email, push, mobile message (SMS), in-app, or direct mail message, grouped by theme.
 
 **Intents:**
 
@@ -65,7 +65,7 @@ Marketing emails must include an opt-out link in every variant and language. For
 A published message cannot be updated directly. Create a new version of the campaign, edit the draft version, then activate it.
 
 **I get a Forbidden error. What do I do?**
-Your role lacks the permission named in the message (write, read, publish, or delete; `CJMMAS-1028-403`, `1029-403`, `1030-403`, `1042-403`). Ask your administrator to add the permission to your role: **[!DNL Manage messages]** for write and delete, **[!DNL View messages]** or **[!DNL Manage messages]** for read, and **[!DNL Publish messages]** for publish. Also check that the role includes the sandbox you are working in.
+Your role lacks the permission named in the message (write, read, publish, or delete; `CJMMAS-1028-403`, `1029-403`, `1030-403`, `1042-403`). Ask your administrator to add the permission to your role: **Manage messages** for write and delete, **View messages** or **Manage messages** for read, and **Publish messages** for publish. Also check that the role includes the sandbox you are working in.
 
 **The save fails because the item was updated elsewhere (`JOMAL-1101-409`). What do I do?**
 Someone else, or another browser tab, saved a newer version. Refresh the page to load the latest version, then reapply your changes and save again.
@@ -83,8 +83,8 @@ Note the error code, the message, the request ID, and the campaign, journey, or 
   * Opt-out links with a # placeholder and no actual link (`CJMMAS-2047-200`, warning): replace each # placeholder with the real link.
   * OptOutLevel tag missing from the one-click opt-out (`CJMMAS-2051-422`): add the OptOutLevel tag.
   * Empty link in the body (`CJMMAS-2002-200`, warning): add the destination, or remove the link.
-  * Empty email version (`CJMMAS-2005-422`): open **[!UICONTROL Edit content]** and design the email content in the Email Designer. Empty HTML body (`CJMMAS-2052-422`): add the HTML content. Empty content template body (`CJMMAS-2053-200`, warning): add content to the template.
-  * Size above the recommended size (`CJMMAS-2003-200`, warning): enable the **[!UICONTROL Optimize HTML size]** option, remove unused elements, simplify the structure, or move content into fragments. Size above the size limit named in the message (`CJMMAS-2060-422`): remove unused elements, simplify the structure, or move content into fragments.
+  * Empty email version (`CJMMAS-2005-422`): open **Edit content** and design the email content in the Email Designer. Empty HTML body (`CJMMAS-2052-422`): add the HTML content. Empty content template body (`CJMMAS-2053-200`, warning): add content to the template.
+  * Size above the recommended size (`CJMMAS-2003-200`, warning): enable the **Optimize HTML size** option, remove unused elements, simplify the structure, or move content into fragments. Size above the size limit named in the message (`CJMMAS-2060-422`): remove unused elements, simplify the structure, or move content into fragments.
   * AMP version present with an empty HTML version (`CJMMAS-2007-422`): add an HTML version, or remove the AMP version.
   * Text version empty (`CJMMAS-2008-200`, warning): add a text version, or let it sync with the HTML.
   * Potential spam risk (`CJMMAS-2071-200`, warning): open the spam report and fix the issues, especially if the score is above 2.
@@ -96,17 +96,17 @@ Note the error code, the message, the request ID, and the campaign, journey, or 
   * iOS or Android payload above the limit (4 KB) (`CJMMAS-2009-422`, `CJMMAS-2010-422`): reduce the text, images, and emojis.
   * Button with no URI on iOS or Android (`CJMMAS-2016-422`, `CJMMAS-2018-422`): enter a deep link or a web URL for the button at the index named in the message.
   * On-click URI not valid for the platform named in the message (`CJMMAS-2022-422`): enter a valid deep link or web URL.
-  * Media URI not valid for the platform named in the message (`CJMMAS-2023-422`): enter a valid media URL, or select an asset from [!DNL Adobe Experience Manager Assets].
+  * Media URI not valid for the platform named in the message (`CJMMAS-2023-422`): enter a valid media URL, or select an asset from Adobe Experience Manager Assets.
 * **SMS and in-app messages.**
   * Empty SMS (mobile message) version (`CJMMAS-2028-422`) or in-app version (`CJMMAS-2024-422`): add the content, or remove the channel.
   * In-app message larger than the limit named in the message (`CJMMAS-2025-200`, warning): reduce the size of images and content.
 * **Direct mail.**
-  * Empty file structure (`CJMMAS-2041-422`): click **[!UICONTROL Add]** to create the columns to extract.
+  * Empty file structure (`CJMMAS-2041-422`): click **Add** to create the columns to extract.
   * File structure larger than the limit named in the message (`CJMMAS-2042-422`): an extraction file can have up to 50 columns, so remove columns until the file structure is within the limit.
-  * Empty column labels (`CJMMAS-2043-422`): select each column with an empty label and specify a **[!UICONTROL Label]** in the **[!UICONTROL Formatting]** pane.
-  * Repeated column label (`CJMMAS-2044-422`): change the **[!UICONTROL Label]** of the repeated columns in the **[!UICONTROL Formatting]** pane so that each label is unique.
+  * Empty column labels (`CJMMAS-2043-422`): select each column with an empty label and specify a **Label** in the **Formatting** pane.
+  * Repeated column label (`CJMMAS-2044-422`): change the **Label** of the repeated columns in the **Formatting** pane so that each label is unique.
   * Notes larger than the limit named in the message (`CJMMAS-2045-422`): shorten the notes.
-  * Sort label that does not exist (`CJMMAS-2046-422`): select an existing column and toggle on its **[!UICONTROL Sort by]** option.
+  * Sort label that does not exist (`CJMMAS-2046-422`): select an existing column and toggle on its **Sort by** option.
 * **Message lifecycle and saving.**
   * Set back to Draft (`CJMMAS-1053-400`): a published message cannot be set back to Draft; create a new version of the campaign to change it.
   * Published message update (`CJMMAS-1054-400`): create a new version of the campaign, edit the draft version, then activate it.
@@ -115,11 +115,11 @@ Note the error code, the message, the request ID, and the campaign, journey, or 
   * Save conflict (`JOMAL-1101-409`): refresh the page to load the latest version, then reapply your changes and save again.
   * Malformed tracking links (`JOMAL-1102-400`): correct the links in the HTML, for example a missing or unclosed href, then save again.
 * **Permissions.**
-  * Missing write permission (`CJMMAS-1028-403`) or delete permission (`CJMMAS-1042-403`): ask your administrator to add the **[!DNL Manage messages]** permission to your role, and check that the role includes the sandbox you are working in.
-  * Missing read permission (`CJMMAS-1029-403`): ask your administrator to add the **[!DNL View messages]** or **[!DNL Manage messages]** permission to your role, and check that the role includes the sandbox you are working in.
-  * Missing publish permission (`CJMMAS-1030-403`): ask your administrator to add the **[!DNL Publish messages]** permission to your role, and check that the role includes the sandbox you are working in.
-  * No permission to simulate content or to access the template (`CJMMAS-1094-403`): ask your administrator to grant you the **[!DNL Manage library items]** and **[!DNL Manage simulate content]** permissions (included in the Content Library Manager product profile). If an access label restricts the template, ask for that label to be added to your role.
-  * No permission to manage content or to access the template (`CJMMAS-1095-403`): ask your administrator to grant you the **[!DNL Manage library items]** permission (included in the Content Library Manager product profile). If an access label restricts the template, ask for that label to be added to your role.
+  * Missing write permission (`CJMMAS-1028-403`) or delete permission (`CJMMAS-1042-403`): ask your administrator to add the **Manage messages** permission to your role, and check that the role includes the sandbox you are working in.
+  * Missing read permission (`CJMMAS-1029-403`): ask your administrator to add the **View messages** or **Manage messages** permission to your role, and check that the role includes the sandbox you are working in.
+  * Missing publish permission (`CJMMAS-1030-403`): ask your administrator to add the **Publish messages** permission to your role, and check that the role includes the sandbox you are working in.
+  * No permission to simulate content or to access the template (`CJMMAS-1094-403`): ask your administrator to grant you the **Manage library items** and **Manage simulate content** permissions (included in the Content Library Manager product profile). If an access label restricts the template, ask for that label to be added to your role.
+  * No permission to manage content or to access the template (`CJMMAS-1095-403`): ask your administrator to grant you the **Manage library items** permission (included in the Content Library Manager product profile). If an access label restricts the template, ask for that label to be added to your role.
   * User not authorized, or operation forbidden (`JOMAL-1003-403`, `JOMAL-1203-403`): check that your role includes the permission for this type of item and the access label applied to the item, then ask your administrator to update your role if either is missing.
   * Unauthorized user (`JOMAL-1001-401`, `JOMAL-1201-401`): sign in again. If the error persists, ask your administrator to check that your role includes the sandbox you are working in.
   * Message belonging to another organization (`CJMMAS-1001-400`): sign in to the organization that owns the message.
@@ -151,8 +151,8 @@ Note the error code, the message, the request ID, and the campaign, journey, or 
 * Spam score and issues: [Email spam report](/help/using/content-management/spam-report.md)
 * Limits and guardrails: [Guardrails and limitations](/help/using/start/guardrails.md)
 * Other error code prefixes: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
-* Support options when an error persists: Getting support (building-journeys/error-codes-reference.md#getting-support)
-* Contacting Adobe Support: Support ticket guidelines (start/user-interface.md#support-ticket-guidelines)
+* Support options when an error persists: [Getting support](/help/using/building-journeys/error-codes-reference.md#getting-support)
+* Contacting Adobe Support: [Support ticket guidelines](/help/using/start/user-interface.md#support-ticket-guidelines)
 
 **Personas:**
 
