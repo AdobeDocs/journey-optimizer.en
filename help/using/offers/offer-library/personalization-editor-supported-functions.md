@@ -249,3 +249,5 @@ The Offer Decisioning backend supports only a **subset** of the functions availa
 >[!NOTE]
 >
 >If you use a function that is not in the list above when personalizing offer content, the expression may fail at runtime or produce unexpected results. For the full set of functions available in [!DNL Journey Optimizer] personalization, see [Helper functions list](../../personalization/functions/functions.md). Only the subset documented on this page is supported for personalizing content in Offer Decisioning.
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-library-personalization-editor-supported-functions.md}}

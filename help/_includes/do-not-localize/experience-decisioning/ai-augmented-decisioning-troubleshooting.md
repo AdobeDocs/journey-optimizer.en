@@ -42,7 +42,7 @@ For complete understanding, this information should be combined with the documen
 * Decision events are collected automatically. For the other events, the schema that collects your experience events must include the field group for that event. Otherwise, the counter might not be incremented correctly.
 * Custom events must be experience events that you ingest. Delivery events, such as an email send, are not supported.
 * A fallback item is displayed regardless of the dates and the eligibility constraints set on the item.
-* You can select up to the number of items that the policy requests as fallback items.
+* As fallback items, you can select up to the number of items that the policy requests.
 * If no item qualifies and no fallback is defined, nothing is displayed. In an email, when two decision policies select the same item, the second policy displays a blank space unless a fallback is configured.
 * Changes to a decision policy and to the objects it uses can take up to 15 minutes to propagate across all data regions, and up to 30 minutes for Canada. This includes adding an item to a collection, changing a rule or the content of an item, and updating a formula.
 * A capping counter can take up to 3 seconds to update. After you approve an item or create a capping rule, it can take up to 15 minutes before events are counted toward the cap.
@@ -114,10 +114,9 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Intermediate
 * **First minimal step:** Check that the current date is within the start and end dates of the decision item, and check its status.
-* **Success check:** Preview collection lists the items that match the collection rules.
 * **Previous:** You are new to Decisioning: see how decision items, collections, rules, ranking methods, selection strategies, and decision policies fit together: [How Decisioning works](/help/using/experience-decisioning/how-decisioning-works.md)
 * **Next:** To measure how your items perform: [Report on Decisioning](/help/using/experience-decisioning/cja-reporting.md); To ask why an offer was or was not shown to a profile or segment: [Decisioning Explainer](/help/using/experience-decisioning/experience-decisioning-coworker-skills.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: f262af18 -->
+<!-- ai-section-version: 1 | source-hash: 444ecc91 -->
