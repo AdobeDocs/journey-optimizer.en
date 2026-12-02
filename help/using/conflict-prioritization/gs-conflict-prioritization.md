@@ -44,7 +44,7 @@ topic_v2:
 
 In Journey Optimizer, managing the volume and timing of campaigns and journeys is essential to avoid overwhelming customers with too many interactions. Conflict management and prioritization tools help you deliver thoughtful, well-timed communications—preventing customer fatigue and ensuring the right messages reach your audience. By using conflict detection, priority scores, and rule sets, you can streamline campaigns and journeys to avoid overlaps and balance frequency across channels.
 
-These tools are available for campaigns and for unitary, Audience Qualification, and Read audience journeys. Whether you're setting limits on how often messages are sent or deciding which campaigns take precedence, these features work together to simplify decision-making and optimize your marketing strategy.
+These tools are available for campaigns and for unitary, Audience Qualification, and Read audience journeys. Whether you are setting limits on how often messages are sent or deciding which campaigns take precedence, these features work together to simplify decision-making and optimize your marketing strategy.
 
 ## Where to start {#where-to-start}
 

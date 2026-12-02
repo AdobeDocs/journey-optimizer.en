@@ -9,73 +9,93 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to create quiet hours rules—time-based exclusions for Email, Mobile message, Push, and WhatsApp—inside custom channel-domain rule sets, and how to apply them to journey and campaign actions.
+* **TL;DR:** This page explains how to create Quiet hours rules in custom rule sets so that no messages are sent during specific periods of time, and how to apply them to actions in journeys and campaigns.
 
 **Intents:**
 
-* Create a quiet hours rule in a custom channel-domain rule set
-* Define the exclusion period using [!UICONTROL Weekly] or [!UICONTROL Custom date] with a time zone
-* Review weekly periods together to identify gaps at midnight and at the start or end of the week
-* Choose how messages are handled during quiet hours ([!UICONTROL Queue message] or [!UICONTROL Discard message])
-* Choose between a standard time zone and [!UICONTROL Use recipients local time zone], and between [!UICONTROL Queue message] and [!UICONTROL Discard message], based on audience and message shelf life
-* Apply an activated quiet hours rule set to journey and campaign actions
-* View the number of profiles excluded by quiet hours in reporting
+* Create a Quiet hours rule in an existing or a new custom rule set that has the Channel domain.
+* Define when quiet hours apply, with a standard time zone or each recipient's local time zone, and with Weekly or Custom date periods.
+* Choose whether messages are queued or discarded during quiet hours.
+* Apply a rule set containing a Quiet hours rule to an Action activity in a journey or to the actions of a campaign.
+* View the number of profiles excluded from the communication in the Customer Journey Analytics report and in the Live report.
 
 **Glossary:**
 
-* **Quiet hours**: Time-based exclusions for Email, Mobile message, Push, and WhatsApp that ensure no messages are sent during specific periods *(product-specific)*
-* **[!UICONTROL Queue message]**: Handling option where messages are sent at the completion of the quiet hours period unless in Paused state *(product-specific)*
-* **[!UICONTROL Discard message]**: Handling option where messages are never sent *(product-specific)*
-* **[!UICONTROL Use recipients local time zone]**: Option that applies each profile's own time zone field instead of one standard time zone *(product-specific)*
-* **Custom rule set**: A rule set in which quiet hours can be defined *(product-specific)*
+* **Quiet hours** *(product-specific)*: Time-based exclusions that ensure no messages are sent during specific periods of time. They are applied through rule sets, which can be assigned to individual actions in campaigns or journeys.
+* **Time zone** *(product-specific)*: Drop-down of the Dates & times section that applies a standard time zone to all recipients in the audience, regardless of their individual time zones.
+* **Use recipients local time zone** *(product-specific)*: Setting that uses the time zone field from each profile.
+* **Weekly** *(product-specific)*: Period type where you choose specific days of the week and a timeslot, or enforce the rule All day. When a weekly period crosses midnight, the selected day is the day the period starts.
+* **Custom date** *(product-specific)*: Period type where you choose specific dates in the calendar and a timeslot, or enforce the rule All day.
+* **Queue message** *(product-specific)*: Handling action where messages are sent at the completion of the quiet hours period unless in Paused state.
+* **Discard message** *(product-specific)*: Handling action where messages are never sent. When this rule is applied to a journey action, the profile is removed from the message delivery and exited from the journey.
 
 **Guardrails:**
 
-* Supported channels: Email, Mobile message, Push, and WhatsApp.
-* Quiet hours rules can only be added to rule sets with the "channel" domain, and only in custom rule sets; the global rule set does not support quiet hours configuration.
-* The [!UICONTROL Category] field is currently read-only and defaults to [!UICONTROL Marketing].
-* If a profile has no time zone value, quiet hours are not enforced for that profile, and there is no fallback to a default time zone.
-* For a weekly period that crosses midnight, the selected day is the day the period starts. A Monday 9:00 PM–9:00 AM period covers Monday 9:00 PM through Tuesday 9:00 AM, not Monday 12:00 AM–9:00 AM.
-* Review weekly periods together for continuous coverage. A Saturday and Sunday all-day period combined with Monday–Friday 9:00 PM–9:00 AM periods leaves Monday 12:00 AM–9:00 AM uncovered; include Sunday in the 9:00 PM–9:00 AM period to cover through Monday 9:00 AM.
-* You can add up to 5 separate periods with the [!UICONTROL Add more dates] button.
-* Updates to a quiet hours rule may take up to 12 hours to be applied to channel actions that already use that rule.
-* In cases of high-volume communications, the system may take additional time to begin enforcing quiet hour suppressions.
+* Supported channels: Email, Mobile message, Push, WhatsApp, and custom channels.
+* Quiet hours can only be defined in custom rule sets. The global rule set does not support quiet hours configuration.
+* Quiet hours rules can only be added to rule sets with the "channel" domain.
+* The Category field is read-only for now and defaults to Marketing.
+* The Add more dates button adds up to 5 separate periods.
 * If a message remains in a queued state for a profile for more than 7 days, the message is discarded.
-* If you select [!UICONTROL Discard] and apply this rule to a journey action, the profile is removed from message delivery and exited from the journey.
+* If a profile has no time zone value, quiet hours are not enforced for that profile, and there is no fallback to a default time zone.
+* Updates to a quiet hours rule may take up to 12 hours to be applied to channel actions that already use that rule.
+* In cases of high-volume communications, the system may take additional time to begin successfully enforcing quiet hour suppressions.
+* Only activated rule sets display in the list when you select a rule set for a journey or a campaign.
 
 **Terminology:**
 
-* Canonical name: quiet hours — variants: quiet hours rule
-* Synonyms: none
-* Do not confuse: "[!UICONTROL Queue message]" (sent after the quiet period unless Paused) ≠ "[!UICONTROL Discard message]" (never sent)
-* Do not confuse: standard "[!UICONTROL Time zone]" (one time zone for all recipients) ≠ "[!UICONTROL Use recipients local time zone]" (each profile's own time zone)
+* Canonical name: Quiet hours — variants: Quiet hours rule, time-based rule
+* Canonical name: Mobile message — variants: SMS
+* Canonical name: Customer Journey Analytics — Acronym: CJA
 
 **FAQ:**
 
-* **Q: Which channels support quiet hours?** — Email, Mobile message, Push, and WhatsApp.
-* **Q: Can I set quiet hours in the global rule set?** — No, quiet hours can only be defined in custom rule sets with the "channel" domain.
-* **Q: What happens to a message that hits quiet hours?** — With [!UICONTROL Queue message] it is sent when the quiet period ends unless it is Paused; with [!UICONTROL Discard message] it is never sent.
-* **Q: When should I use Queue message or Discard message?** — Use [!UICONTROL Queue message] for messages that stay relevant after the quiet period (for example loyalty updates), keeping in mind the 7-day queue limit. Use [!UICONTROL Discard message] for time-sensitive messages that lose their value during the quiet window (for example a flash sale that ends overnight).
-* **Q: When should I use a standard time zone or recipients' local time zone?** — Use a standard time zone when the audience is concentrated in a single region. Use [!UICONTROL Use recipients local time zone] when the audience spans several regions, and make sure profiles have a time zone value.
-* **Q: How can I avoid queued messages being released all at once?** — Combine quiet hours with frequency capping by channel.
-* **Q: What if a profile has no time zone value?** — Quiet hours are not enforced for that profile, and there is no fallback to a default time zone. This is the most common reason recipient-based quiet hours do not apply as expected.
-* **Q: Which day does a weekly period that crosses midnight apply to?** — The selected day is the day the period starts. A Monday 9:00 PM–9:00 AM period covers Monday evening through Tuesday morning.
-* **Q: How can I cover Monday through 9:00 AM?** — Include Sunday in the 9:00 PM–9:00 AM period; a Saturday and Sunday all-day period combined with Monday–Friday overnight periods leaves Monday 12:00 AM–9:00 AM uncovered.
-* **Q: How long can a message stay queued?** — If it remains queued for a profile for more than 7 days, it is discarded.
-* **Q: How long do rule updates take to apply?** — Up to 12 hours for channel actions that already use that rule.
+* **Can quiet hours be defined in the global rule set?** No. Quiet hours can only be defined in custom rule sets, and the global rule set does not support quiet hours configuration.
+* **What happens when a profile has no time zone value?** Quiet hours are not enforced for that profile, and there is no fallback to a default time zone.
+* **What happens to a message that stays queued for a long time?** If a message remains in a queued state for a profile for more than 7 days, the message is discarded.
+* **What happens to the profile when a Discard message rule is applied to a journey action?** The profile is removed from the message delivery and exited from the journey.
+* **How long do updates to a quiet hours rule take to apply?** Updates may take up to 12 hours to be applied to channel actions that already use that rule.
+* **Where can I view the number of profiles excluded from the communication?** In the Customer Journey Analytics report and in the Live report, where Quiet hours rules are listed as a possible reason for users excluded from delivery.
+
+**Troubleshooting:**
+
+* **Recipient-based quiet hours do not apply as expected:** Missing time zone data on profiles is the most common reason.
+
+**Examples:**
+
+* A Weekly period of Monday 9:00 PM–9:00 AM covers Monday 9:00 PM through Tuesday 9:00 AM; it does not cover Monday 12:00 AM–9:00 AM.
+* A Saturday and Sunday all-day period combined with Monday–Friday 9:00 PM–9:00 AM periods leaves Monday 12:00 AM–9:00 AM uncovered. To extend quiet hours through Monday 9:00 AM, include Sunday in the 9:00 PM–9:00 AM period.
+
+**Best practices:**
+
+* Review weekly periods together to make sure they cover the intended days continuously, especially at midnight and at the start or end of the week.
+* Apply a standard time zone when your audience is concentrated in a single region and shares the same business hours. The same window then applies uniformly to every recipient.
+* Select Use recipients local time zone when your audience spans several regions, so that a window such as 10:00 PM to 7:00 AM uses each recipient's local time rather than a single reference time. When you use this mode, make sure profiles include a time zone value.
+* Use Queue message for messages that stay relevant later, such as loyalty updates, reward summaries, or offers that are still valid the next morning.
+* Use Discard message for time-sensitive messages that lose their value during the quiet window, such as a flash sale that ends overnight or an abandoned cart reminder that is no longer timely.
+* Combine quiet hours with frequency capping by channel to prevent queued messages from clustering when a quiet window ends and several messages could otherwise be released at once.
+
+**Related pages:**
+
+* For the custom channels that quiet hours support: [custom channels](/help/using/custom-channel/get-started-custom-channel.md)
+* To create and activate the custom rule set that holds the Quiet hours rule: [Learn how to create rule sets](/help/using/conflict-prioritization/rule-sets.md#Create)
+* For the time zone from profiles in journeys: [Learn more on time zone management in journeys](/help/using/building-journeys/timezone-management.md#timezone-from-profiles)
+* To prevent queued messages from clustering when a quiet window ends: [frequency capping by channel](/help/using/conflict-prioritization/channel-capping.md)
+* To select the journey action that receives the rule set: [channel action](/help/using/building-journeys/journey-action.md)
+* To view the number of profiles excluded from the communication: [Customer Journey Analytics report](/help/using/reports/report-gs-cja.md)
+* To view Quiet hours rules listed as a reason for users excluded from delivery: [Live report](/help/using/reports/live-report.md)
 
 **Personas:**
 
-* **marketer:** Can create a quiet hours rule in a custom rule set, choosing Weekly or Custom date periods and a time zone. Can add up to 5 periods with Add more dates, and choose Queue message or Discard message to handle messages. The page states that quiet hours are not enforced for a profile with no time zone value. Where: "Create Quiet hours rules".
+* **marketer:** Can create a Quiet hours rule in a custom rule set with the Channel domain, with Weekly or Custom date periods. Can choose Queue message or Discard message to define how messages are treated during the selected period of time. Can apply the rule set to a channel action in a journey or to the actions of a campaign. The page states that if a profile has no time zone value, quiet hours are not enforced for that profile. Where: "Create Quiet hours rules".
 
 **Onboarding:**
 
 * **Level:** Intermediate
 * **First minimal step:** Navigate to Business rules to access the rule sets inventory.
-* **Success check:** The rule displays in the rule set, and you can select it to view its details in the properties pane.
-* **Previous:** Learn how to create rule sets before adding a quiet hours rule: Work with rule sets (conflict-prioritization/rule-sets.md); Review custom channels supported by quiet hours: Get started with custom channels (custom-channel/get-started-custom-channel.md)
-* **Next:** View profiles excluded by quiet hours in the Customer Journey Analytics report: Updated reporting experience (reports/report-gs-cja.md); Check the Live report for quiet hours listed as an exclusion reason: Live report (reports/live-report.md)
+* **Success check:** The rule now displays in the rule set, and you can select it to display its details in the properties pane.
+* **Next:** If your rule is ready, to activate it and complete the configuration of your rule set: [Learn how to create and activate rule sets](/help/using/conflict-prioritization/rule-sets.md); Once your journey or campaign has been activated and executed, to view the number of profiles excluded from the communication: [Live report](/help/using/reports/live-report.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 88cb19d9 -->
+<!-- ai-section-version: 1 | source-hash: 19eb950c -->

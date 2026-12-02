@@ -13,26 +13,26 @@ For complete understanding, this information should be combined with the documen
 
 **Intents:**
 
-* Create a ranking formula with one or more criteria in [!UICONTROL Orchestration ranking] > [!UICONTROL Ranking formulas]
+* Create a ranking formula with one or more criteria in Orchestration ranking > Ranking formulas
 * Assign ranking scores using variables (journey priority, AI model score), attributes, static values, or a combination
-* Optionally reference an AI model with [!UICONTROL Select AI model]
+* Optionally reference an AI model with Select AI model
 * Express a formula in PQL syntax using the code editor
 * Assign the formula to a journey-domain rule set and apply that rule set to journeys
 
 **Glossary:**
 
 * **Ranking formula**: Dynamically adjusts the ranking of journeys based on journey attributes, profile attributes, or AI model scores *(product-specific)*
-* **Ranking object**: The entity that the formula applies to; by default set to [!UICONTROL Journey] *(product-specific)*
+* **Ranking object**: The entity that the formula applies to; by default set to Journey *(product-specific)*
 * **Journey priority**: A manual value assigned to the journey when creating it *(product-specific)*
-* **[!UICONTROL Ranking method]**: Rule set setting that selects [!UICONTROL Formula] instead of the default [!UICONTROL Priority] *(product-specific)*
-* **[!UICONTROL Criterion]**: A condition (journey attribute, logical operator, matching condition) with an expression that assigns a ranking score *(product-specific)*
+* **Ranking method**: Rule set setting that selects Formula instead of the default Priority *(product-specific)*
+* **Criterion**: A condition (journey attribute, logical operator, matching condition) with an expression that assigns a ranking score *(product-specific)*
 
 **Guardrails:**
 
 * This feature is currently in Limited Availability; contact your Adobe representative to gain access.
 * Ranking formulas are only available to organizations that have purchased the **Decisioning** add-on offering.
 * Formulas are assigned at the rule set level, not on individual journeys.
-* To use a formula, set the rule set [!UICONTROL Ranking method] to [!UICONTROL Formula] instead of the default [!UICONTROL Priority], and select the [!UICONTROL Journey] domain.
+* To use a formula, set the rule set Ranking method to Formula instead of the default Priority, and select the Journey domain.
 * Switching to the code editor (PQL syntax) will prevent you from reverting back to the default builder view for this formula.
 * Only one rule set can be applied to a journey at a time.
 * Criterion logic: if the first criterion is true for a decision item it takes precedence over the next ones; otherwise the decisioning engine moves on to the next criterion, and so on.
@@ -43,7 +43,7 @@ For complete understanding, this information should be combined with the documen
 * Canonical name: ranking formula — variants: ranking formulas, formula
 * Synonyms: none
 * Do not confuse: "ranking formula" (dynamically adjusts the ranking of journeys) ≠ "journey priority" (a manual value assigned to the journey) ≠ "AI model score" (the score that came out of the AI model, which can be referenced in a formula)
-* Do not confuse: "[!UICONTROL Formula]" ranking method ≠ "[!UICONTROL Priority]" ranking method (the default)
+* Do not confuse: "Formula" ranking method ≠ "Priority" ranking method (the default)
 
 **FAQ:**
 
@@ -62,8 +62,8 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Access the Orchestration ranking section, then select the Ranking formulas tab.
 * **Success check:** You can select the created formula from the list to view its details, and edit or delete it.
-* **Previous:** Learn about the journey attributes referenced when defining a criterion: Define your journey's properties (building-journeys/journey-properties.md); Set up the rule sets that define caps on journey entry or concurrency: Work with rule sets (conflict-prioritization/rule-sets.md)
-* **Next:** Create the journey capping rules to add to the rule set: Journey capping & arbitration (conflict-prioritization/journey-capping.md); Create or open the journey to assign the rule set to: Create your first journey (building-journeys/journey-gs.md)
+* **Previous:** Learn about the journey attributes referenced when defining a criterion: [Define your journey's properties](/help/using/building-journeys/journey-properties.md); Set up the rule sets that define caps on journey entry or concurrency: [Work with rule sets](/help/using/conflict-prioritization/rule-sets.md)
+* **Next:** Create the journey capping rules to add to the rule set: [Journey capping & arbitration](/help/using/conflict-prioritization/journey-capping.md); Create or open the journey to assign the rule set to: [Create your first journey](/help/using/building-journeys/journey-gs.md)
 
 +++
 

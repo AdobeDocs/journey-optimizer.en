@@ -14,30 +14,30 @@ For complete understanding, this information should be combined with the documen
 **Intents:**
 
 * Assign a priority score to a journey or campaign in its properties
-* Assign a priority score to an inbound channel action in the [!UICONTROL Action] activity
+* Assign a priority score to an inbound channel action in the Action activity
 * Give a campaign a score of 100 when you want to make sure its content is shown
-* Override the inherited journey priority for an action by unselecting [!UICONTROL Use journey priority]
+* Override the inherited journey priority for an action by unselecting Use journey priority
 
 **Glossary:**
 
 * **Priority score**: A numeric value from 0-100 assigned to a journey, campaign, or action; the higher the number, the higher the priority *(product-specific)*
-* **[!UICONTROL Use journey priority]**: Option, selected by default, that inherits the action's priority from the overall journey priority score *(product-specific)*
-* **[!UICONTROL Conflict management]**: Section of the [!UICONTROL Action] activity where the action priority is set *(product-specific)*
-* **Inbound channel action**: An action of the web, in-app, or code-based inbound channels, defined in the [!UICONTROL Action] activity, to which a priority score can be assigned *(product-specific)*
+* **Use journey priority**: Option, selected by default, that inherits the action's priority from the overall journey priority score *(product-specific)*
+* **Conflict management**: Section of the Action activity where the action priority is set *(product-specific)*
+* **Inbound channel action**: An action of the web, in-app, or code-based inbound channels, defined in the Action activity, to which a priority score can be assigned *(product-specific)*
 
 **Guardrails:**
 
-* Enter a numeric value from 0-100 in the [!UICONTROL Priority score] field; the higher the number, the higher the priority.
+* Enter a numeric value from 0-100 in the Priority score field; the higher the number, the higher the priority.
 * In campaigns, priority score is available for the web, in-app, and code-based inbound channels only.
-* In the [!UICONTROL Action] activity, priority score is available for the web, in-app, and code-based inbound channels only.
+* In the Action activity, priority score is available for the web, in-app, and code-based inbound channels only.
 * If two journeys or campaigns have the same priority score, the system does not have a tie-breaking mechanism; ensure priority scores are unique to avoid conflicts.
-* In the [!UICONTROL Action] activity, [!UICONTROL Use journey priority] is selected by default, so the action inherits the journey's priority score until you unselect it.
+* In the Action activity, Use journey priority is selected by default, so the action inherits the journey's priority score until you unselect it.
 
 **Terminology:**
 
 * Canonical name: priority score — variants: priority
 * Synonyms: none
-* Do not confuse: journey or campaign "[!UICONTROL Priority score]" ≠ action "[!UICONTROL Priority]" (which by default inherits the journey score via [!UICONTROL Use journey priority])
+* Do not confuse: journey or campaign "Priority score" ≠ action "Priority" (which by default inherits the journey score via Use journey priority)
 
 **FAQ:**
 
@@ -45,7 +45,7 @@ For complete understanding, this information should be combined with the documen
 * **Q: How do I make sure a specific campaign is shown?** — The page gives this example: to make sure the campaign content is shown, give it a score of 100.
 * **Q: What happens if two items share the same priority score?** — The system has no tie-breaking mechanism, so ensure priority scores are unique.
 * **Q: On which channels is priority score available?** — The web, in-app, and code-based inbound channels only.
-* **Q: How does an action get its priority?** — By default it inherits the journey priority via [!UICONTROL Use journey priority]; unselect that option to set a separate value from 0-100.
+* **Q: How does an action get its priority?** — By default it inherits the journey priority via Use journey priority; unselect that option to set a separate value from 0-100.
 
 **Personas:**
 
@@ -56,7 +56,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Enter a numeric value from 0-100 in the Priority score field located in the journey or campaign properties.
 * **Success check:** You can give a campaign a score of 100, as the page states this makes sure its content is shown.
-* **Next:** Assign a priority score to an inbound channel action within the Action activity: Use the Action activity (building-journeys/journey-action.md)
+* **Next:** Assign a priority score to an inbound channel action within the Action activity: [Use the Action activity](/help/using/building-journeys/journey-action.md)
 
 +++
 

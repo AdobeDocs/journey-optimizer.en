@@ -140,7 +140,7 @@ To create a rule set, follow the steps below.
 
 1. Select the rule set's domain and click **[!UICONTROL Save]**.
 
-   * **Channel** domain: apply capping rules or quiet hours rules  to communication channels.
+   * **Channel** domain: apply capping rules or quiet hours rules to communication channels.
    * **Journey** domain: apply entry and concurrency capping rules to a journey.
 
    ![](assets/rule-sets-create.png)
@@ -177,7 +177,7 @@ To create a rule set, follow the steps below.
 
 1. You can apply a rule set to a message or a journey, depending on the domain selected when creating the rule set.
 
-   Detailed information on how to apply rule set is available in these sections:
+   Detailed information on how to apply rule sets is available in these sections:
 
    * [Apply a rule set to a journey](../conflict-prioritization/journey-capping.md#apply-capping)
    * [Apply capping rules to journey and campaign actions](../conflict-prioritization/channel-capping.md#apply-frequency-rule)
