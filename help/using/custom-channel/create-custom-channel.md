@@ -60,7 +60,7 @@ To access the **Channel Builder** and manage your custom channels, follow the st
 
    ![Custom channels inventory](assets/custom_channels_inventory.png){width="100%"}
 
-1. The inventory lists all custom channels in your sandbox, including their current status and the authentification type used to connect to the external endpoint.
+1. The inventory lists all custom channels in your sandbox, including their current status and the authentication type used to connect to the external endpoint.
 
 1. You can filter the custom channels by status (**Draft**, **Active**, or **Archived**), who created them, and search by name.
 
@@ -88,7 +88,7 @@ To create a new custom channel, follow the steps below.
    >
    >The name must be unique, begin with a letter (A-Z), include only alpha-numeric characters or special chars ( _, ., -) and should be greater than 1 character.
 
-1. You can select an icon from the default icon library, or select a SVG file from your computer.
+1. You can select an icon from the default icon library, or select an SVG file from your computer.
 
    >[!NOTE]
    >
@@ -127,7 +127,7 @@ You must configure the endpoint, which is the HTTP URL of your external messagin
 
    For each header, you can define whether its value is:
 
-   * **[!UICONTROL Constant]** – A static value set once and included in every request. For example, you can define the`Content-Type`parameter with the value `application/json` or the `Charset` parameter with the value `UTF-8`.
+   * **[!UICONTROL Constant]** – A static value set once and included in every request. For example, you can define the `Content-Type` parameter with the value `application/json` or the `Charset` parameter with the value `UTF-8`.
    * **[!UICONTROL Variable]** – If a default value is entered here, it is used unless overridden in the channel configuration. For example, you can define a variable for the user ID that is resolved at runtime. [Learn more](custom-channel-configuration.md) <!--From Custom actions section: For these parameters, you can define where to get this information (example: events, data sources), pass values manually or use the advanced expression editor for advanced use cases. Advanced uses cases can be data manipulation and other function usage. Refer to this [page](expression/expressionadvanced.md).-->
 
 1. Optionally, add **[!UICONTROL Query parameters]** using the same constant/variable pattern. Query parameters are appended to the endpoint URL at delivery time. Constant parameters are always added with the same value; variable parameters are resolved at send time, for example to pass a user identifier from the profile.
