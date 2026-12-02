@@ -42,7 +42,7 @@ For complete understanding, this information should be combined with the documen
 - **Q: Where do I find the client_id, client_secret, grant_type, and scope values?** — From the OAuth Server-to-Server credentials section of your Adobe Developer Console IO project, by clicking "View cURL command."
 - **Q: How do I make journey-specific fields (e.g., journeyVersionId, nodeId) dynamic in the payload?** — Change their field configuration from Constant to Variable in the custom action payload setup so they are populated from the journey context at runtime.
 - **Q: What permissions are required on the Adobe Developer Console project?** — Developer and API access control must be granted with the right permissions after the project is created, as described in the AEP API authentication documentation.
-- **Q: What is the purpose of the cacheDuration setting in the authentication payload?** — It controls how long the fetched Bearer token is cached and reused (28,000 seconds in the example) before the custom action requests a new token.
+- **Q: What is the purpose of the cacheDuration setting in the authentication payload?** — It controls how long the fetched Bearer token is cached and reused (28000 seconds in the example) before the custom action requests a new token.
 
 **Personas:**
 

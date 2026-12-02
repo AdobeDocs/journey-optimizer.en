@@ -27,7 +27,7 @@ For complete understanding, this information should be combined with the documen
 
 **Guardrails:**
 
-* Basic activity checks run automatically while building. **[!UICONTROL Validate]** runs configuration checks, including message checks; errors must be resolved and validation rerun after fixes or edits before testing or publishing.
+* Basic activity checks run automatically while building. **Validate** runs configuration checks, including message checks; errors must be resolved and validation rerun after fixes or edits before testing or publishing.
 
 * You cannot activate test mode or publish a journey if blocking errors remain unresolved.
 * Warnings do not block publication or test activation but indicate potential issues.
@@ -43,9 +43,9 @@ For complete understanding, this information should be combined with the documen
 
 * **Q: What is the difference between an error and a warning in Journey Optimizer?** — Errors block both test mode activation and journey publication; warnings indicate potential issues but do not prevent testing or publishing.
 * **Q: Where can I see all errors affecting my journey?** — Errors appear with a warning symbol on the activities on the canvas, and are also visible from the Alerts button above the canvas, which lets you see the errors detected by the system.
-* **Q: What does Copy details provide?** — The **[!UICONTROL Copy details]** button at the bottom of the Alerts list copies technical information about the journey that is useful for troubleshooting.
+* **Q: What does Copy details provide?** — The **Copy details** button at the bottom of the Alerts list copies technical information about the journey that is useful for troubleshooting.
 * **Q: Can I keep a journey running for individuals even if an action encounters an error?** — Yes, for the Optimize and Action activities: check the "Add an alternative path in case of a timeout or an error" option in the activity's properties.
-* **Q: When should I perform these troubleshooting checks?** — Before testing or publishing, click **[!UICONTROL Validate]**, resolve errors in the Alerts panel, and validate again. After fixing an error or editing the journey, validate again before continuing.
+* **Q: When should I perform these troubleshooting checks?** — Before testing or publishing, click **Validate**, resolve errors in the Alerts panel, and validate again. After fixing an error or editing the journey, validate again before continuing.
 
 **Examples:**
 
@@ -56,7 +56,7 @@ For complete understanding, this information should be combined with the documen
 
 * Troubleshooting journey events, profile entry, navigation, and message sending: [Troubleshoot your live journey execution](/help/using/building-journeys/troubleshooting-execution.md)
 * Troubleshooting inbound actions: [Troubleshoot inbound actions in journeys](/help/using/building-journeys/troubleshooting-inbound.md)
-* Journey validation: Validate your journey (building-journeys/publish-journey.md#validate)
+* Journey validation: [Validate your journey](/help/using/building-journeys/publish-journey.md#validate)
 * Error codes: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
 * Fields copied by Copy details: [Copy technical details, in Define your journey's properties](/help/using/building-journeys/journey-properties.md)
 

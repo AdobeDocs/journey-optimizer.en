@@ -20,13 +20,13 @@ For complete understanding, this information should be combined with the documen
 * Stop a journey permanently or manage transitions between versions
 
 **Glossary:**
-* **[!UICONTROL Validate]**: Checks the journey configuration, including message configuration; it does not simulate the journey or replace testing *(product-specific)*
+* **Validate**: Checks the journey configuration, including message configuration; it does not simulate the journey or replace testing *(product-specific)*
 * **Simulation**: Tests with temporary simulated users and sends real messages to their defined execution addresses *(product-specific)*
 * **Test mode**: Tests branch and message logic in a draft journey with persistent AEP test profiles and sends real messages to their inboxes *(product-specific)*
 * **Dry run**: Tests with real production audience data without delivering real communications or updating live profile data *(product-specific)*
 * **Journey version**: A numbered version of a journey; when a new version is published, profiles already in a previous version stay there until they finish *(product-specific)*
-* **[!UICONTROL Closed]**: The status a previous journey version enters automatically when a new version is published; it accepts no new entries *(product-specific)*
-* **Approval policy**: When a journey is subject to an approval policy, **[!UICONTROL Publish]** submits it for approval; the journey is published automatically once an approver signs off *(product-specific)*
+* **Closed**: The status a previous journey version enters automatically when a new version is published; it accepts no new entries *(product-specific)*
+* **Approval policy**: When a journey is subject to an approval policy, **Publish** submits it for approval; the journey is published automatically once an approver signs off *(product-specific)*
 
 **Guardrails:**
 * A journey with errors cannot be published.
@@ -34,11 +34,11 @@ For complete understanding, this information should be combined with the documen
 * Running message checks on demand frees up system capacity for basic activity checks, helping them respond more quickly and consistently, even on smaller journeys.
 * Validation must be current and passed before testing or publishing; errors must be resolved and validation rerun before continuing.
 * Warnings do not prevent testing, simulation, or dry runs.
-* Validation is available in **[!UICONTROL Draft]** status, not in test, dry-run, or simulation mode, or while locked for approval.
+* Validation is available in **Draft** status, not in test, dry-run, or simulation mode, or while locked for approval.
 * The journey is temporarily locked during validation. Changes after validation make the results no longer current.
-* Until validation is current and passed, **[!UICONTROL Validate]** replaces **[!UICONTROL Publish]**.
+* Until validation is current and passed, **Validate** replaces **Publish**.
 * Journey Optimizer validates the total journey payload size at save and publish time; publication may be blocked if the limit is exceeded.
-* Publishing requires completed testing with any issues resolved, the **[!DNL Publish journeys]** high-level permission, and a payload within the configured limit (4 MB by default).
+* Publishing requires completed testing with any issues resolved, the **Publish journeys** high-level permission, and a payload within the configured limit (4 MB by default).
 * After publishing, a journey is in read-only mode; only activity labels and descriptions, the journey's name, and the journey's description can be edited.
 * A new version can only be created from the latest version of a journey.
 * When a journey is stopped, it is permanently stopped; to run it again, duplicate it and publish the new journey.
@@ -46,13 +46,13 @@ For complete understanding, this information should be combined with the documen
 * If an offer decision used in a journey message changes, the journey must be unpublished and republished.
 
 **Terminology:**
-* **[!UICONTROL Publish]**: Publishing activates a journey, moves it to **[!UICONTROL Live]** status, and makes it available for new profiles to enter.
-* **[!UICONTROL Finished]**: The journey has completed according to its end criteria.
-* Do not confuse: Stop (permanently stops profiles flowing through the journey and prevents new entries) differs from **[!UICONTROL Closed]** (the previous version accepts no new entries, while profiles already in it finish).
-* Do not confuse: **[!UICONTROL Validate]** checks configuration; Simulation, Test mode, and Dry run test journey behavior using different types of data.
+* **Publish**: Publishing activates a journey, moves it to **Live** status, and makes it available for new profiles to enter.
+* **Finished**: The journey has completed according to its end criteria.
+* Do not confuse: Stop (permanently stops profiles flowing through the journey and prevents new entries) differs from **Closed** (the previous version accepts no new entries, while profiles already in it finish).
+* Do not confuse: **Validate** checks configuration; Simulation, Test mode, and Dry run test journey behavior using different types of data.
 
 **FAQ:**
-* **Q: What should I do if validation fails?** - Resolve the errors in the Alerts panel and click **[!UICONTROL Validate]** again before testing or publishing. Validation does not rerun automatically after an error is fixed.
+* **Q: What should I do if validation fails?** - Resolve the errors in the Alerts panel and click **Validate** again before testing or publishing. Validation does not rerun automatically after an error is fixed.
 * **Q: Can I edit a journey after it is published?** - Only activity labels and descriptions, the journey's name, and the journey's description can be changed. To make other modifications, create a new version of the journey.
 * **Q: What happens to profiles in an older journey version when a new version is published?** — Profiles already in the previous version stay there until they finish; new profiles enter the latest version.
 * **Q: What should I do if an offer decision used in the journey changes?** — Unpublish the journey and republish it to incorporate the updated offer decision.

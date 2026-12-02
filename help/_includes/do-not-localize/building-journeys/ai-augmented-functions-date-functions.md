@@ -24,7 +24,7 @@ For complete understanding, this information should be combined with the documen
 * **dateOnly**: A date value with no time or timezone information *(product-specific)*
 * **dateTime**: A date-time value that includes timezone offset information *(product-specific)*
 * **dateTimeOnly**: A date-time value with no timezone information *(product-specific)*
-* **epoch milliseconds**: An integer representing the number of milliseconds elapsed since 1970-01-01T00:00:00Z
+* **epoch milliseconds**: The time format, in milliseconds, returned by currentTimeInMillis
 * **delta**: An integer offset (positive or negative) used with `nowWithDelta` to shift the current time by a number of years, months, days, hours, minutes, or seconds
 
 **Guardrails:**
@@ -49,7 +49,7 @@ For complete understanding, this information should be combined with the documen
 * **Q: How do I get the current time offset by 2 hours in the past?** — Use `nowWithDelta(-2, "hours")`.
 * **Q: What does `updateTimeZone` do differently from `setHours`?** — `updateTimeZone` keeps the same instant in time but expresses it in a different timezone, while `setHours` actually changes the hour component of the datetime value.
 * **Q: Can the timezone parameter in `nowWithDelta` be a profile field?** — No, the timezone ID must be a string constant; field references are not supported.
-* **Q: What happens when `nowWithDelta()` is used with months and the current date is a month-end date?** — The function uses calendar-month arithmetic and normalizes the result to the last valid day of the target month. For example, adding 1 month to January 31 returns February 28 (not March 3).
+* **Q: What happens when `nowWithDelta()` is used with months and the current date is a month-end date?** — The function uses calendar-month arithmetic and normalizes the result to the last valid day of the target month. For example, when evaluated on January 31, adding 1 month returns February 28; the function does not roll over into the following month.
 
 **Personas:**
 

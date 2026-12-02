@@ -30,7 +30,6 @@ For complete understanding, this information should be combined with the documen
 **Guardrails:**
 
 * A profile cannot be present multiple times in the same journey at the same time.
-* Re-entrance must be explicitly enabled; the default reentrance wait period is 5 minutes with a maximum of 91 days.
 * For advanced multi-journey frequency management, use journey capping and arbitration rather than individual exit criteria.
 * Journey overlaps must be managed proactively; use conflict management and priority scores to resolve competing journeys.
 

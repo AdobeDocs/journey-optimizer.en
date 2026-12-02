@@ -24,7 +24,7 @@ For complete understanding, this information should be combined with the documen
 * **dateTimeOnly**: A datetime value with no timezone information *(product-specific)*
 * **dateOnly**: A date value representing year-month-day with no time component *(product-specific)*
 * **duration**: A time period expressed in ISO-8601 format (e.g., PT10H) *(product-specific)*
-* **epoch milliseconds**: Unix timestamp expressed in milliseconds since 1970-01-01T00:00:00Z
+* **epoch milliseconds**: Unix timestamp expressed in milliseconds
 
 **Guardrails:**
 * The timezone argument in `toDateTime` must be a string constant — field references and dynamic expressions are not allowed
