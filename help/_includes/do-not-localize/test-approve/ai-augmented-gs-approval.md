@@ -9,56 +9,73 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page introduces the embedded approval process in Journey Optimizer, covering the permissions it requires, the end-to-end policy-to-publish workflow, and how to monitor requests so stakeholders sign off before journeys and campaigns go live.
+* **TL;DR:** Journey Optimizer allows you to set up an approval process so that campaigns and journeys are reviewed and signed off by the appropriate stakeholders before they go live, with all approvals centrally managed and tracked in the user interface.
 
 **Intents:**
 
-* Understand the embedded approval process that keeps journeys and campaigns locked during review
-* Assign the **Approve & publish Campaigns** and **Approve & publish Journeys** permissions
-* Follow the workflow from approval policy setup to submission, review, and activation
-* Monitor approval and change requests using the **[!UICONTROL Show Audit Trail]** icon
-* Understand which policy applies when several active policies could match
+* Set up an approval process that ensures campaigns and journeys are reviewed and signed off by the appropriate stakeholders before they go live.
+* Assign the Approve & publish Campaigns and Approve & publish Journeys permissions to a role in the Permissions product.
+* Understand the global approval process: approval policies setup, campaign or journey submission for approval, and review and approval.
+* Monitor all the approval and change requests submitted for a given journey or campaign with the Show Audit Trail icon, located in the upper-right section of the journey canvas or the campaign review screen.
 
 **Glossary:**
 
-* **Approval policy**: A policy that defines the conditions under which a journey or campaign requires approval before it can go live. *(product-specific)*
-* **In Review**: The locked state a campaign or journey enters after submission, during which no edits can be made until the request is canceled or an approver requests changes. For journeys, this includes content configured in the **[!UICONTROL Action]** activity. *(product-specific)*
-* **[!UICONTROL Show Audit Trail]**: An icon on the journey canvas or campaign review screen used to monitor the approval and change requests submitted for an object. *(product-specific)*
-* **Approve & publish Campaigns / Approve & publish Journeys**: The permissions required to approve and publish campaigns and journeys respectively. *(product-specific)*
+* **Approval policy** *(product-specific)*: Created by an admin user, it defines the conditions under which the policy should apply to journeys or campaigns.
+* **Approver** *(product-specific)*: A user defined in the approval policy that applies to the journey or campaign. The approvers receive a notification and can review the journey or campaign content, audience, and settings.
+* **In Review** *(product-specific)*: The state a campaign or journey enters when its creator submits it for approval.
+* **Draft**: The state a campaign or journey returns to when an approver requests changes or when the approval request is canceled, so that it can be revised.
 
 **Guardrails:**
 
-* To approve and publish journeys and campaigns, users need the **Approve & publish Campaigns** and **Approve & publish Journeys** permissions.
-* Campaigns and journeys only need to be submitted for approval if an approval policy is in place; if no policy applies, the creator can publish directly.
-* During review, campaigns and journeys remain in a locked state so that no changes or unintended activations occur before all approvals are in place. For journeys, this includes content configured in the **[!UICONTROL Action]** activity.
-* When several active approval policies could apply to the same object, the policy activated most recently takes precedence.
+* A campaign or journey in the In Review state is locked: no edits can be made unless the request is canceled. For a journey, this includes content configured in its Action activity.
+* When several active approval policies could apply to the same journey or campaign, the policy that was activated most recently takes precedence. The approver user groups defined in that policy are the ones that are notified and that govern the request.
+* Requestors cannot manually select which user group receives or routes the approval request. The user groups specified in the approval policy that applies are notified automatically.
+
+**Prerequisites and permissions:**
+
+* Before starting, make sure the approval-related permissions have been configured.
+* To approve and publish journeys and campaigns, users need to be granted the Approve & publish Campaigns and Approve & publish Journeys permissions.
+* The Approve & publish Campaigns permission requires the Campaigns resource to be added to the role, and the Approve & publish Journeys permission requires the Journeys resource. Both resources must be added separately.
 
 **Terminology:**
 
-* Canonical name: approval process
-* Do not confuse: "Draft" (editable state, and the state an object returns to when a request is canceled or changes are requested) ≠ "In Review" (locked state during approval)
-* Do not confuse: "Approve & publish Campaigns" (requires the Campaigns resource) ≠ "Approve & publish Journeys" (requires the Journeys resource)
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
+* Canonical name: In Review — variants: In review
 
 **FAQ:**
 
-* **Q: Do I need an approval policy for every campaign or journey?** — No. Policies are conditional; create one only to enforce review for a specific set. If no policy applies, the creator can publish directly.
-* **Q: What happens if the approver is unavailable?** — The request stays In Review until an approver acts. You can cancel it, returning the item to Draft, and resubmit, or an admin can add additional approvers to the policy.
-* **Q: Can I edit a campaign or journey while it is In review?** — No. A campaign or journey is locked while it is In review; for a journey, this includes content configured in its **[!UICONTROL Action]** activity. The user who submitted the approval request can cancel it, or an approver can request changes. Either action returns the item to Draft. Edit the campaign or journey, then submit it for approval again.
-* **Q: Which policy applies when more than one could match?** — The policy activated most recently takes precedence, and its approver user groups are the ones notified and governing the request.
-* **Q: If a requestor belongs to multiple user groups, can they choose which group receives the request?** — No. The user groups specified in the applicable policy are notified automatically.
+* **Do I need to create an approval policy for every campaign or journey?** No. Approval policies are conditional: you only need to create a policy if you want to enforce review for a specific set of campaigns or journeys, for example all scheduled campaigns created by a specific team. If no policy applies to a campaign or journey, the creator can publish directly without requesting approval.
+* **What happens if the approver is unavailable?** The request stays In Review until an approver acts on it. You can cancel the request, which returns the item to Draft, and resubmit once the right approver is available. Admins can also update the approval policy to add additional approvers.
+* **Can I edit a campaign or journey while it is In review?** No. To make changes, the user who submitted the approval request can cancel it, or an approver can request changes. Either action returns the item to Draft. Edit the campaign or journey, then submit it for approval again.
+* **I do not see the Approve & publish permission in the drop-down: what should I check?** Ensure you are adding the correct resource first: the Campaigns resource for Approve & publish Campaigns and the Journeys resource for Approve & publish Journeys.
+* **How does Journey Optimizer determine which approval policy applies if more than one policy could match?** The active approval policy that was activated most recently takes precedence.
+* **If a requestor belongs to multiple user groups, can they choose which group the approval request is sent to?** No. The user groups specified in the approval policy that applies are notified automatically.
+
+**Examples:**
+
+* An approval policy that requires all scheduled campaigns created by a given user to be approved before activation.
+
+**Related pages:**
+
+* To assign approval-related permissions: [Manage users and roles](/help/using/administration/permissions.md)
+* To set up approval policies that enforce review workflows for campaigns and journeys: [Create approval policies](/help/using/test-approve/approval-policies.md)
+* To learn how policy precedence works when more than one approval policy could apply: [policy precedence](/help/using/test-approve/approval-policies.md#multiple-policies)
+* To submit content for approval and track approval status: [Request approval](/help/using/test-approve/request-approval.md)
+* To review, approve, or reject approval requests as an approver: [Review and approve requests](/help/using/test-approve/review-approve-request.md)
+* To test content variations with sample input data, AI auto-generation, or simulated users: [Simulate content variations](/help/using/test-approve/simulate-sample-input.md)
 
 **Personas:**
 
-* **marketer:** Can build a journey or campaign and submit it for approval, after which it enters an In Review state. Can cancel the approval request to return the campaign or journey to Draft for revisions. The page states that no edits can be made while the campaign or journey is In Review, unless the request is canceled. Where: "Approval process overview".
+* **marketer:** Can build a journey or campaign and submit it for approval, after which it enters an In Review state. Can directly publish the campaign or journey without requiring approval if no approval policy applies. The page states that no edits can be made during the In Review state unless the request is canceled. Where: "Approval process overview".
 
 **Onboarding:**
 
 * **Level:** Beginner
-* **First minimal step:** In the Permissions product, go to the Roles tab and select the desired Role to assign approval permissions.
-* **Success check:** Users already assigned to the role have their permissions automatically updated.
-* **Previous:** Assign the Approve & publish Campaigns and Approve & publish Journeys permissions before setting up approval: Manage users and roles (administration/permissions.md)
-* **Next:** Create an approval policy that defines when journeys or campaigns require approval: Create & manage approval policies (test-approve/approval-policies.md); Submit a journey or campaign for approval: Request approval (test-approve/request-approval.md)
+* **First minimal step:** Build a journey or campaign and submit it for approval.
+* **Success check:** The campaign or journey enters an In Review state, during which no edits can be made unless the request is canceled.
+* **Previous:** An admin user creates an approval policy that defines the conditions under which it applies to journeys or campaigns: [Learn how to create approval policies](/help/using/test-approve/approval-policies.md)
+* **Next:** The approvers defined in the approval policy that applies review the journey or campaign content, audience, and settings: [Learn how to review and approve a request](/help/using/test-approve/review-approve-request.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: fd36cc0c -->
+<!-- ai-section-version: 1 | source-hash: 5a6936c7 -->
