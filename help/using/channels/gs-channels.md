@@ -25,7 +25,7 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 ---
-# Get started with [!DNL Adobe Journey Optimizer] channels {#get-started-email}
+# Get started with [!DNL Adobe Journey Optimizer] channels {#get-started-channels}
 
 >[!BEGINSHADEBOX]
 
@@ -113,6 +113,16 @@ Discover how to configure, create, and personalize LINE messages for effective c
 [Learn more about LINE messaging](../../rp_landing_pages/line-landing-page.md)
 :::
 
+:::
+![icon](https://cdn.experienceleague.adobe.com/icons/puzzle-piece.svg)
+
+Custom channels
+
+Bring any outbound HTTP endpoint into Journey Optimizer as a channel for campaigns and journeys, using the Channel Builder.
+
+[Learn more about custom channels](../custom-channel/get-started-custom-channel.md)
+:::
+
 ::::
 
 ## Mobile App and Web experiences {#inbound-channels}
@@ -158,7 +168,7 @@ Content Cards
 
 Discover how to configure, create, and design content cards for engaging and personalized messaging in mobile apps and websites.
 
-[Learn more about Code-based Experience](../../rp_landing_pages/content-card-landing-page.md)
+[Learn more about Content cards](../../rp_landing_pages/content-card-landing-page.md)
 :::
 
 ::::
@@ -187,7 +197,7 @@ The table below shows the availability of each channel across different journeys
 | Code-based exp.      | ✅ | ✅ | — | — | — |
 | Content cards        | ✅ | ✅ | — | — | — |
 | WhatsApp             | ✅ | ✅ | — | — | — |
-| Line                 | ✅ | ✅ | — | — | — |
+| LINE                 | ✅ | ✅ | — | — | — |
 
 >[!NOTE]
 >

@@ -23,14 +23,14 @@ For complete understanding, this information should be combined with the documen
 **Glossary:**
 
 * **Coworker** *(product-specific)*: Brings natural-language tools into Adobe Journey Optimizer to help you inspect and set up channels.
-* **Channel Operation** *(product-specific)*: A Coworker skill that lets you view, list, search, and inspect your Journey Optimizer channel configurations (presets) and credentials for standard channels such as email, SMS, push, direct mail, in-app, and web. It also covers related credentials and resources: push credentials and app IDs, email subdomains, SMS credentials, WhatsApp credentials, file routings, LINE channel settings, and the Live Activity registry.
+* **Channel Operation** *(product-specific)*: A Coworker skill that lets you view, list, search, and inspect your Journey Optimizer channel configurations (presets) and credentials for standard channels such as email, mobile message, push, direct mail, in-app, and web. It also covers related credentials and resources: push credentials and app IDs, email subdomains, SMS credentials, WhatsApp credentials, file routings, LINE channel settings, and the Live Activity registry.
 * **Channel Builder** *(product-specific)*: A Coworker skill that helps administrators manage custom outbound channels in Journey Optimizer by chatting with Coworker. It guides you through the required setup steps: channel configuration, authentication, throttling, and payload definition.
 
 **Guardrails:**
 
 * Channel Operation is read-only. It does not create, update, or delete channel configurations.
 * Channel Operation is intended for standard channel configurations (presets). To manage custom outbound channels, use Channel Builder.
-* Channel Builder is intended for custom outbound channels only. To inspect standard channel configurations such as email, SMS, push, or web, use Channel Operation.
+* Channel Builder is intended for custom outbound channels only. To inspect standard channel configurations such as email, mobile message, push, or web, use Channel Operation.
 
 **Prerequisites and permissions:**
 

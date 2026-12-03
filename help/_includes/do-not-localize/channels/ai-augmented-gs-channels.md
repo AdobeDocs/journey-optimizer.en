@@ -14,7 +14,7 @@ For complete understanding, this information should be combined with the documen
 **Intents:**
 
 * Tell outbound message delivery channels apart from Mobile App and Web inbound experiences.
-* Find which outbound channels Adobe Journey Optimizer supports: Email, Push notification, iOS Live activities, Mobile messages, Direct mail, WhatsApp and LINE.
+* Find which outbound channels Adobe Journey Optimizer supports: Email, Push notification, iOS Live activities, Mobile messages, Direct mail, WhatsApp, LINE and Custom channels.
 * Find which inbound channels Adobe Journey Optimizer supports: In-app, Web, Code-based Experience and Content Cards.
 * Check whether a channel is supported in journeys, Action campaigns (Marketing), Action campaigns (Transactional), API-triggered campaigns or orchestrated campaigns.
 * Understand why custom channels are not supported in Transactional campaigns.
