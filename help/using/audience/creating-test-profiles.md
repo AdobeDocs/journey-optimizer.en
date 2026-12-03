@@ -224,7 +224,7 @@ Your test profiles are added and can now be used when testing a journey. Refer t
 
 You can also create test profiles via API calls. Learn more in [[!DNL Adobe Experience Platform] documentation](https://experienceleague.adobe.com/docs/experience-platform/profile/home.html){target="_blank"}.
 
-You must use a Profile schema that contains the **[!UICONTROL Profile test details]** field group. The `testProfile` flag is part of this field group.
+You must use a Profile-enabled schema that contains the **[!UICONTROL Profile test details]** field group. The `testProfile` flag is part of this field group.
 When creating a profile, make sure you pass the value: `testProfile = true`.
 
 You can also update an existing profile to change its `testProfile` flag to `true`.
