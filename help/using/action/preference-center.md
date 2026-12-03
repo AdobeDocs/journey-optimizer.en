@@ -151,7 +151,7 @@ Let us say you want to target your customers through journeys and campaigns base
 
     >[!TIP]
     >
-    >The Profile-enabled dataset must include the profile attribute **[!UICONTROL Newsletter_Email]** with the value set to `true` (such as described in step 1.)
+    >Customers who do not have the **[!UICONTROL Newsletter_Email]** attribute are also targeted. Only customers whose value is set to `false` are excluded.
 
 1. Once you have created the consent policy, leverage it in [!DNL Journey Optimizer] using [channel configurations](consent.md#surface-marketing-actions) or [journey custom actions](consent.md#journey-custom-actions).
 

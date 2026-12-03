@@ -54,7 +54,7 @@ For complete understanding, this information should be combined with the documen
 **Examples:**
 
 * Subscription topics Newsletters, Offers and New Product Launches with the preference attributes Newsletter_Email - Boolean (true/false), Offers_Push - Boolean (True/False) and New Product Launches - Boolean (True/False).
-* To send communications only to your customers who have not opted out from receiving email newsletters, create a custom policy with the condition: If Marketing action equals Email, Then Newsletter_Email does not exist false Or Newsletter_Email not equals false. The Profile-enabled dataset must include the profile attribute Newsletter_Email with the value set to `true`.
+* To send communications only to your customers who have not opted out from receiving email newsletters, create a custom policy with the condition: If Marketing action equals Email, Then Newsletter_Email does not exist false Or Newsletter_Email not equals false. Customers who do not have the Newsletter_Email attribute are also targeted; only customers whose value is set to `false` are excluded.
 
 **Related pages:**
 
