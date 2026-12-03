@@ -85,7 +85,7 @@ Here are the main steps required to configure a custom action:
 
 1. Add a description to your action. This step is optional.
 1. The number of journeys that use this action is displayed in the **[!UICONTROL Used in]** field. You can click the **[!UICONTROL View journeys]** button to display the list of journeys using this action.
-1. Define the different **[!UICONTROL URL Configuration]** parameters. See [this page](../action/about-custom-action-configuration.md#url-configuration).
+1. Define the different **[!UICONTROL Endpoint Configuration]** parameters. See [this page](../action/about-custom-action-configuration.md#url-configuration).
 1. Configure the **[!UICONTROL Authentication]** section. This configuration is the same as for data sources. See [this section](../datasource/external-data-sources.md#custom-authentication-mode).
 
     >[!NOTE]
