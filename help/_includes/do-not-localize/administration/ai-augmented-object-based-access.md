@@ -33,7 +33,7 @@ For complete understanding, this information should be combined with the documen
 **Prerequisites and permissions:**
 
 * To create labels, you must belong to a role with the Manage usage labels permission.
-* To assign labels, you must belong to a role with a Manage permission, that is Manage journeys, Manage Campaigns, or Manage decisions. Without this permission, the Manage access button is greyed out.
+* To assign labels, you must belong to a role with a Manage permission, that is Manage journeys, Manage campaigns, or Manage decisions. Without this permission, the Manage access button is greyed out.
 * To assign labels to journeys, your role must also include either the Manage segments or the Manage schemas permission.
 
 **Terminology:**
@@ -44,7 +44,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Which objects can I restrict with object level access control?** Journey, Campaign, Template, Fragment, Landing page, Offer, Static offer collection, Offer decision, Channel configuration and IP warmup plan.
 * **Where can I create labels?** In the Permissions product, or directly in Journey Optimizer from the Manage access window of an object, with Create label.
-* **What happens if my role does not have a Manage permission such as Manage journeys, Manage Campaigns, or Manage decisions?** The Manage access button is greyed out.
+* **What happens if my role does not have a Manage permission such as Manage journeys, Manage campaigns, or Manage decisions?** The Manage access button is greyed out.
 * **Which permission do I need in addition to assign labels to journeys?** Your role must include either the Manage segments or the Manage schemas permission.
 * **Who can access an object after I assign a label to it?** Users who have the specific Label included in their Roles. For example, a user with the C1 label will only have access to C1-labeled or unlabeled objects.
 * **Can I modify a label that I created in Journey Optimizer?** Yes. If needed, you can modify it in the Permissions product.
@@ -55,7 +55,7 @@ For complete understanding, this information should be combined with the documen
 
 **Personas:**
 
-* **admin:** Can create labels with a role that has the Manage usage labels permission. Can assign labels with a role that has a Manage permission, that is Manage journeys, Manage Campaigns, or Manage decisions. The page states that without this permission, the Manage access button is greyed out. Where: "Prerequisites".
+* **admin:** Can create labels with a role that has the Manage usage labels permission. Can assign labels with a role that has a Manage permission, that is Manage journeys, Manage campaigns, or Manage decisions. The page states that without this permission, the Manage access button is greyed out. Where: "Prerequisites".
 * **developer:** Can assign custom or core data usage labels to a Journey Optimizer object from its Manage access window to manage access to this object. The page states that to access this object, users must have the specific Label included in their Roles. Where: "Assign labels".
 
 **Onboarding:**
