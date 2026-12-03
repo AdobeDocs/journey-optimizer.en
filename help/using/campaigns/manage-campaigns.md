@@ -128,7 +128,7 @@ The ![image showing the More actions button](assets/do-not-localize/rule-builder
 * **[!UICONTROL Edit tags]** - Edit the tags associated to the campaign. [Learn how to use tags →](../start/search-filter-categorize.md#add-tags)
 * **[!UICONTROL Duplicate]** - Use this option to duplicate a campaign, for example to execute an Orchestrated campaign that has been stopped. [Learn more about duplicating →](#duplicate-a-campaign)
 * **[!UICONTROL Delete]** - Use this option to delete a campaign. [Learn more about deleting →](#delete-a-campaign)
-* **[!UICONTROL Archive]** - Archive the campaign. All archived campaigns are deleted on a rolling schedule 30 days after their last modified date. This action is available for **[!UICONTROL Completed]** and **[!UICONTROL Stopped]** campaigns. [Learn more about archiving →](#archive-a-campaign)
+* **[!UICONTROL Archive]** - Archive the campaign. All archived campaigns are deleted on a rolling schedule 30 days after their last modified date. This action is available for all campaigns except for **[!UICONTROL Draft]** campaigns. [Learn more about archiving →](#archive-a-campaign)
 
 **For Action and API triggered campaigns only:**
 
