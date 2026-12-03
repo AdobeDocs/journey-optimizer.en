@@ -15,7 +15,7 @@ For complete understanding, this information should be combined with the documen
 
 * Specify, in the Campaign start section, a date and time at which the message should be sent, when you do not want to execute the campaign right after its activation.
 * Send messages based on each recipient's profile timezone by specifying the date and time in the Campaign start section and enabling the Use profile timezone option.
-* Define, for Email, Mobile message, and Push notification actions, a frequency at which the campaign's message should be sent, using the Action triggers options in the campaign creation screen to specify if the campaign should be executed daily, weekly, or monthly.
+* Define, for Email, Mobile message, and Push notification actions, a frequency at which the campaign's message should be sent, using the Action triggers options in the Schedule tab to specify if the campaign should be executed daily, weekly, or monthly.
 * Specify when a campaign should stop being executed in the Campaign end section.
 * Enable rate control for outbound actions (Email, Mobile messages, Push notifications) with the Throttle delivery option in the Delivery settings section, and specify the desired Delivery rate per second.
 * Use wave sending by defining the number of waves, their size (by percentage or absolute number), and the schedule for each wave.

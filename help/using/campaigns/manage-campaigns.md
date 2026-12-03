@@ -70,7 +70,7 @@ Learn how to access, organize, and manage your campaigns in Adobe Journey Optimi
 
 ## Access and browse campaigns {#access}
 
-Campaigns are accessible from the **[!UICONTROL Campaigns]** menu. Use the tabs to browse campaigns by type: **Action** campaigns, **API-triggered** campaigns, **Orchestrated** campaigns, and **Folders**. Learn more about the [types of campaigns](get-started-with-campaigns.md#campaign-types). Available types depend on your license agreement and your permissions.
+Campaigns are accessible from the **[!UICONTROL Campaigns]** menu. Use the tabs to browse campaigns by type: **[!UICONTROL Action]**, **[!UICONTROL API triggered]**, and **[!UICONTROL Orchestration]**. Learn more about the [types of campaigns](get-started-with-campaigns.md#campaign-types). Available types depend on your license agreement and your permissions.
 
 >[!BEGINTABS]
 
@@ -128,7 +128,7 @@ The ![image showing the More actions button](assets/do-not-localize/rule-builder
 * **[!UICONTROL Edit tags]** - Edit the tags associated to the campaign. [Learn how to use tags →](../start/search-filter-categorize.md#add-tags)
 * **[!UICONTROL Duplicate]** - Use this option to duplicate a campaign, for example to execute an Orchestrated campaign that has been stopped. [Learn more about duplicating →](#duplicate-a-campaign)
 * **[!UICONTROL Delete]** - Use this option to delete a campaign. [Learn more about deleting →](#delete-a-campaign)
-* **[!UICONTROL Archive]** - Archive the campaign. All archived campaigns are deleted on a rolling schedule 30 days after their last modified date. This action is available for all campaigns except for **[!UICONTROL Draft]** campaigns. [Learn more about archiving →](#archive-a-campaign)
+* **[!UICONTROL Archive]** - Archive the campaign. All archived campaigns are deleted on a rolling schedule 30 days after their last modified date. This action is available for **[!UICONTROL Completed]**, **[!UICONTROL Stopped]**, and **[!UICONTROL Failed]** campaigns. [Learn more about archiving →](#archive-a-campaign)
 
 **For Action and API triggered campaigns only:**
 
@@ -152,12 +152,12 @@ Each campaign moves through a lifecycle that is reflected by its status in the i
 |--------|:----------------:|:-----------------------:|:----------------------:|---------------|--------------|
 | **[!UICONTROL Draft]** | ✅ | ✅ | ✅ | Being edited, not activated | Continue editing or [activate campaign](review-activate-campaign.md) |
 | **[!UICONTROL Scheduled]** | ✅ | ✅ | ✅ | Configured for specific start date | Wait for launch, [modify if needed](#modify), or [view in calendar](#calendar) |
-| **[!UICONTROL Live]** | ✅ | ✅ | ✅ | Activated and running | [Monitor performance](../reports/campaign-global-report-cja.md), [create new version](#modify) if needed. For Orchestrated campaigns: [revert to draft](../orchestrated/start-monitor-campaigns.md#back-to-draft) for scheduled campaigns not yet started or campaigns with execution errors before any messages are sent |
+| **[!UICONTROL Live]** | ✅ | ✅ | ✅ | Activated and running | [Monitor performance](../reports/campaign-global-report-cja.md), [create new version](#modify) if needed. For Orchestrated campaigns: [revert to draft](../orchestrated/start-monitor-campaigns.md#back-to-draft) for scheduled campaigns not yet started or campaigns with execution errors before any executions are completed |
 | **[!UICONTROL In review]** | ✅ | ✅ | — | Submitted for approval | Wait for [approval](../test-approve/gs-approval.md) or modify |
-| **[!UICONTROL Stopped]** | ✅ | ✅ | ✅ | Manually stopped, cannot reactivate (a one-time campaign can be [resumed once](#stop)) | [Duplicate to reuse](#duplicate-a-campaign) |
+| **[!UICONTROL Stopped]** | ✅ | ✅ | ✅ | Manually stopped, cannot reactivate (a one-time campaign can be [resumed once](#stop)) | [Duplicate to reuse](#duplicate-a-campaign) or [archive](#archive-a-campaign) |
 | **[!UICONTROL Completed]** | ✅ | ✅ | ✅ | Execution complete (auto-assigned 3 days after activation or at end date for recurring) | [View reports](../reports/campaign-global-report-cja.md), [archive](#archive-a-campaign), or [duplicate](#duplicate-a-campaign) |
-| **[!UICONTROL Failed]** | ✅ | ✅ | — | Execution failed | Check logs, fix issues, [duplicate to retry](#duplicate-a-campaign) |
-| **[!UICONTROL Archived]** | ✅ | ✅ | ✅ | Archived (auto-deleted after 30 days) | [Retrieve using filter](#access) if needed |
+| **[!UICONTROL Failed]** | ✅ | ✅ | — | Execution failed | Check logs, fix issues, [duplicate to retry](#duplicate-a-campaign), or [archive](#archive-a-campaign) |
+| **[!UICONTROL Archived]** | ✅ | ✅ | ✅ | Archived (auto-deleted 30 days after the last modified date) | [Retrieve using filter](#access) if needed |
 | **[!UICONTROL Publishing]** | — | — | ✅ | Being published | Wait for publishing to complete |
 
 >[!NOTE]
@@ -237,9 +237,9 @@ A stopped one-time campaign can be resumed only once, within a limited time afte
 
 ## Archive a campaign {#archive-a-campaign}
 
-With time, the list of campaigns keeps growing and eventually makes it more difficult to browse completed and stopped campaigns.
+With time, the list of campaigns keeps growing and eventually makes it more difficult to browse completed, stopped, and failed campaigns.
 
-To prevent this, you can archive completed and stopped campaigns that you do not need anymore. To do this, click the ellipsis button then select **[!UICONTROL Archive]**.
+To prevent this, you can archive completed, stopped, and failed campaigns that you do not need anymore. To do this, click the ellipsis button then select **[!UICONTROL Archive]**.
 
 ![](assets/create-campaign-archive.png)
 
