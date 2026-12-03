@@ -125,6 +125,8 @@ To view error details for a personalized optimization AI model whose last traini
 
     A training job usually fails when there are no feedback events in the dataset that you selected for this model. It means that you need to populate the dataset or select a new dataset with appropriate conversion events.
 
+    A training job can also fail when the dataset meets the minimum event counts but too few of its events can be matched to decisions that this model ranked. [Learn more about the dataset requirements](personalized-optimization-model.md#dataset)
+
 1. You can check which dataset is selected in the model's **[!UICONTROL Properties]**. Click **[!UICONTROL Edit properties]** to select another dataset. [Learn more](create-ai-models.md)
 
     ![](../assets/ai-model-properties-edit-dataset.png){align="center" width="45%"}
@@ -139,6 +141,8 @@ AI model monitoring is currently supported for [personalized optimization](perso
 +++ Why did my model's training job fail?
 
 Training jobs often fail when the dataset selected for the model has no or very few feedback (conversion) events. Check the **[!UICONTROL Last training job]** section for the error details, then review the model's **[!UICONTROL Properties]** to confirm the dataset and optimization metric. Populate the dataset with the right events or [select a different dataset](create-ai-models.md) with appropriate conversion data.
+
+Training can also fail when the dataset meets the minimum event counts but too few of its events can be matched to decisions that the model ranked. [Learn more about the dataset requirements](personalized-optimization-model.md#dataset)
 +++
 
 +++ How does AI model monitoring relate to campaign and journey reports?

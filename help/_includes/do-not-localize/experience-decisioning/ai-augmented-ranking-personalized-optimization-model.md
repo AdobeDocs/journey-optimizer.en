@@ -50,6 +50,7 @@ For complete understanding, this information should be combined with the documen
 **Guardrails:**
 
 * To train a personalized optimization model, the dataset must have at least two offers with at least 250 display events (for example, impressions) and one success event (for example, click or conversion) each within the last 30 days.
+* Only the display and success events from decisions that the model ranked count toward the dataset minimums. Before training, the events are deduplicated by proposition ID and offer ID, then matched with the ranking event of the same interaction. As a result, the number of usable events can be lower than the number of events in the dataset.
 * Offers with fewer than 250 display events and/or no success events within the last 30 days remain eligible for inclusion in the exploration traffic and new offer booster traffic. They are also eligible for inclusion in the personalization traffic but are treated as equivalent to the worst scoring predicted offer in decisioning, until they meet the required minimum display/success events and the model gets re-trained.
 * Audiences: 0-50 audiences can be added as features when creating or editing the Ranking AI model.
 * Profile features (Limited Availability): 0-50 can be added as features when creating or editing the Ranking AI model. If applicable, DULE policies apply to selected profile features automatically.
@@ -86,6 +87,7 @@ For complete understanding, this information should be combined with the documen
 
 * **What are the key benefits of Personalized optimization?** It maximizes the business KPI you select, continuously adapts as new interaction data arrives, supports both binary and continuous optimization metrics, and reduces the manual effort of A/B testing and rules authoring.
 * **What are the dataset requirements to train a personalized optimization model?** The dataset must have at least two offers with at least 250 display events and one success event each within the last 30 days.
+* **Why can the training of a personalized optimization model fail even though the dataset meets the minimums?** Only the display and success events from decisions that the model ranked count toward the minimums. The events are deduplicated by proposition ID and offer ID, then matched with the ranking event of the same interaction. As a result, the number of usable events can be lower than the number of events in the dataset.
 * **What happens before the first personalized optimization model is trained?** Offers within a selection strategy utilizing a personalized optimization model are served at random.
 * **Which feature types can be added to the model?** Decisioning objects, Audiences, Profile features (Limited Availability), and Context features (Limited Availability).
 * **How often are models re-trained?** Weekly.
@@ -120,4 +122,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 19ceced7 -->
+<!-- ai-section-version: 1 | source-hash: 83b43ae0 -->

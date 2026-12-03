@@ -33,6 +33,10 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## December 2026 {#december-2026}
 
+* The **Personalized optimization model** page now explains that only the display and success events from decisions that the model ranked count toward the training minimums. [Read more](../experience-decisioning/ranking/personalized-optimization-model.md#dataset)
+
+* The **Ranking formulas** page now explains that a decision item attribute with no value on an item gives that item a ranking score of zero. [Read more](../experience-decisioning/ranking/ranking-formulas.md#ranking-guardrails)
+
 * The **Build rules** page now explains that rules do not support attributes that you reach through a relationship between schemas. [Read more](../experience-decisioning/rules.md#create)
 
 * The **Create your first decision item** page now explains that experience events and decision requests must use the same primary identity, otherwise the capping rule is not enforced. [Read more](../experience-decisioning/items.md#capping)

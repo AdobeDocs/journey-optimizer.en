@@ -42,6 +42,7 @@ For complete understanding, this information should be combined with the documen
 * A ranking formula string can be up to 8KB (hard limit) for UTF-8 encoded characters (8,000 ASCII characters or 2,000-4,000 non-ASCII characters).
 * Lookback periods are not supported in ranking formulas (for example, experience events from the last month); attempts to save such formulas trigger an error.
 * AI-powered formula optimization applies only to ranking formulas whose code-based PQL expression is larger than 2 KB in UTF-8 encoded size; smaller formulas are not analyzed.
+* A decision item attribute that has no value on an item resolves to null in the formula. A null in an arithmetic expression makes the whole result null, and the item gets a score of zero. Populate the attribute on every item, or handle missing values in the formula, for example with `isNotNull()` as in the propensity example.
 * Switch to code editor: this action will prevent you from reverting back to the default builder view for this formula.
 * Select AEP profile, Recents area: recent profiles are stored in the browser per organization and sandbox, are ordered with the newest first, and are limited to 10 entries (hard limit).
 
@@ -64,6 +65,7 @@ For complete understanding, this information should be combined with the documen
 * **Are lookback periods supported in ranking formulas?** No. Lookback periods are not supported in ranking formulas (for example, experience events from the last month), and attempts to save such formulas trigger an error.
 * **Does the AI formula builder support personalized optimization models?** The AI formula builder does not support personalized optimization models that use continuous metrics.
 * **Which ranking formulas does AI-powered formula optimization analyze?** It applies only to ranking formulas whose code-based PQL expression is larger than 2 KB in UTF-8 encoded size; smaller formulas are not analyzed. Users must be granted the Generate Content permission on the AI Assistant resource.
+* **Why does a decision item get a score of zero in my ranking formula?** If the formula references a decision item attribute that has no value on that item, the reference resolves to null. A null in an arithmetic expression makes the whole result null, so the item gets a score of zero. Populate the attribute on every item, or handle missing values in the formula, for example with `isNotNull()` as in the propensity example.
 * **How can I test a ranking formula before applying it to a selection strategy?** Use Simulate formula to test it with sample or generated data: add test variants with Create sample (manual sample) or Generate (AI-based test variant generation, available to organizations with access to Adobe AI capabilities), then select a variant to see the ranked offers with their scores in the Simulation result area.
 
 **Examples:**
@@ -107,4 +109,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 623b6bcb -->
+<!-- ai-section-version: 1 | source-hash: fd384f2d -->

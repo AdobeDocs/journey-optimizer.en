@@ -51,6 +51,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Which AI models can I monitor?** AI model monitoring is currently supported for personalized optimization models only. Other ranking model types do not yet expose the model status report.
 * **Why did my model's training job fail?** Training jobs often fail when the dataset selected for the model has no or very few feedback (conversion) events. The Last training job section shows the error details.
+* **Why did the training job fail although the dataset meets the minimum event counts?** Too few of its events can be matched to decisions that the model ranked. Only the display and success events from those decisions count toward the minimums, so the number of usable events can be lower than the number of events in the dataset.
 * **How does AI model monitoring relate to campaign and journey reports?** AI model monitoring differs from campaign or journey reporting. Use the AI model status monitoring to understand and monitor the model itself; use campaign reports and journey reports for delivery-level metrics.
 * **How do I interpret the reported Conversions and Conversion rate values when my optimization metric is a continuous metric like revenue or order value?** With a continuous metric, the model attempts to predict the estimated value associated with presentation of a given offer (not the probability of conversion). The reported "Conversions" value is the total revenue (or order value) associated with the recorded offer displays for each model arm. The reported "Conversion rate" is the Conversions value divided by the Displays value and may exceed 100% in the case of continuous metric.
 * **How is the Gini index computed?** The Gini index for each model arm is computed differently depending on whether the optimization metric is binary or continuous:
@@ -62,6 +63,7 @@ For complete understanding, this information should be combined with the documen
 
 * The last training job of a personalized optimization AI model failed (in the page's example, no model is deployed because the last training job failed).
     * Cause documented: a training job usually fails when there are no feedback events in the dataset that you selected for this model.
+    * Cause documented: a training job can also fail when the dataset meets the minimum event counts but too few of its events can be matched to decisions that the model ranked.
     * Resolution documented: you need to populate the dataset or select a new dataset with appropriate conversion events. The dataset selected is shown in the model's Properties, where Edit properties lets you select another dataset.
     * Documented context: when no model is deployed, decision requests are served using uniform random traffic allocation.
 
@@ -93,4 +95,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: c15d30c1 -->
+<!-- ai-section-version: 1 | source-hash: 49ba300d -->

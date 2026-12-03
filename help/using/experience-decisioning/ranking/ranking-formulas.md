@@ -69,6 +69,7 @@ Before creating ranking formulas, keep the following constraints in mind:
 * A ranking formula string can be up to 8KB for UTF-8 encoded characters (8,000 ASCII characters or 2,000-4,000 non-ASCII characters).
 * Lookback periods are not supported in ranking formulas (for example, experience events from the last month). Attempts to save such formulas trigger an error.
 * [AI-powered formula optimization](#optimize) applies only to ranking formulas whose code-based PQL expression is larger than **2 KB** in UTF-8 encoded size; smaller formulas are not analyzed.
+* If a formula references a decision item attribute that has no value on an item, the reference resolves to null. A null in an arithmetic expression makes the whole result null, and the item gets a score of zero. Populate the attribute on every item, or handle missing values in the formula, as in the propensity example in [Define criteria using the code editor](#ranking-code-editor).
 
 ## Create the ranking formula and set properties {#create-ranking-formula}
 

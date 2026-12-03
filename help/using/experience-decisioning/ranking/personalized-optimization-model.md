@@ -72,6 +72,8 @@ Key benefits:
 
 To train a personalized optimization model, the dataset must have at least two offers with at least 250 display events (for example, impressions) and one success event (for example, click or conversion) each within the last 30 days.
 
+Only the display and success events from decisions that this model ranked count toward these minimums. Before training, the events are deduplicated by proposition ID and offer ID, then matched with the ranking event of the same interaction. As a result, the number of usable events can be lower than the number of events in the dataset.
+
 Offers with fewer than 250 display events and/or no success events within the last 30 days will remain eligible for inclusion in the exploration traffic and new offer booster traffic. They will also be eligible for inclusion in the personalization traffic but will be treated as equivalent to the worst scoring predicted offer in decisioning, until they meet the required minimum display/success events and the model gets re-trained.
 
 Until the first time a personalized optimization model is trained, offers within a selection strategy utilizing a personalized optimization model will be served at random.
