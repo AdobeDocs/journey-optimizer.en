@@ -171,7 +171,9 @@ To create a rule set, follow the steps below.
 
    >[!NOTE]
    >
-   >It can take up to 10 minutes for a rule or rule set to be fully activated. You do not need to modify messages or republish journeys for a rule to take effect.
+   >A newly activated rule or rule set can take up to 10 minutes to take effect. You do not need to modify messages or republish journeys.
+   >
+   >If you update a quiet hours rule that is already applied to channel actions, the change can take up to 12 hours to take effect. [Learn more about quiet hours](../conflict-prioritization/quiet-hours.md)
 
 <!--Currently, once a rule set is activated, no more rules can be added to that rule set.-->
 

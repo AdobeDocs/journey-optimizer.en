@@ -63,6 +63,7 @@ By streamlining these processes, you can enhance customer experience, save time,
 ## Guardrails & limitations
 
 * **Supported channels** - Email, Mobile message, Push, WhatsApp, and custom channels.
+* **Journey Test Mode** - Quiet hours rules are not enforced when a journey is run in Test Mode, Journey Simulation, or Journey Dry run. [Learn how to validate quiet hours enforcement](#validate)
 * **Propagation delay** – Updates to a quiet hours rule may take up to 12 hours to be applied to channel actions that already use that rule.
 * **High-volume latency** – In cases of high-volume communications, the system may take additional time to begin successfully enforcing quiet hour suppressions.
 
@@ -113,7 +114,7 @@ To set quiet hours, create a rule inside a custom rule set. [Learn how to create
 
       >[!IMPORTANT]
       >
-      >If a profile has no time zone value, quiet hours are not enforced for that profile, and there is no fallback to a default time zone. Missing time zone data on profiles is the most common reason recipient-based quiet hours do not apply as expected.
+      >When **Use recipients local time zone** is selected, quiet hours are enforced only for profiles with a valid time zone value. Profiles without a time zone value are not suppressed by the rule. Before testing, verify that your test profiles contain the time zone attribute used by Journey Optimizer.
 
    1. Specify the time period at which quiet hours should apply.
 
@@ -181,6 +182,10 @@ For end-to-end examples that apply this guidance to real journeys — a single-r
 
 Once your rule is saved and the rule set is activated, you can apply it to actions in journeys and campaigns. Supported channels: **Email, Mobile message, Push, WhatsApp, custom channels**. Browse the tabs below for more details.
 
+>[!NOTE]
+>
+>Quiet hours rules apply to live journey executions only. They are not evaluated during Journey Test Mode executions.
+
 >[!BEGINTABS]
 
 >[!TAB Apply Quiet hours to channel actions in journeys]
@@ -217,9 +222,77 @@ Once your journey or campaign has been activated and executed, you can view the 
 
    ![](assets/quiet-hours-report.png)
 
+## Validate quiet hours enforcement {#validate}
 
+Quiet hours are applied to individual channel actions. To validate enforcement, confirm that the rule set is applied to the relevant action, then check the results of an executed journey or campaign.
 
+### Before you test {#validate-prerequisites}
 
+Confirm that:
+
+* The Quiet hours rule is active and belongs to an active custom rule set with the **Channel** domain.
+* The rule set is applied to the specific journey or campaign channel action being tested.
+* If **[!UICONTROL Use recipients local time zone]** is selected, each recipient profile has a valid time zone value. Quiet hours are not enforced for profiles without one.
+* If a fixed time zone is selected, the configured window matches the intended test period in that time zone.
+* The rule has had time to take effect. Activation can take up to 10 minutes. Updates to an existing rule can take up to 12 hours to apply to channel actions that already use it. High-volume communications may take longer.
+
+### Validate quiet hours {#validate-quiet-hours}
+
+Browse the tabs below to validate quiet hours in journeys or campaigns.
+
+>[!BEGINTABS]
+
+>[!TAB Journeys]
+
+You cannot validate quiet hours with the journey testing methods:
+
+* **[Journey Test mode](../building-journeys/testing-the-journey.md)** - Quiet hours are not evaluated. Test profiles may receive messages during a configured quiet hours period.
+* **[Journey Simulation](../building-journeys/simulate-journey-gs.md)** - Quiet hours are not evaluated.
+* **[Journey Dry run](../building-journeys/journey-dry-run.md)** - Channel action nodes are bypassed, so no message is evaluated against quiet hours rules.
+
+To validate quiet hours in a journey, run a controlled live execution during the configured quiet hours period, with recipient profiles whose delivery destinations you control.
+
+>[!CAUTION]
+>
+>An activated journey can send real messages. Use a non-production sandbox when available, and make sure that only controlled test recipients can enter the journey.
+
+To confirm that a specific profile was discarded from a journey action because of quiet hours, query the `journey_step_events` dataset. A discard caused by quiet hours has `actionExecutionError` set to `businessRuleProfileDiscarded` and `eventType` set to `quietHours`. [See the query example](../reports/query-examples.md#common-queries) ("Which rule caused a profile to not receive a journey action").
+
+>[!TAB Campaigns]
+
+To validate quiet hours for a campaign, [apply the rule set to the campaign action](#apply), then activate and execute the campaign during the configured quiet hours period. Use a small, controlled audience with recipient destinations you control.
+
+>[!CAUTION]
+>
+>A campaign execution can send real messages. Use a non-production sandbox when available, or make sure that the campaign audience contains only recipients you intend to test.
+
+>[!ENDTABS]
+
+### Check the results {#validate-results}
+
+Verify that the message was handled according to the rule configuration:
+
+* **[!UICONTROL Queue message]** - The message is held until the quiet hours period ends, unless in Paused state.
+* **[!UICONTROL Discard message]** - The message is not sent.
+
+After the journey or campaign has been activated and executed, review exclusions in the [Live report](../reports/live-report.md) or the [Customer Journey Analytics report](../reports/report-gs-cja.md).
+
+>[!NOTE]
+>
+>Live reports display data for the last 24 hours. To review results over a longer period, use the Customer Journey Analytics report.
+
+## Troubleshoot quiet hours
+
+If a message is delivered during a configured quiet hours period, verify the following:
+
+* The Quiet hours rule and its rule set are both active, and the rule set is a custom rule set with the **Channel** domain.
+* The rule set is applied to the specific journey or campaign channel action that sends the message.
+* The message was not sent using Journey Test mode, Journey Simulation, or Journey Dry run. None of these methods validates quiet hours enforcement. [Learn how to validate quiet hours enforcement](#validate)
+* If **[!UICONTROL Use recipients local time zone]** is selected, the recipient profile has a valid time zone value.
+* If a fixed time zone is selected, the configured days, dates, times, and time zone match the intended suppression window.
+* The handling action matches the expected result: **[!UICONTROL Queue message]** holds the message until the period ends, while **[!UICONTROL Discard message]** means that the message is not sent.
+* The rule has had enough time to take effect: up to 10 minutes after activation, and up to 12 hours after an update to a rule already used by channel actions.
+* After execution, check the relevant Live report or Customer Journey Analytics report.
 
 <!--
 >[!TAB Apply Quiet hours to custom actions]

@@ -78,6 +78,7 @@ Key mechanics:
 * Journey Test mode is available only for draft journeys that use a [namespace](../audience/get-started-identity.md), since it must check against AEP whether a person is a test profile.
 * A maximum of 100 test profiles can enter a journey during a single test session, and events can only be fired from the interface, not from external systems via API.
 * Disabling Journey Test mode removes all profiles that entered the journey and clears reporting.
+* Quiet hours rules are not evaluated, so test profiles may receive messages during a configured quiet hours period. [Learn how to validate quiet hours enforcement](../conflict-prioritization/quiet-hours.md#validate)
 
 >[!IMPORTANT]
 >
@@ -137,6 +138,7 @@ None of these methods contact real customers. Profile data is also left untouche
 * **Creating AEP test profiles when Journey Simulation would do.** If you just need to validate a new branch or decision-policy path quickly, Simulation skips the wait for test-profile propagation entirely — save Journey Test mode for when you actually need real test profiles.
 * **Treating Journey Test mode as "dry."** Journey Test mode profiles receive real messages through the production delivery pipeline. Make sure your test profiles only use addresses you control.
 * **Expecting Journey Dry run to catch content or delivery issues.** Dry run bypasses action nodes entirely — it validates audience reach and branch logic, not message content or delivery mechanics. Use Simulation or Journey Test mode for that.
+* **Using any of these methods to validate quiet hours.** Quiet hours are not evaluated in Journey Simulation or Journey Test mode, and Journey Dry run bypasses channel actions. [Learn how to validate quiet hours enforcement](../conflict-prioritization/quiet-hours.md#validate)
 * **Forgetting the namespace requirement for Journey Test mode.** Journey Test mode only works on draft journeys that use a namespace, because Journey Optimizer needs a namespace to check whether a profile is flagged as a test profile.
 
 ## Next steps {#next-steps}

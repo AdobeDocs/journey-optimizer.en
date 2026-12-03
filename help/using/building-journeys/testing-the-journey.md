@@ -92,6 +92,7 @@ Review these notes before running tests in your journey.
 * **Automatic deactivation** — Journeys that remain inactive in test mode for **over a week** automatically exit test mode and return to Draft status. No journey content is lost; only the test mode session ends.
 * **Editing and publishing** -  While test mode is active, you cannot modify the journey. You can, however, directly publish the journey; there is no need to deactivate the test mode before.
 * **Message delivery** - In test mode, messages are sent to the actual inboxes of test profiles using the same delivery pipeline as production. This differs from [Journey Dry Run](journey-dry-run.md), which simulates journey execution without delivering messages or triggering real channel actions. Neither method replicates every aspect of a live send; use a staging environment for full end-to-end validation.
+* **Quiet Hours rules** - Quiet Hours rules are not evaluated in Journey Test mode. As a result, test profiles may receive messages during a configured Quiet Hours period. Do not use Journey Test mode to validate Quiet Hours enforcement. [Learn how to validate Quiet Hours enforcement](../conflict-prioritization/quiet-hours.md#validate)
 
 ### Execution
 
