@@ -13,7 +13,7 @@ For complete understanding, this information should be combined with the documen
 
 **Intents:**
 
-* Browse the journey fragments of a sandbox from the Journeys section, in the Fragments tab (the page also calls it the Journey fragments tab), and filter the list by fragment name, status, creation date, creator, last modified date, or tag.
+* Browse the journey fragments of a sandbox from the Journeys section, in the Journey fragments tab, and filter the list by fragment name, status, creation date, creator, last modified date, or tag.
 * Create a journey fragment from the journey canvas, by selecting one or more connected nodes and the Save as Fragment icon in the toolbar.
 * Create a journey fragment from the Fragment Inventory with Create journey fragment, then add and configure journey activities in the fragment authoring canvas.
 * Edit a fragment: add, remove, or modify activities, and set or update its name, tags, and labels.
@@ -65,7 +65,7 @@ For complete understanding, this information should be combined with the documen
 * Canonical name: Adobe Experience Manager — Acronym: AEM.
 * Do not confuse: "Journey Fragments" ≠ "Fragments" (content Fragments). Journey Fragments are reusable logic; content Fragments are reusable content components (for example, a header or footer) used inside emails across campaigns and journeys.
 * Do not confuse: "Journey Fragments" ≠ "AEM Content Fragments". AEM Content Fragments are content authored in Adobe Experience Manager and reused in Journey Optimizer messages; they are not journey logic. Journey Fragments are built and stored within Journey Optimizer and represent sets of connected journey nodes.
-* Do not confuse: the "Journey fragments" activity (used in a journey to insert a fragment) ≠ the Fragments tab (the page also calls it the Journey fragments tab) of the Journeys section, where journey fragments are browsed.
+* Do not confuse: the "Journey fragments" activity (used in a journey to insert a fragment) ≠ the Journey fragments tab of the Journeys section, where journey fragments are browsed.
 
 **FAQ:**
 
@@ -73,7 +73,7 @@ For complete understanding, this information should be combined with the documen
 * **Can I edit an Active fragment?** Only Draft fragments can be edited. To modify an Active fragment, deactivate it first.
 * **Which fragments can I insert into a journey?** Only Active fragments are available in the fragment picker. Archived fragments are no longer available in the fragment picker.
 * **Can I test or simulate a fragment in the fragment editor?** No. Test mode and simulation are not available in the fragment editor.
-* **Where do I find my journey fragments?** In the Journeys section, open the Fragments tab (the page also calls it the Journey fragments tab) to browse all available fragments in your sandbox. Fragments can also be found with the Unified Search bar, under the Journey Fragments category.
+* **Where do I find my journey fragments?** In the Journeys section, open the Journey fragments tab to browse all available fragments in your sandbox. Fragments can also be found with the Unified Search bar, under the Journey Fragments category.
 * **Can I use journey fragments in a journey that uses Inline Campaigns?** Journeys running on the old stack (using Inline Campaigns) do not support journey fragments. Duplicate such a journey to move to the new stack before using journey fragments.
 
 **Examples:**

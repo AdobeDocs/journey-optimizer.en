@@ -93,7 +93,7 @@ Start by creating the integration and defining how it calls the external API.
 
 With the request defined, you are ready to configure authentication, policy, and the response payload.
 
-### Configure authentication, policy, and response
+### Configure authentication, policy, and response {#configure-response}
 
 After defining the request, configure how it authenticates and behaves, and shape the response used for personalization.
 
@@ -153,7 +153,7 @@ Once authentication, policy, and response are configured, test your connection b
 
     ![Send test connection dialog with default values for variable placeholders](assets/external-integration-config-11.png){zoomable="yes"}
 
-1. If the test returns a successful response, select **[!UICONTROL Use as response payload]** to copy the response body into the **[!UICONTROL Response payload]** field, see step 10 under [Configure your Integration](#configure), where data types can be detected and fields can be selected for personalization.
+1. If the test returns a successful response, select **[!UICONTROL Use as response payload]** to copy the response body into the **[!UICONTROL Response payload]** field, see [Configure authentication, policy, and response](#configure-response), where data types can be detected and fields can be selected for personalization.
 
     ![Successful test connection response with the Use as response payload option](assets/external-integration-config-10.png){zoomable="yes"}
 

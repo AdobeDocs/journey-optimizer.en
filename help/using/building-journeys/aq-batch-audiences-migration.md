@@ -42,7 +42,7 @@ The **[Read Audience](read-audience.md)** activity is the right tool for batch-b
 
 ## How your journeys are affected {#impact}
 
-A live journey that uses a batch audience in an Audience Qualification activity or Exit criteria continues to run after September 2026. However, if you stop, duplicate, or republish the journey, it will be blocked until the configuration is updated.
+A live journey that uses a batch audience in an Audience Qualification activity or Exit criteria continues to run after September 2026. However, if you stop, duplicate, or republish the journey, publication is blocked until you update its configuration.
 
 
 | Journey status | Impact after September 2026 |

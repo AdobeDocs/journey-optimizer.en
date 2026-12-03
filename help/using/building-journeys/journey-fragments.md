@@ -41,7 +41,7 @@ To work with journey fragments, you need the following [permissions](../administ
 
 ## Access the Fragment Inventory {#journey-fragments-inventory}
 
-Journey fragments are accessible from the **[!UICONTROL Journeys]** section. Open the **[!UICONTROL Fragments]** tab to browse all available fragments in your sandbox.
+Journey fragments are accessible from the **[!UICONTROL Journeys]** section. Open the **[!UICONTROL Journey fragments]** tab to browse all available fragments in your sandbox.
 
 You can filter the list by fragment name, status, creation date, creator, last modified date, or tag.
 

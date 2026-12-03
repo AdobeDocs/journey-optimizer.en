@@ -28,7 +28,7 @@ For complete understanding, this information should be combined with the documen
 
 * Enforcement date: September 2026. After this date, new, draft, and duplicated journeys using a batch audience in an Audience Qualification activity or in Exit criteria cannot be published: they are blocked from publication until the batch audience is replaced.
 * Live journeys are not impacted after September 2026: a live journey that uses a batch audience in an Audience Qualification activity or Exit criteria continues to run, with no automatic stopping.
-* The page also states that if you stop, duplicate, or republish a live journey that uses a batch audience in an Audience Qualification activity or Exit criteria, it will be blocked until the configuration is updated.
+* The page also states that if you stop, duplicate, or republish a live journey that uses a batch audience in an Audience Qualification activity or Exit criteria, publication is blocked until you update its configuration.
 * Going forward, use a streaming audience when configuring Exit Criteria.
 
 **Terminology:**
@@ -40,7 +40,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Why are audiences based on send and open events from Journey Optimizer tracking datasets evaluated in batch mode?** Since November 2024, streaming segmentation no longer supports send and open events from Journey Optimizer tracking datasets. Audiences based on these events are now evaluated in batch mode.
 * **Is a validation warning surfaced in the journey canvas for journeys that use a batch audience in an Audience Qualification activity or in Exit criteria?** Yes. A validation warning has been surfaced in the journey canvas since the June 2026 release.
-* **Does a live journey that uses a batch audience in an Audience Qualification activity or Exit criteria continue to run after September 2026?** Yes. It continues to run after September 2026. However, if you stop, duplicate, or republish the journey, it will be blocked until the configuration is updated.
+* **Does a live journey that uses a batch audience in an Audience Qualification activity or Exit criteria continue to run after September 2026?** Yes. It continues to run after September 2026. However, if you stop, duplicate, or republish the journey, publication is blocked until you update its configuration.
 * **Which audience should be used when configuring Exit Criteria?** Going forward, use a streaming audience when configuring Exit Criteria. Exit criteria relies on the same Audience Qualification mechanism as the entry activity, so it is subject to the same limitations.
 * **How can a journey wait for fresh batch segmentation data without an Audience Qualification activity?** Use a Read Audience journey with the Trigger after batch audience evaluation option enabled. This built-in feature holds journey execution until the segmentation job completes, then starts immediately when fresh data is available.
 * **What if none of the alternatives work for your use case?** If your use case cannot be solved using any of the migration paths, contact your Adobe representative. Cases that cannot be addressed with existing alternatives will be reviewed individually.
