@@ -146,9 +146,7 @@ To create a rule, follow these steps:
 
     ![](assets/decision-rules-build.png){width=85%}
 
-    >[!NOTE]
-    >
-    >The Segment Builder provided to create rules presents some specificities compared to the one used with the Adobe Experience Platform Segmentation service. However, the global process described in the documentation is valid to build rules in [!DNL Journey Optimizer]. [Learn how to build segment definitions](../audience/creating-a-segment-definition.md)
+    The Segment Builder provided to create rules presents some specificities compared to the one used with the Adobe Experience Platform Segmentation service. However, the global process described in the documentation is valid to build rules in [!DNL Journey Optimizer]. [Learn how to build segment definitions](../audience/creating-a-segment-definition.md)
 
     >[!NOTE]
     >
