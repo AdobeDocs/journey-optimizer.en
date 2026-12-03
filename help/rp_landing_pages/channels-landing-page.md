@@ -1,29 +1,29 @@
 ---
 solution: Journey Optimizer
 product: Journey Optimizer
-title: Communication channels
-description: Communication channels
+title: Channels
+description: Channels
 redpen-status: CREATED_||_2025-08-11_20-45-04
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 ---
 
-# Communication channels{#section-overview}
+# Channels{#section-overview}
 
 Adobe Journey Optimizer’s communication channels empower you to connect with customers across various touchpoints, helping you deliver personalized and timely messages that drive engagement and loyalty. Whether you’re proactively reaching out via email, SMS, push notifications, or direct mail (outbound channels), or responding to customer-initiated interactions like in-app messaging, web experiences, or personalized content cards (inbound channels), each channel works seamlessly to support your marketing strategies. As you explore this section, you’ll uncover how these channels differ, how they integrate into journeys and campaigns, and how they can be configured to meet your unique goals - all with tools designed to simplify execution and maximize impact.
 
-## Communication Channels
+## Channels
 
 :::: landing-cards-container
 :::
 ![icon](https://cdn.experienceleague.adobe.com/icons/book.svg)
 
-Introduction to Communication Channels
+Introduction to channels
 
 Learn about the outbound and inbound communication channels available in Adobe Journey Optimizer, and how they can be used in journeys and campaigns to create seamless customer experiences.
 
-[Get started with communication channels](../using/channels/gs-channels.md)
+[Get started with channels](../using/channels/gs-channels.md)
 :::
 
 :::
