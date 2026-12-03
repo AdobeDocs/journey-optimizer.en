@@ -150,6 +150,10 @@ To create a rule, follow these steps:
     >
     >The Segment Builder provided to create rules presents some specificities compared to the one used with the Adobe Experience Platform Segmentation service. However, the global process described in the documentation is valid to build rules in [!DNL Journey Optimizer]. [Learn how to build segment definitions](../audience/creating-a-segment-definition.md)
 
+    >[!NOTE]
+    >
+    >Rules do not support attributes that you reach through a relationship between schemas. A campaign that uses a decision policy with such a rule cannot be activated.
+
 1. As you are adding and configuring new fields in the workspace, the **[!UICONTROL Audience properties]** pane displays information on the estimated profiles belonging to the audience. Click **[!UICONTROL Refresh estimate]** to update data.
 
     ![](assets/decision-rule-audience-properties.png){width=85%}

@@ -33,6 +33,8 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## December 2026 {#december-2026}
 
+* The **Build rules** page now explains that rules do not support attributes that you reach through a relationship between schemas. [Read more](../experience-decisioning/rules.md#create)
+
 * The **Create your first decision item** page now explains that experience events and decision requests must use the same primary identity, otherwise the capping rule is not enforced. [Read more](../experience-decisioning/items.md#capping)
 
 * The **Create your first decision item** page now clarifies that impression and click events are not collected automatically when you render offers on web pages with the Adobe Experience Platform Web SDK. [Read more](../experience-decisioning/items.md#capping)

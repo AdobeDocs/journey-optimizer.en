@@ -42,6 +42,7 @@ For complete understanding, this information should be combined with the documen
 * AI-powered rule optimization: only rules whose PQL expression is larger than 2 KB (UTF-8 encoded) are eligible (hard limit); smaller expressions are not analyzed.
 * Recents: recent profiles are stored in the browser per organization and sandbox, and are limited to 10 entries (hard limit).
 * Audience properties: profile estimates are unavailable when the rule parameters include data that are not stored in the profile, such as context data.
+* Relationship attributes: attributes reached through a relationship between schemas are not supported in rules; a campaign that uses a decision policy with such a rule cannot be activated.
 * AI-assisted rule generation: at this time, it does not support Journey context data-based expression generation.
 * **Apply to builder**: the AI-generated rule replaces any existing rule logic currently built in the builder canvas.
 
