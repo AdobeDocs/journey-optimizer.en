@@ -68,6 +68,7 @@ For complete understanding, this information should be combined with the documen
 * The Capping count limit must be an integer greater than 0.
 * Capping by channel delivery events such as email send is not supported: Custom event applies only to experience events you ingest, not to delivery or send events.
 * When offers are rendered on web pages with the Adobe Experience Platform Web SDK, impression and click events are not collected automatically; the implementation must send `decisioning.propositionDisplay` and `decisioning.propositionInteract` events and include the tracking token in each event payload.
+* Capping counters are keyed by the primary identity (namespace and value) that the Edge receives; the experience events and the decision requests must use the same primary identity, for example ECID for both, otherwise separate counters are created and the capping rule is not enforced.
 * Any duration chosen for Reset capping frequency cannot exceed 2 years (hard limit), meaning the corresponding number of months, weeks or days.
 * The frequency capping counter reset happens at 12am UTC, on the day that you defined or on the first day of the week/month when applicable; the week start day is Sunday.
 * After publishing a decision item, you will not be able to change the time period (monthly, weekly or daily) you selected for the frequency. You can still edit the frequency capping if the item has the Draft status and was never published before with frequency capping enabled.
@@ -117,6 +118,7 @@ For complete understanding, this information should be combined with the documen
 
 * `Profile estimates are unavailable`: occurs when rule parameters include data not in the profile such as context data, for example an eligibility rule that requires the current weather to be ≥80 degrees.
 * `capping counter not being correctly incremented`: for all capping events except decision event, the decision management feedback may not be automatically collected, which could result in the capping counter not being correctly incremented. To make sure each capping event is tracked and accounted for in the capping counter, ensure that the schema used to collect experience events includes the correct field group for that event. Detailed information on data collection is available in the Journey Optimizer Decision management documentation.
+* `capping rule not enforced although events are received`: the experience events and the decision requests use different primary identities, so separate capping counters are created. Use the same primary identity for both, for example ECID.
 
 **Examples:**
 

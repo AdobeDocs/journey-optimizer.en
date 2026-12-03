@@ -196,6 +196,8 @@ To set capping rules for the decision item, follow the steps detailed below.
     * [Decision management data collection](data-collection/data-collection.md)
     * [Configure data collection](data-collection/schema-requirement.md)
 
+    Capping counters are keyed by the primary identity (namespace and value) that the Edge receives. Use the same primary identity for the experience events you send and for the decision requests, for example ECID for both. If they differ, separate counters are created and the capping rule is not enforced.
+
     +++
 
     >[!IMPORTANT]
