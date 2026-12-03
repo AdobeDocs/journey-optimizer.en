@@ -90,7 +90,7 @@ For IANA naming, the identifiers are case-sensitive and must match the official 
 
 ## Set an execution frequency
 
-For **Email**, **Mobile message**, and **Push notification** actions, you can define a frequency at which the campaign's message should be sent. To do this, use the **[!UICONTROL Action triggers]** options in the campaign creation screen to specify if the campaign should be executed daily, weekly, or monthly.
+For **Email**, **Mobile message**, and **Push notification** actions, you can define a frequency at which the campaign's message should be sent. To do this, use the **[!UICONTROL Action triggers]** options in the **[!UICONTROL Schedule]** tab to specify if the campaign should be executed daily, weekly, or monthly.
 
 ![](assets/campaign-frequency.png)
 

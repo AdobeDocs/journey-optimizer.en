@@ -38,7 +38,7 @@ For complete understanding, this information should be combined with the documen
 **Guardrails:**
 
 * All archived campaigns are deleted on a rolling schedule 30 days after their last modified date.
-* The Archive action is available for all campaigns except Draft campaigns.
+* The Archive action is available for Completed and Stopped campaigns.
 * The Delete option is available for Draft campaigns only.
 * Available campaign types depend on your license agreement and your permissions.
 * Folders for journeys and campaigns are in limited availability.
