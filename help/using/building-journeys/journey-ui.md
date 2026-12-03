@@ -30,7 +30,7 @@ subfeature_v2: []
 
 ## Journey dashboard {#dashboard-jo}
 
-In the JOURNEY MANAGEMENT menu section, click **[!UICONTROL Journeys]**. Three dedicated tabs are available: **[!UICONTROL Overview]** (dashboard), **[!UICONTROL Browse]** (list and calendar), and **[!UICONTROL Folders view]** (organize journeys in folders).
+In the JOURNEY MANAGEMENT menu section, click **[!UICONTROL Journeys]**. Four dedicated tabs are available: **[!UICONTROL Overview]** (dashboard), **[!UICONTROL Browse]** (list of journeys), **[!UICONTROL Calendar]** (journey schedules), and **[!UICONTROL Journey fragments]** (reusable sets of activities, see [Journey Fragments](journey-fragments.md)).
 
 ### Journeys overview
 
@@ -61,7 +61,7 @@ Journey schedules are shown in the unified **[!UICONTROL Calendar]** menu with c
 
 ### Folders view {#journeys-folders}
 
-Open the journeys folder view with the **[!UICONTROL Show folders]** icon on the journey list, or use the **[!UICONTROL Folders view]** tab. [Learn how to work with folders](../start/search-filter-categorize.md#organize-folders)
+Open the journeys folder view with the **[!UICONTROL Show folders]** icon on the journey list. [Learn how to work with folders](../start/search-filter-categorize.md#organize-folders)
 
 ![](assets/folders-view-journeys.png)
 
