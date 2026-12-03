@@ -1,7 +1,7 @@
 ---
 solution: Journey Optimizer
 product: journey optimizer
-title: Get started with communication channels in [!DNL Adobe Journey Optimizer]
+title: Get started with channels in [!DNL Adobe Journey Optimizer]
 description: Learn how to work with [!DNL Adobe Journey Optimizer] communication channels.
 role: User
 level: Beginner

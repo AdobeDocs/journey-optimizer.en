@@ -317,8 +317,8 @@ nudge: yes
       + [IP warmup plan errors](using/configuration/ip-warmup-plan-errors.md)
       + [Custom channel, inbound action, and reporting dataset errors](using/configuration/channel-reporting-errors.md)
     + [Troubleshooting FAQ](using/start/troubleshooting.md)
-+ Communication channels {#channels}
-  + [Get started with communication channels](using/channels/gs-channels.md)
++ Channels {#channels}
+  + [Get started with channels](using/channels/gs-channels.md)
   + [Coworker for channels](using/channels/channels-coworker-skills.md)
   + {hide-from-toc} [Destinations channel](using/destinations/destinations.md)
   + Email channel {#email}
