@@ -65,6 +65,8 @@ Here are the actions you can perform using audiences' enrichment attributes:
 
     ![](assets/audience-enrichment-attribute-perso.png){width="70%" zoomable="yes"}
 
+* **Set custom action parameters** in journeys by adding enrichment attributes from the targeted audience in the advanced expression editor. [Learn how to use custom actions](../building-journeys/using-custom-actions.md).
+
 ## Add enrichment attributes from audience composition to a Field Group {#field-group}
 
 To use enrichment attributes from audiences created using composition workflows, ensure that they are added to a Field Group within the built-in [Adobe Experience Platform data source](../datasource/adobe-experience-platform-data-source.md).

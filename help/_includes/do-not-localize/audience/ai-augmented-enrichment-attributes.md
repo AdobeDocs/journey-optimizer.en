@@ -15,6 +15,7 @@ For complete understanding, this information should be combined with the documen
 
 * Create multiple paths in a journey based on rules that leverage the targeted audience's enrichment attributes, by targeting the audience with a Read audience activity and creating rules in an Optimize activity.
 * Personalize messages in journeys or campaigns by adding enrichment attributes from the targeted audience in the personalization editor.
+* Set custom action parameters in journeys by adding enrichment attributes from the targeted audience in the advanced expression editor.
 * Add enrichment attributes from audiences created using composition workflows to a Field Group within the built-in Adobe Experience Platform data source.
 * Check why a custom-upload enrichment attribute is unavailable in a journey.
 
