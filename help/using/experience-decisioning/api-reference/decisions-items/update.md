@@ -34,65 +34,109 @@ level_v2:
 ---
 # Update a decision item {#update-decision-items}
 
-You can modify or update a decision item by making a PATCH request to the Offer Library API.
+You can update a decision item by making a PUT request to the DPS offer item API. The request body must contain the complete decision item, not only the attributes that you change.
 
-For more information on JSON Patch, including available operations, see the official [JSON Patch documentation](https://jsonpatch.com/).
+>[!IMPORTANT]
+>
+>Use PUT for general item attribute updates, including changes to attributes used in collection filters. PATCH is limited to selected supported fields and is not a general replacement for PUT. Migrating from PATCH requires replacing the JSON Patch operations array with the full item JSON object; changing only the HTTP method is not sufficient.
 
 **API format**
 
 ```http
-PATCH /{ENDPOINT_PATH}/offer-items/{ID}
+PUT {ENDPOINT_PATH}/offer-items/{ID}
 ```
 
 | Parameter | Description | Example |
 | --------- | ----------- | ------- |
 | `{ENDPOINT_PATH}` | The endpoint path for persistence APIs. | `https://platform.adobe.io/data/core/dps` |
-| `{ID}` | The id of the entity you wish to update. | `offerItem1234` |
+| `{ID}` | The id of the decision item to update. It must match the `id` and `itemID` values in the request body. | `offerItem1234` |
+
+To update a decision item, follow these steps:
+
+1. Retrieve the decision item with a GET request. Learn more in [Lookup a decision item](lookup.md). Check that GET succeeded before preparing the PUT request.
+
+1. Copy the returned payload and change only the attributes that you need to update. Keep all the other attributes and settings as returned, including the tenant-specific attributes.
+
+   * Do not change the `id`, `_experience.decisioning.decisionitem.itemID`, and `_experience.decisioning.decisionitem.itemCatalogID` values. Use the existing `itemCatalogID`; do not move the item to another catalog as part of this update.
+   * The `etag`, `created`, `modified`, `createdBy`, and `lastModifiedBy` fields are optional. You can keep them as returned by the GET request.
+
+1. Send the complete payload in a PUT request to the same decision item id.
+
+1. Retrieve the decision item again with a GET request to check the update.
 
 **Request**
 
+Use the returned item as the starting point; do not replace a real item's configuration with the example below. For example, an update to a tenant-specific attribute must retain the existing eligibility rule, lifecycle status, priority, and any other configured properties.
+
+The following sample is adapted from a full item payload. Replace all placeholder values, use the actual tenant namespace from GET instead of `_<imsOrg>`, and retain any additional properties present on your item. The sample is not a minimal-payload specification.
+
 ```shell
-curl -X PATCH 'https://platform.adobe.io/data/core/dps/offer-items/offerItem1234' \
+curl -X PUT 'https://platform.adobe.io/data/core/dps/offer-items/offerItem1234' \
 -H 'Content-Type: application/json' \
--H 'Authorization: Bearer  {ACCESS_TOKEN}' \
+-H 'Accept: application/json' \
+-H 'Authorization: Bearer {ACCESS_TOKEN}' \
 -H 'x-api-key: {API_KEY}' \
 -H 'x-gw-ims-org-id: {IMS_ORG}' \
 -H 'x-sandbox-name: {SANDBOX_NAME}' \
 -H 'x-schema-id: {SCHEMA_ID}' \
--d '[
-    {
-        "op": "replace",
-        "path": "/_experience/decisioning/decisionitem/itemName",
-        "value": "Updated offer item"
+-H 'x-request-id: {REQUEST_ID}' \
+-d '{
+    "id": "offerItem1234",
+    "created": "2026-11-24T00:30:14.874Z",
+    "modified": "2026-12-03T06:45:03.462Z",
+    "etag": 5,
+    "schemas": [
+        "{SCHEMA_ID}"
+    ],
+    "createdBy": "{CREATED_BY}",
+    "lastModifiedBy": "{MODIFIED_BY}",
+    "_experience": {
+        "decisioning": {
+            "decisionitem": {
+                "itemCatalogID": "itemCatalog1234",
+                "itemConstraints": {
+                    "description": "",
+                    "eligibilityRule": "rule1234",
+                    "profileConstraintType": "eligibilityRule"
+                },
+                "itemDescription": "",
+                "itemID": "offerItem1234",
+                "itemLabels": [],
+                "itemName": "Example decision item",
+                "itemPriority": 4,
+                "itemTags": [],
+                "itemTagDetails": [],
+                "itemCalendarConstraints": {}
+            },
+            "offeritem": {
+                "aemContentReferencesMap": {},
+                "lifecycleStatus": "approved",
+                "fCapConstraintsLastIndex": 0,
+                "frequencyCappingConstraints": []
+            }
+        }
     },
-    {
-        "op": "replace",
-        "path": "/_experience/decisioning/decisionitem/itemDescription",
-        "value": "Updated offer item description"
+    "_<imsOrg>": {
+        "year": 2,
+        "pets": "cat"
     }
-]'
+}'
 ```
 
-| Parameter | Description |
-| --------- | ----------- |
-| `value` | The new value you want to update your parameter with. |
-| `path` | The path of the parameter to be updated. |
-| `op` | The type of operation to be performed. Operations include: `add`, `replace`, `remove`, `copy` and `test`. |
+`Content-Type` is `application/json`, and the request body is a complete JSON object, not a JSON Patch array. Supply a new trace identifier for `{REQUEST_ID}`.
+
+If you retain the optional metadata fields, use the actual values returned by GET, not the illustrative timestamps or `etag` above. An empty array or object in this sample does not mean you should clear an existing configuration.
 
 **Response**
 
-A successful response returns the details of the updated item, including the id. You can use the id in later steps to update or delete your decision item.
+A successful response returns the HTTP status 200 and a summary of the update, not the complete decision item. The example below shows some of the returned fields.
 
 ```json
 {
-    "etag": 2,
-    "createdBy": "{CREATED_BY}",
-    "lastModifiedBy": "{MODIFIED_BY}",
-    "id": "{ID}",
+    "id": "offerItem1234",
     "sandboxId": "{SANDBOX_ID}",
-    "createdDate": "2023-05-31T15:09:11.771Z",
-    "lastModifiedDate": "2023-05-31T15:09:11.771Z",
-    "createdByClientId": "{CREATED_CLIENT_ID}",
-    "lastModifiedByClientId": "{MODIFIED_CLIENT_ID}"
+    "etag": 6
 }
 ```
+
+The `etag` values are illustrative; use the values returned by the API. This example does not establish a concurrency-control mechanism or guarantee a particular version increment. To retrieve the complete updated item, repeat the GET by ID request.
