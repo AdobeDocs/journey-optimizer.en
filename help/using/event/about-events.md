@@ -64,7 +64,7 @@ Event configuration is **mandatory** and must be performed by a Data Engineer or
 
 >[!IMPORTANT]
 >
->* Before configuring events, make sure you have: the **Journey Optimizer Administrator** or **Data Engineer** role, an XDM schema with **Real-Time Customer Profile** enabled, an active streaming endpoint, and access to the correct sandbox. 
+>* Before configuring events, make sure you have: the **Journey Optimizer Administrator** or **Data Engineer** role, an XDM ExperienceEvent schema, an active streaming endpoint, and access to the correct sandbox. 
 >
 >* For event requirements and limitations (streaming, Query Service, batch ingestion), see [Journey guardrails - Events](../start/guardrails.md#events-g).
 
@@ -90,7 +90,7 @@ You can configure three types of events: **Unitary events**, **Business events**
 
 **Unitary** events are linked to a person. They relate to the behavior of a person (for example, a person bought a product, visited a shop, exited a website, etc.) or something happening linked to a person (for example, a person reached 10,000 loyalty points). This is what [!DNL Journey Optimizer] will listen to in journeys to orchestrate the best next actions. Unitary events can be rule-based or system generated. [Learn how to create a unitary event](../event/about-creating.md).
 
-**Schema requirement:** An XDM ExperienceEvent schema with a person-based primary identity and **Real-Time Customer Profile** enabled.
+**Schema requirement:** An XDM ExperienceEvent schema with a person-based primary identity. Enabling the schema and dataset for **Real-Time Customer Profile** is not required to trigger a journey. It is required only to store the event data in Real-Time Customer Profile, for example to use it for segmentation, profile lookups, or profile attributes. [Learn more](../event/experience-event-schema.md)
 
 **Example:** A customer adds items to their cart and closes the browser. A cart-abandoned event fires, the profile enters the journey in real time, and receives a recovery email one hour later.
 
@@ -156,7 +156,7 @@ For **unitary** events, there are two types of event ID:
 >* Events inserted via **Query Service**
 >* Events from internal [!DNL Journey Optimizer] datasets (Message Feedback, Email Tracking, and similar)
 >
->If you cannot get streamed events, build an audience based on those events and use a **Read Audience** activity instead. To use events for segmentation only, enable the dataset for **Real-Time Customer Profile**.
+>If you cannot get streamed events, build an audience based on those events and use a **Read Audience** activity instead. This data does not necessarily need to go to Real-Time Customer Profile. To use the events for segmentation, enable the dataset for **Real-Time Customer Profile**.
 
 ## How to choose {#choose-event-type}
 
@@ -196,9 +196,11 @@ Use this summary to plan your implementation before configuring events.
 
 ## How events reach Journey Optimizer {#data-cycle}
 
-Events must be sent to [!DNL Journey Optimizer] as POST calls through [Adobe Experience Platform Streaming Ingestion APIs](https://experienceleague.adobe.com/docs/experience-platform/xdm/api/getting-started.html){target="_blank"}. The payload must follow XDM formatting, and the event schema must have **Real-Time Customer Profile** enabled.
+Events must be sent to [!DNL Journey Optimizer] as POST calls through [Adobe Experience Platform Streaming Ingestion APIs](https://experienceleague.adobe.com/docs/experience-platform/xdm/api/getting-started.html){target="_blank"}. The payload must follow XDM formatting.
 
 Both authenticated and unauthenticated streaming modes are supported. Batch-ingested events and events from internal [!DNL Journey Optimizer] datasets (message feedback, email tracking, and similar) cannot be used to trigger journeys — use a **Read Audience** activity instead for those use cases.
+
+After arriving through Streaming Ingestion APIs, events flow into an internal service called Pipeline and then into Adobe Experience Platform. If the event schema has the Real-Time Customer Profile flag enabled and the dataset also has the Real-Time Customer Profile flag, the event also flows into Real-Time Customer Profile. Profile enablement is optional: it only determines whether the event data is stored in Real-Time Customer Profile. It does not affect whether the event can trigger a journey.
 
 ## Event duplication handling {#event-duplication}
 
@@ -276,7 +278,6 @@ No — only streamed events can trigger journeys. For batch data, build an audie
 
 **My journey is not triggering — what should I check?**
 
-* Verify that your event schema has **Real-Time Customer Profile** enabled.
 * Confirm that events are streamed — batch-ingested events cannot trigger journeys.
 * For rule-based events, verify that the rule condition matches the incoming payload fields.
 * Check that the journey is in **Live** status and that the profile meets any entry conditions.
@@ -290,7 +291,7 @@ No — only streamed events can trigger journeys. For batch data, build an audie
 
 >[!TIP]
 >
->If your journey is not triggering, verify that your event schema has **Real-Time Customer Profile** enabled and that events are streamed — batch-ingested events cannot trigger journeys.
+>If your journey is not triggering, verify that events are streamed — batch-ingested events cannot trigger journeys.
 
 ## How-to videos {#video}
 
