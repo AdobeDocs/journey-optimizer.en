@@ -1,8 +1,8 @@
 ---
 solution: Journey Optimizer
 product: journey optimizer
-title: Use and configure deep links in email and SMS messages
-description: Learn how to add deep links to email and SMS content and how to implement deep link handling in iOS and Android apps.
+title: Use and configure deep links in email and mobile messages
+description: Learn how to add deep links to email and mobile message content and how to implement deep link handling in iOS and Android apps.
 feature: Email, SMS
 topic: Content Management
 role: User, Developer
