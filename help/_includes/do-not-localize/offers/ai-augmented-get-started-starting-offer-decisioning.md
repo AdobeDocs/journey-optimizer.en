@@ -73,6 +73,7 @@ For complete understanding, this information should be combined with the documen
 
 * If you are using the new Decisioning capability: [Get started with Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
 * If you are not sure which capability you are using: [Compare Decision management and Decisioning](/help/using/experience-decisioning/gs-decision.md)
+* If you are ready to move to Decisioning: [Benefits of migrating to Decisioning](/help/using/experience-decisioning/migrate-to-decisioning.md)
 * To personalize web content with decision policies: [Learn how to use decision policies](/help/using/experience-decisioning/use-decision-policy.md)
 * For the Offer Library: [Offer Library user interface](/help/using/offers/get-started/user-interface.md)
 * To learn more about managing Journey Optimizer users and permissions: [Manage users and roles](/help/using/administration/permissions.md)
@@ -89,4 +90,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: a25c85bf -->
+<!-- ai-section-version: 1 | source-hash: f6eaecf0 -->

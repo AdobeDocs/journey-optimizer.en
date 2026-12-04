@@ -66,6 +66,8 @@ These decision items are seamlessly integrated into messages and experiences acr
 
 ➡️ An end-to-end use case showing how to create decisions and use them in content experiments with the code-based experience channel is presented in [this section](experience-decisioning-uc.md).
 
+➡️ Coming from Decision management? See the [benefits of migrating to Decisioning](migrate-to-decisioning.md).
+
 ### Decisioning process {#process}
 
 The chart below shows the five phases of setting up Decisioning, from defining your components to inserting a decision policy in your content. Check the prerequisites below, then follow the key steps to work through these phases.

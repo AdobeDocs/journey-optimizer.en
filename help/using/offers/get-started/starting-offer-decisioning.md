@@ -53,6 +53,8 @@ topic_v2:
 >This page covers getting started with the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Get started with Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 >
 >Not sure which capability you are using? [Compare Decision management and Decisioning](../../experience-decisioning/gs-decision.md).
+>
+>Ready to move to Decisioning? Learn about the [benefits of migrating to Decisioning](../../experience-decisioning/migrate-to-decisioning.md).
 
 >[!NOTE]
 >

@@ -60,9 +60,13 @@ topic_v2:
 
 ## What is Decisioning? {#what-is-decisioning}
 
-Journey Optimizer Decisioning is an expansion of decisioning functionality that lays the groundwork for decisioning on other objects (like journeys) in the future. This new capability unifies key workflow concepts for streamlined authoring and management, introduces experimentation into decisioning, and shifts decisioning items into a schema-based approach for dynamic item rendering.
+Journey Optimizer Decisioning is an expansion of decisioning functionality. This new capability unifies key workflow concepts for streamlined authoring and management, introduces experimentation into decisioning, and shifts decisioning items into a schema-based approach for dynamic item rendering.
 
 The next generation decisioning framework and feature set in Adobe Journey Optimizer allows brands to use available data, intelligence, and the context of a customer to determine the best experience for each customer to optimize business value. [Learn more](gs-experience-decisioning.md)
+
+>[!AVAILABILITY]
+>
+>Decisioning requires the **Decisioning** add-on. Users need a Decisioning-related role, such as Decision managers, to access it. [Learn how to assign the Decision managers role](gs-experience-decisioning.md#prerequisites)
 
 ## Why migrate to Decisioning? {#why-migrate}
 
@@ -72,7 +76,7 @@ Decisioning offers significant capabilities and benefits over the legacy Decisio
 
 * **Custom metrics**: Ability to use custom optimization metrics for AI models. This provides reporting interoperability with [Customer Journey Analytics](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-overview/cja-overview){target="_blank"}, standardizes reporting across both platforms, and improves data consistency and reliability. The seamless integration provides a clearer view of performance metrics and adds new capabilities such as creating simple metrics, publishing audiences, asking ad-hoc questions using Insight Builder, and scheduling reports.
 
-* **Lift measurement**: Ability to visualize explore vs exploit traffic in AI models. This enables marketers and data scientists to quantify how AI exploration improves long-term model performance and discoverability of new winning offers. Transparency into traffic allocation builds trust in AI decisions and empowers teams to optimize for both learning and performance over time. [Learn more](ranking/auto-optimization-model.md#lift)
+* **Lift measurement**: Ability to visualize explore vs exploit traffic in AI models. This enables marketers and data scientists to quantify how AI exploration improves long-term model performance and discoverability of new winning offers. Transparency into traffic allocation builds trust in AI decisions and empowers teams to optimize for both learning and performance over time. [Learn more](../reports/campaign-global-report-cja-code.md#conversion-rate)
 
 * **AI formula builder**: Ability to apply AI model score outputs to existing formula capabilities. This empowers marketers to seamlessly combine AI outputs with deterministic rules and weights for more nuanced optimization strategies, increasing control and flexibility while still leveraging machine-learning intelligence. [Learn more](ranking/ranking-formulas.md)
 
@@ -140,23 +144,25 @@ Key benefits of Decisioning:
     * Reduced operational dependency between teams
     * Cleaner governance boundaries
 
-### Upcoming capabilities
+### Related optimization capabilities
 
-* **Channel decisioning**: Ability to use decision logic to determine the best channel for engagement (e.g., email vs. push vs. web), rather than just the best offer within a single channel. This enhances customer experience by optimizing where a message is delivered, not just what is delivered.
+Journey Optimizer also provides the following optimization capabilities. Each one has its own availability and its own documentation.
 
-* **Message optimization**: Ability to use AI or rule-based approaches to optimize message content for each profile, improving engagement and conversion outcomes. This enables marketers to tailor tone, imagery, and layout dynamically based on audience attributes and performance data.
+* **Channel optimization (Limited Availability)**: Add several outbound channels (Email, Push, and Mobile message) to one journey or campaign action. Journey Optimizer delivers through the best channel for each customer, using manual ranking, customer preference, or AI model-based ranking. [Learn more](../building-journeys/channel-optimization.md)
 
-* **Journey path optimization**: Ability to determine which journey path a profile should follow, based on experimental results, real-time context, rules, and/or propensity to convert. This allows teams to intelligently route profiles through the optimal journey branch, ensuring the right cadence and content for each user.
+* **Content optimization**: Deliver the best-performing content with targeting, experimentation, or both, in campaigns and journeys. Creating targeting rules from the **[!UICONTROL Rules]** menu is in Limited Availability. [Learn more](../content-management/gs-message-optimization.md)
 
-* **Journey decisioning**: Ability to arbitrate between multiple journeys when a profile qualifies for more than one, ensuring the most valuable or relevant journey is selected. This prevents message conflicts and over-messaging by ranking and selecting the highest-priority journey for each profile.
+* **Journey path optimization**: Use the **[!UICONTROL Optimize]** activity to create journey paths based on experimentation, targeting rules, or conditions. Path experimentation and path targeting are in General Availability. [Learn more](../building-journeys/optimize.md)
+
+* **Journey arbitration (Limited Availability)**: Rank journeys with formulas or AI models when a profile qualifies for more journeys than your caps allow. Ranking formulas and AI models require the **Decisioning** add-on. Learn more about [ranking journeys with formulas](../conflict-prioritization/journey-ranking-formulas.md) and [ranking journeys with AI models](../conflict-prioritization/journey-ai-models.md).
 
 ### Additional features
 
-* **Policy enforcement**: Business user empowerment to use features like [Data Usage Labeling & Enforcement (DULE)](https://experienceleague.adobe.com/en/docs/experience-platform/data-governance/labels/overview){target="_blank"} and [Consent](../action/consent.md) within Decisioning, enabling privacy shield protection across the decisioning workflow. This ensures decisions automatically respect data usage policies and customer consent preferences.
+* **Policy enforcement**: Business user empowerment to use features like [Data Usage Labeling & Enforcement (DULE)](https://experienceleague.adobe.com/en/docs/experience-platform/data-governance/labels/overview){target="_blank"} and [Consent](../action/consent.md) within Decisioning, enabling privacy shield protection across the decisioning workflow. This ensures decisions automatically respect data usage policies and customer consent preferences. Consent policies are only available to organizations with the Adobe Healthcare Shield or Privacy and Security Shield add-on.
 
 * **Native messaging channel support**: Integrated messaging and decisioning within a single framework across multiple channels: [Code-based experience](../code-based/get-started-code-based.md), [Web](../web/get-started-web.md), [Email](../email/get-started-email.md), [Mobile message](../mobile/get-started-mobile.md), [Push notifications](../push/get-started-push.md), [Custom channels](../custom-channel/get-started-custom-channel.md), and [Direct mail](../direct-mail/get-started-direct-mail.md). Intuitive UI support allows users to insert decisioning components directly in message authoring workflows.
 
-* **Experience Platform dataset lookup**: Ability to upload and reference [Adobe Experience Platform datasets](https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/overview){target="_blank"} directly within offer selection rules, ranking, and personalized offer content. This expands flexibility for personalization and targeting by allowing decision logic to use dynamic external data sources. [Learn more](../data/lookup-aep-data.md)
+* **Experience Platform dataset lookup (Limited Availability)**: Ability to upload and reference [Adobe Experience Platform datasets](https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/overview){target="_blank"} directly within offer selection rules, ranking, and personalized offer content. This expands flexibility for personalization and targeting by allowing decision logic to use dynamic external data sources. [Learn more](../data/lookup-aep-data.md)
 
 * **Scalability & performance**: Architectural enhancement that moves decision computation from the hub to the edge, significantly reducing latency and improving throughput for high-traffic use cases.
 

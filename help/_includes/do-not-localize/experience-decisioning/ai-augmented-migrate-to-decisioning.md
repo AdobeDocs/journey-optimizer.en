@@ -16,13 +16,13 @@ For complete understanding, this information should be combined with the documen
 * Decide whether to migrate from Decision management to Decisioning.
 * Identify the capabilities and benefits that Decisioning offers over legacy Decision management.
 * Understand how decision updates reach live campaigns and journeys in Decisioning compared with legacy Decision management.
-* Distinguish the capabilities that the page lists as upcoming from the other capabilities of Decisioning.
+* Find the related Journey Optimizer optimization capabilities and their availability (Limited Availability or General Availability).
 * Compare Decision management and Decisioning on concrete use cases, such as multi-placement strategy, dynamic AI ranking, or real-time inventory.
 * Find out what the Migration Tooling APIs are for and where their complete API documentation is.
 
 **Glossary:**
 
-* **Journey Optimizer Decisioning** *(product-specific)*: an expansion of decisioning functionality that lays the groundwork for decisioning on other objects (like journeys) in the future; it unifies key workflow concepts for streamlined authoring and management, introduces experimentation into decisioning, and shifts decisioning items into a schema-based approach for dynamic item rendering. The page adds that the next generation decisioning framework and feature set in Adobe Journey Optimizer allows brands to use available data, intelligence, and the context of a customer to determine the best experience for each customer to optimize business value.
+* **Journey Optimizer Decisioning** *(product-specific)*: an expansion of decisioning functionality; it unifies key workflow concepts for streamlined authoring and management, introduces experimentation into decisioning, and shifts decisioning items into a schema-based approach for dynamic item rendering. The page adds that the next generation decisioning framework and feature set in Adobe Journey Optimizer allows brands to use available data, intelligence, and the context of a customer to determine the best experience for each customer to optimize business value.
 * **Decision management** *(product-specific)*: the legacy framework that the page compares Decisioning with.
 * **Decisioning package** *(product-specific)*: with legacy Decision management in a campaign or journey, the decisioning package is cached at publish time; the cached version includes eligibility rules, ranking logic, offer collections, included offers. Impact of post-publish changes: updates to rules, ranking, collections, or included offers are not reflected in the live execution, and the campaign or journey must be republished to use updated decision logic, so decision logic and execution assets become tightly coupled at publish time.
 * **Activation-based updates** *(product-specific)*: dynamic, activation-based decision management that removes the need to republish journeys or campaigns when decision logic changes. Campaigns and journeys reference the most recently activated decisioning entities, and once a decisioning change is activated, it is automatically respected in all referencing campaigns and journeys.
@@ -37,14 +37,14 @@ For complete understanding, this information should be combined with the documen
 * **Schema-based item catalog management** *(product-specific)*: ability to define and manage decision items directly to schema-linked datasets, which enables dynamic updates and simplified governance.
 * **Location-agnostic decisioning** *(product-specific)*: ability to make decision logic reusable across placements/locations, decoupling decision selection from delivery, so that a single decision model can power multiple placements or surfaces (for example, web, app, email).
 * **Reusable content fragments** *(product-specific)*: ability to define JSON or HTML content blocks (for example, titles, headers, footers, CTAs) once and reference them within multiple offer objects.
-* **Policy enforcement** *(product-specific)*: business user empowerment to use features like Data Usage Labeling & Enforcement (DULE) and Consent within Decisioning, enabling privacy shield protection across the decisioning workflow.
+* **Policy enforcement** *(product-specific)*: business user empowerment to use features like Data Usage Labeling & Enforcement (DULE) and Consent within Decisioning, enabling privacy shield protection across the decisioning workflow; consent policies are only available to organizations with the Adobe Healthcare Shield or Privacy and Security Shield add-on.
 * **Native messaging channel support** *(product-specific)*: integrated messaging and decisioning within a single framework across multiple channels, with UI support that allows users to insert decisioning components directly in message authoring workflows.
-* **Experience Platform dataset lookup** *(product-specific)*: ability to upload and reference Adobe Experience Platform datasets directly within offer selection rules, ranking, and personalized offer content.
+* **Experience Platform dataset lookup** *(product-specific)*: Limited Availability; ability to upload and reference Adobe Experience Platform datasets directly within offer selection rules, ranking, and personalized offer content.
 * **Scalability & performance** *(product-specific)*: architectural enhancement that moves decision computation from the hub to the edge, significantly reducing latency and improving throughput for high-traffic use cases.
-* **Channel decisioning** *(product-specific)*: listed under Upcoming capabilities; ability to use decision logic to determine the best channel for engagement (for example, email vs. push vs. web), rather than just the best offer within a single channel.
-* **Message optimization** *(product-specific)*: listed under Upcoming capabilities; ability to use AI or rule-based approaches to optimize message content for each profile.
-* **Journey path optimization** *(product-specific)*: listed under Upcoming capabilities; ability to determine which journey path a profile should follow, based on experimental results, real-time context, rules, and/or propensity to convert.
-* **Journey decisioning** *(product-specific)*: listed under Upcoming capabilities; ability to arbitrate between multiple journeys when a profile qualifies for more than one, so that the most valuable or relevant journey is selected.
+* **Channel optimization** *(product-specific)*: Limited Availability; ability to add several outbound channels (Email, Push, and Mobile message) to one journey or campaign action, so that Journey Optimizer delivers through the best channel for each customer, using manual ranking, customer preference, or AI model-based ranking.
+* **Content optimization** *(product-specific)*: ability to deliver the best-performing content with targeting, experimentation, or both, in campaigns and journeys; creating targeting rules from the Rules menu is in Limited Availability.
+* **Journey path optimization** *(product-specific)*: ability to use the Optimize activity to create journey paths based on experimentation, targeting rules, or conditions; path experimentation and path targeting are in General Availability.
+* **Journey arbitration** *(product-specific)*: Limited Availability; ability to rank journeys with formulas or AI models when a profile qualifies for more journeys than the caps allow; ranking formulas and AI models require the Decisioning add-on.
 * **Migration Tooling APIs** *(product-specific)*: a comprehensive set of APIs available to migrate Decision management entities to Decisioning; they enable seamless migration between sandboxes with automated dependency resolution and rollback capabilities, and allow you to analyze dependencies between source and target sandboxes, migrate at different scopes (sandbox, offer, or decision level), and rollback migrations if issues are discovered.
 
 **Applicability:**
@@ -52,6 +52,8 @@ For complete understanding, this information should be combined with the documen
 * With legacy Decision management, the impact of post-publish changes described in the Decisioning package entry applies to scheduled or recurring campaigns, triggered campaigns, and real-time journeys.
 * With Decisioning, caching at publish time does not apply (the page states "Not applicable—no caching at publish time").
 * Native messaging channel support applies to Code-based experience, Web, Email, Mobile message, Push notifications, Custom channels, and Direct mail.
+* Channel optimization applies to Email, Push, and Mobile message.
+* Decisioning requires the Decisioning add-on. Users need a Decisioning-related role, such as Decision managers, to access it.
 
 **Terminology:**
 
@@ -65,8 +67,8 @@ For complete understanding, this information should be combined with the documen
 * Do not confuse: "Decision management" (the legacy framework) ≠ "Decisioning" (Journey Optimizer Decisioning).
 * Do not confuse: "publish" and "republish" (the campaign and journey publishing lifecycle) ≠ "activate" and "activation" (the decisioning lifecycle).
 * Do not confuse: "Sandbox copy" ≠ "Migration Tooling APIs".
-* Do not confuse: "Channel decisioning" (listed under Upcoming capabilities) ≠ "Native messaging channel support".
-* Do not confuse: "Journey decisioning" ≠ "Journey path optimization" (both listed under Upcoming capabilities).
+* Do not confuse: "Channel optimization" ≠ "Native messaging channel support".
+* Do not confuse: "Journey arbitration" ≠ "Journey path optimization".
 
 **FAQ:**
 
@@ -75,7 +77,8 @@ For complete understanding, this information should be combined with the documen
 * **What are the key benefits of Decisioning?** The page names No republishing required, Real-time optimization, Operational agility, Reduced risk of outdated offers, and Decoupled decisioning and execution. It also lists capabilities under AI and machine learning capabilities, Experimentation, Enhanced reporting, and Operational efficiency.
 * **What can the Migration Tooling APIs do?** They allow you to analyze dependencies between source and target sandboxes, migrate at different scopes (sandbox, offer, or decision level), and rollback migrations if issues are discovered.
 * **Which channels are listed under Native messaging channel support?** Code-based experience, Web, Email, Mobile message, Push notifications, Custom channels, and Direct mail.
-* **Which capabilities does the page list as upcoming?** Channel decisioning, Message optimization, Journey path optimization, and Journey decisioning.
+* **Which related optimization capabilities does the page list?** Channel optimization (Limited Availability), Content optimization (creating targeting rules from the Rules menu is in Limited Availability), Journey path optimization (path experimentation and path targeting are in General Availability), and Journey arbitration (Limited Availability).
+* **What does Decisioning require?** The Decisioning add-on and a Decisioning-related role, such as Decision managers.
 
 **Examples:**
 
@@ -93,7 +96,7 @@ For complete understanding, this information should be combined with the documen
 **Related pages:**
 
 * To get started with Decisioning, the next generation decisioning framework and feature set in Adobe Journey Optimizer: [Get started with Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
-* To learn more about lift measurement in AI models: [Auto-optimization models](/help/using/experience-decisioning/ranking/auto-optimization-model.md)
+* To learn more about lift measurement in AI models: [Campaign report](/help/using/reports/campaign-global-report-cja-code.md)
 * To learn more about the AI formula builder: [Ranking formulas](/help/using/experience-decisioning/ranking/ranking-formulas.md)
 * To learn more about the decisioning dashboard described under Enhanced reporting: [Report on Decisioning](/help/using/experience-decisioning/cja-reporting.md)
 * To learn more about copying objects between sandboxes: [Copy Journey Optimizer objects between sandboxes](/help/using/configuration/copy-objects-to-sandbox.md)
@@ -111,12 +114,17 @@ For complete understanding, this information should be combined with the documen
 * For the Direct mail channel listed under Native messaging channel support: [Direct mail](/help/using/direct-mail/get-started-direct-mail.md)
 * To upload and reference Adobe Experience Platform datasets within offer selection rules, ranking, and personalized offer content: [Use Adobe Experience Platform data](/help/using/data/lookup-aep-data.md)
 * For complete API documentation of the Migration Tooling APIs, including authentication, endpoints, request/response examples, and step-by-step workflows: [Decisioning Migration API](/help/using/experience-decisioning/decisioning-migration-api.md)
+* For Channel optimization: [Channel optimization](/help/using/building-journeys/channel-optimization.md)
+* For Content optimization: [Get started with content optimization](/help/using/content-management/gs-message-optimization.md)
+* For Journey path optimization: [Get started with the Optimize activity](/help/using/building-journeys/optimize.md)
+* For Journey arbitration with formulas: [Use formulas to rank journeys](/help/using/conflict-prioritization/journey-ranking-formulas.md)
+* For Journey arbitration with AI models: [Use AI models to rank journeys](/help/using/conflict-prioritization/journey-ai-models.md)
 * For Decisioning guardrails and limitations: [Decisioning guardrails and limitations](/help/using/experience-decisioning/decisioning-guardrails.md)
 * For frequently asked questions about Decisioning: [Decisioning FAQ](/help/using/experience-decisioning/decisioning-faq.md)
 
 **Personas:**
 
-* **marketer:** Can update decision rules, modify ranking methods, adjust collections, and add or remove decision items in Decisioning without coordinating campaign or journey republish cycles. Can run controlled experiments on creative, eligibility, and ranking logic, and combine AI outputs with deterministic rules and weights. Can define JSON or HTML content blocks once, reference them within multiple offer objects, and insert decisioning components directly in message authoring workflows. The page states that Channel decisioning, Message optimization, Journey path optimization, and Journey decisioning are listed under Upcoming capabilities. Where: "Why migrate to Decisioning?".
+* **marketer:** Can update decision rules, modify ranking methods, adjust collections, and add or remove decision items in Decisioning without coordinating campaign or journey republish cycles. Can run controlled experiments on creative, eligibility, and ranking logic, and combine AI outputs with deterministic rules and weights. Can define JSON or HTML content blocks once, reference them within multiple offer objects, and insert decisioning components directly in message authoring workflows. The page lists the related optimization capabilities (Channel optimization, Content optimization, Journey path optimization, and Journey arbitration) with their availability. Where: "Why migrate to Decisioning?".
 
 **Onboarding:**
 
@@ -128,4 +136,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 4e1d70e8 -->
+<!-- ai-section-version: 1 | source-hash: c6ffc699 -->

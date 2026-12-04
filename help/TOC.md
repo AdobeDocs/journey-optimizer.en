@@ -723,14 +723,14 @@ nudge: yes
   + Decisioning {#experience-decisioning}
     + [Get started with Decisioning](using/experience-decisioning/gs-experience-decisioning.md)
     + [How Decisioning works](using/experience-decisioning/how-decisioning-works.md)
+    + Migrate to Decisioning {#migrate-to-decisioning}
+      + [Benefits of migrating to Decisioning](using/experience-decisioning/migrate-to-decisioning.md)
+      + [Decisioning Migration API](using/experience-decisioning/decisioning-migration-api.md)
     + [Coworker for Decisioning](using/experience-decisioning/experience-decisioning-coworker-skills.md)
     + [Decisioning guardrails & limitations](using/experience-decisioning/decisioning-guardrails.md)
     + [Decisioning activation and runtime behavior](using/experience-decisioning/activation-runtime-behavior.md)
     + [Decisioning FAQ](using/experience-decisioning/decisioning-faq.md)
     + [Understand and troubleshoot item selection](using/experience-decisioning/decisioning-troubleshooting.md)
-    + Migrate to Decisioning {#migrate-to-decisioning}
-      + [Benefits of migrating to Decisioning](using/experience-decisioning/migrate-to-decisioning.md)
-      + [Decisioning Migration API](using/experience-decisioning/decisioning-migration-api.md)
     + API reference {#experience-decisioning-api-reference}
       + {hide-from-toc} [API reference](/help/rp_landing_pages/experience-decisioning-api-reference-landing-page.md)
       + [Get started with Decisioning APIs](using/experience-decisioning/api-reference/getting-started.md)
