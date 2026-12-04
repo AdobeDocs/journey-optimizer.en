@@ -39,7 +39,7 @@ For complete understanding, this information should be combined with the documen
 
 * To create profiles, you first need to create a schema and a dataset into which the profiles are imported.
 * When creating the schema, make sure you add the Profile test details field group.
-* To create test profiles via API calls, you must use a Profile schema that contains the Profile test details field group.
+* To create test profiles via API calls, you must use a Profile-enabled schema that contains the Profile test details field group.
 * When creating or replacing a dataset for test profile ingestion, ensure that the schema has the correct identity descriptor applied to the primary identity field (for example, `/personID`) for the intended namespace.
 
 **Terminology:**
