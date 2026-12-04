@@ -61,7 +61,7 @@ To configure a data source, follow the steps below:
 
     ![](assets/journey18.png)
 
-1. Then you can either add field groups to the built-in data source (see [this page](../datasource/adobe-experience-platform-data-source.md)) or create a new external data source (see [this page](../datasource/external-data-sources.md)) and associated field groups (see [this page](../datasource/configure-data-sources.md#define-field-groups)).
+1. Then you can either add field groups to the built-in data source (see [this page](../datasource/adobe-experience-platform-data-source.md)) or create a new external data source (see [this page](../datasource/external-data-sources.md)) and associated field groups (see [this section](#define-field-groups)).
 
     ![](assets/journey23.png)
 
