@@ -196,9 +196,11 @@ Use this summary to plan your implementation before configuring events.
 
 ## How events reach Journey Optimizer {#data-cycle}
 
-Events must be sent to [!DNL Journey Optimizer] as POST calls through [Adobe Experience Platform Streaming Ingestion APIs](https://experienceleague.adobe.com/docs/experience-platform/xdm/api/getting-started.html){target="_blank"}. The payload must follow XDM formatting. Profile enablement of the schema and dataset is optional: it only determines whether the event data is also stored in Real-Time Customer Profile.
+Events must be sent to [!DNL Journey Optimizer] as POST calls through [Adobe Experience Platform Streaming Ingestion APIs](https://experienceleague.adobe.com/docs/experience-platform/xdm/api/getting-started.html){target="_blank"}. The payload must follow XDM formatting.
 
 Both authenticated and unauthenticated streaming modes are supported. Batch-ingested events and events from internal [!DNL Journey Optimizer] datasets (message feedback, email tracking, and similar) cannot be used to trigger journeys — use a **Read Audience** activity instead for those use cases.
+
+After arriving through Streaming Ingestion APIs, events flow into an internal service called Pipeline and then into Adobe Experience Platform. If the event schema has the Real-Time Customer Profile flag enabled and the dataset also has the Real-Time Customer Profile flag, the event also flows into Real-Time Customer Profile. Profile enablement is optional: it only determines whether the event data is stored in Real-Time Customer Profile. It does not affect whether the event can trigger a journey.
 
 ## Event duplication handling {#event-duplication}
 
