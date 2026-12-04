@@ -33,6 +33,7 @@ For complete understanding, this information should be combined with the documen
 * The cache is saved per Orchestrated campaign, not per audience: using the same audience in a Read audience activity inside another Orchestrated campaign still requires the data to be fetched again.
 * The cache is refreshed when the Read audience activity is updated with new attributes, so the first test run after the update takes longer because the data must be retrieved again.
 * The cache is not retained when the Orchestrated campaign is published, because the latest data is fetched when executing the live Orchestrated campaign.
+* Currently, the Read audience activity only supports audiences created with Orchestrated campaigns, Custom upload, Federated Audience Composition, or Segmentation Service.
 * For CSV-based audiences, the attribute picker includes both Profile attributes and custom audience-level attributes, found under the schema path `<audienceid> > _ajobatchjourneystage > audienceEnrichment > CustomerAudienceUpload > <audienceid>`.
 * For standard AEP audiences, only Profile attributes are available in the attribute picker, because these audiences do not carry embedded audience-specific fields.
 * The availability of an attribute at runtime depends on whether the audience data has been successfully reconciled and merged with the Adobe Experience Platform Profile, even if the attribute appears in the picker.
@@ -51,6 +52,7 @@ For complete understanding, this information should be combined with the documen
 * **Q: Does the cache carry over to another Orchestrated campaign using the same audience?** — No, the cache is saved for each Orchestrated campaign, not for the audience itself, so the system still needs to fetch the data again.
 * **Q: What happens to the cache when the Read audience activity is updated with new attributes?** — The cache is refreshed with the new attributes data, so the first test run after the update takes longer.
 * **Q: What must be selected before adding a Read audience activity?** — A Merge policy in the Campaign settings.
+* **Q: Which audiences can I use in a Read audience activity?** — Currently, only audiences created with Orchestrated campaigns, Custom upload, Federated Audience Composition, or Segmentation Service.
 * **Q: What attributes are available for CSV-based audiences versus standard AEP audiences?** — CSV-based audiences offer both Profile attributes and custom audience-level attributes; standard AEP audiences offer only Profile attributes, since they do not carry embedded audience-specific fields.
 * **Q: Can a created audience be edited afterward?** — No, once an audience is created it is available in read-only and can no longer be edited; it can only be used after the creation process is fully completed.
 

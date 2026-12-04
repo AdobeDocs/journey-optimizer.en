@@ -99,6 +99,8 @@ You will find below guardrails and limitations when using Orchestrated campaigns
 
 * **Enumerations** - Enumerations are fully supported.
 
+* **Read audience sources** - The Read audience activity only supports audiences created with Orchestrated campaigns, Custom upload, Federated Audience Composition, or Segmentation Service.
+
 * **Read Audiences not cached** - Read Audiences are not cached; each campaign execution triggers a full audience evaluation from the underlying data.
 
 * **Audience optimization** - Optimization is strongly recommended when working with large or complex audience definitions to ensure performance.

@@ -33,6 +33,8 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## December 2026 {#december-2026}
 
+* The **Read audience** page for Orchestrated campaigns now states that this activity only supports audiences created with Orchestrated campaigns, Custom upload, Federated Audience Composition, or Segmentation Service. The **Guardrails and limitations** and **Frequently asked questions** pages for Orchestrated campaigns now list the same audience types. [Read more](../orchestrated/activities/read-audience.md#read-audience-configuration)
+
 * The **Benefits of migrating to Decisioning** page now describes the related optimization capabilities with their availability, states the Decisioning add-on requirement, and labels Experience Platform dataset lookup as Limited Availability. The **Get started with Decisioning** and **Get started with decision management** pages now link to it. [Read more](../experience-decisioning/migrate-to-decisioning.md)
 
 * The **Work with API triggered campaigns** page now has a **Guardrails and limitations** section that lists the main limits of API triggered campaigns, including that Decisioning based on context attributes is available in Limited Availability only. [Read more](../campaigns/api-triggered-campaigns.md#guardrails)

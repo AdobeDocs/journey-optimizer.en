@@ -53,6 +53,7 @@ For complete understanding, this information should be combined with the documen
 * Segmentation activities primarily rely on relational data; profile data can be included, but using large profile datasets may impact performance.
 * Limits are enforced on the number of profile attributes that can be used in both batch and streaming audiences, but the page does not state the figures.
 * Enumerations are fully supported.
+* The Read audience activity only supports audiences created with Orchestrated campaigns, Custom upload, Federated Audience Composition, or Segmentation Service.
 * Read Audiences are not cached; each campaign execution triggers a full audience evaluation from the underlying data.
 * Audience optimization is strongly recommended when working with large or complex audience definitions (recommended).
 * Saved audience activities are static; they reflect the data available at the time of campaign execution.
@@ -75,6 +76,7 @@ For complete understanding, this information should be combined with the documen
 * **Q: How many activities total can be on the canvas?** — Up to 500 activities of any type; this is separate from the channel activities limit.
 * **Q: Which channels are supported in Orchestrated campaigns?** — Mobile message, Push, Email, and Direct mail.
 * **Q: Can relational schemas be enabled for Adobe Experience Platform Profiles?** — No; only Standard XDM schemas are supported for Adobe Experience Platform Profiles.
+* **Q: Which audiences can I use in a Read audience activity?** — Only audiences created with Orchestrated campaigns, Custom upload, Federated Audience Composition, or Segmentation Service.
 * **Q: Can I append data to a Saved Audience activity?** — No; any modifications require a full overwrite of the audience.
 
 **Personas:**
