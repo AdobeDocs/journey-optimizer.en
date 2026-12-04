@@ -96,7 +96,6 @@ For complete understanding, this information should be combined with the documen
 * Mobile messages: media files for MMS can be included through a supported URL; make sure that the media file is uploaded separately. Message feedback syncing is not currently available for MMS. Consent management operates at the Mobile channel level for MMS.
 * Inbound channels: Journey Optimizer supports a peak volume of 5,000 inbound requests per second. This guardrail applies to all inbound requests, which can originate from any of the Journey Optimizer supported inbound channels (web, In-app, code-based experiences, content cards).
 * Inbound channels: Journey Optimizer supports a maximum of 500 active inbound actions at any moment in time (hard limit). Inbound actions are counted if they are part of a live campaign or if they are a node used in a live journey. Once you reach this number, you need to deactivate older campaigns or journeys that are using inbound actions before being able to launch new ones.
-* Code-based experiences: Journey Optimizer evaluates a maximum of 20 live campaigns per surface, including the inbound actions defined on that surface in live journeys (hard limit, per surface). Once this limit is reached, the evaluation stops and the remaining campaigns are not evaluated. This limit cannot be changed.
 * Inbound message requests: an inbound message request supports a maximum of 10 lookups of any kind, including external data and dataset lookups (hard limit, per request). Each lookup call counts, including repeated calls to the same endpoint and calls inside an `#each` loop (once per iteration). Reading several attributes from the result of one lookup does not add lookups.
 * The legacy Decision management capability is not available with the Web and code-based experience channels. Use Decisioning for these channels.
 * Inbound channels can target pseudonymous profiles. This increases your total engageable profile count, which may have cost implications if the contractual number of engageable profiles you purchased is exceeded.
@@ -231,4 +230,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 7c9b7e18 -->
+<!-- ai-section-version: 1 | source-hash: fd1b5035 -->
