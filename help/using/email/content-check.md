@@ -36,7 +36,7 @@ level_v2:
 
 [!DNL Journey Optimizer] includes automated technical validation directly in the Email Designer, helping you catch HTML and CSS issues before sending.
 
-Results are surfaced as errors, warnings, or informational notices in the authoring panel, with contextual details and one-click fixes where available, so issues can be resolved without leaving the Email Designer.
+Results are surfaced as errors, warnings, or informational notices in the Content check pane, with contextual details and one-click fixes where available, so issues can be resolved without leaving the Email Designer.
 
 ## Access content checks {#access-content-checks}
 
@@ -46,7 +46,7 @@ Content checks are always available in the Email Designer. To view them, click t
 
 >[!NOTE]
 >
->Checks are automatically run against the current state of your email and after each edit. [Learn more](#recalculation)
+>Most checks are recalculated automatically each time you edit your email. Some, such as CSS size, need a save to refresh. [Learn more](#recalculation)
 
 Checks are surfaced with three severity levels:
 

@@ -135,7 +135,7 @@ To start building your content, follow the steps below:
 
 1. From the **[!UICONTROL Contents]** section, add as many elements as you need into one or more structure components. [Learn more about content components](content-components.md)
 
-1. Each component can be further customized using the **[!UICONTROL Settings]** or **[!UICONTROL Style]** tabs in the right menu. For example, you can change the text style, padding or margin of each component. [Learn more about alignment and padding](alignment-and-padding.md)
+1. Each component can be further customized using the **[!UICONTROL Settings]** or **[!UICONTROL Styles]** tabs in the right menu. For example, you can change the text style, padding or margin of each component. [Learn more about alignment and padding](alignment-and-padding.md)
 
     ![Email Designer with the Contents panel highlighted on the left and the Settings tab for a selected Image component highlighted on the right, showing image source, alt text, and link fields](assets/email_designer_structure_component.png)
 

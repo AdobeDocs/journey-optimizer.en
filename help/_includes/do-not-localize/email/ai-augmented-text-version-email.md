@@ -39,7 +39,7 @@ For complete understanding, this information should be combined with the documen
 **FAQ:**
 
 * **Will personalization fields work in plain text?** Yes, personalization fields like `{{profile.firstName}}` work identically in both HTML and plain text versions.
-* **How do I test my plain text version?** Toggle to Plain text view in the Email Designer, and send test emails to text-only email clients like old versions of Pine or basic mobile email apps.
+* **How do I test my plain text version?** Select the Plain text icon in the Email Designer, and send test emails to text-only email clients like old versions of Pine or basic mobile email apps.
 * **What happens if I forget to create a plain text version?** The system automatically generates a plain text version from your HTML, which may not be optimally formatted but will ensure delivery to text-only clients.
 * **Can I use different personalization in HTML and plain text?** Yes, once you disable sync, you can customize each version independently, including using different personalization fields or content.
 * **Can I include links in plain text emails?** Yes. Include full URLs (for example https://example.com/page) and most email clients will automatically make them clickable.

@@ -254,7 +254,7 @@ Your input helps us improve our service.
 Yes, personalization fields like `{{profile.firstName}}` work identically in both HTML and plain text versions.
 
 **How do I test my plain text version?**  
-* Toggle to **[!UICONTROL Plain text]** view in the Email Designer. [Learn how](#text-version-email)
+* Select the **[!UICONTROL Plain text]** icon in the Email Designer. [Learn how](#text-version-email)
 * Send test emails to text-only email clients like old versions of Pine or basic mobile email apps.
 
 **What happens if I forget to create a plain text version?**  
