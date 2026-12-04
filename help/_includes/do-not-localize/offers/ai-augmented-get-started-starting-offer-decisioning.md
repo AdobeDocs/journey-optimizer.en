@@ -43,7 +43,7 @@ For complete understanding, this information should be combined with the documen
 
 **Applicability:**
 
-* Decision Management does not apply to the Web channel: it is not available in the Web channel. To personalize web content with decision policies, use Decisioning.
+* Decision Management does not apply to the Web and code-based experience channels: it is not available with them. To personalize content in these channels with decision policies, use Decisioning.
 * All the Decision Management features described in this section also apply to Adobe Experience Platform users leveraging the Offer Decisioning application.
 
 **Terminology:**
@@ -58,7 +58,7 @@ For complete understanding, this information should be combined with the documen
 **FAQ:**
 
 * **What are the two main components of the Decision Management capability?** The Centralized Offer Library and the Offer Decision Engine.
-* **Can I use Decision Management in the Web channel?** No. Decision Management is not available in the Web channel. To personalize web content with decision policies, use Decisioning.
+* **Can I use Decision Management in the Web or code-based experience channels?** No. Decision Management is not available with the Web and code-based experience channels. To personalize content in these channels with decision policies, use Decisioning.
 * **How do I grant access to Decision Management?** Create a Product profile and assign the corresponding permissions to your users. Permissions are managed using the Adobe Admin Console.
 * **What are the benefits of Decision Management?** Benefits include improved campaign performance by delivering personalized offers across multiple channels, improved workflows by creating a single delivery and varying the offers in different parts of the template instead of creating multiple deliveries or campaigns, and control over the number of times an offer is shown across campaigns and customers.
 * **What are the two types of caps?** "Total caps" define how many times an offer can be proposed across the combined target audience, and "Profile Cap" defines how many times an offer can be proposed to the same end user.
@@ -74,14 +74,14 @@ For complete understanding, this information should be combined with the documen
 * If you are using the new Decisioning capability: [Get started with Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
 * If you are not sure which capability you are using: [Compare Decision management and Decisioning](/help/using/experience-decisioning/gs-decision.md)
 * If you are ready to move to Decisioning: [Benefits of migrating to Decisioning](/help/using/experience-decisioning/migrate-to-decisioning.md)
-* To personalize web content with decision policies: [Learn how to use decision policies](/help/using/experience-decisioning/use-decision-policy.md)
+* To personalize content in the Web and code-based experience channels with decision policies: [Learn how to use decision policies](/help/using/experience-decisioning/use-decision-policy.md)
 * For the Offer Library: [Offer Library user interface](/help/using/offers/get-started/user-interface.md)
 * To learn more about managing Journey Optimizer users and permissions: [Manage users and roles](/help/using/administration/permissions.md)
 * For the permissions specific to Decision Management: [Permission levels](/help/using/administration/high-low-permissions.md)
 
 **Personas:**
 
-* **marketer:** Can create and manage the different elements that compose offers in the Offer Library, and define their rules and constraints. Can associate eligibility rules and constraints with multiple pieces of content to create and publish offers. Can integrate offers into decisions once the Offer Library has been enriched with offers. The page states that Decision management is not available in the Web channel. Where: "About offers and decisions".
+* **marketer:** Can create and manage the different elements that compose offers in the Offer Library, and define their rules and constraints. Can associate eligibility rules and constraints with multiple pieces of content to create and publish offers. Can integrate offers into decisions once the Offer Library has been enriched with offers. The page states that Decision management is not available with the Web and code-based experience channels. Where: "About offers and decisions".
 
 **Onboarding:**
 
@@ -90,4 +90,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: f6eaecf0 -->
+<!-- ai-section-version: 1 | source-hash: 8789bb2a -->

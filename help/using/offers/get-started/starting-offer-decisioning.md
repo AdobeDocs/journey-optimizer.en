@@ -58,7 +58,7 @@ topic_v2:
 
 >[!NOTE]
 >
->Decision management is not available in the Web channel. To personalize web content with decision policies, use Decisioning. [Learn how to use decision policies](../../experience-decisioning/use-decision-policy.md)
+>Decision management is not available with the Web and code-based experience channels. To personalize content in these channels with decision policies, use Decisioning. [Learn how to use decision policies](../../experience-decisioning/use-decision-policy.md)
 
 Use [!DNL Journey Optimizer] to deliver the best offer and experience to your customers across all touch points at the right time. Once designed, target your audiences with personalized offers.
 
