@@ -66,7 +66,7 @@ For complete understanding, this information should be combined with the documen
 
 * To learn more about accessing the report: [Get started with all time report](/help/using/reports/report-gs-cja.md)
 * For AI models incorporated into the campaign: [AI model](/help/using/experience-decisioning/ranking/ai-models.md)
-* For the Lift Measurement report: [Lift Measurement](/help/using/experience-decisioning/ranking/auto-optimization-model.md)
+* For the Lift Measurement report: [Monitor your AI models](/help/using/experience-decisioning/ranking/ai-model-observability.md)
 * For the Personalized optimization AI model: [Personalized optimization](/help/using/experience-decisioning/ranking/personalized-optimization-model.md)
 * For AI models incorporated into a ranking formula: [ranking formula](/help/using/experience-decisioning/ranking/ranking-formulas.md)
 
@@ -82,4 +82,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: d59533e7 -->
+<!-- ai-section-version: 1 | source-hash: dad959bc -->

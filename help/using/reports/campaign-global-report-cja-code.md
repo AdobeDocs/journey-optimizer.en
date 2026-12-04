@@ -194,7 +194,7 @@ Key metrics displayed include:
 
 >[!NOTE]
 >
->Currently the [Lift Measurement](../experience-decisioning/ranking/auto-optimization-model.md#lift) report is only available for the [Personalized optimization](../experience-decisioning/ranking/personalized-optimization-model.md) AI model. If you require lift measurement reporting, use the Personalized optimization model instead.
+>Currently the [Lift Measurement](../experience-decisioning/ranking/ai-model-observability.md#access-ai-model-details) report is only available for the [Personalized optimization](../experience-decisioning/ranking/personalized-optimization-model.md) AI model. If you require lift measurement reporting, use the Personalized optimization model instead.
 
 ### Conversion rate for holdout and model driven traffic {#conversion-rate}
 

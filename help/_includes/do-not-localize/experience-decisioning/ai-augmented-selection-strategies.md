@@ -63,7 +63,7 @@ For complete understanding, this information should be combined with the documen
 * When creating a decision item: [decision item](/help/using/experience-decisioning/items.md)
 * To create a ranking formula: [Ranking formulas](/help/using/experience-decisioning/ranking/ranking-formulas.md)
 * To create an AI model: [Create AI models](/help/using/experience-decisioning/ranking/create-ai-models.md)
-* For the Lift Measurement report: [Lift Measurement](/help/using/experience-decisioning/ranking/auto-optimization-model.md)
+* For the Lift Measurement report: [Monitor your AI models](/help/using/experience-decisioning/ranking/ai-model-observability.md)
 * For the Personalized optimization AI model: [Personalized optimization](/help/using/experience-decisioning/ranking/personalized-optimization-model.md)
 
 **Personas:**
@@ -80,4 +80,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 9c9484ac -->
+<!-- ai-section-version: 1 | source-hash: 7d1f1f79 -->

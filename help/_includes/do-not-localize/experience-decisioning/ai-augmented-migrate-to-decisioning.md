@@ -96,7 +96,7 @@ For complete understanding, this information should be combined with the documen
 **Related pages:**
 
 * To get started with Decisioning, the next generation decisioning framework and feature set in Adobe Journey Optimizer: [Get started with Decisioning](/help/using/experience-decisioning/gs-experience-decisioning.md)
-* To learn more about lift measurement in AI models: [Campaign report](/help/using/reports/campaign-global-report-cja-code.md)
+* To learn more about lift measurement in AI models: [Monitor your AI models](/help/using/experience-decisioning/ranking/ai-model-observability.md)
 * To learn more about the AI formula builder: [Ranking formulas](/help/using/experience-decisioning/ranking/ranking-formulas.md)
 * To learn more about the decisioning dashboard described under Enhanced reporting: [Report on Decisioning](/help/using/experience-decisioning/cja-reporting.md)
 * To learn more about copying objects between sandboxes: [Copy Journey Optimizer objects between sandboxes](/help/using/configuration/copy-objects-to-sandbox.md)
@@ -136,4 +136,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: c6ffc699 -->
+<!-- ai-section-version: 1 | source-hash: eb42b5a5 -->
