@@ -35,6 +35,7 @@ For complete understanding, this information should be combined with the documen
 * Because no check is performed, make sure the contextual attribute path entered manually in the expression matches the payload structure exactly, including nesting and key names.
 * Unlike profile-enabled events, the contextual data passed in the REST API is used for one-off communication and is not stored against profile. At maximum, a profile is created with the namespace details, if it was found missing.
 * Using a large number or heavy contextual data in the content may impact performance.
+* Decisioning based on context attributes is not supported in API triggered campaigns. This capability is available in Limited Availability. Contact your Adobe representative to gain access.
 * For transactional API-triggered email campaigns, an email can include up to five PDF attachments, including both static and personalized attachments.
 * The High Throughput mode is available only for the email channel, across all regions except Switzerland.
 * High Throughput channel configurations themselves do not support contextual or profile-based personalization.

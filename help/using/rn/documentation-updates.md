@@ -33,6 +33,8 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## December 2026 {#december-2026}
 
+* The **Work with API triggered campaigns** page now has a **Guardrails and limitations** section that lists the main limits of API triggered campaigns, including that Decisioning based on context attributes is available in Limited Availability only. [Read more](../campaigns/api-triggered-campaigns.md#guardrails)
+
 * The **Personalized optimization model** page now explains that only the display and success events from decisions that the model ranked count toward the training minimums. [Read more](../experience-decisioning/ranking/personalized-optimization-model.md#dataset)
 
 * The **Ranking formulas** page now explains that a decision item attribute with no value on an item gives that item a ranking score of zero. [Read more](../experience-decisioning/ranking/ranking-formulas.md#ranking-guardrails)

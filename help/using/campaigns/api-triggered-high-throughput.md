@@ -89,6 +89,8 @@ This page explains how High throughput campaigns differ from standard API-trigge
   * **Payload size** — The maximum payload size is 5 KB.
   * **Denylist behavior** — When a message hits a denylist, delivery feedback is retained but no profile-update feedback is produced. This means denylist responses do not trigger profile updates or token invalidation in Adobe Experience Platform.
 
+For other guardrails and limitations, see [API triggered campaign guardrails](api-triggered-campaigns.md#guardrails).
+
 ## Choosing between standard vs. High throughput campaigns
 
 Use this table to decide which API-triggered campaign type fits your use case:  

@@ -58,7 +58,7 @@ The **[!UICONTROL Campaign end]** option allows you to specify when a campaign s
 
 >[!IMPORTANT]
 >
->The **[!UICONTROL Throttle delivery]** option is not supported for API triggered campaigns, in standard or High throughput mode. A **[!UICONTROL Delivery rate]** entered in the **[!UICONTROL Delivery settings]** section is not applied. To limit the sending rate, pace your API calls upstream.
+>The **[!UICONTROL Throttle delivery]** option is not supported for API triggered campaigns, in standard or High throughput mode. A **[!UICONTROL Delivery rate]** entered in the **[!UICONTROL Delivery settings]** section is not applied. To limit the sending rate, pace your API calls upstream. For other guardrails and limitations, see [API triggered campaign guardrails](api-triggered-campaigns.md#guardrails).
 
 ## Next steps {#next}
 

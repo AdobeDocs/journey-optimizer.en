@@ -28,6 +28,15 @@ For complete understanding, this information should be combined with the documen
 **Guardrails:**
 
 * Available channels vary based on your licensing model and add-ons.
+* Direct mail and the push Rapid delivery mode are not available in API triggered campaigns, and custom channels are not available in transactional API triggered campaigns.
+* Journey Optimizer supports a peak volume of 500 transactional messages per second in campaigns. High throughput mode supports up to 5000 transactions per second, across all regions except Switzerland, with the High throughput transactional messaging add-on.
+* The Throttle delivery option is not supported, in standard or High throughput mode. To limit the sending rate, pace your API calls upstream.
+* For transactional API triggered campaigns, a single API call supports up to 20 unique recipients, and duplicate user IDs are not permitted.
+* Contextual attributes passed in the API payload cannot exceed 200 KB, are always considered of type string, and are not stored against the profile.
+* Decisioning based on context attributes is not supported in API triggered campaigns. This capability is available in Limited Availability. Contact your Adobe representative to gain access.
+* Only one batch execution can run at a time for a campaign. If you trigger the campaign while a previous execution is still running, the API returns a 422 error.
+* Generate a new x-request-id header value for every API call. If you reuse a value, the call can be treated as a duplicate and skipped, even when the calls target different campaigns.
+* API calls fail outside the campaign start and end dates. The API call has a timeout of 60 seconds, with internal retries in case of unexpected timeouts.
 
 **Prerequisites and permissions:**
 
@@ -44,6 +53,7 @@ For complete understanding, this information should be combined with the documen
 * **What data can personalize the messages of an API triggered campaign?** Personalization may involve not just profile attributes but also real-time context data in the trigger, which is a REST API payload.
 * **What kinds of messages can an API triggered campaign send?** Marketing communications that reach out to an audience at the right time, or transactional/operational messages to an individual, like a password reset.
 * **Where can I view API-triggered campaign schedules?** In the unified Calendar menu.
+* **Is Decisioning based on context attributes supported in API triggered campaigns?** No. This capability is available in Limited Availability. Contact your Adobe representative to gain access.
 * **Which channels can I use?** The supported channels are listed in the table of Channels in journeys & campaigns. Available channels vary based on your licensing model and add-ons.
 
 **Related pages:**

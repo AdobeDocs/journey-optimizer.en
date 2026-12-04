@@ -31,6 +31,7 @@ For complete understanding, this information should be combined with the documen
 
 * High Throughput API triggered campaigns currently support the email channel only.
 * Available channels vary based on your licensing model and add-ons.
+* Direct mail is not available for API-triggered campaigns, and custom channels are available for Marketing API-triggered campaigns only.
 * For API-triggered campaigns, contextual attributes are not available in the personalization editor when defining the email action, because the context is generated from the API payload at runtime; they must be entered manually.
 * The expression path must match the API payload structure exactly, as no check is performed by Journey Optimizer.
 

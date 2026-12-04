@@ -61,6 +61,8 @@ Use the **[!UICONTROL Actions]** tab to select a channel configuration for your 
     >
     >For more information on the supported channels, refer to the table in this section: [Channels in journeys & campaigns](../channels/gs-channels.md#channels). Available channels vary based on your licensing model and add-ons.
     >
+    >Direct mail is not available for API-triggered campaigns, and custom channels are available for Marketing API-triggered campaigns only. For other guardrails and limitations, see [API triggered campaign guardrails](api-triggered-campaigns.md#guardrails).
+    >
     >High Throughput API triggered campaigns currently support the email channel only.
 
 1. **Select a channel configuration**
@@ -94,7 +96,7 @@ In the **[!UICONTROL Business rules]** drop-down list, select a rule set to appl
 
 Use this option when an API-triggered campaign needs email values that differ from the selected channel configuration, without creating another configuration. You can override only the fields needed for that action while keeping the rest of the configuration unchanged. [Learn how to override email channel configuration](../email/create-email.md#override-email-channel-configuration)
 
-For API-triggered campaigns, as the context is generated from the API payload at runtime, contextual attributes are not available in the personalization editor when defining the email action, so they must be entered manually. [Learn more on contextual data syntax](../campaigns/api-triggered-campaign-content.md#contextual)
+For API-triggered campaigns, as the context is generated from the API payload at runtime, contextual attributes are not available in the personalization editor when defining the email action, so they must be entered manually. [Learn more on contextual data syntax](../campaigns/api-triggered-campaign-content.md#contextual). For other guardrails and limitations, see [API triggered campaign guardrails](api-triggered-campaigns.md#guardrails).
 
 >[!IMPORTANT]
 >

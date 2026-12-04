@@ -56,11 +56,27 @@ To view API-triggered campaign schedules, use the unified **[!UICONTROL Calendar
 
 ➡️ [Discover this feature in video](#video) 
 
->[!NOTE]
->
->For more information on the supported channels, refer to the table in this section: [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
->
->Available channels vary based on your licensing model and add-ons.
+## Guardrails and limitations {#guardrails}
+
+* **Channels** - Direct mail is not available for API-triggered campaigns, and custom channels are available for Marketing API-triggered campaigns only. Other available channels vary based on your licensing model and add-ons. For more information on the supported channels, refer to the table in this section: [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
+
+* **Push Rapid delivery** - The push [Rapid delivery mode](../push/create-push.md#rapid-delivery) is not available in API triggered campaigns.
+
+* **Volume** - [!DNL Journey Optimizer] supports a peak volume of 500 transactional messages per second in campaigns. [High throughput mode](api-triggered-high-throughput.md#guardrails) supports up to 5000 transactions per second. It is available across all regions except Switzerland, with the High throughput transactional messaging add-on.
+
+* **Throttling** - The **[!UICONTROL Throttle delivery]** option is not supported, in standard or High throughput mode. To limit the sending rate, pace your API calls upstream. [Learn more](api-triggered-campaign-schedule.md)
+
+* **Recipients per call** - For transactional API triggered campaigns, a single API call supports up to 20 unique recipients, and duplicate user IDs are not permitted. [Learn more](api-triggered-campaign-audience.md)
+
+* **Contextual data** - Contextual attributes passed in the API payload cannot exceed 200 KB, are always considered of type string, and are not stored against the profile. [Learn more](api-triggered-campaign-content.md#contextual)
+
+* **Decisioning** - Decisioning based on context attributes is not supported in API triggered campaigns. This capability is available in Limited Availability. Contact your Adobe representative to gain access.
+
+* **One audience execution at a time** - Only one batch execution can run at a time for a campaign. If you trigger the campaign while a previous execution is still running, the API returns a 422 error. [Learn more](trigger-campaigns.md#must-read)
+
+* **Unique x-request-id** - Generate a new `x-request-id` header value for every API call. If you reuse a value, the call can be treated as a duplicate and skipped, even when the calls target different campaigns. [Learn more](trigger-campaigns.md#must-read)
+
+* **Campaign dates and timeout** - API calls fail outside the campaign start and end dates. The API call has a timeout of 60 seconds, with internal retries in case of unexpected timeouts. [Learn more](trigger-campaigns.md#must-read)
 
 ## Key steps for API triggered campaigns creation {#steps}
 

@@ -62,7 +62,7 @@ The content creation process depends on the channel you selected. Learn detailed
 
 >[!IMPORTANT]
 >
->[High Throughput campaigns](../campaigns/api-triggered-high-throughput.md) do not rely on Adobe profiles: all personalization must be included in the API payload as context data, as detailed below. This mode is available only for the email channel, across all regions except Switzerland. Note that High Throughput channel configurations themselves do not support contextual or profile-based personalization. [Learn more](../campaigns/api-triggered-high-throughput.md#guardrails)
+>[High Throughput campaigns](../campaigns/api-triggered-high-throughput.md) do not rely on Adobe profiles: all personalization must be included in the API payload as context data, as detailed below. This mode is available only for the email channel, across all regions except Switzerland. Note that High Throughput channel configurations themselves do not support contextual or profile-based personalization. [Learn more](../campaigns/api-triggered-high-throughput.md#guardrails). For other guardrails and limitations, see [API triggered campaign guardrails](api-triggered-campaigns.md#guardrails).
 
 ## Attach personalized PDF files {#attachments}
 
@@ -87,6 +87,9 @@ Note that, for now, no contextual attribute is available for use in the left rai
 * Unlike profile-enabled events, the contextual data passed in the REST API is used for one-off communication and not stored against profile. At maximum, profile is created with the namespace details, if it was found missing.
 * Using a large number or heavy contextual data in your content may impact performance.
 * Because no check is performed, make sure the contextual attribute path entered manually in your expression matches the payload structure exactly, including nesting and key names.
+* Decisioning based on context attributes is not supported in API triggered campaigns. This capability is available in Limited Availability. Contact your Adobe representative to gain access.
+
+For other guardrails and limitations, see [API triggered campaign guardrails](api-triggered-campaigns.md#guardrails).
 
 ## Test and check your content
 

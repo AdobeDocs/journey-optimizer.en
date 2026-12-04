@@ -60,7 +60,7 @@ To create a new API triggered campaign, follow these steps:
         >
         >When High Throughput mode is enabled, only High Throughput channel configurations can be selected. [Learn how to set up High Throughput resources](../campaigns/api-triggered-high-throughput.md#setup-guidelines)
         >
-        >This capability is only available for organizations that have purchased the Adobe **High throughput transactional messaging** add-on offering. Contact your Adobe representative for more details.
+        >This capability is only available for organizations that have purchased the Adobe **High throughput transactional messaging** add-on offering. Contact your Adobe representative for more details. For other guardrails and limitations, see [API triggered campaign guardrails](api-triggered-campaigns.md#guardrails).
 
         +++
 

@@ -43,6 +43,8 @@ For example, you can design a decision rule that requires the current weather to
 >[!NOTE]
 >
 >Context data is defined in Adobe Experience Platform and is sent in at the time of a decision request. It does not include historical data.
+>
+>Decisioning based on context attributes is not supported in [API triggered campaigns](../campaigns/api-triggered-campaigns.md#guardrails). This capability is available in Limited Availability. Contact your Adobe representative to gain access.
 
 To use context data, you first need to define the data you want to make available in Decisioning. Once done, this data seamlessly integrates into Decisioning in the **[!UICONTROL Context Data]** tab available when creating a decision rule. You can also leverage the data when editing a ranking formula.
 
