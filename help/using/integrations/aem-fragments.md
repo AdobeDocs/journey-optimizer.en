@@ -84,15 +84,15 @@ Apply the tag to every Content Fragment that you use, including the child fragme
 
 To create the tag in Experience Manager:
 
-1. Go to **Tools** > **Tagging**.
+1. Go to **Tools** > **General** > **Tagging**.
 
     ![](assets/do-not-localize/aem_tag_1.png)
 
 1. Create a nested tag structure so the full tag ID matches the format above:
 
-    1. At the root level, create a folder named `ajo-enabled`.
+    1. At the root level, create a namespace named `ajo-enabled`: select **Create** > **Create Namespace**, enter `ajo-enabled` as the **Name**, then select **Create**.
 
-    1. Under `ajo-enabled`, create a tag for your organization ID, for example, `123A12A123A123A12A@AdobeOrg`.
+    1. Under the `ajo-enabled` namespace, create a tag for your organization ID, for example, `123A12A123A123A12A@AdobeOrg`.
 
     1. Under that organization tag, create a tag for your sandbox, for example, `prod`.
 
