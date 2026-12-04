@@ -21,8 +21,8 @@ For complete understanding, this information should be combined with the documen
 **Glossary:**
 
 * **Decision capabilities** *(product-specific)*: The capabilities in Journey Optimizer that deliver the best offers and personalized experiences to customers across all touchpoints, through a centralized catalog of marketing offers and an advanced decision engine that uses rules and ranking criteria to deliver the most relevant content for each individual.
-* **Decisioning** *(product-specific)*: The next-generation decision framework of Journey Optimizer, designed to unify existing Journey Optimizer workflows and lay the foundation for managing additional content catalogs. It offers schema-based item catalog management (associating customized metadata with each offer), flexible collection rules (grouping offers for future evaluation based on various criteria), updated decision policy and selection strategy configuration (reusability of decision components), and experimentation capabilities (testing decision logic against other content components to measure performance).
-* **Decision management** *(product-specific)*: The established decision feature in Journey Optimizer. It uses a central library of marketing offers and a decision engine that applies rules and constraints to real-time customer profiles, leveraging Adobe Experience Platform data to deliver the right offer at the right time.
+* **Decisioning** *(product-specific)*: The next-generation decision framework of Journey Optimizer, designed to unify existing Journey Optimizer workflows. It offers schema-based item catalog management (associating customized metadata with each offer), flexible collection rules (grouping offers for future evaluation based on various criteria), updated decision policy and selection strategy configuration (reusability of decision components), and experimentation capabilities (testing decision logic against other content components to measure performance).
+* **Decision management** *(product-specific)*: The legacy decision framework in Journey Optimizer. It uses a central library of marketing offers and a decision engine that applies rules and constraints to real-time customer profiles, leveraging Adobe Experience Platform data to deliver the right offer at the right time.
 
 **Terminology:**
 
@@ -58,4 +58,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 932a5be1 -->
+<!-- ai-section-version: 1 | source-hash: 8bfcb245 -->
