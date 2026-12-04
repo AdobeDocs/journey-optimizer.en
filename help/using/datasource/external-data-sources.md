@@ -181,7 +181,7 @@ With this authentication mode, the action execution is a two-step process:
 
 ### Definition of the endpoint to be called to generate the access token{#custom-authentication-endpoint}
 
-* `endpoint`: URL to use to generate the endpoint
+* `endpoint`: URL of the authentication endpoint that generates the access token
 * method of the HTTP request on the endpoint (`GET` or `POST`)
 * `headers`: key-value pairs to be injected as headers in this call if required
 * `body`: describes the body of the call if the method is POST. We support a limited body structure, defined in the bodyParams (key-value pairs). The bodyType describes the format and encoding of the body in the call: 
@@ -212,7 +212,7 @@ The format of this authentication is:
         ...
     },
     (optional, mandatory if method is 'POST') "body": {
-        "bodyType": "<'form'or 'json'>,
+        "bodyType": "<'form' or 'json'>",
         "bodyParams": {
             "param1": value1,
             ...
@@ -225,7 +225,7 @@ The format of this authentication is:
         "timeUnit": "<unit in 'milliseconds', 'seconds', 'minutes', 'hours', 'days', 'months', 'years'>"
     },
     "authorizationType": "<value in 'bearer', 'header' or 'queryParam'>",
-    (optional, mandatory if authorizationType is 'header' or 'queryParam') "tokenTarget": "<name of the header or queryParam if the authorizationType is 'header' or 'queryParam'>",
+    (optional, mandatory if authorizationType is 'header' or 'queryParam') "tokenTarget": "<name of the header or queryParam if the authorizationType is 'header' or 'queryParam'>"
 }
 ```
 
@@ -259,7 +259,8 @@ Here is an example for the bearer authentication type:
       "duration": 5,
       "timeUnit": "minutes"
     },
-  },
+    "authorizationType": "bearer"
+}
 ```
 
 >[!NOTE]
