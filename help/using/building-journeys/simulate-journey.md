@@ -26,6 +26,8 @@ subfeature_v2:
 
 Use **[!UICONTROL Simulation]** to validate your journey with **simulated users** before you publish. This page walks you through **[!UICONTROL Quick simulation]** and **[!UICONTROL Manual simulation]**, creating and sending simulated users, triggering unitary events when your journey needs them, and reviewing the **[!UICONTROL Results]** log.
 
+**[!UICONTROL Simulation]** is available in production sandboxes only. In non-production sandboxes, use [!UICONTROL Test mode]. [Learn more](testing-the-journey.md#activate-the-test-mode)
+
 For required permissions, see [Required permissions](simulate-journey-gs.md#required-permissions).
 
 Before entering **[!UICONTROL Simulation]**, click **[!UICONTROL Validate]** in the journey header. Resolve any errors in the Alerts panel and validate again before continuing. Validation checks configuration and is separate from simulation. [Learn about journey validation](publish-journey.md#validate).
