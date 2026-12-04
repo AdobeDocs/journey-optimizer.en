@@ -13,7 +13,7 @@ For complete understanding, this information should be combined with the documen
 
 **Intents:**
 
-* Create an AI model in the Orchestration ranking > AI models tab
+* Create an AI model in Decisioning > Orchestration ranking > AI models tab
 * Choose an Optimization metric from the default Customer Journey Analytics data view
 * Select the datasets where conversion and impression events are collected, and the segments used to train the model
 * Reference an AI model in a ranking formula using AI model score as the ranking method
@@ -55,7 +55,7 @@ For complete understanding, this information should be combined with the documen
 
 **Personas:**
 
-* **marketer:** Can create an AI model in the Orchestration ranking section under the AI models tab, specifying an Optimization metric, datasets, and segments. Can reference the AI model in a ranking formula using AI model score, then assign the formula to a rule set applied to journeys. The page states that you can select up to 5 datasets and up to 50 audiences to train the AI model. Where: "Create an AI model".
+* **marketer:** Can create an AI model in Decisioning > Orchestration ranking under the AI models tab, specifying an Optimization metric, datasets, and segments. Can reference the AI model in a ranking formula using AI model score, then assign the formula to a rule set applied to journeys. The page states that you can select up to 5 datasets and up to 50 audiences to train the AI model. Where: "Create an AI model".
 
 **Onboarding:**
 

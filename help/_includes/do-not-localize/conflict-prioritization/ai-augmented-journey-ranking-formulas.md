@@ -13,7 +13,7 @@ For complete understanding, this information should be combined with the documen
 
 **Intents:**
 
-* Create a ranking formula with one or more criteria in Orchestration ranking > Ranking formulas
+* Create a ranking formula with one or more criteria in Decisioning > Orchestration ranking > Ranking formulas
 * Assign ranking scores using variables (journey priority, AI model score), attributes, static values, or a combination
 * Optionally reference an AI model with Select AI model
 * Express a formula in PQL syntax using the code editor
@@ -55,12 +55,12 @@ For complete understanding, this information should be combined with the documen
 
 **Personas:**
 
-* **marketer:** Can create a ranking formula in Orchestration ranking > Ranking formulas, adding criteria based on journey attributes, profile attributes, or AI model scores. Can assign the formula to a rule set by setting Ranking method to Formula and selecting the Journey domain. The page states that formulas are assigned at the rule set level, not on individual journeys. Where: "Create a ranking formula".
+* **marketer:** Can create a ranking formula in Decisioning > Orchestration ranking > Ranking formulas, adding criteria based on journey attributes, profile attributes, or AI model scores. Can assign the formula to a rule set by setting Ranking method to Formula and selecting the Journey domain. The page states that formulas are assigned at the rule set level, not on individual journeys. Where: "Create a ranking formula".
 
 **Onboarding:**
 
 * **Level:** Intermediate
-* **First minimal step:** Access the Orchestration ranking section, then select the Ranking formulas tab.
+* **First minimal step:** Go to Decisioning > Orchestration ranking, then select the Ranking formulas tab.
 * **Success check:** You can select the created formula from the list to view its details, and edit or delete it.
 * **Previous:** Learn about the journey attributes referenced when defining a criterion: [Define your journey's properties](/help/using/building-journeys/journey-properties.md); Set up the rule sets that define caps on journey entry or concurrency: [Work with rule sets](/help/using/conflict-prioritization/rule-sets.md)
 * **Next:** Create the journey capping rules to add to the rule set: [Journey capping & arbitration](/help/using/conflict-prioritization/journey-capping.md); Create or open the journey to assign the rule set to: [Create your first journey](/help/using/building-journeys/journey-gs.md)
