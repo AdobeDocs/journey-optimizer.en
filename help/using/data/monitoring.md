@@ -1,7 +1,7 @@
 ---
 solution: Journey Optimizer
 product: journey optimizer
-title: Monitor inbound data with Edge
+title: Monitor inbound data
 description: Learn how to monitor inbound data health in Journey Optimizer using the Edge monitoring graphs in Data Management.
 feature: Data Management
 role: Developer, Admin, User

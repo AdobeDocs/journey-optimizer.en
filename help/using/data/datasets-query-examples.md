@@ -233,7 +233,7 @@ SELECT split_part(_experience.customerJourneyManagement.emailChannelContext.addr
 Email sends on daily basis:
 
 ```sql
-SELECT date_trunc('day', TIMESTAMP) AS rolluptimestamp, SUM( CASE WHEN _experience.customerjourneymanagement.messagedeliveryfeedback.feedbackstatus = 'sent' THEN 1 ELSE 0 END) AS deliveredcount FROM ajo_message_feedback_event_dataset WHERE _experience.customerjourneymanagement.messageprofile.channel._id = 'https://ns.adobe.com/xdm/channels/email' GROUP BY date_trunc('day', TIMESTAMP) ORDER BY rolluptimestamp ASC;
+SELECT date_trunc('day', TIMESTAMP) AS rolluptimestamp, SUM( CASE WHEN _experience.customerjourneymanagement.messagedeliveryfeedback.feedbackstatus = 'sent' THEN 1 ELSE 0 END) AS sentcount FROM ajo_message_feedback_event_dataset WHERE _experience.customerjourneymanagement.messageprofile.channel._id = 'https://ns.adobe.com/xdm/channels/email' GROUP BY date_trunc('day', TIMESTAMP) ORDER BY rolluptimestamp ASC;
 ```
 
 Find if a particular email id received an email or not and if not, then what was the error, bounce category, code:
@@ -393,7 +393,7 @@ Dataset for ingesting offer propositions to the users.
 
 The related schema is ODE DecisionEvents.
 
-This query shows all the offers returned the previous day:
+This query shows all the offers returned today:
 
 ```sql
 SELECT date_format(Decision.Timestamp, 'MM/dd/yyyy') as Date
@@ -463,32 +463,7 @@ WHERE
     bcc.timestamp >= now() - INTERVAL '2' day; 
 ```
 
-Query with feedback dataset to show users who did not receive (all bounces and suppressions) and who have BCC entry for a particular message:
-
-```sql
-SELECT 
-    distinct bcc._experience.customerJourneyManagement.secondaryRecipientDetail.originalRecipientAddress AS OriginalRecipientAddress 
-FROM ajo_bcc_feedback_event_dataset  AS bcc 
-WHERE 
-    bcc.timestamp > now() - INTERVAL '2' DAY AND     bcc._experience.customerJourneyManagement.messageExecution.messageExecutionID  = '<message-execution-id>' AND      bcc._experience.customerJourneyManagement.secondaryRecipientDetail.originalRecipientAddress != '' AND
-    ( 
-            bcc._experience.customerJourneyManagement.secondaryRecipientDetail.originalRecipientAddress NOT IN ( 
-        SELECT distinct mfe._experience.customerJourneyManagement.emailChannelContext.address
-        FROM ajo_message_feedback_event_dataset AS mfe 
-        WHERE 
-            mfe.timestamp > now() - INTERVAL '2' DAY AND 
-            mfe._experience.customerJourneyManagement.messageExecution.messageExecutionID  = '<message-execution-id>' AND
-            mfe._experience.customerjourneymanagement.messagedeliveryfeedback.feedbackstatus = 'sent'
-        )  
-    OR     bcc._experience.customerJourneyManagement.secondaryRecipientDetail.originalRecipientAddress IN ( 
-        SELECT distinct mfe._experience.customerJourneyManagement.emailChannelContext.address
-        FROM ajo_message_feedback_event_dataset AS mfe 
-        WHERE 
-        mfe.timestamp > now() - INTERVAL '2' DAY AND 
-            mfe._experience.customerJourneyManagement.messageExecution.messageExecutionID  = '<message-execution-id>' AND 
-            mfe._experience.customerJourneyManagement.messageDeliveryfeedback.messageFailure.category = 'async' AND 
-            mfe._experience.customerjourneymanagement.messagedeliveryfeedback.feedbackstatus
-```
+To list the recipients who did not receive a message and who have a BCC entry, use the query in [BCC reporting data](../configuration/archiving-support.md#bcc-reporting).
 
 ## Entity Dataset{#entity-dataset}
 

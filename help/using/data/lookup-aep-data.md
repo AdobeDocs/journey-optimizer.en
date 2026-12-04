@@ -106,7 +106,7 @@ You can enable a dataset for lookup either in the dataset management interface o
 
 ### Prerequisites {#prerequisites-enable}
 
-The schema associated with your dataset that you wish to enable for lookup must be of record-type. The schema should NOT be of profile or event class. 
+The schema associated with your dataset that you wish to enable for lookup must be of record-type. The schema must NOT be of Profile or Event type.
 
 +++Example
 
