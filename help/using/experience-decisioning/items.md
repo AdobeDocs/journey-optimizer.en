@@ -198,6 +198,8 @@ To set capping rules for the decision item, follow the steps detailed below.
 
     Capping counters are keyed by the primary identity (namespace and value) that the Edge receives. Use the same primary identity for the experience events you send and for the decision requests, for example ECID for both. If they differ, separate counters are created and the capping rule is not enforced.
 
+    For a custom event capping rule, the event path must match the experience event as it is collected. If it does not match, the event is not counted, so the capping counter is not incremented and the decision item is not suppressed.
+
     +++
 
     >[!IMPORTANT]
@@ -263,6 +265,8 @@ To set capping rules for the decision item, follow the steps detailed below.
     * After publishing your decision item, you will not be able to change the time period (monthly, weekly or daily) you selected for the frequency. You can still edit the frequency capping if the item has the **[!UICONTROL Draft]** status and was never published before with frequency capping enabled.
 
     * There may be a buffer time of up to 15 minutes before events are counted toward frequency capping constraints, either when the decision item is approved, or when the capping is created - whichever occurs last.
+
+    * Capping is enforced only when the decision item is approved. A decision item in **[!UICONTROL Draft]** status is not capped.
 
     * Daily capping works only when the journey or campaign uses the highest priority identity namespace defined in the sandbox. With another namespace, profiles can receive the offer more often than the daily cap allows.
 

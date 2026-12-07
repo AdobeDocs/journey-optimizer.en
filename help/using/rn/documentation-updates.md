@@ -55,6 +55,8 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 * The **Create your first decision item** page now explains that daily capping works only when the journey or campaign uses the highest priority identity namespace defined in the sandbox. [Read more](../experience-decisioning/items.md#capping)
 
+* The **Create your first decision item** page now explains that the event path of a custom event capping rule must match the experience event as it is collected, and that capping is enforced only when the decision item is approved. [Read more](../experience-decisioning/items.md#capping)
+
 * A new **Decisioning activation and runtime behavior** page explains how changes to Decisioning objects are activated and propagated, and how campaigns and journeys use the most recently activated objects without republishing. The **Benefits of migrating to Decisioning** page now compares this behavior with legacy Decision management. [Read more](../experience-decisioning/activation-runtime-behavior.md)
 
 * The **Access & manage campaigns** page now explains where to follow the audience export and delivery jobs of Action campaigns that target a batch audience: the **Job schedules** view in Adobe Experience Platform. [Read more](../campaigns/manage-campaigns.md#statuses)
