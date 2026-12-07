@@ -45,6 +45,10 @@ To access the default text version, select the **[!UICONTROL Plain text]** icon 
 
 ![](assets/text_version_3.png)
 
+>[!NOTE]
+>
+>The automatic generation and synchronization of the plain text version do not apply to [Code your own](code-content.md). In that mode, you must manage the plain text version manually.
+
 ## Use a custom text version {#plain-text-custom}
 
 If you prefer using different content for the plain text version, follow the steps below:

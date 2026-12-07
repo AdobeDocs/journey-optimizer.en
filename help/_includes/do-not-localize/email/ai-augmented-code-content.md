@@ -32,6 +32,7 @@ For complete understanding, this information should be combined with the documen
 
 * Once you choose Code your own, you stay in the code editor: you cannot switch to the visual editor.
 * Unlike when you design your email from scratch, the code editor does not offer a Preheader field.
+* The plain text version of an email is not generated automatically with Code your own: you must manage it manually.
 * Images from Adobe Experience Manager Assets cannot be referenced when using the Code your own method; store images referenced in your HTML code in a public location.
 * The personalization editor in the Email Designer has some function limitations compared to journey expressions.
 * The `now()` function is not supported in the Email Builder's expression language: it cannot be used within email content or the code editor, while it is available in journey conditions.
@@ -49,6 +50,7 @@ For complete understanding, this information should be combined with the documen
 **FAQ:**
 
 * **Can I switch from Code your own to the visual editor?** No. Once you choose this mode, you stay in the code editor and cannot switch to the visual editor.
+* **Is the plain text version generated automatically with Code your own?** No. With Code your own, the plain text version of your email is not generated automatically: you must manage it manually.
 * **How do I define a preheader when coding my own email content?** The code editor does not offer a Preheader field, so add the preheader text directly in your HTML code.
 * **Can I use the `now()` function in email content?** No. The `now()` function is not supported in the Email Builder's expression language and cannot be used within email content or the code editor.
 * **What can I use instead of `now()` in email personalization?** Use `getCurrentZonedDateTime()`, which is the recommended alternative to `now()`, or `currentTimeInMillis()`.
@@ -74,6 +76,7 @@ For complete understanding, this information should be combined with the documen
 * To open the home page where you select Code your own: [Email Designer](/help/using/email/get-started-email-design.md)
 * To toggle between HTML view and the visual (Desktop) view instead: [Learn more about the advanced HTML editor](/help/using/email/email-expert-mode.md)
 * To define a preheader and other email metadata: [Learn more about email metadata](/help/using/email/email-metadata.md)
+* For the plain text version of an email: [Manage the text version of an email](/help/using/email/text-version-email.md)
 * To leverage personalization capabilities in the left pane: [Personalize content in Journey Optimizer](/help/using/personalization/personalize.md)
 * To check the message design and personalization using test profiles: [Preview and test your content](/help/using/content-management/preview-test.md)
 * For the images that cannot be referenced with Code your own: [Adobe Experience Manager Assets](/help/using/integrations/assets.md)
@@ -91,4 +94,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 580dcab9 -->
+<!-- ai-section-version: 1 | source-hash: 45a5f6de -->

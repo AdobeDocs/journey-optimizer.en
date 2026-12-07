@@ -51,6 +51,8 @@ topic_v2:
 
 You must have HTML skills, and once you choose this mode, you stay in the code editor—you cannot switch to the visual editor.
 
+With **[!UICONTROL Code your own]**, the plain text version of your email is not generated automatically. You must manage it manually. [Learn more about the text version of an email](text-version-email.md)
+
 ➡️ [Discover this feature in video](#video)
 
 >[!NOTE]
