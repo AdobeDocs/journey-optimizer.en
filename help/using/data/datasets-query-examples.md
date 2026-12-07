@@ -298,20 +298,9 @@ Once identified, remove those addresses from the Journey Optimizer suppression l
 
 When a push notification payload sent to FCM (Firebase Cloud Messaging) or APNs (Apple Push Notification service) is rejected because of a missing or invalid field, the failure is recorded in the Message Feedback Event Dataset with a `feedbackStatus` of `error` and a `messageFailure.reason` of `malformedNotification`. This error occurs **before** the notification reaches the device.
 
->[!IMPORTANT]
+>[!NOTE]
 >
->The `messageFailure.reason` field only identifies the failure category (`malformedNotification`). The specific field that triggered the error is **not** exposed in the dataset: the detailed messages below are recorded in Journey Optimizer's internal server-side logs only and are not available through Query Service. Use the resolution steps to check each possible cause.
-
-The table below lists all known causes for this error, along with the corresponding internal (server-side) log message:
-
-| Cause | Internal log message (server-side only) |
-| --- | --- |
-| `imsOrg` field is null | `Notification is malformed - missing imsOrg` |
-| `pushTokenDetail.token` is empty | `Notification is malformed` |
-| `pushProviderPayload` is null | `Notification is malformed` |
-| `pushTokenDetail.appID` is null or empty | `Notification is malformed` |
-| `platform` is null or empty | `Notification is malformed` |
-| `pushProviderPayload` contains invalid JSON | `Invalid payload` |
+>The `messageFailure.reason` field identifies only the failure category (`malformedNotification`). The dataset does not show which field caused the error, so check each possible cause listed under **Resolution steps**.
 
 **Query to identify malformedNotification errors for push**
 
@@ -334,7 +323,7 @@ ORDER BY timestamp DESC;
 
 **Resolution steps**
 
-To resolve `malformedNotification` errors, check the following areas in your push channel configuration and journey/campaign setup:
+A `malformedNotification` error has six possible causes. Check the following areas in your push channel configuration and journey or campaign setup:
 
 1. **Missing IMS Org** — Verify that the push action is tied to the correct sandbox and that the `imsOrg` value is propagated correctly at execution time.
 1. **Empty push token** — Confirm that profiles targeted by the journey or campaign have a valid, non-empty push token registered in their profile. Profiles without a token should be excluded by a pre-journey filter or an audience condition.
