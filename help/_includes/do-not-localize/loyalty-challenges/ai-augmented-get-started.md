@@ -63,6 +63,7 @@ For complete understanding, this information should be combined with the documen
 * To confirm a target audience exists before creating a challenge: [Learn how to work with audiences](/help/using/audience/about-audiences.md)
 * To create and manage loyalty challenges with natural language prompts: [Coworker skills for loyalty](/help/using/loyalty-challenges/loyalty-coworker-skills.md)
 * To see Loyalty Challenges in action: [interactive demo](/help/using/loyalty-challenges/loyalty-challenges-demo.md)
+* To learn Loyalty Challenges in a guided course: [Get started with Adobe Journey Optimizer Loyalty for marketers](https://experienceleague.adobe.com/en/courses/ajo-get-started-with-adobe-journey-optimizer-loyalty-for-marketers)
 
 **Personas:**
 

@@ -168,14 +168,11 @@ Now that you know what Loyalty Challenges are and how they work, it's time to di
     <em>Track program KPIs, challenge results, and task metrics with built-in dashboards</em>
     </p>
   </td>
-  <!--
-    <a href="loyalty-admin.md"><strong>Configure the loyalty program</strong></a>
   <td>
     <a href="loyalty-admin.md">
-    <em>Set up reward providers, event mappings, and org settings for fulfillment</em>
+      <img alt="Configure" src="assets/do-not-localize/icon-admin.png" width="200"/>
     </a>
     <div>
--->
     <a href="loyalty-admin.md"><strong>Configure loyalty challenges</strong></a>
     </div>
     <p>
@@ -194,14 +191,20 @@ Loyalty Challenges exposes REST APIs that let you programmatically manage challe
 
 For authentication and required headers, see the [authentication tutorial](https://developer.adobe.com/journey-optimizer-apis/references/authentication){target="_blank"}.
 
-## How-to video {#video}
+## Additional resources {#additional-resources}
+
+### How-to video {#video}
 
 **New to Loyalty Challenges?** Watch this overview to understand the capabilities and benefits:
 
 >[!VIDEO](https://video.tv.adobe.com/v/3496441?quality=12)
 
-## Interactive demo {#demo}
+### Interactive demo {#demo}
 
 Want to see Loyalty Challenges in action first? Check out the [interactive demo](loyalty-challenges-demo.md).
+
+### Course {#course}
+
+Want to learn more? Take the [Get started with Adobe Journey Optimizer Loyalty for marketers](https://experienceleague.adobe.com/en/courses/ajo-get-started-with-adobe-journey-optimizer-loyalty-for-marketers){target="_blank"} course.
 
 {{$include /help/_includes/do-not-localize/loyalty-challenges/ai-augmented-get-started.md}}
