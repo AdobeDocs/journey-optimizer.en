@@ -241,6 +241,7 @@ nudge: yes
       + [Send wishlist item updates](using/orchestrated/wishlist-uc.md)
       + [Engage customers by browsing activity](using/orchestrated/engage-customers-uc.md)
       + [Notify users about product availability](using/orchestrated/product-availability-uc.md)
+      + [Send one message per recipient from one-to-many data](using/orchestrated/one-to-many-uc.md)
     + Advanced operations {#orchestrated-advanced}
       + [Use variables in Orchestrated campaigns](using/orchestrated/variables-orchestrated-campaigns.md)
       + [Define global variables in Orchestrated campaigns](using/orchestrated/global-variables.md)

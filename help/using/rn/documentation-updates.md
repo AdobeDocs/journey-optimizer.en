@@ -33,6 +33,8 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## December 2026 {#december-2026}
 
+* A new **Send one message per recipient from one-to-many data** page explains how to build an Orchestrated campaign that sends one personalized message to each recipient who is linked to several related records, such as purchases or plans. It describes how to link and collect the records with the **Enrichment** activity, reconcile and deduplicate them so that each recipient keeps one row, and validate the record counts before sending. [Read more](../orchestrated/one-to-many-uc.md)
+
 * The **Update a decision item** API page now explains how to update a decision item with a PUT request that contains the complete item, instead of PATCH. [Read more](../experience-decisioning/api-reference/decisions-items/update.md)
 
 * The **Read audience** page for Orchestrated campaigns now states that this activity only supports audiences created with Orchestrated campaigns, Custom upload, Federated Audience Composition, or Segmentation Service. The **Guardrails and limitations** and **Frequently asked questions** pages for Orchestrated campaigns now list the same audience types. [Read more](../orchestrated/activities/read-audience.md#read-audience-configuration)
