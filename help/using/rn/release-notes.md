@@ -131,8 +131,6 @@ Each month, [!DNL Adobe Journey Optimizer] delivers usability improvements to ma
 
 * **Migrate transactional email campaigns to Journey Optimizer** - The Journey Optimizer migration workspace has a new **Campaigns** tab. Through select connections to third-party marketing platforms, you can import transactional email messages directly to Journey Optimizer. Each one becomes a draft API-triggered campaign, which you can review, complete and publish reducing the initial workload and effort when transitioning to Journey Optimizer. [Learn more](../start/migrate-content-and-journeys.md#import-campaign-content)
 
-  Note that the migrating capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative. 
-
   Availability date: November 17, 2026
 
 ### Decisioning {#nov-26-decisioning}
