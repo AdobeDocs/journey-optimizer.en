@@ -33,6 +33,8 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## December 2026 {#december-2026}
 
+* The **Content cards configuration Web SDK** page now explains how to keep a web content card hidden after a user dismisses it: with Web SDK 2.37.0 or later, sending the `dismiss` event is enough and no `evaluateRulesets` call is needed. The page includes an example and describes what to do with earlier versions, and the **Create content cards** page has been updated accordingly. [Read more](../content-card/content-card-configuration-sdk.md#dismiss-content-cards)
+
 * The **Coworker for Orchestrated campaigns** page now documents the **Orchestrated Campaign Workflow** skill, which replaces the Orchestrated Campaign List, Orchestrated Campaign Get, and Orchestrated Campaign Workflow Renderer skills. [Read more](../orchestrated/orchestrated-campaigns-coworker-skills.md#orchestrated-campaign-workflow)
 
 * The **Web channel configuration** page now explains that the **Default authoring and preview URL** can contain query parameters, and that **Browse** mode lets you navigate to URLs with query parameters that match the pages matching rule. [Read more](../web/web-configuration.md#web-page-matching-rule)

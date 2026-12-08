@@ -59,6 +59,8 @@ Upon the initial page load, the page displays its default state. However, if you
 >You need to install node and npm. [Refer to this documentation](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
 >
 >To use disqualification rules with content cards, Web SDK version 2.28.0 or later is required.
+>
+>To disqualify a card when the user dismisses it without calling the `evaluateRulesets` command, Web SDK version 2.37.0 or later is required. [Learn more](#dismiss-content-cards)
 
 
 1. Set up local SSL certificates for HTTPS. These samples require locally signed SSL certificates to serve content over HTTPS: 
@@ -292,5 +294,19 @@ document.getElementById("action-button-2").addEventListener("click", () => {
 });
 
 ```
+
+### Dismiss content cards {#dismiss-content-cards}
+
+When a user dismisses a content card, send a `dismiss` event for the card's proposition with the `collectEvent` function, in the same way the sample sends the `display` and `interact` events. If the delivery rules of the card disqualify it on dismiss, the card does not come back after the page reloads.
+
+```
+const handleContentCardDismiss = (card) => {
+    collectEvent("dismiss", [card.getProposition()]);
+};
+```
+
+This requires Web SDK version 2.37.0 or later. No other call is needed.
+
+With an earlier version, sending the `dismiss` event alone does not disqualify the card. You must also call the `evaluateRulesets` command after sending the event.
 
 {{$include /help/_includes/do-not-localize/content-card/ai-augmented-content-card-configuration-sdk.md}}
