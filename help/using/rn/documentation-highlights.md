@@ -46,7 +46,7 @@ Feeling lost among the Decisioning terms? November brought a map, a troubleshoot
 New pages and sections that are worth a bookmark.
 
 <table style="table-layout:fixed"><tr style="border: 0;">
-<td>
+<td style="vertical-align:top">
 <a href="../../rp_landing_pages/troubleshooting-overview-landing-page.md">
 <img alt="Fix errors faster" src="../assets/do-not-localize/troubleshooting.jpeg" style="aspect-ratio:3/2;object-fit:cover;width:100%">
 </a>
@@ -55,7 +55,7 @@ New pages and sections that are worth a bookmark.
 </div>
 <p>A new troubleshooting overview and 14 error pages give the cause and the fix for each error code, grouped by family. <em>New section · Oct 2026</em></p>
 </td>
-<td>
+<td style="vertical-align:top">
 <a href="../configuration/archiving-overview.md">
 <img alt="Keep a copy of what you send" src="../assets/do-not-localize/privacy-audit.jpeg" style="aspect-ratio:3/2;object-fit:cover;width:100%">
 </a>
@@ -64,7 +64,7 @@ New pages and sections that are worth a bookmark.
 </div>
 <p>Compare BCC email and Message Export to retain sent messages, and see why mirror pages and the Entity Dataset are not archiving options. <em>New section · Oct 2026</em></p>
 </td>
-<td>
+<td style="vertical-align:top">
 <a href="../campaigns/api-triggered-high-throughput.md#configure-high-throughput">
 <img alt="Set up High throughput yourself" src="../assets/do-not-localize/deliverability.jpeg" style="aspect-ratio:3/2;object-fit:cover;width:100%">
 </a>
@@ -76,7 +76,7 @@ New pages and sections that are worth a bookmark.
 </tr></table>
 
 <table style="table-layout:fixed"><tr style="border: 0;">
-<td>
+<td style="vertical-align:top">
 <a href="../conflict-prioritization/quiet-hours.md#best-practices">
 <img alt="Get quiet hours right" src="../assets/do-not-localize/start-campaign.jpeg" style="aspect-ratio:3/2;object-fit:cover;width:100%">
 </a>
@@ -85,7 +85,7 @@ New pages and sections that are worth a bookmark.
 </div>
 <p>Best practices for choosing a time zone mode, queuing or discarding messages, and pairing quiet hours with frequency capping. <em>New section · Nov 2026</em></p>
 </td>
-<td>
+<td style="vertical-align:top">
 <a href="../reports/suppression-list.md#suppression-categories-and-reasons">
 <img alt="Know why an address is suppressed" src="../assets/do-not-localize/list.jpeg" style="aspect-ratio:3/2;object-fit:cover;width:100%">
 </a>
@@ -94,7 +94,7 @@ New pages and sections that are worth a bookmark.
 </div>
 <p>Suppression categories and failure reasons now sit with hard bounces, soft bounces, and spam complaints. <em>Reorganized · Nov 2026</em></p>
 </td>
-<td>
+<td style="vertical-align:top">
 <a href="../orchestrated/start-monitor-campaigns.md#test-flow">
 <img alt="Test orchestrated campaigns safely" src="../assets/do-not-localize/start-journey.jpeg" style="aspect-ratio:3/2;object-fit:cover;width:100%">
 </a>

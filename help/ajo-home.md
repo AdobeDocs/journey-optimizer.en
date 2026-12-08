@@ -17,6 +17,8 @@ Adobe Journey Optimizer helps you design and deliver personalized, real-time cus
 
 Get a glimpse of the newest enhancements in Journey Optimizer product and documentation. For a comprehensive list of features, improvements, and fixes, see the [Release Notes](using/rn/release-notes.md).
 
+To catch up on the most useful documentation updates of the last two months, read the [Documentation highlights](using/rn/documentation-highlights.md).
+
 >[!BEGINTABS]
 
 >[!TAB Loyalty Challenges]
