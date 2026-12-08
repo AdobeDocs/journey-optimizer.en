@@ -25,7 +25,7 @@ For complete understanding, this information should be combined with the documen
 * **Web configuration** *(product-specific)*: A web property identified by a URL where the content is delivered. It can match a single page URL or multiple pages, so that modifications can be delivered across one or several web pages.
 * **Single page** *(product-specific)*: The Web settings choice used to apply the changes to a single page only, by entering a Page URL.
 * **Pages matching rule** *(product-specific)*: A rule built in a web or code-based experience configuration to target multiple URLs matching the same rule, so that the same content changes apply across multiple pages at once.
-* **Default authoring and preview URL** *(product-specific)*: The URL entered for a pages matching rule that ensures the pages generated or matched by the rule have a designated URL for both content creation and preview purposes.
+* **Default authoring and preview URL** *(product-specific)*: The URL entered for a pages matching rule that ensures the pages generated or matched by the rule have a designated URL for both content creation and preview purposes. For the web channel, this URL can contain query parameters.
 * **Marketing action** *(product-specific)*: Selected in a channel configuration to associate consent policies to the messages using this configuration. All consent policies associated with the marketing action are leveraged in order to respect the preferences of your customers.
 * **Exclude** *(product-specific)*: An operator between page rules, useful when one of the pages that match the rule defined should not be targeted.
 * **Wildcard matching (Domain)** *(product-specific)*: A Domain operator that defines a wildcard match in the middle of the string, like `dev.*.example.com`.
@@ -46,6 +46,7 @@ For complete understanding, this information should be combined with the documen
 **FAQ:**
 
 * **What is the difference between Single page and Pages matching rule?** Single page applies the changes to a single page only, with a Page URL. Pages matching rule targets multiple URLs matching the same rule and also needs a Default authoring and preview URL.
+* **Can I use query parameters with a pages matching rule?** For the web channel, yes. The Default authoring and preview URL can contain query parameters, and Browse mode lets you navigate to any URL that contains query parameters, as long as it matches the pages matching rule. This does not apply to code-based experience configurations.
 * **Which operators are available on the Domain?** Equals, Starts with, Ends with, Wildcard matching and Any.
 * **Which operators are available on the Path?** Equals, Starts with, Ends with, Any, Wildcard matching and Contains.
 * **What if my use case cannot be modeled using one rule?** You have the option to add multiple rules with Add another page rule, up to 10 rules, and use the Or or Exclude operators between the different rules.
@@ -82,4 +83,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 4b90bd3a -->
+<!-- ai-section-version: 1 | source-hash: 703b46af -->
