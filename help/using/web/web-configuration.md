@@ -124,7 +124,7 @@ For example, you may want to apply the changes to a hero banner across a whole w
 
     For the web channel, this URL can contain query parameters, for example `https://luma.com/products?category=women`. In the web designer, **[!UICONTROL Browse]** mode also lets you navigate to any URL that contains query parameters, as long as it matches the pages matching rule. [Learn more](web-visual-editor.md#browse-mode)
 
-    These behaviors apply to the web channel only, not to code-based experience configurations.
+    Query parameters are supported in the web designer only.
 
 ### Available operators for building page matching rules {#available-operators}
 

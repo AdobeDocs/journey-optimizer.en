@@ -46,7 +46,7 @@ For complete understanding, this information should be combined with the documen
 **FAQ:**
 
 * **What is the difference between Single page and Pages matching rule?** Single page applies the changes to a single page only, with a Page URL. Pages matching rule targets multiple URLs matching the same rule and also needs a Default authoring and preview URL.
-* **Can I use query parameters with a pages matching rule?** For the web channel, yes. The Default authoring and preview URL can contain query parameters, and Browse mode lets you navigate to any URL that contains query parameters, as long as it matches the pages matching rule. This does not apply to code-based experience configurations.
+* **Can I use query parameters with a pages matching rule?** For the web channel, yes. The Default authoring and preview URL can contain query parameters, and Browse mode lets you navigate to any URL that contains query parameters, as long as it matches the pages matching rule. Query parameters are supported in the web designer only.
 * **Which operators are available on the Domain?** Equals, Starts with, Ends with, Wildcard matching and Any.
 * **Which operators are available on the Path?** Equals, Starts with, Ends with, Any, Wildcard matching and Contains.
 * **What if my use case cannot be modeled using one rule?** You have the option to add multiple rules with Add another page rule, up to 10 rules, and use the Or or Exclude operators between the different rules.
@@ -83,4 +83,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 703b46af -->
+<!-- ai-section-version: 1 | source-hash: 2844e49d -->
