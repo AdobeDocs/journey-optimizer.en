@@ -276,7 +276,7 @@ The tables below give you the list of metrics used in reports and their definiti
 </tr>
   <tr> 
    <td> Opens<br/> </td> 
-   <td> Total number of push notifications delivered to the device and clicked on by users thus opening the app. This is similar to the Push Click except a Push Open will not be triggered if the notification was dismissed.<br/> </td> 
+   <td> Number of push notifications delivered to the device and clicked on by users, thus opening the app. Unlike a Push Click, a Push Open is not triggered if the notification was dismissed. Opens can be 0 or lower than the actual number if the app does not send the app-open event.<br/> </td> 
 </tr> 
   <tr> 
    <td> Sent<br/> </td> 

@@ -392,7 +392,7 @@ The **[!UICONTROL Push notification - Statistics]** graph offers a dynamic repre
 
 +++ Learn more about Push notification - Sending summary metrics
 
-* **[!UICONTROL Opens]**: Number of times your push notification was opened.
+* **[!UICONTROL Opens]**: Number of times your push notification was opened. Opens can be 0 or lower than the actual number if the app does not send the app-open event. Opens appears only in the last 24 hours report.
 
 * **[!UICONTROL Actions]**: Total number of actions on the push notification delivered, e.g. button click or dismissal.
 
@@ -439,7 +439,7 @@ The **[!UICONTROL Push notification - Breakdown by platform]** graph and table p
 
 * **[!UICONTROL Delivered]**: Number of messages successfully sent, in relation to the total number of sent messages.
 
-* **[!UICONTROL Opens]**: Number of times your push notification was opened.
+* **[!UICONTROL Opens]**: Number of times your push notification was opened. Opens can be 0 or lower than the actual number if the app does not send the app-open event. Opens appears only in the last 24 hours report. 
 
 * **[!UICONTROL Actions]**: Total number of actions on the push notification delivered, e.g. button click or dismissal.
 
