@@ -42,6 +42,7 @@ For complete understanding, this information should be combined with the documen
 * When the Within a number of days after opt-in option is selected and a Challenge end date is also set, each member's deadline is whichever comes first: the challenge end date or their opt-in date plus the configured number of days.
 * No journey is generated for challenges configured with No end date, since journeys cannot run longer than 90 days. The challenge itself still runs correctly and members can still opt in and complete tasks.
 * Any changes to the challenge must be made in the Loyalty Challenge editor and require you to generate a new journey. Any work done directly on the existing challenge journey will be lost if you make changes to the challenge.
+* If the generated journey starts with a Read Audience activity, add a 60-minute Wait activity between it and the content card before publishing the journey. Otherwise, some members may not receive the card.
 * The Bring your own data challenge type is currently available to a restricted set of organizations.
 
 **Applicability:**
@@ -62,6 +63,7 @@ For complete understanding, this information should be combined with the documen
 * **Do I need to save my challenge?** No. Your changes are saved automatically a couple of seconds after you stop editing.
 * **What happens if a required field is missing when I publish the challenge or generate the journey?** An inline notification lists what is missing, the tabs that contain missing information display a red dot, and the missing fields are highlighted in an error state. Complete these fields, then publish or generate the journey again.
 * **Where can I find the generated journey?** The journey appears in Draft status with the name format "Journey: [Challenge Name]". You can access it from the confirmation message (Open Journey), from the Journey column link in the challenges inventory, or by name in the journeys inventory.
+* **Do I need to edit the generated journey before publishing it?** If it starts with a Read Audience activity, add a 60-minute Wait activity between it and the content card. Otherwise, some members may not receive the card.
 * **When does the generated journey start?** Once published, the journey starts automatically on your specified challenge start date.
 * **Which time zone applies when tasks count during specific hours of the day?** The Start time and End time use the point of sale (POS) or the customer's local time zone.
 

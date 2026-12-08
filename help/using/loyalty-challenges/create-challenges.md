@@ -409,6 +409,10 @@ You have two options for launching your challenge:
    * The **challenges inventory** — use the **[!UICONTROL Journey]** column link next to the challenge.
    * The **journeys inventory** — find the journey by name.
 
+   >[!NOTE]
+   >
+   >If the generated journey starts with a **Read Audience** activity, add a 60-minute [Wait](../building-journeys/wait-activity.md) activity between it and the content card before you publish the journey. Otherwise, some members may not receive the card.
+
    Once published, the journey starts automatically on your specified challenge start date. [Learn how to publish a journey](../building-journeys/publish-journey.md).
 
    ![](assets/challenge-create-journey.png)
