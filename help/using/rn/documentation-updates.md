@@ -33,6 +33,8 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## December 2026 {#december-2026}
 
+* The **List unsubscribe** page now explains how to authenticate the decrypt API with an OAuth Server-to-Server credential, and states that the parameter values are opaque tokens. The sample consent responses have also been corrected. [Read more](../email/list-unsubscribe.md#configure-decrypt-api)
+
 * The **Code your own email content** and **Manage the text version of an email** pages now state that, with **Code your own**, the plain text version of an email is not generated or synchronized automatically, and that you must manage it manually. [Read more](../email/text-version-email.md#plain-text-default)
 
 * A new **Send one message per recipient from one-to-many data** page explains how to build an Orchestrated campaign that sends one personalized message to each recipient who is linked to several related records, such as purchases or plans. It describes how to link and collect the records with the **Enrichment** activity, reconcile and deduplicate them so that each recipient keeps one row, and validate the record counts before sending. [Read more](../orchestrated/one-to-many-uc.md)

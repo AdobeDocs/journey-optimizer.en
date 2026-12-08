@@ -45,13 +45,15 @@ For complete understanding, this information should be combined with the documen
 * With the Customer managed option, the One-click Unsubscribe URL must be a POST URL.
 * With the Customer managed option, Adobe is not storing any unsubscribe or consent data, and organizations are responsible for managing their consent data in the external system. There is no auto synchronization of consent data between the external system and Journey Optimizer: any syncing of consent data from the external system must be initiated by the organization as a data transfer to push the consent data back into Journey Optimizer.
 * With the Customer managed option, the order of UTM parameters appended to your custom endpoint URL is random and cannot be controlled. If your system requires parameters in a specific order, you need to parse and reorder them on your side.
+* The values of the decrypt API parameters params, pid, emailParams, emailParamsSub and emailParamsBody are opaque tokens: pass them exactly as received (URL-encoded) and do not validate their format, because it may change.
 
 **Prerequisites and permissions:**
 
 * Custom attributes appended to the consent event are available in Limited Availability. Contact your Adobe representative to gain access.
 * Starting from October 2025, if using the Customer managed option for the Mailto (unsubscribe) endpoint, you can define custom attributes appended to the consent event; in this case, you need to use the emailParamsSub and emailParamsBody query parameters.
 * The external consent system needs to implement the decrypt API through Adobe Developer to decrypt the parameters sent by Adobe.
-* The decrypt API GET call has these header requirements: x-api-key, x-gw-ims-org-id, and authorization (user token from your technical account).
+* The decrypt API GET call has these header requirements: x-api-key, x-gw-ims-org-id, and Authorization (Bearer access token).
+* The access token comes from an OAuth Server-to-Server credential created in Adobe Developer Console. Access tokens expire, usually after 24 hours (see expires_in), so cache and reuse them rather than generating one per call. The credential needs Profile write permission in the sandbox, otherwise the API returns 403.
 
 **Terminology:**
 
@@ -74,7 +76,7 @@ For complete understanding, this information should be combined with the documen
 
 * In Gmail, the one-click unsubscribe URL displays as a link in the email header.
 * Mailto (unsubscribe) with custom attributes: an emailParamsSub example is *unsubscribev1.abc*, with the parsed value *v1.abc*; for emailParamsBody, *unsubscribev1.xyz* gives the parsed value *v1.xyz*. API example: `https://platform.adobe.io/journey/imp/consent/decrypt?emailParamsSub=v1.abc&emailParamsBody=v1.xyz`.
-* The consent response of the decrypt API includes the fields profileNameSpace, profileId, emailAddress, emailNameSpace, sandboxId, optOutLevel (for example "channel"), channelType (for example "email") and timestamp. In the One-click unsubscribe URL and Mailto (unsubscribe) with custom attributes samples, it also includes a utm array (for example utm_source "AJO" and utm_medium "Email").
+* The consent response of the decrypt API includes the fields profileNameSpace, profileId, emailNameSpace, sandboxId, unsubscribeScope (channel or id), channelType (for example "email") and timestamp. It can also include campaignId, journeyVersionId and journeyActionId; fields without a value are left out. The emailAddress field is returned only for the One-click unsubscribe URL option, not for the Mailto (unsubscribe) options. In the One-click unsubscribe URL and Mailto (unsubscribe) with custom attributes samples, it also includes a utm array (for example utm_source "AJO" and utm_medium "Email").
 
 **Best practices:**
 
