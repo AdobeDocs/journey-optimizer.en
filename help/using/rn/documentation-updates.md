@@ -45,6 +45,16 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 * A new **Send one message per recipient from one-to-many data** page explains how to build an Orchestrated campaign that sends one personalized message to each recipient who is linked to several related records, such as purchases or plans. It describes how to link and collect the records with the **Enrichment** activity, reconcile and deduplicate them so that each recipient keeps one row, and validate the record counts before sending. [Read more](../orchestrated/one-to-many-uc.md)
 
+* The **Create your first decision item** page has been updated with the following information:
+
+    * Experience events and decision requests must use the same primary identity.
+    * Daily capping requires the highest priority identity namespace defined in the sandbox.
+    * For a custom event rule, the event path must match the experience event as it is collected.
+    * Capping is enforced only when the decision item is approved.
+    * Impression and click events are not collected automatically when you render offers on web pages with the Adobe Experience Platform Web SDK.
+
+  [Read more](../experience-decisioning/items.md#capping)
+
 * The **Update a decision item** API page now explains how to update a decision item with a PUT request that contains the complete item, instead of PATCH. [Read more](../experience-decisioning/api-reference/decisions-items/update.md)
 
 * The **Read audience** page for Orchestrated campaigns now states that this activity only supports audiences created with Orchestrated campaigns, Custom upload, Federated Audience Composition, or Segmentation Service. The **Guardrails and limitations** and **Frequently asked questions** pages for Orchestrated campaigns now list the same audience types. [Read more](../orchestrated/activities/read-audience.md#read-audience-configuration)
@@ -59,15 +69,7 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 * The **Build rules** page now explains that rules do not support attributes that you reach through a relationship between schemas. [Read more](../experience-decisioning/rules.md#create)
 
-* The **Create your first decision item** page now explains that experience events and decision requests must use the same primary identity, otherwise the capping rule is not enforced. [Read more](../experience-decisioning/items.md#capping)
-
-* The **Create your first decision item** page now clarifies that impression and click events are not collected automatically when you render offers on web pages with the Adobe Experience Platform Web SDK. [Read more](../experience-decisioning/items.md#capping)
-
 * The **Audience activation in Journey Optimizer** page now includes a table that shows where you can use each audience type, and states that Data Distiller audiences are not supported. [Read more](../audience/target-audiences.md#audience-types)
-
-* The **Create your first decision item** page now explains that daily capping works only when the journey or campaign uses the highest priority identity namespace defined in the sandbox. [Read more](../experience-decisioning/items.md#capping)
-
-* The **Create your first decision item** page now explains that the event path of a custom event capping rule must match the experience event as it is collected, and that capping is enforced only when the decision item is approved. [Read more](../experience-decisioning/items.md#capping)
 
 * A new **Decisioning activation and runtime behavior** page explains how changes to Decisioning objects are activated and propagated, and how campaigns and journeys use the most recently activated objects without republishing. The **Benefits of migrating to Decisioning** page now compares this behavior with legacy Decision management. [Read more](../experience-decisioning/activation-runtime-behavior.md)
 
