@@ -89,7 +89,7 @@ This section covers guardrails and limitations for journeys, including general j
 
 * When using an audience qualification in a journey, that audience qualification activity may take up to **10 minutes** to be active and listen to profiles entering or exiting the audience.
 
-* A journey instance for a profile has a maximum size of **1 MB**. All data gathered as part of the journey execution is stored in that journey instance. Therefore, data from an incoming event, profile information retrieved from Adobe Experience Platform, custom action responses, etc. are stored in that journey instance and impact the journey size. It is advised, when a journey starts with an event, to limit the maximum size of that event payload (e.g., below **800 KB**) to avoid reaching that limit after a few activities, in the journey execution. This 800 KB guidance does not apply to business events or unitary events, which are subject to the stricter 64 KB limit described below. When the 1 MB limit is reached, the profile is in error status and will be excluded from the journey.
+* A journey instance for a profile has a maximum size of **1 MB**. All data gathered as part of the journey execution is stored in that journey instance. Therefore, data from an incoming event, profile information retrieved from Adobe Experience Platform, custom action responses, etc. are stored in that journey instance. This 1 MB limit applies to the runtime profile instance data traveling through the journey, not to the journey definition itself. It is advised, when a journey starts with an event, to limit the maximum size of that event payload (e.g., below **800 KB**) to avoid reaching that limit after a few activities, in the journey execution. This 800 KB guidance does not apply to business events or unitary events, which are subject to the stricter 64 KB limit described below. When the 1 MB limit is reached, the profile is in error status and will be excluded from the journey.
 
 * Any event that starts or enters a journey, including business events and unitary events, is subject to an additional, stricter guardrail: the event payload is limited to a maximum of **64 KB of uncompressed, minified JSON**. Events exceeding this size are dropped and do not trigger the journey. This is separate from, and stricter than, the 1 MB journey instance limit above. [Learn more about configuring business events](../event/about-creating-business.md).
 
@@ -103,7 +103,7 @@ This section covers guardrails and limitations for journeys, including general j
 
 #### Journey payload size validation {#journey-payload-size}
 
-When you save or publish a journey, Journey Optimizer validates the size of the serialized journey definition to preserve stability and performance. The payload size is measured in bytes and is not determined by the number of activities alone. Each activity contributes according to its saved configuration, including expressions, conditions, data mappings, parameters, and other configuration values.
+When you save or publish a journey, Journey Optimizer validates the size of the serialized journey definition, also called the journey payload, to preserve stability and performance. This journey definition size is different from the journey instance size, which is the runtime data carried by an individual profile as it progresses through the journey. The payload size is measured in bytes and is not determined by the number of activities alone. Each activity contributes according to its saved configuration, including expressions, conditions, data mappings, parameters, and other configuration values.
 
 Common contributors include:
 
@@ -122,9 +122,10 @@ There is no fixed size-per-activity value. Two journeys with the same number of 
 
 **Default configuration**
 
-* **Default maximum journey payload size**: **2 MB** (2,000,000 bytes). Some organizations may have custom limits configured by Adobe.
+* **Default maximum journey payload size**: **2 MB** (2,000,000 bytes). This is the maximum journey version payload that you can submit. Some organizations may have custom limits configured by Adobe.
 * **Warning threshold**: 90% of the maximum limit.
 * **Error threshold**: 100% of the maximum limit.
+* **Final processed payload size**: **4 MB**. Journey Optimizer adds system-generated processing fields to the payload internally.
 
 **Troubleshooting and recommendations**
 
