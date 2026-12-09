@@ -184,3 +184,5 @@ To get the most relevant results:
 * your request relates to template personalization rather than another task.
 
 When the setup is correct, refine the prompt by clarifying the data source, condition, output, and fallback, then generate again.
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-generative-personalization-expressions.md}}

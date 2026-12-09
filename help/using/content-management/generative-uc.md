@@ -301,3 +301,5 @@ The **[!UICONTROL Mode]** option under **[!UICONTROL Image settings]** controls 
 1. If AI does not find a matching image in your Digital Asset Management library, the variation shows a placeholder image. Add reference content or upload an image manually, then generate again.
 
     ![](assets/image-mode-2.png)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-generative-uc.md}}
