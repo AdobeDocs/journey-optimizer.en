@@ -9,73 +9,79 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page gives an overview of the native outbound channels and the Mobile App and Web inbound experiences of Adobe Journey Optimizer, and a table of where each channel is supported in journeys and campaigns.
+* **TL;DR:** This page gives an overview of the native outbound and inbound communication channels in Adobe Journey Optimizer and shows in which journeys and campaign types each channel is supported.
 
 **Intents:**
 
-* Tell outbound message delivery channels apart from Mobile App and Web inbound experiences.
-* Find which outbound channels Adobe Journey Optimizer supports: Email, Push notification, iOS Live activities, Mobile messages, Direct mail, WhatsApp, LINE and Custom channels.
-* Find which inbound channels Adobe Journey Optimizer supports: In-app, Web, Code-based Experience and Content Cards.
+* Understand the difference between outbound channels for message delivery and inbound Mobile App and Web experiences.
+* See which outbound channels are supported: Email, Push notifications, iOS Live activities, Mobile messages, Direct mail, WhatsApp, LINE and custom channels.
+* See which inbound channels are supported: In-app messaging, Web, Code-based Experience and Content cards.
 * Check whether a channel is supported in journeys, Action campaigns (Marketing), Action campaigns (Transactional), API-triggered campaigns or orchestrated campaigns.
-* Understand why custom channels are not supported in Transactional campaigns.
+* Find the starting page for each channel, for journeys and for campaigns.
 
 **Glossary:**
 
-* **Outbound channels:** Channels for message delivery that involve sending messages to customers without prior interaction, for example email campaigns and push notifications, where you proactively reach out to your audience.
-* **Mobile App and Web experiences (inbound channels):** Inbound experiences in which customers initiate interactions, for example in-app messaging and web-based experiences, where users engage with content on their own terms.
-* **Journeys:** One of the two primary contexts for using communication channels; they create customer experiences across multiple touchpoints and automate interactions based on user behavior and preferences.
-* **Campaigns:** One of the two primary contexts for using communication channels; they deploy specific marketing campaigns that use a given channel to achieve targeted objectives, such as promoting a new product or driving seasonal sales.
-* **iOS Live activities** *(product-specific)*: Persistent, real-time updates delivered directly on the iPhone Lock Screen and Dynamic Island, powered from API-triggered campaigns.
+* **Native channels** *(product-specific)*: The communication channels Adobe Journey Optimizer offers to engage with your audience. You can combine outbound message delivery and inbound experiences.
+* **Outbound channels for message delivery**: Channels that send messages to customers without prior interaction, where you proactively reach out to your audience (for example email campaigns and push notifications).
+* **Mobile App and Web experiences (inbound channels)**: Inbound experiences where customers initiate interactions and engage with content on their own terms (for example in-app messaging and web-based experiences).
+* **Journeys**: One of the two primary contexts for channels. Journeys create customer experiences across multiple touchpoints and automate interactions based on user behavior and preferences.
+* **Campaigns**: The other primary context for channels. Campaigns deploy specific marketing campaigns that use a given channel to achieve targeted objectives, such as promoting a new product or driving seasonal sales.
+* **Custom channels** *(product-specific)*: An outbound channel that brings any outbound HTTP endpoint into Journey Optimizer as a channel for campaigns and journeys, using the Channel Builder.
+* **iOS Live activities** *(product-specific)*: An outbound channel that delivers persistent, real-time updates on the iPhone Lock Screen and Dynamic Island, powered from API-triggered campaigns for individual use cases or broadcast use cases.
 
 **Guardrails:**
 
-* Currently, in custom channel configurations, you cannot select a message type. All messages sent through custom channels are treated as Marketing messages at send time.
-* Custom channels are not supported in Transactional campaigns (action or API-triggered).
+* Currently, in custom channel configurations, you cannot select a message type, so all messages sent through custom channels are treated as Marketing messages at send time.
 
 **Applicability:**
 
-* Email, Mobile message and Push notification: supported in journeys, Action campaigns (Marketing), Action campaigns (Transactional), API-triggered campaigns and orchestrated campaigns.
-* iOS Live activities: supported in API-triggered campaigns.
-* In-app, Web, Code-based experience, Content cards, WhatsApp and LINE: supported in journeys and Action campaigns (Marketing).
-* Direct mail: supported in journeys, Action campaigns (Marketing) and orchestrated campaigns.
-* Custom channels: supported in journeys, Action campaigns (Marketing) and orchestrated campaigns, and in API-triggered campaigns for Marketing only.
+The channel availability table marks supported contexts with a check mark and the other contexts with a dash.
+
+* **Journeys**: applies to Email, Mobile message, Push notification, In-app, Direct mail, Custom channels, Web, Code-based exp., Content cards, WhatsApp and LINE. Does not apply to iOS Live activities.
+* **Action campaigns (Marketing)**: applies to Email, Mobile message, Push notification, In-app, Direct mail, Custom channels, Web, Code-based exp., Content cards, WhatsApp and LINE. Does not apply to iOS Live activities.
+* **Action campaigns (Transactional)**: applies to Email, Mobile message and Push notification only. Custom channels are not supported in Transactional campaigns (action or API-triggered).
+* **API-triggered campaigns**: applies to Email, Mobile message, Push notification and iOS Live activities. Custom channels: Marketing only.
+* **Orchestrated campaigns**: applies to Email, Mobile message, Push notification, Direct mail and Custom channels.
 
 **Terminology:**
 
-* Canonical name: Adobe Journey Optimizer — Acronym: AJO
-* Canonical name: Mobile message — variants: Mobile messages, SMS
-* Canonical name: Push notification — variants: Push notifications, Push Notification Channel
-* Canonical name: iOS Live activities — variants: Live activities
-* Canonical name: LINE — variants: Line, LINE Messaging
-* Canonical name: Code-based Experience — variants: Code-based exp., Code-based experiences
-* Canonical name: Mobile App and Web experiences — variants: inbound channels, inbound experiences
-* Canonical name: Outbound channels — variants: outbound message delivery channels
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer.
+* Canonical name: Mobile message — variants: Mobile messages, SMS.
+* Canonical name: Push notification — variants: Push notifications, Push Notification Channel.
+* Canonical name: Code-based Experience — variants: Code-based exp.
+* Canonical name: In-app messaging — variants: In-app, In-app notifications.
+* Canonical name: Mobile App and Web experiences — variants: inbound experiences, inbound channels.
+* Do not confuse: "Outbound channels for message delivery" (you proactively reach out, without prior interaction) ≠ "Mobile App and Web experiences" (customers initiate interactions).
+* Do not confuse: "Action campaigns (Marketing)" ≠ "Action campaigns (Transactional)". They are separate columns in the availability table with different channel support.
+* Do not confuse: "Journeys" ≠ "Campaigns". They are the two primary contexts in which you use communication channels.
 
 **FAQ:**
 
-* **What is the difference between outbound channels and Mobile App and Web experiences?** Outbound channels send messages to customers without prior interaction; with Mobile App and Web inbound experiences, customers initiate interactions.
-* **Which channels are supported in Action campaigns (Transactional)?** Email, Mobile message and Push notification.
-* **Where can iOS Live activities be used?** In API-triggered campaigns, for individual use cases such as order tracking or ride status, or broadcast use cases such as sports scores or flight status.
-* **Can custom channels be used in Transactional campaigns?** No. Currently, you cannot select a message type in custom channel configurations, so all messages sent through custom channels are treated as Marketing messages at send time, and custom channels are not supported in Transactional campaigns (action or API-triggered).
+* **Which channels can I use in Transactional Action campaigns?** Email, Mobile message and Push notification.
+* **Can I use custom channels in Transactional campaigns?** No. All messages sent through custom channels are treated as Marketing messages at send time, so custom channels are not supported in Transactional campaigns (action or API-triggered).
+* **Where can I use iOS Live activities?** Only in API-triggered campaigns.
 * **Which channels are supported in orchestrated campaigns?** Email, Mobile message, Push notification, Direct mail and Custom channels.
+* **What is the difference between outbound and inbound channels?** Outbound channels send messages to customers without prior interaction. With Mobile App and Web inbound experiences, customers initiate interactions.
 
 **Related pages:**
 
-* For iOS Live activities: [Learn more about iOS Live activities](/help/using/mobile-live/get-started-mobile-live.md)
-* For Mobile messages: [Learn more about Mobile messages](/help/using/mobile/get-started-mobile.md)
+* To deliver real-time updates on the iPhone Lock Screen and Dynamic Island: [Learn more about iOS Live activities](/help/using/mobile-live/get-started-mobile-live.md)
+* To create, manage and configure Mobile messages: [Learn more about Mobile messages](/help/using/mobile/get-started-mobile.md)
+* To bring an outbound HTTP endpoint into Journey Optimizer as a channel: [Learn more about custom channels](/help/using/custom-channel/get-started-custom-channel.md)
+* To configure a custom channel: [custom channel configurations](/help/using/custom-channel/custom-channel-configuration.md)
 * To create and execute a journey: [Learn how to create and execute a journey](/help/using/building-journeys/journey-gs.md)
 * To create and execute a campaign: [Learn how to create and execute a campaign](/help/using/campaigns/get-started-with-campaigns.md)
-* For custom channel configurations: [custom channel configurations](/help/using/custom-channel/custom-channel-configuration.md)
 
 **Personas:**
 
-* **marketer:** Can use communication channels in two primary contexts, journeys and campaigns. Can check in the table which channels are supported in journeys, Action campaigns (Marketing), Action campaigns (Transactional), API-triggered campaigns and orchestrated campaigns. The page states that custom channels are not supported in Transactional campaigns (action or API-triggered). Where: "Channels in journeys & campaigns".
+* **marketer:** Can compare the outbound channels for message delivery with the inbound Mobile App and Web experiences. Can check in the availability table whether a channel is supported in journeys, Action campaigns (Marketing), Action campaigns (Transactional), API-triggered campaigns or orchestrated campaigns. The page states that custom channels are not supported in Transactional campaigns (action or API-triggered). Where: "Channels in journeys & campaigns".
 
 **Onboarding:**
 
 * **Level:** Beginner
-* **First minimal step:** Check the table to see the availability of each channel across journeys and campaigns.
+* **First minimal step:** Check the channel availability table to see where each channel is supported in journeys and campaigns.
+* **Next:** To create and execute a journey that uses communication channels: [Learn how to create and execute a journey](/help/using/building-journeys/journey-gs.md); To create and execute a campaign that uses a given channel: [Learn how to create and execute a campaign](/help/using/campaigns/get-started-with-campaigns.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: b352f345 -->
+<!-- ai-section-version: 1 | source-hash: 88ad643b -->
