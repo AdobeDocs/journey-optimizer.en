@@ -73,3 +73,5 @@ For further guidance on how to work with Adobe Experience Platform, explore the 
 * [Experience Data Model (XDM) schemas](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/schema/composition){target="_blank"}
 * [Datasets](https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/overview){target="_blank"}
 * [Datastreams](https://experienceleague.adobe.com/en/docs/experience-platform/datastreams/overview){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-context-data.md}}

@@ -9,118 +9,134 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** External data sources define a connection to third-party REST APIs, with an authentication mode and field groups, so that the data they return can be used in journeys, for example in conditions or to personalize an email.
+* **TL;DR:** This page explains how to create and configure an external data source in Journey Optimizer to connect to a third-party REST API, define its field groups, and set up its authentication, including the custom authentication mode with certificate-based (RS256) and HMAC-signed JWT client assertions.
 
 **Intents:**
 
-* Create an external data source from the list of data sources with Create Data Source, and enter its name, an optional description and the URL of the external service.
-* Configure the authentication of an external data source: No authentication, Basic, Custom or API key.
-* Add a field group for each API parameter set, with its Method, Dynamic Values, Response Payload and, for the POST method, Sent Payload.
-* Configure the custom authentication mode: the endpoint that generates the access token, the way the access token is injected in the HTTP request, and the cache duration of the token.
-* Configure certificate-based custom authentication with the default RS256 option or with HMAC signing.
+* Create an external data source that connects to a third-party system, with a name, an optional description, and the URL of the external service.
+* Choose the authentication mode for the external service: No authentication, Basic, Custom, or API key.
+* Add field groups with a method, dynamic values, and a response payload, and pass parameters in GET or POST calls.
+* Configure the custom authentication mode to retrieve an access token and inject it in the HTTP request, and set the token cache duration.
+* Configure certificate-based custom authentication with Adobe's managed certificate (RS256) for enterprise APIs such as Microsoft Entra ID or Okta.
+* Configure HMAC-signed JWT client assertions with your OAuth client secret.
 
 **Glossary:**
 
-* **External data source** *(product-specific)*: A connection to third-party systems, for example a hotel booking system used to check if the person has registered a room.
-* **Field group** *(product-specific)*: Added for each API parameter set of the external service with Add a New Field Group. Its settings are Used in, Method, Dynamic Values, Response Payload and, for the POST method, Sent Payload. In the weather example, one field group is created for each parameter set (city and long/lat).
+* **External data source** *(product-specific)*: A connection to a third-party system, for example a hotel booking system used to check if the person has registered a room. Once saved, it is ready to be used in your journeys, for example in your conditions or to personalize an email.
+* **Basic authentication**: Requires a username and a password. When the authentication call is performed, the `<username>:<password>` string, encoded in base64, is added in the Authentication header.
+* **API key authentication**: Defined by a Type ("API key"), a Name (the API key parameter name), a Value (the value of the API key), and a Location (for example "Query parameter", when the API key is located in the URL).
+* **Secrets**: Adobe Journey Optimizer automatically encrypts secrets defined in custom actions. Each organization's encryption keys are securely managed in a dedicated vault tied to the organization. When credentials are displayed in the interface, they are masked by default.
+* **Field group** *(product-specific)*: Added with Add a New Field Group, one for each API parameter set. In the weather example, one field group is created for each parameter set (city and long/lat).
 * **Used in**: Displays the number of journeys that use a field group. The View journeys icon displays the list of journeys using this field group.
-* **Dynamic Values**: The parameters of a field group, separated by a comma. Since the parameter values depend on the execution context, they are defined in the journeys.
-* **Response Payload**: An example of the payload returned by the call, pasted in the Payload field. Each time the API is called, the system retrieves all the fields included in the payload example. Paste a new payload changes the payload currently passed.
+* **Method**: The POST or GET method of the field group.
+* **Dynamic Values**: The parameters, separated by a comma, whose values depend on the execution context and are defined in the journeys. For a GET call, they are automatically added at the end of the call. For a POST call, they must also be specified with the exact same syntax in the body of the sent payload, as "param": "name of your parameter".
+* **Response Payload**: An example of the payload returned by the call, pasted in the Payload field. Verify that the field types are correct. Each time the API is called, the system retrieves all the fields included in the payload example. Paste a new payload changes the payload currently passed.
 * **Sent Payload**: The payload sent to the third-party system. It is only available if you select the POST method.
-* **Basic authentication mode**: An authentication mode that requires a username and a password. When the authentication call is performed, the `<username>:<password>` string, encoded in base64, is added in the Authentication header.
-* **Custom authentication mode** *(product-specific)*: An authentication mode used for complex authentication, frequently used to call API wrapping protocols such as OAuth2, to retrieve an access token to be injected in the real HTTP request for the action. The action execution is a two-step process: call the endpoint to generate the access token, then call the REST API by injecting the access token.
-* **authorizationType**: Defines how the generated access token is injected in the HTTP call for the action. Values: `bearer` (in the Authorization header, as `Authorization: Bearer <access token>`), `header` (as a header whose name is defined by `tokenTarget`) and `queryParam` (as a query parameter whose name is defined by `tokenTarget`).
-* **tokenInResponse**: Indicates how to extract the access token from the authentication call: `response` (the HTTP response is the access token) or a JSON selector in the format `json://<path to the access token property>`.
-* **cacheDuration**: The parameter of the custom authentication payload that specifies the retention duration of the generated token in the cache, with an optional `expiryInResponse` (a JSON selector in the format `json://<field path to expiry>`) or an optional `duration` (an integer value), and a `timeUnit`.
-* **Certificate-based custom authentication** *(product-specific)*: A custom authentication configured by adding `"subType": "certificateCredential"` to the custom authorization payload, for enterprise APIs that enforce certificate-based identity verification, such as Microsoft Entra ID. By default, Journey Optimizer uses Adobe's managed certificate to sign a JWT client assertion with `RS256` and exchange it for an access token; no client secret is required for this default RS256 option. When `subType` is absent, behavior is identical to standard custom authentication and existing configurations are not affected.
-* **aud**: The audience value included in the JWT client assertion. For Microsoft Entra ID, it is the same as the `endpoint` URL, but it must always be explicitly set.
-* **alg**: The optional JWT signing algorithm of certificate-based custom authentication. `RS256` is the default. It is configured in the custom authorization payload; there is no separate UI control for the signing algorithm.
-* **JWT client assertion**: The assertion that Journey Optimizer generates and signs, as defined in RFC 7523. You do not author it. The `client_assertion` and `client_assertion_type` fields are automatically injected by the platform at runtime, immediately before the token endpoint call. For RS256, `exp` is `iat` + 600 seconds (10 minutes); for HMAC, `exp` is `iat` + 300 seconds (5 minutes). Each assertion uses a unique `jti`, which makes it replay-attack safe.
-* **Adobe certificate**: For the default RS256 option, the certificate issued by DigiCert (public CA) and managed by Adobe, with its associated private key. You never upload or enter a certificate.
-* **HMAC-signed JWT client assertions**: Certificate-based custom authentication with `alg` set to `HS256`, `HS384` or `HS512`. Journey Optimizer uses your OAuth `client_secret` as the signing key. The HMAC JWT uses `typ: JWT` and the selected `alg`, without `x5t`. HMAC-signed JWT authentication is available in Limited Availability.
+* **Custom authentication mode** *(product-specific)*: Used for complex authentication, frequently to call API wrapping protocols such as OAuth2, to retrieve an access token to be injected in the real HTTP request for the action. The action execution is a two-step process: call the endpoint to generate the access token, then call the REST API by injecting the access token. The Click to check the authentication button controls if the custom authentication payload is correctly configured; when the test is successful, the button turns green.
+* **`endpoint`, method, `headers`, `body`**: The definition of the endpoint called to generate the access token: its URL, the HTTP method (`GET` or `POST`), key-value pairs injected as headers if required, and the body of the call if the method is POST.
+* **`bodyType`**: The format and encoding of the authentication call body. `form`: content type application/x-www-form-urlencoded (charset UTF-8), key-value pairs serialized as `key1=value1&key2=value2&...`. `json`: content type application/json (charset UTF-8), key-value pairs serialized as a json object.
+* **`authorizationType`**: How the generated access token is injected in the HTTP call for the action. `bearer`: in the Authorization header, as `Authorization: Bearer <access token>`. `header`: as a header named by `tokenTarget`. `queryParam`: as a query param named by `tokenTarget`; for instance, if `tokenTarget` is `myQueryParam`, the URL of the action call is `<url>?myQueryParam=<access token>`.
+* **`tokenTarget`**: The name of the header or queryParam. Optional, mandatory if `authorizationType` is `header` or `queryParam`.
+* **`tokenInResponse`**: How to extract the access token from the authentication call: `response` (the HTTP response is the access token) or a json selector in the format `json://<path to the access token property>`, for example `json://access_token`.
+* **`cacheDuration`**: The retention duration of the generated token in the cache. It uses either `expiryInResponse` (a json selector) or `duration` (an integer value), which are mutually exclusive, and a `timeUnit` (milliseconds, seconds, minutes, hours, days, months, years).
+* **Certificate-based custom authentication** *(product-specific)*: For enterprise APIs that enforce certificate-based identity verification, such as Microsoft Entra ID. Activated by adding `"subType": "certificateCredential"` to the custom authorization payload. By default, Journey Optimizer uses Adobe's managed certificate to sign a JWT client assertion with `RS256` and exchange it for an access token; no client secret is required for this default RS256 option. It implements OAuth 2.0 client credentials with a JWT client assertion, as defined in RFC 7523. All other fields (`endpoint`, `method`, body params, `tokenInResponse`) remain unchanged. When `subType` is absent, behavior is identical to standard custom authentication; existing configurations are not affected.
+* **`subType`**: Set to `"certificateCredential"` to activate certificate-based authentication.
+* **`aud`**: The audience value included in the JWT client assertion. For Microsoft Entra ID, this is the same as the `endpoint` URL, but it must always be explicitly set.
+* **`alg`** (optional): The JWT signing algorithm. Supported values are `RS256` (default), `HS256`, `HS384`, and `HS512`. When `alg` is absent or set to `RS256`, the existing RSA flow runs unchanged. It is configured in the custom authorization payload; there is no separate UI control for the signing algorithm.
+* **JWT client assertion**: Generated and signed by Journey Optimizer; you do not author it. Its structure is given so your Identity Provider team can validate the claims. For RS256, the header contains `alg` and `x5t` (the base64url SHA-1 thumbprint of Adobe's leaf certificate), and the payload contains `iss` and `sub` (`<client_id>`), `aud`, `iat`, `exp` (`iat` + 600 seconds, 10 minutes, consistent with Okta and Entra ID requirements), and a unique `jti` per request, which makes it replay-attack safe. For HMAC, the JWT uses `typ: JWT` and the selected `alg`, without `x5t`, and `exp` is `iat` + 300 seconds (5 minutes).
+* **`client_assertion` and `client_assertion_type`**: Never authored by the user. They are automatically injected by the platform at runtime, immediately before the token endpoint call.
+* **Adobe's leaf certificate** *(product-specific)*: The certificate managed by Adobe for the default RS256 option. Issued by DigiCert (public CA), managed by Adobe, algorithm RS256 (RSA). Adobe automatically rotates it 60 days before expiry (certificate lifetime: 13 months), and the previous certificate remains valid until 30 days before expiry. Your Identity Provider verifies the JWT signature against it.
+* **HMAC-signed JWT client assertion** *(product-specific)*: Available in Limited Availability. Activated by setting `alg` to `HS256`, `HS384`, or `HS512`. Journey Optimizer uses your OAuth `client_secret` as the signing key. Journey Optimizer does not send `client_secret` to the token endpoint: it sends the other authored `bodyParams` and automatically adds `client_assertion_type=urn:ietf:params:oauth:client-assertion-type:jwt-bearer` and `client_assertion`.
 
 **Guardrails:**
 
-* REST APIs using POST or GET and returning JSON are supported. The supported authentication modes are no authentication, API key, basic and custom.
-* Data source name: only alphanumeric characters and underscores are allowed; maximum length of 30 characters (hard limit).
-* Field group name: only alphanumeric characters and underscores are allowed; maximum length of 30 characters (hard limit).
-* The URL of the external service cannot use Adobe addresses that are not publicly available, nor IP addresses.
-* For a POST call, the parameters listed in Dynamic Values must also be specified with the exact same syntax in the body of the sent payload.
-* Encode64 is the only function available in the authentication payload.
-* The `tokenInResponse` JSON selector assumes that the response is a JSON; other formats such as XML are not supported.
-* In the custom authentication payload, `body` is mandatory if the method is POST, and `tokenTarget` is mandatory if `authorizationType` is `header` or `queryParam`. In `cacheDuration`, `expiryInResponse` and `duration` are mutually exclusive.
-* The cache duration of the authentication token is 1 hour (default). It can be adapted in the custom authentication payload.
-* The authentication token is cached per journey: if two journeys are using the same custom action, each journey has its own token cached, and that token is not shared between those journeys. Authentication token retention is cached in services, with no persistence: if a service is restarted, it starts with a clean cache.
-* Certificate-based custom authentication adds two mandatory fields to the standard `customAuthorization` schema: `subType` and `aud`.
-* `alg` supported values: `RS256`, `HS256`, `HS384` and `HS512`. Any other value, including lowercase, is rejected when the authentication is tested or executed.
-* Certificate-based custom authentication token endpoint URL: must be HTTPS. Avoid URLs containing `?`, which is a sign the authorization endpoint was pasted instead of the token endpoint.
-* Certificate-based custom authentication `method`: must be `POST`.
-* Certificate-based custom authentication `client_id`: must not be blank and must have no leading or trailing whitespace. A blank value produces a valid-looking JWT that the Identity Provider will reject with an opaque error.
-* Certificate-based custom authentication `scope`: expressed as a single space-separated string in `bodyParams`; maximum 1000 characters total (hard limit).
-* Adobe certificate rotation (RS256): Adobe automatically rotates the certificate 60 days before expiry (certificate lifetime: 13 months). The previous certificate remains valid until 30 days before expiry. Customers are not currently notified of rotation, so you must periodically call the mTLS Public Certificate API to check the `expiryDate` and update the registered certificate in your IDP before the old certificate is revoked 30 days before expiry.
-* HMAC: in addition to the fields required for RS256 (`"subType": "certificateCredential"`, an explicit `aud`, `"method": "POST"`, `"bodyType": "form"` and `client_id` in `body.bodyParams`), add `client_secret` to `body.bodyParams`.
-* HMAC minimum `client_secret` length, measured in UTF-8 bytes, not characters: 32 bytes for HS256, 48 bytes for HS384, 64 bytes for HS512.
+* Supported APIs: REST APIs using POST or GET and returning JSON. Supported authentication modes: no authentication, API key, basic, and custom.
+* Data source name: only alphanumeric characters and underscores are allowed; maximum length 30 characters (hard limit).
+* Field group name: only alphanumeric characters and underscores are allowed; maximum length 30 characters (hard limit).
+* URL: the use of Adobe addresses that are not publicly available and the use of IP addresses are not allowed.
+* Authentication call body: a limited body structure, defined in `bodyParams` (key-value pairs). When configuring custom authentication for a custom action, nested JSON objects (for example sub-objects within `bodyParams`) are supported.
+* `tokenInResponse` selector: assumes that the response is a json; other formats such as XML are not supported.
+* Authentication payload: Encode64 is the only function available.
+* Token cache: the authentication token is cached per journey; if two journeys use the same custom action, each journey has its own token cached and the token is not shared. Retention is cached in services with no persistence; if a service is restarted, it starts with a clean cache.
+* Cache duration: 1 hour (default); it can be adapted by specifying another retention duration in the custom authentication payload.
+* Certificate-based mandatory fields: `subType` and `aud`.
+* Certificate-based token endpoint URL: must be HTTPS. Avoid URLs containing `?`; this is a sign the authorization endpoint was pasted instead of the token endpoint.
+* Certificate-based `method`: must be `POST`. OAuth token endpoints only accept POST requests.
+* Certificate-based `client_id`: must not be blank and must have no leading or trailing whitespace. A blank value produces a valid-looking JWT that the Identity Provider rejects with an opaque error.
+* Certificate-based `scope`: a single space-separated string in `bodyParams`; maximum 1000 characters total (hard limit).
+* `alg` values: any value other than `RS256`, `HS256`, `HS384`, or `HS512`, including lowercase, is rejected when the authentication is tested or executed.
+* Certificate (RS256 only): Adobe manages the certificate and private key; you never upload or enter a certificate.
+* Certificate rotation (RS256 only): customers are not currently notified of certificate rotation, so you must periodically call the mTLS Public Certificate API to check the `expiryDate` and update the registered certificate in your IDP before the old certificate is revoked 30 days before expiry.
+* HMAC required fields: the same fields as RS256 (`"subType": "certificateCredential"`, an explicit `aud`, `"method": "POST"`, `"bodyType": "form"`, and `client_id` in `body.bodyParams`), plus `client_secret` in `body.bodyParams`.
+* HMAC minimum `client_secret` length, measured in UTF-8 bytes, not characters: HS256 32 bytes, HS384 48 bytes, HS512 64 bytes.
 
 **Prerequisites and permissions:**
 
-* RS256 certificate-based custom authentication: before using the custom action in a live journey with RS256, you must register Adobe's leaf certificate in your Identity Provider. To retrieve it, call the mTLS Public Certificate API, find the entry where `certCommonName` is `ajo-journeys.aep-mtls.adobe.com` and register its `publicCertificate` value, not the intermediate or root CA certificates.
-* HMAC signing: your identity provider must accept `client_secret_jwt` with the same secret and algorithm.
+* RS256 certificate-based custom authentication: before using the custom action in a live journey with RS256, you must register Adobe's leaf certificate in your Identity Provider. Retrieve it from the mTLS Public Certificate API, in the entry where `certCommonName` is `ajo-journeys.aep-mtls.adobe.com`, and register the `publicCertificate` value from that entry, not the intermediate or root CA certificates.
+* HMAC-signed JWT client assertions: your identity provider must accept `client_secret_jwt` with the same secret and algorithm.
 
 **Applicability:**
 
-* The Adobe certificate requirements apply to the default RS256 option. They do not apply to HMAC signing, which does not require Adobe certificate registration.
+* Adobe certificate requirements (properties, registration in the Identity Provider): apply to the default RS256 option; do not apply to HMAC signing. HMAC signing does not require Adobe certificate registration.
+* JWT header and payload structure shown on the page: applies to the default RS256 option; the HMAC differences are given in the HMAC section.
 
 **Terminology:**
 
-* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
-* Canonical name: Adobe Experience Platform — Acronym: AEP — variants: Platform
-* Canonical name: Identity Provider — Acronym: IDP — variants: identity provider
-* Canonical name: OAuth 2.0 — variants: OAuth2
-* Do not confuse: "external data source" ≠ "built-in Adobe Experience Platform data source". As opposed to the built-in Adobe Experience Platform data source, you can create as many external data sources as you need.
-* Do not confuse: "RS256" (signed with Adobe's managed private key, verified with Adobe's registered public certificate) ≠ "HMAC signing" (signed with your OAuth `client_secret`).
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer.
+* Canonical name: Adobe Experience Platform — Acronym: AEP.
+* Canonical name: Identity Provider — Acronym: IDP.
+* Canonical name: certificate-based custom authentication — variants: certificate credential authentication type (`"subType": "certificateCredential"`).
+* Canonical name: HMAC-signed JWT client assertions — variants: HMAC signing, HMAC-signed JWT authentication.
+* Do not confuse: "external data source" ≠ "built-in Adobe Experience Platform data source". You can create as many external data sources as you need.
+* Do not confuse: "external data source" ≠ "custom action".
+* Do not confuse: "RS256" (default, Adobe's managed certificate and private key, no client secret) ≠ "HS256 / HS384 / HS512" (HMAC, your OAuth `client_secret` as the signing key, no Adobe certificate registration).
+* Do not confuse: "token endpoint" ≠ "authorization endpoint". A token endpoint URL containing `?` is a sign the authorization endpoint was pasted.
+* Do not confuse: "Adobe's leaf certificate" (to register) ≠ "intermediate or root CA certificates" (not to register).
+* Do not confuse: "Response Payload" (example of the payload returned by the call) ≠ "Sent Payload" (payload sent to the third-party system, POST only).
+* Do not confuse: `expiryInResponse` ≠ `duration` in `cacheDuration`; they are mutually exclusive.
 
 **FAQ:**
 
-* **Should I use a data source or a custom action for external data?** As the responses are now supported, you should use custom actions instead of data sources for external data sources use-cases. Custom Actions without Data Lake persistence are the right choice when the data is only useful inside the journey and the external system is accessible via an API endpoint.
-* **How are parameters passed in a GET call and in a POST call?** In a GET call, you enter the parameters in the Dynamic Values field and they are automatically added at the end of the call. In a POST call, you list the parameters in the Dynamic Values field and also specify them in the body of the sent payload, for example `{"id":{"param":"identifier"}}`.
-* **How do I check that the custom authentication payload is correctly configured?** Use the Click to check the authentication button. When the test is successful, the button turns green.
-* **How long is the custom authentication token cached?** The cache duration by default is 1 hour. You can change it with the `cacheDuration` parameter of the custom authentication payload, in milliseconds, seconds, minutes, hours, days, months or years. Cache duration helps to avoid too many calls to the authentication endpoints.
-* **Does certificate-based custom authentication require a client secret?** No client secret is required for the default RS256 option. With HMAC signing, Journey Optimizer uses your OAuth `client_secret` as the signing key and does not send `client_secret` to the token endpoint; it sends the other authored `bodyParams` and automatically adds `client_assertion_type=urn:ietf:params:oauth:client-assertion-type:jwt-bearer` and `client_assertion`.
-* **Are nested JSON objects supported in custom authentication?** Yes. When configuring custom authentication for a custom action, nested JSON objects (for example, sub-objects within `bodyParams`) are supported.
-* **How are secrets protected?** Adobe Journey Optimizer automatically encrypts secrets defined in custom actions. Each organization's encryption keys are managed in a dedicated vault tied to their organization. When credentials are displayed in the interface, they are masked by default.
+* **How many external data sources can I create?** As many as you need, as opposed to the built-in Adobe Experience Platform data source.
+* **Which authentication modes are supported?** No authentication, API key, basic, and custom.
+* **How do I pass parameters in a POST call?** List them in the Dynamic Values field and specify them with the exact same syntax in the body of the sent payload, for example `{"id":{"param":"identifier"}}`.
+* **How long is the custom authentication token cached?** The cache duration by default is 1 hour. You can change it with the `cacheDuration` parameter of the custom authentication payload. The token is cached per journey.
+* **Do I need to upload a certificate for certificate-based custom authentication?** No. For RS256, Adobe manages the certificate and private key and you never upload or enter a certificate, but you must register Adobe's leaf certificate in your Identity Provider. HMAC signing does not require Adobe certificate registration.
+* **Is my `client_secret` sent to the token endpoint with HMAC signing?** No. Journey Optimizer uses it as the signing key and does not send it to the token endpoint.
 
 **Examples:**
 
-* Weather API data source: the calls `https://api.adobeweather.org/weather?city=London,uk&appid=1234` and `https://api.adobeweather.org/weather?lat=35&lon=139&appid=1234` are composed of a main URL (`https://api.adobeweather.org/weather`), two parameter sets ("city" for the city and "lat/long" for the latitude and longitude) and the API key (appid).
-* API key authentication for the weather example: Type "API key", Name "appid" (the API key parameter name), Value "1234" (the value of the API key), Location "Query parameter" (the API key is located in the URL).
-* Field group for the "long/lat" parameter set: Method GET, Dynamic Values "long,lat", and a Response Payload example found on a weather API website.
-* Use in a journey: if the temperature is above 30°C, you can decide to send a specific communication.
-* Header authentication type: `authorizationType` set to `header` with `tokenTarget` set to `x-auth-token`, `tokenInResponse` set to `json://token` and `cacheDuration` with `expiryInResponse` set to `json://expiryDuration` and `timeUnit` set to `minutes`.
-* Certificate credential authentication type for Microsoft Entra ID and for Okta: `"subType": "certificateCredential"`, `authorizationType` set to `bearer`, `aud` set to the same URL as the token `endpoint`, method POST, `bodyType` set to `form` with `client_id`, `grant_type` set to `client_credentials` and `scope`, and `tokenInResponse` set to `json://access_token`.
+* Weather API (external data source): main URL `https://api.adobeweather.org/weather`, two parameter sets ("city" and "lat/long"), and the API key `appid`, configured with the API key authentication mode (Name "appid", Value "1234", Location "Query parameter"). Example calls: `https://api.adobeweather.org/weather?city=London,uk&appid=1234` and `https://api.adobeweather.org/weather?lat=35&lon=139&appid=1234`.
+* Weather API field group: for the "long/lat" parameter set, the GET method with the Dynamic Values "long,lat". The data source can then be used in a condition: if the temperature is above 30°C, you can decide to send a specific communication.
+* Bearer custom authentication: a POST call to the authentication endpoint with a Basic Authorization header built with `EncodeBase64(<epsilon Client Id>:<epsilon Client Secret>)`, a `form` body, `"tokenInResponse": "json://access_token"`, and a `cacheDuration` of 5 minutes.
+* Header custom authentication: `"authorizationType": "header"` with `"tokenTarget": "x-auth-token"`, `"tokenInResponse": "json://token"`, and `cacheDuration` read from the response with `"expiryInResponse": "json://expiryDuration"` in minutes. Example login API response: `{"token": "...", "expiryDuration" : 5}`.
+* Certificate-based custom authentication for Microsoft Entra ID: `"subType": "certificateCredential"`, with `aud` and `endpoint` both set to `https://login.microsoftonline.com/{tenantId}/oauth2/v2.0/token`, a `form` body with `client_id`, `"grant_type": "client_credentials"`, and `scope`.
+* Certificate-based custom authentication for Okta: the same structure, with `aud` and `endpoint` set to `https://<your-okta-domain>/oauth2/v1/token`.
 
 **Best practices:**
 
-* Recommendation: leave at least a one-minute buffer between the external API's token expiration period and your Journey Optimizer `cacheDuration` setting, especially under heavy workloads, to avoid expiration mismatches and 401 errors.
-* Recommendation: use HTTPS for the URL of the external service, for security reasons (strongly recommended).
+* External data source use cases: as responses are now supported, you should use custom actions instead of data sources. Custom Actions without Data Lake persistence are the right choice when the data is only useful inside the journey and the external system is accessible via an API endpoint.
+* External service URL: HTTPS is strongly recommended for security reasons.
+* Token expiration (recommended): leave at least a one-minute buffer between the external API's token expiration period and your Journey Optimizer `cacheDuration` setting, especially under heavy workloads, to avoid expiration mismatches and 401 errors.
 
 **Related pages:**
 
-* For the guardrails when working with external systems: [Integrate Journey Optimizer with external systems](/help/using/configuration/external-systems.md)
-* For more information on responses: [custom action responses](/help/using/action/action-response.md)
-* For a comparison of all data access options: [Choose your data access strategy](/help/using/datasource/about-data-sources.md#data-access-strategy)
-* For the expressions that define Dynamic Values parameter values in journeys: [Learn more about expressions](/help/using/building-journeys/expression/expressionadvanced.md)
+* For custom action responses: [custom action responses](/help/using/action/action-response.md)
+* For a comparison of all data access options: [Choose your data access strategy](/help/using/datasource/about-data-sources.md)
+* For the expressions that define dynamic values in journeys: [Learn more about expressions](/help/using/building-journeys/expression/expressionadvanced.md)
 
 **Personas:**
 
-* **developer:** Can write the custom authentication payload with `endpoint`, `method`, `headers`, `body`, `tokenInResponse`, `cacheDuration`, `authorizationType` and `tokenTarget`. Can set `authorizationType` to `bearer`, `header` or `queryParam`. The page states that Encode64 is the only function available in the authentication payload. Where: "Custom authentication mode".
-* **admin:** Can create an external data source with a name, an optional description and the URL of the external service. Can configure the authentication as No authentication, Basic, Custom or API key. The page states that the name allows only alphanumeric characters and underscores, with a maximum length of 30 characters. Where: "Create and configure an external data source".
+* **developer:** Can define the custom authentication payload with `endpoint`, `method`, `headers`, `body`, `tokenInResponse`, `cacheDuration`, `authorizationType` and `tokenTarget`. Can pass POST parameters in Dynamic Values and in the sent payload, for example `{"id":{"param":"identifier"}}`. Can add `"subType": "certificateCredential"`, `aud` and `alg` (`RS256`, `HS256`, `HS384` or `HS512`) for JWT client assertions. The page states that Encode64 is the only function available in the authentication payload. Where: "Custom authentication mode".
+* **admin:** Can configure an external data source with one of the supported authentication modes: no authentication, API key, basic, or custom. Can adapt the token cache duration, 1 hour by default, in the custom authentication payload. Can check the `expiryDate` with the mTLS Public Certificate API and update the registered certificate in the IDP for RS256. The page states that data source and field group names allow only alphanumeric characters and underscores, with a maximum length of 30 characters. Where: "Guardrails".
 
 **Onboarding:**
 
 * **Level:** Intermediate, Experienced
 * **First minimal step:** From the list of data sources, select Create Data Source to create a new external data source.
-* **Success check:** Once your changes are saved, the data source is configured and ready to be used in your journeys.
+* **Success check:** When the custom authentication test is successful, the Click to check the authentication button turns green.
+* **Next:** To define in the journeys the dynamic values of a field group, which depend on the execution context: [Learn more about expressions](/help/using/building-journeys/expression/expressionadvanced.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 274cf591 -->
+<!-- ai-section-version: 1 | source-hash: c549e79b -->
