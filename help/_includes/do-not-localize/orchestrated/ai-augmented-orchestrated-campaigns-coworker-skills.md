@@ -9,42 +9,46 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** Coworker brings natural-language tools into Adobe Journey Optimizer to help you find and inspect your Orchestrated campaigns, through the Orchestrated Campaign Workflow skill, with sample prompts.
+* **TL;DR:** The Orchestrated Campaign Workflow skill of Coworker lets you find and inspect your Orchestrated campaigns in Adobe Journey Optimizer with natural-language prompts, without using the API or navigating the Journey Optimizer UI.
 
 **Intents:**
 
-* List, browse, filter, search, or count your Orchestrated campaigns with Orchestrated Campaign Workflow, for example filtering by status, channel, or tag name.
-* Retrieve the details, status, metadata, lifecycle, and execution history of a specific Orchestrated campaign that you identify by name or ID with Orchestrated Campaign Workflow.
-* See the embedded campaigns or the deep link of a specific Orchestrated campaign with Orchestrated Campaign Workflow.
-* Visualize the activity graph of a specific Orchestrated campaign with Orchestrated Campaign Workflow.
-* Get live visibility into your Orchestrated campaign data without using the API or navigating the Journey Optimizer UI.
+* List and browse your Orchestrated campaigns as a dashboard with metric cards, charts, and a campaign table.
+* Filter or search campaigns, for example by status, channel, or tag name.
+* Count the campaigns that match a criterion, such as a tag.
+* Fetch a single campaign by name or ID to see its details, status, metadata, lifecycle (such as who published it), embedded campaigns, or deep link.
+* Check the execution history of a campaign: how many times it ran and whether it failed.
+* Draw the activity graph of a campaign.
 
 **Glossary:**
 
-* **Coworker** *(product-specific)*: Brings natural-language tools into Adobe Journey Optimizer to help you find and inspect your Orchestrated campaigns.
-* **Orchestrated Campaign Workflow** *(product-specific)*: Coworker skill that lets you read your Orchestrated campaigns. It lists, filters by tag name, searches, or counts campaigns, rendered as a rich dashboard with metric cards, charts, and a campaign table, and fetches a single campaign by name or ID with its details, status, lifecycle, execution history, embedded campaigns, deep link, or activity graph. It replaces the Orchestrated Campaign List, Orchestrated Campaign Get, and Orchestrated Campaign Workflow Renderer skills.
-* **Lifecycle history** (of an Orchestrated campaign): Shows how a campaign evolved over time.
-* **Execution history** (of an Orchestrated campaign): Shows how many times a campaign ran and whether it failed.
+* **Coworker** *(product-specific)*: brings natural-language tools into Adobe Journey Optimizer to help you find and inspect your Orchestrated campaigns.
+* **Orchestrated Campaign Workflow** (`orchestrated-campaign-workflow`) *(product-specific)*: the Coworker skill that lets you read your Orchestrated campaigns.
 
 **Guardrails:**
 
-* Orchestrated Campaign Workflow is read-only.
-* Creating, editing, publishing, or deleting Orchestrated campaigns through Coworker is not supported.
+* The skill is read-only: creating, editing, publishing, or deleting Orchestrated campaigns through Coworker is not supported.
 * Orchestrated campaign analytics and performance reporting are not supported.
-* Orchestrated Campaign Workflow only covers Orchestrated campaigns, not regular campaigns or journeys.
+
+**Applicability:**
+
+* Applies: Orchestrated campaigns.
+* Does not apply: regular campaigns or journeys.
 
 **Terminology:**
 
-* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
-* Canonical name: Orchestrated Campaign Workflow — variants: `orchestrated-campaign-workflow`
+* Canonical name: Orchestrated Campaign Workflow — variants: `orchestrated-campaign-workflow`.
+* Canonical name: Orchestrated campaign — Acronym: OC (used in the sample prompts, for example "Show LIVE OCs using email.").
+* Former skills: Orchestrated Campaign List, Orchestrated Campaign Get, and Orchestrated Campaign Workflow Renderer are replaced by Orchestrated Campaign Workflow.
 
 **FAQ:**
 
-* **Can I create, edit, publish, or delete Orchestrated campaigns through Coworker?** No. Orchestrated Campaign Workflow is read-only.
-* **Which skill do I use to list, search, or count Orchestrated campaigns, or to inspect a single named campaign?** Use Orchestrated Campaign Workflow for both.
-* **What happened to the Orchestrated Campaign List, Orchestrated Campaign Get, and Orchestrated Campaign Workflow Renderer skills?** They were replaced by a single skill, Orchestrated Campaign Workflow.
-* **How does Coworker present a list of Orchestrated campaigns?** As a rich dashboard with metric cards, charts, and a campaign table.
-* **Does Orchestrated Campaign Workflow support Orchestrated campaign analytics and performance reporting?** No. Orchestrated campaign analytics and performance reporting are not supported.
+* **Can I create or edit Orchestrated campaigns with Coworker?** No. The skill is read-only: creating, editing, publishing, or deleting Orchestrated campaigns is not supported.
+* **How are the results of a list or search shown?** Coworker renders the results as a rich dashboard with metric cards, charts, and a campaign table.
+* **How do I get the details of one campaign?** Fetch a single campaign by name or ID to see its details, status, lifecycle, execution history, embedded campaigns, deep link, or activity graph.
+* **Does the skill cover regular campaigns or journeys?** No. The skill only covers Orchestrated campaigns.
+* **Can I get performance reporting for Orchestrated campaigns?** No. Orchestrated campaign analytics and performance reporting are not supported.
+* **Which skills does Orchestrated Campaign Workflow replace?** The Orchestrated Campaign List, Orchestrated Campaign Get, and Orchestrated Campaign Workflow Renderer skills.
 
 **Examples:**
 
@@ -52,23 +56,23 @@ For complete understanding, this information should be combined with the documen
 * Filter and search: "Show LIVE OCs using email."
 * Count: "How many orchestrated campaigns are tagged Loyalty?"
 * Inspect a campaign: "Show me the details of the Summer Re-engagement OC." and "Who published the Welcome Series OC?"
-* Execution history: "Did the Holiday Promo OC fail?"
-* Activity graph: "Draw the graph for the Onboarding orchestrated campaign."
+* Check the execution history: "Did the Holiday Promo OC fail?"
+* Visualize the campaign graph: "Draw the graph for the Onboarding orchestrated campaign."
 
 **Related pages:**
 
-* For an overview of Coworker skills across Journeys, Loyalty, Content Management, Decisioning, Channels, and Orchestrated campaigns in Journey Optimizer: [Coworker skills for Journey Optimizer](/help/using/start/ai-features.md#cx-coworker-skills)
+* For an overview of Coworker skills across Journeys, Loyalty, Content Management, Decisioning, Channels, and Orchestrated campaigns: [Coworker skills for Journey Optimizer](/help/using/start/ai-features.md)
 
 **Personas:**
 
-* **marketer:** Can list, browse, filter, search, or count Orchestrated campaigns with Orchestrated Campaign Workflow, for example by status, channel, or tag name. Can retrieve the details, status, metadata, lifecycle, execution history, embedded campaigns, deep link, and activity graph of one campaign identified by name or ID. The page states that this skill is read-only. Where: "Coworker for Orchestrated campaigns".
+* **marketer:** Can list, filter by tag name, search, or count Orchestrated campaigns with Orchestrated Campaign Workflow, and fetch a campaign by name or ID. Fetching a campaign shows its details, status, lifecycle, execution history, embedded campaigns, deep link, or activity graph. The page states that creating, editing, publishing, or deleting Orchestrated campaigns is not supported. Where: "Orchestrated Campaign Workflow".
 
 **Onboarding:**
 
 * **Level:** Beginner
-* **First minimal step:** Use Orchestrated Campaign Workflow to browse, search, and filter your Orchestrated campaigns.
+* **First minimal step:** Use the Orchestrated Campaign Workflow skill to list your Orchestrated campaigns, for example with the prompt "List all my orchestrated campaigns."
 * **Success check:** Coworker renders the results as a rich dashboard with metric cards, charts, and a campaign table.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 26dcbadd -->
+<!-- ai-section-version: 1 | source-hash: 3964b01a -->
