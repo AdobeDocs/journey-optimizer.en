@@ -39,7 +39,7 @@ Learn how to use iteration syntax to display dynamic lists of data from various 
 
 >[!ENDTABS]
 
-<img alt="" src="https://cdn.experienceleague.adobe.com/icons/lightbulb.svg" width="20" style="vertical-align:middle"> Catch up on the most useful documentation updates of the last two months in the [Documentation highlights](using/rn/documentation-highlights.md).
+<img alt="" src="https://cdn.experienceleague.adobe.com/icons/lightbulb.svg" width="12"> Catch up on the most useful documentation updates of the last two months in the [Documentation highlights](using/rn/documentation-highlights.md).
 
 ## Explore by topic {#section-explore}
 
