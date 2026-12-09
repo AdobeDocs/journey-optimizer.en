@@ -296,11 +296,14 @@ Once identified, remove those addresses from the Journey Optimizer suppression l
 
 ### Troubleshoot malformedNotification errors in push notifications {#malformed-notification-push}
 
-When a push notification payload sent to FCM (Firebase Cloud Messaging) or APNs (Apple Push Notification service) is rejected because of a missing or invalid field, the failure is recorded in the Message Feedback Event Dataset with a `feedbackStatus` of `error` and a `messageFailure.reason` of `malformedNotification`. This error occurs **before** the notification reaches the device.
+When a push notification payload is rejected because of a missing or invalid field, the failure is recorded in the Message Feedback Event Dataset with a `feedbackStatus` of `error` and a `messageFailure.reason` of `malformedNotification`. The error comes from one of two sources:
+
+* Journey Optimizer detects the problem **before** the notification reaches FCM (Firebase Cloud Messaging) or APNs (Apple Push Notification service). See **Resolution steps**.
+* FCM or APNs rejects the notification and returns an error. See **Errors returned by FCM and APNs**.
 
 >[!NOTE]
 >
->The `messageFailure.reason` field identifies only the failure category (`malformedNotification`). The dataset does not show which field caused the error, so check each possible cause listed under **Resolution steps**.
+>The `messageFailure.reason` field identifies only the failure category (`malformedNotification`). The dataset does not show which field caused the error, so check each possible cause listed in this section.
 
 **Query to identify malformedNotification errors for push**
 
@@ -323,7 +326,7 @@ ORDER BY timestamp DESC;
 
 **Resolution steps**
 
-A `malformedNotification` error has six possible causes. Check the following areas in your push channel configuration and journey or campaign setup:
+When Journey Optimizer detects the error before sending, there are six possible causes. Check the following areas in your push channel configuration and journey or campaign setup:
 
 1. **Missing IMS Org** — Verify that the push action is tied to the correct sandbox and that the `imsOrg` value is propagated correctly at execution time.
 1. **Empty push token** — Confirm that profiles targeted by the journey or campaign have a valid, non-empty push token registered in their profile. Profiles without a token should be excluded by a pre-journey filter or an audience condition.
@@ -331,6 +334,17 @@ A `malformedNotification` error has six possible causes. Check the following are
 1. **Missing App ID** — Verify that the mobile app surface used in the campaign or journey is correctly configured with a valid App ID in **[!UICONTROL Administration > Channels > Push settings]**.
 1. **Missing platform** — Confirm the push surface targets a defined platform (iOS or Android). Surfaces with no platform selected will trigger this error.
 1. **Invalid payload JSON** — If you use custom payload fields or advanced JSON personalization, validate the resulting JSON structure. Invalid escaping or unclosed brackets produce an unparseable payload.
+
+**Errors returned by FCM and APNs**
+
+The same `malformedNotification` reason is also recorded when the push provider rejects the notification. The provider returns one of the following errors:
+
+| Platform | Provider error |
+|---|---|
+| iOS | `PayloadTooLarge`, `PayloadEmpty`, `InvalidPushType`, `BadTopic`, `MissingTopic` |
+| Android | `INVALID_ARGUMENT` |
+
+For iOS, the topic is the App ID of your mobile app surface. For the meaning of each error, refer to the [APNs](https://developer.apple.com/documentation/usernotifications/handling-notification-responses-from-apns){target="_blank"} and [FCM](https://firebase.google.com/docs/reference/fcm/rest/v1/ErrorCode){target="_blank"} documentation.
 
 >[!TIP]
 >
