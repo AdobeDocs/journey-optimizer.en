@@ -108,3 +108,5 @@ For other errors, start from the [Troubleshooting overview](../../rp_landing_pag
 * [Manage custom channel API credentials](../custom-channel/custom-channel-api-credentials.md)
 * [Configure SMS webhooks](../mobile/mobile-webhook.md)
 * [Adobe Experience Platform APIs](https://developer.adobe.com/experience-platform-apis){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-ajo-apis.md}}
