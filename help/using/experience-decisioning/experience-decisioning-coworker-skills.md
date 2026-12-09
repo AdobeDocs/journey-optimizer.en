@@ -135,4 +135,4 @@ Decisioning Offer Item Workflow does not author eligibility rules or manage cata
 * **Review before presenting the item to profiles**: Check the attributes and constraints of the item Coworker created before you approve it. Learn more about [approving decision items](items.md#approve).
 * **Be explicit before deleting**: Permanent deletion can't be undone. Name the item you want to delete, and consider archiving it instead.
 
-{{$include /help/_includes/do-not-localize/start/ai-augmented-experience-decisioning-coworker-skills.md}}
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-experience-decisioning-coworker-skills.md}}

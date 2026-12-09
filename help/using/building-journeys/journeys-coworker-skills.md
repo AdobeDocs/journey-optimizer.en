@@ -318,4 +318,4 @@ Learn how to simulate a journey in Coworker with automatically generated test pr
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507004?quality=12)
 
-{{$include /help/_includes/do-not-localize/start/ai-augmented-journeys-coworker-skills.md}}
+{{$include /help/_includes/do-not-localize/building-journeys/ai-augmented-journeys-coworker-skills.md}}
