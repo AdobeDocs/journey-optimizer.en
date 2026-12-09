@@ -108,4 +108,4 @@ The following skills are available under the **Channel Content** plugin:
 * **Request all relevant reviews**: Ask for brand, compliance, design, and accessibility review before treating content as send-ready.
 * **Review before saving**: Evaluate and edit generated content before asking Coworker to save it back to Adobe Journey Optimizer or another supported activation solution.
 
-{{$include /help/_includes/do-not-localize/start/ai-augmented-content-management-coworker-skills.md}}
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-content-management-coworker-skills.md}}
