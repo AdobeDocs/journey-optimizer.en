@@ -222,7 +222,7 @@ Learn how to create and configure an in-app message in [Create an In-app notific
 
 +++ Why are content cards not displaying in the app?
 
-Content cards require the Adobe Experience Platform Mobile SDK and the **Messaging SDK** to be installed, registered, and configured in the app. Unlike push or in-app messages, content cards are not rendered automatically — your app must explicitly call the Messaging SDK APIs to fetch available cards and then render them in your UI. If cards are not appearing, use **Adobe Experience Platform Assurance** to verify that decision requests are going out when the target event fires and that responses are coming back from the Edge Network.
+Content cards require the Adobe Experience Platform Mobile SDK and the **Messaging SDK** to be installed, registered, and configured in the app. Unlike push or in-app messages, content cards are not rendered automatically — your app must explicitly call the Messaging SDK APIs to fetch available cards and then render them in your UI. Content cards are not persisted between app launches, so your app must fetch them at least once per launch, for example by calling `updatePropositionsForSurfaces`. If cards are not appearing, use **Adobe Experience Platform Assurance** to verify that decision requests are going out when the target event fires and that responses are coming back from the Edge Network.
 
 Learn how to configure content cards support in the Mobile SDK in [Content cards configuration Web SDK](../content-card/content-card-configuration-sdk.md).
 
