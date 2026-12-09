@@ -57,7 +57,7 @@ New pages and sections that are worth a bookmark.
 </td>
 <td style="vertical-align:top">
 <a href="../configuration/archiving-overview.md">
-<img alt="Keep a copy of what you send" src="../assets/do-not-localize/privacy-audit.jpeg" style="aspect-ratio:3/2;object-fit:cover;width:100%">
+<img alt="Keep a copy of what you send" src="../assets/do-not-localize/privacy-audit-3x2.jpeg" style="aspect-ratio:3/2;object-fit:cover;width:100%">
 </a>
 <div>
 <a href="../configuration/archiving-overview.md">Keep a copy of what you send</a>
@@ -87,7 +87,7 @@ New pages and sections that are worth a bookmark.
 </td>
 <td style="vertical-align:top">
 <a href="../reports/suppression-list.md#suppression-categories-and-reasons">
-<img alt="Know why an address is suppressed" src="../assets/do-not-localize/list.jpeg" style="aspect-ratio:3/2;object-fit:cover;width:100%">
+<img alt="Know why an address is suppressed" src="../assets/do-not-localize/list-3x2.jpeg" style="aspect-ratio:3/2;object-fit:cover;width:100%">
 </a>
 <div>
 <a href="../reports/suppression-list.md#suppression-categories-and-reasons">Know why an address is suppressed</a>

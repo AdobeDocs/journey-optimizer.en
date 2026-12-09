@@ -17,8 +17,6 @@ Adobe Journey Optimizer helps you design and deliver personalized, real-time cus
 
 Get a glimpse of the newest enhancements in Journey Optimizer product and documentation. For a comprehensive list of features, improvements, and fixes, see the [Release Notes](using/rn/release-notes.md).
 
-To catch up on the most useful documentation updates of the last two months, read the [Documentation highlights](using/rn/documentation-highlights.md).
-
 >[!BEGINTABS]
 
 >[!TAB Loyalty Challenges]
@@ -40,6 +38,8 @@ Learn how to use iteration syntax to display dynamic lists of data from various 
 [![learn more](using/assets/do-not-localize/learn-more-button.svg)](using/personalization/iterate-contextual-data.md)
 
 >[!ENDTABS]
+
+<img alt="" src="https://cdn.experienceleague.adobe.com/icons/lightbulb.svg" width="20" style="vertical-align:middle"> Catch up on the most useful documentation updates of the last two months in the [Documentation highlights](using/rn/documentation-highlights.md).
 
 ## Explore by topic {#section-explore}
 
