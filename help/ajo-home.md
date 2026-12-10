@@ -19,17 +19,17 @@ Get a glimpse of the newest enhancements in Journey Optimizer product and docume
 
 >[!BEGINTABS]
 
+>[!TAB Coworker in Journey Optimizer]
+
+You can now use **Coworker** directly in Journey Optimizer. Select the Coworker icon in the top bar to open the **Coworker panel** next to the page you are working on, and ask Coworker to create journeys, build content, set up decisioning, or analyze performance for you.
+
+[![learn more](using/assets/do-not-localize/learn-more-button.svg)](using/start/coworker.md)
+
 >[!TAB Loyalty Challenges]
 
 Discover how to create and manage **Loyalty Challenges** to engage and reward your most loyal customers with gamification capabilities.
 
 [![learn more](using/assets/do-not-localize/learn-more-button.svg)](using/loyalty-challenges/get-started.md)
-
->[!TAB Journey Optimizer skills in CX Enterprise Coworker]
-
-A new documentation page covers **Journey Optimizer skills in Coworker**, including both **journey-focused** and **loyalty-focused** skills, with guidance and sample prompts.
-
-[![learn more](using/assets/do-not-localize/learn-more-button.svg)](using/start/coworker.md)
 
 >[!TAB Iterate over contextual data]
 
