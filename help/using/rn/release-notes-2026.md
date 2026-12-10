@@ -1379,8 +1379,6 @@ The following capabilities and improvements have been introduced in this release
 
   * Header Customization: You can now edit the default Content-Type header value and add up to 10 custom header parameters.
 
-  * SMS Payload Support: Added support for Adobe Journey Optimizer helper functions within the SMS payload, including encode64.
-
 ### Administration {#july-26-administration}
 
 The following capabiolities and improvements have been added to administration and data management in this release.
