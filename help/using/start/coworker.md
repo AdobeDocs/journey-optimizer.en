@@ -32,14 +32,7 @@ To open Coworker, select the Coworker icon in the top bar. The Coworker panel op
 
 ![Coworker panel open next to the Journeys list, with suggested prompts and the Ask Coworker anything field](assets/coworker-panel.png){zoomable="yes"}
 
-In the Coworker panel, start from a suggested prompt or enter your own request in **Ask Coworker anything**. Use the icons at the top of the panel to:
-
-* **Chats**: come back to an earlier conversation.
-* **New conversation**: start a new conversation.
-* **Display mode**: choose how Coworker is displayed (**Sidebar** by default, **Expanded**, or **Open Coworker App**).
-* **Close** (**X**): close the panel.
-
-Detailed information on how to work with the chat, such as adding context to your requests, reviewing responses, and managing your conversations, is available in the [Coworker documentation](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}.
+In the Coworker panel, start from a suggested prompt or enter your own request in **Ask Coworker anything**. For more information on how to work with Coworker, such as adding context to your requests, reviewing responses, and managing your conversations, see the [Coworker documentation](https://experienceleague.adobe.com/en/docs/coworker/content/chat/ui-guide){target="_blank"}.
 
 ## Coworker skills for Journey Optimizer {#cx-coworker-skills}
 
