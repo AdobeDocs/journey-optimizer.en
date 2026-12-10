@@ -71,9 +71,6 @@ You can create these types of challenge experiences:
 
 * **Bring your own data challenges** (restricted availability): The challenge framework (tasks and rewards) is assembled from your Loyalty Challenges data integration. You configure Settings, Content, and Messaging as you would for any other challenge type.
 
->[!TIP]
->You can also create and manage loyalty challenges using **Loyalty Challenge Management** in [Coworker skills for loyalty](loyalty-coworker-skills.md#loyalty-challenge-management) with natural language prompts for faster challenge creation.
-
 ➡️ [Watch an overview of the feature](#video)
 
 ## How it works {#how-it-works}
@@ -117,6 +114,10 @@ Contact your administrator if the **[!UICONTROL Loyalty configurations]** menu i
 Ensure the target audience you need exists in Adobe Experience Platform before creating your challenge. During challenge configuration, you will select the audience that defines which customers are eligible to participate. [Learn how to work with audiences](../audience/about-audiences.md).
 
 +++
+
+## Ask Coworker {#coworker}
+
+If you have access to Coworker, you can use it directly within [!DNL Journey Optimizer] to create and manage loyalty challenges, analyze your program's performance, and find new challenge opportunities. Learn more about [Coworker in Journey Optimizer](../start/coworker.md) and its [skills for Loyalty Challenges](loyalty-coworker-skills.md).
 
 ## Let's dive deeper {#lets-dive-deeper}
 

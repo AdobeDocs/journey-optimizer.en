@@ -117,7 +117,7 @@ Each one below is a short, outcome-oriented set of steps: what you will build, w
 
 1. [Get started with offer decisioning](../offers/get-started/starting-offer-decisioning.md) and create your offers and eligibility rules.
 2. Add the decision to a [journey](../building-journeys/journey-gs.md) or campaign message.
-3. Layer in [AI features](ai-features.md) to rank and optimize offers automatically.
+3. Layer in [AI models for decisioning](../experience-decisioning/ranking/ai-models.md) to rank and optimize offers automatically.
 
 ➡️ [Get started with offer decisioning](../offers/get-started/starting-offer-decisioning.md)
 
@@ -172,7 +172,8 @@ For a full overview of how these roles work together, see [Roles and responsibil
 * [Journey use cases library](../building-journeys/jo-use-cases.md) — Practical examples and implementation patterns.
 * [Work with Journey Optimizer APIs](../configuration/ajo-apis.md) — Find the right API by task, with its reference and guide.
 * [Key terminology](terminology.md) — Clarify the concepts behind each capability.
-* [Work with AI](ai-features.md) — Explore AI Assistant, send-time optimization, and content generation.
+* [Coworker](coworker.md) — Open Coworker from the right rail and explore its skills.
+* [Work with AI tools via MCP](../integrations/ajo-mcp.md) — Query campaigns, journeys, and offers in plain language from Claude Web, Claude Desktop, or Cursor.
 * [Get started with data management](../data/gs-data.md) — How data is ingested, unified, and activated.
 
 {{$include /help/_includes/do-not-localize/start/ai-augmented-onboarding-hub.md}}

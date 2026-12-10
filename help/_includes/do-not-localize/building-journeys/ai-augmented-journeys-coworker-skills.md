@@ -80,11 +80,11 @@ For complete understanding, this information should be combined with the documen
 **Examples:**
 
 * Compare journey versions: "What changed between version 1.0 and 2.0 of the 'Welcome Series' journey?"
-* Journey Create, event-triggered: "Create a journey that starts when a user enters my store location. Send a push notification to welcome users to the store. Wait 2 days and check to see if the user has a valid email address. If the user has a valid email address, send an email survey to ask about their store experience. If the user does not have a valid email address, send a push notification to prompt for registration."
+* Journey Create, event-triggered: "Create a journey triggered when the game score reaches 50. Send a Mobile message to loyalty reward members saying that they are eligible for a free slice of pizza from the partner sponsor."
 * Journey Create with custom actions: "When a user enters my store location send a welcome message using custom action ExternalPush. Wait 2 days and then send a follow up message using custom action ExternalEmail with a survey on their visit."
-* Journey Create, audience qualification: "Build a win-back journey that starts when a profile exits the Active Customers audience."
+* Journey Create, audience qualification: "Create a welcome journey for profiles as they enter the New Customers audience."
 * Channel Content Create: "Regenerate the push notification content with a more casual tone."
-* Journey Analyze, fallout: "Perform a fallout analysis for journey Fourth of July Campaign."
+* Journey Analyze, fallout: "Show where users are dropping off in journey Fourth of July Campaign."
 * Journey Analyze, hygiene: "Show me stale draft journeys."
 * Journey Execution Timeline: "Which batch of [Journey Name] took longest, and which stage caused the delay?"
 * Trace Journey Profile: "Which profiles errored in [Journey Name] in the last 7 days, at which node, and why?"
@@ -102,7 +102,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For an overview of Coworker skills across Journeys, Loyalty, Content Management, and Decisioning: [Coworker skills for Journey Optimizer](/help/using/start/ai-features.md)
+* For an overview of Coworker skills across Journeys, Loyalty, Content Management, and Decisioning: [Coworker skills for Journey Optimizer](/help/using/start/coworker.md#cx-coworker-skills)
 * To manage journey versions: [Journey versions](/help/using/building-journeys/publish-journey.md)
 * To learn about the AI Recommendations card: [Learn more about AI Recommendations](/help/using/start/user-interface.md)
 * For granular control over simulated users and scenarios: [manual simulation experience in Journey Optimizer](/help/using/building-journeys/simulate-journey-gs.md)
@@ -116,7 +116,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Describe your journey requirements in a conversational prompt to create a journey with Journey Create.
 * **Success check:** Your natural language requirements are translated into structured journey configurations.
-* **Previous:** For an overview of Coworker skills across Journeys, Loyalty, Content Management, and Decisioning in Journey Optimizer: [Coworker skills for Journey Optimizer](/help/using/start/ai-features.md)
+* **Previous:** For an overview of Coworker skills across Journeys, Loyalty, Content Management, and Decisioning in Journey Optimizer: [Coworker skills for Journey Optimizer](/help/using/start/coworker.md#cx-coworker-skills)
 * **Next:** For granular control over simulated users and scenarios: [manual simulation experience in Journey Optimizer](/help/using/building-journeys/simulate-journey-gs.md)
 
 +++

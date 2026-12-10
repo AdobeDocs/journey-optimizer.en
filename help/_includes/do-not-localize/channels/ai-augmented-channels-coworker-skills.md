@@ -60,14 +60,14 @@ For complete understanding, this information should be combined with the documen
 * Channel Operation, list and search: "What channel presets are available in my sandbox?", "Show me all my email channel configurations.", "Do I have any WhatsApp configurations set up?"
 * Channel Operation, inspect: "What sender address and reply-to are configured for my marketing email configuration?"
 * Channel Operation, supporting resources: "Which IP pools are used by my email channel configurations?"
-* Channel Operation, audit: "How many channel configurations do I have across all channels?", "Which channel configurations are missing or incomplete?"
+* Channel Operation, audit: "Which channel configurations are missing or incomplete?"
 * Channel Builder, create: "Help me create a new custom channel for my SMS provider.", "Create a custom channel from this curl command.", "Create a custom channel from this API reference: [link]."
 * Channel Builder, authentication and payload: "What authentication does my custom channel need?", "Define the payload for my custom channel."
 * Channel Builder, test and manage: "Test my new custom channel.", "List my custom channels.", "Update the throttling settings of my [channel name] custom channel."
 
 **Related pages:**
 
-* For an overview of Coworker skills across Journeys, Loyalty, Content Management, Decisioning and Channels in Journey Optimizer: [Coworker skills for Journey Optimizer](/help/using/start/ai-features.md)
+* For an overview of Coworker skills across Journeys, Loyalty, Content Management, Decisioning and Channels in Journey Optimizer: [Coworker skills for Journey Optimizer](/help/using/start/coworker.md#cx-coworker-skills)
 * For the same read-only channel configuration tools through the Journey Optimizer MCP server: [Journey Optimizer MCP server](/help/using/integrations/ajo-mcp.md)
 * To learn more about custom channels: [Get started with custom channels](/help/using/custom-channel/get-started-custom-channel.md)
 * For more details on the manual steps to create a custom channel: [Create a custom channel](/help/using/custom-channel/create-custom-channel.md)

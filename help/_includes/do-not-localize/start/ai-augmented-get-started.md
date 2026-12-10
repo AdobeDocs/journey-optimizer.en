@@ -50,7 +50,7 @@ For complete understanding, this information should be combined with the documen
 * To learn about profiles and audiences: [Learn about profiles and audiences](/help/using/audience/get-started-profiles.md)
 * To build your first customer journey and configure channel actions: [Build your first journey](/help/using/building-journeys/journey-gs.md)
 * To explore offer decisioning: [Explore offer decisioning](/help/using/offers/get-started/starting-offer-decisioning.md)
-* To discover AI features: [Discover AI features](/help/using/start/ai-features.md)
+* To discover Coworker: [Discover Coworker](/help/using/start/coworker.md)
 * To find the capability that fits your goal: [Journey Optimizer use cases overview](/help/using/start/ajo-use-case-guide.md)
 * For end-to-end, worked examples: [journey use cases library](/help/using/building-journeys/jo-use-cases.md)
 * To decide whether to use Journeys or Campaigns for your goal: [Journeys vs Campaigns: choose the right approach](/help/using/start/journeys-vs-campaigns.md)

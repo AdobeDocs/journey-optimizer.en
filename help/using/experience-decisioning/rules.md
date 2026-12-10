@@ -57,9 +57,15 @@ In [!DNL Journey Optimizer], you can create two types of reusable rules:
 * [Decision rules](#decision-rules)
 * [Targeting rules](#targeting-rules)
 
->[!TIP]
->
->You can also create, explain, simulate, and optimize rules conversationally using the **Decisioning Rule Workflow** skill in [Coworker for Decisioning](experience-decisioning-coworker-skills.md#rules-ranking).
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also create, explain, simulate, and optimize rules conversationally using the **Decisioning Rule Workflow** skill.
+
+Try this prompt: *Create an eligibility rule targeting loyalty members in tier 2 or above.*
+
+[Explore Coworker skills for Decisioning](experience-decisioning-coworker-skills.md#rules-ranking)
+
+>[!ENDSHADEBOX]
 
 ### Decision rules {#decision-rules}
 

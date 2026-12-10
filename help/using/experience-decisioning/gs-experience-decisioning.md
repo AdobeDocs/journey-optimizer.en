@@ -142,6 +142,10 @@ In summary, the key steps above come down to five main phases:
 >
 >Profiles that receive a decision through a journey or campaign count toward your organization's **Engageable Profiles** license metric, along with profiles engaged through other Journey Optimizer capabilities. [Monitor your Engageable Profiles count](../audience/license-usage.md)
 
+## Ask Coworker {#coworker}
+
+If you have access to Coworker, you can use it directly within [!DNL Journey Optimizer] to understand why an offer was or wasn't shown to a profile, build and test eligibility rules and ranking formulas, and create decision items. Learn more about [Coworker in Journey Optimizer](../start/coworker.md) and its [skills for Decisioning](experience-decisioning-coworker-skills.md).
+
 ## Go further with Decisioning {#go-further}
 
 When you are ready, explore these topics.

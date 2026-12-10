@@ -44,7 +44,7 @@ Use this page as a quick router — scan for your goal and jump straight to the 
 
 Where an end-to-end tutorial is not available for a specific scenario, the link takes you to the best current starting point to learn the capability and begin.
 
-AI is built into many of these capabilities — look for the **(AI)** tag in the tables below. The conversational [AI Assistant](ai-features.md#ai-assistant) can also answer product questions and surface operational insights about your journeys at any time. For the full set of intelligent features, see [Work with AI](ai-features.md).
+AI is built into many of these capabilities — look for the **(AI)** tag in the tables below. [Coworker](coworker.md) is available from the right rail at any time to help you build, analyze, and troubleshoot.
 
 >[!TIP]
 >
@@ -102,7 +102,7 @@ For scenarios where you react to a customer action or event as it happens.
 | --- | --- | --- |
 | Test a journey with real data before activating it | Journey dry run | [Test your journey with dry run](../building-journeys/journey-dry-run.md) |
 | Pause a live journey to make edits without stopping in-flight profiles | Journey pause & resume | [Pause and resume a journey](../building-journeys/journey-pause.md) |
-| Build or optimize a journey from a natural-language prompt | Coworker **(AI)** | [Coworker for journeys](../building-journeys/journeys-coworker-skills.md) · [Coworker skills for Journey Optimizer](ai-features.md#cx-coworker-skills) |
+| Build or optimize a journey from a natural-language prompt | Coworker **(AI)** | [Coworker for journeys](../building-journeys/journeys-coworker-skills.md) · [Coworker skills for Journey Optimizer](coworker.md#cx-coworker-skills) |
 
 ## Reach audiences at scale {#reach-at-scale}
 
@@ -188,7 +188,7 @@ For tracking performance, diagnosing issues, and improving results over time.
 | --- | --- | --- |
 | See performance metrics for a live journey or campaign | Live reports | [Live reports](../reports/live-report.md) · [Monitor & analyze your journey with live reports](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/report-and-monitor/monitor-and-analyze-your-journey-with-live-reports){target="_blank"} |
 | Report on full campaign or journey performance after it ends | Global reports | [Get started with reporting](../reports/gs-reports.md) |
-| Analyze an experiment and get next-step recommendations | Experimentation Agent **(AI)** | [Experimentation Agent](ai-features.md#experimentation-agent) · [Tutorial](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/experimentation/experimentation-agent-overview){target="_blank"} |
+| Analyze an experiment and get next-step recommendations | Experimentation Agent **(AI)** | [Experimentation Agent tutorial](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/experimentation/experimentation-agent-overview){target="_blank"} |
 | Monitor the health and latency of custom actions in my journeys | Custom action monitoring | [Use custom actions](../building-journeys/using-custom-actions.md) <!-- TODO: verify target — no dedicated "custom-action-monitoring.md" page found; using-custom-actions.md is the closest existing page --> |
 | Get alerted when journey error or discard rates exceed thresholds | Journey alerts | [Set up journey alerts](../reports/alerts.md) |
 
@@ -253,7 +253,7 @@ You can also build this journey with [Coworker](../building-journeys/journeys-co
 
 1. [Get started with offer decisioning](../offers/get-started/starting-offer-decisioning.md) and create your offers and eligibility rules.
 1. Add the decision to a [journey](../building-journeys/journey-gs.md) or campaign message.
-1. Layer in [intelligent features](ai-features.md) to rank and optimize offers automatically.
+1. Layer in [AI models for decisioning](../experience-decisioning/ranking/ai-models.md) to rank and optimize offers automatically.
 
 ➡️ [Get started with offer decisioning](../offers/get-started/starting-offer-decisioning.md)
 
@@ -348,11 +348,11 @@ When a service disruption occurs, Journey Optimizer automatically identifies the
 
 ### Intelligent promotional campaign {#scenario-ai-campaign}
 
-**Role:** Marketer | **Core capability:** [Content generation + experimentation](ai-features.md)
+**Role:** Marketer | **Core capability:** [Content generation + experimentation](../content-management/gs-generative.md)
 
 A retail brand planning a product launch uses Journey Optimizer's Generate Content to generate multiple subject line and body copy variations in minutes — guided by a natural language prompt and their uploaded brand guidelines. Built-in content experimentation automatically identifies the best-performing variant among an initial audience sample. The winning message is then deployed to the remaining recipients, maximizing engagement without additional copywriting effort.
 
-[Explore intelligent features](ai-features.md) | [Learn about content experimentation](../content-management/experiment-accelerator-gs.md)
+[Explore Generate content](../content-management/gs-generative.md) | [Learn about content experimentation](../content-management/experiment-accelerator-gs.md)
 
 ### Maintenance alerts via mobile app {#scenario-maintenance}
 

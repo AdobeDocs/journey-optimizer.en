@@ -321,6 +321,10 @@ Track how your campaign performs:
 
 +++
 
+## Ask Coworker {#coworker}
+
+If you have access to Coworker, you can use it directly within [!DNL Journey Optimizer] to create and edit your Action and API-triggered campaigns, check whether they're ready to publish, copy or retire them, and browse and inspect your Orchestrated campaigns. Learn more about [Coworker in Journey Optimizer](../start/coworker.md) and its [skills for campaigns](campaigns-coworker-skills.md).
+
 ## Let's dive deeper {#get-started-types}
 
 Now that you understand campaigns in [!DNL Journey Optimizer], choose your campaign type to get started:

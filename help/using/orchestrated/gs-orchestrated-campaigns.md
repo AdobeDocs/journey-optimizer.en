@@ -112,6 +112,10 @@ This approach lets you target the same audience with two parallel branches in a 
 
 ➡️ [Understand Marketing vs Transactional messages](activities/channels.md#marketing-vs-transactional)
 
+## Ask Coworker {#coworker}
+
+If you have access to Coworker, you can use it directly within [!DNL Journey Optimizer] to find your Orchestrated campaigns and see their details, history, and activities. Learn more about [Coworker in Journey Optimizer](../start/coworker.md) and its [skill for Orchestrated campaigns](../campaigns/campaigns-coworker-skills.md#orchestrated-campaign-workflow).
+
 ## Introduction video {#video-oc}
 
 Learn key concepts and capabilities available with Orchestrated campaigns.

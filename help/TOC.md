@@ -31,7 +31,6 @@ nudge: yes
 + Get started {#get-started}
   + [Start here](/help/rp_landing_pages/get-started-landing-page.md)
   + [Onboarding hub](using/start/onboarding-hub.md)
-  + [Work with AI](using/start/ai-features.md)
   + [Migrate content and journeys](using/start/migrate-content-and-journeys.md)
   + Essentials {#essentials}
     + [What is Journey Optimizer](using/start/get-started.md)
@@ -55,12 +54,19 @@ nudge: yes
     + [Use the Calendar](using/start/calendar.md)
     + [Accessibility](using/start/accessibility.md)
     + [Troubleshooting FAQ](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/monitor/troubleshooting/troubleshooting)
++ Coworker {#coworker}
+  + [Use Coworker in Journey Optimizer](using/start/coworker.md)
+  + [Coworker for journeys](using/building-journeys/journeys-coworker-skills.md)
+  + [Coworker for loyalty](using/loyalty-challenges/loyalty-coworker-skills.md)
+  + [Coworker for content management](using/content-management/content-management-coworker-skills.md)
+  + [Coworker for Decisioning](using/experience-decisioning/experience-decisioning-coworker-skills.md)
+  + [Coworker for channels](using/channels/channels-coworker-skills.md)
+  + [Coworker for campaigns](using/campaigns/campaigns-coworker-skills.md)
 + Journeys {#orchestrate-journeys}
   + [Get started with journeys](using/building-journeys/journey.md)
   + {hide-from-toc} [Journey Get Started Guide](using/building-journeys/journey-get-started.md)
   + {hide-from-toc} [Journey types: choose the right one-2](using/building-journeys/journey-types-selection-v2.md)
   + [Journey Orchestration FAQ](using/building-journeys/journey-faq.md)
-  + [Coworker for journeys](using/building-journeys/journeys-coworker-skills.md)
   + Create a journey {#create-journey}
     + [Create a journey](/help/rp_landing_pages/create-journey-landing-page.md)
     + [Create your first journey](using/building-journeys/journey-gs.md)
@@ -149,7 +155,6 @@ nudge: yes
 + Loyalty challenges {#loyalty-challenges}
   + [Get started with Loyalty Challenges](using/loyalty-challenges/get-started.md)
   + [Interactive demo](using/loyalty-challenges/loyalty-challenges-demo.md)
-  + [Coworker for loyalty](using/loyalty-challenges/loyalty-coworker-skills.md)
   + Create and manage challenges {#create-manage-challenges}
     + [Access & manage challenges and tasks](using/loyalty-challenges/access-loyalty-challenges.md)
     + [Create challenges](using/loyalty-challenges/create-challenges.md)
@@ -191,7 +196,6 @@ nudge: yes
     + [Get started with Orchestrated campaigns](using/orchestrated/gs-orchestrated-campaigns.md)
     + [Guardrails and limitations](using/orchestrated/guardrails.md)
     + [FAQ](using/orchestrated/orchestrated-campaigns-faq.md)
-    + [Coworker for Orchestrated campaigns](using/orchestrated/orchestrated-campaigns-coworker-skills.md)
     + Data configuration {#data-configuration}
       + [Data configuration](/help/rp_landing_pages/data-configuration-landing-page.md)
       + Manage relational Schemas and Datasets {#schemas-datasets}
@@ -320,7 +324,6 @@ nudge: yes
     + [Troubleshooting FAQ](using/start/troubleshooting.md)
 + Channels {#channels}
   + [Get started with channels](using/channels/gs-channels.md)
-  + [Coworker for channels](using/channels/channels-coworker-skills.md)
   + {hide-from-toc} [Destinations channel](using/destinations/destinations.md)
   + Email channel {#email}
     + [Email channel](/help/rp_landing_pages/email-landing-page.md)
@@ -505,7 +508,6 @@ nudge: yes
     + [Monitor custom channels](using/custom-channel/monitor-custom-channel.md)
 + Content management {#content-management}
   + [Content management](/help/rp_landing_pages/content-management-landing-page.md)
-  + [Coworker for content management](using/content-management/content-management-coworker-skills.md)
   + Personalization {#personalization}
     + [Personalization](/help/rp_landing_pages/personalization-landing-page.md)
     + [Get started with personalization](using/personalization/personalize.md)
@@ -602,22 +604,6 @@ nudge: yes
         + [Get started with Vendors integration](using/integrations/vendor-integration-gs.md)
         + [Sample Vendor configurations](using/integrations/vendor-integration.md)  
     + [Work with AI tools via MCP](/help/using/integrations/ajo-mcp.md)
-  + Generate content {#generate-content}
-    + [Get started with Generate content](using/content-management/gs-generative.md)
-    + [AI prompt best pratices](using/content-management/ai-assistant-prompting-guide.md)
-    + C2PA metadata {#c2pa}
-      + [C2PA metadata in Generate content](using/content-management/generative-c2pa-metadata.md)
-      + [C2PA metadata in Email and Landing Page Designer](using/content-management/c2pa-metadata-email-designer.md)
-    + [Generate full content with AI](using/content-management/generative-full-content.md)
-    + [Generate text with AI](using/content-management/generative-text.md)
-    + [Generate images with AI](using/content-management/generative-image.md)
-    + [Generate content for personalization expressions](using/content-management/generative-personalization-expressions.md)
-    + [Generate content use cases](using/content-management/generative-uc.md)
-    + Brands {#brands}
-      + [Create & manage your Brands](using/content-management/brands.md)
-      + [Personalize your Brands](using/content-management/brands-personalize.md)
-      + [Create & manage generative models](using/content-management/generative-models.md)
-      + [Evaluate your content](using/content-management/brands-score.md)
   + Multilingual content {#content-multilingual}
     + [Multilingual content](/help/rp_landing_pages/content-multilingual-landing-page.md)
     + [Get started with multilingual content](using/content-management/multilingual-gs.md)
@@ -639,6 +625,22 @@ nudge: yes
       + [A/B test vs Multi-armed bandit](using/content-management/mab-vs-ab.md)
       + [Understand statistical calculations](using/content-management/experiment-calculations.md)
       + [Understand statistical calculations in Experimentation report](using/content-management/experiment-report-calculations.md)
++ Content generation {#generate-content}
+  + [Get started with Generate content](using/content-management/gs-generative.md)
+  + [AI prompt best pratices](using/content-management/ai-assistant-prompting-guide.md)
+  + C2PA metadata {#c2pa}
+    + [C2PA metadata in Generate content](using/content-management/generative-c2pa-metadata.md)
+    + [C2PA metadata in Email and Landing Page Designer](using/content-management/c2pa-metadata-email-designer.md)
+  + [Generate full content with AI](using/content-management/generative-full-content.md)
+  + [Generate text with AI](using/content-management/generative-text.md)
+  + [Generate images with AI](using/content-management/generative-image.md)
+  + [Generate content for personalization expressions](using/content-management/generative-personalization-expressions.md)
+  + [Generate content use cases](using/content-management/generative-uc.md)
+  + Brands {#brands}
+    + [Create & manage your Brands](using/content-management/brands.md)
+    + [Personalize your Brands](using/content-management/brands-personalize.md)
+    + [Create & manage generative models](using/content-management/generative-models.md)
+    + [Evaluate your content](using/content-management/brands-score.md)
 + Audiences, profiles & identity {#audiences-profiles-identities}
   + [Audiences, profiles & identity](/help/rp_landing_pages/audiences-profiles-identities-landing-page.md)
   + Audiences {#audiences}
@@ -727,7 +729,6 @@ nudge: yes
     + Migrate to Decisioning {#migrate-to-decisioning}
       + [Benefits of migrating to Decisioning](using/experience-decisioning/migrate-to-decisioning.md)
       + [Decisioning Migration API](using/experience-decisioning/decisioning-migration-api.md)
-    + [Coworker for Decisioning](using/experience-decisioning/experience-decisioning-coworker-skills.md)
     + [Decisioning guardrails & limitations](using/experience-decisioning/decisioning-guardrails.md)
     + [Decisioning activation and runtime behavior](using/experience-decisioning/activation-runtime-behavior.md)
     + [Decisioning FAQ](using/experience-decisioning/decisioning-faq.md)

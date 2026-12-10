@@ -29,7 +29,7 @@ Discover how to create and manage **Loyalty Challenges** to engage and reward yo
 
 A new documentation page covers **Journey Optimizer skills in Coworker**, including both **journey-focused** and **loyalty-focused** skills, with guidance and sample prompts.
 
-[![learn more](using/assets/do-not-localize/learn-more-button.svg)](using/start/ai-features.md#cx-coworker)
+[![learn more](using/assets/do-not-localize/learn-more-button.svg)](using/start/coworker.md)
 
 >[!TAB Iterate over contextual data]
 
@@ -103,7 +103,7 @@ Work with AI
 
 Learn how AI and machine learning enhance Journey Optimizer capabilities.
 
-[Explore AI features](./using/start/ai-features.md)
+[Explore Coworker](./using/start/coworker.md)
 :::
 
 ::::

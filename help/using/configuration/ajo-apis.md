@@ -104,6 +104,7 @@ For other errors, start from the [Troubleshooting overview](../../rp_landing_pag
 ## Related topics {#related-topics}
 
 * [Integrate with other solutions](../integrations/ajo-integrations.md)
+* [Work with AI tools via MCP](../integrations/ajo-mcp.md)
 * [Custom actions in journeys](../action/about-custom-action-configuration.md)
 * [Manage custom channel API credentials](../custom-channel/custom-channel-api-credentials.md)
 * [Configure SMS webhooks](../mobile/mobile-webhook.md)

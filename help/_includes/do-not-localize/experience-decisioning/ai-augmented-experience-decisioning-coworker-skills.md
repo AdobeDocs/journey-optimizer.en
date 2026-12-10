@@ -39,11 +39,6 @@ For complete understanding, this information should be combined with the documen
 * Decisioning Offer Item Workflow does not author eligibility rules or manage catalogs, collections, or selection strategies.
 * Permanent deletion of a decision item cannot be undone.
 
-**Prerequisites and permissions:**
-
-* Decisioning Explainer: available for all customers who have access to Coworker and Decisioning.
-* Decisioning Rule Workflow: available for all customers who have access to Coworker and Decisioning.
-
 **Terminology:**
 
 * Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer.
@@ -63,8 +58,8 @@ For complete understanding, this information should be combined with the documen
 
 **Examples:**
 
-* Decisioning Explainer: "Why did profile 12345 see Offer X on May 15th?"; "Which offers is this segment actually receiving?"
-* Decisioning Rule Workflow: "Create an eligibility rule targeting loyalty members in tier 2 or above."; "Generate edge case profiles that stress-test this condition."; "Create a capping rule that counts click events."
+* Decisioning Explainer: "Why did profile 12345 see Offer X on May 15th?"; "Why isn't my loyalty segment seeing this offer?"
+* Decisioning Rule Workflow: "Create an eligibility rule targeting loyalty members in tier 2 or above."; "Simulate this rule with test profiles."; "Create a capping rule that counts click events."
 * Decisioning Offer Item Workflow: "Create a decision item for a 20% off summer sale offer."; "Limit this item to three impressions per profile per week."; "Create decision items from this CSV file."
 
 **Best practices:**
@@ -85,7 +80,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For an overview of Coworker skills across Journeys, Loyalty, Content Management, and Decisioning in Journey Optimizer: [Coworker skills for Journey Optimizer](/help/using/start/ai-features.md)
+* For an overview of Coworker skills across Journeys, Loyalty, Content Management, and Decisioning in Journey Optimizer: [Coworker skills for Journey Optimizer](/help/using/start/coworker.md#cx-coworker-skills)
 * To learn more about decision item settings and how to approve decision items: [Create your first decision item](/help/using/experience-decisioning/items.md)
 
 **Personas:**
@@ -96,7 +91,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner
 * **First minimal step:** Include the item name and the purpose of the offer in your first message so Coworker can create the decision item with fewer follow-up questions.
-* **Previous:** For an overview of Coworker skills across Journeys, Loyalty, Content Management, and Decisioning in Journey Optimizer: [Coworker skills for Journey Optimizer](/help/using/start/ai-features.md)
+* **Previous:** For an overview of Coworker skills across Journeys, Loyalty, Content Management, and Decisioning in Journey Optimizer: [Coworker skills for Journey Optimizer](/help/using/start/coworker.md#cx-coworker-skills)
 * **Next:** To learn more about decision item settings and how to approve decision items: [Create your first decision item](/help/using/experience-decisioning/items.md)
 
 +++

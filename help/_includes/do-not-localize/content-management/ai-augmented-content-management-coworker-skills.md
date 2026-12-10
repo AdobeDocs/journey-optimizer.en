@@ -87,11 +87,11 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For an overview of Coworker skills across Journeys, Loyalty, Content Management, and Decisioning in Journey Optimizer: [Coworker skills for Journey Optimizer](/help/using/start/ai-features.md)
+* For an overview of Coworker skills across Journeys, Loyalty, Content Management, and Decisioning in Journey Optimizer: [Coworker skills for Journey Optimizer](/help/using/start/coworker.md#cx-coworker-skills)
 
 **Personas:**
 
-* **marketer:** Can browse and inspect content templates, fragments, landing pages, and journey or campaign inline message content from Coworker with natural language prompts. Can create content templates and fully replace the content of an existing template. Can create HTML or expression fragments, update or clone fragments, and submit a draft fragment for publication. Can replace one channel variant of the inline message on a campaign or journey action node. The page states that update operations replace content in full. Where: "Key use cases".
+* **marketer:** Can browse and inspect content templates, fragments, landing pages, and journey or campaign inline message content from Coworker with natural language prompts. Can create content templates and fully replace the content of an existing template. Can create HTML or expression fragments, update or clone fragments, and submit a draft fragment for publication. Can replace one channel variant of the inline message on a campaign or journey action node. The page states that update operations replace content in full. Where: "Content Management tools".
 
 **Onboarding:**
 

@@ -203,4 +203,8 @@ The table below shows the availability of each channel across different journeys
 >
 >Currently, in [custom channel configurations](../custom-channel/custom-channel-configuration.md), you cannot select a message type. Therefore, all messages sent through custom channels are treated as Marketing messages at send time. As a result, custom channels are not supported in Transactional campaigns (action or API-triggered).
 
+## Ask Coworker {#coworker}
+
+If you have access to Coworker, you can use it directly within [!DNL Journey Optimizer] to find and inspect your channel configurations, check settings such as sender domains and IP pools, and set up custom channels. Learn more about [Coworker in Journey Optimizer](../start/coworker.md) and its [skills for channels](channels-coworker-skills.md).
+
 {{$include /help/_includes/do-not-localize/channels/ai-augmented-gs-channels.md}}

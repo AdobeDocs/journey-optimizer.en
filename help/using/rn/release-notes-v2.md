@@ -73,7 +73,7 @@ This hidden page is a review copy of the September, October, and November 2026 r
 <li><p><strong>Orchestrated Campaign Workflow Renderer</strong>: render a workflow graph as a visual diagram.</p></li>
 </ul>
 <p>This provides teams with live visibility into campaign data without requiring API access or navigation through the Journey Optimizer user interface. Creating, editing, or publishing campaigns via Coworker is not yet supported.</p>
-<p>For more information, refer to the <a href="../orchestrated/orchestrated-campaigns-coworker-skills.md">detailed documentation</a>.</p>
+<p>For more information, refer to the <a href="../campaigns/campaigns-coworker-skills.md#orchestrated-campaign-workflow">detailed documentation</a>.</p>
 <p>Availability date: November 3, 2026</p>
 
 +++ Why it matters
@@ -250,7 +250,7 @@ This hidden page is a review copy of the September, October, and November 2026 r
 
 +++**New in Coworker this month**
 
-This release brings several new and improved [Coworker](../start/ai-features.md#cx-coworker) features and skills, listed here for visibility. Each one is also detailed in its relevant section below.
+This release brings several new and improved [Coworker](../start/coworker.md) features and skills, listed here for visibility. Each one is also detailed in its relevant section below.
 
 * [Channel Builder skill](#oct-26-channels) - Create, test, and manage custom channels by chatting with Coworker, with guided channel configuration, authentication, throttling, and payload definition.
 * [Business Performance Analysis skill](#oct-26-journeys) - Analyze journey performance and get concrete optimization recommendations in Coworker chat.
@@ -918,7 +918,7 @@ COMING SOON (hidden until next week)
 
 +++**New in Coworker this month**
 
-This release brings several new and improved [Coworker](../start/ai-features.md#cx-coworker) features and skills, listed here for visibility. Each one is also detailed in its relevant section below.
+This release brings several new and improved [Coworker](../start/coworker.md) features and skills, listed here for visibility. Each one is also detailed in its relevant section below.
 
 * [CE Channel Content plugin](#sep-26-content-management) - A new plugin that brings campaign copy, image, and email HTML skills together in Coworker, from campaign brief to production-ready copy and HTML.
 * [Content Management MCP tools](#sep-26-content-management) - Discover and manage content templates, fragments, landing pages, and inline message content through natural language prompts in Coworker.
