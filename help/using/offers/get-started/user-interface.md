@@ -55,7 +55,7 @@ The **[!UICONTROL Decision management]** section in the left rail provides two m
 Use the **[!UICONTROL Offers]** menu to manage and deliver your offers:
 
 
-![](../assets/offers_menu.png)
+![Offers screen under Decision management with the tabs Overview, Offers, Collections, Decisions, Batch decisioning and Simulation and a list of offers with type, status, priority and dates.](../assets/offers_menu.png)
 
 * **[!UICONTROL Overview]**: New to [!DNL decision management]? Follow the on-screen steps to get started with setting up placements, offers, and collections. When already familiar with [!DNL decision management], get an overview on your most recent offers, collections and decisions. [Learn more](#overview)
 * **[!UICONTROL Offers]**: Create and access your personalized and fallback offers. Learn how to create [offers](../offer-library/creating-personalized-offers.md) and [fallback offers](../offer-library/creating-fallback-offers.md)
@@ -66,7 +66,7 @@ Use the **[!UICONTROL Offers]** menu to manage and deliver your offers:
 
 Use the **[!UICONTROL Components]** menu to create and manage components that are required to create offers and decisions:
 
-![](../assets/offer_activities.png)
+![Components screen under Decision management with the tabs Placements, Collection qualifier, Rules and Ranking and a list of placements with channel type and content type.](../assets/offer_activities.png)
 
 * **[!UICONTROL Placements]**: Create and manage placements where your offers will display. [Learn more](../offer-library/creating-placements.md)
 * **[!UICONTROL Collection qualifiers]**: Create and manage collection qualifiers (previously known as "tags") to organize and filter your offers. [Learn more](../offer-library/creating-tags.md)
@@ -91,7 +91,7 @@ Click an offer or a decision to directly access the selected item's details.
 
 Click the **[!UICONTROL View all]** button to access the offer, collection, or decision lists.
 
-![](../assets/overview_view-all.png)
+![Overview tab of the Offers screen with the cursor on the menu of the Offers card, showing the View all option, next to the Offer collections and Offer decisions cards.](../assets/overview_view-all.png)
 
 ## Search and filter information {#search-and-filter-information}
 
@@ -99,7 +99,7 @@ Use the **search bar** to find a specific item.
 
 **Filters** can also be accessed by clicking the filter icon on the top left of the list. They allow you to filter the displayed elements according to different criteria. You can, for example, filter the placements that have been created for the email communication channel and image-type contents.
 
-![](../assets/filters.png)
+![Placements list with an arrow on the filter icon and the filter pane open: Email and Image are checked under Channel type and Content type, with matching filter chips above the list.](../assets/filters.png)
 
 ## Customize displayed information {#customize-displayed-information}
 
@@ -109,13 +109,13 @@ This allows you to choose the information to display according to your needs.
 
 Note that columns customization is saved for each user.
 
-![](../assets/columns.png)
+![Collections list with the column configuration button at the top right highlighted and its menu open, listing Name, Type, Status, Priority, Start date, End date, Last modified and Modified by.](../assets/columns.png)
 
 ## Information pane {#information-pane}
 
 In the different lists, select an element to display an information pane that will allow you to retrieve information and perform basic actions on the element. 
 
-![](../assets/information-pane.png)
+![Offers list with one offer selected and its information pane highlighted, showing the Undo approve, Edit and Archive actions and details such as offer ID, status, dates and channel type.](../assets/information-pane.png)
 
 The offers and decisions lists also allow you to perform bulk actions on several elements. To do this, select the desired offers or decisions, then select the action you want to perform from the information pane. 
 

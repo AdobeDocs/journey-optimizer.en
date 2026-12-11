@@ -78,7 +78,7 @@ Collections allow you to organize your offers by regrouping them into categories
 
 The list of offer collections is accessible in the **[!UICONTROL Offers]** menu.   
 
-![](../assets/collections_list.png)
+![Offers page on the Collections tab, with a left pane listing three collections and the selected collection showing its offers with status, priority, start date, end date and last modified columns, plus Edit and Delete buttons.](../assets/collections_list.png)
 
 You can create two types of collections: 
 
@@ -92,17 +92,17 @@ To create a collection, follow these steps:
 
 1. Specify the name and type of collection to create.
 
-    ![](../assets/collection_create.png)
+    ![New collection dialog with a name entered and the Create dynamic collection option selected, the Create static collection option below it, and an arrow pointing from the Create collection button.](../assets/collection_create.png)
 
 1. To create a dynamic collection, use the left pane to select the collection qualifier of the offers to add to the collection, then click **[!UICONTROL Save]**. All the offers with the selected collection qualifier will be saved in the collection.
 
     For more on collection qualifiers creation, see [Create collection qualifiers](../offer-library/creating-tags.md).
 
-    ![](../assets/dynamic_collection.png)
+    ![Dynamic collection preview pane highlighted in orange, with a Collection qualifiers filter with one qualifier selected, and the matching offers listed on the right with Cancel and Save buttons.](../assets/dynamic_collection.png)
 
 1. To create a static collection, use the left pane to filter the list of offers (status, collection qualifier, date, channel, content type), then select the offers to add to the collection.
 
-    ![](../assets/static_collection.png)
+    ![Static collection editor with the filters pane highlighted in red (Type, Status, Collection qualifiers, Date and Channel), a list of offers with two selected, and the cursor on the Save button.](../assets/static_collection.png)
 
     >[!NOTE]
     >
@@ -116,7 +116,7 @@ To create a collection, follow these steps:
     
 1. Once the collection is created, it displays in the list. You can select it to edit or delete it.
 
-    ![](../assets/collection_created.png)
+    ![Collections tab with the new collection selected and its collection qualifier displayed above the matching offers, and a Collection created successfully message at the bottom.](../assets/collection_created.png)
 
 ## How-to video {#video}
 

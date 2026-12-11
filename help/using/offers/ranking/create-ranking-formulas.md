@@ -62,17 +62,17 @@ To create a ranking formula, follow the steps below:
 
 1. Access the **[!UICONTROL Components]** menu, then select the **[!UICONTROL Ranking]** tab. The **[!UICONTROL Formulas]** tab is selected by default. The list of previously created formulas is displayed.
 
-    ![](../assets/rankings-list.png)
+    ![Components screen under Decision management with the Ranking tab and its Formulas sub-tab selected, listing one existing ranking formula with its last modified date and description.](../assets/rankings-list.png)
 
 1. Click **[!UICONTROL Create ranking]** to create a new ranking formula.
 
-    ![](../assets/ranking-create-formula.png)
+    ![Ranking formulas list in the Components screen with the cursor on the Create ranking button, highlighted at the top right.](../assets/ranking-create-formula.png)
 
 1. Specify the formula name, description, and formula. 
 
     In this example, we want to boost the priority of all offers with the "hot" attribute if the actual weather is hot. To do this, the **contextData.weather=hot** was passed in the decisioning call. [Learn how to work with context data](../context-data.md)
 
-    ![](../assets/ranking-syntax.png)
+    ![Create ranking formula dialog with the Name and Description filled in, a formula entered in the Formula field and the cursor on the Save button.](../assets/ranking-syntax.png)
 
     >[!IMPORTANT]
     >
@@ -82,7 +82,7 @@ To create a ranking formula, follow the steps below:
 
     It is now ready to be used in a decision to rank eligible offers for a placement (see [Configure offers selection in decisions](../offer-activities/configure-offer-selection.md)).
 
-    ![](../assets/ranking-formula-created.png)
+    ![Components Ranking tab with the Formulas list showing the Credit card payment formula selected, and its details pane with Edit and Delete actions, ranking ID, description and formula.](../assets/ranking-formula-created.png)
 
 ## Ranking formula examples {#ranking-formula-examples}
 
@@ -144,7 +144,7 @@ You can boost the score for an offer based on a customer propensity score.
 
 In this example, the instance tenant is *_salesvelocity* and the profile schema contains a range of scores stored in an array:
 
-![](../assets/ranking-example-schema.png)
+![Profile schema tree showing an individualScoring field (Object array) with a core field of type profile_scoring_core_v1 containing a category field (String) and a propensityScore field (Double).](../assets/ranking-example-schema.png)
 
 Given this, for a profile such as:
 

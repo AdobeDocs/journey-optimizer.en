@@ -58,7 +58,7 @@ Collection qualifiers can also be used to group offers together into offer colle
 
 The list of created collection qualifiers is accessible in the **[!UICONTROL Components]** menu.
 
-![](../assets/tags_list.png)
+![Collection qualifier tab of the Components menu listing existing collection qualifiers by name and last modified date, with the cursor on the Create collection qualifier button.](../assets/tags_list.png)
 
 To create a collection qualifier, follow these steps:
 
@@ -66,11 +66,11 @@ To create a collection qualifier, follow these steps:
 
 1. Specify the collection qualifier's name, then click **[!UICONTROL Save]**.
 
-    ![](../assets/tags_create.png)
+    ![New collection qualifier dialog with the Name field filled in and the cursor on the Save button, with a red arrow pointing from the Create collection qualifier button to the dialog.](../assets/tags_create.png)
 
 1. Once the collection qualifier is created, it displays in the list. You can select it to display its properties and edit or suppress it.
 
-    ![](../assets/tags_created.png)
+    ![New collection qualifier selected in the list, with its properties panel circled in red showing Edit and Delete buttons and its ID, and a Tag created successfully message at the bottom.](../assets/tags_created.png)
 
 ## How-to video {#video}
 

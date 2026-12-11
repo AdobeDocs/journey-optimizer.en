@@ -68,7 +68,7 @@ This allows you to gain insights on your decisions, for example, to know which o
 
 Each event that is sent when a decision is made contains four key data points that you can leverage for analysis and reporting purposes:
 
-![](../assets/events-dataset-preview.png)
+![ODE DecisionEvents dataset preview with the schema tree expanded to propositionDetails, whose selections, fallback, placement and activity fields are highlighted, and a data table on the right.](../assets/events-dataset-preview.png)
 
 * **[!UICONTROL Fallback]**: Name and ID of the fallback offer, if no personalized offer was selected,
 * **[!UICONTROL Placement]**: Name, ID and channel of the placement used to deliver the offer,
@@ -83,7 +83,7 @@ For more information on all the XDM fields that are sent with each decision, ref
 
 The datasets containing Decision management events are accessible from Adobe Experience Platform **[!UICONTROL Datasets]** menu. One dataset is automatically created on provisioning for each of your instances.
 
-![](../assets/events-datasets-list.png)
+![Datasets Browse tab listing datasets, with the two ODE DecisionEvents datasets highlighted among the Decision Object Repository datasets, and the Create dataset button at the top right.](../assets/events-datasets-list.png)
 
 These datasets are based on the **[!UICONTROL ODE DecisionEvents]** schema, which contains all the XDM fields that are required to send information from Decision Management to Adobe Experience Platform. For the fields of this schema, see the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}.
 

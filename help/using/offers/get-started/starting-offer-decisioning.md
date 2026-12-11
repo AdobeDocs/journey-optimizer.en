@@ -69,7 +69,7 @@ The Decision Management capability consists of two main components:
 * The **Centralized Offer Library** which is the interface where you create and manage the different elements that compose your offers, and define their rules and constraints.
 * The **Offer Decision Engine** which leverages Adobe Experience Platform data and Real-time Customer profiles, along with the Offer Library, in order to select the right time, customers and channels to which offers will be delivered.
 
-![](../assets/architecture.png)
+![Diagram of Decision management: profile data enters a decisioning engine (rules engine, capping, ranking, constraints, deduplication) that draws on the Centralized Offer Library and delivers through an API to Adobe Apps and Cloud Apps, with the Experience Platform Data Lake below.](../assets/architecture.png)
 
 Benefits include:
 
@@ -89,7 +89,7 @@ An **Offer** is made up of content, eligibility rules and constraints that defin
 
 It is created using the **Offer Library**, which provides a central offer catalog where you can associate eligibility rules and constraints with multiple pieces of content to create and publish offers (see [Offer Library user interface](../get-started/user-interface.md)).
 
-![](../assets/offer_structure.png) 
+![Diagram of an offer's structure with a sample offer: name, collection qualifiers, ranking, eligibility, capping, and two representations for a hero image placement and a buy button placement.](../assets/offer_structure.png) 
 
 Once the Offer Library has been enriched with offers, you can integrate your offers into **decisions**.
 
@@ -101,15 +101,15 @@ Decision Management capabilities and integration with Adobe Experience Platform 
 
 * Display on your website homepage offers that will match the visiting customer's point of interest, based on data from Adobe Experience Platform.
 
-    ![](../assets/website.png)
+    ![Example website homepage with a hero banner, a row of six products with prices and two promotional banners below, illustrating where offers can be displayed.](../assets/website.png)
 
 * If customers walk near one of your stores, send them push notifications reminding them of available offers according to their attributes (loyalty level, gender, former purchases...).
 
-    ![](../assets/push_sample.png)
+    ![Push notification on a mobile device showing a 20% off gear promotion with a banner image and a Shop gear button.](../assets/push_sample.png)
 
 * Decision Management also helps you enhance your customers' experience when contacting your support team. Decision Management APIs allow you to display in your call center agents' portal information about the customer's redeemed and next best offers.
 
-    ![](../../assets/do-not-localize/call-center.png)
+    ![Call center agent portal with a customer profile panel on the left, an activity timeline of product views across channels, and a Next Best Offers section showing a promotional offer.](../../assets/do-not-localize/call-center.png)
 
 ## Grant access to decision management {#granting-acess-to-decision-management}
 

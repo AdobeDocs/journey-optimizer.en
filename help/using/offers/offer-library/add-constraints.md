@@ -69,11 +69,11 @@ Constraints allow you to define the conditions under which an offer will be disp
 
 1. Configure the **[!UICONTROL Offer eligibility]**. [Learn more](#eligibility)
 
-   ![](../assets/offer-eligibility.png)
+   ![Add constraints step with the Offer eligibility section highlighted, showing the options All visitors, Visitors who fall into one or multiple audiences and By defined decision rule.](../assets/offer-eligibility.png)
 
 1. Define the **[!UICONTROL Priority]** of the offer compared to other ones if the user qualifies for more than one offer. The higher an offer's priority will be, the higher its priority will be compared to other offers.
 
-   ![](../assets/offer-priority.png)
+   ![Add constraints step of the offer creation screen with the Priority field highlighted, set to 0 below the Offer eligibility options.](../assets/offer-priority.png)
 
     >[!NOTE]
     >
@@ -81,13 +81,13 @@ Constraints allow you to define the conditions under which an offer will be disp
 
 1. Specify the offer's **[!UICONTROL Capping]**, meaning the number of times the offer will be presented. [Learn more](#capping)
 
-   ![](../assets/offer-capping.png)
+   ![Add constraints step of the offer creation screen with the Capping section highlighted, showing one capping rule and the Create capping button.](../assets/offer-capping.png)
 
 1. Click **[!UICONTROL Next]** to confirm all the constraints you defined.
         
 For example, if you set the following constraints:
 
-![](../assets/offer-constraints-example.png)
+![Add constraints step with a decision rule selected for Offer eligibility, a Priority of 50 and a capping rule applied across all placements every month.](../assets/offer-constraints-example.png)
 
 * The offer will be considered for users that match the "Gold Loyalty Customers" decision rule only.
 * The offer's priority is set to "50", meaning the offer will be presented before offers with a priority between 1 and 49, and after the ones with a priority of at least 51.
@@ -119,17 +119,17 @@ The **[!UICONTROL Offer eligibility]** section allows you to restrict the offer 
 
 * By default, the **[!UICONTROL All visitors]** option is selected, meaning that any profile will be eligible to be presented the offer.
 
-    ![](../assets/offer-eligibility-default.png)
+    ![Offer eligibility section of the Add constraints step with the default All visitors option selected and highlighted.](../assets/offer-eligibility-default.png)
 
 * You can also limit the presentation of the offer to the members of one or several [Adobe Experience Platform audiences](../../audience/about-audiences.md).
 
     To do this, activate the **[!UICONTROL Visitors who fall into one or multiple audiences]** option, then add one or several audiences from the left pane and combine them using the **[!UICONTROL And]** / **[!UICONTROL Or]** logical operators.
     
-    ![](../assets/offer-eligibility-segment.png)
+    ![Offer eligibility set to Visitors who fall into one or multiple audiences, with the Audiences left pane highlighted and two audiences added with an And logic.](../assets/offer-eligibility-segment.png)
 
 * If you want to associate a specific [decision rule](../offer-library/creating-decision-rules.md) to the offer, select **[!UICONTROL By defined decision rule]**, then drag the desired rule from the left pane into the **[!UICONTROL Decision rule]** area.
 
-    ![](../assets/offer-rule.png)
+    ![Offer eligibility set to By defined decision rule, with the Decision rules left pane highlighted and a rule being dragged into the drop area.](../assets/offer-rule.png)
 
     >[!CAUTION]
     >
@@ -137,7 +137,7 @@ The **[!UICONTROL Offer eligibility]** section allows you to restrict the offer 
 
 When you select audiences or decision rules, you can see information on the estimated qualified profiles. Click **[!UICONTROL Refresh]** to update data.
 
-![](../assets/offer-eligibility-segment-estimate.png)
+![Two audiences combined with an And logic and the Total profile estimate highlighted, showing the estimated qualified profiles, a Refresh button and the last update time.](../assets/offer-eligibility-segment-estimate.png)
 
 >[!NOTE]
 >
@@ -207,7 +207,7 @@ The number of times an offer is proposed is calculated at email preparation time
 
 The **[!UICONTROL Choose capping event]** field allows you to define which event will be taken into account to increase the counter:
 
-![](../assets/offer-capping-event.png)
+![Create capping screen with the Choose capping event drop-down open, listing Decision event (selected), Clicks, Impression and Custom event.](../assets/offer-capping-event.png)
 
 * **[!UICONTROL Decision event]** (default value): Maximum number of times an offer can be presented.
 * **[!UICONTROL Clicks]**: Maximum number of times the offer can be clicked by a user.
@@ -229,11 +229,11 @@ The **[!UICONTROL Choose capping event]** field allows you to define which event
     
         Here choose **[!UICONTROL Commerce]** > **[!UICONTROL Checkouts]** > **[!UICONTROL Value]** and select **[!UICONTROL exists]** from the drop-down list.
 
-        ![](../assets/offer-capping-custom-event.png)
+        ![Add custom event screen with Commerce > Checkouts browsed in the Events tab and a rule on the Value field set to exists in the Events area.](../assets/offer-capping-custom-event.png)
 
     1. Once the rule is created, it displays in the **[!UICONTROL Custom event query]** field.
 
-        ![](../assets/offer-capping-custom-event-query.png)
+        ![Create capping screen with Custom event selected as the capping event, showing the resulting query in the Query field and the Edit custom event button.](../assets/offer-capping-custom-event-query.png)
 
 >[!CAUTION]
 >
@@ -245,7 +245,7 @@ The **[!UICONTROL Choose capping event]** field allows you to define which event
 
 You can specify if you want the capping to be applied across all users or to one specific profile:
 
-![](../assets/offer-capping-total.png)
+![Create capping screen with the Capping type options highlighted: In total (aggregate capping count from all profiles) and Per profile (apply cap for each profile).](../assets/offer-capping-total.png)
 
 * Select **[!UICONTROL In total]** to define how many times an offer can be proposed across the combined target audience, meaning across all users.
 
@@ -259,7 +259,7 @@ You can specify if you want the capping to be applied across all users or to one
 
 The **[!UICONTROL Capping count limit]** field allows you to specify the number of times the offer can be presented.
 
-![](../assets/offer-capping-times.png)
+![Create capping screen with the Capping event count field highlighted, set to 1, below the Capping type options.](../assets/offer-capping-times.png)
 
 >[!NOTE]
 >
@@ -276,7 +276,7 @@ For example, you defined a custom capping event such as the number of checkouts 
 
 The **[!UICONTROL Reset capping frequency]** field allows you to define how often the capping count is reset. To do so, define the time period for the counting (daily, weekly or monthly) and enter the number of days/weeks/months of your choice. For example, if you want the capping count to be reset every 2 weeks, select **[!UICONTROL Weekly]** from the corresponding drop-down list and type **2** in the other field.
 
-![](../assets/offer-capping-frequency.png)
+![Create capping screen with the Reset capping frequency drop-down set to Daily and the Every field set to 1 Day, both highlighted.](../assets/offer-capping-frequency.png)
 
 * The frequency capping counter reset happens at **12am UTC**, on the day that you defined or on the first day of the week/month when applicable. The week start day is **Sunday**. Any duration you choose cannot exceed **2 years** (i.e. the corresponding number of months, weeks or days).
 
@@ -319,7 +319,7 @@ With the other APIs, the frequency capping counter is updated as follows:
 
 If you have defined several [representations](add-representations.md) for your offer, specify whether you want to apply capping across all placements or to each placement.
 
-![](../assets/offer-capping-placement.png)
+![Create capping screen with the Scope or capping scope options highlighted: Apply capping across all placements (selected) and Apply capping to each placement.](../assets/offer-capping-placement.png)
 
 * **[!UICONTROL Apply capping across all placements]**: capping counts will total all decisions across the placements associated with the offer.
     
@@ -348,7 +348,7 @@ You must proceed with care when changing the date of an offer, because this can 
 
 Capping per profile stores the capping counts on each profile. When you change the start and end date of an approved offer, the capping count for some profiles could be impacted according to the different scenarios described below.
 
-![](../assets/offer-capping-change-date.png)
+![Edit offer screen with the start and end date fields highlighted and an arrow pointing to a Warning dialog saying that capping is applied to the offer and can be impacted if the end date changes.](../assets/offer-capping-change-date.png)
 
 Here are the possible scenarios when **changing an offer start date**:
 
@@ -376,6 +376,6 @@ Let's say you have an offer with an original start date set to **January, 1**, e
     * Because a decisioning request occurred before the original end date **for profile Z**, the offer's end date can be extended to **February, 15**.
     * However, as no activity occurred before the original end date for **profiles X and Y**, their counters will expire and their capping counts will be reset to 0 on **January, 31**.
 
-![](../assets/offer-capping-change-date-ex.png)
+![Diagram of an offer timeline with the start date on January 1, an expiry update on January 10, the original expiry on January 31 and the extended expiry on February 15, with arrows for activity by users X, Y and Z and their profile counter values.](../assets/offer-capping-change-date-ex.png)
 
 {{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-library-add-constraints.md}}

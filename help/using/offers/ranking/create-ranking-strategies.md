@@ -73,7 +73,7 @@ To create an AI model, follow the steps below:
 
 1. In the **[!UICONTROL Components]** menu, access the **[!UICONTROL Ranking]** tab, then select **[!UICONTROL AI models]**.
 
-    ![](../assets/ai-ranking-list.png)
+    ![Components screen with the Ranking tab open and the AI models button highlighted next to Formulas, listing two live AI models, and the Create AI model button at the top right.](../assets/ai-ranking-list.png)
 
     All the AI models created so far are listed.
 
@@ -84,7 +84,7 @@ To create an AI model, follow the steps below:
     * **[!UICONTROL Auto-optimization]** optimizes offers based on past offer performance. [Learn more](auto-optimization-model.md)
     * **[!UICONTROL Personalized optimization]** optimizes and personalizes offers based on audiences and offer performance. [Learn more](personalized-optimization-model.md)
 
-    ![](../assets/ai-ranking-fields.png)
+    ![Create new AI model screen with the Name, Model type and Description fields highlighted, above the Optimization metric, Dataset and Segments sections.](../assets/ai-ranking-fields.png)
 
     >[!NOTE]
     >
@@ -98,7 +98,7 @@ To create an AI model, follow the steps below:
 
 1. Select the dataset(s) where the conversion and impression events are collected. Learn how to create such a dataset in [this section](../data-collection/create-dataset.md). <!--This dataset needs to be associated with a schema that must have the **[!UICONTROL Proposition Interactions]** field group (previously known as mixin) associated with it.-->
 
-    ![](../assets/ai-ranking-dataset-id.png)
+    ![Create new AI model screen with the Dataset section highlighted, showing the Dataset drop-down with the maximum of 5 datasets.](../assets/ai-ranking-dataset-id.png)
     
     >[!CAUTION]
     >
@@ -108,7 +108,7 @@ To create an AI model, follow the steps below:
 
     ➡️ [Discover this feature in video](#video)
 
-    ![](../assets/ai-ranking-segments.png)
+    ![Create new AI model screen with the Audiences section highlighted, showing 2 segments selected, an edit icon and the maximum of 50 segments.](../assets/ai-ranking-segments.png)
 
     >[!NOTE]
     >
@@ -116,7 +116,7 @@ To create an AI model, follow the steps below:
 
 1. Save and activate the AI model.
 
-    ![](../assets/ai-ranking-save-activate.png)
+    ![Save ranking strategy dialog over the Components screen with Cancel, Save as draft and Save and activate buttons, the cursor on Save and activate.](../assets/ai-ranking-save-activate.png)
 
 <!--
 At this point, you must have:

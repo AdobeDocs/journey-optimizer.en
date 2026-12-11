@@ -77,7 +77,7 @@ To create a collection, follow these steps:
     1. Repeat these steps to add as many rules as necessary. When multiple rules are added, you can choose between the **And** and **Or** operators to combine them. To do this, click the operator badge to switch between the two choices.
     1. Click the **[!UICONTROL Preview collection]** button to display the items that meet the rules that you have defined.
 
-    ![](assets/collection-create.png)
+    ![Create collection form with Details fields for name, description and catalog, and a Collection rules section with two rules joined by an Or badge and an Add rule button.](assets/collection-create.png)
 
 1. Once the collection rules have been defined, click **[!UICONTROL Create]**. The collection now displays in the list.
 

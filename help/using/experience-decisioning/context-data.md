@@ -48,7 +48,7 @@ For example, you can design a decision rule that requires the current weather to
 
 To use context data, you first need to define the data you want to make available in Decisioning. Once done, this data seamlessly integrates into Decisioning in the **[!UICONTROL Context Data]** tab available when creating a decision rule. You can also leverage the data when editing a ranking formula.
 
-![](assets/decision-rules-context.png)
+![Create rule screen with the Context Data tab selected in the Fields panel, listing folders of an experience event schema such as Device, Environment, Experience and Identity Map.](assets/decision-rules-context.png)
 
 The steps to feed Decisioning with Adobe Experience Platform data are as follows: 
 
@@ -60,11 +60,11 @@ The steps to feed Decisioning with Adobe Experience Platform data are as follows
 
     1. In the **[!UICONTROL Event Schema]** drop-down list, select the Experience Event schema created earlier then click **[!UICONTROL Save]**.
 
-        ![](assets/decision-rule-context-datastream.png)
+        ![New Datastream configuration step with Name and Description fields and an Event Schema drop-down, plus Cancel, Save and Save and Add Mapping buttons at the top right.](assets/decision-rule-context-datastream.png)
 
     1. Click **[!UICONTROL Add service]** and select "Adobe Experience Platform" as the service. In the **[!UICONTROL Event Dataset]** drop-down list, select the event dataset created earlier and enable the **[!UICONTROL Adobe Journey Optimizer]** option.
 
-        ![](assets/decision-rules-context-datastream-service.png)
+        ![Add Service screen with Adobe Experience Platform as the service, an event dataset selected, and the Edge Segmentation and Adobe Journey Optimizer options checked, with Offer Decisioning left unchecked.](assets/decision-rules-context-datastream-service.png)
 
 Once the datastream is saved, the selected dataset's information is automatically fetched and integrated into Decisioning, typically becoming available within approximately 24 hours.
 

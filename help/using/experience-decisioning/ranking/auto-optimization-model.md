@@ -117,7 +117,7 @@ As more samples are collected, the confidence increases, and a more accurate est
 
 Eventually, if one offer (e.g. Offer 1) is a clear winner, its posterior reward distribution will be separated from others. At this point, for each decision, the sampled reward from Offer 1 is likely to be the highest, and we will choose it with a higher probability. This is exploitation – we have a strong belief that Offer 1 is the best, and so it's being chosen to maximize rewards.
 
-![](../assets/ai-ranking-thompson-sampling.png)
+![Three charts of probability against conversion rate for Offers 1, 2 and 3. Initial phase: flat distributions, Offer 2 chosen. Intermediate phase: overlapping curves, Offer 3 chosen. Ultimate phase: three narrow separate peaks, Offer 1 tallest at the highest conversion rate and chosen.](../assets/ai-ranking-thompson-sampling.png)
 
 **Figure 1**: *For every decision, we sample a point from the posterior reward distributions. The offer with highest sample value (conversion rate) will be chosen. In the initial phase, all offers have uniform distribution since we do not have any evidence about the conversion rates of the offers from the data. As we collect more samples, the posterior distributions get narrower and more accurate. Ultimately, the offer with highest conversion rate will be chosen every time.*
 
@@ -133,13 +133,13 @@ The **prior probability** is the initial guess about the probability for produci
 
 Auto-optimization is designed to consider binary rewards (click/no-click). In this case, the likelihood represents the number of successes from N trials and is modeled by a binomial distribution. For some likelihood functions, if you choose a certain prior, the posterior ends up being in the same distribution as the prior. Such a prior then is called a **conjugate prior**. This kind of prior makes the calculation of posterior distribution very simple. The [Beta distribution](https://en.wikipedia.org/wiki/Beta_distribution){target="_blank"} is a conjugate prior to the binomial likelihood (binary rewards), and so is a convenient and sensible choice for the prior and posterior probability distributions. The Beta distribution takes two parameters, ***α*** and ***β***. These parameters can be thought of as the count of successes and failures and the mean value given by:
 
-![](../assets/ai-ranking-beta-distribution.png)
+![Formula stating that alpha divided by alpha plus beta equals the number of successes divided by the total number of trials.](../assets/ai-ranking-beta-distribution.png)
 
 The Likelihood function as explained above is modeled by a Binomial distribution, with s successes (conversions) and f failures (no-conversions) and q is a random variable with a Beta distribution.
 
 The prior is modeled by Beta distribution and the posterior distribution takes the following form:
 
-![](../assets/ai-ranking-posterior-distribution.svg)
+![Equations for a binomial likelihood of s successes and f failures, a Beta prior with parameters alpha and beta, and the resulting posterior, a Beta distribution with parameters s plus alpha and f plus beta.](../assets/ai-ranking-posterior-distribution.svg)
 
 +++
 

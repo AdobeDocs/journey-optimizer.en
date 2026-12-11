@@ -62,7 +62,7 @@ Once you've added a decision policy to your content, you can use attributes from
 
 2. Select **[!UICONTROL Insert policy]** to add the decision policy code.  
 
-   ![](assets/decision-code-based-add-decision.png)
+   ![Code-based experience editor with the Decision policy panel open and the Insert policy button highlighted. The code area shows a loop over the decision policy items.](assets/decision-code-based-add-decision.png)
 
 >[!NOTE]
 >
@@ -74,7 +74,7 @@ Once you've added a decision policy to your content, you can use attributes from
 
 2. Select **[!UICONTROL Insert syntax]** to add the code for your decision policy.
 
-   ![](assets/decision-policy-add.png)
+   ![Edit Personalization dialog in the Email Designer with Decision policies selected and the Insert syntax button highlighted. The code area shows a loop over the policy.](assets/decision-policy-add.png)
 
    >[!NOTE]
    >
@@ -82,7 +82,7 @@ Once you've added a decision policy to your content, you can use attributes from
 
 3. If no placement has been assigned yet to the component, select one from the list and click **[!UICONTROL Assign]**.
 
-   ![](assets/decision-policy-placement.png)
+   ![Select a placement to build syntax dialog listing two active email placements, with the Cancel and Assign buttons at the top right and Assign greyed out.](assets/decision-policy-placement.png)
 
    >[!NOTE]
    >
@@ -104,7 +104,7 @@ You can also insert the decision policy code when using the **[!UICONTROL Code y
 
 2. Select **[!UICONTROL Insert syntax]** to add the code for your decision policy.
 
-   ![](assets/decision-policy-add-sms-insert-syntax.png)
+   ![Message personalization editor with Decision policies selected and the cursor on the Insert syntax button. Line 1 of the code area holds the inserted decision policy syntax.](assets/decision-policy-add-sms-insert-syntax.png)
 
 >[!TAB Push]
 
@@ -112,7 +112,7 @@ You can also insert the decision policy code when using the **[!UICONTROL Code y
 
 2. Select **[!UICONTROL Insert syntax]** to add the code for your decision policy.
 
-   ![](assets/decision-policy-add-push-insert-syntax.png)
+   ![Body personalization editor with Decision policies selected and the cursor on the Insert syntax button. Line 1 of the code area holds the inserted decision policy syntax.](assets/decision-policy-add-push-insert-syntax.png)
 
 >[!IMPORTANT]
 >
@@ -146,7 +146,7 @@ You can also insert the decision policy code when using the **[!UICONTROL Code y
 
 2. Navigate to **[!UICONTROL Decision policies]** and select **[!UICONTROL Insert policy]** to add the code for your decision policy.
 
-   ![](assets/decision-policy-add-dm-syntax.png)
+   ![Data personalization editor with Decision policies selected and the cursor on the Insert policy button. The code area shows a loop over the decision policy items.](assets/decision-policy-add-dm-syntax.png)
 
 3. Use the returned decision item attributes as column data so that the selected offer information is included in the extraction file for each profile. 
 
@@ -169,7 +169,7 @@ Attributes are stored in the "Offers" [catalog schema](catalogs.md). They displa
 
 Decision item attributes and contextual attributes are not supported by default in [!DNL Journey Optimizer] fragments. However, you can use global variables instead, such as described below.
 
-![](assets/decision-code-based-decision-attributes.png)
+![Decision policy panel of the Edit code screen with a red box around the attribute folders, an organization folder and the _experience folder, and the Identifier entry.](assets/decision-code-based-decision-attributes.png)
 
 To add an attribute, click the **`+`** icon next to the attribute. You can add as many attributes as needed. You can also include other personalization attributes, such as profile data.
 
@@ -177,7 +177,7 @@ To add an attribute, click the **`+`** icon next to the attribute. You can add a
 
    +++See example
 
-   ![](assets/decision-code-based-wrap-code.png)
+   ![Edit code screen with decision item name and priority attributes inside an each loop. Red boxes mark the opening square bracket, the comma after the last attribute and the closing square bracket.](assets/decision-code-based-wrap-code.png)
 
    +++
 
@@ -185,7 +185,7 @@ To add an attribute, click the **`+`** icon next to the attribute. You can add a
 
    +++See example
 
-   ![](assets/decision-added-sms.png)
+   ![Message editor for an SMS offer with the decision policy syntax on line 1 and a text line below combining the profile first name with the decision item description attribute.](assets/decision-added-sms.png)
 
    +++
 
@@ -219,7 +219,7 @@ You can also access each decision policy's technical details and copy them to th
 
 1. In the **[!UICONTROL Decision policies]** section, all the policies used in the campaign are listed.
 
-    ![](assets/campaign-summary-decision-policies.png)
+    ![Campaign summary page with the Decision policies section highlighted, listing three policies with their returned items and strategies, and a View all link.](assets/campaign-summary-decision-policies.png)
 
 1. Select a decision policy or click **[!UICONTROL View all]**. You can review the details for each policy, including:
 
@@ -228,21 +228,21 @@ You can also access each decision policy's technical details and copy them to th
     * The collection, ranking method and eligibility rules used for each selection strategy
     * The fallback offer used if no decision item is eligible
 
-    ![](assets/campaign-decision-policy-details.png)
+    ![Decision policy details page showing numbered selection strategies with their collection, ranking method and eligibility, then a single item and the optional fallback items.](assets/campaign-decision-policy-details.png)
 
 1. Click a collection to display all the decision items that it contains.
     
 1. Click a decision item to access its details and edit it if needed - it opens in a new browser tab. Alternatively, click **[!UICONTROL View item]** to display decision items that are not in a collection.
 
-    ![](assets/campaign-decision-policy-collection.png)
+    ![Decision policy details with a collection selected and a side panel listing its approved decision items with their dates and priority. The View item button is highlighted.](assets/campaign-decision-policy-collection.png)
 
 1. You can also view information about the ranking methods and eligibility rules used for each selection strategy.
 
-    ![](assets/campaign-decision-policy-eligibility.png){width="80%"}
+    ![Decision policy details with an eligibility rule selected on a selection strategy. A side panel shows the rule's PQL expression and the estimated number of qualified profiles.](assets/campaign-decision-policy-eligibility.png){width="80%"}
 
 1. Back in the campaign summary, you can also select a decision policy from the **[!UICONTROL Actions]** section and click the **Information** icon to access the decision policy's technical details.
 
-    ![](assets/campaign-decision-policy-information.png)
+    ![Campaign summary with the Decision policy details pop-up open from the Information icon, showing a JSON representation of the policy with sandbox, campaign and channel configuration fields.](assets/campaign-decision-policy-information.png)
 
 1. Click the **Copy to clipboard** icon to copy a JSON representation of the decision policy to the clipboard.
 
@@ -254,7 +254,7 @@ You can also access each decision policy's technical details and copy them to th
 
 To see how your decisions are performing, you can view out-of-the-box decisioning metrics in the campaign or journey report, or build custom Customer Journey Analytics dashboards to measure performance and gain insights into how your decision policies and offers are delivered and engaged with. [Learn more about Decisioning reporting](cja-reporting.md).
 
-![](../reports/assets/cja-decisioning-item-performance.png)
+![Decision Item Performance table in Customer Journey Analytics ranking four items by displays and clicks, with the count and percentage of each and a bar behind every value.](../reports/assets/cja-decisioning-item-performance.png)
 
 ## How-to video {#video}
 

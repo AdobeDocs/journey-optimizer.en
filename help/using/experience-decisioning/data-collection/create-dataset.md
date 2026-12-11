@@ -57,24 +57,24 @@ Start by creating the schema that will be used in your dataset:
 
 1. Click **[!UICONTROL Create schema]**, in the top right, select **[!UICONTROL Experience Event]** and click **Next**.
 
-    ![](../../offers/assets/ai-ranking-xdm-event.png)
+    ![Create schema screen at the Select a class step with the Experience Event base class selected next to Individual Profile and Other, and Cancel and Next buttons at the top right.](../../offers/assets/ai-ranking-xdm-event.png)
 
     >[!NOTE]
     >
     >Learn more about XDM schemas and fields groups in the [XDM System overview documentation](https://experienceleague.adobe.com/docs/experience-platform/xdm/home.html){target="_blank"}.
 
 1. Enter a name and description for your schema and click **Finish**.
-    ![](../../offers/assets/ai-ranking-xdm-event-2.png)
+    ![Create schema screen at the Name and review step with empty Schema display name and Description fields, and Cancel, Back and Finish buttons at the top right.](../../offers/assets/ai-ranking-xdm-event-2.png)
 
 1. From the **[!UICONTROL Field groups]** section on the left, select **[!UICONTROL Add]**.
 
-    ![](../../offers/assets/ai-ranking-fields-groups.png)
+    ![Untitled schema composition screen with the XDM ExperienceEvent class and the Add button of the Field groups section highlighted in the left panel.](../../offers/assets/ai-ranking-fields-groups.png)
 
 1. In the **[!UICONTROL Search]** field, type "proposition interaction".
 
 1. Select the **[!UICONTROL Experience Event - Proposition Interactions]** field group and click **[!UICONTROL Add field groups]**.
 
-    ![](../../offers/assets/ai-ranking-add-field-group.png)
+    ![Add field groups dialog with proposition interaction typed in the search field and the Experience Event - Proposition Interactions field group selected, the cursor on the Add field groups button.](../../offers/assets/ai-ranking-add-field-group.png)
 
     >[!CAUTION]
     >
@@ -92,13 +92,13 @@ You are now ready to create a dataset using this schema. To do this, follow the 
 
 1. Click **[!UICONTROL Create dataset]** and select **[!UICONTROL Create dataset from schema]**.
 
-    ![](../../offers/assets/ai-ranking-create-dataset-from-schema.png)
+    ![Create dataset screen with the Create dataset from schema card highlighted next to the Create dataset from CSV file card.](../../offers/assets/ai-ranking-create-dataset-from-schema.png)
     
 1. Select the schema you just created from the list and click **[!UICONTROL Next]**.
 
 1. Provide a unique name for the dataset in the **[!UICONTROL Name]** field and click **[!UICONTROL Finish]**.
 
-    ![](../../offers/assets/ai-ranking-dataset-name.png)
+    ![Create dataset from schema screen at the Configure dataset step with a dataset name entered in the Name field, an empty Description field, and Cancel, Back and Finish buttons.](../../offers/assets/ai-ranking-dataset-name.png)
 
 >[!NOTE]
 >

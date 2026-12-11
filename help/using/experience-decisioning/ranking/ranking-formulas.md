@@ -88,13 +88,13 @@ To create a ranking formula, follow the steps below.
 
 1. Access the **[!UICONTROL Strategy setup]** menu, then select **[!UICONTROL Ranking formulas]** tab. The list of previously created formulas is displayed.
 
-    ![](../assets/ranking-formulas-list.png)
+    ![Ranking formulas page with a search field, a list of formulas showing Name, Description and Modified columns, and the Create formula button at the top right.](../assets/ranking-formulas-list.png)
 
 1. Click **[!UICONTROL Create formula]**.
 
 1. Specify the formula name, and add a description if desired.
 
-    ![](../assets/create-formula.png){width="80%"}
+    ![Create formula page with the Details section: Name and Description fields, Catalog set to Offers, a Select AI model button, and Switch to code editor, Cancel and Create buttons at the top.](../assets/create-formula.png){width="80%"}
 
 1. Optionally, click **[!UICONTROL Select AI model]** to set the model that will be used as a reference to build your ranking formula.
 
@@ -111,7 +111,7 @@ In the **[!UICONTROL Dataset lookup]** section, you can use data from Adobe Expe
 
 This is especially useful for attributes that frequently change, such as product availability or real-time pricing. [Learn how to use Adobe Experience Platform data for decisioning](../aep-data-exd.md)
 
-![](../assets/ranking-formula-dataset.png)
+![Dataset lookup section with a dataset chosen in a drop-down list and an Add dataset button below it, followed by the start of the Criteria section with a code editor icon.](../assets/ranking-formula-dataset.png)
 
 ## Define criteria
 
@@ -125,7 +125,7 @@ With an intuitive interface, you can fine-tune decisioning by adjusting AI score
 
 1. If needed, click **[!UICONTROL Switch to code editor]** to add an expression that uses **PQL syntax** alongside the formula builder. This option complements the user interface fields in the steps below, so you can combine both approaches in the same ranking formula. For more on how to use PQL syntax, refer to the [dedicated documentation](https://experienceleague.adobe.com/docs/experience-platform/segmentation/pql/overview.html). Syntax for decision item attributes and copy-paste examples are provided in the [Use the code editor](#ranking-code-editor) section.
 
-    ![](../assets/ranking-formula-code-editor-button.png)
+    ![Criteria section of a ranking formula with the cursor on the code editor icon at the top right, above Criterion 1 and its Specify decision items area.](../assets/ranking-formula-code-editor-button.png)
 
     >[!NOTE]
     >
@@ -136,11 +136,11 @@ With an intuitive interface, you can fine-tune decisioning by adjusting AI score
     * select a logical operator
     * add a matching condition - you can either type a value, or select a profile attribute or [context data](../context-data.md)
 
-    ![](../assets/ranking-formula-criterion-1.png){width="70%"}
+    ![Criterion 1 in the formula builder, with the Specify decision items area highlighted: Select attribute and Select operator drop-downs and an empty value field.](../assets/ranking-formula-criterion-1.png){width="70%"}
 
 1. Optionally, you can specify additional elements to refine the matching conditions for your criteria to be true.
 
-    ![](../assets/ranking-formula-addtional-conditions.png){width="80%"}
+    ![Criterion 1 with an item matching condition on Offer name and the Specify additional conditions (optional) area highlighted, with the cursor on an empty condition row.](../assets/ranking-formula-addtional-conditions.png){width="80%"}
 
     For example, you defined Criterion 1 such as the *Weather* custom attribute *Equals* the *warm* condition. Additionally, you can add another condition such as if the first condition is met and if the temperature exceeds 75 degrees at the time of the request, then Criterion 1 is true.<!--Add a screenshot with the example-->
 
@@ -152,7 +152,7 @@ With an intuitive interface, you can fine-tune decisioning by adjusting AI score
     * a static value that you can assign in a free format;
     * any combination of all the above.
 
-    ![](../assets/ranking-formula-expression.png){width="70%"}
+    ![Create expression to assign a ranking score area highlighted, with the variables menu open next to the field and listing Offer priority score and AI model score.](../assets/ranking-formula-expression.png){width="70%"}
 
     >[!NOTE]
     >
@@ -164,11 +164,11 @@ With an intuitive interface, you can fine-tune decisioning by adjusting AI score
 
 1. In the last field, you can build an expression that will be assigned to all decision items that do not meet the above criteria.
 
-    ![](../assets/ranking-formula-criteria-not-met.png){width="70%"}
+    ![Criteria section with Criterion 1 filled in and the field to create an expression for items that don't meet any of the criteria highlighted at the bottom.](../assets/ranking-formula-criteria-not-met.png){width="70%"}
 
     +++Ranking formula example
 
-    ![](../assets/ranking-formula-example.png){width="80%"}
+    ![Criterion 1 with the condition Offer region Equals orgUnit.label and the ranking score expression Offer priority + ai model score + 5.](../assets/ranking-formula-example.png){width="80%"}
 
     If the decision item's region (custom attribute) equals the profile's geographical label (profile attribute), the ranking score expressed here (which is a combination of the decision item priority, the AI model score and a static value) will be applied to all decision items meeting that condition.
 
@@ -182,7 +182,7 @@ You can now access the ranking formula from the list to view its details, and ed
 
 Use **[!UICONTROL Switch to code editor]** when you want to write or edit ranking logic as a **PQL** expression.
 
-![](../assets/ranking-formula-switch.png)
+![Create formula page with the cursor on the Switch to code editor button at the top, next to Cancel and the disabled Create button, above the Name and Description fields.](../assets/ranking-formula-switch.png)
 
 >[!NOTE]
 >
@@ -192,19 +192,19 @@ You can leverage profile attributes, [context data](../context-data.md), and [de
 
 For example, you want to boost the priority of all offers with the "hot" attribute if the actual weather is hot. To do this, the **contextData.weather=hot** was passed in the decisioning call.
 
-![](../assets/ranking-formula-code-editor.png){width="80%"}
+![Formula in code editor mode with Name and Description filled in, Catalog set to Offers, a Select AI model button, and a Code editor section whose Formula field holds a PQL expression using weather context data.](../assets/ranking-formula-code-editor.png){width="80%"}
 
 To leverage attributes related to your decision items in formulas, make sure you follow the correct syntax in your ranking formula's code. Expand each section for more information:
 
 +++Leverage decision items standard attributes
 
-![](../assets/formula-attribute.png)
+![Diagram of the standard attribute syntax offer._experience.decisioning.decisionitem.offerDisplayName with each part labeled, and a schema tree of Personalized Offer Items - Experience Decisioning on the right.](../assets/formula-attribute.png)
 
 +++
 
 +++Leverage decision items custom attributes
 
-![](../assets/formula-attribute-custom.png)
+![Diagram of the custom attribute syntax, made of offer, the tenant namespace and the custom attribute name, with an example reference to a Category attribute and the matching schema tree on the right.](../assets/formula-attribute-custom.png)
 
 +++
 
@@ -238,7 +238,7 @@ You can boost the score for an offer based on a customer propensity score.
 
 In this example, the instance tenant is *_salesvelocity* and the profile schema contains a range of scores stored in an array:
 
-![](../assets/ranking-example-schema.png)
+![Schema tree with an individualScoring array of objects containing a core field group, whose fields are category (String) and propensityScore (Double).](../assets/ranking-example-schema.png)
 
 Given this, for a profile such as:
 
@@ -334,11 +334,11 @@ Before applying a ranking formula to your selection strategy, you can test it wi
 
 1. Open an existing formula or [create a new one](#create-ranking-formula) then click the **[!UICONTROL Simulate formula]** button.
 
-    ![](../assets/ranking-formula-simulate-button.png)
+    ![Edit formula page with the cursor on the Simulate formula button at the top, next to Switch to code editor, View usage, Cancel and Save buttons.](../assets/ranking-formula-simulate-button.png)
 
 1. The simulation screen opens with several sections:
 
-    ![](../assets/ranking-formula-simulate-new.png)
+    ![Simulate screen with no test variants yet: Generate and Create sample buttons on the left, and the Ranking expression and a Simulation result with no variant selected on the right.](../assets/ranking-formula-simulate-new.png)
 
     * **Test Variants**: Where you generate or create manual test variants
     * **Ranking expression**: Displays the formula expression for reference
@@ -363,13 +363,13 @@ Once you have created or generated a variant, you can use attributes from existi
 
 1. Select **[!UICONTROL Edit]** on a variant then click the **[!UICONTROL Select AEP profile]** button.
 
-    ![](../assets/ranking-formula-simulate-aep.png)
+    ![Test variant in edit mode with the cursor on the Select AEP profile button in the Profile attributes section, above the Offer items list, with the Ranking expression and ranked results on the right.](../assets/ranking-formula-simulate-aep.png)
 
 1. Select an identity namespace, enter the corresponding identity value.
 
     The **Recents** area lists profiles that you have successfully applied. Recent profiles are stored in the browser per organization and sandbox, are ordered with the newest first, and are limited to 10 entries.
 
-    ![](../assets/ranking-formula-simulate-aep-recents.png)
+    ![Select AEP profile screen with Identity namespace and Identity value fields, a disabled Select profile button, and an empty Recents table reading No recent profiles.](../assets/ranking-formula-simulate-aep-recents.png)
 
 1. Click the  **[!UICONTROL Select profile]** button. The test profile's attributes are added to the selected variant.
 
@@ -382,13 +382,13 @@ For each selected variant, the simulation returns an ordered result:
 * The top-ranked offers are those with the highest computed scores for that variant.
 * Lower-ranked offers remain eligible but are ordered after higher-scoring offers.
 
-![](../assets/ranking-formula-simulate-result.png)
+![Simulate screen with a selected AI generated test variant and its offer items on the left, and the Ranking expression and the Ranked offers with their scores on the right.](../assets/ranking-formula-simulate-result.png)
 
 ## AI-powered formula optimization {#optimize}
 
 [!DNL Journey Optimizer] can automatically analyze ranking formulas and suggest simplifications that preserve the original logic. Only formulas whose PQL expression is larger than **2 KB** (UTF-8 encoded) are eligible, smaller expressions are not analyzed. When a simplification is found, a red indicator appears next to the formula name in the list.
 
-![](../assets/ranking-formula-ai.png)
+![Ranking formulas list with the cursor on a red information indicator next to one formula name, while the other rows show a grey indicator; columns include Name, Description, Modified, Created and Created by.](../assets/ranking-formula-ai.png)
 
 >[!NOTE]
 >
@@ -400,7 +400,7 @@ To optimize a ranking formula:
 
 1. The **[!UICONTROL Optimize]** window opens, displaying the original PQL expression alongside the AI-suggested version.
 
-    ![](../assets/ranking-formula-ai-details.png)
+    ![Optimize window over the Ranking formulas list, showing a performance message, the Original and Optimized PQL expressions, and the Cancel, Download Optimization Analysis (TSV) and Apply buttons.](../assets/ranking-formula-ai-details.png)
 
 1. To validate that both expressions produce identical ranking results, click **[!UICONTROL Download Optimisation Analysis (TSV)]** to download a file showing how simulated profiles are evaluated against each version.
 

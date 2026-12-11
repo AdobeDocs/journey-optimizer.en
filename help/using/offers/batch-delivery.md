@@ -78,7 +78,7 @@ To create a new job request, follow the steps below.
 
 1. In the **[!UICONTROL Offers]** menu, open the **[!UICONTROL Batch decisioning]** tab then click **[!UICONTROL Create request]**.
 
-    ![](assets/batch-create.png)
+    ![Create new job request form in Batch decisioning, with the Job request name, Dataset, Audience and Decision scope fields, the Request offer per profile counter and the Include content toggle.](assets/batch-create.png)
 
 1. Name your job request, then select the dataset where the job data should be sent into.
 
@@ -89,7 +89,7 @@ To create a new job request, follow the steps below.
     1. The decisions available for the selected placement display. Select the decision of your choice and click **[!UICONTROL Add]**.
     1. Repeat the operation to add as many decision scopes as desired.
 
-    ![](assets/batch-decision.png)
+    ![Add decision scope dialog with a Placement drop-down, a Search offer decisions field, a single offer decision checked in the list, and the Add button at the top right.](assets/batch-decision.png)
 
 1. By default, one offer of the decision scope is returned for each profile. You can adjust the number of returned offers using the **[!UICONTROL Request offer per profile]** option. For example, if you select 2, the best 2 offers will display for the selected decision scope.
 
@@ -105,7 +105,7 @@ To create a new job request, follow the steps below.
 
 All requested batch jobs are accessible from the **[!UICONTROL Batch decisioning]** tab. Additionally, search and filtering tools are available to help you refine the list.
 
-![](assets/batch-list.png)
+![Batch decisioning tab of the Offers screen, with Status, Audience, Placement and Decision filters on the left and a list of job requests showing job IDs and PROCESSING or COMPLETED statuses.](assets/batch-list.png)
 
 ### Job requests statuses
 
@@ -154,6 +154,6 @@ You can reuse information of an existing job to create a new request.
 
 To do this, click the duplicate icon, edit the job information if necessary, then click **[!UICONTROL Create]** to create the new request. 
 
-![](assets/batch-duplicate.png)
+![Batch decisioning job list with the cursor on the duplicate icon next to a completed job request, beside the refresh icon.](assets/batch-duplicate.png)
 
 {{$include /help/_includes/do-not-localize/offers/ai-augmented-batch-delivery.md}}

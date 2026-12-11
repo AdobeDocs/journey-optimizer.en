@@ -64,13 +64,13 @@ Here is a list of limitations to be aware of when working with decision rules:
 
 The list of created decision rules is accessible in the **[!UICONTROL Components]** menu.
 
-![](../assets/decision_rules_list.png)
+![Components page with the Rules tab selected, listing existing decision rules with their last modified date and description, and a Create rule button at the top right.](../assets/decision_rules_list.png)
 
 To create a decision rule, follow these steps:
 
 1. Go to the **[!UICONTROL Rules]** tab, then click **[!UICONTROL Create rule]**.
 
-    ![](../assets/offers_decision_rule_creation.png)
+    ![Components page on the Rules tab, listing rules by name, last modified date and description, with the Create rule button highlighted in a red box at the top right.](../assets/offers_decision_rule_creation.png)
 
 1. Name your rule and provide a description, then configure the rule according to your needs.
     
@@ -78,7 +78,7 @@ To create a decision rule, follow these steps:
     
     <!--In this example, the rule will target customers that have the "Gold" loyalty level.-->
 
-    ![](../assets/offers_decision_rule_creation_segment.png)
+    ![Create offer rule screen with the Country attribute set to equals and a drop-down of country values open, plus the Audience properties pane and Name field on the right.](../assets/offers_decision_rule_creation_segment.png)
 
     >[!NOTE]
     >
@@ -86,7 +86,7 @@ To create a decision rule, follow these steps:
 
 1. As you are adding and configuring new fields in the workspace, the **[!UICONTROL Audience properties]** pane displays information on the estimated profiles belonging to the audience. Click **[!UICONTROL Refresh estimate]** to update data.
 
-    ![](../assets/offers_decision_rule_creation_estimate.png)
+    ![Create offer rule screen with the Audience properties pane highlighted, showing estimated qualified profiles out of total profiles, with the Refresh estimate and View profiles options.](../assets/offers_decision_rule_creation_estimate.png)
 
     >[!NOTE]
     >
@@ -96,7 +96,7 @@ To create a decision rule, follow these steps:
 
 1. Once the rule is created, it displays in the **[!UICONTROL Rules]** list. You can select it to display its properties, and edit or delete it.
 
-    ![](../assets/rule_created.png)
+    ![Rules list with one rule selected and its details pane highlighted on the right, showing the rule name, ID and attributes, with Edit and Delete options.](../assets/rule_created.png)
 
 >[!CAUTION]
 >

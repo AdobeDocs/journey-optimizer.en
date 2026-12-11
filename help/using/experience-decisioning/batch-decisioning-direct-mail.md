@@ -59,13 +59,13 @@ Batch decisioning in direct mail supports two main use cases:
 1. **Add a decision policy**:
 
     1. Click **[!UICONTROL Edit content]** to configure the extraction file.
-    1. Add a column to the extraction file and open the personalization editor using the ![](assets/do-not-localize/editor-icon.svg) icon.
+    1. Add a column to the extraction file and open the personalization editor using the ![Personalization editor](assets/do-not-localize/editor-icon.svg) icon.
 
-        ![](assets/decision-policy-dm-add.png)
+        ![Direct mail Content tab with a Formatting pane, and the cursor on the Open personalization dialog icon next to the Data field.](assets/decision-policy-dm-add.png)
 
     1. Navigate to the **[!UICONTROL Decisioning]** menu to create a decision policy. In the policy configuration, set **[!UICONTROL Number of items]** if you need more than one decision item per profile, then configure the selection strategy and optional fallback.
 
-        ![](assets/decision-policy-dm-create.png)
+        ![Personalization editor Data dialog with Decision policies highlighted in the left list and an Add decision policy button in the middle pane.](assets/decision-policy-dm-create.png)
 
     ➡️ [Learn how to add and configure a decision policy in direct mail](create-decision-policy.md#add)
 
@@ -77,7 +77,7 @@ Batch decisioning in direct mail supports two main use cases:
 
 1. Use **[!UICONTROL Simulate content]** with a test profile to preview the exported row (including the decisioning value).
 
-    ![](assets/batch-decisioning-simulate.png)
+    ![Simulate screen with a test profile selected on the left and a Direct mail preview with Label and Data columns showing one exported row.](assets/batch-decisioning-simulate.png)
 
     ➡️ [Learn how to preview and test your content](../content-management/preview-test.md)
 

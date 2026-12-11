@@ -58,7 +58,7 @@ Before creating an offer, make sure that you created:
 
 The list of personalized offers is accessible in the **[!UICONTROL Offers]** menu.
 
-![](../assets/offers_list.png)
+![Offers list with Offers, Collections and Decisions tabs, showing personalized and fallback offers in Draft or Approved status and a Create offer button.](../assets/offers_list.png)
 
 ## Create an offer {#create-offer}
 
@@ -86,7 +86,7 @@ To create an **offer**, follow these steps:
 
 1. Click **[!UICONTROL Create offer]**, then select **[!UICONTROL Personalized offer]**.
 
-    ![](../assets/create_offer.png)
+    ![New offer dialog asking to select an offer type, with Personalized offer selected and the cursor on Next; an arrow points from the Create offer button.](../assets/create_offer.png)
 
 1. Specify the offer's name as well as its start and end date and time. Outside of these dates, the offer will not be selected by the Decisioning engine.
 
@@ -94,7 +94,7 @@ To create an **offer**, follow these steps:
     >
     >When selecting times, your current time zone is taken into account.
 
-    ![](../assets/offer_details.png)
+    ![Offer details step with Name, Start and End date and time, Collection qualifiers and Offer attributes fields, plus Manage access, Cancel and Next buttons.](../assets/offer_details.png)
 
     >[!CAUTION]
     >
@@ -106,13 +106,13 @@ To create an **offer**, follow these steps:
 
 1. To assign custom or core data usage labels to the offer, select **[!UICONTROL Manage access]**. [Learn more about Object Level Access Control (OLAC)](../../administration/object-based-access.md).
 
-    ![](../assets/offer_manage-access.png)
+    ![Offer details step with the Manage access button highlighted at the top right, next to Cancel and Next.](../assets/offer_manage-access.png)
 
 1. Add representations to define where your offer will display in the message. [Learn more](add-representations.md).
 
     When personalizing representation content, only certain functions are supported—see [Supported functions in the personalization editor](personalization-editor-supported-functions.md).
 
-    ![](../assets/channel-placement.png)
+    ![Add representations step with the Channel drop-down open, listing Email, Mobile, Web, Social, Non-digital and Instant messaging.](../assets/channel-placement.png)
 
     >[!CAUTION]
     >
@@ -126,7 +126,7 @@ To create an **offer**, follow these steps:
     >
     >Note that profile estimates are unavailable when rule parameters include data not in the profile such as context data. For example, an eligibility rule that requires the current weather to be ≥80 degrees.
 
-    ![](../assets/offer-constraints-example.png)
+    ![Add constraints step with decision rules on the left, eligibility set to a defined decision rule with estimated qualified profiles, then Priority and Capping.](../assets/offer-constraints-example.png)
 
 1. Review and save the offer. [Learn more](#review).
 
@@ -138,13 +138,13 @@ Once eligibility rules and constraints have been defined, a summary of the offer
 
 1. You can display information on the estimated qualified profiles. Click **[!UICONTROL Refresh]** to update data.
 
-    ![](../assets/offer-summary-estimate.png)
+    ![Review step with the Decision rule block under Offer eligibility highlighted, showing estimated qualified profiles and a Refresh option.](../assets/offer-summary-estimate.png)
 
 1. When your offer is ready to be presented to users, click **[!UICONTROL Finish]**.
 
 1. Select **[!UICONTROL Save and approve]**.
 
-    ![](../assets/offer_review.png)
+    ![Review step with an arrow to the Finish button and a Save offer dialog offering Save as draft and Save and approve, with the cursor on Save and approve.](../assets/offer_review.png)
 
     You can also save the offer as a draft, in order to edit and approve it later on. 
 
@@ -152,13 +152,13 @@ The offer displays in the list with the **[!UICONTROL Approved]** or **[!UICONTR
 
 It is now ready to be delivered to users.
 
-![](../assets/offer_created.png)
+![Offers list with the Zeppelin Yoga Shirt offer selected and marked Approved, and its properties pane highlighted on the right with Edit, Undo approve and More actions.](../assets/offer_created.png)
 
 ## Manage offers {#offer-list}
     
 From the offer list, you can select the offer to display its properties. You can also edit it, change its status (**Draft**, **Approved**, **Archived**), duplicate the offer, or delete it.
 
-![](../assets/offer_created.png)
+![Offers list with one offer selected and a highlighted side pane showing its properties, with the Edit, Undo approve and More actions options.](../assets/offer_created.png)
 
 Select the **[!UICONTROL Edit]** button to go back to the offer edition mode, where you can modify the offer's [details](#create-offer), [representations](add-representations.md#representations), as well as edit the [eligibility rules and constraints](add-constraints.md#eligibility). 
 
@@ -166,11 +166,11 @@ Select an approved offer and click **[!UICONTROL Undo approve]** to set the offe
 
 To set again the status to **[!UICONTROL Approved]**, select the corresponding button that is now displayed.
 
-![](../assets/offer_approve.png)
+![Side pane of a Draft offer with the Approve button highlighted and the cursor on it, next to the Edit and More actions options.](../assets/offer_approve.png)
 
 The **[!UICONTROL More actions]** button enables the actions described below.
 
-![](../assets/offer_more-actions.png)
+![Side pane of an approved offer with the More actions menu open and highlighted, listing Duplicate, Delete and Archive.](../assets/offer_more-actions.png)
 
 * **[!UICONTROL Duplicate]**: creates an offer with the same properties, representations, eligibility rules and constraints. By default, the new offer has the **[!UICONTROL Draft]** status.
 * **[!UICONTROL Delete]**: removes the offer from the list.
@@ -185,19 +185,19 @@ The **[!UICONTROL More actions]** button enables the actions described below.
 
 You can also delete or change the status of multiple offers at the same time by selecting the corresponding checkboxes.
 
-![](../assets/offer_multiple-selection.png)
+![Offers list with three offers selected, and a right pane with Approve, Undo approve and a More actions menu listing Archive and Delete.](../assets/offer_multiple-selection.png)
 
 If you want to change the status of several offers with different statuses, only the relevant statuses will be changed.
 
-![](../assets/offer_change-status.png)
+![Change status dialog asking to confirm the status change of several selected offers, with Cancel and Confirm buttons.](../assets/offer_change-status.png)
 
 Once an offer has been created, you can click its name from the list.
 
-![](../assets/offer_click-name.png)
+![Offers list with the name of the first offer highlighted and the cursor on it.](../assets/offer_click-name.png)
 
 This enables you to access detailed information for that offer. Select the **[!UICONTROL Change log]** tab to [monitor all the changes](../get-started/user-interface.md#changes-logs) that have been made to the offer.
 
-![](../assets/offer_information.png)
+![Offer details page with Details and Change log tabs, the cursor on Change log, and Edit, Undo approve, Duplicate, Delete and Archive buttons.](../assets/offer_information.png)
 
 ## Tutorial video {#video}
 

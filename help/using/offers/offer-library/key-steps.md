@@ -47,7 +47,7 @@ level_v2:
 
 The main steps to create, configure and manage offers, as well as use them in a decision, are presented below.
 
-![](../assets/offer-create-manage-process.png)
+![Diagram of the three key steps: 1 Define components (placements, rules, collection qualifiers, rankings), 2 Create and manage offers (representations, rule, priority, collection, fallback offer), 3 Configure decision (select placements, add collection, add ranking, select fallback).](../assets/offer-create-manage-process.png)
 
 For a full end-to-end example showing how to configure offers, use them in a decision and leverage this decision in an email, check out [this page](../offers-e2e.md).
 
