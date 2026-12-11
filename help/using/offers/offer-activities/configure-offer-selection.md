@@ -51,13 +51,13 @@ If several offers are eligible for a given placement, you can choose the method 
 * Ranking formula
 * [AI ranking](#use-ranking-strategy)
 
-![](../assets/offer-rank-by.png)
+![Edit offer decision screen with the Ranking method drop-down open and highlighted, listing Offer priority (checked), Ranking formula and AI ranking.](../assets/offer-rank-by.png)
 
 ## Offer priority {#offer-priority}
 
 By default, when several offers are eligible for a given placement in a decision, the offers with the highest **priority** will be delivered to the customers first.
 
-![](../assets/offer-priority.png)
+![Create new personalized offer screen at the Add constraints step with the Priority field, set to 0, highlighted below the Offer eligibility options.](../assets/offer-priority.png)
 
 Offers' priority scores are assigned when creating an offer. Learn how to create a personalized offer in [this section](../offer-library/creating-personalized-offers.md).
 
@@ -79,11 +79,11 @@ Once a formula has been created, you can assign it to a placement in a decision.
 
 1. Select **[!UICONTROL Formula]** as the ranking method, then click **[!UICONTROL Add ranking]**.
 
-    ![](../assets/offer-activity-ranking.png)
+    ![Evaluation criteria of a decision scope with the Ranking method set to Formula and the Add ranking button highlighted, the cursor on the button.](../assets/offer-activity-ranking.png)
 
 1. Select the desired formula, then click **[!UICONTROL Select]**.
 
-    ![](../assets/ranking-selection.png)
+    ![Select ranking formula dialog listing three formulas with one selected and a details panel on the right showing its name, ranking ID, description and formula, plus Cancel and Select buttons.](../assets/ranking-selection.png)
 
 The ranking formula is now associated with the placement.
 
@@ -105,11 +105,11 @@ Once an AI model has been created, you can assign it to a placement in a decisio
 
 1. Choose to rank offers by **[!UICONTROL AI ranking]** from the drop-down list, and click **[!UICONTROL Add ranking]**.
 
-    ![](../assets/ranking-selection-ai-ranking.png)
+    ![Evaluation criteria of a decision scope with the Ranking method set to AI ranking and the Add ranking button highlighted, the cursor on the button.](../assets/ranking-selection-ai-ranking.png)
 
 1. Select the AI model that you created. All the details of the model are displayed.
 
-    ![](../assets/ranking-selection-ai-ranking-selected.png)
+    ![Select ranking strategy dialog listing two live auto-optimization strategies, one selected with its name, ranking ID, status, model type and goal in the side panel, and a Select button at the top right.](../assets/ranking-selection-ai-ranking-selected.png)
 
 1. Click **[!UICONTROL Select]**. The AI model is now associated with the placement.
 

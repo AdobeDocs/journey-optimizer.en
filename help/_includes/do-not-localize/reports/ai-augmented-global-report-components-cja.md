@@ -29,7 +29,7 @@ For complete understanding, this information should be combined with the documen
 * **Error Reason** (Email metrics and Push notification metrics): Name of the specific original cause of the error.
 * **Displays** (Mobile metrics): In the Tracked Link URLs panel, number of times a tracked link was displayed to a profile, broken down by Link URL.
 * **Inbound triggered** (In-app metrics): Number of times an In-app message was triggered by a user interaction or predefined event.
-* **Opens** (Push notification metrics): Total number of push notifications delivered to the device and clicked on by users, thus opening the app. A Push Open is similar to the Push Click, except that a Push Open will not be triggered if the notification was dismissed.
+* **Opens** (Push notification metrics): Number of push notifications delivered to the device and clicked on by users, thus opening the app. Unlike a Push Click, a Push Open is not triggered if the notification was dismissed. Opens can be 0 or lower than the actual number if the app does not send the app-open event.
 * **Engagements** (Push notification metrics): Total number of opens and actions for the push notification, that is, if the profile opened the push or if a button was clicked on.
 * **Landing page conversion** (Landing page metrics): Number of persons who interacted with the landing page, for example, subscribed to a form.
 * **Decisioning KPIs** (Code-based experiences metrics) *(product-specific)*: Key insights into visitors' engagement with experiences, including total items, total clicks, total displays, and fallback rate.

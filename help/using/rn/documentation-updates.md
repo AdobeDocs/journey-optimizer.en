@@ -31,9 +31,35 @@ level_v2:
 
 This page lists all the latest changes in [!DNL Journey Optimizer] documentation, in addition to the updates related to the Monthly release features and improvements.
 
+>[!TIP]
+>
+>Short on time? The [Documentation highlights](documentation-highlights.md) page picks out the most useful documentation updates of the last two months, with a short summary of why each one matters.
+
 ## December 2026 {#december-2026}
 
+* A new **Use Coworker in Journey Optimizer** page replaces the **Work with AI** page. It explains how to open Coworker from the top bar and use its panel, and introduces the Coworker skills. The Coworker skill pages are now grouped in a new **Coworker** section, with a simpler layout and sample prompts for each task. [Read more](../start/coworker.md)
+
+* The **Coworker for Orchestrated campaigns** page now documents the **Orchestrated Campaign Workflow** skill, which replaces the Orchestrated Campaign List, Orchestrated Campaign Get, and Orchestrated Campaign Workflow Renderer skills. [Read more](../campaigns/campaigns-coworker-skills.md#orchestrated-campaign-workflow)
+
+* The **Web channel configuration** page now explains that the **Default authoring and preview URL** can contain query parameters, and that **Browse** mode lets you navigate to URLs with query parameters that match the pages matching rule. [Read more](../web/web-configuration.md#web-page-matching-rule)
+* The [!DNL Journey Optimizer] **Guardrails and limitations** page now explains the difference between the journey definition size (journey payload) and the journey instance size. The 1 MB limit applies to the runtime data of each profile, while the journey payload is limited to 2 MB when you submit it and to 4 MB after processing. [Read more](../start/guardrails.md#journey-payload-size)
+* The **Create loyalty challenges** page now explains that a generated journey starting with a **Read Audience** activity needs a 60-minute **Wait** activity before the content card. [Read more](../loyalty-challenges/create-challenges.md#generate-journey)
+
+* The **List unsubscribe** page now explains how to authenticate the decrypt API with an OAuth Server-to-Server credential, and states that the parameter values are opaque tokens. The sample consent responses have also been corrected. [Read more](../email/list-unsubscribe.md#configure-decrypt-api)
+
+* The **Code your own email content** and **Manage the text version of an email** pages now state that, with **Code your own**, the plain text version of an email is not generated or synchronized automatically, and that you must manage it manually. [Read more](../email/text-version-email.md#plain-text-default)
+
 * A new **Send one message per recipient from one-to-many data** page explains how to build an Orchestrated campaign that sends one personalized message to each recipient who is linked to several related records, such as purchases or plans. It describes how to link and collect the records with the **Enrichment** activity, reconcile and deduplicate them so that each recipient keeps one row, and validate the record counts before sending. [Read more](../orchestrated/one-to-many-uc.md)
+
+* The **Create your first decision item** page has been updated with the following information:
+
+    * Experience events and decision requests must use the same primary identity.
+    * Daily capping requires the highest priority identity namespace defined in the sandbox.
+    * For a custom event rule, the event path must match the experience event as it is collected.
+    * Capping is enforced only when the decision item is approved.
+    * Impression and click events are not collected automatically when you render offers on web pages with the Adobe Experience Platform Web SDK.
+
+  [Read more](../experience-decisioning/items.md#capping)
 
 * The **Update a decision item** API page now explains how to update a decision item with a PUT request that contains the complete item, instead of PATCH. [Read more](../experience-decisioning/api-reference/decisions-items/update.md)
 
@@ -49,21 +75,13 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 * The **Build rules** page now explains that rules do not support attributes that you reach through a relationship between schemas. [Read more](../experience-decisioning/rules.md#create)
 
-* The **Create your first decision item** page now explains that experience events and decision requests must use the same primary identity, otherwise the capping rule is not enforced. [Read more](../experience-decisioning/items.md#capping)
-
-* The **Create your first decision item** page now clarifies that impression and click events are not collected automatically when you render offers on web pages with the Adobe Experience Platform Web SDK. [Read more](../experience-decisioning/items.md#capping)
-
 * The **Audience activation in Journey Optimizer** page now includes a table that shows where you can use each audience type, and states that Data Distiller audiences are not supported. [Read more](../audience/target-audiences.md#audience-types)
-
-* The **Create your first decision item** page now explains that daily capping works only when the journey or campaign uses the highest priority identity namespace defined in the sandbox. [Read more](../experience-decisioning/items.md#capping)
-
-* The **Create your first decision item** page now explains that the event path of a custom event capping rule must match the experience event as it is collected, and that capping is enforced only when the decision item is approved. [Read more](../experience-decisioning/items.md#capping)
 
 * A new **Decisioning activation and runtime behavior** page explains how changes to Decisioning objects are activated and propagated, and how campaigns and journeys use the most recently activated objects without republishing. The **Benefits of migrating to Decisioning** page now compares this behavior with legacy Decision management. [Read more](../experience-decisioning/activation-runtime-behavior.md)
 
 * The **Access & manage campaigns** page now explains where to follow the audience export and delivery jobs of Action campaigns that target a batch audience: the **Job schedules** view in Adobe Experience Platform. [Read more](../campaigns/manage-campaigns.md#statuses)
 
-* The **Work with AI**, **Get started with access control**, and **Permission levels** pages now state that administrators control who can use Coworker, and that Coworker respects your [!DNL Journey Optimizer] permissions. [Read more](../start/ai-features.md#about-cx-coworker)
+* The **Work with AI**, **Get started with access control**, and **Permission levels** pages now state that administrators control who can use Coworker, and that Coworker respects your [!DNL Journey Optimizer] permissions. [Read more](../start/coworker.md)
 
 ## November 2026 {#november-2026}
 
@@ -235,7 +253,7 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 * New guidance has been added for verifying custom action delivery: the **Dataset query examples** page now explains how to choose between the Message Feedback Event, Email Tracking, and Journey Step Event datasets depending on the action type, and documents how to resolve a "Table not provisioned for dataset" error. The **Journey step events overview** and **Troubleshoot your live journey execution** pages have been updated accordingly, clarifying that a successful custom action call only confirms that Journey Optimizer executed the action, not that the external system delivered a message. [Read more](../data/datasets-query-examples.md#choose-the-correct-dataset)
 
-* Information about CX Coworker has been added to the **Work with AI** page, covering what CX Coworker is, how it relates to AI Assistant, and references to the official Coworker documentation. Dedicated skills pages have also been added to each capability guide — [CX Coworker skills for journeys](../building-journeys/journeys-coworker-skills.md), [CX Coworker skills for loyalty](../loyalty-challenges/loyalty-coworker-skills.md), and [CX Coworker content management tools](../content-management/content-management-coworker-skills.md). [Read more](../start/ai-features.md#cx-coworker)
+* Information about CX Coworker has been added to the **Work with AI** page, covering what CX Coworker is, how it relates to AI Assistant, and references to the official Coworker documentation. Dedicated skills pages have also been added to each capability guide — [CX Coworker skills for journeys](../building-journeys/journeys-coworker-skills.md), [CX Coworker skills for loyalty](../loyalty-challenges/loyalty-coworker-skills.md), and [CX Coworker content management tools](../content-management/content-management-coworker-skills.md). [Read more](../start/coworker.md)
 
 * A new **Analyze Journey Anomalies** skill has been documented under **Journey Analyze** in the CX Coworker page. It detects unexpected spikes, drops, or flatlines in a journey's entry, exit, or send counts against historical baselines, and runs read-only diagnostics to surface a likely root cause. [Read more](../building-journeys/journeys-coworker-skills.md#journey-analyze)
 
@@ -305,7 +323,7 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 * The **Decisioning Migration API** documentation has been enhanced with comprehensive guidance on migrating Decision management objects to Decisioning. New sections include: entity mapping reference with 10 naming conventions, in-scope vs. out-of-scope coverage, detailed request/response model comparisons, three implementation patterns (client-side, server-side, hybrid) with cookie handling, event tracking requirements with 5 event JSON examples, cross-sandbox migration prerequisites, an end-to-end 5-step migration process, and migration FAQs. [Read more](../experience-decisioning/decisioning-migration-api.md)
 
-* A new **CX Coworker Skills** page is now available. It provides comprehensive documentation of all Journey Skills available in Journey Optimizer, including Journey Create, Channel Content Create, Loyalty Challenge Management, and Journey Analyze, with use cases, sample prompts, and best practices for each skill. [Read more](../start/ai-features.md#cx-coworker)
+* A new **CX Coworker Skills** page is now available. It provides comprehensive documentation of all Journey Skills available in Journey Optimizer, including Journey Create, Channel Content Create, Loyalty Challenge Management, and Journey Analyze, with use cases, sample prompts, and best practices for each skill. [Read more](../start/coworker.md)
 
 * The **To Precision** function documentation has been updated to clarify that `toPrecision` behaves like JavaScript `toFixed()`: it returns a string with a fixed number of decimal places, including zero-padding when needed. [Read more](../personalization/functions/math.md#to-precision)
 

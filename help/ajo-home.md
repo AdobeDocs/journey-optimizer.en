@@ -19,17 +19,17 @@ Get a glimpse of the newest enhancements in Journey Optimizer product and docume
 
 >[!BEGINTABS]
 
+>[!TAB Coworker in Journey Optimizer]
+
+You can now use **Coworker** directly in Journey Optimizer. Select the Coworker icon in the top bar to open the **Coworker panel** next to the page you are working on, and ask Coworker to create journeys, build content, set up decisioning, or analyze performance for you.
+
+[![learn more](using/assets/do-not-localize/learn-more-button.svg)](using/start/coworker.md)
+
 >[!TAB Loyalty Challenges]
 
 Discover how to create and manage **Loyalty Challenges** to engage and reward your most loyal customers with gamification capabilities.
 
 [![learn more](using/assets/do-not-localize/learn-more-button.svg)](using/loyalty-challenges/get-started.md)
-
->[!TAB Journey Optimizer skills in CX Enterprise Coworker]
-
-A new documentation page covers **Journey Optimizer skills in Coworker**, including both **journey-focused** and **loyalty-focused** skills, with guidance and sample prompts.
-
-[![learn more](using/assets/do-not-localize/learn-more-button.svg)](using/start/ai-features.md#cx-coworker)
 
 >[!TAB Iterate over contextual data]
 
@@ -38,6 +38,8 @@ Learn how to use iteration syntax to display dynamic lists of data from various 
 [![learn more](using/assets/do-not-localize/learn-more-button.svg)](using/personalization/iterate-contextual-data.md)
 
 >[!ENDTABS]
+
+<img alt="" src="https://cdn.experienceleague.adobe.com/icons/lightbulb.svg" width="12"> Catch up on the most useful documentation updates of the last two months in the [Documentation highlights](using/rn/documentation-highlights.md).
 
 ## Explore by topic {#section-explore}
 
@@ -101,7 +103,7 @@ Work with AI
 
 Learn how AI and machine learning enhance Journey Optimizer capabilities.
 
-[Explore AI features](./using/start/ai-features.md)
+[Explore Coworker](./using/start/coworker.md)
 :::
 
 ::::

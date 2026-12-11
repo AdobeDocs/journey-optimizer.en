@@ -769,7 +769,7 @@ This release brings the new capabilities detailed below.
 <tr>
 <td>
 <p>AI Assistant is a user interface feature that you can use to navigate and understand Adobe concepts and get operational insights for your specific environment. It is available in several products across [!DNL Adobe CX Enterprise], including Adobe Journey Optimizer.</p>
-<p>For more information, refer to the <a href="../start/ai-features.md#ai-assistant">detailed documentation</a>.</p>
+<p>For more information, refer to the <a href="../start/coworker.md">detailed documentation</a>.</p>
 </td>
 </tr>
 </tbody>

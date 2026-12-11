@@ -62,7 +62,7 @@ For complete understanding, this information should be combined with the documen
 * To draft subject-line and copy variations: [AI content generation](/help/using/content-management/gs-generative.md)
 * To test variants on a sample, then send the winner to the rest: [content experiment](/help/using/content-management/experiment-accelerator-gs.md)
 * To create your offers and eligibility rules: [Get started with offer decisioning](/help/using/offers/get-started/starting-offer-decisioning.md)
-* To rank and optimize offers automatically, or to explore AI Assistant, send-time optimization, and content generation: [Work with AI](/help/using/start/ai-features.md)
+* To rank and optimize offers automatically: [AI models for decisioning](/help/using/experience-decisioning/ranking/ai-models.md)
 * For end-to-end, worked examples, or practical examples and implementation patterns: [Journey use cases library](/help/using/building-journeys/jo-use-cases.md)
 * To set up sandboxes, permissions, and channels: [Get started as an Administrator](/help/using/start/path/administrator.md)
 * To model schemas and ingest data: [Get started as a Data Engineer](/help/using/start/path/data-engineer.md)
@@ -71,6 +71,7 @@ For complete understanding, this information should be combined with the documen
 * For a full overview of how the roles work together: [Roles and responsibilities](/help/using/start/quick-start.md)
 * To import email content and journeys from another marketing platform: [Migrate content and journeys](/help/using/start/migrate-content-and-journeys.md)
 * To clarify the concepts behind each capability: [Key terminology](/help/using/start/terminology.md)
+* To query campaigns, journeys, and offers in plain language from Claude Web, Claude Desktop, or Cursor: [Work with AI tools via MCP](/help/using/integrations/ajo-mcp.md)
 
 **Personas:**
 

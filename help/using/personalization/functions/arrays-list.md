@@ -375,3 +375,5 @@ Use the `{%#if%}` block inside `{{#each}}` to render content only when a conditi
 This is the recommended pattern to simulate a "break on condition" — only the items matching the condition produce output.
 
 +++
+
+{{$include /help/_includes/do-not-localize/personalization/ai-augmented-functions-arrays-list.md}}

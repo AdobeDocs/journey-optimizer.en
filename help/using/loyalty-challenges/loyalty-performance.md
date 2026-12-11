@@ -99,7 +99,7 @@ From the **Opportunities** tab, you can take the following actions on each card:
 
   ![](assets/reporting-opportunity-details.png)
 
-* **Create or edit a challenge with Coworker** - Select **[!UICONTROL Create with AI]** to open Coworker in the right rail. Use the [Coworker's Loyalty Challenge Management skill](../start/ai-features.md#loyalty-coworker-skills) to create or edit a challenge based on the selected opportunity, provide any missing details, and continue without leaving the reporting page.
+* **Create or edit a challenge with Coworker** - Select **[!UICONTROL Create with AI]** to open Coworker in the right rail. Use the [Coworker's Loyalty Challenge Management skill](loyalty-coworker-skills.md) to create or edit a challenge based on the selected opportunity, provide any missing details, and continue without leaving the reporting page.
 
   Once the challenge is created, select the **Open in Loyalty Challenges** link in the chat to open the draft challenge and verify the challenge dates, tasks, and other fields before publishing.
 

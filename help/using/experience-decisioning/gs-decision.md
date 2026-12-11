@@ -61,7 +61,7 @@ Currently, [!DNL Journey Optimizer] provides the two core solutions detailed bel
 
 ## Decisioning {#decisioning}
 
-![](assets/gs-decisioning.png)
+![Catalogs page under Decisioning with Offers and Collections entries and a list of items showing Name, Status, Priority, Tags and dates.](assets/gs-decisioning.png)
 
 Our next-generation decision framework, designed to unify existing Journey Optimizer workflows. Decisioning offers:
 
@@ -80,7 +80,7 @@ Decisioning is available to all customers for the **Code-based Experience**, **W
 
 ## Decision management {#decision-management}
 
-![](assets/gs-decision-management.png)
+![Offers page under Decision management with Overview, Offers, Collections, Decisions, Batch decisioning and Simulation tabs, and three summary cards.](assets/gs-decision-management.png)
 
 Decision management is the legacy decision framework in Journey Optimizer. It uses a central library of marketing offers and a decision engine that applies rules and constraints to real-time customer profiles, leveraging Adobe Experience Platform data to deliver the right offer at the right time.
 

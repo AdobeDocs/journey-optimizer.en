@@ -35,7 +35,7 @@ This page lists all the features and improvements for [!DNL Journey Optimizer] r
 
 +++**New in Coworker this month**
 
-This release brings several new and improved [Coworker](../start/ai-features.md#cx-coworker) features and skills, listed here for visibility. Each one is also detailed in its relevant section below.
+This release brings several new and improved [Coworker](../start/coworker.md) features and skills, listed here for visibility. Each one is also detailed in its relevant section below.
 
 * [Channel Builder skill](#oct-26-channels) - Create, test, and manage custom channels by chatting with Coworker, with guided channel configuration, authentication, throttling, and payload definition.
 * [Business Performance Analysis skill](#oct-26-journeys) - Analyze journey performance and get concrete optimization recommendations in Coworker chat.
@@ -363,7 +363,7 @@ COMING SOON (hidden until next week)
 
 +++**New in Coworker this month**
 
-This release brings several new and improved [Coworker](../start/ai-features.md#cx-coworker) features and skills, listed here for visibility. Each one is also detailed in its relevant section below.
+This release brings several new and improved [Coworker](../start/coworker.md) features and skills, listed here for visibility. Each one is also detailed in its relevant section below.
 
 * [CE Channel Content plugin](#sep-26-content-management) - A new plugin that brings campaign copy, image, and email HTML skills together in Coworker, from campaign brief to production-ready copy and HTML.
 * [Content Management MCP tools](#sep-26-content-management) - Discover and manage content templates, fragments, landing pages, and inline message content through natural language prompts in Coworker.
@@ -1379,8 +1379,6 @@ The following capabilities and improvements have been introduced in this release
 
   * Header Customization: You can now edit the default Content-Type header value and add up to 10 custom header parameters.
 
-  * SMS Payload Support: Added support for Adobe Journey Optimizer helper functions within the SMS payload, including encode64.
-
 ### Administration {#july-26-administration}
 
 The following capabiolities and improvements have been added to administration and data management in this release.
@@ -2182,7 +2180,7 @@ The following capabilities and improvements have been added to Decisioning in th
 <td>
 <p>[!DNL Adobe Journey Optimizer] now uses AI to detect Decisioning rules and ranking formulas that can be simplified. In the inventory, a red indicator appears on any rule for which the AI has identified an optimization opportunity. Clicking the indicator displays the original expression alongside the AI-suggested version. From there, you can download a file to review how simulated profiles are evaluated by each version and confirm they behave identically, then replace the expression with the optimized one.</p>
 <p><img src="assets/do-not-localize/rule-ai.gif"></p>
-<p>For more information, refer to the <a href="../start/ai-features.md#decisioning-optimization">detailed documentation</a>.</p>
+<p>For more information, refer to the <a href="../experience-decisioning/ranking/ai-models.md">detailed documentation</a>.</p>
 <p>Availability date: May 5, 2026</p>
 </td>
 </tr>
@@ -3406,7 +3404,7 @@ THIS WAS FINALLY NOT RELEASED IN FEBRUARY
 <tr>
 <td>
 <p>Journey Agent now offers creation capabilities, enabling Journey Optimizer users to build and configure marketing journeys through a <strong>natural language interface</strong>. With these new skills, practitioners can quickly create journeys by simply describing their requirements in <strong>conversational prompts</strong>. This innovation streamlines the journey creation process, allowing marketers to concentrate on strategy rather than technical configuration.</p>
-<p>For more information, refer to the <a href="../start/ai-features.md#journey-agent">detailed documentation</a>.</p>
+<p>For more information, refer to the <a href="../building-journeys/journeys-coworker-skills.md">detailed documentation</a>.</p>
 <p>Availability date: January 12, 2026</p>
 </td>
 </tr>

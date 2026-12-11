@@ -96,7 +96,7 @@ In order to use attributes from Adobe Experience Platform for decisioning, you n
 
 1. Navigate to **[!UICONTROL Catalogs]** / **[!UICONTROL Dataset lookup]** then click **[!UICONTROL Create]**.
 
-    ![](assets/exd-lookup-mapping.png)
+    ![Dataset lookup page under Catalogs with a Create button and a list of mappings showing Name, Map Key, Start date and Modified columns.](assets/exd-lookup-mapping.png)
 
 1. Configure the mapping: 
 
@@ -104,7 +104,7 @@ In order to use attributes from Adobe Experience Platform for decisioning, you n
 
     1. Click **[!UICONTROL Select key]** to choose a joining key (e.g., flight number or customer ID) that exists in both the decision item attributes and the dataset.
 
-    ![](assets/exd-lookup-mapping-create.png)
+    ![Create dataset lookup page with a Dataset field and Select dataset button, a Mapping key field and Select key button, and Cancel and Save buttons.](assets/exd-lookup-mapping-create.png)
 
 1. Click **[!UICONTROL Save]**.
 
@@ -130,15 +130,15 @@ To use Adobe Experience Platform data in decision rules, follow these steps:
 
 1. Go to **[!UICONTROL Strategy setup]** / **[!UICONTROL Decision rules]** menu and select **[!UICONTROL Create rule with dataset]**.
 
-    ![](assets/exd-lookup-rule.png)
+    ![Decision rules page under Strategy setup with the cursor on the Create rule with dataset button, next to the blue Create rule button.](assets/exd-lookup-rule.png)
 
 1. Click **[!UICONTROL Add dataset]** then select the dataset with the attributes you need.
     
-    ![](assets/exd-lookup-select-dataset.png)
+    ![Create rule dialog with a dataset selected in the Dataset drop-down, an Add dataset button, and Cancel and Continue buttons.](assets/exd-lookup-select-dataset.png)
 
 1. Click **[!UICONTROL Continue]**. You can now access the dataset attributes in the **[!UICONTROL Dataset Lookup]** menu and use them in your rule conditions. [Learn how to create a decision rule](../experience-decisioning/rules.md#create)
 
-    ![](assets/exd-lookup-menu.png)
+    ![Create rule page with the Dataset Lookup folder highlighted in the Browse attributes list, below XDM Individual Profile and Decision Items.](assets/exd-lookup-menu.png)
 
 ### Ranking formulas {#ranking-formulas}
 
@@ -154,7 +154,7 @@ To use Adobe Experience Platform data in ranking formulas, follow these steps:
 
 1. Select the appropriate dataset.
 
-    ![](assets/exd-lookup-formula-dataset.png)
+    ![Ranking formula details page with the Dataset lookup section highlighted, showing a selected dataset in the Dataset drop-down and an Add dataset button.](assets/exd-lookup-formula-dataset.png)
 
     >[!NOTE]
     >
@@ -162,7 +162,7 @@ To use Adobe Experience Platform data in ranking formulas, follow these steps:
 
 1. Use the dataset fields to build your ranking formula as usual. [Learn how to create a ranking formula](ranking/ranking-formulas.md#create-ranking-formula)
 
-    ![](assets/exd-lookup-formula-criteria.png)
+    ![Select an attribute dialog with a dataset selected next to Decision attribute, listing its fields item_id, inventory and price.](assets/exd-lookup-formula-criteria.png)
 
 ### Capping rules {#capping-rules}
 
@@ -180,7 +180,7 @@ To use Adobe Experience Platform data in capping rules expressions, follow these
 
 1. When defining the item eligibility, click **[!UICONTROL Add dataset]** and select the appropriate dataset.
 
-    ![](assets/exd-lookup-capping.png)
+    ![Capping section of a decision item with a dataset selected in the Dataset drop-down and an Add dataset button below it.](assets/exd-lookup-capping.png)
 
     >[!NOTE]
     >
@@ -188,7 +188,7 @@ To use Adobe Experience Platform data in capping rules expressions, follow these
 
 1. Select the **[!UICONTROL In total]** capping type then enable the **[!UICONTROL Expression]** option.
 
-    ![](assets/exd-lookup-capping-expression.png)
+    ![Capping rule form with In total selected and the Expression toggle highlighted, showing an empty expression field with an edit pencil.](assets/exd-lookup-capping-expression.png)
 
     >[!NOTE]
     >
@@ -196,7 +196,7 @@ To use Adobe Experience Platform data in capping rules expressions, follow these
 
 1. Edit the expression and use the dataset fields to build your expression.
 
-    ![](assets/exd-lookup-capping-attribute.png)
+    ![Select an attribute dialog over the Capping section, with a dataset selected next to Decision attribute and its fields item_id, inventory and price.](assets/exd-lookup-capping-attribute.png)
 
 1. Complete the configuration of your capping and rule decision item as usual. [Learn how to set capping rules](../experience-decisioning/items.md#capping)
 

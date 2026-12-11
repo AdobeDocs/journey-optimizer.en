@@ -65,7 +65,7 @@ Once a model is set to live, it enters an ongoing lifecycle: data is collected a
    * when the last training job ran (**[!UICONTROL Last trained]**), and
    * whether each model has successfully trained or not (**[!UICONTROL Training result]**).
 
-    ![](../assets/ai-model-list-training.png)
+    ![AI models list with the Last trained and Training result columns highlighted in a red box, showing training dates and Failed results for several personalized optimization models.](../assets/ai-model-list-training.png)
 
     This allows you to quickly identify models that need further investigation or troubleshooting.
 
@@ -75,7 +75,7 @@ Click into a personalized optimization AI model from the list. From there, you c
 
 * **[!UICONTROL Currently deployed model]** - This section shows the currently deployed model, when it was deployed, what date range of data it uses, how many decision items (offers) are included and personalized, and the current traffic allocation across submodels<!-- (random exploration, new offer booster?, contextual bandit, neural network)-->.
 
-    ![](../assets/ai-model-deployed-model.png)
+    ![Model status page with the Currently deployed model section highlighted: deployment date, decision item counts and a donut chart of the current traffic allocation.](../assets/ai-model-deployed-model.png)
 
     In this example, the model was trained on five decision items, and the model has enough traffic to develop personalized predictions for three of the decision items. The remaining two decision items are served at random.
 
@@ -83,25 +83,25 @@ Click into a personalized optimization AI model from the list. From there, you c
 
 * **[!UICONTROL Last training job]** - This section shows the status of the last training job, when it ran, and any error messages. [Learn more about error states](#check-for-error-states)
 
-    ![](../assets/ai-model-last-training-job.png)
+    ![Model status page with the Last training job section highlighted, showing a Success training result, training dates and a message that the job matches the deployed model.](../assets/ai-model-last-training-job.png)
 
     In this example, you can observe that the deployed model matches the training job as expected.
 
 * **[!UICONTROL Properties]** - This section shows the model's properties, such as the dataset used, the optimization metric, and the audiences used to train the personalized optimization model.
 
-    ![](../assets/ai-model-properties.png)
+    ![Model status page with the Properties panel highlighted on the right, listing model type, optimization metric, ranking object, dataset and audiences, with the Edit properties link above it.](../assets/ai-model-properties.png)
 
     Click **[!UICONTROL Edit properties]** to modify these elements. You will be redirected to the create AI model screen. [Learn more](create-ai-models.md)
 
 * **[!DNL Model performance]** - This section shows the performance of each arm of the model over time, such as the traffic allocation and the conversion rate for each submodel. You can toggle between the **last 7 days** and the **last 30 days**. The lift and statistical significance are the key indicators of whether the model is actually improving your marketing outcome.
 
-    ![](../assets/ai-model-performance.png)
+    ![Model performance table for the 30 Day Performance range, with rows for Random Exploration, Contextual Bandit, Neural Network and Total, and the Lift vs. Exploration and Lift Significance columns highlighted.](../assets/ai-model-performance.png)
 
     In this example, you can see that over the last 30 days, the personalized submodels are delivering more than a 60% uplift in conversion rate, and this uplift is statistically significant, which means that this AI model is driving an impact for your business.
     
 * **[!UICONTROL Model traffic allocation over time]** - This section shows how the your model has evolved over time. When a model is first deployed, 100% of traffic is random because no offer data has been collected yet. After the first retrain, traffic usually shifts toward the personalized arms.
 
-    ![](../assets/ai-model-trafic-allocation.png)
+    ![Model Traffic Allocation Over Time area chart where Random Exploration starts at 100% and the Neural Network and Contextual Bandit shares grow over the following days.](../assets/ai-model-trafic-allocation.png)
 
     In this example, you can see that the traffic allocation has shifted from 100% random exploration to neural network and contextual bandit traffic as the model was retrained over time.
 
@@ -111,7 +111,7 @@ To view error details for a personalized optimization AI model whose last traini
 
 1. Click into the model from the list. The model status details are displayed.
 
-    ![](../assets/ai-model-no-model-deployed.png){width="95%"}
+    ![Model status page of a live model with no deployed model: empty fields, a traffic allocation placeholder and a No model deployed warning about uniform random allocation.](../assets/ai-model-no-model-deployed.png){width="95%"}
 
     In this example, you can see that no model is deployed because the last training job failed.
 
@@ -121,7 +121,7 @@ To view error details for a personalized optimization AI model whose last traini
 
 1. Go through the error details in the **[!UICONTROL Last training job]** section.
 
-    ![](../assets/ai-model-training-job-failed.png){width="70%"}
+    ![Last training job section with a Training job failed warning and a Failed training result, with empty training data dates and decision item counts.](../assets/ai-model-training-job-failed.png){width="70%"}
 
     A training job usually fails when there are no feedback events in the dataset that you selected for this model. It means that you need to populate the dataset or select a new dataset with appropriate conversion events.
 
@@ -129,7 +129,7 @@ To view error details for a personalized optimization AI model whose last traini
 
 1. You can check which dataset is selected in the model's **[!UICONTROL Properties]**. Click **[!UICONTROL Edit properties]** to select another dataset. [Learn more](create-ai-models.md)
 
-    ![](../assets/ai-model-properties-edit-dataset.png){align="center" width="45%"}
+    ![Properties panel of a model with the Edit properties button and the Dataset(s) field each highlighted in a red box.](../assets/ai-model-properties-edit-dataset.png){align="center" width="45%"}
 
 ## Frequently asked questions {#faq}
 

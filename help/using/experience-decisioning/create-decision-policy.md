@@ -84,17 +84,17 @@ For code-based experiences, you can add a new decision policy using either the *
 
 1. Navigate to the **[!UICONTROL Decision policy]** menu then click the **[!UICONTROL Add decision policy]** button.
 
-    ![](assets/decision-policy-add-code-editor.png)
+    ![Code editor of a code-based experience with the Decision policy menu highlighted and the cursor on the Add decision policy button.](assets/decision-policy-add-code-editor.png)
 
 +++
 
 +++Add a decison policy from the Decisioning menu
 
-1. Click the ![](assets/do-not-localize/decisioning-icon.png) icon from the properties pane to access the **[!UICONTROL Decisioning]** menu.
+1. Click the ![Decisioning](assets/do-not-localize/decisioning-icon.png) icon from the properties pane to access the **[!UICONTROL Decisioning]** menu.
 
 1. Click the **[!UICONTROL Add decision policy]** button.
 
-    ![](assets/decision-policy-add-code.png)
+    ![Decisioning pane of a code-based experience with the Add decision policy button under Decision policy.](assets/decision-policy-add-code.png)
 
 +++
 
@@ -106,7 +106,7 @@ For code-based experiences, you can add a new decision policy using either the *
 
 1. Toggle the **[!UICONTROL Enable decisioning]** option.
 
-    ![](assets/decision-policy-enable.png)
+    ![Email content screen of a campaign with the Enable decisioning toggle highlighted.](assets/decision-policy-enable.png)
 
     >[!IMPORTANT]
     >
@@ -116,11 +116,11 @@ For code-based experiences, you can add a new decision policy using either the *
 
     +++Add a decision policy from the Personalization editor
 
-    1. Open the personalization editor using the ![](assets/do-not-localize/editor-icon.svg) icon available in the subject line field or in any field in the email body where you can add personalization.
+    1. Open the personalization editor using the ![Personalization editor](assets/do-not-localize/editor-icon.svg) icon available in the subject line field or in any field in the email body where you can add personalization.
 
     1. Navigate to the **[!UICONTROL Decision policies]** menu then click the **[!UICONTROL Add decision policy]** button.
 
-        ![](assets/decision-policy-add-email-editor.png)
+        ![Edit personalization dialog in the Email Designer with the Decision policies menu highlighted and the cursor on the Add decision policy button.](assets/decision-policy-add-email-editor.png)
 
     +++
 
@@ -128,11 +128,11 @@ For code-based experiences, you can add a new decision policy using either the *
 
     1. Open the Email Designer and select any component in the email structure.
 
-    1. Click the ![](assets/do-not-localize/decisioning-icon.png) icon from the properties pane to access the **[!UICONTROL Decisioning]** menu.
+    1. Click the ![Decisioning](assets/do-not-localize/decisioning-icon.png) icon from the properties pane to access the **[!UICONTROL Decisioning]** menu.
 
     1. Click the **[!UICONTROL Add new policy]** button.
 
-        ![](assets/decision-policy-add-email-add.png)
+        ![Decisioning pane in the Email Designer with an image selected, showing the Add new policy and Reuse decision output options under the Add decision policy button.](assets/decision-policy-add-email-add.png)
 
     >[!NOTE]
     >
@@ -144,7 +144,7 @@ For code-based experiences, you can add a new decision policy using either the *
 
 You can also add decision policies when using the **[!UICONTROL Code your own]** mode in the Email Designer. To do so, navigate to **[!UICONTROL Decision policies]** to insert the decision policy code — the placement selection UI will appear, allowing you to choose a placement for the decision policy. [Learn how to code your own email content](../email/code-content.md).
 
-![](assets/decision-policy-add-code-your-own.png)
+![Email Designer in Code your own mode with the Decision policies menu open and the Add decision policy button next to the HTML code.](assets/decision-policy-add-code-your-own.png)
 
 >[!AVAILABILITY]
 >
@@ -160,20 +160,20 @@ For Mobile message, you can add a new decision policy using either the **persona
 
 +++Add a decision policy from the personalization editor
 
-1. Open the personalization editor using the ![](assets/do-not-localize/editor-icon.svg) icon.
+1. Open the personalization editor using the ![Personalization editor](assets/do-not-localize/editor-icon.svg) icon.
 1. Navigate to the **[!UICONTROL Decision policies]** menu then click the **[!UICONTROL Add decision policy]** button.
 
-    ![](assets/decision-policy-add-sms-editor.png)
+    ![Personalization editor of a message with the Decision policies menu highlighted and the Add decision policy button below it.](assets/decision-policy-add-sms-editor.png)
 
 +++
 
 +++Add a decison policy from the Decisioning menu
 
-1. Click the ![](assets/do-not-localize/decisioning-icon.png) icon from the properties pane to access the **[!UICONTROL Decisioning]** menu.
+1. Click the ![Decisioning](assets/do-not-localize/decisioning-icon.png) icon from the properties pane to access the **[!UICONTROL Decisioning]** menu.
 
 1. Click the **[!UICONTROL Add decision policy]** button.
 
-    ![](assets/decision-policy-add-sms.png)
+    ![Decisioning pane next to a phone preview of a text message, showing the Add decision policy button.](assets/decision-policy-add-sms.png)
 
 +++
 
@@ -183,20 +183,20 @@ For Push notifications, you can add a new decision policy using either the **per
 
 +++Add a decision policy from the personalization editor
 
-1. Open the personalization editor using the ![](assets/do-not-localize/editor-icon.svg) icon.
+1. Open the personalization editor using the ![Personalization editor](assets/do-not-localize/editor-icon.svg) icon.
 1. Navigate to the **[!UICONTROL Decision policies]** menu then click the **[!UICONTROL Add decision policy]** button.
 
-    ![](assets/decision-policy-add-push.png)
+    ![Personalization editor of a push notification body with the Decision policies menu highlighted and the cursor on the Add decision policy button.](assets/decision-policy-add-push.png)
 
 +++
     
 +++Add a decison policy from the Decisioning menu
 
-1. Click the ![](assets/do-not-localize/decisioning-icon.png) icon from the properties pane to access the **[!UICONTROL Decisioning]** menu.
+1. Click the ![Decisioning](assets/do-not-localize/decisioning-icon.png) icon from the properties pane to access the **[!UICONTROL Decisioning]** menu.
 
 1. Click the **[!UICONTROL Add decision policy]** button.
 
-    ![](assets/decision-policy-add-push-menu.png)
+    ![Decisioning pane of a push notification with the cursor on the Add decision policy button.](assets/decision-policy-add-push-menu.png)
 
 >[!IMPORTANT]
 >
@@ -208,7 +208,7 @@ For Push notifications, you can add a new decision policy using either the **per
 
 For custom channels, add a decision policy using the **personalization editor** available in the payload editor. [Learn how to author custom channel content](../custom-channel/create-custom-experience.md#author-content).
 
-1. Click **[!UICONTROL Edit code]** to open the payload editor, then open the personalization editor using the ![](assets/do-not-localize/editor-icon.svg) icon on the field you want to personalize.
+1. Click **[!UICONTROL Edit code]** to open the payload editor, then open the personalization editor using the ![Personalization editor](assets/do-not-localize/editor-icon.svg) icon on the field you want to personalize.
 
 1. Navigate to the **[!UICONTROL Decision policies]** menu then click the **[!UICONTROL Add decision policy]** button.
 
@@ -218,13 +218,13 @@ For direct mail, add a decision policy from the **extraction file** configuratio
 
 1. In the **[!UICONTROL Data Fields]** section, select a column or click **[!UICONTROL Add]** to create one.
 
-1. In the formatting pane, open the personalization editor using the ![](assets/do-not-localize/editor-icon.svg) icon.
+1. In the formatting pane, open the personalization editor using the ![Personalization editor](assets/do-not-localize/editor-icon.svg) icon.
 
-    ![](assets/decision-policy-dm-add.png)
+    ![Direct mail content with the Data Fields table and, in the formatting pane, the Open personalization dialog button under Data.](assets/decision-policy-dm-add.png)
 
 1. Navigate to the **[!UICONTROL Decision policies]** menu then click the **[!UICONTROL Add decision policy]** button.
 
-    ![](assets/decision-policy-dm-create.png)
+    ![Personalization editor for a direct mail data field with the Decision policies menu highlighted and the cursor on the Add decision policy button.](assets/decision-policy-dm-create.png)
 
 1. In the decision policy configuration screen, use the **[!UICONTROL Number of items]** field to define how many decision items to return for each profile (for example, 2 to export the top 2 eligible offers). Continue with [strategy setup](#strategy) and [personalization](use-decision-policy.md) in your extraction file columns.
 
@@ -236,7 +236,7 @@ After you have added a new decision policy into your content, the decision polic
 
 1. Provide a name for the decision policy and select a catalog (currently limited to the default **[!UICONTROL Offers]** catalog).
 
-    ![](assets/decision-code-based-details.png)
+    ![Details step of the Create decision policy screen with a policy name, the Offers catalog and the Number of items field set to 2.](assets/decision-code-based-details.png)
 
 1. The **[!UICONTROL Number of items]** field allows you to define the number of decision items to return with the decision policy. For example, if you select 2, the best 2 eligible offers will be presented for the current configuration.
 
@@ -250,13 +250,13 @@ After you have added a new decision policy into your content, the decision polic
 
     1. Drag a **[!UICONTROL Repeat Grid]** component in your email and configure it as desired using the **[!UICONTROL Settings]** pane. 
 
-        ![](assets/decision-policy-repeat.png)
+        ![Email Designer with a Repeat Grid of two columns and two rows added to the email and its Layout settings highlighted.](assets/decision-policy-repeat.png)
 
     1. Click the **[!UICONTROL Decisioning]** icon in the canvas toolbar or open the **[!UICONTROL Decisioning]** pane and select **[!UICONTROL Add decision policy]**.
 
     1. Specify the number of items to return in the **[!UICONTROL Number of items]** field then configure the decision policy as documented below. The maximum number of items you can select is limited by the number of tiles defined in the **[!UICONTROL Repeat grid]** component.
 
-    ![](assets/decision-policy-repeat-number.png)
+    ![Details step of the Create decision policy dialog with the Number of items field highlighted and set to 4.](assets/decision-policy-repeat-number.png)
 
     +++
 
@@ -268,7 +268,7 @@ The **[!UICONTROL Strategy sequence]** section allows you to select the decision
 
 1. Click **[!UICONTROL Add]** and choose the type of object to include in the policy:
 
-    ![](assets/decision-code-based-strategy-sequence.png)
+    ![Strategies step of the Create decision policy screen with the Add menu open, offering Selection strategy and Decision item.](assets/decision-code-based-strategy-sequence.png)
 
     * **[!UICONTROL Selection strategy]** - Decision strategies leverage collections associated with eligibility constraints and ranking methods to determine the items to be shown. You can select one or multiple existing selection strategies, or create a new one using the **[!UICONTROL Create selection strategy]** button. [Learn how to create selection strategies](selection-strategies.md)
 
@@ -286,7 +286,7 @@ The **[!UICONTROL Strategy sequence]** section allows you to select the decision
 
     The **sequential order** in which items and strategies will be evaluated is indicated with numbers at the left of each object or group of objects. To move the position of a selection strategy (or a group of strategies) within the sequence, drag and drop it to another position.
 
-    ![](assets/decision-code-based-strategy-groups.png)
+    ![Strategy sequence with group 1 holding two selection strategies and group 2 holding a third one. Arrows show that strategies and groups can be reordered by drag and drop.](assets/decision-code-based-strategy-groups.png)
 
     >[!NOTE]
     >
@@ -304,11 +304,11 @@ The **[!UICONTROL Strategy sequence]** section allows you to select the decision
 
     * If the two strategies are **not combined** or in sequential order (1 and 2), the top two eligible offers from the first strategy will be returned in the first row. If there are not two eligible offers for the first strategy, the decision engine will move on to the next strategy in sequence to find as many offers as are still needed, and ultimately will return a fallback if needed.
 
-        ![](assets/decision-code-based-consecutive-strategies.png)
+        ![Two selection strategies listed one after the other, numbered 1 and 2 and highlighted, so they are evaluated in sequence.](assets/decision-code-based-consecutive-strategies.png)
 
     * If the two collections are **evaluated at the same time**, as there are two eligible offers from strategy A and three eligible offers from strategy B, the five offers will all be stack ranked together based on the value determined by the respective ranking methods. Two offers are requested, therefore the top two eligible offers from these five offers will be returned.
 
-        ![](assets/decision-code-based-combined-strategies.png)
+        ![Two selection strategies combined in a single group numbered 1, with 2 items in total, so they are evaluated together.](assets/decision-code-based-combined-strategies.png)
 
     **Example with multiple strategies**
 
@@ -354,7 +354,7 @@ Once you have selected decision items and/or selection strategies, you can add f
 
 You can select any item from the list, which displays all the decision items created on the current sandbox. If no selection strategy is qualified, the fallback is displayed to the user no matter the dates and eligibility constraint applied to the selected item<!--nor frequency capping when available - TO CLARIFY-->.
 
-![](assets/decision-code-based-strategy-fallback.png)
+![Select fallback screen listing decision items with their status and last modified date, with a search field and a filter.](assets/decision-code-based-strategy-fallback.png)
 
 >[!NOTE]
 > Fallbacks are optional. Up to the number of requested items can be selected. If none are eligible and no fallback is set, nothing will be displayed.
@@ -373,11 +373,11 @@ You can edit or delete a decision policy at any time using the ellipsis button i
 
 >[!TAB Edit or delete a policy from the personalization editor]
 
-![](assets/decision-policy-edit.png)
+![Personalization editor with the ellipsis menu of a decision policy open, offering Edit decision policy and Delete decision policy.](assets/decision-policy-edit.png)
 
 >[!TAB Edit or delete a policy from the Decisioning menu]
 
-![](assets/decision-policy-edit-properties.png)
+![Decisioning pane in the Email Designer showing a decision policy with the Edit decision policy and delete buttons highlighted.](assets/decision-policy-edit-properties.png)
 
 >[!ENDTABS]
 
@@ -385,7 +385,7 @@ You can edit or delete a decision policy at any time using the ellipsis button i
 
 For emails, you need to define a placement for the component associated to the decision policy. To do so, click the **[!UICONTROL Decisioning]** button in the component properties pane and select **[!UICONTROL Assign placement]**. [Learn how to work with placements](../experience-decisioning/placements.md)
 
-![](assets/decision-policy-rail.png)
+![Decisioning pane in the Email Designer with the Placement section and its Assign placement button highlighted.](assets/decision-policy-rail.png)
 
 ## Next steps {#next-steps}
 

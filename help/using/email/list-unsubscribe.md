@@ -181,6 +181,16 @@ When your recipients click a custom unsubscribe link, the parameters appended to
 
 The GET call to retrieve these parameters depends on the List unsubscribe option you are using - **[!UICONTROL One-click unsubscribe URL]** or **[!UICONTROL Mailto (unsubscribe)]**.
 
+All the GET calls use the same authentication:
+
+* Use an OAuth Server-to-Server credential from Adobe Developer Console and send `Authorization: Bearer <access token>`. Learn more in the [OAuth Server-to-Server implementation guide](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/implementation){target="_blank"}.
+* Access tokens expire, usually after 24 hours (see `expires_in`). Cache and reuse them rather than generating one per call.
+* The credential needs Profile write permission in the sandbox, otherwise the API returns 403.
+
+The values of the **params**, **pid**, **emailParams**, **emailParamsSub**, and **emailParamsBody** parameters are opaque tokens. Pass them exactly as you received them (URL-encoded), and do not validate their format, because it may change.
+
+In the consent responses, **unsubscribeScope** is **channel** or **id**. Responses can also include **campaignId**, **journeyVersionId**, and **journeyActionId**. Fields without a value are left out.
+
 <!--To configure the API to send back the information to [!DNL Adobe Journey Optimizer] when a recipient has unsubscribed using the List unsubscribe option with custom endpoints, follow the steps below.-->
 
 +++ One-click unsubscribe URL
@@ -202,7 +212,7 @@ Header requirements:
 
 * x-api-key
 * x-gw-ims-org-id
-* authorization (user token from your technical account)
+* Authorization: `Bearer <access token>`
 
 Below are sample parameters and the consent response:
 
@@ -215,14 +225,14 @@ Consent response:
 
 ```
 {
-    "profileNameSpace": " CRMID ",
+    "profileNameSpace": "CRMID",
     "profileId": "5142733041546020095851529937068211571",
     "emailAddress": "john@google.com",
     "emailNameSpace": "Email",
     "sandboxId": "sandboxId",
-    "optOutLevel": "channel",
+    "unsubscribeScope": "channel",
     "channelType": "email",
-    "timestamp": "2024-11-26T14:25:09.316930Z"
+    "timestamp": "2024-11-26T14:25:09.316930Z",
     "utm": [
          {
             "utm_source": "AJO",
@@ -252,7 +262,7 @@ Header requirements:
 
 * x-api-key
 * x-gw-ims-org-id
-* authorization (user token from your technical account)
+* Authorization: `Bearer <access token>`
 
 Below are sample parameters and the consent response:
 
@@ -264,12 +274,11 @@ Consent response:
 
 ```
 {
-    "profileNameSpace": " CRMID ",
+    "profileNameSpace": "CRMID",
     "profileId": "5142733041546020095851529937068211571",
-    "emailAddress": "john@google.com",
     "emailNameSpace": "Email",
     "sandboxId": "sandboxId",
-    "optOutLevel": "channel",
+    "unsubscribeScope": "channel",
     "channelType": "email",
     "timestamp": "2024-11-26T14:25:09.316930Z"
 }
@@ -315,20 +324,19 @@ Header requirements:
 
 * x-api-key
 * x-gw-ims-org-id
-* authorization (user token from your technical account)
+* Authorization: `Bearer <access token>`
 
 Consent response:
 
 ```
 {
-    "profileNameSpace": " CRMID ",
+    "profileNameSpace": "CRMID",
     "profileId": "5142733041546020095851529937068211571",
-    "emailAddress": "john@google.com",
     "emailNameSpace": "Email",
     "sandboxId": "sandboxId",
-    "optOutLevel": "channel",
+    "unsubscribeScope": "channel",
     "channelType": "email",
-    "timestamp": "2024-11-26T14:25:09.316930Z"
+    "timestamp": "2024-11-26T14:25:09.316930Z",
     "utm": [
         {
             "utm_source": "AJO",

@@ -63,7 +63,6 @@ For complete understanding, this information should be combined with the documen
 * **Does Journey Optimizer refresh OAuth tokens?** Yes. Journey Optimizer refreshes OAuth tokens dynamically upon expiry for the custom SMS connector.
 * **Which signing algorithm does JWT authentication support?** Only HS256. RS256 and PEM private keys are not supported for signing.
 * **How do I test my SMS API credentials?** Select Verify SMS connection from your existing API credentials, fill in the Number and Message fields, and select Verify connection.
-* **Which helper functions can the Provider Payload use?** The Provider Payload supports Adobe Journey Optimizer personalization helper functions, including `encode64`.
 
 **Best practices:**
 
@@ -75,7 +74,6 @@ For complete understanding, this information should be combined with the documen
 * To create the channel configuration when configuring a custom provider: [Create Channel configuration](/help/using/mobile/mobile-configuration-surface.md)
 * To create the journey or campaign that sends the message: [Create Journey or Campaign with SMS channel action](/help/using/mobile/create-mobile-message.md)
 * For using a custom dataset for inbound keywords: [Learn more about using a custom dataset for inbound keywords](/help/using/mobile/custom-dataset-inbound-keywords.md)
-* For the helper functions supported in the Provider Payload: [personalization helper functions](/help/using/personalization/functions/string.md)
 
 **Personas:**
 

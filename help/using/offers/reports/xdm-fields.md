@@ -52,13 +52,13 @@ level_v2:
 
 You can access the DecisioningEvents XDM schema directly from a dataset containing Decision Management events.
 
-![](../assets/access-schema.png)
+![Dataset activity page of a decision events dataset, with an orange arrow pointing from the Schema link in the right pane to the schema name link in a popover.](../assets/access-schema.png)
 
 The schema contains all the fields that are required to send information from Decision Management to Adobe Experience Platform.
 
 To get more information on a specific field, select it to display an information pane with the field's properties.
 
-![](../assets/schema-fields.png)
+![Schema editor showing the decision events schema structure on the left, with the activity field selected and a Field properties pane on the right listing its field name, display name, type, description and path.](../assets/schema-fields.png)
 
 Detailed information on how to work with XDM schemas and fields is available in the Experience Data Model documentation:
 

@@ -54,7 +54,7 @@ To create a ranking method, follow these steps:
 
 1. Navigate to the **[!UICONTROL Strategy setup]** menu, then select the **[!UICONTROL Formulas]** or **[!UICONTROL AI models]** menu depending on the type of ranking you want to use.
 
-    ![](../assets/ranking-create.png)
+    ![Strategy setup menu and the Ranking methods section with Formulas and AI models highlighted by red boxes, next to the Ranking formulas list with the Create formula button at the top right.](../assets/ranking-create.png)
 
 1. Click the **[!UICONTROL Create formula]** or **[!UICONTROL Create AI model]** button in the upper-right corner of the screen.
 

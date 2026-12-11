@@ -80,7 +80,7 @@ To build the first selection strategy with priority as the ranking method, follo
 
 1. Set the **[!UICONTROL Priority]** of the decision item compared to others. If a profile qualifies for multiple items, a higher priority grants the item precedence over others.
 
-    ![](assets/exd-uc-item-priority.png){width="90%"}
+    ![Create offer item screen on the Attributes step, with the Priority field set to 10 highlighted by a red box, below the Offer name, Description and date fields.](assets/exd-uc-item-priority.png){width="90%"}
 
     >[!NOTE]
     >
@@ -100,7 +100,7 @@ To build the first selection strategy with priority as the ranking method, follo
 
 1. [Choose the ranking method](#select-ranking-method) to use to select the best offer for each profile. In this case, select **[!UICONTROL Offer priority]**: if multiple offers are eligible for this strategy, the Decisioning engine uses the value set as **[!UICONTROL Priority]** in the offer(s). [Learn more](selection-strategies.md#offer-priority)
 
-    ![](assets/exd-uc-strategy-priority.png){width="90%"}
+    ![Create selection strategy screen with a red box around the Ranking method section, where Offer priority is selected, below the name, catalog, collection and eligibility fields.](assets/exd-uc-strategy-priority.png){width="90%"}
 
 ### Create another strategy using a formula
 
@@ -124,7 +124,7 @@ To build the second selection strategy with a formula as the ranking method, fol
 
 1. [Choose the ranking method](#select-ranking-method) you want to use to select the best offer for each profile. In this case, select **[!UICONTROL Formula]** to use a specific calculated score to determine which eligible offer to deliver. [Learn more](selection-strategies.md#ranking-formula)
 
-    ![](assets/exd-uc-strategy-formula.png){width="90%"}
+    ![Create selection strategy screen with a red box around the Ranking method section, where Formula is selected and the formula name is shown above an Edit button.](assets/exd-uc-strategy-formula.png){width="90%"}
 
 ## Build a code-based experience campaign
 
@@ -134,23 +134,23 @@ Once you have configured the two selection strategies, create a code-based exper
 
 1. From the campaign summary page, click **[!UICONTROL Create experiment]** to configure your content experiment. [Learn how](../content-management/content-experiment.md)
 
-    ![](assets/exd-uc-create-experiment.png){width="90%"}
+    ![Code-based experience campaign screen with a red box around the Create experiment button in the Content experiment section, below the Action section and its configuration field.](assets/exd-uc-create-experiment.png){width="90%"}
 
 1. From the campaign summary page, select a code-based configuration, and click **[!UICONTROL Edit content]**.
 
-    ![](assets/exd-uc-edit-cbe-content.png){width="90%"}
+    ![Campaign Action section with a red box around the code-based experience configuration field and an arrow pointing to the highlighted Edit content button, above the Content experiment section.](assets/exd-uc-edit-cbe-content.png){width="90%"}
 
 1. From the content edition window, to start personalizing **Treatment A**, click **[!UICONTROL Edit code]**.
 
-    ![](assets/exd-uc-experiment-treatment-a.png){width="90%"}
+    ![Content editing window with a red box around the Treatments pane listing Treatment A and its Code-based experience, an arrow to the empty preview, and a red box around the Edit code button.](assets/exd-uc-experiment-treatment-a.png){width="90%"}
 
 1. From the [code editor](../code-based/create-code-based.md#edit-code), select **[!UICONTROL Decision policy]**, click **[!UICONTROL Add decision policy]** and fill in the decision details. [Learn more](create-decision.md#add)
 
-   ![](assets/decision-code-based-create.png){width="90%"}
+   ![Code editor with the Decision policy item highlighted in the left menu and the Add decision policy button highlighted in the center pane, next to an empty code area.](assets/decision-code-based-create.png){width="90%"}
 
 1. In the **[!UICONTROL Strategy sequence]** section, click the **[!UICONTROL Add]** button, and choose **[!UICONTROL Selection strategy]**. [Learn more](create-decision.md#select)
 
-    ![](assets/decision-code-based-strategy-sequence.png){width="80%"}
+    ![Create decision policy dialog on the Strategies step, with the cursor on the Add button and its menu open showing Selection strategy and Decision item, above a Select fallback button.](assets/decision-code-based-strategy-sequence.png){width="80%"}
 
     >[!NOTE]
     >
@@ -158,23 +158,23 @@ Once you have configured the two selection strategies, create a code-based exper
 
 1. Select the first strategy that you created - the one with priority as the ranking method.
 
-    ![](assets/exd-uc-experiment-strategy-priority.png){width="90%"}
+    ![Add a selection strategy dialog listing strategies with collection, ranking method, eligibility and last modified columns, with one strategy using the Offer priority ranking method checked.](assets/exd-uc-experiment-strategy-priority.png){width="90%"}
 
 1. Save your changes and click **[!UICONTROL Create]**. The new decision is added under **[!UICONTROL Decision policy]**.
 
 1. Click the **[!UICONTROL Insert policy]** button. The code corresponding to the decision policy is added. Then add all the attributes you want to the code, including profile attributes. [Learn more](create-decision.md#create-decision)
 
-    ![](assets/exd-uc-experiment-insert-policy.png){width="90%"}
+    ![Code editor with the decision policy name highlighted in a red box, an arrow pointing to the Insert policy button, and the inserted loop over the policy items shown in the code area.](assets/exd-uc-experiment-insert-policy.png){width="90%"}
 
 1. Save your changes.
 
 1. Go back to the content edition window, select the + button to add **Treatment B**, select it and click **[!UICONTROL Edit code]**.
 
-    ![](assets/exd-uc-experiment-treatment-b.png){width="90%"}
+    ![Treatments pane with the plus button highlighted and the cursor on it, Treatment A and Treatment B each listing a Code-based experience, and the Edit code button highlighted below the empty preview.](assets/exd-uc-experiment-treatment-b.png){width="90%"}
 
 1. Repeat steps 5 and 6 above to create another decision policy and select the second selection strategy that you created - the one with the formula as the ranking method. <!--Do you need to create exactly the same content to compare only the ranking method?-->
 
-    ![](assets/exd-uc-experiment-strategy-formula.png){width="90%"}
+    ![Add a selection strategy dialog with the strategy using the Formula ranking method checked, in the list of strategies with their collection, ranking method, eligibility and last modified date.](assets/exd-uc-experiment-strategy-formula.png){width="90%"}
 
 1. Edit your decision policy as wanted (see steps 8 and 9 above).
 

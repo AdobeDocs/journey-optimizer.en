@@ -76,7 +76,7 @@ To create an AI model, follow the steps below:
 
 1. Navigate to the **[!UICONTROL Decisioning]** > **[!UICONTROL Strategy setup]** menu and select **[!UICONTROL AI models]**.
 
-    ![](../assets/ai-model-list.png)
+    ![AI models list with AI models highlighted under Strategy setup, a Create AI model button, and Name, Model type, Status and Modified columns.](../assets/ai-model-list.png)
 
     All the AI models created so far on your instance are listed there.
 
@@ -89,7 +89,7 @@ To create an AI model, follow the steps below:
     * **[!UICONTROL Auto-optimization]** optimizes offers based on past offer performance. [Learn more](auto-optimization-model.md)
     * **[!UICONTROL Personalized optimization]** optimizes and personalizes offers based on audiences and offer performance. [Learn more](personalized-optimization-model.md)
 
-    ![](../assets/ai-model-types.png)
+    ![Create AI model page with the Model type drop-down highlighted and open, offering Auto optimization and Personalized optimization.](../assets/ai-model-types.png)
 
 1. The **[!UICONTROL Optimization metric]** section provides information on the conversion event used by the AI model to calculate offers' ranking.
 
@@ -113,7 +113,7 @@ To create an AI model, follow the steps below:
 
     To do this, select the **[!UICONTROL Personalized optimization]** model type and expand the **[!UICONTROL Conversion event]** drop-down. All metrics from your default [!DNL Customer Journey Analytics] [data view](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/data-views){target="_blank"} display in the list. Select the metric that you want to optimize your model on.
 
-    ![](../assets/ai-model-custom-metrics.png){width=85%}
+    ![Optimization metric section with the Conversion event drop-down open, listing Offer Clicked and seven-day metrics such as Product Views and Purchases.](../assets/ai-model-custom-metrics.png){width=85%}
 
     >[!NOTE]
     >
@@ -127,7 +127,7 @@ To create an AI model, follow the steps below:
 
 1. Select the dataset(s) where the conversion and impression events are collected. Learn how to create such datasets in [this section](../data-collection/create-dataset.md).
 
-    ![](../assets/ai-model-datasets.png){width=85%}
+    ![Dataset section with a Dataset drop-down and a selected dataset, above an Audiences section with an Add audiences button.](../assets/ai-model-datasets.png){width=85%}
     
     >[!CAUTION]
     >
@@ -143,7 +143,7 @@ To create an AI model, follow the steps below:
 
 1. If you are creating a **[!UICONTROL Personalized optimization]** AI model, you can also select profile and context attributes to use as features to train the AI model, in addition to or instead of audiences. [Learn more about feature types](personalized-optimization-model.md#how)
 
-    ![](../assets/ai-model-profile-context-attributes.png){width=100%}
+    ![Profile features section with a Manage profile features button, above a Context features section with 9 selected and a Manage context features button.](../assets/ai-model-profile-context-attributes.png){width=100%}
 
     >[!AVAILABILITY]
     >

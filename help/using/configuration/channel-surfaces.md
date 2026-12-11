@@ -174,9 +174,15 @@ Once created, channel configurations can have the following statuses:
 * **[!UICONTROL Failed]**: One or several checks have failed during the channel configuration verification.
 * **[!UICONTROL Deactivated]**: The channel configuration is deactivated. It cannot be used to create new messages.
 
->[!TIP]
->
->You can view, list, and inspect your channel configurations in Coworker with the [Channel Operation skill](../channels/channels-coworker-skills.md#channel-operation).
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also view, list, and inspect your channel configurations with the **Channel Operation** skill.
+
+Try this prompt: *Show me all my email channel configurations.*
+
+[Explore Coworker skills for channels](../channels/channels-coworker-skills.md#channel-operation)
+
+>[!ENDSHADEBOX]
 
 ### Channel configuration failure reasons {#channel-config-failure}
 

@@ -75,3 +75,5 @@ A journey action becomes a **batch action** if it is preceded by a [Read Audienc
 * All profiles processed within that batch use the same activated decisioning state.
 
 This ensures consistency within the batch execution window.
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-activation-runtime-behavior.md}}

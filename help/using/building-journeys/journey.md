@@ -6,6 +6,7 @@ description: Get started with journeys - Learn about journey types, workflow, ca
 feature: Journeys, Get Started, Overview
 role: User
 level: Beginner, Intermediate
+mini-toc-levels: 1
 keywords: journey, discover, get-start, unitary, read audience, audience qualification, business event, real-time, scheduled, batch, event-triggered, workflow, orchestration, personalization, multi-channel
 exl-id: 73cfd48b-72e6-4b72-bbdf-700a32a34bda
 version: Journey Orchestration
@@ -265,6 +266,10 @@ Use insights to improve:
 [Optimize your journeys →](optimize.md) | [Send-time optimization →](send-time-optimization.md)
 
 ➡️ **Ready to start?** [Create your first journey now →](journey-gs.md)
+
+## Ask Coworker {#coworker}
+
+If you have access to Coworker, you can use it directly within [!DNL Journey Optimizer] to build journeys and their content, simulate their logic, and analyze their performance. Learn more about [Coworker in Journey Optimizer](../start/coworker.md) and its [skills for journeys](journeys-coworker-skills.md).
 
 ## Real-world use cases {#use-cases}
 

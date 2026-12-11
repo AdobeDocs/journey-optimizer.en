@@ -27,6 +27,7 @@ For complete understanding, this information should be combined with the documen
 
 **Guardrails:**
 
+* The automatic generation and synchronization of the plain text version do not apply to Code your own: in that mode, you must manage the plain text version manually.
 * When synchronization is disabled, changes made in Plain text view are not reflected in HTML view.
 * If the Sync with HTML option is re-enabled after the plain text content is updated, the changes are lost and replaced with text content generated from the HTML version.
 
@@ -81,4 +82,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 289412d8 -->
+<!-- ai-section-version: 1 | source-hash: 9779369c -->

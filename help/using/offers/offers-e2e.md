@@ -89,7 +89,7 @@ The key steps to configure offers, include them in a decision and leverage this 
 
 The overall Decision Management process to use offers in an email can be described as follows:
 
-![](assets/offers-e2e-process.png)
+![Diagram of the six-step Decision management process: define components, create offers, create a fallback offer, create a collection, configure the decision, then insert offers in an email and deliver them.](assets/offers-e2e-process.png)
 
 ## Define the components {#define-components}
 
@@ -107,7 +107,7 @@ You will find them under the **[!UICONTROL Decision Management]** > **[!UICONTRO
     * *Email - Image*
     * *Non-digital - Text*
 
-    ![](assets/offers-e2e-placements.png)
+    ![Components screen on the Placements tab, with the Non digital - Text, Web - Image and Email - Image placements highlighted in a red box.](assets/offers-e2e-placements.png)
 
     The detailed steps to create placements are described in [this section](../../using/offers/offer-library/creating-placements.md).
 
@@ -120,7 +120,7 @@ You will find them under the **[!UICONTROL Decision Management]** > **[!UICONTRO
     * *Female Customers*
     * *Male Customers*
 
-    ![](assets/offers-e2e-rules.png)
+    ![Components screen on the Rules tab, with the All - Female Customers and All - Male Customers rules highlighted in a red box.](assets/offers-e2e-rules.png)
 
     The detailed steps to create rules are described in [this section](../../using/offers/offer-library/creating-decision-rules.md).
 
@@ -130,7 +130,7 @@ You will find them under the **[!UICONTROL Decision Management]** > **[!UICONTRO
 
     In this example, create the *Yoga* collection qualifier.
 
-    ![](assets/offers-e2e-tag.png)
+    ![Components screen on the Collection qualifier tab, with the Yoga collection qualifier highlighted in a red box.](assets/offers-e2e-tag.png)
 
     The detailed steps to create collection qualifiers are described in [this section](../../using/offers/offer-library/creating-tags.md).
 
@@ -162,17 +162,17 @@ You can now create and configure your offers. In this example, you will create f
 
 1. Select an appropriate image for the first two placements. Enter custom text for the *Non-digital - Text* placement.
 
-    ![](assets/offers-e2e-representations.png)
+    ![Add representations step of the offer creation, showing a Web - Image representation with an image asset and a Non digital - Text representation with custom text.](assets/offers-e2e-representations.png)
 
 1. In the **[!UICONTROL Offer eligibility]** section, select **[!UICONTROL By defined decision rule]** and drag and drop the rule of your choice.
 
-    ![](assets/offers-e2e-eligibility.png)
+    ![Add constraints step of the offer creation, with Offer eligibility set to By defined decision rule, the All - Female Customers rule added, and the Priority and Capping fields below.](assets/offers-e2e-eligibility.png)
 
 1. Fill out the **[!UICONTROL Priority]**. In this example, add *25*.
 
 1. Review your offer, then click **[!UICONTROL Save and approve]**.
 
-    ![](assets/offers-e2e-review.png)
+    ![Review step of the offer creation, showing the offer type, dates, Yoga tag and first representation, with the Finish button at the top right.](assets/offers-e2e-review.png)
 
 1. In this example, create three more offers with the same representations, but different assets. Assign them with different rules and priorities, such as:
 
@@ -181,7 +181,7 @@ You can now create and configure your offers. In this example, you will create f
     * Third offer - Decision rule: *Male Customers*, Priority: *25*
     * Fourth offer - Decision rule: *Male Customers*, Priority: *15*
 
-    ![](assets/offers-e2e-offers-created.png)
+    ![Offers list with the four personalized offers highlighted in a red box, showing priorities 25 and 15, and the details panel of the selected offer on the right.](assets/offers-e2e-offers-created.png)
 
 The detailed steps to create and configure offers are described in [this section](../../using/offers/offer-library/creating-personalized-offers.md).
 
@@ -197,11 +197,11 @@ The detailed steps to create and configure offers are described in [this section
     * One corresponding to the *Email - Image* placement
     * One corresponding to the *Non-digital - Text* placement
 
-    ![](assets/offers-e2e-fallback-representations.png)
+    ![Add representations step of the fallback offer creation, showing Representation 1 on the Web - Image placement and Representation 2 on the Email - Image placement, each with an image asset.](assets/offers-e2e-fallback-representations.png)
 
 1. Review your fallback offer, then click **[!UICONTROL Save and approve]**.
 
-![](assets/offers-e2e-fallback.png)
+![Offers list with the Luma Fallback Offer selected and Approved, and its details panel showing the Fallback type, the Web, Email and Non-digital channel types and three placements.](assets/offers-e2e-fallback.png)
 
 Your fallback offer is now ready to be used in a decision.
 
@@ -215,7 +215,7 @@ When configuring the decision, you will need to add your personalized offers as 
 
 1. Use the *Yoga* collection qualifier to select the four personalized offers you created earlier.
 
-    ![](assets/offers-e2e-collection-using-tag.png)
+    ![Dynamic collection preview filtered by the Yoga collection qualifier, listing the four approved offers that match, with the Save button at the top right.](assets/offers-e2e-collection-using-tag.png)
 
 The detailed steps to create a collection are described in [this section](../../using/offers/offer-library/creating-collections.md).
 
@@ -231,11 +231,11 @@ To create and configure an offer decision, follow the main steps below:
 
 1. Select the *Web - Image*, *Email - Image* and *Non-digital - Text* placements.
 
-    ![](assets/offers-e2e-decision-placements.png)
+    ![Add decision scopes step of the decision creation, with scopes for the Web - Image, Email - Image and Non digital - Text placements, each with an Add collection button.](assets/offers-e2e-decision-placements.png)
 
 1. For each placement, add the collection you created.
 
-    ![](assets/offers-e2e-decision-collection.png)
+    ![Add collection dialog listing five offer collections, with a dynamic collection selected, a preview of its four matching offers, and the Add button at the top right.](assets/offers-e2e-decision-collection.png)
 
 1. If you defined a ranking when [building your components](#define-components), you can assign it to a placement in the decision. If multiple offers are eligible to be presented in this placement, the decision will use this formula to calculate which offer to deliver first.
 
@@ -243,11 +243,11 @@ To create and configure an offer decision, follow the main steps below:
 
 1. Select the fallback offer that you created. It will be displayed as an available fallback offer for the three selected placements.
 
-    ![](assets/offers-e2e-decision-fallback.png)
+    ![Add fallback offer step of the decision creation, with one fallback offer selected for the Web - Image, Email - Image and Non digital - Text placements and a preview on the right.](assets/offers-e2e-decision-fallback.png)
 
 1. Review your decision, then click **[!UICONTROL Save and approve]**.
 
-    ![](assets/offers-e2e-review-decision.png)
+    ![Summary step of the decision, showing its dates and decision scopes by placement with the selected collection, ranking by Offer priority, and the Finish button at the top right.](assets/offers-e2e-review-decision.png)
 
 Your decision is now ready to be used to deliver optimized and personalized offers.
 
@@ -257,6 +257,6 @@ The detailed steps to create and configure a decision are described in [this sec
 
 Now that your decision is live, you can insert it into an email message. To do so, follow the steps detailed on [this page](../../using/email/add-offers-email.md).
 
-![](assets/offers-e2e-offers-displayed.png)
+![Email Designer with an offer decision component selected in the email and the Offer decision tab on the right showing the placement, collection and a list of offer previews.](assets/offers-e2e-offers-displayed.png)
 
 {{$include /help/_includes/do-not-localize/offers/ai-augmented-offers-e2e.md}}

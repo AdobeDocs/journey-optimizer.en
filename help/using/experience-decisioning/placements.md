@@ -43,7 +43,7 @@ When you add a decision policy to an email, you need to associate a placement to
 
 The list of placements is accessible in the **[!UICONTROL Strategy setup]** menu. Filters are available to help you retrieve placements according to a specific channel surface or tags.
 
-![](assets/placements-list.png)
+![Placements list with the Email channel selected in the side panel, showing one active email placement, columns from Name to Modified, and the Create placement button at the top right.](assets/placements-list.png)
 
 >[!NOTE]
 >
@@ -59,7 +59,7 @@ To create a placement, follow these steps:
 
 1. Define the placement's properties:
 
-    ![](assets/placement-create.png)
+    ![Create placement form with the Name, Description and Tags fields, the Channel options with Email selected, the Channel configuration field, and the Cancel and Create buttons at the top.](assets/placement-create.png)
 
     * **[!UICONTROL Name]**: The name of the placement. Make sure to define a meaningful name to retrieve it more easily.
     * **[!UICONTROL Description]**: A description of the placement.
@@ -71,6 +71,6 @@ To create a placement, follow these steps:
 
 Once the placement is created, it displays in the placements list when adding a decision policy into an email. You can select it to display its properties and edit it. [Learn how to create decision policies](../experience-decisioning/create-decision.md)
 
-![](assets/placement-list.png)
+![Select a placement to build syntax dialog in the email designer, listing placements with status, channel, tags and creator columns, with the Refresh and Create new buttons and a disabled Assign button.](assets/placement-list.png)
 
 {{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-placements.md}}

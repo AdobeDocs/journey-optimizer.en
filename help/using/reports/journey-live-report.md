@@ -457,7 +457,7 @@ The **[!UICONTROL Push notification sending performance]** graph offers a thorou
 
 * **[!UICONTROL Errors]**: Total number of errors that occurred during the sending process preventing it from being sent to profiles.
 
-* **[!UICONTROL Opens]**: Number of times your push notification was opened.
+* **[!UICONTROL Opens]**: Number of times your push notification was opened. Opens can be 0 or lower than the actual number if the app does not send the app-open event. Opens appears only in the last 24 hours report.
 +++
 
 ### Push notification - Breakdown by platform {#push-breakdown}
@@ -492,7 +492,7 @@ The **[!UICONTROL Push notification summary]** graph offers a dynamic representa
 
 * **[!UICONTROL Errors]**: Total number of errors that occurred during the sending process preventing it from being sent to profiles.
 
-* **[!UICONTROL Opens]**: Number of times your push notifications were opened.
+* **[!UICONTROL Opens]**: Number of times your push notifications were opened. Opens can be 0 or lower than the actual number if the app does not send the app-open event. Opens appears only in the last 24 hours report.
 
 * **[!UICONTROL Clicks]**: Number of times a content was clicked on in your push notifications.
 

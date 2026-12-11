@@ -22,7 +22,7 @@ For complete understanding, this information should be combined with the documen
 
 **Glossary:**
 
-* **Journey Agent**: A capability in AI Assistant that creates journeys from natural language prompts *(product-specific)*
+* **Journey Agent**: A capability that creates journeys from natural language prompts *(product-specific)*
 * **Action activity**: The unified activity used for all channel actions in a journey, such as email, push, and Mobile message *(product-specific)*
 * **Content decision activity**: A journey activity that integrates personalized offers directly into the journey flow *(product-specific)*
 * **Content card**: Persistent, non-intrusive content delivered within mobile apps and websites that remains visible until dismissed, unlike push notifications *(product-specific)*
@@ -61,7 +61,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Beginner
 * **First minimal step:** Build audiences through segment definitions, CSV file uploads, or audience composition.
 * **Previous:** Confirm environment setup and access before building journeys: [Journey Optimizer Get Started for System Admin](/help/using/start/path/administrator.md); Set up audiences, data, and relational schemas before building journeys: [Journey Optimizer Get Started for Data Engineer](/help/using/start/path/data-engineer.md)
-* **Next:** Create a simple welcome journey or single-message campaign to learn the platform: [Create your first journey](/help/using/building-journeys/journey-gs.md); Use AI to ask questions and accelerate content creation: [Work with AI](/help/using/start/ai-features.md)
+* **Next:** Create a simple welcome journey or single-message campaign to learn the platform: [Create your first journey](/help/using/building-journeys/journey-gs.md); Use Coworker to ask questions and accelerate your work: [Coworker](/help/using/start/coworker.md)
 
 +++
 

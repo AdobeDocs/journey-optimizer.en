@@ -52,7 +52,7 @@ For complete understanding, this information should be combined with the documen
 * Loyalty Challenge Management, cumulative activity threshold challenge: "Create a challenge called "Spend &amp; Earn Summer" for cardholders where members earn a $50 statement credit once they spend $1,500 on their credit card during the third quarter. Start it July 1, Eastern timezone."
 * Loyalty Insights, loyalty points analysis: "How many loyalty points were gained by members in each loyalty tier during August 2026?"
 * Loyalty Insights, program performance insights: "Show me the loyalty program performance report for Q3 2026."
-* Loyalty Opportunities, focus opportunities on a goal: "Show me opportunities to address points expiry."
+* Loyalty Opportunities, focus opportunities on a goal: "Show me opportunities to increase member spend."
 
 **Best practices:**
 
@@ -66,7 +66,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* For an overview of Coworker skills across Journeys, Loyalty, Content Management, and Decisioning in Journey Optimizer: [Coworker skills for Journey Optimizer](/help/using/start/ai-features.md#cx-coworker-skills)
+* For an overview of Coworker skills across Journeys, Loyalty, Content Management, and Decisioning in Journey Optimizer: [Coworker skills for Journey Optimizer](/help/using/start/coworker.md#cx-coworker-skills)
 * For comprehensive documentation on creating, configuring, and managing loyalty challenges, including detailed setup instructions: [Loyalty Challenges guide](/help/using/loyalty-challenges/get-started.md)
 
 **Personas:**

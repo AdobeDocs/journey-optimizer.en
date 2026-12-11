@@ -87,7 +87,7 @@ The home page provides:
 
 ### Coworker and AI Recommendations {#cx-enterprise-coworker}
 
-CX Enterprise Coworker is the in-product conversational experience. On the Journey Optimizer home page, enter a business goal in the **"What would you like to accomplish today?"** prompt to start a conversation. It provides instant help and operational insights. [Learn more about CX Enterprise Coworker](ai-features.md#cx-coworker).
+CX Enterprise Coworker is the in-product conversational experience. On the Journey Optimizer home page, enter a business goal in the **"What would you like to accomplish today?"** prompt to start a conversation. It provides instant help and operational insights. [Learn more about CX Enterprise Coworker](coworker.md).
 
 Coworker can also start working for you. The **[!UICONTROL AI Recommendations]** panel, on the right side of the home page, surfaces AI-generated recommendations when specific alerts are triggered. For now, AI recommendations support two alerts: **Journey Anomaly Detected** and **Custom action error rate exceeded**. [Learn more about these alerts](../reports/alerts.md#available-alerts).
 

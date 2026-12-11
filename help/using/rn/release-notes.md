@@ -59,6 +59,27 @@ Each month, [!DNL Adobe Journey Optimizer] delivers usability improvements to ma
 
 ## December '26 updates {#dec-26-release-notes}
 
+### Coworker {#dec-26-coworker}
+
+<table>
+<thead>
+<tr>
+<th><strong>Work with Coworker without leaving Journey Optimizer</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>You can now use Coworker directly in Journey Optimizer. Select the Coworker icon in the top bar to open the Coworker panel next to the page you are working on. Describe what you need in plain language, or start from a suggested prompt. Coworker can create journeys, build content, set up decisioning, and analyze performance for you. You can come back to earlier conversations or start a new one at any time.</p>
+<p>Coworker in Journey Optimizer is available to all customers who already have access to Coworker.</p>
+<p><img src="assets/do-not-localize/coworker-rail.gif" alt="Coworker panel opened from the top bar, with a suggested prompt sent to Coworker"></p>
+<p>For more information, refer to the <a href="../start/coworker.md">detailed documentation</a>.</p>
+<p>Availability date: December 9, 2026</p>
+</td>
+</tr>
+</tbody>
+</table>
+
 ### Integrations {#dec-26-integrations}
 
 * **Vibes mobile passes integration** - You can now integrate Vibes with Journey Optimizer to deliver mobile passes for Apple Wallet and Google Wallet. Send pass installation links, and use custom channels to deliver personalized pass updates and wallet messages. [Learn more](../integrations/vendor-integration.md#vibes)
@@ -106,7 +127,7 @@ Each month, [!DNL Adobe Journey Optimizer] delivers usability improvements to ma
 <li><p><strong>Orchestrated Campaign Workflow Renderer</strong>: render a workflow graph as a visual diagram.</p></li>
 </ul>
 <p>This provides teams with live visibility into campaign data without requiring API access or navigation through the Journey Optimizer user interface. Creating, editing, or publishing campaigns via Coworker is not yet supported.</p>
-<p>For more information, refer to the <a href="../orchestrated/orchestrated-campaigns-coworker-skills.md">detailed documentation</a>.</p>
+<p>For more information, refer to the <a href="../campaigns/campaigns-coworker-skills.md#orchestrated-campaign-workflow">detailed documentation</a>.</p>
 <p>Availability date: November 3, 2026</p>
 </td>
 </tr>

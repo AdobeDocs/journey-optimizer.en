@@ -122,6 +122,10 @@ For example, you may want to apply the changes to a hero banner across a whole w
 
 1. Enter the **[!UICONTROL Default authoring and preview URL]**. This step ensures that the pages generated or matched by the rule have a designated URL for both content creation and preview purposes.
 
+    For the web channel, this URL can contain query parameters, for example `https://luma.com/products?category=women`. In the web designer, **[!UICONTROL Browse]** mode also lets you navigate to any URL that contains query parameters, as long as it matches the pages matching rule. [Learn more](web-visual-editor.md#browse-mode)
+
+    Query parameters are supported in the web designer only.
+
 ### Available operators for building page matching rules {#available-operators}
 
 When creating a [rule that matches multiple pages](#web-page-matching-rule), you can use different operators on the **[!UICONTROL Domain]** and on the **[!UICONTROL Path]** sections to build your desired rule. The available operators are listed below.

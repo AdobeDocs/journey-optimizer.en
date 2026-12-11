@@ -56,7 +56,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* To create or edit a challenge based on the selected opportunity with Coworker: [Coworker's Loyalty Challenge Management skill](/help/using/start/ai-features.md#loyalty-coworker-skills)
+* To create or edit a challenge based on the selected opportunity with Coworker: [Coworker's Loyalty Challenge Management skill](/help/using/loyalty-challenges/loyalty-coworker-skills.md)
 
 **Personas:**
 

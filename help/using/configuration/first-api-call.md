@@ -130,3 +130,5 @@ When the read-only call works, move to the call your integration needs. For exam
 
 * [Work with Journey Optimizer APIs](ajo-apis.md): find the API for your task.
 * [Get started for developers](../start/path/developer.md): SDKs, events, and custom actions.
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-first-api-call.md}}

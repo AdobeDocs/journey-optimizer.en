@@ -49,11 +49,11 @@ Once code-based experiences are live, you can access dedicated reports to monito
 This encompasses details related to the decision items performances and how users interacted with them. [Learn how to work with Code-based experience reports](../reports/campaign-global-report-cja-code.md)
 -->
 
-![](../reports/assets/cja-decisioning-kpis.png)
+![Four Decisioning KPI tiles from a Customer Journey Analytics dashboard: Total Items Delivered, Total Displays, Total Clicks and Fallback Rate.](../reports/assets/cja-decisioning-kpis.png)
 
 You can also access details related to the decision items performance and how users interacted with them, delivering an analysis of essential metrics associated with your campaign.
 
-![](../reports/assets/cja-decisioning-item-performance.png)
+![Decision Item Performance table listing four decision items with their displays (80 in total) and clicks (20 in total), each with its percentage share.](../reports/assets/cja-decisioning-item-performance.png)
 
 Learn how to work with Code-based experience reports on Decisioning in [this section](../reports/campaign-global-report-cja-code.md#decisioning-reporting).
 
