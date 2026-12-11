@@ -195,7 +195,7 @@ The most common reason is that the journey contains validation errors — you ca
 
 **Can I edit a journey after it is published?**
 
-A published journey is in read-only mode. You can only change activity labels and descriptions, the journey's name, and the journey's description. For any other change, [create a new version](#journey-create-new-version) of the journey.
+A published journey is in read-only mode. You can only change activity labels and descriptions, the journey's name, and the journey's description. Renamed activities appear under the new name only in events recorded after the change. Events already recorded keep the previous name. For any other change, [create a new version](#journey-create-new-version) of the journey.
 
 **What happens to profiles already in the journey when I publish a new version?**
 
