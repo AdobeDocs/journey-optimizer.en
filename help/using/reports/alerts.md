@@ -146,7 +146,7 @@ To troubleshoot **Read Audience** alerts, check your audience count in the Exper
 
 +++ Profile discard rate exceeded
 
-This alert warns you if the ratio of profile discards to entered profiles over the last 5 minutes exceeded threshold. The default threshold is set to 20% but you can define a custom threshold.
+This alert warns you if the ratio of profile discards to entered profiles over the last 5 minutes exceeded threshold. The default threshold is set to 20% but you can define a custom threshold. On a journey with few entries in a 5-minute window, a single discard can exceed the threshold.
 
 Click the name of the alert to check the alert details and configuration.
 
