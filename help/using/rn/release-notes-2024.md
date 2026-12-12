@@ -853,7 +853,7 @@ Read more in the [content fragment](../content-management/fragments.md) document
 
 * Global timeout of Journeys has been extended to 91 days. [Read more](../building-journeys/journey-properties.md#global_timeout)
 
-    Any new journeys created will have this new timeout reflected. Please refer to this [FAQ section](../building-journeys/journey-properties.md#timeout-faq) to learn more. Please note these changes will be rolled out gradually over the course of the month of June.
+    Any new journeys created will have this new timeout reflected. Please note these changes will be rolled out gradually over the course of the month of June.
 
 
 * Adobe Journey Optimizer now supports privacy delete/access requests as well as data life cycle management requests. [Read more](../privacy/requests.md)
