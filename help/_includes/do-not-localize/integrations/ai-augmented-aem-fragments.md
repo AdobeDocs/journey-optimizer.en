@@ -42,9 +42,9 @@ For complete understanding, this information should be combined with the documen
 
 **Prerequisites and permissions:**
 
-* The Dispatcher must be configured first, to enable Journey Optimizer to access Adobe Experience Manager Content Fragments via the Content Fragment Management API.
-* Content Fragments must be tagged with the `ajo-enabled:{OrgId}/{SandboxName}` tag, using your Journey Optimizer organization ID and sandbox name, and published in Adobe Experience Manager.
-* For Healthcare customers, the integration is enabled only upon licensing the Journey Optimizer Healthcare Shield and Adobe Experience Manager Extended Security for Healthcare add-on offerings.
+* The Dispatcher must be configured first, to enable Journey Optimizer to access Adobe Experience Manager Content Fragments via the Content Fragment Management API. Its rewrite rules must not rewrite Content Fragment API requests (`/adobe/sites/cf/*`) to site pages, which returns HTML instead of JSON.
+* Content Fragments must be tagged with the `ajo-enabled:{OrgId}/{SandboxName}` tag, using your Journey Optimizer organization ID and sandbox name, and published in Adobe Experience Manager. Experience Manager can change a tag name to lowercase when you create it, so make sure the organization ID in the tag name is in uppercase.
+* For Healthcare customers, the integration is enabled only upon licensing the Journey Optimizer Healthcare Shield and Adobe Experience Manager Extended Security for Healthcare add-on offerings. Both must be set up the same way, either both enabled or neither; if only one is enabled, the Experience Manager repositories do not appear in the Content Fragment selector.
 * Attribute paths in Content Fragments are available for organizations where the capability has been enabled. Contact your Adobe representative to request access.
 * To render profile attributes written as attribute paths, an Expression fragment must be in the same message. Context and decision item attributes do not need this fragment.
 
