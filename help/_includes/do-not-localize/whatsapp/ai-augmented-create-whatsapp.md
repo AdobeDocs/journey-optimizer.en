@@ -31,7 +31,7 @@ For complete understanding, this information should be combined with the documen
 
 **Guardrails:**
 
-* Only Outbound messages elements are supported in Journey Optimizer.
+* Journey Optimizer supports only outbound messages.
 * **Copy code** interactive buttons are not supported, and their interactions are not tracked.
 * For **Visit website** / **Call to action – URL**, only one URL button is permitted, with variable parameters included.
 * Images must be JPEG or PNG in 8-bit RGB or RGBA format and under 5 MB.
@@ -60,14 +60,14 @@ For complete understanding, this information should be combined with the documen
 
 **Personas:**
 
-* **marketer:** Can add a WhatsApp activity from the Actions section of the journey palette, or create a campaign using the WhatsApp channel. Can select or create a configuration for the message, choose a Template category (Marketing, Utility, or Authentication), and select a previously approved WhatsApp template. Can add media URLs in the Image URL field, add personalization with the personalization editor, and use Simulate content to preview the message. The page states that a WhatsApp template must first be approved by Meta before you can select it in Journey Optimizer. Where: "Define your WhatsApp content".
+* **marketer:** Can add an Action activity from the Actions section of the journey palette and select the WhatsApp channel, or create a campaign using the WhatsApp channel. Can select or create a configuration for the message, choose a Template category (Marketing, Utility, or Authentication), and select a previously approved WhatsApp template. Can add media URLs in the Image URL field, add personalization with the personalization editor, and use Simulate content to preview the message. The page states that a WhatsApp template must first be approved by Meta before you can select it in Journey Optimizer. Where: "Define your WhatsApp content".
 
 **Onboarding:**
 
 * **Level:** Beginner
-* **First minimal step:** Drag and drop a WhatsApp activity from the Actions section of the palette.
+* **First minimal step:** Drag and drop an Action activity from the Actions section of the palette, then select the WhatsApp channel.
 * **Success check:** You can preview your WhatsApp message content, shortened URLs, and personalized content with Simulate content.
-* **Previous:** Configuring the WhatsApp channel configuration used in the action: [Configure the WhatsApp channel](/help/using/whatsapp/whatsapp-configuration.md); Configuring a journey while adding the WhatsApp activity: [Create your first journey](/help/using/building-journeys/journey-gs.md)
+* **Previous:** Configuring the WhatsApp channel configuration used in the action: [Configure the WhatsApp channel](/help/using/whatsapp/whatsapp-configuration.md); Configuring a journey while adding the Action activity with the WhatsApp channel: [Create your first journey](/help/using/building-journeys/journey-gs.md)
 * **Next:** Testing and sending the WhatsApp message after creating its content: [Check and test your WhatsApp messages](/help/using/whatsapp/send-whatsapp.md); Monitoring WhatsApp message performance through reporting: [Campaign report](/help/using/reports/campaign-global-report-cja.md)
 
 +++

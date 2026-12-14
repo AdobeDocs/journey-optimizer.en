@@ -25,13 +25,13 @@ For complete understanding, this information should be combined with the documen
 * **Simulate content (AEP profiles)**: An option selected from the Simulate content dropdown to preview with test profiles *(product-specific)*
 * **Warnings**: Alerts that refer to recommendations and best practices; for example, shown if your text message is empty *(product-specific)*
 * **Errors**: Alerts that prevent testing or activating the journey, or publishing the campaign, until resolved; for example, a missing subject line *(product-specific)*
-* **whatsAppChannelContext**: The field group under which WhatsApp interaction data is stored in the AJO - Email Tracking Experience Event Dataset *(product-specific)*
+* **whatsAppChannelContext**: The field group under which WhatsApp interaction data is stored in the AJO Channel Tracking Event Dataset *(product-specific)*
 
 **Guardrails:**
 
 * Errors prevent you from testing or activating the journey, or publishing the campaign, as long as they are not resolved; warnings refer to recommendations and best practices.
 * If your campaign is subject to an approval policy, you must request approval before you can send.
-* WhatsApp interaction data is stored in the AJO - Email Tracking Experience Event Dataset under the `whatsAppChannelContext` field group.
+* WhatsApp interaction data is stored in the AJO Channel Tracking Event Dataset under the `whatsAppChannelContext` field group.
 * To query the dataset, use the `ajo_email_tracking_experience_event_dataset` table in Query Service.
 
 **Terminology:**
@@ -45,7 +45,7 @@ For complete understanding, this information should be combined with the documen
 * **Q: How can I preview my WhatsApp message?** — Click Simulate content to test variations with sample input data or AI auto-generation, or select Simulate content (AEP profiles) from the dropdown to preview with test profiles.
 * **Q: What is the difference between warnings and errors?** — Warnings refer to recommendations and best practices; errors prevent testing or activating the journey, or publishing the campaign, as long as they are not resolved.
 * **Q: How do I send my WhatsApp message?** — Complete the configuration of your journey or campaign; if an approval policy applies, request approval first.
-* **Q: Where is WhatsApp interaction data stored?** — In the AJO - Email Tracking Experience Event Dataset, under the `whatsAppChannelContext` field group.
+* **Q: Where is WhatsApp interaction data stored?** — In the AJO Channel Tracking Event Dataset, under the `whatsAppChannelContext` field group.
 * **Q: How do I query WhatsApp interaction data?** — Use the `ajo_email_tracking_experience_event_dataset` table in Query Service.
 * **Q: What can I do with the captured interaction fields?** — Build audiences, run queries, and analyze WhatsApp engagement.
 
