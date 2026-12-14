@@ -147,6 +147,10 @@ To insert links into your email content, follow the steps below:
 
     If a link in the HTML is malformed, tracking cannot be added to it. Correct the link in the HTML and save again.
 
+    >[!NOTE]
+    >
+    >Tracking cannot be added to an `href` inside an MSO or VML conditional comment, for example on a `v:roundrect` element. In custom code, place the `<a href>` outside the conditional comment so that it wraps both branches.
+
 1. You can personalize your links. [Learn more](url-personalization.md)
 
 1. Save your changes.
