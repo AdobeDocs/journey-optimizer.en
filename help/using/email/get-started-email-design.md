@@ -167,6 +167,7 @@ Outlook has a number of rendering quirks that can affect your email layout if no
 * Include Alt text on all images. This prevents display and security issues when images are blocked.
 * Apply borders to table cells, not to the table element itself. If a border is not rendering as expected, move it from the `<table>` to the `<td>`.
 * Avoid rounded corners. CSS `border-radius` is not reliably supported in Outlook — square corners are the safe default.
+* Test with the default components before you add custom code. A generic selector in a custom style tag, such as `p` with `margin: 0 !important`, can make Outlook render the email incorrectly, for example by showing mobile-only content. Custom components can also give inconsistent Outlook output.
 
 For dark mode design considerations, including how to use media queries and Outlook.com-specific image swap techniques, refer to [this page](dark-mode.md).
 

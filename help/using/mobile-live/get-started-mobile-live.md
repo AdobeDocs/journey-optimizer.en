@@ -43,7 +43,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Discover how Live activities deliver persistent, real-time updates on the Android or iPhone Lock Screen and Dynamic Island so you can keep users engaged during ongoing events and plan the configuration and API-triggered campaigns needed to send them with Adobe Journey Optimizer.
+**On this page:** Discover how Live activities deliver persistent, real-time updates on the iPhone Lock Screen and Dynamic Island, and as Live Updates on Android, so you can keep users engaged during ongoing events and plan the configuration and API-triggered campaigns needed to send them with Adobe Journey Optimizer.
 
 >[!ENDSHADEBOX]
 
@@ -97,15 +97,15 @@ Complete the steps below to configure and implement Live activities in your appl
 
 1. **[Configure Adobe Journey Optimizer](mobile-live-configuration.md)**
     
-    Set up your environment by creating a mobile configuration.
+    Set up your environment by creating a mobile configuration for your iOS or Android app.
 
 1. **[Integrate the Adobe Experience Platform Mobile SDK](mobile-live-configuration-sdk.md)**
 
-    Integrate with Adobe Experience Platform Mobile SDK to enable real-time, dynamic updates on the Lock Screen and Dynamic Island. 
+    On iOS, integrate with Adobe Experience Platform Mobile SDK to enable real-time, dynamic updates on the Lock Screen and Dynamic Island. On Android, Live activities use the standard FCM registration token, so there is no separate Live activity push token.
 
 1. **[Create a Live activity in Journey Optimizer](create-mobile-live.md)**
 
-    Use API-triggered campaigns in Journey Optimizer to start your Live activity.
+    Use API-triggered campaigns in Journey Optimizer to start your Live activity on iOS or Android.
 
 1. **[Track your campaigns](../reports/campaign-global-report-cja-activity.md)**
 

@@ -147,6 +147,10 @@ To insert links into your email content, follow the steps below:
 
     If a link in the HTML is malformed, tracking cannot be added to it. Correct the link in the HTML and save again.
 
+    >[!NOTE]
+    >
+    >Tracking cannot be added to an `href` inside an MSO or VML conditional comment, for example on a `v:roundrect` element. In custom code, place the `<a href>` outside the conditional comment so that it wraps both branches.
+
 1. You can personalize your links. [Learn more](url-personalization.md)
 
 1. Save your changes.
@@ -194,6 +198,8 @@ The mirror page URL is not currently available as a documented field in an Adobe
 >* Mirror page links are auto-generated and cannot be edited. They contain all the encrypted personalized data that is required to render the original email. As a result, using personalized attributes with large values may generate lengthy mirror page URLs, which can prevent the link from working in web browsers that have a maximum URLs length.
 >
 >* When creating emails that rely heavily on runtime personalization (e.g., `#each` loops, nested objects, large payload data), mirror page URLs can become excessively large, particularly in API-triggered campaigns that use extensive contextual data from payloads. This can cause HTTP errors (404, 422, 502) in browsers or mail clients. Adobe recommends limiting the breadth and depth of dynamic fields, reducing reliance on complex fragments, and flattening personalization structures to prevent link failures.
+>
+>* In Outlook desktop, a long mirror page link can be truncated and stop working. The link works from Outlook on the web. To shorten the link, reduce the number of personalized attributes used in the email.
 >
 >* In the [proof](../content-management/proofs.md) sent to the test profiles, including proofs sent from journey [Simulation](../building-journeys/simulate-journey.md), the link to the mirror page is not active. It is only active in the final messages.
 
