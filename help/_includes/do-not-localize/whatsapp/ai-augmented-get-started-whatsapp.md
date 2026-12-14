@@ -28,7 +28,7 @@ For complete understanding, this information should be combined with the documen
 
 **Guardrails:**
 
-* The WhatsApp channel in Adobe Journey Optimizer is HIPAA-ready, but third-party vendors are not covered under Adobe's BAA. Customers are responsible for their own compliance and vendor validation.
+* The WhatsApp channel in Adobe Journey Optimizer is HIPAA-ready, but third-party vendors are not covered under Adobe's BAA. Customers are responsible for their own compliance and vendor validation. HIPAA-ready services are the Adobe products designated for use with protected health information (PHI). To process PHI, you need the correct license and a signed Business Associate Agreement (BAA) with Adobe.
 * Automated or predefined response messages are not yet supported in the WhatsApp channel.
 * Starting April 2025, delivery of all marketing template messages to WhatsApp users who have a United States phone number has been temporarily suspended.
 * The native integration functionality does not allow integration with a third-party Business Service Provider (BSP).
@@ -41,7 +41,7 @@ For complete understanding, this information should be combined with the documen
 * Approved Meta templates.
 * Acknowledgment of the WhatsApp content rules before proceeding with integration.
 * Acknowledgment of compliance with Meta Policies before proceeding with integration.
-* Acknowledgment of the 24 Hour conversation limits before proceeding with integration.
+* Acknowledgment of the 24 Hour conversation limits before proceeding with integration: Meta limits the number of unique users that your business can message outside of a customer service window within a moving 24-hour period.
 
 **Terminology:**
 

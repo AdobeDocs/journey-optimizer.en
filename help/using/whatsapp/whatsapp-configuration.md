@@ -203,7 +203,7 @@ Meta allows only one webhook, callback URL, and Verify Token per **WhatsApp Busi
 
     ![](assets/webhook-6.png)
 
-1. In Meta's webhook configuration for the connected WhatsApp Business Account, paste the **Webhook URL** into **Callback URL** and the **Verify Token** into **Verify Token**, then complete the verification. The Verify Token is not your API Token. For Meta's setup and subscription steps, see [Meta documentation](https://developers.meta.com/vr/documentation/unity/ps-webhooks-getting-started/).
+1. In Meta's webhook configuration for the connected WhatsApp Business Account, paste the **Webhook URL** into **Callback URL** and the **Verify Token** into **Verify Token**, then complete the verification. The Verify Token is not your API Token. For Meta's setup and subscription steps, see [Meta documentation](https://developers.facebook.com/documentation/business-messaging/whatsapp/webhooks/overview).
 
 Now that your Webhook is configured, you can create your WhatsApp configuration.
 
@@ -213,7 +213,7 @@ Now that your Webhook is configured, you can create your WhatsApp configuration.
 
     ![](assets/whatsapp-config-1.png)
 
-1. Enter a name and a description (optional) for the configuration, then select the WhatsApp channel.
+1. Enter a name and a description (optional) for the configuration.
 
     >[!NOTE]
     >
@@ -261,7 +261,7 @@ If you encounter an HTTP 500 error when configuring WhatsApp API credentials, fo
 
 1. **Validate business account fields**: Ensure all mandatory fields are correctly filled:
     * **API Token**: Must be a valid Meta access token with appropriate permissions. [Learn more](https://developers.facebook.com/blog/post/2022/12/05/auth-tokens/)
-    * **Business Account ID**: Must match your Meta Business Account ID exactly. [Learn more](https://www.facebook.com/business/help/1181250022022158?id=180505742745347)
+    * **Business Account ID**: Must match your Meta business portfolio ID exactly. [Learn more](https://www.facebook.com/business/help/1181250022022158?id=180505742745347)
 
 1. **Test credentials externally**: Verify your credentials directly with the Meta API to confirm whether the issue is with the credentials or with Journey Optimizer credential handling.
 
