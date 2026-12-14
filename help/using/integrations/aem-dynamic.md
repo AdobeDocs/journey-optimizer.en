@@ -124,7 +124,7 @@ To personalize your text overlay, follow these steps:
 
 1. From the **[!UICONTROL Edit HTML]** menu, access **[!UICONTROL Assets]** then **[!UICONTROL Open asset selector]**.
 
-    You can also simply copy and paste your assets URL.
+    You can also simply copy and paste your asset's URL.
 
 1. Browse through your AEM assets and select the one you want to add to your content.
 
@@ -274,7 +274,7 @@ You can insert your dynamic template directly into your content using the Html c
 
 1. From the **[!UICONTROL Edit HTML]** menu, access **[!UICONTROL Assets]** then **[!UICONTROL Open asset selector]**.
 
-    You can also simply copy and paste your assets URL.
+    You can also simply copy and paste your asset's URL.
 
 1. Adjust the image text parameters as needed to match your asset requirements.
 
