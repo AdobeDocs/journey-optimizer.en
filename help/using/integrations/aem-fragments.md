@@ -69,12 +69,16 @@ When a Content Fragment is published in Adobe Experience Manager, an event is se
 >[!AVAILABILITY]
 >
 >For Healthcare customers, the integration is enabled only upon licensing the Journey Optimizer Healthcare Shield and Adobe Experience Manager Extended Security for Healthcare add-on offerings.
+>
+>Both must be set up the same way: either both are enabled or neither is. If only one is enabled, the Adobe Experience Manager repositories do not appear in the Content Fragment selector.
 
 ## Create and assign a tag in Experience Manager {#create-tag}
 
 >[!IMPORTANT]
 >
 >To enable Journey Optimizer to access Adobe Experience Manager Content Fragments via the Content Fragment Management API, you must first [configure the Dispatcher](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/sites/administering/content-fragments/content-fragments-with-journey-optimizer#dispatcher-configuration){target="_blank"}.
+>
+>Make sure the rewrite rules of your Dispatcher do not rewrite Content Fragment API requests (`/adobe/sites/cf/*`) to site pages. Otherwise, Adobe Experience Manager returns HTML instead of JSON.
 
 Journey Optimizer displays a Content Fragment in the Content Fragment selector only when it carries a tag for your **organization** and **sandbox**. That requirement is deliberate: it keeps unrelated or unapproved Experience Manager content out of Journey Optimizer.
 
@@ -97,6 +101,10 @@ To create the tag in Experience Manager:
     1. Under that organization tag, create a tag for your sandbox, for example, `prod`.
 
     The combined path yields a tag ID such as `ajo-enabled:123A12A123A123A12A@AdobeOrg/prod`.
+
+    >[!NOTE]
+    >
+    >Adobe Experience Manager can change a tag name to lowercase when you create it. Make sure the organization ID in the tag name is in uppercase, as in the example above.
 
 1. To apply it to a Content Fragment, open the Content Fragment in the editor.
 
