@@ -24,7 +24,7 @@ In Journey Optimizer, Coworker works next to what you are doing. Open it from th
 
 >[!AVAILABILITY]
 >
->Coworker in Journey Optimizer is available to all customers who already have access to Coworker.
+>The Coworker panel in Journey Optimizer is available to customers who already have access to the Coworker application.
 
 ## Work with Coworker in Journey Optimizer {#work-with-coworker}
 
