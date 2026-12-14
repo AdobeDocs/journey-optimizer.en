@@ -71,6 +71,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Error involving a URL added to the content when sending the proof or email:** Journey Optimizer complies with the URI syntax (RFC 3986 standard), which disables some special international characters in URLs. URL encode the string as a workaround. For example, if a URL path contains an apostrophe (`'`), use `%27` instead (`https://example.com/nature%27s-miracle` instead of `https://example.com/nature's-miracle`).
 * **Malformed link in the HTML:** tracking cannot be added to it. Correct the link in the HTML and save again.
+* **Link inside an MSO or VML conditional comment:** tracking cannot be added to an `href` inside it, for example on a `v:roundrect` element. In custom code, place the `<a href>` outside the conditional comment so that it wraps both branches.
 * **HTTP errors (404, 422, 502) in browsers or mail clients:** when emails rely heavily on runtime personalization (for example `#each` loops, nested objects, large payload data), mirror page URLs can become excessively large, particularly in API-triggered campaigns that use extensive contextual data from payloads. Adobe recommends limiting the breadth and depth of dynamic fields, reducing reliance on complex fragments, and flattening personalization structures to prevent link failures.
 
 **Examples:**
