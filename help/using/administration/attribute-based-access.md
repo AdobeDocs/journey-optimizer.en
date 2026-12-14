@@ -65,7 +65,7 @@ Note that **[!UICONTROL Roles]**, **[!UICONTROL Policies]**, and **[!UICONTROL P
 
 >[!IMPORTANT]
 >
->>Before managing permissions for a role, create a policy. For more information, refer to [Adobe Experience Platform documentation](https://experienceleague.adobe.com/docs/experience-platform/access-control/abac/permissions-ui/policies.html){target="_blank"}.
+>Before managing permissions for a role, create a policy. For more information, refer to [Adobe Experience Platform documentation](https://experienceleague.adobe.com/docs/experience-platform/access-control/abac/permissions-ui/policies.html){target="_blank"}.
 
 **[!UICONTROL Roles]** are a set of users that share the same permissions, labels, and sandboxes within your organization. Each user belonging to a **[!UICONTROL Role]** is entitled to the Adobe apps and services contained in the product. You can also create your own **[!UICONTROL Roles]** to fine-tune users' access to certain functionalities or objects in the interface.
 

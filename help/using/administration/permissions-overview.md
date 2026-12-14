@@ -83,9 +83,9 @@ User management in [!DNL Journey Optimizer] is based on these key concepts:
 * **Attribute-based access control**: Authorizations to manage data access for specific teams or groups of users. Attribute-based access control enables administrators to control access to specific objects and/or capabilities based on attributes. Attributes can be metadata added to an object, such as a label added to a schema field or segment. An administrator defines access policies that include attributes to manage user access permissions. Learn more about [Attribute-based access management](attribute-based-access.md).
 
 
-## Let's dive deeper
+## Next steps
 
-Now that you have an understanding of access control concepts in **[!DNL Journey Optimizer]**, it's time to dive deeper into these documentation sections to start configuring permissions.
+Now that you have an understanding of access control concepts in **[!DNL Journey Optimizer]**, it is time to dive deeper into these documentation sections to start configuring permissions.
 
 
 <table style="table-layout:fixed"><tr style="border: 0;">
