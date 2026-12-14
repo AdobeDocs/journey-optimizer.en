@@ -67,7 +67,7 @@ Keep the following in mind when using Content Fragments from [!DNL Adobe Experie
 
 ## Troubleshooting {#troubleshooting}
 
-If you encounter issues when working with Adobe Experience Manager Content Fragments in Journey Optimizer, refer to the following common problems and resolutions:
+If you encounter issues when working with Adobe Experience Manager Content Fragments in Journey Optimizer, refer to the following common problems and resolutions. To look up an error code, see [Fragments and AEM content errors](../content-management/fragments-errors.md#aem-fragments).
 
 | Issue | Cause | Resolution |
 |-|-|-|
