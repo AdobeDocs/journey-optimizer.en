@@ -67,6 +67,8 @@ In this example, we will adjust padding and vertical alignment inside a structur
 >[!TIP]
 >
 >When designing email content for Gmail on Android devices, ensure that images and dividers use column padding rather than large, fixed margins. Gmail on Android often renders oversized images and margins incorrectly, causing layout overflow or reduced divider lines. Use a smaller image width or rely on column-based padding for consistent display.
+>
+>To position a button, use the button **[!UICONTROL Margin]** setting rather than the container margin. Container margin on a button can render inconsistently in some email clients, such as Gmail mobile.
 
 ## Manage fragment padding with breadcrumb navigation {#fragment-padding-breadcrumb}
 
