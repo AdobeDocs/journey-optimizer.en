@@ -106,7 +106,7 @@ In the example below, we want to add **[!UICONTROL Permissions]** related to the
 
 1. The **[!UICONTROL Resources]** menu displays the list of resources that apply to the **[!UICONTROL Experience Cloud - Platform powered applications]** product. Drag and drop resources to assign permissions.
 
-    From the **[!UICONTROL Journeys]** resource drop-down, we choose here the Publish journey **[!UICONTROL Permission]**.
+    From the **[!UICONTROL Journeys]** resource drop-down, we choose here the Publish journeys **[!UICONTROL Permission]**.
 
     ![](assets/do-not-localize/access_control_14.png)
 
