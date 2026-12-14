@@ -35,6 +35,8 @@ level_v2:
 
 It is recommended to create a text version of your email body, which is used when HTML content cannot be displayed.
 
+Both versions are sent in the same message, and the email client decides which one to display. For example, Outlook displays the HTML version when both are present, so the plain text version is shown only by clients or users that do not display HTML.
+
 From a security standpoint, offering a plain text version is important because HTML emails can carry risks such as malicious scripts, tracking pixels, or phishing attempts that rely on rich formatting and links. Plain text reduces the attack surface and is often preferred by security-conscious recipients or corporate email systems that restrict or strip HTML. Providing both versions lets recipients choose the format that fits their security and privacy requirements.
 
 ## Access the default text version {#plain-text-default}
