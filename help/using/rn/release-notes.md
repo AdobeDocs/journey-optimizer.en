@@ -80,6 +80,14 @@ Each month, [!DNL Adobe Journey Optimizer] delivers usability improvements to ma
 </tbody>
 </table>
 
+### Campaigns {#dec-26-orchestrated-campaigns}
+
+* **Wait for data in orchestrated campaigns** - In orchestrated campaigns, the **Wait** activity offers a new **Query** type. The campaign waits until the result of a query meets a success condition, for example until data loaded by an external process is available. If the condition isn't met in time, the campaign continues through a dedicated **Timeout** transition. [Learn more](../orchestrated/activities/wait.md#query)
+
+  This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.
+
+  Availability date: December 1, 2026
+
 ### Integrations {#dec-26-integrations}
 
 * **Vibes mobile passes integration** - You can now integrate Vibes with Journey Optimizer to deliver mobile passes for Apple Wallet and Google Wallet. Send pass installation links, and use custom channels to deliver personalized pass updates and wallet messages. [Learn more](../integrations/vendor-integration.md#vibes)
