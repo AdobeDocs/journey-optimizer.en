@@ -196,4 +196,3 @@ Each month, [!DNL Adobe Journey Optimizer] delivers usability improvements to ma
   This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative. 
 
   Availability date: November 5, 2026
-
