@@ -58,6 +58,8 @@ Follow these steps to configure the **Enrichment** activity:
     * [Single enrichment attribute](#single-attribute)
     * [Collection link](#collection-link)
 
+    For a single enrichment attribute, you can also select the **[!UICONTROL Group]** option in the attribute properties, under **[!UICONTROL Alias]**, to group the results by this attribute (Limited Availability). [Learn more about grouped enrichment data](build-audience.md#extended-data-enrichment)
+
     ![](../assets/enrichment-1.png)
 
 

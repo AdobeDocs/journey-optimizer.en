@@ -100,6 +100,12 @@ Each month, [!DNL Adobe Journey Optimizer] delivers usability improvements to ma
 
   Availability date: December 1, 2026
 
+* **Extended data enrichment in orchestrated campaigns** - In orchestrated campaigns, you can now add enrichment data directly in the **Build audience** activity, and group the results by an attribute with the new **Group** option. This lets you aggregate data at a level other than the targeting dimension, for example one row per household or per product category. You can also add a **Build audience** activity after another activity to filter its inbound population. [Learn more](../orchestrated/activities/build-audience.md#extended-data-enrichment)
+
+  This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.
+
+  Availability date: December 1, 2026
+
 ### Integrations {#dec-26-integrations}
 
 * **Vibes mobile passes integration** - You can now integrate Vibes with Journey Optimizer to deliver mobile passes for Apple Wallet and Google Wallet. Send pass installation links, and use custom channels to deliver personalized pass updates and wallet messages. [Learn more](../integrations/vendor-integration.md#vibes)
