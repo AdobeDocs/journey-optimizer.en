@@ -116,3 +116,4 @@ The following example uses the **[!UICONTROL Query]** type (Limited Availability
 >Once an activity is connected to the **[!UICONTROL Timeout]** transition, you can't change the Wait type. To change it, first remove the activities connected to this transition.
 
 {{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-activities-wait.md}}
+

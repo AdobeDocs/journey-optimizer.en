@@ -91,13 +91,13 @@ When accessing the instance, your user sees a specific view depending on the ass
 
 For built-in or custom **[!UICONTROL Roles]**, you can decide at any time to add or delete permissions.
 
-In the example below, we want to add **[!UICONTROL Permissions]** related to the **[!UICONTROL Journeys]** resource for users assigned to the Journey viewer **[!UICONTROL Role]**. The users will then be able to publish journeys.
+In the example below, we want to add **[!UICONTROL Permissions]** related to the **[!UICONTROL Journeys]** resource for users assigned to the Journey Viewer **[!UICONTROL Role]**. The users will then be able to publish journeys.
 
 >[!IMPORTANT]
 >
 >Changes made to a built-in or custom role will affect all users assigned to that role.
 
-1. To edit a role in the [!DNL Permissions] product, navigate to the **[!UICONTROL Roles]** tab and select the desired role, here the Journey viewer **[!UICONTROL Role]**.
+1. To edit a role in the [!DNL Permissions] product, navigate to the **[!UICONTROL Roles]** tab and select the desired role, here the Journey Viewer **[!UICONTROL Role]**.
     ![](assets/do-not-localize/access_control_5.png)
 
 1. From your **[!UICONTROL Role]** dashboard, click **[!UICONTROL Edit]**.
@@ -106,7 +106,7 @@ In the example below, we want to add **[!UICONTROL Permissions]** related to the
 
 1. The **[!UICONTROL Resources]** menu displays the list of resources that apply to the **[!UICONTROL Experience Cloud - Platform powered applications]** product. Drag and drop resources to assign permissions.
 
-    From the **[!UICONTROL Journeys]** resource drop-down, we choose here the Publish journey **[!UICONTROL Permission]**.
+    From the **[!UICONTROL Journeys]** resource drop-down, we choose here the Publish journeys **[!UICONTROL Permission]**.
 
     ![](assets/do-not-localize/access_control_14.png)
 
@@ -126,7 +126,7 @@ In this example, we create a role named **Journeys read-only**, where we grant r
 
 To create our **Journeys read-only** **[!UICONTROL Role]**:
 
-1. To assign a role to a user in the [!DNL Permissions] product, navigate to the **[!UICONTROL Roles]** tab and click **[!UICONTROL Create role]**.
+1. To create a role in the [!DNL Permissions] product, navigate to the **[!UICONTROL Roles]** tab and click **[!UICONTROL Create role]**.
 
     ![](assets/do-not-localize/access_control_9.png)
 
