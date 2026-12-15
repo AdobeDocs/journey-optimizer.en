@@ -52,13 +52,15 @@ Browse the tabs below to learn how to add a LINE message in a campaign or a jour
 
 >[!TAB Add a LINE message to a Journey]
 
-1. Open your journey then drag and drop a **LINE** activity from the **Actions** section of the palette.
+1. Open your journey, then drag and drop an **[!UICONTROL Action]** activity from the **[!UICONTROL Actions]** section of the palette. Learn more about the [Action activity](../building-journeys/journey-action.md).
+
+1. Select **[!UICONTROL LINE]** as the action type.
 
     ![](assets/jo-line-1.png)
 
 1. Provide basic information on your message (label, description, category), then choose the message configuration to use.
 
-    For more information on how to configure a journey, refer to [this page](../building-journeys/journey-gs.md)
+    For more information on how to configure a journey, refer to [this page](../building-journeys/journey-gs.md).
 
     The **[!UICONTROL configuration]** field is pre-filled, by default, with the last configuration used for that channel by the user.
 
@@ -68,7 +70,7 @@ You can now start designing the content of your LINE message from the **[!UICONT
 
 1. Access the **[!UICONTROL Campaigns]** menu, then click **[!UICONTROL Create campaign]**.
 
-1. Select the type of campaign that you want to execute
+1. Select the type of campaign that you want to execute:
 
     * **Scheduled - Marketing**: execute the campaign immediately or on a specified date. Scheduled campaigns are aimed at sending marketing messages. They are configured and executed from the user interface.
 
@@ -86,24 +88,24 @@ You can now start designing the content of your LINE message from the **[!UICONT
 
     ![](assets/campaign-line-1.png)
 
-1. Click **[!UICONTROL Create experiment]** to start configuring your content experiment and create treatments to measure their performance and identify the best option for your target audience. [Learn more](../content-management/content-experiment.md)
+1. Click **[!UICONTROL Create experiment]** to start configuring your content experiment and create treatments to measure their performance and identify the best option for your target audience. [Learn more](../content-management/content-experiment.md).
 
 1. In the **[!UICONTROL Actions tracking]** section, specify if you want to track clicks on links in your LINE message.
 
 1. Campaigns are designed to be executed on a specific date or on a recurring frequency. Learn how to configure the **[!UICONTROL Schedule]** of your campaign in [this section](../campaigns/create-campaign.md#schedule). 
 
-1. From the **[!UICONTROL Action triggers]** menu, choose the **[!UICONTROL Frequency]** of your LINE message:
+1. From the **[!UICONTROL Action triggers]** menu, choose the **[!UICONTROL Frequency]** of your LINE message. [Learn more](../campaigns/campaign-schedule.md)
 
     * Once
     * Daily
     * Weekly
-    * Month
+    * Monthly
     
 You can now start designing the content of your LINE message from the **[!UICONTROL Edit content]** button, as detailed below.
 
 >[!ENDTABS]
 
-## Define your LINE content{#line-content}
+## Define your LINE content {#line-content}
 
 Adobe Journey Optimizer supports the following message types for LINE:
 
@@ -123,14 +125,18 @@ To configure your LINE content, follow the steps below.
 
 1. Click **[!UICONTROL Edit code]** to edit JSON content.
 
+    ![](assets/campaign-line-2.png)
+
 1. Use the personalization editor to define content, add personalization and dynamic content. You can use any attribute, such as the profile name or city for example. You can also define conditional rules. Browse to the following pages to learn more about [personalization](../personalization/personalize.md) and [dynamic content](../personalization/get-started-dynamic-content.md) in the personalization editor.
 
-1. Click **[!UICONTROL Save]** and check your message in the preview.
+1. Click **[!UICONTROL Save and close]** and check your message in the preview.
+
+    ![](assets/campaign-line-3.png)
 
 1. Use **[!UICONTROL Simulate content]** to preview your LINE message content and personalized content. [Learn more](send-line.md)
 
-Once you have performed your tests and validated the content, you can send your LINE message to your audience. These steps are detailed in [this page](send-line.md)
+Once you have performed your tests and validated the content, you can send your LINE message to your audience. These steps are detailed in [this page](send-line.md).
 
-Once sent, you can measure the impact of your LINE within the Campaign or Journey reports. For more on reporting, refer to [this section](../reports/campaign-global-report-cja.md).
+Once sent, you can measure the impact of your LINE message within the Campaign or Journey reports. For more on reporting, refer to [this section](../reports/campaign-global-report-cja.md).
 
 {{$include /help/_includes/do-not-localize/line/ai-augmented-create-line.md}}

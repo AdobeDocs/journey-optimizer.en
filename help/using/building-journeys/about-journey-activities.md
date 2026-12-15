@@ -139,13 +139,13 @@ In some particular contexts, you can override the values of these parameters for
 
 >[!NOTE]
 >
->If the advanced parameters are hidden, click the **[!UICONTROL Show read-only fields]** button
+>If the advanced parameters are hidden, click the **[!UICONTROL Show read-only fields]** button.
 >
 >![Show read-only fields icon in the journey activity properties](assets/journey-show-read-only-fields.png){width=60%}
 
 ### Add an alternative path
 
-When an error occurs in an action or a condition, the journey of an individual stops. The only way to make it continue is to check the box **[!UICONTROL Add an alternative path in case of a timeout or an error]**. See [this section](../building-journeys/using-the-journey-designer.md#paths)
+When an error occurs in an action or a condition, the journey of an individual stops. The only way to make it continue is to check the box **[!UICONTROL Add an alternative path in case of a timeout or an error]**. See [this section](../building-journeys/using-the-journey-designer.md#paths).
 
 ![Add an alternative path option in the Condition activity properties](assets/journey42.png)
 

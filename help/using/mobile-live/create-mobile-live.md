@@ -101,7 +101,7 @@ For iOS, place personalization and lifecycle fields in the APNs `aps` object. En
 
 **Unitary use cases (API-triggered Transactional campaign)**
 
-This payload example is for individual campaigns using **API-triggered Transactional** campaign type. Note that most of the fields from the following payload example are mandatory, only `requestId`, `dismissal-date` and `alert` are optional.
+This payload example is for individual campaigns using **API-triggered Transactional** campaign type. Note that most of the fields from the following payload example are mandatory, only `requestId` and `alert` are optional. The `dismissal-date` field is required only for `end` events.
 
 +++ View sample payload
 
@@ -119,7 +119,7 @@ This payload example is for individual campaigns using **API-triggered Transacti
                     "aps": {
                         "content-available": 1,
                         "timestamp": 1756984054,              // current epoch time
-                        "dismissal-date": 1756984084,         // optional – auto remove when event="end"
+                        "dismissal-date": 1756984084,         // required only when event="end" – auto remove
                         "event": "update",                    // start | update | end
 
                         // Fields from FoodDeliveryLiveActivityAttributes
@@ -361,7 +361,7 @@ Set `topic_name` to the FCM topic that users' devices subscribe to. Send all upd
 >
 > `executionMetadata` is only available for **API-triggered Transactional** campaigns.
 
-Attach your own **custom data** to a profile, such as an order ID, loyalty tier, or region code, using the optional `executionMetadata` field. Journey Optimizer stores this data alongside the execution so you can retrieve it later from your **Live activity feedback dataset** and match delivery results to your own business records.
+Attach your own **custom data** to a profile, such as an order ID, loyalty tier, or region code, using the optional `executionMetadata` field. Journey Optimizer stores this data alongside the execution so you can retrieve it later from your **AJO Message Feedback Event Dataset** and match delivery results to your own business records.
 
 To send this data via the API, see the [Messaging API reference for the `executionMetadata` field](https://developer.adobe.com/journey-optimizer-apis/references/messaging#operation/postIMUnitaryMessageExecution!path=recipients/0/executionMetadata&t=request). To read the values back on the device, see the [Mobile SDK guide on receiving execution metadata from the API trigger](https://developer.adobe.com/client-sdks/edge/adobe-journey-optimizer/live-activities/tutorial#receiving-execution-metadata-from-the-api-trigger).
 
@@ -375,7 +375,7 @@ To add custom data with execution metadata:
 
 +++ iOS JSON example
 
-In this example, `orderId`, `tier`, `restaurant`, and `region` are your own values. After the Live activity is triggered, you can read them back from the feedback dataset to link the delivery to your order record.
+In this example, `orderId`, `tier`, `restaurant`, and `region` are your own values. After the Live activity is triggered, you can read them back from the dataset to link the delivery to your order record.
 
 ```json
 {
@@ -428,12 +428,12 @@ In this example, `orderId`, `tier`, `restaurant`, and `region` are your own valu
 
 >[!NOTE]
 >
->Retrieve execution metadata on Android the same way as on iOS: from `message.feedback` events in the AJO Message Feedback dataset. For query examples, see the **Advanced: Debugging via dataset queries** section.
+>Retrieve execution metadata on Android the same way as on iOS: from `message.feedback` events in the **AJO Message Feedback Event Dataset**. For query examples, see [Advanced: Debugging via dataset queries](troubleshoot-mobile-live.md#advanced-debugging-via-dataset-queries).
 >
 >Android uses the open-source Adobe Experience Platform (AEP) Messaging extension for the Mobile SDK.
 
 
-In this example, `seat` and `type` are custom metadata fields containing your booking details. After triggering the Live activity, retrieve these values from the Live activity feedback dataset to associate the delivery results with your booking record.
+In this example, `seat` and `type` are custom metadata fields containing your booking details. After triggering the Live activity, retrieve these values from the **AJO Message Feedback Event Dataset** to associate the delivery results with your booking record.
 
 ```json
 {

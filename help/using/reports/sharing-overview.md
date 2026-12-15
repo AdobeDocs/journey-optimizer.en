@@ -54,7 +54,7 @@ In addition to [real-time reports](live-report.md) and built-in [reporting capab
 
 >[!NOTE]
 >
->This feature is activated by default on all instances for journey steps events. You cannot modify or update the schemas and datasets that have been created during provisioning for step events. By default, these schemas and datasets are in read-only mode.
+>This feature is activated by default on all instances for journey step events. You cannot modify or update the schemas and datasets that have been created during provisioning for step events. By default, these schemas and datasets are in read-only mode.
 
 For example, you have set up a journey that sends multiple emails. This capability allows you to combine [!DNL Journey Optimizer] data with downstream event data like how many conversions occurred, how much engagement happened on the website, or how many transactions happened in the store. The journey information can be combined with data on Adobe Experience Platform, either from other digital properties or from offline properties to give a more comprehensive view of performance.
 
@@ -109,3 +109,5 @@ The general workflow is:
 * To use this dataset in [!DNL Customer Journey Analytics], for cross-channel journey analysis, refer to [Customer Journey Analytics documentation](https://experienceleague.adobe.com/docs/analytics-platform/using/cja-usecases/cross-channel.html){target="_blank"}.
 
 ➡️ [Work with Customer Journey Analytics](cja-ajo.md){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-sharing-overview.md}}

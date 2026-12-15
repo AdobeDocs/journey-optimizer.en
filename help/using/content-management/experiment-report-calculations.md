@@ -133,3 +133,5 @@ When more than two variants are present, the Bonferonni correction is applied to
 ## Best performing arm
 
 When an experiment is declared conclusive, the best performing arm is displayed. This is the arm with the best performance (highest mean or conversion rate), among the Set that includes the control, and all arms that have a `p`-value that is below the Bonferonni threshold.
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-experiment-report-calculations.md}}

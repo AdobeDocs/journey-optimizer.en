@@ -40,7 +40,7 @@ In the personalization editor interface, you can select, arrange, customize and 
 
 ## Where can I add personalization {#where}
 
-You can add personalization in **[!DNL Journey Optimizer]** in every fields with the ![add personalization icon](assets/do-not-localize/add-perso-icon.svg) icon. Expand the sections below for more details.
+You can add personalization in **[!DNL Journey Optimizer]** in every field with the ![add personalization icon](assets/do-not-localize/add-perso-icon.svg) icon. Expand the sections below for more details.
 
 +++Messages
 
@@ -91,7 +91,7 @@ The navigation pane lets you select the source for personalization. Available so
 * **[!UICONTROL Profile attributes]** : lists all the references associated to the profile schema described in [Adobe Experience Platform Data Model (XDM) documentation](https://experienceleague.adobe.com/docs/experience-platform/xdm/home.html){target="_blank"}.
 * **[!UICONTROL Target attributes]** : This folder is specific to Orchestrated campaigns. It contains attributes calculated directly within the campaign canvas. [Learn how to add personalization in Orchestrated campaigns](../orchestrated/add-personalization.md)
 * **[!UICONTROL Audiences]** : lists all the audiences created in Adobe Experience Platform Segmentation service. Learn more in the [Adobe Experience Platform Segmentation documentation](https://experienceleague.adobe.com/docs/experience-platform/segmentation/home.html){target="_blank"}.
-* **[!UICONTROL Offer decisions]** : lists all the offers associated to a specific placement. Select the placement then insert the offers in your content. For a complete documentation on how to manage offers, refer to [this section](../offers/get-started/starting-offer-decisioning.md).
+* **[!UICONTROL Offer decisions]** : lists all the offers associated to a specific placement. Select the placement then insert the offers in your content. For complete documentation on how to manage offers, refer to [this section](../offers/get-started/starting-offer-decisioning.md).
 * **[!UICONTROL Contextual attributes]** : when a channel action activity (Email, push, mobile) is used in a journey or campaign, contextual attributes related to events and properties are available for personalization. An example of personalization leveraging contextual attributes is presented in [this section](personalization-use-case.md). Additionally, custom action responses can be used for personalization. [Learn how to use custom action responses in native channels](../action/action-response.md#response-in-channels).
 
 >[!NOTE]
@@ -144,7 +144,7 @@ Available options are:
 1. **[!UICONTROL Word wrap]**: Enables or disables word wrapping, allowing long expressions to be displayed on a single line or wrapped within the editor. Options include:
     * **Off** (Default) - No word wrapping. Long lines extend beyond the editor view and require horizontal scrolling.
     * **On** - Wraps lines at the width of the editor.
-    * **Word wrap column** - Wraps lines when a line characters reach 80 characters.
+    * **Word wrap column** - Wraps lines when a line reaches 80 characters.
     * **Bounded** - Wraps lines at either the editor width or at 80 characters, whichever is smaller.
 1. **[!UICONTROL Pills]**: Display attributes as compact "pills" to improve readability by hiding long attribute paths. Click on an attribute to display its full path.
 
@@ -158,11 +158,11 @@ In the navigation pane, additional features are available to help you build your
 
 * **[!UICONTROL Helper functions]** - Helper functions allow you to perform operations on data, such as calculations, data formatting or conversions, conditions, and manipulate them in the context of personalization. [Learn more about available helper functions](functions/functions.md)
 
-* **[!UICONTROL Favorites]** - Attributes that you have added to favorites display in this list. This allows you to quickly access to your most frequency used items. To add an attribute to your favorites, click the ellipsis menu and choose **[!UICONTROL Add to favorites]**.
+* **[!UICONTROL Favorites]** - Attributes that you have added to favorites display in this list. This allows you to quickly access your most frequently used items. To add an attribute to your favorites, click the ellipsis menu and choose **[!UICONTROL Add to favorites]**.
 
 * **[!UICONTROL Conditions]** - Leverage conditional rules created in the library to add dynamic content into your messages. This allows you to create multiple variants of your message based on conditions. [Learn how to create dynamic content](../personalization/get-started-dynamic-content.md)
 
-* **[!UICONTROL Fragments]** - Leverage expression fragments that have been created or saved to the current sandbox. A fragment is a reusable component that can be referenced across [!DNL Journey Optimizer] campaigns and journeys. This functionality allows to prebuild multiple custom content blocks that can be used by marketing users to quickly assemble contents in an improved design process. [Learn how to use expression fragments for personalization](../personalization/use-expression-fragments.md)
+* **[!UICONTROL Fragments]** - Leverage expression fragments that have been created or saved to the current sandbox. A fragment is a reusable component that can be referenced across [!DNL Journey Optimizer] campaigns and journeys. This functionality allows you to prebuild multiple custom content blocks that can be used by marketing users to quickly assemble contents in an improved design process. [Learn how to use expression fragments for personalization](../personalization/use-expression-fragments.md)
 
 >[!TIP]
 >
@@ -196,7 +196,7 @@ In this case **firstName1** is not defined as attribute in the profile schema:
 
 * **Type mismatch for variable "XYZ". Expected array. Found string.**
 
- When trying to iterate over a string instead of array.
+ When trying to iterate over a string instead of an array.
  
  In this case **product** is not an array:
 

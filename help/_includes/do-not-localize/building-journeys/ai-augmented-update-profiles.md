@@ -51,4 +51,16 @@ For complete understanding, this information should be combined with the documen
 * **Q: How many fields can I update in a single Update Profile action?** — Up to five field/value pairs can be configured in a single activity using the "Update another field" button.
 * **Q: Do profile updates apply in test mode?** — Yes, in test mode the updates take effect immediately on the test profile and are not simulated.
 
+**Personas:**
+
+* **marketer:** Can drop the Update Profile activity from the Action section of the palette into the canvas, then select a schema, a field and a dataset. Can select a field from a data source or from the incoming event as the value, using the simple expression editor. Can select Advanced mode to define a specific value or leverage advanced functions. Can select Update another field to add up to five field/value pairs in a single Update Profile action. The page states that the action only updates existing fields and only supports simple field types (string, number, boolean). Where: "Configure the update profile activity".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** In the Action section of the palette, drop the Update Profile activity into the canvas.
+* **Success check:** In test mode, profile updates take effect immediately on the test profile and are not simulated.
+* **Previous:** Start designing the journey before configuring the Update Profile activity: [Create your first journey](/help/using/building-journeys/journey-gs.md)
+* **Next:** Define a specific value or leverage advanced functions for the field value: [Advanced mode](/help/using/building-journeys/expression/expressionadvanced.md); Test the profile update in test mode, where updates take effect immediately on the test profile: [test mode](/help/using/building-journeys/testing-the-journey.md)
+
 +++

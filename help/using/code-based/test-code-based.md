@@ -149,3 +149,5 @@ When building code-based experiences for web pages or mobile apps, you can previ
    <!--When creating a content experiment, you need to select a given treatment and click the **[!UICONTROL Simulate content]** button to obtain the link corresponding to that treatment, then select another treatment, click the **[!UICONTROL Simulate content]** button to obtain a new preview link, and so on.-->
 
     When updating the content, or selecting a different test profile or treatment, the preview link is automatically refreshed. You can copy the link into different browser tabs, and compare the experiences.
+
+{{$include /help/_includes/do-not-localize/code-based/ai-augmented-test-code-based.md}}

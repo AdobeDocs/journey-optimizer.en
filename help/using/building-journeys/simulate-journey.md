@@ -26,6 +26,8 @@ subfeature_v2:
 
 Use **[!UICONTROL Simulation]** to validate your journey with **simulated users** before you publish. This page walks you through **[!UICONTROL Quick simulation]** and **[!UICONTROL Manual simulation]**, creating and sending simulated users, triggering unitary events when your journey needs them, and reviewing the **[!UICONTROL Results]** log.
 
+**[!UICONTROL Simulation]** is available in production sandboxes only. In non-production sandboxes, use [!UICONTROL Test mode]. [Learn more](testing-the-journey.md#activate-the-test-mode)
+
 For required permissions, see [Required permissions](simulate-journey-gs.md#required-permissions).
 
 Before entering **[!UICONTROL Simulation]**, click **[!UICONTROL Validate]** in the journey header. Resolve any errors in the Alerts panel and validate again before continuing. Validation checks configuration and is separate from simulation. [Learn about journey validation](publish-journey.md#validate).
@@ -38,9 +40,9 @@ Not sure Simulation is the right method for you? [Compare all three validation o
 
 After activation, batch journeys with read audience entry offer two ways to run a simulation:
 
-* **[!UICONTROL Quick simulation]** runs end-to-end with generated users, generated event values, and default test settings, powered by the Journey Agent. It is a quick way to simulate a journey end to end with minimal intervention. Quick simulation starts as soon as you select this option. [Watch the Quick simulation video](simulate-journey-gs.md#video)
+* **[!UICONTROL Quick simulation]** runs end-to-end with generated users, generated event values, and default test settings, powered by the AI. It is a quick way to simulate a journey end to end with minimal intervention. Quick simulation starts as soon as you select this option. [Watch the Quick simulation video](simulate-journey-gs.md#video)
 
-* **[!UICONTROL Manual simulation]** lets you run a simulation step by step, manually. Create simulated users (manually or with the Journey Agent), trigger them into the journey, define event payloads (manually or with the Journey Agent), and override waits.
+* **[!UICONTROL Manual simulation]** lets you run a simulation step by step, manually. Create simulated users (manually or with Coworker), trigger them into the journey, define event payloads (manually or with Coworker), and override waits.
 
 ![Simulation settings panel with Quick simulation and Manual simulation options next to the journey canvas](assets/quick-simulation-1.png)
 
@@ -65,7 +67,7 @@ On any journey in **[!UICONTROL Simulation]**, **[!UICONTROL Quick simulation]**
 
     ![Quick Simulation Update values step with wait time override and proof email, phone and push token fields](assets/quick-simulation-3.png)
 
-1. The Journey Agent generates a set of simulated users from the journey definition.
+1. AI generates a set of simulated users from the journey definition.
 
     For journeys with an Email, Mobile message, or Push node, the Agent prompts you to confirm the email address, phone number, or push token to use. Simulated users are generated using those values. Once done, click **[!UICONTROL Generate]**.
 
@@ -124,6 +126,8 @@ If your journey uses an external audience, for example a CSV or Federated Audien
     1. Enter a **[!UICONTROL Display name]**, **[!UICONTROL Identity namespace]** and **[!UICONTROL Description]** to identify this simulated user. 
             
         ![Create Simulated Users form with display name, identity namespace, description, and Union schema attributes](assets/simulate-form.png)
+
+        A simulated user requires an **[!UICONTROL Identity namespace]** and an identity value, and this combination must be unique.
 
     1. Then, select the attributes from the Union schema that you want to populate for this user. Note that only the attributes used in the current journey, for example in expressions or personalization, are available here. 
     
@@ -184,6 +188,9 @@ If your journey uses an external audience, for example a CSV or Federated Audien
 1. The simulated users you created appear in the **[!UICONTROL Test users]** list. For each entry, select one of the following:
 
     * ![Edit icon](assets/do-not-localize/Smock_Edit_18_N.svg): Update the simulated user's details.
+
+        If another operation modified the simulated user in the meantime, refresh and try again.
+
     * ![Send icon](assets/do-not-localize/Smock_Send_18_N.svg): Run the simulation for this simulated user only.
         
         This option is not available for journeys starting with an Event, as the simulated user entrance is triggered by the event being sent. [Learn more](#firing-events)
@@ -229,14 +236,14 @@ If your journey includes one or more unitary events, you can trigger them while 
 
 1. To apply the same change to every user in the list, use the **[!UICONTROL Manage events]** option to:
 
-    * **[!UICONTROL Generate event values]** to let the Journey Agent generate all payloads using AI. When values are generated, the user is marked **[!UICONTROL Ready to send]**.
+    * **[!UICONTROL Generate event values]** to let AI generate all payloads using AI. When values are generated, the user is marked **[!UICONTROL Ready to send]**.
     * **[!UICONTROL Edit event data]** to change the payload for every simulated user in the list.
 
     ![Manage events menu in Test events with Generate with AI and Edit all options](assets/simulate-9-2.png)
 
 1. Configure the event payload for each user by clicking the ![Edit event](assets/do-not-localize/Smock_Edit_18_N.svg) beside a user to:
 
-    * **[!UICONTROL Generate event values]** to let the Journey Agent generate the payload using AI. When values are generated, the user is marked **[!UICONTROL Ready to send]**.
+    * **[!UICONTROL Generate event values]** to let AI generate the payload using AI. When values are generated, the user is marked **[!UICONTROL Ready to send]**.
     * **[!UICONTROL Edit event data]** to change the payload for that simulated user only.
 
     ![Per-user menu in Test events with Generate event values and Edit event data options](assets/simulate-8-2.png)

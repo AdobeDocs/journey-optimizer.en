@@ -40,6 +40,10 @@ level_v2:
 
 >[!ENDSHADEBOX]
 
+>[!NOTE]
+>
+>Allowed IPs cannot be managed for subdomains used for [public landing pages](../landing-pages/lp-anonymous.md). This feature is currently not supported for these subdomains.
+
 Organizations with strict network security requirements — such as those in the financial sector — can mandate that all requests to links hosted by [!DNL Adobe Journey Optimizer] must flow through a customer-managed **Web Application Firewall** (WAF) before reaching the Adobe network. Any request that bypasses the firewall must be rejected.
 
 [!DNL Journey Optimizer] lets administrators configure, per delegated subdomain, the public egress IPs of their WAF. Once set, only traffic originating from those IPs can reach the corresponding subdomain. All other inbound requests — including direct requests that bypass the firewall — are rejected.
@@ -85,7 +89,7 @@ Always confirm the exact egress IPs with your security team before saving, and t
 
 >[!NOTE]
 >
->To access and manage the IP allowed list, you must have the **[!UICONTROL View Allowed IPs]** and **[!UICONTROL Manage Allowed IPs]** permission. [Learn more](../administration/ootb-permissions.md)
+>To access and manage the IP allowed list, you must have the **[!UICONTROL View Allowed IPs]** and **[!UICONTROL Manage Allowed IPs]** permissions. [Learn more](../administration/ootb-permissions.md)
 
 To access the list of subdomains for which you have allowed the IPs of your Web Application Firewall, go to **[!UICONTROL Administration]** > **[!UICONTROL Channels]** > **[!UICONTROL General Settings]**, and select **[!UICONTROL Allowed list - IPs]**.
 
@@ -160,3 +164,5 @@ A confirmation pop-up opens. Type the exact subdomain name to confirm, then clic
 >Upon confirming, this action removes all allowed IPs for the subdomain you entered. Inbound traffic will once again be accepted from any source, including requests that bypass your Web Application Firewall. This cannot be undone — IPs must be re-entered to restore the restriction.
 
 After removing all IPs, the subdomain no longer appears in the inventory. You can reconfigure it at any time by adding IPs again for this subdomain.
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-waf-ip-allowlist.md}}

@@ -9,51 +9,94 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to configure, use, and undelegate the subdomains used to build landing page URLs, either by reusing a subdomain already delegated to Adobe or by delegating a new one.
+* **TL;DR:** This page explains how to set up the subdomains used for your landing pages in Journey Optimizer, by using a subdomain already delegated to Adobe or by configuring a new one, and how to migrate a landing page subdomain to Cloudflare or undelegate it.
 
-**Intents**
+**Intents:**
 
-* Reuse a subdomain already delegated to Adobe for landing pages.
-* Configure a new subdomain for landing pages by generating a matching DNS record.
-* Identify which subdomain prefixes are reserved or restricted before submitting a configuration.
-* Check the delegation status of a landing page subdomain.
-* Configure a WAF IP allowlist for a delegated landing page subdomain.
-* Undelegate a landing page subdomain that is no longer needed.
+* Use a subdomain that is already delegated to Adobe as a landing page subdomain, by selecting Use delegated domain from the Configuration type section.
+* Configure a new landing page subdomain by selecting Add your own domain from the Configuration type section and generating the matching DNS record in your domain-hosting solution.
+* Follow the status of a landing page subdomain until it gets the Success status and is ready to be used to create landing page presets.
+* Request the migration of a landing page subdomain to Cloudflare and, for a subdomain delegated using the CNAME method, create or update the DNS records that Adobe provides on your hosting platform.
+* Undelegate a landing page subdomain.
 
-**Glossary**
+**Glossary:**
 
-* **Landing page subdomain:** the subdomain used to build a landing page URL, either reused from an existing Adobe delegation or newly delegated for that purpose.
-* **Prefix:** the alphanumeric and hyphen string entered by the user that displays in the landing page URL, combined with the selected subdomain.
-* **Delegated subdomain** *(product-specific)*: a subdomain already delegated to Adobe that can be reused as a landing page subdomain.
-* **Landing page preset:** the configuration object that requires a landing page subdomain to be set up beforehand, from which its subdomain name is picked.
+* **Landing page subdomain** *(product-specific)*: A subdomain that defines your landing page URLs. You need it to create landing page presets.
+* **Prefix** *(product-specific)*: The text that displays in your landing page URL, entered when you use a subdomain already delegated to Adobe.
+* **Processing** *(product-specific)*: The status of a landing page subdomain once it is submitted, while Adobe performs the required checks.
+* **Success** *(product-specific)*: The status a landing page subdomain gets once the checks are successful. The subdomain is then ready to be used to create landing page presets.
+* **Cloudflare**: Provides edge caching and security, for faster page delivery and improved resilience against high-volume traffic and DDoS attacks.
+* **Allowed IPs**: Once a landing page subdomain is delegated, managing allowed IPs lets you enforce that all inbound traffic to that subdomain flows exclusively through your Web Application Firewall.
 
-**Guardrails**
+**Guardrails:**
 
-* Journey Optimizer allows you to delegate up to 10 subdomains in total, combining email, landing page, and web channels; depending on your license contract you may be able to delegate up to 3000 subdomains.
-* The **[!UICONTROL Manage Landing Page Subdomains]** permission on the production sandbox is required to access and edit landing page subdomains.
-* Landing page subdomain configuration is common to all environments; any modification to a landing page subdomain also impacts the production sandboxes.
-* Only alphanumeric characters and hyphens are allowed in the prefix.
-* The `cdn` and `data` prefixes cannot be used, as they are reserved for internal use.
-* The `dmarc` and `spf` prefixes should also be avoided (recommended).
-* A subdomain that is already used as a landing page subdomain cannot be selected again.
-* Multiple delegated subdomains of the same parent domain cannot be used for landing pages; however, multi-level subdomains of an already-used parent domain are supported.
-* Capital letters are not allowed in subdomains.
-* After submission, required checks can take up to 4 hours before the subdomain is ready for use.
+* For the prefix of a subdomain already delegated to Adobe, only alphanumeric characters and hyphens are allowed.
+* Do not use `cdn` or `data` prefixes, as these are reserved for internal use. Other restricted or reserved prefixes such as `dmarc` or `spf` should also be avoided.
+* When you use a subdomain already delegated to Adobe, you cannot select a subdomain that is already used as a landing page subdomain.
+* When you configure a new subdomain, you cannot use an existing landing page subdomain.
+* You cannot use multiple delegated subdomains of the same parent domain for your landing pages. Multi-level subdomains are supported for landing pages.
+* Capital letters are not allowed in subdomains when you configure a new landing page subdomain.
+* Delegating an invalid subdomain to Adobe is not allowed. Make sure you enter a valid subdomain which is owned by your organization.
+* By default, Journey Optimizer allows you to delegate a maximum of 10 subdomains in total (default), combining email, landing page, and web channels. Depending on your license contract, you may be able to delegate up to 3000 subdomains.
+* After a landing page subdomain is submitted, the checks performed by Adobe can take up to 4 hours.
 
-**Terminology**
+**Prerequisites and permissions:**
 
-* **[!UICONTROL Processing]**, **[!UICONTROL Success]**, and **[!UICONTROL Failed]** are the statuses a landing page subdomain can display during and after delegation.
-* Do not confuse "delegating a subdomain" (making it available for use) with "undelegating a subdomain" (removing it from use).
+* To access and edit landing page subdomains, you must have the Manage Landing Page Subdomains permission on the production sandbox, because landing page subdomain configuration is common to all environments.
+* To use an existing subdomain, the subdomain must already be delegated to Adobe.
+* If you select a domain that was delegated to Adobe using the CNAME method, you must create the DNS record on your hosting platform, with the same process as when you configure a new landing page subdomain.
+* The migration to Cloudflare is required to use public landing pages, which are available in Limited Availability. Contact your Adobe representative to request access.
+* Before you undelegate a landing page subdomain, unpublish all the landing pages associated with the subdomain.
 
-**FAQ**
+**Applicability:**
 
-* **Can I reuse a subdomain already delegated to Adobe for landing pages?** Yes, as long as it is not already used as a landing page subdomain.
-* **What prefixes cannot be used?** The `cdn` and `data` prefixes cannot be used, as they are reserved for internal use; the `dmarc` and `spf` prefixes should also be avoided.
-* **How long does subdomain validation take?** Required checks can take up to 4 hours after submission.
-* **Can I use multiple delegated subdomains of the same parent domain?** No, but multi-level subdomains of an already-used parent domain are supported.
-* **What happens if I fail to create the validation record on my hosting solution?** The subdomain is marked as **[!UICONTROL Failed]**.
-* **How do I undelegate a landing page subdomain?** Unpublish the associated landing pages, optionally delete the CNAME DNS record without deleting an original email subdomain, then reach out to your Adobe representative.
+* Managing allowed IPs is currently not supported for subdomains used for public landing pages.
+* The steps to complete the Cloudflare migration by creating or updating DNS records only apply to subdomains delegated using the CNAME method.
+
+**Terminology:**
+
+* Canonical name: Use an existing subdomain — variants: Use delegated domain, subdomain already delegated to Adobe
+* Canonical name: Configure a new subdomain — variants: Add your own domain
+* Do not confuse: "subdomains fully delegated to Adobe" ≠ "subdomains delegated using the CNAME method". For the Cloudflare migration of a fully delegated subdomain, Adobe performs the migration with no other action on your side; for a subdomain delegated using the CNAME method, Adobe prepares the migration and provides DNS records that you must create or update on your hosting platform.
+
+**FAQ:**
+
+* **Can I use a subdomain that is already delegated to Adobe for my landing pages?** Yes. Select Use delegated domain from the Configuration type section, enter the prefix and select a delegated subdomain from the list.
+* **When can I use a new landing page subdomain?** You must wait until Adobe performs the required checks, which can take up to 4 hours. Once the checks are successful, the subdomain gets the Success status.
+* **Can I use two delegated subdomains of the same parent domain for my landing pages?** No. You can use a subdomain of the subdomain already used for your landing pages, because multi-level subdomains are supported, or a different parent domain.
+* **Does a change to a landing page subdomain affect the production sandboxes?** Yes. Any modification to a landing page subdomain also impacts the production sandboxes.
+* **How do I request the migration of my landing page subdomains to Cloudflare?** Contact your Adobe representative.
+* **How do I undelegate a landing page subdomain?** Unpublish all the landing pages associated with the subdomain, optionally delete the CNAME DNS record you created for it if it points to a CNAME record, then reach out to your Adobe representative with the subdomain you want to undelegate.
+
+**Troubleshooting:**
+
+* **Failed status on a new landing page subdomain:** The subdomain is marked as Failed if you fail to create the validation record on your hosting solution.
+
+**Examples:**
+
+* If 'marketing1.yourcompany.com' is already delegated to Adobe for your landing pages, you will not be able to use 'marketing2.yourcompany.com', but you may use a subdomain of 'marketing1.yourcompany.com' such as 'email.marketing1.yourcompany.com'.
+* A multi-level subdomain for landing pages: 'email.marketing.yourcompany.com'. A valid subdomain owned by your organization: marketing.yourcompany.com.
+* For the Cloudflare migration of a subdomain delegated using the CNAME method, Adobe provides two CNAME records for each subdomain: host `_acme-challenge.<hostname>` with value `cf-validation.<hostname>.cname.cjm.adobe.com`, and host `<hostname>` with a value provided by Adobe, where `<hostname>` is your landing page subdomain.
+
+**Related pages:**
+
+* To create landing page presets once a subdomain is set up: [create landing page presets](/help/using/landing-pages/lp-presets.md)
+* To restrict inbound traffic to a delegated landing page subdomain: [Learn how to manage allowed IPs](/help/using/configuration/waf-ip-allowlist.md)
+* For public landing pages, which require the Cloudflare migration: [public landing pages](/help/using/landing-pages/lp-anonymous.md)
+* To learn more about delegating subdomains to Adobe: [Delegate a subdomain](/help/using/configuration/delegate-subdomain.md)
+* To unpublish the landing pages associated with a subdomain before undelegating it: [Create a landing page](/help/using/landing-pages/create-lp.md)
+
+**Personas:**
+
+* **admin:** Can set up a landing page subdomain with the Use delegated domain or Add your own domain configuration type. The page states that accessing and editing landing page subdomains requires the Manage Landing Page Subdomains permission on the production sandbox. Where: "Get started with landing page subdomains".
+
+**Onboarding:**
+
+* **Level:** Experienced
+* **First minimal step:** Access the Administration > Channels menu, then select Landing page settings > Landing page subdomains.
+* **Success check:** Once the checks are successful, the subdomain gets the Success status and is ready to be used to create landing page presets.
+* **Next:** To create landing page presets once a landing page subdomain is set up: [create landing page presets](/help/using/landing-pages/lp-presets.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 84514bb0 -->
+<!-- ai-section-version: 1 | source-hash: 3e9fea54 -->

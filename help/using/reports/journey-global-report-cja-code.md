@@ -84,7 +84,7 @@ The **[!UICONTROL Display & Click]** graphs present a detailed analysis of your 
 
 ![](assets/code-based-tracking-data.png)
 
-The **[!UICONTROL Tracking data]** table offers a detailed snapshot of profile activity tied to your Code-based experiences, providing essential insights into engagement and experiences effectiveness.
+The **[!UICONTROL Tracking data]** table offers a detailed snapshot of profile activity tied to your Code-based experiences, providing essential insights into engagement and experience effectiveness.
 
 +++ Learn more about Tracking data metrics
 
@@ -117,3 +117,5 @@ The **[!UICONTROL Tracked link labels]** table offers a comprehensive overview o
 * **[!UICONTROL Unique displays]**: Number of times the experience was opened, multiple interactions of one profile are not taken into account.
 
 +++
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-journey-global-report-cja-code.md}}

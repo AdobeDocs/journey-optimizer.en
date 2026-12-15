@@ -190,10 +190,12 @@ To set up a custom subdomain, follow the steps below.
 
 ## Troubleshooting check list {#check-list}
 
-If errors occur while trying to submit your custom subdomain, perform the troubleshoothing actions listed below.
+If errors occur while trying to submit your custom subdomain, perform the troubleshooting actions listed below.
 
 * Check that all DNS records have properly propagated using DNS lookup tools.
 
 * Verify that your certificate meets all technical requirements before uploading.
 
 * Make sure that your certificate is uploaded in the correct format.
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-delegate-custom-subdomain.md}}

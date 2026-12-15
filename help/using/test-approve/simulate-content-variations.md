@@ -112,7 +112,7 @@ Each variant card provides controls to manage the variant without opening the bo
 * **Copy attributes** directly from the card.
 * **Duplicate the variant** to create a copy of an existing variant, then edit its attribute values for another test scenario.
 * **Show variant details** to view and edit the attribute values for that variant.
-* **Remove a variant** using control on its card.
+* **Remove a variant** using the control on its card.
 
 ### Export variants {#export-variants}
 
@@ -124,7 +124,7 @@ You can export all current variants, whether added manually, generated with AI, 
 
 ### Select variants to render {#select-variants-to-render}
 
-You can render all variants or select only the variants you want to preview from the full list. Unselected variants remain hidden until you show them again, they are not removed.
+You can render all variants or select only the variants you want to preview from the full list. Unselected variants remain hidden until you show them again; they are not removed.
 
 1. Click the variant list icon from the bottom action bar.
 1. Select the checkboxes for the variants you want to render. Use **[!UICONTROL Select all]** to select or clear the full list.

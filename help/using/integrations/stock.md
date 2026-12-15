@@ -44,7 +44,7 @@ The [!DNL Adobe Stock] and [!DNL Adobe Journey Optimizer] Email Designer integra
 
 [Adobe Stock](https://helpx.adobe.com/stock/get-started.html){target="_blank"} provides access to millions of high-quality, curated, royalty-free photos, videos, illustrations, and vector graphics. You can choose to purchase a credit pack to license assets or only buy one Standard or Extended license for the needed asset. Adobe Stock also provides a free collection of assets.
 
-With [!DNL Adobe Journey Optimizer], you can upload images to your emails directly from [!DNL Adobe Stock] and add it to your **[!UICONTROL Assets]** folder using the **[!UICONTROL Find Adobe Stock photos]** option. In addition, the **[!UICONTROL Find Similar Stock photos]** option helps you find images that match the content, color, and composition of the asset used in your delivery.
+With [!DNL Adobe Journey Optimizer], you can upload images to your emails directly from [!DNL Adobe Stock] and add them to your **[!UICONTROL Assets]** folder using the **[!UICONTROL Find Adobe Stock photos]** option. In addition, the **[!UICONTROL Find Similar Stock photos]** option helps you find images that match the content, color, and composition of the asset used in your delivery.
 
 ## Permissions{#stock-permissions}
 
@@ -72,7 +72,7 @@ To add images from [!DNL Adobe Stock] to your content, follow the steps below:
 
 ## Find similar photos {#similar-stock-image}
 
-You can replace any existing image in your email content by a photo from [!DNL Adobe Stock]. Note that this option is available for all images: licensed/unlicensed Stock images and images from your Assets folder.
+You can replace any existing image in your email content with a photo from [!DNL Adobe Stock]. Note that this option is available for all images: licensed/unlicensed Stock images and images from your Assets folder.
 
 To browse similar photos, follow the steps below:
 
@@ -107,7 +107,7 @@ To license and download your image, follow the steps below:
 
     This purchase depends on your Adobe Stock plan or subscription. Note that if you have multiple Adobe Stock accounts, you will be redirected to the last used Stock ID. In this case, make sure you are signed in to the correct account before licensing your asset.
 
-    For more about Adobe Stock plans and prices in [Adobe Stock documentation](https://stock.adobe.com/plans){target="_blank"}.
+    For more about Adobe Stock plans and prices, refer to [Adobe Stock documentation](https://stock.adobe.com/plans){target="_blank"}.
         
     >[!WARNING]
     > If an email including an unlicensed image is sent, the image keeps its unlicensed form with the watermark.

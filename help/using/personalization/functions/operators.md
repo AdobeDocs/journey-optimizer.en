@@ -274,3 +274,5 @@ The `compareTo` function compares two strings lexicographically. It returns a ne
 ```sql
 {%= compareTo("apple", "banana") %}
 ```
+
+{{$include /help/_includes/do-not-localize/personalization/ai-augmented-functions-operators.md}}

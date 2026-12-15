@@ -124,7 +124,7 @@ No. A campaign or journey is locked while it is In review; for a journey, this i
 
 +++
 
-+++I don't see the Approve & publish permission in the drop-down — what should I check?
++++I do not see the Approve & publish permission in the drop-down — what should I check?
 
 Ensure you are adding the correct resource first. The **Approve & publish Campaigns** permission requires the **Campaigns** resource to be added to the role, and **Approve & publish Journeys** requires the **Journeys** resource. Both must be added separately. [Learn how to assign approval-related permissions](#prerequisites)
 

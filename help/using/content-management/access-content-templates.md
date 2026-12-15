@@ -115,7 +115,7 @@ From the **[!UICONTROL More actions]** button next to each template, you can acc
 * **[!UICONTROL Simulate content]**: Preview and test the template content.
 * **[!UICONTROL Delete]**: Delete the template.
 
-Additional shortcuts are available depending on the channel, access the drop-down below to learn more:
+Additional shortcuts are available depending on the channel. Access the drop-down below to learn more:
 
 +++ For email templates
 
@@ -151,7 +151,7 @@ You can select multiple templates at once and apply bulk operations to all of th
 
 You can also sort the template list by clicking most column headers, and resize columns by dragging the column border to fit the data you need.
 
-## [!BADGE limited Availability]{type=Informative} display templates as thumbnails {#template-thumbnails}
+## [!BADGE Limited Availability]{type=Informative} display templates as thumbnails {#template-thumbnails}
 
 Select the **[!UICONTROL Grid view]** mode to display each template as a thumbnail.
 
@@ -169,7 +169,7 @@ When you update content, wait a few seconds for the changes to reflect in the th
 
 ## Troubleshooting {#troubleshooting}
 
-+++I can't see the Content Templates menu in the left navigation
++++I cannot see the Content Templates menu in the left navigation
 
 Your role is missing the **Manage content templates** permission. Ask your administrator to add the **Content Management** resource with the **Manage content templates** permission to your role. [Learn more](../administration/permissions.md)
 
@@ -193,3 +193,4 @@ Journey Optimizer allows you to copy a content template from one sandbox to anot
 
 The copy process is carried out via a **package export and import** between the source and target sandboxes. Detailed information on how to export objects and import them into a target sandbox is available in this section: [Copy objects to another sandbox](../configuration/copy-objects-to-sandbox.md)
 
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-access-content-templates.md}}

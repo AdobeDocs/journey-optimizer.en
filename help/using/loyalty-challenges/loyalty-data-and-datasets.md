@@ -53,7 +53,7 @@ Loyalty and rewards connectors listed in Journey Optimizer documentation include
 * **Kobie**
 * **LAVA**
 
-For connector onboarding and end-to-end setup, see [Get started with sources connectors](../start/get-started-sources.md) and the [Experience Platform sources catalog](https://experienceleague.adobe.com/docs/experience-platform/sources/home.html#sources-catalog){target="_blank"}.
+For connector onboarding and end-to-end setup, see [Get started with sources connectors](../data/get-started-sources.md) and the [Experience Platform sources catalog](https://experienceleague.adobe.com/docs/experience-platform/sources/home.html#sources-catalog){target="_blank"}.
 
 ## Adobe Experience Platform data {#aep-data}
 
@@ -89,3 +89,4 @@ Journey Optimizer applies TTL guardrails to many system-generated datasets. Loya
 >
 >Organization-level loyalty configuration can include archive and retention settings (for example, archive duration) managed through the Loyalty metadata service. Coordinate with your Adobe administrator if you need to adjust retention for your organization.
 
+{{$include /help/_includes/do-not-localize/loyalty-challenges/ai-augmented-loyalty-data-and-datasets.md}}

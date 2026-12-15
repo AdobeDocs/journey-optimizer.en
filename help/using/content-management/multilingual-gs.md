@@ -55,7 +55,7 @@ With Journey Optimizer, you have the possibility to create multilingual content 
 
 * **Automated translation**: Send content to your preferred language provider for automated translation. [Learn more](multilingual-automated.md)
 
-</br>
+<br>
 
 ![](assets/translation_schema.png)
 
@@ -74,9 +74,9 @@ Your use of a Translation Provider's translation services is subject to addition
 
 For any issues or requests for assistance related to your translations, contact the applicable Translation Provider.
 
-For the Multingual content, the following settings must be defined:
+For the Multilingual content, the following settings must be defined:
 
-* To use Translation feature in Journey Optimizer, you need to assign API to corresponding role. [Learn more](https://experienceleague.adobe.com/en/docs/experience-platform/landing/platform-apis/api-authentication#assign-api-to-a-role)
+* To use the Translation feature in Journey Optimizer, you need to assign API to corresponding role. [Learn more](https://experienceleague.adobe.com/en/docs/experience-platform/landing/platform-apis/api-authentication#assign-api-to-a-role)
 
 * To start creating multilingual content, users need to be granted the **[!UICONTROL Manage Language settings]** permission. For automated flow, users will also need permissions related to the **[!UICONTROL Translation Service]** capabilities. [Learn more about permissions](../administration/permissions.md)
 
@@ -98,7 +98,7 @@ For the Multingual content, the following settings must be defined:
 
     1. Enter the user's name, email address, or choose from the list, then click **Save**.
 
-    1. If the user was not previously created, refer to the [this documentation](https://experienceleague.adobe.com/en/docs/experience-platform/access-control/abac/permissions-ui/users).
+    1. If the user was not previously created, refer to [this documentation](https://experienceleague.adobe.com/en/docs/experience-platform/access-control/abac/permissions-ui/users).
 
     +++
 
@@ -125,3 +125,5 @@ For the Multingual content, the following settings must be defined:
 Learn how to create content in multiple languages within a single campaign or journey. 
 
 >[!VIDEO](https://video.tv.adobe.com/v/3430921/)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-multilingual-gs.md}}

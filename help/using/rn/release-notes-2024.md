@@ -769,7 +769,7 @@ This release brings the new capabilities detailed below.
 <tr>
 <td>
 <p>AI Assistant is a user interface feature that you can use to navigate and understand Adobe concepts and get operational insights for your specific environment. It is available in several products across [!DNL Adobe CX Enterprise], including Adobe Journey Optimizer.</p>
-<p>For more information, refer to the <a href="../start/ai-features.md#ai-assistant">detailed documentation</a>.</p>
+<p>For more information, refer to the <a href="../start/coworker.md">detailed documentation</a>.</p>
 </td>
 </tr>
 </tbody>
@@ -853,7 +853,7 @@ Read more in the [content fragment](../content-management/fragments.md) document
 
 * Global timeout of Journeys has been extended to 91 days. [Read more](../building-journeys/journey-properties.md#global_timeout)
 
-    Any new journeys created will have this new timeout reflected. Please refer to this [FAQ section](../building-journeys/journey-properties.md#timeout-faq) to learn more. Please note these changes will be rolled out gradually over the course of the month of June.
+    Any new journeys created will have this new timeout reflected. Please note these changes will be rolled out gradually over the course of the month of June.
 
 
 * Adobe Journey Optimizer now supports privacy delete/access requests as well as data life cycle management requests. [Read more](../privacy/requests.md)

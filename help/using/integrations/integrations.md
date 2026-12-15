@@ -100,6 +100,6 @@ Setting up an integration involves administrators and marketers, each playing a 
 
 1. As a marketer, apply your configured integrations to personalize Email, Mobile message, and Push content.
 
-    See [Use External integrations for personalization](integrations-personalization.md)
+    See [Use External integrations for personalization](integrations-personalization.md).
 
 {{$include /help/_includes/do-not-localize/integrations/ai-augmented-integrations.md}}

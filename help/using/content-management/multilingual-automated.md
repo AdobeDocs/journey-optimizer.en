@@ -75,7 +75,7 @@ Follow these steps to create multilingual content using automated translation:
 
 1. [Create language settings](#create-language-settings)
 
-1. [Create a multilingual content](#create-a-multilingual-campaign)
+1. [Create multilingual content](#create-a-multilingual-campaign)
 
 1. [Review your translation task (optional)](#review-translation-project)
 
@@ -97,7 +97,7 @@ Start your translation project by specifying the Target Locale, indicating the s
 
     ![](assets/translation_project_1.png)
 
-1. Type-in a **[!UICONTROL Name]** and **[!UICONTROL Description]**.
+1. Type in a **[!UICONTROL Name]** and **[!UICONTROL Description]**.
 
 1. Select the **[!UICONTROL Source locale]**.
 
@@ -124,7 +124,7 @@ Start your translation project by specifying the Target Locale, indicating the s
     >
     ></br>The Translation Provider holds ownership of the translated content's quality.
 
-1. Click **[!UICONTROL Add a locale]** when you finished linking your Target locale with the correct Translation provider. Then, click **[!UICONTROL Save]**. 
+1. Click **[!UICONTROL Add a locale]** when you have finished linking your Target locale with the correct Translation provider. Then, click **[!UICONTROL Save]**. 
 
     Note that if a provider is greyed out for a target locale, it indicates that the provider does not support that particular locale. 
 
@@ -154,7 +154,7 @@ In this section, you can set your different locales for managing your multilingu
 
     ![](assets/language_settings_1.png)
 
-1. Type-in the name of your **[!UICONTROL Language settings]** and choose **[!UICONTROL Translation project]**.
+1. Type in the name of your **[!UICONTROL Language settings]** and choose **[!UICONTROL Translation project]**.
 
 1. From the **[!UICONTROL Translation project]** field, click **[!UICONTROL Edit]** and choose your previously created **[!UICONTROL Translation project]**. 
     
@@ -249,7 +249,7 @@ Note that after setting up your language preferences, you will no longer have th
 1. Select your **[!UICONTROL Locales dictionary]** and add as many as needed.
 -->
 
-## Create a multilingual content {#create-multilingual-campaign}
+## Create multilingual content {#create-multilingual-campaign}
 
 >[!AVAILABILITY]
 >
@@ -293,7 +293,7 @@ Once you have set up your Translation project and Language settings, you are rea
 
         If you selected the **[!UICONTROL Enable review worflow]** in your **[!UICONTROL Translation project]**, you can review the translation directly in Journey Optimizer after completion by your selected Translation provider. [Learn more](#review-translation-project)
 
-    * **[!UICONTROL Reviewed]**: Translation has been approved and ready to be pusblished and sent to the campaign.
+    * **[!UICONTROL Reviewed]**: Translation has been approved and ready to be published and sent to the campaign.
 
     * **[!UICONTROL Ready to publish]**: Machine translation has been completed and can now be sent to your campaign.
 
@@ -366,7 +366,7 @@ Note that if this option is disabled, once the translation is finished by your p
 
     ![](assets/translation_review_1.png)
 
-1. From the Review window, browse through your translated content and accept or reject each translation strings. 
+1. From the Review window, browse through your translated content and accept or reject each translation string. 
 
     ![](assets/translation_review_3.png)
 
@@ -388,7 +388,7 @@ Note that if this option is disabled, once the translation is finished by your p
 
     ![](assets/translation_review_5.png)
 
-1. From your **[!UICONTROL Translation project]**, select one of your project to access more details. If you rejected the translation, you can choose to send it back to translation.
+1. From your **[!UICONTROL Translation project]**, select one of your projects to access more details. If you rejected the translation, you can choose to send it back to translation.
 
     ![](assets/translation_review_6.png)
 
@@ -411,3 +411,5 @@ If multilingual content returns an error code, see [Multilingual content errors]
 1. From your delivery action, click Edit content.
 1. Click Add languages.
 -->
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-multilingual-automated.md}}

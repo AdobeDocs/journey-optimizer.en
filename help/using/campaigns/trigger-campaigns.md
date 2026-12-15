@@ -43,13 +43,19 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-Once your campaign has been activated, you need to retrieve the generated sample cURL request and use it into the API to build your payload and trigger the campaign.
+Once your campaign has been activated, you need to retrieve the generated sample cURL request and use it in the API to build your payload and trigger the campaign.
 
 ## Must-read {#must-read}
 
 * **Campaign start/end dates** - If you have configured a specific start and/or end date when creating the campaign, it will not be executed outside these dates, and API calls will fail.
 
 * **Call timeout** - The call to the Interactive Message Execution REST API has a timeout of 60 sec. However internal retries are in place in case of unexpected timeouts to guarantee the delivery.
+
+* **One audience execution at a time** - Only one batch execution can run at a time for a campaign. If you trigger the campaign while a previous execution is still running, the API returns a 422 error. Check the status of the previous execution before you trigger the campaign again.
+
+* **Unique x-request-id** - As a best practice, generate a new `x-request-id` header value for every API call, for example a UUID. If you reuse a value, the system can treat the call as a duplicate of an earlier one and skip it, even when the calls target different campaigns.
+
+For other guardrails and limitations, see [API triggered campaign guardrails](api-triggered-campaigns.md#guardrails).
 
 ## Trigger the campaign {#trigger}
 
@@ -59,9 +65,9 @@ Once your campaign has been activated, you need to retrieve the generated sample
 
     >[!IMPORTANT]
     >
-    >The endpoints in the cURL section differ between standard and [High throughput campigns](../campaigns/api-triggered-high-throughput.md).
+    >The endpoints in the cURL section differ between standard and [High throughput campaigns](../campaigns/api-triggered-high-throughput.md).
 
-1. Use this cURL request into the APIs to build your payload and trigger the campaign. For more information, refer to the [Interactive Message Execution API documentation](https://developer.adobe.com/journey-optimizer-apis/references/messaging#tag/execution), where all endpoints for standard and High throughput campaigns are listed.
+1. Use this cURL request in the APIs to build your payload and trigger the campaign. For more information, refer to the [Interactive Message Execution API documentation](https://developer.adobe.com/journey-optimizer-apis/references/messaging#tag/execution), where all endpoints for standard and High throughput campaigns are listed.
 
     API call examples are also available on [this page](https://developer.adobe.com/journey-optimizer-apis/references/messaging-samples).
 
@@ -94,3 +100,5 @@ This error typically occurs when the Azure service principal required for Cosmos
 >This issue is typically caused by a misconfiguration or accidental disabling of the Azure service principal required for Cosmos DB authentication. Keeping the service principal enabled and properly configured will prevent this error in the future.
 
 +++
+
+{{$include /help/_includes/do-not-localize/campaigns/ai-augmented-trigger-campaigns.md}}

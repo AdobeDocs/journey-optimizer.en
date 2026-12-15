@@ -9,49 +9,83 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to create channel and journey rule sets that group frequency capping, quiet hours, and journey capping rules, how to activate them, and how to apply them to journeys and campaigns.
+* **TL;DR:** Rule sets group frequency capping, quiet hours, and journey capping rules so you can apply them to the journeys and campaigns of your choice.
 
 **Intents:**
 
-* Understand channel rule sets versus journey rule sets and what rules each holds
-* Create a rule set, choose its domain, add rules, and activate the rules and the rule set
-* Use the pre-created Global Default Rule Set or create custom rule sets
-* Apply a rule set to a message or a journey based on its domain
-* Access, deactivate, and delete rule sets
+* Understand the difference between Channel rule sets and Journey rule sets.
+* Create a rule set with a unique name, a description, and a domain.
+* Add rules to a rule set and activate them.
+* Activate a rule set to be able to apply it to journeys and messages.
+* Edit, activate, deactivate, or delete rules and rule sets from the Business rules menu.
 
 **Glossary:**
 
-* **Rule set**: A group of multiple rules applied to the journeys and campaigns of your choice *(product-specific)*
-* **Channel rule set**: A rule set that applies frequency capping rules or quiet hours rules to communication channels *(product-specific)*
-* **Journey rule set**: A rule set that applies entry and concurrency capping rules to a journey *(product-specific)*
-* **Global Default Rule Set**: A default rule set, pre-created and active, whose global rules apply to all selected channels for journeys and campaigns *(product-specific)*
-* **[!UICONTROL View Frequency Rules] / [!UICONTROL Manage Frequency Rules]**: Permissions to view, and to create, edit, or delete, business rules *(product-specific)*
+* **Rule set** *(product-specific)*: a group of multiple rules that you apply to the journeys and campaigns of your choice.
+* **Rule set domain** *(product-specific)*: the domain you select when creating a rule set, Channel or Journey. The parameters available for a rule depend on the rule set domain selected at its creation.
+* **Channel** domain *(product-specific)*: a rule set domain that applies capping rules or quiet hours rules to communication channels.
+* **Journey** domain *(product-specific)*: a rule set domain that applies entry and concurrency capping rules to a journey.
+* **Global Default Rule Set** *(product-specific)*: the default rule set that is pre-created and active when you first access rule sets from the Administration > Business rules menu. It contains global rules that you can apply to control how often users receive messages across one or multiple channels.
+* **Draft** status: the status of a newly created rule; the rule is not yet impacting any message.
+* **Inactive** status: the status of a deactivated rule or rule set; the rule does not apply to future message executions.
 
 **Guardrails:**
 
 * You can create up to 10 rule sets for the channel domain and 10 rule sets for the journey domain, for a total of 20 rule sets.
-* Working with business rules requires the [!UICONTROL View Frequency Rules] permission (view) and the [!UICONTROL Manage Frequency Rules] permission (create, edit, delete).
-* When created, a rule has the [!UICONTROL Draft] status and is not yet impacting any message; to enable it, activate the rule. Activate the rule set to be able to apply it to your journeys and messages.
-* It can take up to 10 minutes for a rule or rule set to be fully activated; you do not need to modify messages or republish journeys for a rule to take effect.
-* Deactivating a rule or rule set sets its status to [!UICONTROL Inactive]; it does not apply to future message executions, does not affect messages currently in execution, and does not affect or reset any counts on individual profiles.
+* A newly activated rule or rule set can take up to 10 minutes to take effect.
+* If you update a quiet hours rule that is already applied to channel actions, the change can take up to 12 hours to take effect.
+
+**Prerequisites and permissions:**
+
+* View Frequency Rules: access and view business rules.
+* Manage Frequency Rules: create, edit or delete business rules.
+
+**Applicability:**
+
+* Global Default Rule Set: all the rules defined in this rule set apply to all selected channels, whether communications are sent from a journey or a campaign.
+* Custom rule sets: you can apply them to any journey or campaign to apply specific capping rules.
+* You can apply a rule set to a message or a journey, depending on the domain selected when creating the rule set.
 
 **Terminology:**
 
-* Canonical name: rule set — variants: rule sets
-* Synonyms: none
-* Do not confuse: "rule set" (a group of rules) ≠ "rule" (a single rule inside a rule set)
-* Do not confuse: "channel rule set" (frequency capping or quiet hours rules) ≠ "journey rule set" (entry and concurrency capping rules)
-* Do not confuse: "Global Default Rule Set" (pre-created global rules applying to all selected channels) ≠ custom rule sets (rule sets you create and can apply to any journey or campaign to apply specific capping rules)
+* Canonical name: rule set — variants: rule sets.
+* Variant: the page also refers to the Rules sets list.
+* Do not confuse: "Global Default Rule Set" ≠ custom rule sets (see Applicability).
+* Do not confuse: "Channel" domain ≠ "Journey" domain (see Glossary).
+* Do not confuse: "Draft" status ≠ "Inactive" status (see Glossary).
 
 **FAQ:**
 
-* **Q: What are the two types of rule sets?** — Channel rule sets (frequency capping and quiet hours rules) and journey rule sets (entry and concurrency capping rules).
-* **Q: How many rule sets can I create?** — Up to 10 for the channel domain and 10 for the journey domain, for a total of 20.
-* **Q: What permissions do I need?** — [!UICONTROL View Frequency Rules] to view business rules and [!UICONTROL Manage Frequency Rules] to create, edit, or delete them.
-* **Q: How long does activation take?** — Up to 10 minutes for a rule or rule set to be fully activated, without modifying messages or republishing journeys.
-* **Q: Does deactivating a rule reset profile counts?** — No, deactivating a rule or rule set does not affect or reset any counts on individual profiles.
-* **Q: What is the Global Default Rule Set?** — A pre-created, active rule set whose global rules apply to all selected channels for both journeys and campaigns.
+* **Where do I find rule sets?** All created rule sets display in the Administration > Business rules menu, sorted by last modification date.
+* **Does a new rule apply as soon as I save it?** No. A new rule has the Draft status and is not yet impacting any message. To enable it, select the More actions button next to the rule and select Activate.
+* **Do I need to modify messages or republish journeys after activating a rule or rule set?** No. You do not need to modify messages or republish journeys. A newly activated rule or rule set can take up to 10 minutes to take effect.
+* **What happens when I deactivate a rule or rule set?** Its status changes to Inactive and the rule does not apply to future message executions. Any messages currently in execution are not affected.
+* **Does deactivating a rule or rule set reset profile counts?** No. Deactivating a rule or rule set does not affect or reset any counts on individual profiles.
+* **How do I edit a rule set?** Select the rule set name. The contextual menu on the top right enables you to edit the name and description of the rule set, activate it, and delete it. For each rule, the More actions button enables you to edit the rule, activate it and delete it.
+
+**Examples:**
+
+* Frequency capping rule (Channel rule set): do not send more than 1 Email, Mobile message, Push, Direct mail, WhatsApp, or custom channel communication per day.
+* Quiet hours rule (Channel rule set): do not send email messages outside of the 8AM - 9PM timeslot.
+* Journey rule set: do not enter profiles into more than one journey simultaneously.
+
+**Related pages:**
+
+* To configure journey rules and apply a rule set to a journey: [Journey capping](/help/using/conflict-prioritization/journey-capping.md)
+* To configure channel rules and apply capping rules to journey and campaign actions: [Frequency capping by channel and communication type](/help/using/conflict-prioritization/channel-capping.md)
+* To configure quiet hours rules and apply them to journeys and campaigns: [Quiet hours](/help/using/conflict-prioritization/quiet-hours.md)
+
+**Personas:**
+
+* **marketer:** Can create a Channel or Journey rule set, add rules with Add rule, then activate each rule and the rule set. The page states that a newly activated rule or rule set can take up to 10 minutes to take effect. Where: "Create and activate rule sets".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Access the Rules sets list, then select Create rule set.
+* **Success check:** The rule set displays in the Administration > Business rules menu, where rule sets are sorted by last modification date.
+* **Next:** To configure the journey rules of a rule set with the Journey domain: [Journey capping](/help/using/conflict-prioritization/journey-capping.md); To configure the channel rules of a rule set with the Channel domain: [Frequency capping by channel and communication type](/help/using/conflict-prioritization/channel-capping.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: c8cbdd95 -->
+<!-- ai-section-version: 1 | source-hash: b8073c3d -->

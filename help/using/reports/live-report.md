@@ -42,7 +42,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-Use the **[!UICONTROL Live report]** to measure and visualize in real-time the impact and performances of your journeys and your messages in a built-in dashboard. Data are available in the **[!UICONTROL Live report]** as soon as your delivery is sent or your journey is executed from the **[!UICONTROL Last 24hrs]** tab. 
+Use the **[!UICONTROL Live report]** to measure and visualize in real time the impact and performances of your journeys and your messages in a built-in dashboard. Data are available in the **[!UICONTROL Live report]** as soon as your delivery is sent or your journey is executed from the **[!UICONTROL Last 24hrs]** tab. 
 
 * If you want to target a journey in the context of a journey, from the **[!UICONTROL Journeys]** menu, access your journey's **[!UICONTROL More actions]** menu and click the **[!UICONTROL View last 24hrs report]** button. 
 
@@ -74,7 +74,7 @@ Each reporting dashboard can be modified by resizing or removing widgets. Changi
 
     ![](assets/report_modify_7.png)
 
-1. Adjust the widgets size by dragging its bottom-right corner.
+1. Adjust the widget size by dragging its bottom-right corner.
 
     ![](assets/report_modify_8.png)
 
@@ -108,7 +108,7 @@ You can easily export your different reports to PDF or CSV formats, which enable
 
 1. Locate the folder where you want to save your file, rename it if needed and click Save.
 
-Your report is now available to view or share in a pdf file.
+Your report is now available to view or share in a PDF file.
 
 >[!TAB Export your report as a CSV file]
 
@@ -127,3 +127,5 @@ Your report is now available to view or share in a pdf file.
     If you generated the file at the widget level, it specifically provides data for the selected widget.
 
 >[!ENDTABS]
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-live-report.md}}

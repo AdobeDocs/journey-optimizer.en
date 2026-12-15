@@ -42,7 +42,7 @@ level_v2:
 
 <!--Contextual help final location TBC (here or in Settings subsection-->
 
-To be able to use a custom channel in campaigns and journeys, an administrator must first create the channel. This involves defining the endpoint, authentication, throttling policy, and message payload structure.
+To be able to use a custom channel in campaigns and journeys, an administrator must first create the channel. This involves defining the endpoint, authentication, throttling policy, and message payload structure. You can create the channel manually in the Channel Builder, as described below, or with the [Channel Builder skill in Coworker](../channels/channels-coworker-skills.md#channel-builder).
 
 The **Channel Builder** section is the central interface for defining new custom channels. <!--It is accessible to users with the **[!UICONTROL Administrator]** role. -->It enables you to create and configure custom channels, but also manage API credentials, and delegate subdomains.
 
@@ -60,7 +60,7 @@ To access the **Channel Builder** and manage your custom channels, follow the st
 
    ![Custom channels inventory](assets/custom_channels_inventory.png){width="100%"}
 
-1. The inventory lists all custom channels in your sandbox, including their current status and the authentification type used to connect to the external endpoint.
+1. The inventory lists all custom channels in your sandbox, including their current status and the authentication type used to connect to the external endpoint.
 
 1. You can filter the custom channels by status (**Draft**, **Active**, or **Archived**), who created them, and search by name.
 
@@ -88,7 +88,7 @@ To create a new custom channel, follow the steps below.
    >
    >The name must be unique, begin with a letter (A-Z), include only alpha-numeric characters or special chars ( _, ., -) and should be greater than 1 character.
 
-1. You can select an icon from the default icon library, or select a SVG file from your computer.
+1. You can select an icon from the default icon library, or select an SVG file from your computer.
 
    >[!NOTE]
    >
@@ -127,7 +127,7 @@ You must configure the endpoint, which is the HTTP URL of your external messagin
 
    For each header, you can define whether its value is:
 
-   * **[!UICONTROL Constant]** – A static value set once and included in every request. For example, you can define the`Content-Type`parameter with the value `application/json` or the `Charset` parameter with the value `UTF-8`.
+   * **[!UICONTROL Constant]** – A static value set once and included in every request. For example, you can define the `Content-Type` parameter with the value `application/json` or the `Charset` parameter with the value `UTF-8`.
    * **[!UICONTROL Variable]** – If a default value is entered here, it is used unless overridden in the channel configuration. For example, you can define a variable for the user ID that is resolved at runtime. [Learn more](custom-channel-configuration.md) <!--From Custom actions section: For these parameters, you can define where to get this information (example: events, data sources), pass values manually or use the advanced expression editor for advanced use cases. Advanced uses cases can be data manipulation and other function usage. Refer to this [page](expression/expressionadvanced.md).-->
 
 1. Optionally, add **[!UICONTROL Query parameters]** using the same constant/variable pattern. Query parameters are appended to the endpoint URL at delivery time. Constant parameters are always added with the same value; variable parameters are resolved at send time, for example to pass a user identifier from the profile.
@@ -138,7 +138,7 @@ You must configure the endpoint, which is the HTTP URL of your external messagin
 
    ![Policy configuration](assets/custom_channel_endpoint_policy_config.png){width="70%"}
 
-   * **[!UICONTROL Enable throttling]** – Disabled by default. Set the maximum number of requests per second (default: **5,000c**). Once the limit is reached, requests are queued and sent as soon as possible.
+   * **[!UICONTROL Enable throttling]** – Disabled by default. Set the maximum number of requests per second (default: **5,000**). Once the limit is reached, requests are queued and sent as soon as possible.
    * **[!UICONTROL Enable retry]** – Enabled by default. Set the maximum retry count (default: **3**, configurable range: 0–10) for failed requests. This helps to avoid overwhelming the endpoint during transient failures.
    * **[!UICONTROL Timeout]** – Default: **5,000 milliseconds**. Set the maximum time to wait for a response from the endpoint before considering the request failed.
    <!--* **[!UICONTROL Enable cache]** – Disabled by default. Set the caching duration (default TTL: **600 seconds**). After the TTL (Time To Live) expires, the next request is sent to the endpoint. Caching is useful for endpoints that return the same response for identical requests, reducing load and improving performance.-->

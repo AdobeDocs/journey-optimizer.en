@@ -111,7 +111,7 @@ Your image is now ready to be used in your content.
 
     ![](assets/express-background-1.png)
 
-1. You asset is automatically displayed without its background. 
+1. Your asset is automatically displayed without its background. 
 
     Click **[!UICONTROL Apply]** to use this in your content.
 
@@ -145,7 +145,7 @@ Your image is now ready to be used in your content.
 
 ### Convert to JPEG or PNG {#convert}
 
-1. From the Adobe Express menu, select **[!UICONTROL Convert to JPEG]** or **[!UICONTROL Convert to PNG]** depending on your image original format.
+1. From the Adobe Express menu, select **[!UICONTROL Convert to JPEG]** or **[!UICONTROL Convert to PNG]** depending on your image's original format.
 
     ![](assets/express-convert-1.png)
 

@@ -65,34 +65,119 @@ Each action is recorded with metadata in "audit logs" which are accessible in Ad
 
 ## Event types captured by audit logs {#events}
 
-The following table outlines which actions on which Journey Optimizer resources are recorded by audit logs. The full list of actions captured in the Audit logs is available in [Adobe Experience Plaform documentation](https://experienceleague.adobe.com/docs/experience-platform/landing/governance-privacy-security/audit-logs/overview.html#category).
+The following tables list the actions recorded by audit logs for each [!DNL Journey Optimizer] category, with the names displayed in the **[!UICONTROL Category]** and **[!UICONTROL Action]** filters of audit logs. For the actions recorded on Adobe Experience Platform resources, see [Adobe Experience Platform documentation](https://experienceleague.adobe.com/docs/experience-platform/landing/governance-privacy-security/audit-logs/overview.html#category).
+
+### Journeys {#journeys}
+
+| Category | Action |
+|---|---|
+| Journey | Approve / Cancel Approval Request / Create / Delete / Pause / Publish / Reject / Request Approval / Request Changes / Reset Simulation / Resume / Simulate / Start Simulation / Stop / Stop Simulation / Update |
+| Journey Custom Action | Create / Delete / Update |
+| Journey DataSource | Create / Delete / Update |
+| Journey Event | Create / Delete / Update |
+| Journey Fragment | Activate / Archive / Create / Deactivate / Update |
+| Simulated User | Archive / Bulk Create / Create / Update |
+
+### Campaigns {#campaigns}
+
+| Category | Action |
+|---|---|
+| Campaign | Activate / Approve / Cancel Approval Request / Create / Delete / Reject / Request Approval / Request Changes / Stop / Update |
+| Orchestrated Campaign | Create / Delete / Publish / Stop / Update |
+
+### Content {#content}
+
+| Category | Action |
+|---|---|
+| AJO Content Template | Create / Delete / Simulate / Update |
+| AJO Fragment | Archive / Create / Unarchive / Update |
+| AJO Message | Create / Delete / Publish / Update |
+| AJO Saved Condition | Create / Delete / Update |
+| AJO Saved Expression | Create / Delete / Update |
+| AJO Themes | Create / Delete / Simulate / Update |
+
+### Landing pages {#landing-pages}
+
+| Category | Action |
+|---|---|
+| AJO Landing Page | Create / Delete / Publish / Unpublish / Update |
+| AJO Landing Page Preset | Create / Delete / Update |
+
+### Channel configuration {#channel-configuration}
+
+| Category | Action |
+|---|---|
+| AJO Channel General Setting | Create / Delete / Update |
+| AJO Direct Mail File Routing | Create / Delete / Update |
+| AJO Language Setting | Activate / Create / Deactivate / Delete / Update |
+| AJO Message Preset | Create / Delete / Update |
+| AJO Push credentials | Create / Delete / Update |
+| AJO Seedlist | Create / Delete / Update |
+| AJO SMS API Credentials | Create / Delete / Update |
+| AJO Suppression List | Create / Delete / Download CSV |
+
+### Subdomains and IPs {#subdomains-ips}
+
+| Category | Action |
+|---|---|
+| AJO IP Pool | Create / Delete / Update |
+| AJO IP Warmup Plan | Complete / Create / Delete / Reupload / Update |
+| AJO IP Warmup Plan-Phase | Create / Delete / Split / Update |
+| AJO IP Warmup Plan-Run | Activate / Cancel / Create / Delete / Stop / Update |
+| AJO Landing Page Subdomain | Create / Delete / Update |
+| AJO PTR Record | Create / Delete / Update |
+| AJO SMS Subdomain | Create / Delete / Update |
+| AJO Subdomain | Create / Delete / Update |
+| AJO Web Subdomain | Create / Delete / Update |
+
+### Decisioning {#decisioning}
+
+| Category | Action |
+|---|---|
+| ExD Collections | Create / Delete / Update |
+| ExD Decision Policy | Create / Delete / Update |
+| ExD Decision Rule | Create / Delete / Update |
+| ExD Item Ranking Formula | Create / Delete / Update |
+| ExD Offer Item | Approve / Archive / Create / Delete / Duplicate / Undo Approve / Update |
+| ExD Selection Strategy | Create / Delete / Update |
+
+### Decision management {#decision-management}
 
 >[!NOTE]
 >
 >Audit logs related to **decision management** are only visible from the CSV file that can be downloaded using the **[!UICONTROL Download log]** button.
 
-| Resource | Action            |
-|-----------|------------------|
-| AJO campaign | Create / Delete / Update / Activate / Stop |
-| AJO channel general setting | Create / Delete / Update |
-| AJO IP pool | Create / Delete / Update |
-| AJO landing page | Create / Delete / Update / Publish / Unpublish |
-| AJO landing page HTML template | Create / Delete / Update |
-| AJO landing page preset | Create / Delete / Update |
-| AJO landing page subdomain | Create / Delete / Update |
-| AJO message preset | Create / Delete / Update |
-| AJO PTR record | Create / Delete / Update |
-| AJO saved expression template | Create / Delete / Update |
-| AJO SMS API credentials | Create / Delete / Update |
-| AJO subdomain | Create / Delete / Update |
-| AJO suppression list | Create / Delete / Download CSV |
-| Field group | Create / Delete / Update |
-| Journey | Create / Delete / Update / Stop / Publish |
-| Journey custom action | Create / Delete / Update |
-| Journey datasource | Create / Delete / Update |
-| Journey event | Create / Delete / Update |
-| Journey fragment | Create / Delete / Update / Activate / Archive |
-| Message frequency rule | Create / Delete / Update |
-| Ranking strategy | Create / Delete / Update |
+| Category | Action |
+|---|---|
+| Offer | Approve / Archive / Create / Delete / Undo Approve / Update |
+| Offer Collection | Create / Delete / Update |
+| Offer Component Placement | Create / Delete / Update |
+| Offer Component Ranking | Create / Delete / Update |
+| Offer Component Rule | Create / Delete / Update |
+| Offer Component Tag | Create / Delete / Update |
+| Offer Decision | Approve / Create / Deactivate / Delete / Update |
+| Ranking Strategy | Create / Delete / Update |
+
+### Loyalty {#loyalty}
+
+| Category | Action |
+|---|---|
+| Loyalty Challenge | Duplicate |
+| Loyalty Product Catalog | Export / Import |
+
+### Business rules and experimentation {#business-rules-experimentation}
+
+| Category | Action |
+|---|---|
+| Engagement Strategy | Activate / Add / Archive / Create / Delete / Remove / Update |
+| Experiment | Activate / Create / Deactivate / Delete / Update |
+| Global Control Group | Activate / Resume / Stop / Update |
+| Message Frequency Rule | Create / Delete / Update |
+
+### Other {#other}
+
+| Category | Action |
+|---|---|
+| Field Group | Create / Delete / Update |
 
 {{$include /help/_includes/do-not-localize/privacy/ai-augmented-audit-logs.md}}

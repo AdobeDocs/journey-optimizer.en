@@ -39,9 +39,11 @@ level_v2:
 ---
 # Create fallback offers {#create-fallback-offers}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers fallback offers for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Create decision policies](../../experience-decisioning/create-decision-policy.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
 >[!CONTEXTUALHELP]
 >id="ajo_decisioning_new_fallback"
@@ -53,13 +55,13 @@ level_v2:
 >title="Fallback offer details"
 >abstract="Specify the fallback offer's name. You can also associate one or several existing collection qualifier(s) to it, allowing you to search and organize the Offer Library more easily."
 
-The fallback offer is sent to customers if they are not eligible for other offers. The steps to create a fallback offer consist in creating one or several representations, like when creating an offer. 
+The fallback offer is sent to customers if they are not eligible for other offers. The steps to create a fallback offer consist of creating one or several representations, like when creating an offer. 
 
 ➡️ [Discover this feature in video](#video)
 
 The list of fallback offers is accessible in the **[!UICONTROL Offers]** menu.
 
-![](../assets/offers_list.png)
+![Offers list on the Offers tab showing each offer with its type, status, priority, start and end dates, and the Create offer button at the top right.](../assets/offers_list.png)
 
 To create a fallback offer, follow these steps:
 
@@ -69,17 +71,17 @@ To create a fallback offer, follow these steps:
 
 1. Click **[!UICONTROL Create offer]**, then select **[!UICONTROL Fallback offer]**.
 
-    ![](../assets/create_fallback.png)
+    ![New offer dialog with the Fallback offer option selected and the cursor on the Next button, with an arrow pointing back to the Create offer button at the top right.](../assets/create_fallback.png)
 
 1. Specify the fallback offer's name. You can also associate one or several existing collection qualifier(s) (previously known as "tags") to it, allowing you to search and organize the Offer Library more easily.
 
-    ![](../assets/fallback_details.png)
+    ![Offer details step of the Create new fallback offer screen, with the Name field, a collection qualifier added, the Offer attributes section and the Manage access button at the top right.](../assets/fallback_details.png)
 
 1. To assign custom or core data usage labels to the offer, select **[!UICONTROL Manage access]**. [Learn more about Object Level Access Control (OLAC)](../../administration/object-based-access.md)
 
 1. Create one or several representations for the fallback offer. To do this, drag and drop placements from the left pane, like when creating a personalized offer. See [Create personalized offers](../offer-library/creating-personalized-offers.md).
 
-    ![](../assets/fallback_content.png)
+    ![Add representations step of the fallback offer creation, with the assets pane on the left, Representation 1 on the Email - Image placement and Representation 2 on the Email - HTML placement.](../assets/fallback_content.png)
 
     >[!CAUTION]
     >
@@ -89,15 +91,16 @@ To create a fallback offer, follow these steps:
 
     You can also save the fallback offer as a draft, in order to edit and approve it later on.
 
-    ![](../assets/fallback_review.png)
+    ![Review step of the fallback offer with a Save offer dialog offering Cancel, Save as draft and Save and approve, and an arrow pointing to the Finish button at the top right.](../assets/fallback_review.png)
 
 1. The fallback offer displays in the list with the **[!UICONTROL Live]** or **[!UICONTROL Draft]** status, depending on whether you approved it or not in the previous step.
 
     It is now ready to be delivered to customers. You can select it to display its properties and edit it. <!-- no suppression? -->
 
-    ![](../assets/fallback_created.png)
+    ![Offers list with the new fallback offer selected and approved, and its details panel highlighted in a green box on the right, with an Edit button, status, channel type and placements.](../assets/fallback_created.png)
 
 ## How-to video {#video}
 
 >[!VIDEO](https://video.tv.adobe.com/v/329383?quality=12)
 
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-library-creating-fallback-offers.md}}

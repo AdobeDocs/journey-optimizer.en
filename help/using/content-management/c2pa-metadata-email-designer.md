@@ -65,3 +65,5 @@ There is not yet a way to inspect a Content Credential directly inside the email
 
 * [C2PA metadata in Generate content](generative-c2pa-metadata.md)
 * [Generative AI content transparency](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/overview/content-transparency)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-c2pa-metadata-email-designer.md}}

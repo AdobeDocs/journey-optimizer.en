@@ -56,7 +56,7 @@ Before you start, ensure you know how to configure these elements:
 
 * A unitary event. [Learn more](../event/about-events.md).
 * A journey that starts with an event. [Learn more](../building-journeys/using-the-journey-designer.md).
-* An email message in your journey. [Learn more](../email/create-email.md)
+* An email message in your journey. [Learn more](../email/create-email.md).
 * The body of an email. [Learn more](../email/content-from-scratch.md).
 
 Follow these steps:

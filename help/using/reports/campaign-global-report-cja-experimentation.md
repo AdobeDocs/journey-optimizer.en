@@ -104,3 +104,5 @@ For a deep-dive in these results and how to interpret them, refer to [this page]
 
 
 The **[!UICONTROL Confidence interval]** graph shows the range of possible improvement, comparing the baseline with the best-performing treatment for the chosen success metric. [Learn more](../content-management/experiment-calculations.md#adobes-statistical-methodology-any-time-valid-confidence-sequences).
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-campaign-global-report-cja-experimentation.md}}

@@ -46,7 +46,7 @@ As your Adobe Journey Optimizer projects grow, finding and organizing content be
 
 ## Search {#unified-search}
 
-From Adobe Journey Optimizer interface, use the unified [!DNL Adobe CX Enterprise] search capability on the center of the top bar to find assets, journeys, datasets, and more across your sandboxes. 
+From the Adobe Journey Optimizer interface, use the unified [!DNL Adobe CX Enterprise] search capability on the center of the top bar to find assets, journeys, datasets, and more across your sandboxes. 
 
 Start entering content to display top results. Help articles about the entered keywords also show up in the results.
 
@@ -88,11 +88,11 @@ To access folders, access the campaigns or journeys inventory and select the **[
 
 ![](../campaigns/assets/folders-view-campaigns.png)
 
-When a folder is selected, the list is filtered to that folder. To return to the full inventory list, select **[!UICONTROL All journeys]** or **[!UICONTROL All campaigns]**
+When a folder is selected, the list is filtered to that folder. To return to the full inventory list, select **[!UICONTROL All journeys]** or **[!UICONTROL All campaigns]**.
 
 ![](assets/folders-all-campaigns.png)
 
-To create a new folder, access the folders view and select  **[!UICONTROL Create folder]**. To rename, delete, or move a folder, click the ![image showing the More actions button](../campaigns/assets/do-not-localize/rule-builder-icon-more.svg) button next to a folder and choose the desired operation.
+To create a new folder, access the folders view and select **[!UICONTROL Create folder]**. To rename, delete, or move a folder, click the ![image showing the More actions button](../campaigns/assets/do-not-localize/rule-builder-icon-more.svg) button next to a folder and choose the desired operation.
 
 ### Move journeys and campaigns to a folder
 
@@ -160,7 +160,7 @@ You can either select an existing tag, or create a new one. To do so, follow the
     >
     > Tags are not case-sensitive.
 
-1. If the tag you are searching is not available, click **[!UICONTROL Create ""]** to define a new one - it is automatically added to the current object and becomes available for all other objects.
+1. If the tag you are searching for is not available, click **[!UICONTROL Create ""]** to define a new one - it is automatically added to the current object and becomes available for all other objects.
 
     ![](assets/tags4.png)
 
@@ -178,7 +178,7 @@ A filter is also available to only display objects with certain tags.
 
 ![](assets/tags2.png)
 
-You can add or remove tags from any type of journey or campaign (live, draft, etc). To do this, click the ![image showing the More actions button](../campaigns/assets/do-not-localize/rule-builder-icon-more.svg) button next to the object, and select **[!UICONTROL Edit tags]**. 
+You can add or remove tags from any type of journey or campaign (live, draft, etc.). To do this, click the ![image showing the More actions button](../campaigns/assets/do-not-localize/rule-builder-icon-more.svg) button next to the object, and select **[!UICONTROL Edit tags]**. 
 
 ![](assets/tags3.png)
 

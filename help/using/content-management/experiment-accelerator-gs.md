@@ -66,3 +66,5 @@ Key benefits include:
 * **Seamless Collaboration**: Share results easily and manage team roles with real-time alerts.
 
 ➡️ [Access Journey Optimizer Experimentation Accelerator documentation](https://experienceleague.adobe.com/en/docs/experimentation-accelerator/using/overview)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-experiment-accelerator-gs.md}}

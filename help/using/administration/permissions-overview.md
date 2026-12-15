@@ -51,6 +51,10 @@ Access control for [!DNL Journey Optimizer] is provided through **Permissions** 
 
 In order to configure access control for Journey Optimizer, you must have system or product administrator privileges for your organization. The minimum role that can grant or withdraw permissions is a product administrator. Other administrator roles that can manage permissions are system administrators (no restrictions). See the [Adobe Help Center article](https://helpx.adobe.com/enterprise/using/admin-roles.html){target="_blank"} on administrative roles for more information.
 
+>[!NOTE]
+>
+>Coworker administrators decide which users and user groups can use Coworker. Coworker then applies each user's [!DNL Journey Optimizer] permissions. Learn more about [access control for Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/administration/access-control){target="_blank"}.
+
 <!--
  A high-level workflow for gaining and assigning access permissions can be summarized as follows:
 

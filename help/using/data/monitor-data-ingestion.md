@@ -43,7 +43,7 @@ Start with the trend graphs to check whether ingestion is continuing over the se
 
 ## Campaign Orchestration {#co}
 
-Use the **Campaign Orchestration** tab to monitor data moving from the Data Lake into the Relational Store used by Orchestrated Campaigns.
+Use the **Campaign Orchestration** tab to monitor data moving from the Data Lake, where data ingested into Experience Platform is stored as [datasets](../orchestrated/gs-schemas.md), into the relational store that powers Campaign Orchestration. For details, see [Monitor Orchestrated Campaign ingestion](https://experienceleague.adobe.com/en/docs/experience-platform/dataflows/ui/monitor-orchestrated-campaign){target="_blank"} in the Experience Platform documentation.
 
 ![Campaign Orchestration monitoring](assets/co-monitor.png)
 
@@ -59,4 +59,4 @@ When a dataflow shows failures, open the related details to identify the affecte
 
 ➡️ For complete monitoring guidance, refer to the [Monitor Orchestrated Campaign ingestion](https://experienceleague.adobe.com/en/docs/experience-platform/dataflows/ui/monitor-orchestrated-campaign) documentation.
 
-
+{{$include /help/_includes/do-not-localize/data/ai-augmented-monitor-data-ingestion.md}}

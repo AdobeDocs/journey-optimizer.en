@@ -89,8 +89,6 @@ You will find below guardrails and limitations when using Orchestrated campaigns
 
 * **Field groups** - Field groups are not supported in the current data modeling framework.
 
-* **Composite primary keys** - Support for composite primary keys with file-upload flows is not available at this time.
-
 ## Audiences
 
 * **Scalar attributes only** - Only scalar attributes are supported in audience definitions; maps and arrays are not allowed.
@@ -100,6 +98,8 @@ You will find below guardrails and limitations when using Orchestrated campaigns
 * **Profile attribute limits** - Limits are enforced on the number of profile attributes that can be used in both batch and streaming audiences to maintain system efficiency.
 
 * **Enumerations** - Enumerations are fully supported.
+
+* **Read audience sources** - The Read audience activity only supports audiences created with Orchestrated campaigns, Custom upload, Federated Audience Composition, or Segmentation Service.
 
 * **Read Audiences not cached** - Read Audiences are not cached; each campaign execution triggers a full audience evaluation from the underlying data.
 
@@ -121,4 +121,6 @@ You will find below guardrails and limitations when using Orchestrated campaigns
 
 ## Channel limitations
 
-Only Mobile message, Push, Email and Direct mail channels are supported in Orchestrated campaigns.
+Only Mobile message, Push, Email, LINE, Custom channels and Direct mail channels are supported in Orchestrated campaigns.
+
+{{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-guardrails.md}}

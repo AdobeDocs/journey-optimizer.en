@@ -115,7 +115,7 @@ A dataset is a storage and management construct for data that conforms to a sche
 
 A source connector (also known as a **source**) helps you ingest data from multiple systems — such as Adobe Analytics, Adobe Experience Platform Web SDK, cloud storage (S3, Azure Blob), or CRM databases — into Adobe Experience Platform. Beyond raw ingestion, connectors enable the structuring, labeling, and enhancement of data using Experience Platform services, including field mapping to your XDM schemas and data governance labeling.
 
-➡️ [Learn more about source connectors](../start/get-started-sources.md)
+➡️ [Learn more about source connectors](get-started-sources.md)
 
 ### Data source (Journey Optimizer) {#data-source}
 
@@ -187,7 +187,7 @@ In Adobe Experience Platform, create datasets based on your XDM schemas and enab
 
 Configure source connectors for your enterprise systems — such as Adobe Analytics, Adobe Experience Platform Web SDK, or your CRM and POS platforms — and map incoming fields to your XDM schemas. Validate that data lands in the correct datasets and appears in Real-Time Customer Profile where expected.
 
-➡️ [Learn more about source connectors](../start/get-started-sources.md)
+➡️ [Learn more about source connectors](get-started-sources.md)
 
 ➡️ [Tutorial: Create datasets and ingest data](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/data-management/create-datasets-and-ingest-data){target="_blank"}
 
@@ -247,7 +247,7 @@ The following example shows how the concepts on this page work together in a sim
 
 1. A data engineer creates an [XDM Individual Profile schema](get-started-schemas.md) for customer attributes (name, email, loyalty tier, consent) and an XDM ExperienceEvent schema for web sign-up events.
 1. [Profile-enabled datasets](get-started-datasets.md) are created for each schema: one for CRM attributes and one for sign-up events.
-1. Web and mobile teams stream sign-up events via Adobe Experience Platform Web SDK; CRM data is ingested via a [source connector](../start/get-started-sources.md).
+1. Web and mobile teams stream sign-up events via Adobe Experience Platform Web SDK; CRM data is ingested via a [source connector](get-started-sources.md).
 1. An administrator configures the [Adobe Experience Platform data source](../datasource/adobe-experience-platform-data-source.md) in Journey Optimizer and exposes fields such as `profile.person.name.firstName`, `profile.personalEmail.address`, and `profile.loyaltyTier`.
 1. A marketer [creates a welcome journey](../building-journeys/journey-gs.md) that listens for a sign-up event and uses those profile attributes to [personalize the welcome email](../personalization/personalize.md). Journey Optimizer writes send and open events to tracking datasets and logs journey progress in journey step event datasets.
 1. A developer uses [Query Editor](get-started-queries.md) to verify that events are flowing correctly and analyzes performance (opens, clicks, time-to-send). The team adjusts the journey and content based on these insights.

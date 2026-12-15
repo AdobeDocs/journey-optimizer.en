@@ -341,8 +341,6 @@ The `url` helper is used to track links, shorten URLs and insert [deep links](..
 >[!AVAILABILITY]
 >
 >This feature is currently available to all customers as a limited availability release.
->
->For now, the `datasetLookup` helper function can be used within expression fragments for a limited set of customers. To gain access, contact your Adobe representative.
 
 The `datasetLookup` helper retrieves data from Adobe Experience Platform record datasets during personalization so you can use field values that are not stored on the profile or in the event payload.
 
@@ -398,9 +396,7 @@ Upon runtime, the metadata value is added to the existing **[!UICONTROL Message 
 }
 ```
 
->[!NOTE]
->
->Learn more on datasets in [this section](../../data/get-started-datasets.md).
+Learn more on datasets in [this section](../../data/get-started-datasets.md).
 
 **Limitations**
 
@@ -422,6 +418,12 @@ In this example, assuming `profile.person.name.firstName` = "Alex", the resultin
   "value": "Alex"
 }
 ```
+
+>[!NOTE]
+>
+>In Orchestrated campaigns, you can also use execution metadata in queries and in personalization, for example to send a follow-up message to the recipients who received a message tagged with a given campaign ID. [Learn more](../../orchestrated/retarget.md#feedback-metadata)
+>
+>This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.
 
 ## Encrypt {#url-parameter-encryption-helper}
 
@@ -477,3 +479,5 @@ You can apply the helper to one parameter, several, or all parameters in a link,
 * Revoked keys must not be used for new encryption. Follow your security policy for rotation and decommissioning.
 
 * The encryption process being ressource-intensive, using the `Encrypt` function may impact throughput at render time.
+
+{{$include /help/_includes/do-not-localize/personalization/ai-augmented-functions-helpers.md}}

@@ -45,7 +45,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-**Sandboxes** are virtual environments that partition your Adobe Journey Optimizer instance into separate, isolated workspaces—for development, testing, or production. You'll find sandbox management under **Administration** > **Channels** > **Connect your systems and environments** (or via the sandbox switcher in the top-right of the interface). Sandboxes help you experiment safely, assign different access per role, and keep content organized. This page covers how to use and assign sandboxes, configure content access, and—in the [Export objects to another sandbox](../configuration/copy-objects-to-sandbox.md) article—how to copy journeys and templates between sandboxes.
+**Sandboxes** are virtual environments that partition your Adobe Journey Optimizer instance into separate, isolated workspaces—for development, testing, or production. You can switch sandboxes with the sandbox switcher in the top-right of the interface, and assign them to roles in **Permissions**. Sandboxes help you experiment safely, assign different access per role, and keep content organized. This page covers how to use and assign sandboxes, configure content access, and—in the [Export objects to another sandbox](../configuration/copy-objects-to-sandbox.md) article—how to copy journeys and templates between sandboxes.
 
 ## Use sandboxes {#using-sandbox}
 
@@ -85,6 +85,10 @@ To assign sandboxes:
 
 1. Click **[!UICONTROL Save]**.
 
+## Sandboxes and API calls {#sandboxes-api}
+
+Each Journey Optimizer API call runs against one sandbox. Send the sandbox name in the `x-sandbox-name` header, and make sure the product profile linked to your integration has the required permissions on that sandbox. Use a development sandbox while you test, and then move your objects to production with [sandbox tooling](../configuration/copy-objects-to-sandbox.md). For a complete request, see [Make your first API call](../configuration/first-api-call.md).
+
 ## Access to Content {#content-access}
 
 To configure content accessibility, assign a content shared folder to each of your sandboxes. You can create and configure shared folders in the **[!UICONTROL Storage]** tab displayed in the [!DNL Admin Console] for administrators. If you have access to the [!DNL Admin Console] as a system administrator, you can create shared folders and add delegates with different access levels to your shared folders.
@@ -95,7 +99,7 @@ Note that for your content to sync with the correct sandbox, you must follow the
 
 [Learn how to manage shared folders](https://helpx.adobe.com/enterprise/admin-guide.html/enterprise/using/manage-adobe-storage.ug.html){target="_blank"}.
 
-## How-to video{#video}
+## How-to video {#video}
 
 Understand what sandboxes are and how to distinguish between development and production sandboxes. Learn how to create, reset, and delete sandboxes.
 

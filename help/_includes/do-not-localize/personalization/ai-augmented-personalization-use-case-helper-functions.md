@@ -9,41 +9,75 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page walks through a cart abandonment email use case using three helper functions — `upperCase`, `each`, and `if` — to display a customer's first name in capitals, list cart items, and insert a product-specific shipping note conditionally.
+* **TL;DR:** This use case shows how to personalize the body of a cart abandonment email in a journey with the `upperCase` string function, the `each` helper and the `if` helper.
 
 **Intents:**
 
-* Create a journey event whose schema includes the `productListItems` array
-* Insert a customer's first name in uppercase using `{%= upperCase(profile.person.name.firstName) %}`
-* List cart items by iterating over `context.journey.events.event_ID.productListItems` with `{{#each}}`
-* Display a product-specific note conditionally using `{%#if context.journey.events.\`event_ID\`.productListItems.name = "product_name" %}`
-* Test the journey in test mode using a test profile with event payload, then publish
+* Personalize the body of an email message that targets customers who have left items in their shopping cart but have not completed their purchase.
+* Insert the customer's first name in capital letters with the `upperCase` string function and the First name token of the Profile attributes.
+* List the items that are in the cart with the `each` helper and the `productListItems` array of the journey event.
+* Insert a product-specific note with the `if` helper when the related product is in the cart.
+* Test the journey with the Test toggle and Trigger an event, verify that there is no error, then publish the journey.
 
 **Glossary:**
 
-* **`upperCase`**: A PQL string function that converts a string to uppercase; called with `{%= upperCase(string) %}`. *(product-specific)*
-* **`each` helper**: A Handlebars block helper (`{{#each array as |alias|}} ... {{/each}}`) that iterates over an array such as `productListItems`. *(product-specific)*
-* **`if` helper**: A conditional block helper (`{%#if condition%} ... {%else%} ... {%/if%}`) that renders content only when the specified condition is true.
-* **`productListItems`**: A standard XDM array representing cart contents, with fields including `name`, `quantity`, and `priceTotal`. *(product-specific)*
-* **Test mode**: A journey feature that enables sending test messages to test profile addresses to verify journey and message behavior before publication. *(product-specific)*
+* **Cart content:** Contextual information from the journey, used in this use case to list the items in the cart and to insert a product-specific note. *(product-specific)*
+* **`upperCase` string function:** The function used in this use case to insert the customer's first name in capital letters. *(product-specific)*
+* **`each` helper:** The helper used in this use case to list the items that are in the cart. *(product-specific)*
+* **`if` helper:** The helper used in this use case to insert a product-specific note if the related product is in the cart. *(product-specific)*
+* **event_name and event_ID:** In the examples of this use case, event_name represents the name of your event and event_ID represents the ID of your event.
 
 **Guardrails:**
 
-* Contextual attributes (including journey event data) are available in the personalization editor only after the message has been placed inside a journey that includes the relevant event.
-* Test mode works only with test profiles.
+* Contextual attributes are available only after the journey context has been passed to the message.
+* The test mode works only with test profiles.
+
+**Prerequisites and permissions:**
+
+* Before you start, ensure you know how to configure a unitary event, a journey that starts with an event, an email message in your journey and the body of an email.
+* You must add an initial event and the email to a journey before you can add cart-specific information to the email.
 
 **Terminology:**
 
-* **Canonical name:** cart abandonment email — variants: cart abandonment use case
-* **Do not confuse:** `context.journey.events.event_ID.productListItems` (event-sourced array, accessed via Contextual attributes) ≠ `profile.*` attributes (profile-sourced, always available)
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
+* Canonical name: Adobe Experience Platform — Acronym: AEP
 
 **FAQ:**
 
-* **Q: What helper functions are used in this use case?** — Three: `upperCase` (renders first name in capitals), `each` (iterates over the cart items array), and `if` (conditionally displays a product-specific shipping note).
-* **Q: Where does the cart item data come from in the personalization expression?** — From the journey event's `productListItems` array, accessed via Contextual attributes at `context.journey.events.event_ID.productListItems`.
-* **Q: Can contextual attributes be used before placing the message inside a journey?** — No. Contextual attributes are available in the personalization editor only after the message is placed inside a journey that includes the relevant event.
-* **Q: How do I test the email with cart data?** — Turn on the **Test** toggle in the journey, click **Trigger an event**, and enter the input values in the Event configuration window, then click **Send**. The email is sent to the test profile's address.
+* **Why must the event and the email be added to a journey before adding cart-specific information?** The cart content is contextual information from the journey.
+* **When are Contextual attributes available in the Edit HTML window?** Contextual attributes are available only after the journey context has been passed to the message.
+* **How do you specify the product in the `if` condition?** In the Expression editor, specify the product name after the `name` token with the syntax `= "product_name"`, where product_name represents the name of your product.
+* **Which profiles does the test mode work with?** The test mode works only with test profiles, and the email is sent to the address of the test profile.
+* **What do event_name and event_ID represent in the expressions?** event_name represents the name of your event and event_ID represents the ID of your event.
+
+**Examples:**
+
+* First name in capital letters: `{%= upperCase(profile.person.name.firstName) %}`.
+* List of cart items: `{{#each context.journey.events.event_ID.productListItems as |product|}}` wraps an HTML table with the tokens `{{product.name}}`, `{{product.quantity}}` and `${{product.priceTotal}}`, closed by `{{/each}}`.
+* Product-specific note, where the product name is "Juno Jacket": `` {%#if context.journey.events.`event_ID`.productListItems.name = "Juno Jacket" %} `` followed by the note "Due to longer than usual lead times on the Juno Jacket, please expect item to ship two weeks after purchase." and `{%/if%}`. In the test, the email contains the note about the Juno Jacket because this product is in the cart.
+
+**Related pages:**
+
+* For the `upperCase` string function: [String functions](/help/using/personalization/functions/string.md)
+* For the `each` and `if` helpers: [Helpers](/help/using/personalization/functions/helpers.md)
+* For comprehensive examples of iterating over different data sources (events, custom action responses, and other contextual data): [Iterate over contextual data with Handlebars](/help/using/personalization/iterate-contextual-data.md)
+* To configure a unitary event: [Work with journey events](/help/using/event/about-events.md)
+* To configure a journey that starts with an event: [Design your journey](/help/using/building-journeys/using-the-journey-designer.md)
+* To configure an email message in your journey: [Create an email](/help/using/email/create-email.md)
+* To configure the body of an email: [Design content from scratch in Journey Optimizer](/help/using/email/content-from-scratch.md)
+* For another personalization use case: [Personalization with profile information, context, and offer](/help/using/personalization/personalization-use-case.md)
+* For a personalization use case with a decision-based offer: [Personalization with decision-based offer](/help/using/offers/offers-e2e.md)
+
+**Personas:**
+
+* **developer:** Can create an event whose schema includes the `productListItems` array and define all the fields from this array as payload fields. Can insert the customer's first name in capital letters with `{%= upperCase(profile.person.name.firstName) %}`. Can list the cart items with `{{#each context.journey.events.event_ID.productListItems as |product|}}` and the `{{product.name}}`, `{{product.quantity}}` and `{{product.priceTotal}}` tokens. Can insert a product-specific note with the `if` helper and the syntax `= "product_name"` after the `name` token. The page states that Contextual attributes are available only after the journey context has been passed to the message. Where: "Examples".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Create an event whose schema includes the `productListItems` array.
+* **Success check:** The email is sent to the address of the test profile.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 801d75d6 -->
+<!-- ai-section-version: 1 | source-hash: 6642dc64 -->

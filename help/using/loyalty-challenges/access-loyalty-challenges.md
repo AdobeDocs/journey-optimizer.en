@@ -69,7 +69,7 @@ From the Challenges tab, you can perform actions on challenges:
 
 * **Edit a challenge**: Select the challenge name to open its details page and make the desired changes.
 
-  When you open a published challenge for editing, you first need to revert it to Draft state. Any customizations made directly to the auto-generated journey will be lost. After making your changes, save and publish the challenge again, then publish the associated journey. [Learn how to launch a challenge](create-challenges.md#launch)
+  When you open a published challenge for editing, you first need to revert it to Draft state. Any customizations made directly to the auto-generated journey will be lost. Your changes are saved automatically. After making your changes, publish the challenge again, then publish the associated journey. [Learn how to launch a challenge](create-challenges.md#launch)
 
   >[!IMPORTANT]
   >
@@ -87,7 +87,7 @@ The **[!UICONTROL Details]** area contains the following sections:
 
 * **[!UICONTROL Challenge summary]**: Review the challenge description, type, start and end dates, targeted audience, and connected journey, including the journey's status.
 * **[!UICONTROL Tasks]**: Review the task completion requirements and the name and description of each task. Select the details icon next to a task to review that individual task.
-* **[!UICONTROL Rewards]**: Review details about the reward associated to the challenge.
+* **[!UICONTROL Rewards]**: Review details about the reward associated with the challenge.
 
 The **[!UICONTROL Key metrics]** area displays total revenue, enrollment, completion rate, and total completions, with trend sparklines and percentage changes. Select **[!UICONTROL View report]** to explore challenge performance in more detail. [Learn more about loyalty performance reports](loyalty-performance.md#reports-view).
 

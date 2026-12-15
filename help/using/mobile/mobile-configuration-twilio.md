@@ -70,7 +70,7 @@ To configure Twilio with Journey Optimizer, you need to create new API credentia
 
     * **[!UICONTROL Inbound Number]**: add your unique inbound number. This allows you to use the same API credentials across different sandboxes, each with its own inbound number.
 
-1. Select **[!UICONTROL Use custom dataset for inbound]** to route this credential's inbound SMS to a pre-created dataset you choose from the dropdown. [Learn more about using a custom dataset for inbound keywords](custom-dataset-inbound-keywords.md)
+1. Select **[!UICONTROL Use custom dataset for inbound]** to route this credential's inbound SMS to a pre-created dataset you choose from the dropdown. [Learn more about using a custom dataset for inbound keywords](custom-dataset-inbound-keywords.md).
 
     >[!NOTE]
     >
@@ -81,7 +81,7 @@ To configure Twilio with Journey Optimizer, you need to create new API credentia
     >
     >The schema and dataset must be enabled for Profile. 
 
-1. Click **[!UICONTROL Submit]** when you finished the configuration of your API credentials.
+1. Click **[!UICONTROL Submit]** when you have finished the configuration of your API credentials.
 
 1. In the **[!UICONTROL API Credentials]** menu, click the bin icon to delete your API credentials.
 

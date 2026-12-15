@@ -54,19 +54,21 @@ topic_v2:
 ---
 # Get started with Decision management events {#monitor-offer-events}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers Decision Management events for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Report on Decisioning](../../experience-decisioning/cja-reporting.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
-Each time Decision management makes a decision for a given profile, information related to these events are automatically sent to Adobe Experience Platform. 
+Each time Decision management makes a decision for a given profile, information related to these events is automatically sent to Adobe Experience Platform. 
 
-This allows you yo gain insights on your decisions, for example, to know which offer was presented to a given profile. You can export these data to analyze them into your own reporting system, or leverage Adobe Experience Platform [Query Service](https://experienceleague.adobe.com/docs/experience-platform/query/home.html) in combination with other tools for enhanced analysis and reporting purposes.
+This allows you to gain insights on your decisions, for example, to know which offer was presented to a given profile. You can export these data to analyze them into your own reporting system, or leverage Adobe Experience Platform [Query Service](https://experienceleague.adobe.com/docs/experience-platform/query/home.html) in combination with other tools for enhanced analysis and reporting purposes.
 
 ## Key information available in datasets {#key-information}
 
 Each event that is sent when a decision is made contains four key data points that you can leverage for analysis and reporting purposes:
 
-![](../assets/events-dataset-preview.png)
+![ODE DecisionEvents dataset preview with the schema tree expanded to propositionDetails, whose selections, fallback, placement and activity fields are highlighted, and a data table on the right.](../assets/events-dataset-preview.png)
 
 * **[!UICONTROL Fallback]**: Name and ID of the fallback offer, if no personalized offer was selected,
 * **[!UICONTROL Placement]**: Name, ID and channel of the placement used to deliver the offer,
@@ -81,10 +83,12 @@ For more information on all the XDM fields that are sent with each decision, ref
 
 The datasets containing Decision management events are accessible from Adobe Experience Platform **[!UICONTROL Datasets]** menu. One dataset is automatically created on provisioning for each of your instances.
 
-![](../assets/events-datasets-list.png)
+![Datasets Browse tab listing datasets, with the two ODE DecisionEvents datasets highlighted among the Decision Object Repository datasets, and the Create dataset button at the top right.](../assets/events-datasets-list.png)
 
 These datasets are based on the **[!UICONTROL ODE DecisionEvents]** schema, which contains all the XDM fields that are required to send information from Decision Management to Adobe Experience Platform. For the fields of this schema, see the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}.
 
 >[!NOTE]
 >
 >Note that ODE DecisionEvents datasets are **non-profile datasets**, meaning that they cannot be ingested into Experience Platform for use by Real-time Customer Profile.
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-reports-get-started-events.md}}

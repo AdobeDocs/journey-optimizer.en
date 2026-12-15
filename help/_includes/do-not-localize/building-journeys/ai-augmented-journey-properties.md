@@ -39,14 +39,13 @@ For complete understanding, this information should be combined with the documen
 
 * Reentrance wait period maximum is 90 days
 * Global journey timeout is 91 days; after this period, profile data is deleted and the profile is exited
-* Journey payload default limit is 2 MB (2,000,000 bytes); the size reflects the saved configuration of the journey's activities and is not calculated from activity count alone; a warning appears at 90% of the limit and publication is blocked at 100% or more — contact your Adobe representative for a higher limit
+* Journey payload default limit is 2 MB (2,000,000 bytes); the size reflects the saved configuration of the journey's activities and is not calculated from activity count alone; a warning appears when the payload approaches the limit, and saving or publishing is blocked when it reaches or exceeds the limit — contact your Adobe representative for a higher limit
 * Exit criteria are only configurable in draft state (event/audience types); Profile Attribute exit criteria are only editable when the journey is paused
 * Only one Profile Attribute exit criteria rule is allowed per journey
 * Profile Attribute exit criteria are evaluated at action steps only, not globally
 * When an audience merge policy is updated, any active journey referencing that audience must be republished
 * Inconsistent merge policies in a journey block publication; inconsistencies in message personalization do not raise an alert
 * For live journeys, the properties panel shows only the publication date and publisher name
-* Holdout: minimum 5% of audience and 1,000 profiles recommended for statistical significance
 * Holdout: open and click metrics are not meaningful — use bottom-of-funnel conversion metrics instead
 * Holdout: only one success metric per journey; cross-journey holdout is not supported here
 * Holdout percentage changes in a new journey version apply to new entrants only
@@ -66,5 +65,16 @@ For complete understanding, this information should be combined with the documen
 * **Q: What is the difference between journey timeout and end date?** — The end date stops all new entries and automatically exits active profiles on that specific date; the 91-day global timeout applies per profile from the moment they enter, regardless of the journey's end date.
 * **Q: How is the merge policy determined for a journey?** — It depends on the journey type: Read Audience and Audience Qualification journeys use the audience's merge policy; Unitary event journeys use the default merge policy; Business event journeys use the merge policy from the targeted audience in the subsequent Read Audience activity.
 * **Q: How does the holdout group work?** — The holdout group is a configurable percentage of your target audience excluded from entering the journey. Assignment is deterministic (the same profile always maps to holdout for the same journey) and evaluated at entry time. Holdout profiles do not receive any communication but are tracked via exclusion events in the dataset for downstream CJA lift reporting. See [Measure journey lift with a holdout group](#performance-management).
+
+**Personas:**
+
+* **marketer:** Can define the journey name, add a description, assign Unified Tags, and select journey success metrics in the right rail. Can uncheck the Allow reentrance option for one shot journeys. Can set the Reentrance wait period in unitary journeys when Allow reentrance is activated; the default is 5 minutes and the maximum is 90 days. Can select the Manage access labels icon and one or several labels to limit access to the journey. Can enter a fixed time zone or use Adobe Experience Platform profiles to define the journey time zone. Can define a custom Start date and End date, which appear in the journey header next to the status badge. Can monitor the Current journey payload size field during authoring, for example 1.5 MB out of 2 MB, to avoid publishing errors. Can define exit criteria in draft state only, from the Show Exit Criteria icon, with a Label and an Event or an Audience. Can add or edit one Profile Attribute exit criteria per journey, only when the journey is paused. Can apply a Rule Set, assign a priority score from 0 to 100, and view conflicts in the Conflict management section. Can select a Success metric, toggle Measure lift using a holdout, and enter a Holdout percentage in the Performance measurement section (Limited Availability). The page states that a global journey timeout stops the progress of individuals 91 days after they enter and cannot be changed. Where: "Access the properties of a journey".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** For an existing journey, select the pencil icon next to the journey's name to open its properties in the right rail.
+* **Success check:** Configured start and end dates appear in the journey header, next to the status badge, without opening the properties panel.
+* **Next:** To configure and track the success metrics selected for the journey: [Learn how to configure and track your journey success metrics](/help/using/building-journeys/success-metrics.md); For practical guidance and real-world use cases with both entry and exit configurations, and best practices: [Journey entry and exit criteria guide](/help/using/building-journeys/entry-exit-criteria-guide.md)
 
 +++

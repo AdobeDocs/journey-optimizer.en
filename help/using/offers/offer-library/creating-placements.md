@@ -42,9 +42,11 @@ topic_v2:
 ---
 # Create placements {#create-placements}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers placements for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Create email placements](../../experience-decisioning/placements.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
 >[!CONTEXTUALHELP]
 >id="ajo_decisioning_placement"
@@ -67,17 +69,17 @@ A placement helps ensure that the right offer content shows up in the right loca
 
 In the example below, there are three placements, corresponding to different types of content (image, text, HTML).
 
-![](../assets/offers_placement_schema.png)
+![Diagram of a message layout with three placements: a hero image placement on the top banner, a body text placement on a block of text lines and an HTML block placement framing an image and text.](../assets/offers_placement_schema.png)
 
 The list of placements is accessible in the **[!UICONTROL Components]** menu. Filters are available to help you retrieve placements according to a specific channel or content.
 
-![](../assets/placements_filter.png)
+![Placements tab of the Components menu with the filter pane open and outlined in orange, offering Channel type and Content type checkboxes, next to the list of placements.](../assets/placements_filter.png)
 
 To create a placement, follow these steps:
 
 1. Click **[!UICONTROL Create placement]**.
 
-    ![](../assets/offers_placement_creation.png)
+    ![Placements list in the Components menu with the Create placement button highlighted by a red box and the cursor on it.](../assets/offers_placement_creation.png)
 
 1. Define the placement's properties:
 
@@ -86,7 +88,7 @@ To create a placement, follow these steps:
     * **[!UICONTROL Content type]**: The type of content that the placement will be allowed to display: Text, HTML, Image Link, or JSON.
     * **[!UICONTROL Description]**: A description of the placement (optional).
 
-    ![](../assets/offers_placement_creation_properties.png)
+    ![Create placement screen with the Details fields (Name, Channel type, Content type, Description), the Request settings and Response format sections with their options, and the Save button.](../assets/offers_placement_creation_properties.png)
 
 1. The **[!UICONTROL Request settings]** and **[!UICONTROL Response format]** sections provide additional parameters:
 
@@ -104,13 +106,13 @@ To create a placement, follow these steps:
     >
     >If you are working with the [Edge Decisioning API](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/api-reference/offer-delivery-api/edge-decisioning-api.html?), you cannot set these parameters into your request. You need to define them in this screen.
     >
-    >If you are working with the [Batch Decisioning API](../api-reference/offer-delivery-api/batch-decisioning-api.md), you can set these parameters either in this screen or in your API request. If there is a mismatch of parameter values between the screen and the APi request, the request values will be used.
+    >If you are working with the [Batch Decisioning API](../api-reference/offer-delivery-api/batch-decisioning-api.md), you can set these parameters either in this screen or in your API request. If there is a mismatch of parameter values between the screen and the API request, the request values will be used.
 
 1. Click **[!UICONTROL Save]** to confirm.
 
 1. Once the placement is created, it displays in the placements list. You can select it to display its properties and edit it.
 
-    ![](../assets/placement_created.png)
+    ![Components list with a placement selected and, in an orange outline, its properties panel with Edit and Delete buttons and details such as placement ID, channel type and content type.](../assets/placement_created.png)
 
 ## How-to video{#video}
 
@@ -118,3 +120,4 @@ Learn how to create placements in decision management.
 
 >[!VIDEO](https://video.tv.adobe.com/v/329372?quality=12)
 
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-library-creating-placements.md}}

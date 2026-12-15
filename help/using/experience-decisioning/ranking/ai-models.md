@@ -96,3 +96,5 @@ The main steps to be able to create and use AI models are as follows:
 1. Assign the AI model to a selection strategy to rank eligible offers. [Learn more](../selection-strategies.md#select-ranking-method)
 
 1. Monitor your AI model's training status and performance. [Learn more](ai-model-observability.md)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-ranking-ai-models.md}}

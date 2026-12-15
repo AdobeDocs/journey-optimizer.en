@@ -43,9 +43,11 @@ topic_v2:
 ---
 # Context data & edge decisioning requests {#edge}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../experience-decisioning/gs-experience-decisioning.md)
+>This page covers context data for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Leverage context data in Decisioning](../experience-decisioning/context-data.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../experience-decisioning/gs-experience-decisioning.md).
 
 This section guides you through passing context data in Edge Decisioning requests and using them in eligibility rules. We will explore an end-to-end use case that demonstrates how to deliver personalized offers based on the type of device customers are using. 
 
@@ -55,7 +57,7 @@ This use case involves several key steps:
 1. [Use context data in eligibility rules](#rules): Create rules that determine which offers to show based on the user's device type.
 1. [Design device-specific offers](#offers): Create tailored offers for each device type and link them to the corresponding rules.
 1. [Create an offer collection](#collection): Group all offers together into a static collection.
-1. [Configure a decision](#decision) : Create a new decision that leverages the Offer Decision Engine to pick the best offer to present to users based on their device type.
+1. [Configure a decision](#decision): Create a new decision that leverages the Offer Decision Engine to pick the best offer to present to users based on their device type.
 1. [Pass context data in the Edge Decisioning request](#request): Pass context data through your API request to retrieve and present the appropriate offers to users.
 
 >[!BEGINSHADEBOX]
@@ -85,7 +87,7 @@ Unlike passing context in a free format using the Decisioning API, the Edge Deci
 
 1. Create a dataset (here "Offer Context") and make sure it is enabled for profile.
 
-1. Create a new datastream from the **[!UICONTROL Data Collection]** > **[!UICONTROL Datastreams]** menu. Learn how to create and configure datastream in [!DNL Adobe Experience Platform] [Datastreams guide](https://experienceleague.adobe.com/en/docs/experience-platform/datastreams/configure){target="_blank"}
+1. Create a new datastream from the **[!UICONTROL Data Collection]** > **[!UICONTROL Datastreams]** menu. Learn how to create and configure a datastream in [!DNL Adobe Experience Platform] [Datastreams guide](https://experienceleague.adobe.com/en/docs/experience-platform/datastreams/configure){target="_blank"}
 
    Here, we have created an "Offer Context" datastream, with the "Offer Content" event schema selected.
 
@@ -305,3 +307,5 @@ Here is a sample response:
     ]
 }
 ```
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-context-data-edge.md}}

@@ -44,7 +44,7 @@ topic_v2:
 
 In Journey Optimizer, managing the volume and timing of campaigns and journeys is essential to avoid overwhelming customers with too many interactions. Conflict management and prioritization tools help you deliver thoughtful, well-timed communications—preventing customer fatigue and ensuring the right messages reach your audience. By using conflict detection, priority scores, and rule sets, you can streamline campaigns and journeys to avoid overlaps and balance frequency across channels.
 
-These tools are available for campaigns and for unitary, Audience Qualification, and Read audience journeys. Whether you're setting limits on how often messages are sent or deciding which campaigns take precedence, these features work together to simplify decision-making and optimize your marketing strategy.
+These tools are available for campaigns and for unitary, Audience Qualification, and Read audience journeys. Whether you are setting limits on how often messages are sent or deciding which campaigns take precedence, these features work together to simplify decision-making and optimize your marketing strategy.
 
 ## Where to start {#where-to-start}
 
@@ -78,7 +78,7 @@ Rule sets allow you to **group together multiple rules** and apply them to the j
 
 * **Frequency capping by channel and communication type** – Set frequency capping by communication type (e.g., Sales, Promotional) to prevent overloading customers with similar messages. Control frequency across multiple channels, automatically excluding over-solicited profiles. [Learn how to set frequency capping by channel and communication type](channel-capping.md)
 
-* **Quiet hours** – Define time-based exclusions so no messages are sent during specific periods (Email, Mobile message, Push, WhatsApp). [Learn how to set quiet hours](quiet-hours.md)
+* **Quiet hours** – Define time-based exclusions so no messages are sent during specific periods (Email, Mobile message, Push, WhatsApp, custom channels). [Learn how to set quiet hours](quiet-hours.md)
 
 [Learn how to work with rule sets](rule-sets.md)
 
@@ -88,7 +88,7 @@ Rule sets allow you to **group together multiple rules** and apply them to the j
 
 * **Profile counter update latency** - It can take up to 10 minutes after a customer has entered a journey for the profile counter value to be updated. If a profile enters two journeys within a short window, the second journey may not correctly recognize that the frequency cap has already been reached, potentially allowing the profile to enter both journeys.
 
-* **Namespace priority for journey entry capping** - Entry capping is only supported if the namespace selected in the journey is the highest priority namespace defined in the sandbox. If namespace priority hasn't been explicitly configured, the default highest priority is email.
+* **Namespaces and capping** - Capping is supported for all identity namespaces, regardless of the namespace priority defined in the sandbox. Capping is applied independently per namespace: counters for one namespace are tracked separately and do not affect capping for any other namespace.
 
 * **Simultaneous activations in audience qualification journeys** - When multiple audience qualification journeys are activated by the same audience qualification event, counts for entry capping will not be accurate. If counts are below the cap, the journey will continue to arbitrate, but it will not be able to get the most up-to-date counts with simultaneous activations.
 

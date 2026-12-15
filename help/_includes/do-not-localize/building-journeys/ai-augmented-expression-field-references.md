@@ -50,4 +50,14 @@ For complete understanding, this information should be combined with the documen
 * **Q: How do I retrieve the email address stored as the first key in a subscriber map?** — Use the `firstEntryKey()` function on the subscribers map field.
 * **Q: How do I pass a parameter to an external data source without using the right-side tab?** — Use the `params` keyword inline: `#{DataSource.group.field, params: {paramName: value}}`.
 
+**Personas:**
+
+* **developer:** Can reference an event field with `@event{<event name>.<XDM path to the field>}` in an expression. Can reference a data source field with `#{<data source name>.<field group name>.<path to the field>}`. Can associate a default value with a field name using `defaultValue`, with any expression that returns the expected data type. Can retrieve an element in a map with `entry`, the first entry key with `firstEntryKey`, and all keys with `keys`. Can reference elements defined within collections with `all`, `first` and `last`. Can define the parameter values of a data source in the main expression with the `params` keyword. The page states that the type of the field and the default value must be the same. Where: "Field references".
+
+**Onboarding:**
+
+* **Level:** Experienced
+* **First minimal step:** Reference an event field in an expression with `@event{<event name>.<XDM path to the field>}`.
+* **Success check:** A syntax color visually distinguishes event fields (green) from field groups (blue) in the expression.
+
 +++

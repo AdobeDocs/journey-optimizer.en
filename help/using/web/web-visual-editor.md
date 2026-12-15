@@ -70,7 +70,7 @@ To start authoring your web experience using the visual web designer, follow the
 
 >[!CAUTION]
 >
->The [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/platform-learn/implement-web-sdk/overview.html){target="_blank"} must be included into your web page. [Learn more](web-prerequisites.md#implementation-prerequisites)
+>The [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/platform-learn/implement-web-sdk/overview.html){target="_blank"} must be included in your web page. [Learn more](web-prerequisites.md#implementation-prerequisites)
     
 1. From the **[!UICONTROL Edit content]** screen, click **[!UICONTROL Edit web page]** to open the web designer.
 
@@ -84,7 +84,7 @@ To start authoring your web experience using the visual web designer, follow the
     >
     >You can also edit your web content without loading the visual editor. To do so, unselect the **[!UICONTROL Visual editor]** option to use the non-visual edition mode instead. [Learn more](web-non-visual-editor.md)
 
-1. Once in the web designer, select any element from the canvas, such as image, button, paragraph, text, container, heading, link etc. [Learn more](#content-components)
+1. Once in the web designer, select any element from the canvas, such as image, button, paragraph, text, container, heading, link, etc. [Learn more](#content-components)
 
 1. To edit an element, you can use:
 
@@ -104,7 +104,7 @@ To start authoring your web experience using the visual web designer, follow the
 >
 >The web content designer is mostly similar to the Email Designer. Learn more about [designing content with [!DNL Journey Optimizer]](../email/get-started-email-design.md).
 
-Once you edited your web content, you can manage your modifications. [Learn more](manage-web-modifications.md)
+Once you have edited your web content, you can manage your modifications. [Learn more](manage-web-modifications.md)
 
 ## Use components {#content-components}
 
@@ -197,7 +197,7 @@ The ability to change the device size is designed for responsive sites that rend
 >
 >Currently, [!DNL Journey Optimizer] does not support device size-specific page changes. This means that for example if you have a separate mobile website with a separate site structure, you should make the changes specific to your mobile site in a different campaign.
 
-## How-to video{#video}
+## How-to video {#video}
 
 The video below shows how to author a web experience using the web designer in [!DNL Journey Optimizer] campaigns.
 

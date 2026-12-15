@@ -54,7 +54,7 @@ Access to these reporting capabilities depends on the context and product areas:
 
 * **Journeys** - If you want to target a journey or deliveries in the context of a journey, from the **[!UICONTROL Journeys]** menu, access your journey and click the **[!UICONTROL View report]** button. 
 
-    From the list of existing journey, you can also select **[!UICONTROL Report]** from the advanced menu of your selected journey. [Learn more about the Journey report](journey-global-report-cja.md)
+    From the list of existing journeys, you can also select **[!UICONTROL Report]** from the advanced menu of your selected journey. [Learn more about the Journey report](journey-global-report-cja.md)
 
     ![](assets/gs-cja-report-3.png)
 
@@ -82,7 +82,7 @@ Access to these reporting capabilities depends on the context and product areas:
 
     * **[!UICONTROL Manage profiles]** permission for Adobe Journey Optimizer. [Learn more](../administration/permissions.md)
 
-* Your Customer Journey Analytics dataviews need to be configured with the following setting: **Set as default data view in Adobe Journey Optimizer**. [Learn more about data views](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/create-dataview){target="_blank"}
+* Your Customer Journey Analytics data views need to be configured with the following setting: **Set as default data view in Adobe Journey Optimizer**. [Learn more about data views](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/create-dataview){target="_blank"}
 
 
 ## How-to video{#video}
@@ -90,3 +90,5 @@ Access to these reporting capabilities depends on the context and product areas:
 The video below shows how to use the enhanced Journey Optimizer reporting with Customer Journey Analytics.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3430413)
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-report-gs-cja.md}}

@@ -59,7 +59,14 @@ Follow these steps to configure the **Enrichment** activity:
     * [Collection link](#collection-link)
 
     ![](../assets/enrichment-1.png)
- 
+
+
+    >[!NOTE]
+    >
+    >You can enrich your audience with the [execution metadata](../../personalization/functions/helpers.md#execution-metadata) of previous messages. Use the map functions to retrieve the value of a key. [Learn more](../edit-expressions.md#map)
+    >
+    >This capability is in Limited Availability. Contact your Adobe representative to gain access.
+
 1. Click **[!UICONTROL Add link]** to create a link between the working table data and Adobe Journey Optimizer. [Learn more](#create-links)
 
     For example, if you load data from a file containing customer loyalty tier and last purchase date, you need to create a link to the profiles table to enrich recipient records with these attributes and use them for personalization or targeting.
@@ -98,6 +105,10 @@ To create a link:
 
     * **[!UICONTROL Simple join]**: Match records on a specific attribute pair. Click **[!UICONTROL Add join]**, then select the **[!UICONTROL Source]** and **[!UICONTROL Destination]** attributes to use as matching criteria.
     * **[!UICONTROL Advanced join]**: Build custom matching logic using the rule builder. Click **[!UICONTROL Create condition]** to get started.
+
+    >[!NOTE]
+    >
+    >For an **[!UICONTROL N cardinality collection link]**, each record in the primary set must have a unique join value. If several records share the same value, they all receive the same linked records, and the enriched data contains more records than expected.
 
 ## Examples {#example}
 
@@ -290,3 +301,5 @@ If you want to to view only offers from the enrichment activity, set the number 
 >
 >If you choose to have more than one offer in the **[!UICONTROL Enrichment]** activity at the **[!UICONTROL Number of offers to keep]** option, all the offers are displayed when clicking on the **[!UICONTROL Propositions]** icon.
 -->
+
+{{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-activities-enrichment.md}}

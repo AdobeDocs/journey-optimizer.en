@@ -162,3 +162,4 @@ This query returns "12".
 {%= toString(12) %} 
 ```
 
+{{$include /help/_includes/do-not-localize/personalization/ai-augmented-functions-math.md}}

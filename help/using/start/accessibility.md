@@ -63,7 +63,7 @@ The following common keyboard shortcuts are available in [!DNL Journey Optimizer
 | Select or clear an element that is in focus | Enter or Spacebar |
 | Cancel a selection, collapse a pane, or close a dialog box | Esc |
 
-You can use these shortcuts in specific areas of [!DNL Journey Optimizer] user interface:
+You can use these shortcuts in specific areas of the [!DNL Journey Optimizer] user interface:
 
 <table>
   <thead>

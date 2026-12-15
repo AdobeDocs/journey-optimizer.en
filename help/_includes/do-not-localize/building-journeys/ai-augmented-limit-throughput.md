@@ -49,4 +49,13 @@ For complete understanding, this information should be combined with the documen
 * **Q: What happens to requests that exceed the capping limit on an external data source?** — They are dropped; the Capping API does not queue excess requests.
 * **Q: Should I use custom actions or data sources for external data use cases?** — Custom actions are preferred because they support response handling; data sources should be used only when the use case specifically requires them.
 
+**Personas:**
+
+* **developer:** Can define capping limits at endpoint level for external data sources through Journey Optimizer's Capping APIs. Can use the throttling capabilities available at product level for custom actions. Can define the reading rate of the Read Audience activity in audience-triggered journeys, from 500 to 20 000 instances per second. Can add percentage split conditions with wait activities to go lower than 500/s, splitting the journey into branches that execute at a specific time. The page states that, with Capping APIs on external data sources, all remaining requests after the limit is reached will be dropped. Where: "Description of the use case".
+
+**Onboarding:**
+
+* **Level:** Experienced
+* **First minimal step:** In an audience-triggered journey, define the reading rate of the Read Audience activity, from 500 to 20 000 instances per second.
+
 +++

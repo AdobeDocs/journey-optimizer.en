@@ -98,7 +98,7 @@ To start using [!DNL Adobe Journey Optimizer], follow the steps below.
 
 See the [Adobe Experience Platform Web SDK documentation](https://experienceleague.adobe.com/docs/experience-platform/edge/personalization/rendering-personalization-content.html){target="_blank"} for more information on rendering personalized content.
 
-Adobe Journey Optimizer propositions for web surfaces are processed in a similar manner to the `__view__` decision scope propositions. Specifically, when `renderDecisions` option is set to `true` in the `sendEvent` command these will be automatically rendered by the Web SDK.
+Adobe Journey Optimizer propositions for web surfaces are processed in a similar manner to the `__view__` decision scope propositions. Specifically, when the `renderDecisions` option is set to `true` in the `sendEvent` command these will be automatically rendered by the Web SDK.
 
 Sample Journey Optimizer content proposition:
 

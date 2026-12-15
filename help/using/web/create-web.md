@@ -96,7 +96,7 @@ To add a **Web** activity to a journey, follow these steps:
 
     >[!NOTE]
     >
-    >As **Web** is an inbound experience activity, it comes with a 3-days **Wait** activity. [Learn more](../building-journeys/wait-activity.md#auto-wait-node)
+    >As **Web** is an inbound experience activity, it comes with a 3-day **Wait** activity. [Learn more](../building-journeys/wait-activity.md#auto-wait-node)
 
 1. Enter a **[!UICONTROL Label]** to identify your action in the journey canvas.
 
@@ -106,7 +106,7 @@ To add a **Web** activity to a journey, follow these steps:
 
     ![](assets/web-activity-configuration.png)
 
-1. You can add one or more inbound actions to your web experience by clicking the **[!UICONTROL Add action]** button. [Learn more](../building-journeys/journey-action.md#multi-action)
+1. You can add one or more inbound actions to your web experience by clicking the **[!UICONTROL Add action]** button. [Learn more](../delivery/multiple-inbound-actions.md)
 
 1. Go back to the journey canvas. If necessary, complete your journey flow by dragging and dropping additional actions or events. [Learn more](../building-journeys/about-journey-activities.md)
 
@@ -120,7 +120,7 @@ To start building your web experience through a campaign, follow the steps below
 
 1. Create a campaign. [Learn more](../campaigns/create-campaign.md)
 
-1. Select the type of campaign that you want to execute
+1. Select the type of campaign that you want to execute:
 
     * **Scheduled - Marketing**: execute the campaign immediately or on a specified date. Scheduled campaigns are aimed at sending marketing messages. They are configured and executed from the user interface.
 
@@ -286,7 +286,7 @@ Your web campaign takes the **[!UICONTROL Live]** [status](../campaigns/manage-c
 
 >[!NOTE]
 >
->After you click **[!UICONTROL Activate]**, it can take up to 15 minutes for web campaigns changes to be available live on your website.
+>After you click **[!UICONTROL Activate]**, it can take up to 15 minutes for web campaign changes to be available live on your website.
 >
 >If you defined a schedule for your web campaign, it has the **[!UICONTROL Scheduled]** [status](../campaigns/manage-campaigns.md#statuses) until the start date and time are reached.
 
@@ -308,13 +308,13 @@ When a web journey or campaign is live, you can stop it to prevent your audience
 
         ![](assets/web-journey-stop.png)
 
-1. The modifications you added are not be visible anymore to the audience you defined.
+1. The modifications you added are not visible anymore to the audience you defined.
 
 >[!NOTE]
 >
 >Once a web journey or campaign is stopped, you cannot edit or activate it again. You can only duplicate it and activate the duplicated journey/campaign.
 
-## How-to video{#video}
+## How-to video {#video}
 
 The video below shows how to create a web campaign, configure its properties, review, and publish it.
 

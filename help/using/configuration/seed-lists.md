@@ -73,7 +73,7 @@ Seed addresses are not real profiles nor test profiles as they do not include an
 
     +++ If you are a product owner:
 
-    You need to keep track of actual messages sent out to customers. Indeed, your team and leadership may be interested in some campaigns and need to be added on an ad hoc basis for receiving copies of message at the delivery time.
+    You need to keep track of actual messages sent out to customers. Indeed, your team and leadership may be interested in some campaigns and need to be added on an ad hoc basis for receiving copies of messages at the delivery time.
 
     +++
 
@@ -107,7 +107,7 @@ Use the **[!UICONTROL Delete]** button to permanently remove an entry.
 
 >[!CAUTION]
 >
->It is not possible to delete a seed list which is used in an active [campaign](../campaigns/review-activate-campaign.md) or [journey](../building-journeys/publish-journey.md), or which is associated with a channel configuration. You need to deactivate the campaign/journey, or edit it to use another configuration that has not the seed list selected, and remove the seed list from the channel configuration. [Learn more about using a seed list](#use-seed-list)
+>It is not possible to delete a seed list which is used in an active [campaign](../campaigns/review-activate-campaign.md) or [journey](../building-journeys/publish-journey.md), or which is associated with a channel configuration. You need to deactivate the campaign/journey, or edit it to use another configuration that does not have the seed list selected, and remove the seed list from the channel configuration. [Learn more about using a seed list](#use-seed-list)
 
 You can click a seed list name to edit it. <!--Use the **[!UICONTROL Edit]** button to edit a seed list.-->
 
@@ -193,3 +193,5 @@ Now each time an email message is sent out to your customers through that campai
 >[Test mode](../building-journeys/testing-the-journey.md) journeys do not send emails to the seed list. To check your email content, use the [preview and test](../content-management/preview-test.md) functionality before sending your message.
 >
 >For recurring journeys, the email delivery is sent to the seed addresses at every journey execution, provided that at least one profile reaches the email node.
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-seed-lists.md}}

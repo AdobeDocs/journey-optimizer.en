@@ -42,7 +42,7 @@ topic_v2:
 
 With Adobe Journey Optimizer, you can design and send engaging messages on WhatsApp. Simply add a WhatsApp action to your journey or campaign and craft your message content as detailed below. Adobe Journey Optimizer also lets you test your WhatsApp messages before sending them, ensuring perfect rendering, accurate personalization, and proper configuration of all settings.
 
-Note that only Outbound messages elements are supported in Journey Optimizer. 
+Note that Journey Optimizer supports only outbound messages. 
 
 +++ Learn more about supported message elements and interactive buttons
 
@@ -54,7 +54,6 @@ The following message types are supported in WhatsApp:
 | Text | Supports dynamic content through parameters. |
 | Images (JPEG, PNG) | Must be in 8-bit RGB or RGBA format and under 5 MB in size. |
 | Videos | Must be 3GPP or MP4, under 16 MB, and hosted via URL. |
-| Audio | Only available for response messages. Must be AAC, AMR, MP3, MP4 audio, or OGG format, hosted on a URL, and under 16 MB. |
 | Documents | Must be under 100 MB, hosted on a URL, and in one of the following formats: .txt, .xls/.xlsx, .doc/.docx, .ppt/.pptx, or .pdf. |
 | Body Text | Supports dynamic content through parameters. |
 | Footer Text | Supports dynamic content through parameters. |
@@ -88,7 +87,7 @@ Browse the tabs below to learn how to add a WhatsApp message in a campaign or a 
 
 >[!TAB Add a WhatsApp message to a Journey]
 
-1. Open your journey then drag and drop a **WhatsApp activity** from the **Actions** section of the palette.
+1. Open your journey then select the **[!UICONTROL Action]** activity and choose **WhatsApp** channel. Learn more about the [Action activity](../building-journeys/journey-action.md).
 
     ![](assets/whatsapp-create-jo.png)
 
@@ -187,7 +186,7 @@ Note that your WhatsApp template must first be approved by Meta before using it 
 
     ![](assets/whatsapp-design-4.png)
 
-1. Use **[!UICONTROL Simulate content]** to preview your WhatsApp message content, shortened URLs, and personalized content. [Learn more](send-whatsapp.md)
+1. Use **[!UICONTROL Simulate content]** to preview your WhatsApp message content, shortened URLs, and personalized content. [Learn more](../test-approve/simulate-sample-input.md)
 
 Once you have performed your tests and validated the content, you can [send your WhatsApp message](send-whatsapp.md) to your audience and monitor its performance through [reporting](../reports/campaign-global-report-cja.md). For WhatsApp interaction data stored in Experience Platform, see [Analyze WhatsApp interactions](send-whatsapp.md#whatsapp-channel-context). 
 
@@ -210,7 +209,7 @@ Once you have performed your tests and validated the content, you can [send your
 
 1. Use the personalization editor to define content, add personalization and dynamic content. You can use any attribute, such as the profile name or city for example. You can also define conditional rules. Browse to the following pages to learn more about [personalization](../personalization/personalize.md) and [dynamic content](../personalization/get-started-dynamic-content.md) in the personalization editor.
 
-1. Use **[!UICONTROL Simulate content]** to preview your WhatsApp message content, shortened URLs, and personalized content. [Learn more](send-whatsapp.md)
+1. Use **[!UICONTROL Simulate content]** to preview your WhatsApp message content, shortened URLs, and personalized content. [Learn more](../test-approve/simulate-sample-input.md)
 
 Once you have performed your tests and validated the content, you can send your WhatsApp message to your audience. These steps are detailed on [this page](send-whatsapp.md)
 
@@ -224,7 +223,7 @@ Once you have performed your tests and validated the content, you can send your 
 
 1. Use the personalization editor to define content, add personalization and dynamic content. You can use any attribute, such as the profile name or city for example. You can also define conditional rules. Browse to the following pages to learn more about [personalization](../personalization/personalize.md) and [dynamic content](../personalization/get-started-dynamic-content.md) in the personalization editor.
 
-1. Use **[!UICONTROL Simulate content]** to preview your WhatsApp message content, shortened URLs, and personalized content. [Learn more](send-whatsapp.md)
+1. Use **[!UICONTROL Simulate content]** to preview your WhatsApp message content, shortened URLs, and personalized content. [Learn more](../test-approve/simulate-sample-input.md)
 
 Once you have performed your tests and validated the content, you can send your WhatsApp message to your audience. These steps are detailed on [this page](send-whatsapp.md)
 

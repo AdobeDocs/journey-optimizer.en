@@ -59,26 +59,26 @@ To access the new mobile onboarding quick start workflow, browse to **[!DNL Data
 
 Below are a few additional features:
  
-* Easy four step workflow and user interface.
+* Easy four-step workflow and user interface.
 * Delivers a basic setup to start collecting mobile event data via the [Adobe Experience Platform Mobile SDK](https://developer.adobe.com/client-sdks/documentation){target="_blank"} in minutes.
 * Ability to test and validate a basic mobile push event leveraging [Adobe Experience Platform Assurance](https://experienceleague.adobe.com/docs/experience-platform/assurance/home.html){target="_blank"}.
-* Auto creates and configures all necessary Data Collection, and Journey Optimizer assets. 
-* In product guidance and tooltips.
+* Auto creates and configures all necessary Data Collection and Journey Optimizer assets. 
+* In-product guidance and tooltips.
 * Provides a natural transition for more advanced implementation if needed.
 
 ## Set up {#setup-mobile-wf}
 
-The first step of this workflow auto creates and configures all necessary Data Collection, and Journey Optimizer assets, such as Mobile Properties, Mobile Extensions, Journey Optimizer Extension, Rules, Data Elements, etc.
+The first step of this workflow auto creates and configures all necessary Data Collection and Journey Optimizer assets, such as Mobile Properties, Mobile Extensions, Journey Optimizer Extension, Rules, Data Elements, etc.
 
 After accepting Beta Terms & Conditions, enter the name of your mobile app and click **[!DNL Next]**.
 
 ![](assets/mobile-wf-setup.png)
 
-Provide information for iOS and Android platforms, including your App ID and authentification keys or key file.
+Provide information for iOS and Android platforms, including your App ID and authentication keys or key file.
 
 ## Implement{#implement-mobile-wf}
 
-Next step provides step-by-step guidance to install the code to your mobile app.
+The next step provides step-by-step guidance to install the code to your mobile app.
 
 ![](assets/mobile-wf-add-code.png)
 
@@ -92,7 +92,7 @@ Review and check the implementation to validate it. You can send a test push not
 
 ## Review {#review-mobile-wf}
 
-Automated setup is done. You can now visit your tag mobile property and configure your rules or data element, and  start sending push notifications with Adobe Journey Optimizer.
+Automated setup is done. You can now visit your tag mobile property and configure your rules or data element, and start sending push notifications with Adobe Journey Optimizer.
 
 ![](assets/mobile-wf-done.png)
 

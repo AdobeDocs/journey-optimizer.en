@@ -90,7 +90,7 @@ To attach a PDF file to an email message, follow the steps below.
 
 >[!NOTE]
 >
->When you save your message as [content template](../content-management/create-content-templates.md), the PDF attachment is not retained with the template. If you create a new email from the saved content template, you need to reattach the file.
+>When you save your message as a [content template](../content-management/create-content-templates.md), the PDF attachment is not retained with the template. If you create a new email from the saved content template, you need to reattach the file.
 
 ## Attach personalized PDF files for API-triggered campaigns {#personalized-attachments}
 
@@ -112,7 +112,7 @@ Personalized PDF attachments must be uploaded to the attachment-specific [Data L
 
 1. Generate the PDF files with the tool of your choice, and upload them to your Data Landing Zone container. 
   
-    Note that Data Landing Zone automatically deletes files after seven days, make sure the PDF files remain available in the container until message delivery and any retries are complete.
+    Note that Data Landing Zone automatically deletes files after seven days; make sure the PDF files remain available in the container until message delivery and any retries are complete.
 
 1. In the API payload, for each recipient, add an `attachments` array containing the file name, content type, and Data Landing Zone path of the PDF to send. [Learn how to personalize your API-triggered campaign content](../campaigns/api-triggered-campaign-content.md#contextual)
 

@@ -66,7 +66,7 @@ Detailed information on how to preview & test content is available in the [Conte
 
 ![Simulate content preview for a direct mail extraction file](assets/direct-mail-simulate.png){width="800" align="center"}
 
-Once that the file content is ready to be sent, close the simulate screen then click the **[!UICONTROL Review to activate]** button.
+Once the file content is ready to be sent, close the simulate screen then click the **[!UICONTROL Review to activate]** button.
 
 ## Validate & activate the direct mail campaign {#dm-validate}
 
@@ -105,7 +105,7 @@ Profiles are included in the *next* export cycle after they reach the Direct mai
   * Profiles arriving before **14:01** are exported at **14:01**.
   * Profiles arriving from **14:02** to **18:01** are exported at **18:01**.
 
-  This does not duplicate profiles, it batches them by arrival window.
+  This does not duplicate profiles; it batches them by arrival window.
 
 * **Update Profile activity timing** - In journeys, the **[!UICONTROL Update profile]** activity executes immediately at journey runtime when a profile reaches that activity. It does not wait for the Direct mail export cycle.
 

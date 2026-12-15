@@ -93,9 +93,9 @@ During the Dry run, the journey runs in simulation mode, applying the following 
 
   ![Greyed out action activities in a Dry run journey](assets/dry-run-greyed-activities.png){width="80%"}
 
-* **Data sources**, including external data sources, and **Wait** activities are disabled by default during Dry run. However you can change this behavior [when activating the Dry run mode](#journey-dry-run-start).
+* **Data sources**, including external data sources, and **Wait** activities are disabled by default during Dry run. However, you can change this behavior [when activating the Dry run mode](#journey-dry-run-start).
 
-* **Reaction** nodes are not executed: all profiles entering it will exit with success. However, the following priority rules apply:
+* **Reaction** nodes are not executed: all profiles entering them will exit with success. However, the following priority rules apply:
 
   * If a **Reaction** node is used with one or multiple **unitary event** nodes in parallel, profiles will always go through the reaction event.
   * If a **Reaction** node is used with one or multiple **reaction event** nodes in parallel, profiles will always go through the first one in the canvas (the one at the top).
@@ -106,7 +106,7 @@ During the Dry run, the journey runs in simulation mode, applying the following 
 >
 >* Permissions to start a Dry run are restricted to users with the **[!DNL Publish journeys]** high-level permission. Permissions to stop a Dry run are restricted to users with the **[!DNL Manage journeys]** high-level permission. Learn more about managing [!DNL Journey Optimizer] users' access rights in [this section](../administration/permissions-overview.md).
 >
->* Before starting using the Dry run capability, [read out the Guardrails and Limitations](#journey-dry-run-limitations).
+>* Before starting to use the Dry run capability, [read out the Guardrails and Limitations](#journey-dry-run-limitations).
 
 ## Start a Dry run {#journey-dry-run-start}
 
@@ -133,7 +133,7 @@ To activate Dry run, follow these steps:
 
 Once the Dry run mode publication is launched, you can visualize the journey execution and how profiles progress through journey branches and nodes.
 
-Metrics are displayed directly in the journey canvas. Learn more about journey live reporting and metrics, in [Live report in the journey canvas](report-journey.md). 
+Metrics are displayed directly in the journey canvas. Learn more about journey live reporting and metrics in [Live report in the journey canvas](report-journey.md). 
 
 ![Monitor the journey dry run execution](assets/dry-run-metrics.png)
 
@@ -154,7 +154,7 @@ Dry run journeys can also be stopped manually. To deactivate the Dry run mode, f
 
 1. Open the Dry run journey you want to stop. 
 1. Select the **[!UICONTROL Close]** button to end the test.
-    Links to last 24h and all time reports are available in the confirmation screen.
+    Links to last 24h and all-time reports are available in the confirmation screen.
 
     ![Stop the journey dry run execution](assets/dry-run-stop.png){width="50%"}
 

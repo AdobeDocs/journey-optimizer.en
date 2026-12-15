@@ -36,7 +36,7 @@ Below are frequently asked questions about **Integrations** in Adobe Journey Opt
 
 +++ What do Integrations do in Journey Optimizer?
 
-It connects external data sources into Journey Optimizer so you can pull content and data from third party systems into your campaigns and journeys, and personalize messages using that data.
+They connect external data sources into Journey Optimizer so you can pull content and data from third party systems into your campaigns and journeys, and personalize messages using that data.
 
 ➡️ [Learn more on the Integrations overview](integrations.md)
 
@@ -176,7 +176,7 @@ Verify the endpoint URL, HTTP method, path templates, headers and query paramete
 
 +++
 
-+++ Why marketers do not see my integration in the picker?
++++ Why do marketers not see my integration in the picker?
 
 Integrations must be **activated** after a successful test. Only active integrations appear when marketers open **[!UICONTROL Integrations]**. If the integration is still draft or inactive, complete activation first.
 

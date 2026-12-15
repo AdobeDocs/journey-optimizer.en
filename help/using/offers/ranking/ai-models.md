@@ -54,9 +54,11 @@ topic_v2:
 ---
 # Get started with AI models {#ai-models}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers AI models for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Get started with AI models](../../experience-decisioning/ranking/ai-models.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
 [!DNL Journey Optimizer] allows you to use a trained model system that ranks offers to display for a given profile.
 
@@ -66,7 +68,7 @@ For example, you can select an AI model for the email channel and another one fo
 
 >[!IMPORTANT]
 >
->Currently AI models are not supported in Journey Optimizer authored channels.
+>Currently, AI models are not supported in Journey Optimizer authored channels.
 
 ➡️ [Discover this feature in video](#video)
 
@@ -82,7 +84,7 @@ Two types of AI models are available in [!DNL Journey Optimizer]:
 
 * **Auto-optimization models** aim to serve offers that maximize the return (KPIs) set by business clients. These KPIs could be in the form of conversion rates, revenue, etc. At this point, Auto-optimization focuses on optimizing offer clicks with offer conversion as our target. Auto-optimization is non-personalized and optimizes based on "global" performance of the offers. [Learn more](auto-optimization-model.md)
 
-* **Personalized optimization models** allow you to define business goals and utilizes customer data to train business-oriented models to serve personalized offers and maximize KPIs. [Learn more](personalized-optimization-model.md)
+* **Personalized optimization models** allow you to define business goals and utilize customer data to train business-oriented models to serve personalized offers and maximize KPIs. [Learn more](personalized-optimization-model.md)
 
 ## Creating an AI model {#create-ai-model}
 
@@ -105,3 +107,5 @@ The main steps to create and use AI models are as follows:
 Learn how to create an AI model for Offer Decisioning and how to apply it to a decision.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3419959?quality=12)
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-ranking-ai-models.md}}

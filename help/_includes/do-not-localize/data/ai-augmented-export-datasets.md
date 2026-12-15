@@ -33,11 +33,11 @@ For complete understanding, this information should be combined with the documen
 * Required access control permissions: **Manage and Activate Dataset Destinations** (Destinations), **View Datasets** (Data Management), and **View Destinations** (Destinations).
 * AJO Message Export Dataset data is retained for 7 calendar days from ingestion.
 * The AJO Message Feedback Event Dataset uses batch ingestion; expect a data latency of up to 2 hours.
-* Cloud storage destinations are accessed from the **[!UICONTROL Destinations]** menu, in the **[!UICONTROL Catalog]** tab.
+* Cloud storage destinations are accessed from the **Destinations** menu, in the **Catalog** tab.
 
 **Terminology:**
 
-* Do not confuse: the **[!UICONTROL Export datasets]** button (dataset export) ≠ the **Activate** button (which, when Real-Time Customer profiles are used, exports datasets and activates audiences)
+* Do not confuse: the **Export datasets** button (dataset export) ≠ the **Activate** button (which, when Real-Time Customer profiles are used, exports datasets and activates audiences)
 
 **FAQ:**
 
@@ -46,6 +46,17 @@ For complete understanding, this information should be combined with the documen
 * **Q: How long is AJO Message Export Dataset data kept?** — Seven calendar days from ingestion.
 * **Q: Where do I start a dataset export?** — From the Destinations menu, Catalog tab; select Export datasets on the destination card and choose the connection.
 * **Q: How do I join exported data for reporting?** — Use `scopeDetails.correlationID` to join to the AJO Entity Dataset, and `exdRequestID` to tie a single decision request to analytics events.
+
+**Personas:**
+
+* **marketer:** Can export Journey Optimizer datasets to cloud storage destinations by selecting the Export datasets button, choosing a connection, and scheduling the export. The page states that datasets can be exported to 6 cloud storage destinations, accessible from the Destinations menu in the Catalog tab. Where: "Key steps to export datasets".
+
+**Onboarding:**
+
+* **Level:** Beginner
+* **First minimal step:** Set up your cloud storage destination by connecting to it from the destinations catalog.
+* **Success check:** The content of your dataset is deposited on your cloud storage location according to the schedule you configured.
+* **Next:** To join exported data for custom reporting using documented join keys: [Dataset query examples](/help/using/data/datasets-query-examples.md)
 
 +++
 

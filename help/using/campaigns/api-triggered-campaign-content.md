@@ -62,7 +62,7 @@ The content creation process depends on the channel you selected. Learn detailed
 
 >[!IMPORTANT]
 >
->[High Throughput campaigns](../campaigns/api-triggered-high-throughput.md) do not rely on Adobe profiles: all personalization must be included in the API payload as context data, as detailed below. This mode is available only for the email channel and in the US region.
+>[High Throughput campaigns](../campaigns/api-triggered-high-throughput.md) do not rely on Adobe profiles: all personalization must be included in the API payload as context data, as detailed below. This mode is available only for the email channel, across all regions except Switzerland. Note that High Throughput channel configurations themselves do not support contextual or profile-based personalization. [Learn more](../campaigns/api-triggered-high-throughput.md#guardrails). For other guardrails and limitations, see [API triggered campaign guardrails](api-triggered-campaigns.md#guardrails).
 
 ## Attach personalized PDF files {#attachments}
 
@@ -72,7 +72,7 @@ For transactional API-triggered email campaigns, you can include up to five PDF 
 
 You can pass additional data into the API payload that you can leverage to personalize your message.
 
-Let's take this example, where customers want to reset their password, and you want to send them a password reset URL that is generated in a third-party tool. With API triggered campaigns, you can pass this generated URL into the API payload, and leverage it into the campaign to add it into the message.
+Let us take this example, where customers want to reset their password, and you want to send them a password reset URL that is generated in a third-party tool. With API triggered campaigns, you can pass this generated URL into the API payload, and leverage it into the campaign to add it into the message.
 
 To do this, you need to pass them into the API payload, and add them in your message using the personalization editor. Use the `{{context.<contextualAttribute>}}` syntax, where `<contextualAttribute>` should match the name of the variable in your API payload containing the data that you want to pass.
 
@@ -85,7 +85,11 @@ Note that, for now, no contextual attribute is available for use in the left rai
 * The contextual attributes passed into the request cannot exceed 200kb and are always considered of type string.
 * The `context.system` syntax is restricted to Adobe internal usage only, and should not be used to pass contextual attributes.
 * Unlike profile-enabled events, the contextual data passed in the REST API is used for one-off communication and not stored against profile. At maximum, profile is created with the namespace details, if it was found missing.
-* Using a large number or heavy contextual data in your content may impact performances.
+* Using a large number or heavy contextual data in your content may impact performance.
+* Because no check is performed, make sure the contextual attribute path entered manually in your expression matches the payload structure exactly, including nesting and key names.
+* Decisioning based on context attributes is not supported in API triggered campaigns. This capability is available in Limited Availability. Contact your Adobe representative to gain access.
+
+For other guardrails and limitations, see [API triggered campaign guardrails](api-triggered-campaigns.md#guardrails).
 
 ## Test and check your content
 
@@ -101,3 +105,5 @@ Once your content is defined, use the **[!UICONTROL Simulate content]** button t
 ## Next steps {#next}
 
 Once your campaign configuration and content are ready, you can define the campaign audience. [Learn more](api-triggered-campaign-audience.md)
+
+{{$include /help/_includes/do-not-localize/campaigns/ai-augmented-api-triggered-campaign-content.md}}

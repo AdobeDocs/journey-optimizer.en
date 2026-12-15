@@ -50,17 +50,17 @@ topic_v2:
 
 >[!IMPORTANT]
 >
->If this is your first time creating an Push Notification, make sure the Push channel has been configured. [Learn more](push-gs.md).
+>If this is your first time creating a Push Notification, make sure the Push channel has been configured. [Learn more](push-gs.md).
 
-Push notifications help you reach your mobile app users and web visitors at any time, especially when they are not actively using your app or browsing your website. Push notifications may help you achieve a variety of use cases such as providing updates about your service, ask a user to take action, alert the user to a new deal, etc. Device platforms require opt-in before end-users may receive or view your notifications. User opt-in may be received as early as after the app is launched for the first time post-install, or in a subsequent session or workflow as appropriate. 
+Push notifications help you reach your mobile app users and web visitors at any time, especially when they are not actively using your app or browsing your website. Push notifications may help you achieve a variety of use cases such as providing updates about your service, asking a user to take action, alert the user to a new deal, etc. Device platforms require opt-in before end-users may receive or view your notifications. User opt-in may be received as early as after the app is launched for the first time post-install, or in a subsequent session or workflow as appropriate. 
 
 [!DNL Journey Optimizer] supports push notifications and helps you send highly relevant notifications at industry-leading throughput rates. Push notifications may include personalization and Journey-based context in order to leverage data insights your brand has with [!DNL Adobe CX Enterprise].
 
 Push notifications can be created:
 
-* In a **Journey**: Once you added a Push activity in your journey, and defined basic settings, use the **[!UICONTROL Actions: Push]** right pane to create the content for the Push notifications. [Learn how to create a journey](../building-journeys/journey-gs.md)
+* In a **Journey**: Once you have added a Push activity in your journey, and defined basic settings, use the **[!UICONTROL Actions: Push]** right pane to create the content for the Push notifications. [Learn how to create a journey](../building-journeys/journey-gs.md)
 
-* In a **Campaign**: Once you created a campaign, select Push notification as your action and define basic settings. Learn how to create [an action campaign](../campaigns/campaign-action.md#action-campaign-action) | [an API-triggered campaign](../campaigns/api-triggered-campaigns.md) | [an orchestrated campaign](../orchestrated/create-orchestrated-campaign.md#create)
+* In a **Campaign**: Once you have created a campaign, select Push notification as your action and define basic settings. Learn how to create [an action campaign](../campaigns/campaign-action.md#action-campaign-action) | [an API-triggered campaign](../campaigns/api-triggered-campaigns.md) | [an orchestrated campaign](../orchestrated/create-orchestrated-campaign.md#create)
 
 Use the dedicated tabs to define the push notification settings for **iOS**, **Android**, and **Web** platforms.
 
@@ -68,14 +68,14 @@ Use the dedicated tabs to define the push notification settings for **iOS**, **A
 >
 >While **[!DNL Journey Optimizer]** provides ways of managing opt-out in emails and mobile messages, push notifications do not require any action on your side, as recipients can unsubscribe through their devices themselves. For example, upon downloading or when using your app, they can select to stop notifications. Similarly, they can change the notification settings through the mobile operating system or web browser settings. To verify a profile's push consent status in the AEP profile viewer, see [Check push opt-out status](../privacy/opt-out.md#push-opt-out-status).
 
-</br>
+<br>
 
 <table style="table-layout:fixed"><tr style="border: 0;">
 <td>
 <a href="create-push.md">
 <img alt="Lead" src="../assets/do-not-localize/push-create.jpg">
 </a>
-<div><a href="create-push.md"><strong>Create a push notification</strong>
+<div><a href="create-push.md"><strong>Create a push notification</strong></a>
 </div>
 <p>
 </td>

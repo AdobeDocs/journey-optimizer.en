@@ -103,7 +103,7 @@ The SMS usage reports present mobile-originated (MO) and mobile-terminated (MT) 
 
 1. In the left rail, browse to **[!UICONTROL Administration]** > **[!UICONTROL Channels]** > **[!UICONTROL SMS Settings]**. 
 
-1. Access the **[!UICONTROL View SMS usage metrics]** menu, then, click **[!UICONTROL Configure new report]**.
+1. Access the **[!UICONTROL View SMS usage metrics]** menu, then click **[!UICONTROL Configure new report]**.
 
     ![](assets/usage_report_1.png)
   

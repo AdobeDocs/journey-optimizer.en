@@ -77,7 +77,7 @@ Follow these steps to configure access management:
     
 1. **Understand roles**. Roles are a set of unitary rights which allows users access to certain functionalities or objects in the interface. Learn more in the [out-of-the-box roles](../../administration/ootb-product-profiles.md) section.
 
-1. **Set permissions** for roles, including **Sandboxes**, and give access to your team members by assigning them to different roles. Permissions are unitary rights that allow you to define the authorizations assigned to **[!UICONTROL Role]**. Each permission is gathered under capabilities, e.g. Journey or Offers, which represents the different functionalities or objects in [!DNL Journey Optimizer]. Learn more in the [Permission levels](../../administration/high-low-permissions.md) section.
+1. **Set permissions** for roles, including **Sandboxes**, and give access to your team members by assigning them to different roles. Permissions are unitary rights that allow you to define the authorizations assigned to **[!UICONTROL Role]**. Each permission is gathered under capabilities, e.g. Journey or Offers, which represent the different functionalities or objects in [!DNL Journey Optimizer]. Learn more in the [Permission levels](../../administration/high-low-permissions.md) section.
 
 1. **Use object-level access control** (optional). Apply access labels to objects like journeys, campaigns, and channel configurations to control which users can access specific resources. Learn more about [Object-level access control (OLAC)](../../administration/object-based-access.md).
 
@@ -126,6 +126,20 @@ Follow these steps:
 
     Learn more about deliverability management in [!DNL Adobe Journey Optimizer] [on this page](../../reports/deliverability.md).
 
+## Configure journeys
+
+Once channels are configured, set up the technical building blocks that journey authors need before they can build and publish journeys:
+
+* **Data Sources** — Connect journeys to external systems to retrieve additional data at run time (for example, loyalty tier, reservation status).
+* **Events** — Define the triggers that start or advance journeys when a customer action or business signal occurs.
+* **Actions** — Configure custom connections to third-party systems when using external message delivery platforms.
+
+For a step-by-step overview and configuration checklist, see [Configure journeys: Data Sources, Events, and Actions](../../configuration/about-data-sources-events-actions.md).
+
+>[!NOTE]
+>
+>This configuration is typically performed by a Data Engineer or technical administrator in coordination with journey authors.
+
 ## Additional capabilities
 
 As your organization's needs grow, consider these advanced capabilities:
@@ -167,7 +181,7 @@ Collaborate with [Developers](developer.md) on API access and testing:
 Collaborate with [Marketers](marketer.md) on permissions and channel setup:
 
 * Assign appropriate permissions to create journeys and campaigns
-* Configure channels they'll use (email, push, mobile, etc.)
+* Configure channels they will use (email, push, mobile, etc.)
 * Support testing environments and approval workflows
 * Enable access to new features and capabilities
 * Share decision guides to help your team choose the right approach: [Journeys vs Campaigns](../journeys-vs-campaigns.md) and [Journey types: choose the right one](../../building-journeys/journey-types-selection.md)

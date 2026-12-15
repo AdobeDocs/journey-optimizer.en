@@ -105,7 +105,7 @@ To create a subscription list, follow the steps below.
 
    You can invite persons to **join the list**, by subscribing to a newsletter, or registering to an event. You can also **send personalized messages** to the subscribers.
 
-    For example, to invite an audience to register to an event or subscribe to a newsletter, you can send them a message with a link to a landing page for them to join the event or subscribe. Profiles who opt-in through the landing page form are added to the subscription list that you created for this purpose. 
+    For example, to invite an audience to register to an event or subscribe to a newsletter, you can send them a message with a link to a landing page for them to join the event or subscribe. Profiles who opt in through the landing page form are added to the subscription list that you created for this purpose. 
 
 * Send messages to subscribers
 
@@ -115,6 +115,9 @@ To create a subscription list, follow the steps below.
 
 Learn how to use your subscription list in [this use case](lp-use-cases.md#subscription-to-a-service).
 
+>[!NOTE]
+>
+>Each subscription list can be used only once on the primary page of a landing page. [Learn more](lp-content.md#use-form-component)
 
 ## Browse your subscription lists {#browse-subscription-lists}
 
@@ -124,9 +127,9 @@ The list displays all the subscription lists created. You can filter them based 
 
 The possible statuses are as follows:
 
-* **[!UICONTROL Not started]**: You defined a start date that is later than the current day. The subscribed profiles will not receive yet communications relating to this subscription list.
-* **[!UICONTROL Live]**: The current day is comprised between the subscription list start date and end date, or you did not defined end/start dates, which means the subscription list is always live.
-* **[!UICONTROL Expired]**: The end date is passed, thus the subscription list is not valid anymore. Any subscribed profile will not receive any more communications relating to this subscription list.
+* **[!UICONTROL Not started]**: You defined a start date that is later than the current day. The subscribed profiles will not receive communications yet relating to this subscription list.
+* **[!UICONTROL Live]**: The current day is comprised between the subscription list start date and end date, or you did not define end/start dates, which means the subscription list is always live.
+* **[!UICONTROL Expired]**: The end date has passed, thus the subscription list is not valid anymore. Any subscribed profile will not receive any more communications relating to this subscription list.
 
 
 ## Monitor your subscription lists {#monitor-subscription-lists}
@@ -140,3 +143,5 @@ You can monitor your subscription list impacts through dedicated reports. You ca
 * Subscription list All time reports, with Customer Journey Analytics
 
     These reports focus on events that occurred at least two hours ago and cover events over a selected time period. The **Subscription report** offers essential insights into profiles' subscriptions and unsubscriptions associated with particular lists, helping you understand the effectiveness of different subscription campaigns and initiatives in driving engagement and conversions. [Learn more](../reports/subscription-report-global-cja.md)
+
+{{$include /help/_includes/do-not-localize/landing-pages/ai-augmented-subscription-list.md}}

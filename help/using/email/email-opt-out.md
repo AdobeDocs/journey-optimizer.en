@@ -61,7 +61,7 @@ When sending messages from journeys or campaigns, you must always ensure that cu
 
 To insert an unsubscription link in your email content, you can:
 
-* Add a one click unsubscribe URL in the email header. The **[!UICONTROL Enable List-Unsubscribe]** option at the channel configuration level adds an opt-out link to the email header. [Learn more about opt-out in email header](#unsubscribe-header)
+* Add a one-click unsubscribe URL in the email header. The **[!UICONTROL Enable List-Unsubscribe]** option at the channel configuration level adds an opt-out link to the email header. [Learn more about opt-out in email header](#unsubscribe-header)
 
 * Enable the **one-click opt-out link** for your email.  [Learn how to add a one-click opt-out link](#one-click-opt-out)
 
@@ -110,6 +110,8 @@ To set a personalized unsubscribe URL, insert a one-click opt-out link into the 
 
     * **[!UICONTROL Channel]**: The opt-out applies to future messages sent to the profile's target (i.e. email address) for the current channel. If several targets are associated with a profile, the opt-out applies to all targets (i.e. email addresses) in the profile for that channel.
     * **[!UICONTROL Identity]**: The opt-out applies to future messages sent to the specific target (i.e. email address) being used for the current message.
+    [Learn more about consent levels and how to choose one](consent-level.md)
+
     <!--* **[!UICONTROL Subscription]**: The opt-out applies to future messages associated with a specific subscription list. This option can only be selected if the current message is associated with a subscription list.-->
 
 1. Save your changes.
@@ -124,11 +126,11 @@ To implement this unsubscription mode, you must create and publish an opt-out la
 
 ### Prerequisites {#prereq-lp}
 
-To set up a two step opt-out mechanism, you must create your own unsubscription landing pages. The first landing page will be linked from your message and must contain a call-to-action button. A confirmation message should display when the user clicks on the button.
+To set up a two-step opt-out mechanism, you must create your own unsubscription landing pages. The first landing page will be linked from your message and must contain a call-to-action button. A confirmation message should display when the user clicks on the button.
 
 Learn how to create a landing page in Adobe Journey Optimizer to manage unsubscriptions on [this page](../landing-pages/lp-use-cases.md#opt-out).
 
-You can also use an external landing page. In that case, configure the API to send the information to Adobe Journey Optimizer when a recipients has unsubscribed.
+You can also use an external landing page. In that case, configure the API to send the information to Adobe Journey Optimizer when a recipient has unsubscribed.
 
 +++ Learn how to implement an opt-out API call
 
@@ -197,7 +199,7 @@ You first need to add an unsubscribe link into a message. To do this, follow the
 
 ### Understand the unsubscribe flow {#send-message-unsubscribe-link}
 
-Once you configured the unsubscribe link to your landing page, your can complete and send your message to your subscribers.
+Once you configured the unsubscribe link to your landing page, you can complete and send your message to your subscribers.
 
 For the entire landing page opt-out flow to complete successfully, the following events are expected to occur in order:
 

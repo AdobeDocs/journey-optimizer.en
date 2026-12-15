@@ -34,11 +34,11 @@ level_v2:
 
 >[!ENDSHADEBOX]
 
-Once you [added a web experience](create-web.md#create-web-experience) to a journey or a campaign, you can edit the content of your site using the web designer.
+Once you have [added a web experience](create-web.md#create-web-experience) to a journey or a campaign, you can edit the content of your site using the web designer.
 
 [Learn how to author a web campaign in this video](#video)
 
-In [!DNL Journey Optimizer], web authoring is powered by the **Adobe Experience Cloud Visual Helper** chrome browser extension. [Learn more](web-prerequisites.md#visual-authoring-prerequisites)
+In [!DNL Journey Optimizer], web authoring is powered by the **Adobe Experience Cloud Visual Helper** Chrome browser extension. [Learn more](web-prerequisites.md#visual-authoring-prerequisites)
 
 >[!CAUTION]
 >
@@ -199,7 +199,7 @@ The ability to change the device size is designed for responsive sites that rend
 >
 >Currently, [!DNL Journey Optimizer] does not support device size-specific page changes. This means that for example if you have a separate mobile website with a separate site structure, you should make the changes specific to your mobile site in a different campaign.
 
-## How-to video{#video}
+## How-to video {#video}
 
 The video below shows how to author a web experience using the web designer in [!DNL Journey Optimizer] campaigns.
 

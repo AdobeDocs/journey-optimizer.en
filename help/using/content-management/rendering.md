@@ -33,7 +33,7 @@ You can leverage your **Litmus** account into [!DNL Journey Optimizer] to instan
 
 To check email rendering, follow these steps:
 
-1. From the edit content screen of your message or in the Email Designer, click **[!UICONTROL Simulate content]**, then select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown.
+1. From the edit content screen of your message or in the Email Designer, select **[!UICONTROL Simulate content]**. To check rendering with test profiles, select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown.
 
 1. Select the **[!UICONTROL Render email]** button.
 
@@ -56,3 +56,5 @@ To check email rendering, follow these steps:
 >[!CAUTION]
 >
 >When connecting your **Litmus** account with [!DNL Journey Optimizer], you agree that test messages are sent to Litmus: once sent, these emails are no longer managed by Adobe. As a consequence, Litmus data retention email policy applies to these emails, including personalization data that may be included in these test messages.
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-rendering.md}}

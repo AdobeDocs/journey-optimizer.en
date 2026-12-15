@@ -67,6 +67,8 @@ From this list, you can click the three dots next to a landing page and select t
     >
     >If you unpublish a landing page which is referenced in a message, the link to the landing page will be broken and users will get an error page if they try to access it.
 
+    A message or a landing page can link only to a landing page that exists, is published, and has not expired.
+
 * **Duplicate** any landing page.
 
 * Edit a landing page's associated [tags](../start/search-filter-categorize.md#tags).
@@ -84,7 +86,7 @@ From this list, you can click the three dots next to a landing page and select t
 
 To easily navigate your landing pages, you can use folders to organize them more effectively into a structured hierarchy. This enables you to categorize and manage the items according to your organization needs.
 
-1. Click the **[!UICONTROL All Landing Pages]** button to display all the items previsously created without the folder grouping.
+1. Click the **[!UICONTROL All Landing Pages]** button to display all the items previously created without the folder grouping.
 
     ![](assets/lp-folders.png)
 
@@ -111,3 +113,5 @@ To easily navigate your landing pages, you can use folders to organize them more
 1. Now you can navigate to the folder that you just created. Each new landing page you [create](create-lp.md#create-landing-page) from here is saved into the current folder.
 
     ![](assets/lp-folder-create.png)
+
+{{$include /help/_includes/do-not-localize/landing-pages/ai-augmented-manage-lp.md}}

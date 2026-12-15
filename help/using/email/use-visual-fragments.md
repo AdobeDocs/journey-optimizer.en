@@ -46,13 +46,13 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-A fragment is a reusable component that can be referenced in one or more emails across Journey Optimizer campaigns, journeys or content template. This functionality allows to prebuilt multiple custom content blocks that can be used by marketing users to quickly assemble email contents in an improved design process. [Learn how to create and manage fragments](../content-management/fragments.md).
+A fragment is a reusable component that can be referenced in one or more emails across Journey Optimizer campaigns, journeys or content templates. This functionality allows you to prebuild multiple custom content blocks that can be used by marketing users to quickly assemble email contents in an improved design process. [Learn how to create and manage fragments](../content-management/fragments.md).
 
 ➡️ [Learn how to manage, author and use fragments in this video](../content-management/fragments.md#video-fragments)
 
 ## Use a fragment {#use-fragment}
 
-To use a fragment into an email, follow the steps below.
+To use a fragment in an email, follow the steps below.
 
 >[!NOTE]
 >
@@ -66,7 +66,7 @@ To use a fragment into an email, follow the steps below.
 
 1. The list of all visual fragments created on the current sandbox is displayed. They are sorted by creation date: recently added visual fragments are shown first in the list. You can:
 
-    * Search for a specific fragment by starting typing its label.
+    * Search for a specific fragment by starting to type its label.
     * Sort fragments in ascending or descending order.
     * Change the way the fragments are displayed (cards or list view).
     * Refresh the list.
@@ -81,7 +81,7 @@ To use a fragment into an email, follow the steps below.
 
     >[!CAUTION]
     >
-    >You can add any **Draft** or **Live** fragment to your content. However, you won't be able to activate your journey or campaign if a fragment with the Draft status is being used in it. At journey or campaign publication, draft fragments will show an error and you'll need to approve them to be able to publish.
+    >You can add any **Draft** or **Live** fragment to your content. However, you will not be able to activate your journey or campaign if a fragment with the Draft status is being used in it. At journey or campaign publication, draft fragments will show an error and you will need to approve them to be able to publish.
     
 1. Like any other component, you can move the fragment around in your content.
 

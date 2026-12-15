@@ -9,7 +9,7 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page lists the errors that [!DNL Adobe Journey Optimizer] returns when you send proofs, preview content with test profiles, or create the simulated users of a journey simulation, with the cause and the fix of each.
+* **TL;DR:** This page lists the errors that Adobe Journey Optimizer returns when you send proofs, preview content with test profiles, or create the simulated users of a journey simulation, with the cause and the fix of each.
 
 **Intents:**
 * Know what to note and whom to contact when an error persists after the listed steps
@@ -70,8 +70,8 @@ For complete understanding, this information should be combined with the documen
 * **CJMPTS-1023-500** — The message says the proof job could not continue because of a missing IMS user token. Log out and log in again, then send the proof again.
 * **CJMPTS-1503-400** — "Message publishing is in progress." The message is still being published. Wait until the publication completes, then send the proof again.
 * **CJMPTS-1504-400** — "Errors during message publication." Fix the errors reported on the message, then try again.
-* **AJOTDS-000001-404** — No simulated user exists with the ID in the message. Check the ID against the simulated users in **[!UICONTROL Browse inventory]**, or create the simulated user.
-* **AJOTDS-000002-404** — No simulated user exists with the namespace and identity value in the message. Check them against the simulated users in **[!UICONTROL Browse inventory]**, or create the simulated user.
+* **AJOTDS-000001-404** — No simulated user exists with the ID in the message. Check the ID against the simulated users in **Browse inventory**, or create the simulated user.
+* **AJOTDS-000002-404** — No simulated user exists with the namespace and identity value in the message. Check them against the simulated users in **Browse inventory**, or create the simulated user.
 * **AJOTDS-000015-400** — The audience ID is missing. Select the audience for the simulated user.
 * **AJOTDS-000016-400** — The audience type is missing. Select the audience type for the simulated user.
 * **AJOTDS-000019-400** — The same audience is listed more than once. Remove the duplicate entries so each audience appears once.
@@ -79,13 +79,24 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Proofs: Send proofs using test profile data (content-management/proofs.md)
-* Preview and test: Get started with preview and test (content-management/preview-test.md)
-* Journey simulation overview: Get started with journey simulation (building-journeys/simulate-journey-gs.md)
-* Simulated users: Create and manage simulated users (building-journeys/simulate-journey.md)
-* Other error code prefixes: Error codes reference (building-journeys/error-codes-reference.md)
-* Support options when an error persists: Getting support (building-journeys/error-codes-reference.md)
-* Contacting Adobe Support: Support ticket guidelines (start/user-interface.md)
+* Proofs: [Send proofs using test profile data](/help/using/content-management/proofs.md)
+* Preview and test: [Get started with preview and test](/help/using/content-management/preview-test.md)
+* Journey simulation overview: [Get started with journey simulation](/help/using/building-journeys/simulate-journey-gs.md)
+* Simulated users: [Create and manage simulated users](/help/using/building-journeys/simulate-journey.md)
+* Other error code prefixes: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
+* Contacting Adobe Support: [Support ticket guidelines](/help/using/start/user-interface.md)
+
+**Personas:**
+
+* **marketer:** Can fix proof and preview errors by sending proofs to ten or fewer recipients and selecting only profiles flagged as test profiles. Can fix simulated user errors by providing an identity namespace and identity value, and correcting attributes to match the profile schema. The page states that a maximum number of simulated users applies, shown in the message of error AJOTDS-000037-400. Where: "Guardrails".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Identify the error prefix, the error number, and the HTTP status in the error message.
+* **Success check:** The proof, preview, or simulated user action completes without returning an error.
+* **Previous:** Sending a proof using test profile data: [Send email proofs](/help/using/content-management/proofs.md); Creating simulated users to run a journey simulation: [Simulate your journey](/help/using/building-journeys/simulate-journey.md)
+* **Next:** Finding the other error code prefixes: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
 
 +++
 

@@ -9,7 +9,7 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** The page gives the cause and the fix for the personalization errors that [!DNL Adobe Journey Optimizer] returns when you validate or publish content with personalization expressions, or when you create an encryption key, grouped into four families: variables and paths, helpers, syntax and content validation, and URL parameter encryption keys.
+* **TL;DR:** The page gives the cause and the fix for the personalization errors that Adobe Journey Optimizer returns when you validate or publish content with personalization expressions, or when you create an encryption key, grouped into four families: variables and paths, helpers, syntax and content validation, and URL parameter encryption keys.
 
 **Intents:**
 * Know what to note and whom to contact when an error persists after the listed steps.
@@ -47,9 +47,9 @@ For complete understanding, this information should be combined with the documen
 * **Q: Why do I get "Path {variable} not found" or "{variable} not found"?** — For CJMTL-010001-422 ("{variable} not found") and CJMRT-010001-422 ("Path {variable} not found"), the variable or path named in the message is not found. In the personalization editor, check the name and path of the variable, and replace it with a field defined in the schema. CJMRT-070003-422 (variable not found in the execution context) and CJMRT-070008-422 (path not supported) have their own causes, listed under Troubleshooting.
 * **Q: Why do I get a type mismatch?** — For CJMTL-010002-422 and CJMRT-010002-422, use a variable of the type shown in the message, for example an array in a loop. If a numeric or boolean value is stored as a string, convert it with stringToNumber() or toBool(). For CJMRT-070007-422, use a variable of the type shown in the message, or convert the value with stringToNumber() or toBool() if it is stored as a string. For CJMRT-070002-422, the variable is expected to be an array: replace it with an array variable, or remove the loop.
 * **Q: Why is the name of my Let variable rejected (CJMTL-010013-422, CJMTL-010014-422)?** — The name is not valid. Start the name with a letter and use only letters and numbers.
-* **Q: What do I do when I get "Syntax errors found" or "Invalid syntax"?** — For CJMTL-010004-422, CJMTL-010011-422, and CJMRT-010004-422 (handlebars syntax), check the brackets, the quotes, and the helper syntax where the reason or the message points, then click **[!UICONTROL Validate]** in the personalization editor. For CJMTL-010015-422, check the syntax of the assignment expression named in the message, including the brackets and the quotes, then click **[!UICONTROL Validate]**. For CJMRT-071011-400 ("Syntax errors found"), click **[!UICONTROL Validate]** in the personalization editor to find the syntax errors, then check the brackets, the quotes, and the helper syntax.
-* **Q: Why is my encryption key refused?** — The key must be 256 bits (32 bytes) long and encoded in base64 (**CJMRT-081601-400**, **CJMRT-081602-400**): generate a key of 32 bytes, encode it in base64, and create it again in the **[!UICONTROL Key registry]** (**[!UICONTROL Administration]** > **[!UICONTROL Configurations]** > **[!UICONTROL Manage]**). The key name can contain only letters, numbers, and hyphens (**CJMRT-081603-400**): rename the key.
-* **Q: What does "Encryption / Signing keys could not be resolved" mean (CJMRT-070011-422)?** — The encryption or signing keys could not be resolved. Check that the key used by the encryption helper exists and has the **[!UICONTROL Active]** status in the **[!UICONTROL Key registry]** of the current sandbox.
+* **Q: What do I do when I get "Syntax errors found" or "Invalid syntax"?** — For CJMTL-010004-422, CJMTL-010011-422, and CJMRT-010004-422 (handlebars syntax), check the brackets, the quotes, and the helper syntax where the reason or the message points, then click **Validate** in the personalization editor. For CJMTL-010015-422, check the syntax of the assignment expression named in the message, including the brackets and the quotes, then click **Validate**. For CJMRT-071011-400 ("Syntax errors found"), click **Validate** in the personalization editor to find the syntax errors, then check the brackets, the quotes, and the helper syntax.
+* **Q: Why is my encryption key refused?** — The key must be 256 bits (32 bytes) long and encoded in base64 (**CJMRT-081601-400**, **CJMRT-081602-400**): generate a key of 32 bytes, encode it in base64, and create it again in the **Key registry** (**Administration** > **Configurations** > **Manage**). The key name can contain only letters, numbers, and hyphens (**CJMRT-081603-400**): rename the key.
+* **Q: What does "Encryption / Signing keys could not be resolved" mean (CJMRT-070011-422)?** — The encryption or signing keys could not be resolved. Check that the key used by the encryption helper exists and has the **Active** status in the **Key registry** of the current sandbox.
 
 **Troubleshooting:**
 
@@ -69,7 +69,7 @@ For complete understanding, this information should be combined with the documen
     * "Insufficient parameters for helper {helper}. Undefined {param}" (**CJMTL-010009-422**): the helper has too few parameters. Add the undefined parameter named in the message.
     * "Insufficient arguments for {helperName}. Missing argument {missingArgument}" (**CJMRT-070004-422**): the helper has too few arguments. Add the missing argument named in the message.
 * **Syntax and content validation**: errors when you validate or publish content that has an expression with a syntax error.
-    * Syntax error (**CJMTL-010004-422**, **CJMTL-010011-422**, **CJMTL-010015-422**, **CJMRT-010004-422**, **CJMRT-071011-400**): check the brackets, the quotes, and the helper syntax, then click **[!UICONTROL Validate]** in the personalization editor (see the FAQ for the per-code fix).
+    * Syntax error (**CJMTL-010004-422**, **CJMTL-010011-422**, **CJMTL-010015-422**, **CJMRT-010004-422**, **CJMRT-071011-400**): check the brackets, the quotes, and the helper syntax, then click **Validate** in the personalization editor (see the FAQ for the per-code fix).
     * "The field {fieldName} of {channel} variant is malformed" (**CJMRT-130001-400**): a field of the message variant is malformed. Open the field named in the message and fix its expression.
     * "The {variable} variable of the field {fieldName} of {channel} variant is malformed: Position: {position}" (**CJMRT-130004-400**): a variable of a field of the message variant is malformed. Open the field named in the message and fix the variable at the position shown.
     * "No segment definition found for {segmentId}" (**CJMRT-071012-404**): the audience (segment definition) used in the expression cannot be found. Replace the audience in the expression with one that exists in the current sandbox.
@@ -80,13 +80,24 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
-* Validation mechanisms for expressions: Validation mechanisms (personalization/personalization-build-expressions.md)
-* Available namespaces: Available namespaces (personalization/personalization-syntax.md)
-* Helper functions: Helper functions (personalization/functions/helpers.md)
-* Creating and managing encryption keys: Encrypt URL parameters in tracking links (personalization/url-parameter-encryption.md)
-* Other error code prefixes: Error codes reference (building-journeys/error-codes-reference.md)
-* Support options when an error persists: Getting support (building-journeys/error-codes-reference.md)
-* Contacting Adobe Support: Support ticket guidelines (start/user-interface.md)
+* Validation mechanisms for expressions: [Validation mechanisms](/help/using/personalization/personalization-build-expressions.md)
+* Available namespaces: [Available namespaces](/help/using/personalization/personalization-syntax.md)
+* Helper functions: [Helper functions](/help/using/personalization/functions/helpers.md)
+* Creating and managing encryption keys: [Encrypt URL parameters in tracking links](/help/using/personalization/url-parameter-encryption.md)
+* Other error code prefixes: [Error codes reference](/help/using/building-journeys/error-codes-reference.md)
+* Contacting Adobe Support: [Support ticket guidelines](/help/using/start/user-interface.md)
+
+**Personas:**
+
+* **marketer:** Can identify a personalization error from its code: the prefix CJMTL or CJMRT, the error number, and the HTTP status. Can fix errors on variables, paths, namespaces, helpers, syntax, content validation, and URL parameter encryption keys using the fix listed for each error code. The page states that an encryption key must be 32 bytes (256 bits) long and encoded in base64. Where: "Troubleshooting".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Generate a key of 32 bytes (256 bits), encode it in base64, and create it in the Key registry under Administration, Configurations, Manage.
+* **Success check:** The key exists and has the Active status in the Key registry of the current sandbox.
+* **Previous:** Build personalization expressions before troubleshooting errors: [Add personalization](/help/using/personalization/personalization-build-expressions.md)
+* **Next:** Create and manage encryption keys for URL parameters: [Encrypt URL parameters](/help/using/personalization/url-parameter-encryption.md)
 
 +++
 

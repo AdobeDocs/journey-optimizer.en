@@ -34,7 +34,7 @@ level_v2:
 
 >[!ENDSHADEBOX]
 
-Prior to creating an inbox, complete the steps in [Inbox configuration](inbox-configuration.md). The channel configuration identifies the target application or website, the page or rule, and the placement where the inbox is rendered.
+Before you create an inbox, you must complete the steps in [Inbox configuration](inbox-configuration.md). The channel configuration identifies the target application or website, the page or rule, and the placement where the inbox is rendered.
 
 To create a message inbox through a campaign, follow these steps:
 
@@ -60,12 +60,12 @@ To create a message inbox through a campaign, follow these steps:
 
 1. In the **[!UICONTROL Audience]** tab, click the **[!UICONTROL Select audience]** button to display the list of available Adobe Experience Platform audiences. [Learn more about audiences](../audience/about-audiences.md)
 
-1. In the **[!UICONTROL Identity namespace]** field, choose the namespace to use in order to identify the individuals from the selected segment. [Learn more about namespaces](../event/about-creating.md#select-the-namespace)
+1. In the **[!UICONTROL Identity namespace]** field, choose the namespace to use in order to identify the individuals from the selected audience. [Learn more about namespaces](../event/about-creating.md#select-the-namespace)
 
 1. You can schedule your campaign to a specific date or set to recur at regular intervals. [Learn more](../campaigns/create-campaign.md#schedule)
 
 1. Review and activate your campaign to send messages to the inbox.
 
-You can now choose this Inbox when creating your [Content card campaign](../content-card/create-content-card.md).
+You can now select the Inbox configuration of this inbox when creating your [Content card campaign](../content-card/create-content-card.md). The Inbox configuration defines the inbox surface for the Content card.
 
 {{$include /help/_includes/do-not-localize/inbox/ai-augmented-inbox-create.md}}

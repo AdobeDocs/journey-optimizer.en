@@ -81,7 +81,7 @@ Learn how to manage opt-out in Journey Optimizer email and mobile messages in th
 <a href="../email/email-opt-out.md">
 <img alt="Lead" src="../assets/do-not-localize/privacy-email-optout.jpeg" width="50%">
 </a>
-<div><a href="../email/email-opt-out.md"><strong>Email opt-out management</strong>
+<div><a href="../email/email-opt-out.md"><strong>Email opt-out management</strong></a>
 </div>
 <p>
 </td>
@@ -141,7 +141,7 @@ If a user has:
 
 The [personalization editor](../personalization/personalization-build-expressions.md) itself does not perform any consent checks or enforcement as it is not involved in the delivery of messages.
 
-However, the use of right-based acces control labels allows to restrict which fields can be used for personalization. The [message preview](../content-management/preview.md) and [email rendering service](../content-management/rendering.md) will mask the fields identified with sensitive information.
+However, the use of right-based access control labels allows to restrict which fields can be used for personalization. The [message preview](../content-management/preview.md) and [email rendering service](../content-management/rendering.md) will mask the fields identified with sensitive information.
 
 >[!NOTE]
 >
@@ -193,7 +193,7 @@ You can also add a personalization consent check to an audience by adding a spli
 
     ![](assets/perso-consent-audience-attribute-split.png)
 
-1. Click the pencil icon next to the **[!UICONTROL Attribute]** field  to bring up the **[!UICONTROL Select a profile attribute]** window.
+1. Click the pencil icon next to the **[!UICONTROL Attribute]** field to bring up the **[!UICONTROL Select a profile attribute]** window.
 
 1. Search for the personalization consent attribute (`profile.consents.personalize.content.val`) and select it.
 

@@ -300,3 +300,5 @@ This approach avoids manual URL construction and keeps the publish URL within th
 Learn how to use Adobe Experience Manager Content Fragments with Journey Optimizer Decisioning to personalize and optimize content.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3492215/?learn=on&enablevpops)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-fragments-decision-policies.md}}

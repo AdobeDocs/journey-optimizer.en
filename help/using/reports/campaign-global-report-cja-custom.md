@@ -102,3 +102,5 @@ The **[!UICONTROL Latency]** graph and tables visualize the trend of latency met
 * **[!UICONTROL Average successful latency]**: Average end-to-end response time (in milliseconds) for HTTP calls that returned a valid response without error.
 
 +++
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-campaign-global-report-cja-custom.md}}

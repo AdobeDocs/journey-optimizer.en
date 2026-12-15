@@ -95,7 +95,7 @@ These steps must be performed by an Adobe Journey Optimizer [System Administrato
 
 1. Select the **Sender name** used to send your WhatsApp messages.
 
-1. Your phone number settings is automatically filled:
+1. Your phone number settings are automatically filled:
 
     * **Quality Rating**: reflects customer feedback on messages sent in the past 24 hours.
         * Green: High quality
@@ -106,7 +106,7 @@ These steps must be performed by an Adobe Journey Optimizer [System Administrato
 
     * **Throughput**: indicates the rate at which your phone number can send messages.
 
-1. Click **[!UICONTROL Submit]** when you finished the configuration of your API credentials.
+1. Click **[!UICONTROL Submit]** when you have finished the configuration of your API credentials.
 
 After creating and configuring your API credential, you now need to create your Webhook for WhatsApp messages. [Learn more](#whatsapp-webhook)
 
@@ -144,7 +144,7 @@ Once your WhatsApp API credentials have been successfully created, you can now c
 
 >[!NOTE]
 >
->Inbound WhatsApp messages are captured in the _AJO Email Tracking Dataset_ system dataset. A profile must have at least one message sent from [!DNL Journey Optimizer] before incoming messages are captured in this dataset. [Learn more](../data/get-started-datasets.md#system-datasets)
+>Inbound WhatsApp messages are captured in the _AJO Channel Tracking Event Dataset_ system dataset. A profile must have at least one message sent from [!DNL Journey Optimizer] before incoming messages are captured in this dataset. [Learn more](../data/get-started-datasets.md#system-datasets)
 
 Webhooks act as the communication bridge between Meta's WhatsApp Business Platform and Adobe Journey Optimizer, allowing you to receive real-time notifications about message events and user interactions.
 
@@ -191,7 +191,7 @@ Meta allows only one webhook, callback URL, and Verify Token per **WhatsApp Busi
 -->
 1. Click ![add](assets/do-not-localize/Smock_AddCircle_18_N.svg) to add additional **[!UICONTROL Inbound keyword]**.
 
-1. Click **[!UICONTROL Submit]** when you finished the configuration of your WhatsApp Webhook.
+1. Click **[!UICONTROL Submit]** when you have finished the configuration of your WhatsApp Webhook.
 
 1. In the **[!UICONTROL Webhooks]** menu, click the ![bin icon](assets/do-not-localize/Smock_Delete_18_N.svg) to delete your WhatsApp Webhook.
 
@@ -203,7 +203,7 @@ Meta allows only one webhook, callback URL, and Verify Token per **WhatsApp Busi
 
     ![](assets/webhook-6.png)
 
-1. In Meta's webhook configuration for the connected WhatsApp Business Account, paste the **Webhook URL** into **Callback URL** and the **Verify Token** into **Verify Token**, then complete the verification. The Verify Token is not your API Token. For Meta's setup and subscription steps, see [Meta documentation](https://developers.meta.com/vr/documentation/unity/ps-webhooks-getting-started/).
+1. In Meta's webhook configuration for the connected WhatsApp Business Account, paste the **Webhook URL** into **Callback URL** and the **Verify Token** into **Verify Token**, then complete the verification. The Verify Token is not your API Token. For Meta's setup and subscription steps, see [Meta documentation](https://developers.facebook.com/documentation/business-messaging/whatsapp/webhooks/overview).
 
 Now that your Webhook is configured, you can create your WhatsApp configuration.
 
@@ -213,11 +213,11 @@ Now that your Webhook is configured, you can create your WhatsApp configuration.
 
     ![](assets/whatsapp-config-1.png)
 
-1. Enter a name and a description (optional) for the configuration, then select the WhatsApp channel.
+1. Enter a name and a description (optional) for the configuration.
 
     >[!NOTE]
     >
-    > Names must begin with a letter (A-Z). It can only contain alpha-numeric characters. You can also use underscore `_`, dot`.` and hyphen `-` characters.
+    > Names must begin with a letter (A-Z). They can only contain alpha-numeric characters. You can also use underscore `_`, dot `.` and hyphen `-` characters.
 
 1. Select **[!DNL WhatsApp]** as your channel.
 
@@ -229,7 +229,7 @@ Now that your Webhook is configured, you can create your WhatsApp configuration.
 
     ![](assets/whatsapp-config-3.png){width=80%}
 
-1. Enter the **[!UICONTROL Sender Phone Number]** ​you want to use for your communications. Do not include a '+' sign before the number, as this can prevent the opt-out flow from working correctly.
+1. Enter the **[!UICONTROL Sender Phone Number]** you want to use for your communications. Do not include a '+' sign before the number, as this can prevent the opt-out flow from working correctly.
 
 1. Use the **[!UICONTROL WhatsApp Execution Field]** to select amongst the profile attributes the phone number that you want to use in priority if several numbers are available in the database. [Learn more](../configuration/primary-email-addresses.md#override-execution-address-channel-config)
 
@@ -261,7 +261,7 @@ If you encounter an HTTP 500 error when configuring WhatsApp API credentials, fo
 
 1. **Validate business account fields**: Ensure all mandatory fields are correctly filled:
     * **API Token**: Must be a valid Meta access token with appropriate permissions. [Learn more](https://developers.facebook.com/blog/post/2022/12/05/auth-tokens/)
-    * **Business Account ID**: Must match your Meta Business Account ID exactly. [Learn more](https://www.facebook.com/business/help/1181250022022158?id=180505742745347)
+    * **Business Account ID**: Must match your Meta business portfolio ID exactly. [Learn more](https://www.facebook.com/business/help/1181250022022158?id=180505742745347)
 
 1. **Test credentials externally**: Verify your credentials directly with the Meta API to confirm whether the issue is with the credentials or with Journey Optimizer credential handling.
 

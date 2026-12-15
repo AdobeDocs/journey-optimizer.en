@@ -1,7 +1,7 @@
 ---
 solution: Journey Optimizer
 product: journey optimizer
-title: Get started with communication channels in [!DNL Adobe Journey Optimizer]
+title: Get started with channels in [!DNL Adobe Journey Optimizer]
 description: Learn how to work with [!DNL Adobe Journey Optimizer] communication channels.
 role: User
 level: Beginner
@@ -25,7 +25,7 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 ---
-# Get started with [!DNL Adobe Journey Optimizer] channels {#get-started-email}
+# Get started with [!DNL Adobe Journey Optimizer] channels {#get-started-channels}
 
 >[!BEGINSHADEBOX]
 
@@ -113,6 +113,16 @@ Discover how to configure, create, and personalize LINE messages for effective c
 [Learn more about LINE messaging](../../rp_landing_pages/line-landing-page.md)
 :::
 
+:::
+![icon](https://cdn.experienceleague.adobe.com/icons/puzzle-piece.svg)
+
+Custom channels
+
+Bring any outbound HTTP endpoint into Journey Optimizer as a channel for campaigns and journeys, using the Channel Builder.
+
+[Learn more about custom channels](../custom-channel/get-started-custom-channel.md)
+:::
+
 ::::
 
 ## Mobile App and Web experiences {#inbound-channels}
@@ -158,7 +168,7 @@ Content Cards
 
 Discover how to configure, create, and design content cards for engaging and personalized messaging in mobile apps and websites.
 
-[Learn more about Code-based Experience](../../rp_landing_pages/content-card-landing-page.md)
+[Learn more about Content cards](../../rp_landing_pages/content-card-landing-page.md)
 :::
 
 ::::
@@ -172,7 +182,7 @@ In Adobe Journey Optimizer, you can leverage communication channels in two prima
 
 - **Campaigns**: Deploy specific marketing campaigns that utilize a given channel to achieve targeted objectives. Whether promoting a new product or driving seasonal sales, campaigns enable you to craft focused messaging strategies tailored to your audience. [Learn how to create and execute a campaign](../campaigns/get-started-with-campaigns.md).
 
-The table below shows the availability of each channel across different journeys and campaign, indicating where they are supported.
+The table below shows the availability of each channel across different journeys and campaigns, indicating where they are supported.
 
 | Channel              | Journeys | Action campaigns (Marketing) | Action campaigns (Transactional) | API-triggered campaigns | Orchestrated campaigns |
 |----------------------|----------|------------------------------|----------------------------------|-------------------------|------------------------|
@@ -187,8 +197,14 @@ The table below shows the availability of each channel across different journeys
 | Code-based exp.      | ✅ | ✅ | — | — | — |
 | Content cards        | ✅ | ✅ | — | — | — |
 | WhatsApp             | ✅ | ✅ | — | — | — |
-| Line                 | ✅ | ✅ | — | — | — |
+| LINE                 | ✅ | ✅ | — | — | — |
 
 >[!NOTE]
 >
 >Currently, in [custom channel configurations](../custom-channel/custom-channel-configuration.md), you cannot select a message type. Therefore, all messages sent through custom channels are treated as Marketing messages at send time. As a result, custom channels are not supported in Transactional campaigns (action or API-triggered).
+
+## Ask Coworker {#coworker}
+
+If you have access to Coworker, you can use it directly within [!DNL Journey Optimizer] to find and inspect your channel configurations, check settings such as sender domains and IP pools, and set up custom channels. Learn more about [Coworker in Journey Optimizer](../start/coworker.md) and its [skills for channels](channels-coworker-skills.md).
+
+{{$include /help/_includes/do-not-localize/channels/ai-augmented-gs-channels.md}}

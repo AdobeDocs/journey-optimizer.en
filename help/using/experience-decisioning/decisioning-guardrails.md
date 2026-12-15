@@ -49,6 +49,11 @@ The complete list of [!DNL Journey Optimizer] guardrails & limitations is availa
 | Code-based experience API request with decision policy not using Edge segmentation | 5000 |
 | Max number of Surface URIs per Edge decisioning request | 30 |
 
+When multiple decision requests arrive at the **exact same millisecond** with the same timestamp, the system may process them out of order or treat them as duplicates. This can result in fallback offers being returned instead of personalized ones. To avoid this:
+
+* **Remove the client-side timestamp** from the decision request and let the platform assign one, or ensure each request carries a unique, current timestamp.
+* **Introduce brief delays or deduplication logic** on the client side when concurrent requests from the same profile are expected within the same millisecond window.
+
 ## Decision items {#decision-items}
 
 | Guardrail | Limit |
@@ -62,7 +67,7 @@ The complete list of [!DNL Journey Optimizer] guardrails & limitations is availa
 
 | Guardrail | Limit |
 | ------- | ------- |
-| Items collections | 10K |
+| Item collections | 10K |
 | Total decision items per collection | 500 |
 
 ## Decision policy {#decision-policy}
@@ -80,7 +85,7 @@ The complete list of [!DNL Journey Optimizer] guardrails & limitations is availa
 | Total Decision Rules and Ranking Formulas | 10K combined |
 | Max number of profile attributes per rule | 25 |
 | Max number of context data attributes per rule | 30 |
-| Max size of pql rule | 15K (UTF-8) |
+| Max size of PQL rule | 15K (UTF-8) |
 | Max number of nesting levels | 30 |
 
 ## Ranking formulas {#ranking-formulas}
@@ -88,7 +93,7 @@ The complete list of [!DNL Journey Optimizer] guardrails & limitations is availa
 | Guardrail | Limit |
 | ------- | ------- |
 | Max size of ranking formula PQL | 8K (UTF-8) |
-| Max number of profile attributes |25 |
+| Max number of profile attributes | 25 |
 | Max number of context data attributes | 30 |
 | Max number of nesting levels | 30 |
 
@@ -106,3 +111,5 @@ The complete list of [!DNL Journey Optimizer] guardrails & limitations is availa
 The total number of configurations that Decisioning supports cannot exceed 20,000.
 
 The total configuration count is the total number of [capping rules](items.md#capping) that exist in your sandbox.
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-decisioning-guardrails.md}}

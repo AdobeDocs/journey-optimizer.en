@@ -64,3 +64,5 @@ Once [test profiles](test-profiles.md) have been selected, you can preview your 
     >If an error is found in the configuration details, click the **[!UICONTROL View configuration details]** button. [Learn more](../email/surface-personalization.md#check-configuration)
 
 When creating code-based experiences, you can preview your personalized content right on your browser or on your mobile devices for a real-life simulation. [Learn more](../code-based/test-code-based.md#preview-on-device)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-preview.md}}

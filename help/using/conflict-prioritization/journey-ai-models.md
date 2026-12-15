@@ -62,7 +62,7 @@ To create an AI model for journey ranking, follow the steps below.
 
 1. Create a dataset where conversion events will be collected. [Learn how](../experience-decisioning/data-collection/create-dataset.md)
 
-1. Access the **[!UICONTROL Orchestration ranking]** section, then select the **[!UICONTROL AI models]** tab. The list of previously created AI models is displayed.
+1. Go to **[!UICONTROL Decisioning]** > **[!UICONTROL Orchestration ranking]**, then select the **[!UICONTROL AI models]** tab. The list of previously created AI models is displayed.
 
 1. Click **[!UICONTROL Create AI model]**.
 

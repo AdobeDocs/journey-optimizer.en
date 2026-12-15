@@ -77,7 +77,7 @@ You can easily manage all the components, adjustments and styles you added to yo
 
     ![](assets/web-designer-delete-modifications.png)
 
-1. You can also delete only the invalid modifications, meaning the changes that were overriden by other changes. For example, if you modify the color of a text and then you delete that text, the color modification becomes invalid as the text does not exist anymore.
+1. You can also delete only the invalid modifications, meaning the changes that were overridden by other changes. For example, if you modify the color of a text and then you delete that text, the color modification becomes invalid as the text does not exist anymore.
 
 1. You can cancel and redo actions using the **[!UICONTROL Undo/Redo]** button on top right of the screen.
 
@@ -87,7 +87,7 @@ You can easily manage all the components, adjustments and styles you added to yo
 
 ## Add modifications from the dedicated pane {#add-modifications}
 
-When editing a page using the web designer, you can  add new changes to your content directly from the **[!UICONTROL Modifications]** pane - without the need to select a component and edit it from the web designer interface. Follow the steps below.
+When editing a page using the web designer, you can add new changes to your content directly from the **[!UICONTROL Modifications]** pane - without the need to select a component and edit it from the web designer interface. Follow the steps below.
 
 1. From the **[!UICONTROL Modifications]** pane, click the **[!UICONTROL More actions]** button.
 
@@ -211,7 +211,7 @@ Each change creates a new element in the **[!UICONTROL Modifications]** panel. B
 
 +++
 
-+++ **Be careful when using the **[!UICONTROL Page `<head>`]** modification type for two campaigns impacting the same URL.**
++++ **Be careful when using the [!UICONTROL Page `<head>`] modification type for two campaigns impacting the same URL.**
 
 If you use the **[!UICONTROL Page `<head>`]** modification type for two campaigns impacting the same URL, the JavaScript is injected into the page from both campaigns. [!DNL Journey Optimizer] automatically determines the order of the delivered content. Make sure the code does not depend on placement. It is up to you to make sure there are no conflicts in the code.
 

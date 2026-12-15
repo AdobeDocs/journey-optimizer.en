@@ -73,7 +73,7 @@ To be able to shorten URLs added to your SMS/RCS/MMS messages, you must set up t
 
 You can either use a subdomain that is already delegated to Adobe, or configure another subdomain. Learn more about delegating subdomains to Adobe in [this section](../configuration/delegate-subdomain.md).
 
-SMS subdomain configuration is **shared between all environments**. Therefore, any modification to a SMS subdomain also impacts other production sandboxes.
+SMS subdomain configuration is **shared between all environments**. Therefore, any modification to an SMS subdomain also impacts other production sandboxes.
 
 >[!NOTE]
 >
@@ -103,7 +103,7 @@ To use a subdomain that is already delegated to Adobe, follow the steps below.
 
 1. Select a delegated subdomain from the list.
 
-    You cannot select a subdomain that is already used as SMS subdomain.
+    You cannot select a subdomain that is already used as an SMS subdomain.
     
     <!--Capital letters are not allowed in subdomains. TBC by PM-->
 
@@ -184,13 +184,13 @@ Here are some recommended steps and considerations:
 
 ## Undelegate a subdomain {#undelegate-subdomain}
 
-If you wish to undelegate a SMS subdomain, reach out to your Adobe representative with the subdomain you want to undelegate.
+If you wish to undelegate an SMS subdomain, reach out to your Adobe representative with the subdomain you want to undelegate.
 
 If the SMS subdomain points to a CNAME record, you can delete the CNAME DNS record that you created for the SMS subdomain from your hosting solution (but do not delete the original email subdomain if any).
 
 >[!NOTE]
 >
->A SMS subdomain can point to a CNAME record because it was either an [existing subdomain](#sms-use-existing-subdomain) delegated to Adobe using the [CNAME method](../configuration/delegate-subdomain.md#cname-subdomain-setup), or a [new SMS subdomain](#sms-configure-new-subdomain) that you configured.
+>An SMS subdomain can point to a CNAME record because it was either an [existing subdomain](#sms-use-existing-subdomain) delegated to Adobe using the [CNAME method](../configuration/delegate-subdomain.md#cname-subdomain-setup), or a [new SMS subdomain](#sms-configure-new-subdomain) that you configured.
 
 After your request is handled by Adobe, the undelegated domain is no longer displayed on the subdomain inventory page.
 

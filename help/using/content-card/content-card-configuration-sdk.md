@@ -197,7 +197,7 @@ Upon the initial page load, the page displays its default state. However, if you
     };
     ```
 
-1. When the `subscribeRulesetItems` callback is invoked, a convenience function called `collectEvent` is also provided. This function is used to send Experience Edge events to track interactions, displays, and other user actions. In this sample, collectEvent tracks when a content card is clicked. Additionally, if the button on the content card is clicked, the browser is directed to the `actionUrl` specified by the campaign.
+1. When the `subscribeRulesetItems` callback is invoked, a convenience function called `collectEvent` is also provided. This function is used to send Experience Edge events to track interactions, displays, and other user actions. In this sample, `collectEvent` tracks when a content card is clicked. Additionally, if the button on the content card is clicked, the browser is directed to the `actionUrl` specified by the campaign.
 
     ```
     const handleContentCardClick = (evt) => {

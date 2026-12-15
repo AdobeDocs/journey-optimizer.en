@@ -91,13 +91,13 @@ However, the BCC address gets picked up for sending communications following the
 
 ## Recommendations and limitations {#bcc-recommendations-limitations}
 
-* To ensure your privacy compliance, BCC emails must be processed by an archiving system capable of storing securely personally identifiable information (PII).
+* To ensure your privacy compliance, BCC emails must be processed by an archiving system capable of securely storing personally identifiable information (PII).
 
 * As messages can contain sensitive or private data, such as personally identifiable information (PII), make sure the BCC address is correct, and secure the access to messages.
 
 * Your inbox used for BCC should be properly managed for space and delivery. If the inbox returns bounces, some emails may not be received and therefore will fail to get archived.
 
-* Messages may be delivered to the BCC email address before the target recipients. BCC messages can also been sent even though the original messages may have [bounced](../reports/suppression-list.md#delivery-failures).
+* Messages may be delivered to the BCC email address before the target recipients. BCC messages can also be sent even though the original messages may have [bounced](../reports/suppression-list.md#delivery-failures).
 
 * Do not open or click through the emails sent to the BCC address as it is taken into account in the total opens and clicks from the send analysis, which could cause some miscalculations in [reports](../reports/report-gs-cja.md). 
 
@@ -117,7 +117,7 @@ To do this, follow the steps below.
 
     ![](assets/preset-bcc-schema.png){width="95%"}
 
-1. Click to expand **[!UICONTROL _experience]**, **[!UICONTROL customerJourneyManagment]** then **[!UICONTROL secondaryRecipientDetail]**.
+1. Click to expand **[!UICONTROL _experience]**, **[!UICONTROL customerJourneyManagement]** then **[!UICONTROL secondaryRecipientDetail]**.
 
 1. Select **[!UICONTROL originalRecipientAddress]**.
 
@@ -137,7 +137,7 @@ To do this, follow the steps below.
 
 ## BCC reporting data {#bcc-reporting}
 
-Reporting as such on BCC is not available in the journey and message reports. However, information is stored on a system dataset called **[!UICONTROL AJO Secondary Recipient Feedback Event Dataset]**. You can run queries against this dataset to find useful information for debugging purpose for example. For the fields of this dataset, see the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"} (currently listed there as AJO Email BCC Feedback Event Schema).
+Reporting as such on BCC is not available in the journey and message reports. However, information is stored on a system dataset called **[!UICONTROL AJO Secondary Recipient Feedback Event Dataset]**. You can run queries against this dataset to find useful information for debugging purposes, for example. For the fields of this dataset, see the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"} (currently listed there as AJO Email BCC Feedback Event Schema).
 
 To access this dataset through the user interface, select **[!UICONTROL Data management]** > **[!UICONTROL Datasets]** > **[!UICONTROL Browse]**. Learn more about how to access datasets in [this section](../data/get-started-datasets.md#access-datasets).
 
@@ -168,7 +168,7 @@ Depending on what information you are looking for, you can run the following que
 
     >[!NOTE]
     >
-    >To get the `<journey version id>`parameter, select the corresponding journey version from the **[!UICONTROL Journey management]** > **[!UICONTROL Journeys]** menu. The journey version ID is displayed at the end of the URL displayed in your web browser. [Learn more about journey versions](../building-journeys/publish-journey.md#journey-versions)
+    >To get the `<journey version id>` parameter, select the corresponding journey version from the **[!UICONTROL Journey management]** > **[!UICONTROL Journeys]** menu. The journey version ID is displayed at the end of the URL displayed in your web browser. [Learn more about journey versions](../building-journeys/publish-journey.md#journey-versions)
     >
     >![](assets/preset-bcc-action-id.png){width="85%"}
 
@@ -220,7 +220,7 @@ Depending on what information you are looking for, you can run the following que
     WHERE  
     timestamp > now() - INTERVAL '2' day  AND
     _experience.customerJourneyManagement.messageExecution.journeyVersionID = '<journey version id>' AND 
-    _experience.customerJourneyManagement.messageExecution.journeyActionID = '<journeyaction id>' AND 
+    _experience.customerJourneyManagement.messageExecution.journeyActionID = '<journey action id>' AND 
     _experience.customerJourneyManagement.secondaryRecipientDetail.originalRecipientAddress = '<recipient email address>'
     ORDER BY EventTime DESC;
     ```
@@ -308,3 +308,5 @@ WHERE
   bcc._experience.customerJourneyManagement.messageProfile.messageProfileID = '<x-message-profile-id>'
 ORDER BY mfe.timestamp DESC;
 ```
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-archiving-support.md}}

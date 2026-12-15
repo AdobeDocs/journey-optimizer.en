@@ -63,7 +63,7 @@ topic_v2:
 
 ## Get started with web subdomains {#gs-web-subdomains}
 
-When authoring web experiences, if you add content coming from the [Adobe Experience Manager Assets](../integrations/assets.md) library, you  must set up the subdomain that will be used to publish this content.
+When authoring web experiences, if you add content coming from the [Adobe Experience Manager Assets](../integrations/assets.md) library, you must set up the subdomain that will be used to publish this content.
 
 You can use a subdomain that is already delegated to Adobe, or you can configure another subdomain. Learn more about delegating subdomains to Adobe in [this section](../configuration/delegate-subdomain.md).
 
@@ -83,11 +83,11 @@ To access subdomains for web experiences, follow these steps:
 
     ![](assets/web-access-subdomains.png)
 
-1. You can filter on the user who delegated each subdomain or one the delegation status (**[!UICONTROL Draft]**, **[!UICONTROL Processing]**, **[!UICONTROL Success]** or **[!UICONTROL Failed]**).
+1. You can filter on the user who delegated each subdomain or on the delegation status (**[!UICONTROL Draft]**, **[!UICONTROL Processing]**, **[!UICONTROL Success]** or **[!UICONTROL Failed]**).
 
     ![](assets/web-filter-subdomains.png)
 
-1. The **[!UICONTROL Default]** badge is displayed next the subdomain that is currently used as default. To change the default subdomain, select **[!UICONTROL Set as default]** from the **[!UICONTROL More actions]** button next to the desired subdomain.
+1. The **[!UICONTROL Default]** badge is displayed next to the subdomain that is currently used as default. To change the default subdomain, select **[!UICONTROL Set as default]** from the **[!UICONTROL More actions]** button next to the desired subdomain.
 
     ![](assets/web-subdomain-default.png)
 
@@ -193,6 +193,6 @@ If you wish to undelegate a web subdomain, reach out to your Adobe representativ
 
 If the web subdomain was a [new delegated subdomain](#web-configure-new-subdomain), you can delete the CNAME DNS record that you created for the web subdomain from your hosting solution (but do not delete the original email subdomain if any).
 
-After you request is handled by Adobe, the undelegated domain is no longer displayed on the subdomain inventory page.
+After your request is handled by Adobe, the undelegated domain is no longer displayed on the subdomain inventory page.
 
 {{$include /help/_includes/do-not-localize/web/ai-augmented-web-delegated-subdomains.md}}

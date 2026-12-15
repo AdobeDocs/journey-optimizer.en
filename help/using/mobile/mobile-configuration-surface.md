@@ -59,7 +59,7 @@ To create a channel configuration, follow these steps:
 
 1. Enter a name and a description (optional) for the configuration, then select the Mobile channel. 
 
-    Names must begin with a letter (A-Z). It can only contain alpha-numeric characters. You can also use underscore `_`, dot`.` and hyphen `-` characters.
+    Names must begin with a letter (A-Z). They can only contain alpha-numeric characters. You can also use underscore `_`, dot `.` and hyphen `-` characters.
 
     ![](assets/sms-create-surface.png) 
 
@@ -78,7 +78,7 @@ To create a channel configuration, follow these steps:
         
     For more on how to configure your environment to send Mobile messages, refer to [this section](#create-api).
 
-1. Enter the **[!UICONTROL Sender number]** ​you want to use for your communications.
+1. Enter the **[!UICONTROL Sender number]** you want to use for your communications.
 
 1. In the **[!UICONTROL Opt-out number]** field, specify the number to which profiles send their opt-out requests, for example by replying STOP. [!DNL Journey Optimizer] verifies the opt-out consent recorded for this number before a message is sent.
 

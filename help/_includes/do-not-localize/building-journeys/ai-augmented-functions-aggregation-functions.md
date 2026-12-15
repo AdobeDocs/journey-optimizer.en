@@ -41,4 +41,14 @@ For complete understanding, this information should be combined with the documen
 * **Q: How do I count distinct objects in an array based on a specific attribute?** — Use `distinctCount(@event{...}, "attributeName")` providing the key attribute name as the second parameter.
 * **Q: What does `max` return when the list contains nulls?** — `max` ignores null values and returns the maximum among the non-null elements.
 
+**Personas:**
+
+* **developer:** Can calculate averages and sums and find minimum and maximum values with `avg`, `sum`, `min` and `max`, which ignore null values. Can give `avg`, `max` and `min` either a list, such as `max([10,3,8])`, or two expressions, such as `min(@event{BarBeacon.inventory},5)`. Can count the elements of a list not taking into account the null values with `count`. Can count the null values in a list with `countOnlyNull`, or all elements including null values with `countWithNull`. Can count different values with `distinctCount`, which ignores null values, or `distinctCountWithNull`, which includes null values. Can count the objects of a listObject, which cannot contain null object, with `count(@event{my_event.productListItems})`. Can pass the optional keyAttributeName string, only for listObject, to `distinctCount` to count objects with a distinct value for that attribute. The page states that, for `count` and `distinctCount`, a listObject must be a field reference, and `countOnlyNull`, `countWithNull` and `distinctCountWithNull` do not support `<listObject>`. Where: "Aggregation functions".
+
+**Onboarding:**
+
+* **Level:** Experienced
+* **First minimal step:** Use `count` in a journey expression to count the elements of a list, for example `count([10,2,10,null])`.
+* **Success check:** `count([10,2,10,null])` returns 3.
+
 +++

@@ -70,3 +70,5 @@ The **[!UICONTROL Subscription performance]** graph shows the evolution of subsc
 ![](assets/subscription_report_4.png)
 
 The **Subscriptions - Breakdown** and **Unsubscribes - Breakdown** graphs represent the total number of persons who subscribed or unsubscribed in the last 24 hours depending on the messages, landing pages and channels.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-subscription-report-live.md}}

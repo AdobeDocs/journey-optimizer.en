@@ -54,7 +54,7 @@ For background on schemas, field groups, and datasets, refer to the following Ad
 * [Basics of schema composition](https://experienceleague.adobe.com/docs/experience-platform/xdm/schema/composition.html){target="_blank"}
 * [Datasets overview](https://experienceleague.adobe.com/docs/experience-platform/catalog/datasets/overview.html){target="_blank"}
 
-To use a custom dataset for inbound keyword, you need to:
+To use a custom dataset for inbound keywords, you need to:
 
 1. [Create a schema](#create-schema)
 1. [Create a dataset](#create-dataset)
@@ -120,7 +120,7 @@ A dataset is the storage container for ingested data. Each dataset is associated
 
 Configure credentials according to your SMS provider using [Get started with SMS / MMS / RCS configuration](mobile-configuration.md). Then complete the steps below to select the custom inbound dataset.
 
-1. In the left rail, browse to **[!UICONTROL Administration]** > **[!UICONTROL Channels]** `>` **[!UICONTROL SMS Settings]** and select the **[!UICONTROL API Credentials]** menu. Click the **[!UICONTROL Create new API credentials]** button.
+1. In the left rail, browse to **[!UICONTROL Administration]** > **[!UICONTROL Channels]** > **[!UICONTROL SMS Settings]** and select the **[!UICONTROL API Credentials]** menu. Click the **[!UICONTROL Create new API credentials]** button.
 
 1. Create or edit credentials depending on your provider.
 

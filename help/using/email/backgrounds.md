@@ -129,6 +129,6 @@ Once a background image is set, use the **[!UICONTROL Image placement]** dropdow
 
 >[!NOTE]
 >
->The edge-anchored options give you more control over which part of the image stays in view when it doesn't match the structure's proportions, compared to the centered options above.
+>The edge-anchored options give you more control over which part of the image stays in view when it does not match the structure's proportions, compared to the centered options above.
 
 {{$include /help/_includes/do-not-localize/email/ai-augmented-backgrounds.md}}

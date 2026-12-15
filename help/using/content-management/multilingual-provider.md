@@ -137,7 +137,7 @@ Follow these steps to configure an Agentic Translation provider with an LLM and 
 
     ![](assets/provider_agentic_5.png)
 
-1. To update or delete an uploaded guideline, open ![](assets/do-not-localize/Smock_More_18_N.svg) menu and select the appropriate action.
+1. To update or delete an uploaded guideline, open the ![](assets/do-not-localize/Smock_More_18_N.svg) menu and select the appropriate action.
 
     ![](assets/provider_agentic_6.png)
 
@@ -147,3 +147,4 @@ Your Agentic provider is now configured. To edit it, open the **[!UICONTROL Prov
 
 ![](assets/provider_agentic_7.png)
 
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-multilingual-provider.md}}

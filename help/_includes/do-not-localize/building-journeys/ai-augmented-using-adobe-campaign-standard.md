@@ -50,4 +50,14 @@ For complete understanding, this information should be combined with the documen
 * **Q: Can I pass a collection as personalization data?** — No, collections cannot be passed in Personalization Data; if the transactional message expects collections, it will not work.
 * **Q: Where do I map the recipient address for an event-based email?** — The Address category in the activity configuration pane is only visible for event transactional messages; for profile messages the address is retrieved automatically.
 
+**Personas:**
+
+* **marketer:** Can use the Adobe Campaign Standard built-in action activities Email, Push and Mobile message in journeys, once the built-in action is configured. Can select an event (also known as real-time) or profile Transactional Messaging template for each channel. Can map each field displayed under Address, visible only for event messages, and Personalization Data with a field from the event or the data source. Can use the advanced expression editor to pass a value manually, perform data manipulation on retrieved information, or use functions such as "if, then, else". Can choose a mobile app from the drop-down list and a transactional message for Push. Can define, for event messages, the Push platform (Apple Push Notification Server or Firebase Cloud Messaging) and the Registration Token under Target. The page states that the Campaign Standard transactional message and its associated event must be published in order to be used in Journey Optimizer. Where: "Intents".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Select an Adobe Campaign Standard Transactional Messaging template for the channel.
+* **Success check:** The fields expected in the message payload are displayed in the activity configuration pane under Address and Personalization Data.
+
 +++

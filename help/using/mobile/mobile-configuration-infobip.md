@@ -68,7 +68,7 @@ To configure Infobip with Journey Optimizer, follow these steps:
     |---|---|
     |SMS vendor|Infobip|
     |Name|Choose a name for your API Credential.|
-    |API base URL and API key| Access your web interface homepage or the API key management page to find your credentials. For regional or alternate domain endpoints, e.g. `api-ny2.infobip.com`, specify the complete base URL and verify your authorization token with Infobip support. </br>Learn more in [Infobip Documentation](https://www.infobip.com/docs/api){target="_blank"}|
+    |API base URL and API key| Access your web interface homepage or the API key management page to find your credentials. For regional or alternate domain endpoints, e.g. `api-ny2.infobip.com`, specify the complete base URL and verify your authorization token with Infobip support. <br>Learn more in [Infobip Documentation](https://www.infobip.com/docs/api){target="_blank"}|
     |Principal Entity ID|Enter your assigned DLT principal entity ID.|
     |Content Template ID|Enter your registered DLT content template ID.|
     |Validity Period| Enter the message validity period in hours. In the event that messages cannot be delivered within this timeframe, the system will make additional attempts to resend them. The default validity period is set to 48 hours.|
@@ -92,7 +92,7 @@ To configure Infobip with Journey Optimizer, follow these steps:
     >
     >The schema and dataset must be enabled for Profile.
 
-1. Click **[!UICONTROL Submit]** when you finished the configuration of your API credentials.
+1. Click **[!UICONTROL Submit]** when you have finished the configuration of your API credentials.
 
 1. In the **[!UICONTROL API Credentials]** menu, click the bin icon to delete your API credentials.
 

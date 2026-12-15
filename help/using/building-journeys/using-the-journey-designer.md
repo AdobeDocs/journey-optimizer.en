@@ -78,7 +78,7 @@ The **toolbar**, located in the top right corner of the canvas, allows you to sh
 
 >[!NOTE]
 >
->If you're using the new canvas experience, see [Use the toolbar icons](#use-the-toolbar-icons) instead.
+>If you are using the new canvas experience, see [Use the toolbar icons](#use-the-toolbar-icons) instead.
 
 The **activity configuration pane** appears when you click on an activity in the palette. Fill in the required fields. Click the **[!UICONTROL Delete]** icon to delete the activity. Click **[!UICONTROL Cancel]** to cancel the modifications or **[!UICONTROL Ok]** to confirm. To delete activities, you can also select one activity (or several) and press the backspace key. Pressing the escape key will close the activity configuration pane. 
 
@@ -126,7 +126,7 @@ The toolbar in the top right corner of the canvas provides quick access to essen
 |--- |--- |
 | Expand all | Expand all channel activities to show a thumbnail preview of their content directly on the canvas. Click any thumbnail to open a fullscreen preview. |
 | Download canvas image | Capture your current canvas view as an image and save it on your computer. |
-| Share feedback | Open a feedback form to let us know if you're missing something on the new canvas or have an idea to make it better. |
+| Share feedback | Open a feedback form to let us know if you are missing something on the new canvas or have an idea to make it better. |
 | Multiple selection | Switch to selection mode to select multiple activities. |
 | Rotate | Change the orientation of your canvas layout. |
 | Fit to screen | Automatically adjust the zoom level to fit your entire journey in view. |
@@ -216,7 +216,7 @@ Either method reconnects the edge to a new **[!UICONTROL End]** activity, cappin
 
 >[!NOTE]
 >
->**[!UICONTROL Detach edge]** only appears where detaching makes sense. For example, it isn't available on an edge whose target is an **[!UICONTROL End]** activity shared by more than one branch.
+>**[!UICONTROL Detach edge]** only appears where detaching makes sense. For example, it is not available on an edge whose target is an **[!UICONTROL End]** activity shared by more than one branch.
 
 To join branches, click the plus **(+)** icon on the edge where you want the connection to continue, then open the **[!UICONTROL Join]** section in the dropdown. From there:
 
@@ -242,7 +242,7 @@ There are two possibilities:
 
 ## Define the next steps{#define-next-steps}
 
-After your first event or Read Audiences, you can combine the different activities to build your multi-step cross-channel scenarios. Choose, from the palette, the steps you need.
+After your first event or Read Audience, you can combine the different activities to build your multi-step cross-channel scenarios. Choose, from the palette, the steps you need.
 
 ### Events{#jo-event}
 
@@ -254,7 +254,7 @@ You can add **several events** in your journey, as long as they use the same nam
 
 You can also add a **Reaction** event after a message to react to tracking data related to the message. This allows you, for example, to send another message if the individual opened the previous message or clicked inside it. [Learn more about reaction events](reaction-events.md).
 
-Use **Audience Qualification** event activity to make individuals enter or move forward in a journey based on [!DNL Adobe Experience Platform] audience entrances and exits. You can make all new silver customers enter a journey and send personalized messages. Learn more in this [section](audience-qualification-events.md).
+Use the **Audience Qualification** event activity to make individuals enter or move forward in a journey based on [!DNL Adobe Experience Platform] audience entrances and exits. You can make all new silver customers enter a journey and send personalized messages. Learn more in this [section](audience-qualification-events.md).
 
 ### Orchestration{#jo-orch}
 
@@ -268,9 +268,9 @@ The other activities allow you to add conditions to your journey to define sever
 
 ### Actions{#jo-actions}
 
-Actions are what you want to happen as result of some kind of trigger, like sending a message. It is the piece of journey that the customer experiences. This could be an email, mobile or Push message, or a third-party action, such as a Slack message.
+Actions are what you want to happen as a result of some kind of trigger, like sending a message. It is the piece of journey that the customer experiences. This could be an email, mobile or Push message, or a third-party action, such as a Slack message.
 
-The channel action activities allows you to include a message designed in [!DNL Journey Optimizer]. [Learn more about the channel action activities](journey-action.md)
+The channel action activities allow you to include a message designed in [!DNL Journey Optimizer]. [Learn more about the channel action activities](journey-action.md)
 
 From the action activities, use custom actions to send messages with third-party systems. [Learn more about custom actions](about-journey-activities.md#action-activities).
 
@@ -296,7 +296,7 @@ In the canvas, when two activities are disconnected, a warning is displayed. Pla
 
 >[!NOTE]
 >
->If you're using the new canvas experience, see [Join and detach branches](#join-and-detach-branches) instead.
+>If you are using the new canvas experience, see [Join and detach branches](#join-and-detach-branches) instead.
 
 ## Copy and paste activities {#copy-paste}
 
@@ -305,7 +305,7 @@ You can copy one or several activities of a journey and paste them either in the
 **Important notes**
 
 * You can copy/paste across different tabs and browsers. You can only copy/paste activities within the same instance. 
-* You can not copy/paste an event if the destination journey has an event that uses a different namespace.
+* You cannot copy/paste an event if the destination journey has an event that uses a different namespace.
 * Pasted activities may reference data that do not exist in the destination journey, for example if you copy/paste across different sandboxes. Always check for errors and make the required adjustments. 
 * Be aware that you cannot undo an action. To delete pasted activities, you will need to select and delete them. Therefore, make sure you only select the activities you need before copying them.
 * You can copy activities from any journey, even ones that are in read-only.
@@ -315,7 +315,7 @@ Here are the steps to copy/paste activities:
 
 >[!NOTE]
 >
->If you're using the new canvas experience, see [Copy and paste activities](#copy-and-paste-activities) instead.
+>If you are using the new canvas experience, see [Copy and paste activities](#copy-and-paste-activities) instead.
 
 1. Open a journey.
 1. Select the activities you want to copy by moving your mouse while clicking. You can also click on each activity while pressing the **Ctrl/Command** key. Use **Ctrl/Command + A** if you want to select all activities.
@@ -323,7 +323,7 @@ Here are the steps to copy/paste activities:
 1. Press **Ctrl/Command + C**. 
     If you want to only copy one activity, you can click on it and use the **Copy** icon in the top left of the activity configuration pane.
     ![Copy icon in activity configuration pane](assets/copy-paste2.png)
-1. In any journey, press **Ctrl/Command + V** to paste the activities without linking them to an existing node. Pasted activities are placed in the same order. After being pasted, activities stay selected so you can easily move them. You can also place the cursor on an empty place holder and hit **Ctrl/Command + V**. Pasted activities will be linked to the node. 
+1. In any journey, press **Ctrl/Command + V** to paste the activities without linking them to an existing node. Pasted activities are placed in the same order. After being pasted, activities stay selected so you can easily move them. You can also place the cursor on an empty placeholder and hit **Ctrl/Command + V**. Pasted activities will be linked to the node. 
     ![Pasted activities in journey canvas ready to be connected](assets/copy-paste3.png)
 
 {{$include /help/_includes/do-not-localize/building-journeys/ai-augmented-using-the-journey-designer.md}}

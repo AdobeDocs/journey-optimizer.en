@@ -69,7 +69,7 @@ When setting up a webhook, you can define its purpose based on the type of data 
 
 * **Inbound**: Use this option if you want to capture consent responses, such as opt-ins or opt-outs, and collect user preferences.
 
-* **Feedback**: Choose this option to track delivery and engagement events, including deliveries, outbound errors, read receipts (if applicable) to support reporting and analysis.
+* **Feedback**: Choose this option to track delivery and engagement events, including deliveries, outbound errors, and read receipts (if applicable), to support reporting and analysis.
 
 >[!NOTE]
 >
@@ -111,6 +111,10 @@ For customers moving from API credentials to SMS webhooks, information about the
 
 For Sinch and Sinch Conversational, create a single webhook that handles both inbound and feedback events. No custom payload configuration is required.
 
+>[!IMPORTANT]
+>
+>A webhook receives no events until its **[!UICONTROL Webhook URL]** is registered with your SMS provider. Customers who purchased SMS directly through [!DNL Journey Optimizer] must file a Support ticket instead.
+
 1. In the left rail, navigate to **[!UICONTROL Administration]** `>` **[!UICONTROL Channels]**, select the **[!UICONTROL SMS Webhooks]** menu under **[!UICONTROL SMS settings]**, and click the **[!UICONTROL Create Webhook]** button.
 
     ![](assets/webhook-1.png)
@@ -121,7 +125,7 @@ For Sinch and Sinch Conversational, create a single webhook that handles both in
 
     * **[!UICONTROL Select SMS vendor]**: Sinch or Sinch Conversational.
 
-    * **[!UICONTROL API credentials]**: Choose from the drop-down you [previously configured API credentials](mobile-configuration-sinch.md).
+    * **[!UICONTROL API credentials]**: Choose from the drop-down your [previously configured API credentials](mobile-configuration-sinch.md).
 
     * **[!UICONTROL Sender Phone Number]**: Enter the sender phone number you want to use for your communications.
 
@@ -222,7 +226,7 @@ For Infobip, create two separate webhooks: one for Feedback events and one for I
 
     * **[!UICONTROL Type]**: Choose either Feedback or Inbound. You need to create both separately, here, we start with Inbound.
 
-    * **[!UICONTROL API credentials]**: Choose from the drop-down you [previously configured API credentials](mobile-configuration-infobip.md#api-credential).
+    * **[!UICONTROL API credentials]**: Choose from the drop-down your [previously configured API credentials](mobile-configuration-infobip.md#api-credential).
 
     * **[!UICONTROL Sender Phone Number]**: Enter the sender phone number you want to use for your communications.
 
@@ -330,7 +334,7 @@ For Custom SMS providers, create two separate webhooks: one for Feedback events 
 
     * **[!UICONTROL Type]**: Choose either Feedback or Inbound. You need to create both separately, here, we start with Inbound.
 
-    * **[!UICONTROL API credentials]**: Choose from the drop-down you [previously configured API credentials](mobile-configuration-custom.md).
+    * **[!UICONTROL API credentials]**: Choose from the drop-down your [previously configured API credentials](mobile-configuration-custom.md).
 
     * **[!UICONTROL Sender Phone Number]**: Enter the sender phone number you want to use for your communications.
 
@@ -450,6 +454,10 @@ For Custom SMS providers, create two separate webhooks: one for Feedback events 
     ```
 
     +++
+
+    >[!NOTE]
+    >
+    >Token names must be a single word. Names that contain dots, such as `\{\{message_delivery_report.message_id\}\}`, are not recognized, and the feedback event is not produced.
 
 1. Click **[!UICONTROL View payload editor]**, then copy and paste your JSON payload into the editor and save it.
 

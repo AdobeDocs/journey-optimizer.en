@@ -600,3 +600,5 @@ Template Migration Functions are available to assist with migrating existing tem
 Learn how to transform personalization values using personalization helper functions and understand different use cases for helper functions.
 
 >[!VIDEO](https://video.tv.adobe.com/v/334244?quality=12)
+
+{{$include /help/_includes/do-not-localize/personalization/ai-augmented-functions-functions.md}}

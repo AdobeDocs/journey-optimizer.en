@@ -105,3 +105,5 @@ To access the catalog's schema where decision items' attributes are stored, foll
     The example below shows an item creation screen with custom attributes such as objects defined in the schema.
 
     ![Decision item creation screen with custom attributes section](assets/custom-attributes.png)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-catalogs.md}}

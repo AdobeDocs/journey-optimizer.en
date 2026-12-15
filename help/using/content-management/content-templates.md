@@ -72,3 +72,5 @@ To create, edit, and delete content templates, ensure you have the **[!DNL Manag
 Learn how to create, edit, and use content templates in [!DNL Journey Optimizer].
 
 >[!VIDEO](https://video.tv.adobe.com/v/3413743/?quality=12)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-content-templates.md}}

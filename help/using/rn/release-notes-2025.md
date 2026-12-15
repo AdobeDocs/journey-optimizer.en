@@ -188,7 +188,7 @@ table>
 <tr>
 <td>
 <p>New source connectors are now available in Adobe Experience Platform for the Talon.One, Capillary and Kobie loyalty Apps. These connectors let you seamlessly stream loyalty data into Adobe Experience Platform and leverage these data in Journey Optimizer.</p>
-<p>For more information, refer to the <a href="../start/get-started-sources.md">detailed documentation</a>.</p>
+<p>For more information, refer to the <a href="../data/get-started-sources.md">detailed documentation</a>.</p>
 <p>Availability date: October 22, 2025</p>
 </td>
 </tr>

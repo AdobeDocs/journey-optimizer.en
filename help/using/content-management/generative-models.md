@@ -41,7 +41,7 @@ Choose the right model for your needs:
 - **[!UICONTROL Partner model]**, powered by Gemini 2.5 Flash, offers specialized capabilities for specific use cases. For a step-by-step workflow that uses **Gemini** with **text overlays** on images in Generate Content, see [Use Gemini as generative model for text-overlay image](generative-uc.md#generative-gemini).
 - **[!UICONTROL Custom models]** are brand-specific models trained on your own assets and added by your organization.
 
-    Learn more on **[!UICONTROL Custom models]** in [Adobe Firefly documentation](https://helpx.adobe.com/firefly/web/work-with-enterprise-features/train-custom-models/custom-models-overview.html)
+    Learn more on **[!UICONTROL Custom models]** in [Adobe Firefly documentation](https://helpx.adobe.com/firefly/web/work-with-enterprise-features/train-custom-models/custom-models-overview.html).
 
 Once configured, you can select any of your generative models when creating images in your content. [Learn more about generating images](generative-image.md).
 
@@ -101,7 +101,7 @@ By creating custom Firefly model providers, you can expand your AI capabilities 
 
     +++
 
-    </br>
+    <br/>
 
     ![](assets/gen-model-manage-5.png){zoomable="yes"}
 
@@ -128,3 +128,5 @@ By creating custom Firefly model providers, you can expand your AI capabilities 
 Once configured, you can select any of your custom generative models when creating images in your content. [Learn more about generating images](generative-image.md).
 
 ![](assets/gen-model-manage-9.png){zoomable="yes"}
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-generative-models.md}}

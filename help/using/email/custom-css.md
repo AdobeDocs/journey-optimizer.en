@@ -84,7 +84,7 @@ To add custom CSS to your email content, follow the steps below.
 
 1. Save your custom CSS and check that your custom CSS is correctly applied to your content. If this is not the case, check the [Troubleshooting](#troubleshooting) section.
 
-    ![Select the Add custom CSS button](assets/email-body-custom-css-applied.png){width="85%"} 
+    ![Custom CSS applied to the email content](assets/email-body-custom-css-applied.png){width="85%"} 
 
 1. If you remove all content, the section disappears, and the previously defined custom CSS is no longer applied.
 
@@ -230,7 +230,7 @@ Your custom CSS is added to the end of the `<head>` section as part of a `<style
       }
     </style>
     <style data-name="global-custom" type="text/css">
-      /* Add you custom CSS here */
+      /* Add your custom CSS here */
     </style>
   </head>
   <body>
@@ -244,7 +244,7 @@ Your custom CSS is added to the end of the `<head>` section as part of a `<style
 
 The custom CSS is not interpreted or validated by the Email Designer's **[!UICONTROL Settings]** pane. It is entirely independent and can only be modified through the **[!UICONTROL Add Custom CSS]** option.
 
-### Guardrails - Imported content
+### Guardrails - Imported content {#guardrails-imported-content}
 
 If you want to use custom CSS with content imported into the Email Designer, consider the following:
 

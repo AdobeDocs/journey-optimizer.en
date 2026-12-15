@@ -60,4 +60,14 @@ For complete understanding, this information should be combined with the documen
 * **Q: How do I find the items in one list that are not in another?** — Use `differenceLists(list1, list2)`, which returns the items of `list1` not present in `list2`.
 * **Q: What is the difference between `intersect` and `differenceLists`?** — `intersect` returns items common to both lists; `differenceLists` returns items in the first list that are absent from the second list.
 
+**Personas:**
+
+* **developer:** Can filter a listObject by key attribute values with `filter`, and retrieve the item at a given index with `getListItem`. Can sort a list with `sort`, remove duplicates with `distinct` or `distinctWithNull`, and return the first or last N elements with `limit`. Can count list elements with `listSize`, and check whether a value is in a list with `in`. Can convert any list type except listObject into a string with `serializeList`. Can find common values with `intersect`, combine two lists with `mergeLists`, and subtract one list from another with `differenceLists`. Can pass event fields such as `@event{myevent.productListItems}` to `filter`, and profile attributes such as `#{ExperienceDataPlatform.profile.interests}` to `intersect`. The page states that a listObject passed to `distinct`, `filter`, `limit`, `listSize` or `sort` must be a field reference. Where: "List functions".
+
+**Onboarding:**
+
+* **Level:** Experienced
+* **First minimal step:** Count the elements of a list with `listSize`, for example `listSize([10,2,3])`.
+* **Success check:** The expression `listSize([10,2,3])` returns 3.
+
 +++

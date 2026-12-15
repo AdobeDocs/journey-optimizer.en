@@ -107,7 +107,7 @@ Generate Content supports generation **in multiple languages** enabling you to r
   </tbody>
 </table>
 
-Use AI to optimize your message's impact by experimenting with different main titles and images. Generate multiple variant and build an experiment to compare them. Leveraging **Journey Optimizer Content Experiment**, you can define multiple message treatments in order to measure which one performs best for your target audience. You can choose to vary the delivery content, or subject. The message audience is randomly allocated to each treatment to determine which one works best in terms of the specified metric. Learn more about Content Experiment in [this section](../content-management/content-experiment.md).
+Use AI to optimize your message's impact by experimenting with different main titles and images. Generate multiple variants and build an experiment to compare them. Leveraging **Journey Optimizer Content Experiment**, you can define multiple message treatments in order to measure which one performs best for your target audience. You can choose to vary the delivery content, or subject. The message audience is randomly allocated to each treatment to determine which one works best in terms of the specified metric. Learn more about Content Experiment in [this section](../content-management/content-experiment.md).
 
 >[!IMPORTANT]
 >
@@ -138,7 +138,7 @@ To access Generate Content in Adobe Journey Optimizer, users need to be granted 
 
 1. Enter the user's name, email address, or choose from the list, then click **Save**.
 
-1. If the user was not previously created, refer to the [this documentation](https://experienceleague.adobe.com/en/docs/experience-platform/access-control/abac/permissions-ui/users).
+1. If the user was not previously created, refer to [this documentation](https://experienceleague.adobe.com/en/docs/experience-platform/access-control/abac/permissions-ui/users).
 
 The user will receive an email with instructions to access your instance.
 
@@ -166,7 +166,7 @@ General guidelines for using Generate Content in Adobe Journey Optimizer for ema
 
 ### Email templates and imagery
 
-* Use brand specific or custom template to create your email content using Generate Content in Adobe Journey Optimizer. Email templates with up to 8-10 images is recommended.
+* Use brand specific or custom template to create your email content using Generate Content in Adobe Journey Optimizer. Email templates with up to 8-10 images are recommended.
 
 ### Legal use and transparency
 
@@ -199,7 +199,7 @@ The following guardrails apply to [Generate content for personalization expressi
 <a href="generative-text.md">
 <img alt="Text generation" src="assets/do-not-localize/text-genai.jpeg">
 </a>
-<div><a href="generative-text.md"><strong>Generate text</strong>
+<div><a href="generative-text.md"><strong>Generate text</strong></a>
 </div>
 <p>
 </td>
@@ -217,3 +217,5 @@ The following guardrails apply to [Generate content for personalization expressi
 
 * **[Generate content use cases](generative-uc.md)** - Learn through use cases how to use Generate Content
 * **[Generate content tutorials](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/introduction-to-journey-optimizer/ai-assistant){target="_blank"}** - Explore step-by-step video tutorials on Generate Content features and best practices.
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-gs-generative.md}}

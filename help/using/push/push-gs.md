@@ -50,7 +50,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-This page helps you setup and understand key services and workflows involved with push notifications in [!DNL Journey Optimizer]. 
+This page helps you set up and understand key services and workflows involved with push notifications in [!DNL Journey Optimizer]. 
 
 
 >[!AVAILABILITY]
@@ -66,8 +66,8 @@ The following pictorial shows the systems and services involved with associated 
 
 ![](assets/push-flow.png)
 
-1. Registration of your branded mobile app (Android or iOS) with Apple's APNs and Google FCM push messaging messaging services
-1. Messaging services generate a push token, which, is an identifier that [!DNL Adobe Journey Optimizer] will use to target the specific device with a push notification.
+1. Registration of your branded mobile app (Android or iOS) with Apple's APNs and Google FCM push messaging services
+1. Messaging services generate a push token, which is an identifier that [!DNL Adobe Journey Optimizer] will use to target the specific device with a push notification.
 1. The previously generated push token is passed to Adobe Experience Platform and synchronized with the Real-time Customer Profile; this is done OOTB with an easy to integrate client SDK
 
     >[!NOTE]
@@ -80,15 +80,15 @@ The following pictorial shows the systems and services involved with associated 
 1. Personalized push payloads are forwarded to an internal push messaging delivery service
 1. This internal service then validates the credentials of the app associated with the message, and
 1. Sends the message to Apple & Google messaging services for final delivery
-1. Feedback from messaging services are noted, errors and successes are logged for reporting in Journey Live & Customer Journey Analytics report
+1. Feedback from messaging services is noted, errors and successes are logged for reporting in Journey Live & Customer Journey Analytics report
 1. Push notifications are delivered to end-user devices
-1. End-user push notification interactions are send in as Experience Events from the end-user client via SDK integration
+1. End-user push notification interactions are sent in as Experience Events from the end-user client via SDK integration
 
 ## Roles of key services in push notifications {#roles-of-key-services}
 
 * **Push notification service providers** are the core component web services that deliver notifications from remote servers to mobile apps.
     
-    [!DNL Adobe Journey Optimizer]  supports both Android and iOS platforms and consequently integrate with following:
+    [!DNL Adobe Journey Optimizer]  supports both Android and iOS platforms and consequently integrates with the following:
     * [Firebase Cloud Messaging (FCM)](https://firebase.google.com/docs/cloud-messaging) - to send notifications to Android mobile app
     * [Apple Push Notification Service (APNs)](https://developer.apple.com/library/archive/documentation/NetworkingInternet/Conceptual/RemoteNotificationsPG/APNSOverview.html) - to send notifications to iOS mobile app
 

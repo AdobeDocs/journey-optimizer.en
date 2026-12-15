@@ -66,3 +66,5 @@ All Loyalty Challenges API calls require the following headers:
 | `x-sandbox-name` | The name of the sandbox to target |
 
 Follow the [authentication tutorial](https://developer.adobe.com/journey-optimizer-apis/references/authentication){target="_blank"} to retrieve these credentials.
+
+{{$include /help/_includes/do-not-localize/loyalty-challenges/ai-augmented-loyalty-challenges-api.md}}

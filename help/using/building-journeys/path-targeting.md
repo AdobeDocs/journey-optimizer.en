@@ -75,7 +75,7 @@ To set up targeting in a journey, follow the steps below.
     >
     >This capacity will be progressively rolled out to all customers. In the meantime, contact your Adobe representative to gain access.
 
-1. After you added a rule, you can still modify it. Choose **[!UICONTROL Edit inline]** to update it on the go using the rule builder, or **[!UICONTROL Select rule]** to pick up another existing rule.
+1. After you have added a rule, you can still modify it. Choose **[!UICONTROL Edit inline]** to update it on the go using the rule builder, or **[!UICONTROL Select rule]** to pick up another existing rule.
 
     ![Edit inline or Select rule options for modifying targeting rules](assets/journey-targeting-modify-rule.png){width=100%}
 

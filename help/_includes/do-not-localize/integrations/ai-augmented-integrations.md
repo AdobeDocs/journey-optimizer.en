@@ -9,55 +9,61 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how administrators configure, test, activate, and manage external integrations that connect Adobe Journey Optimizer to third-party APIs to pull JSON or HTML content for personalized, dynamic content in outbound channels.
+* **TL;DR:** The Integrations feature links Adobe Journey Optimizer to third-party systems so that data and composable content managed elsewhere can be used during authoring and at send time to personalize content.
 
 **Intents:**
 
-* Assign the Manage and View AJO integration configuration permissions
-* Create an integration by defining URL, path template, HTTP method, headers, query parameters, authentication, and policy configuration
-* Validate an endpoint with Send test connection before activating
-* Map a sample JSON response and expose selected fields for personalization
-* Understand send-time limits, throttling, cache, retry, and message validity behavior
-* Update or archive an existing integration and review where it is used with Explore references
+* Understand what the Integrations feature does and what external data it can bring into Journey Optimizer.
+* Assign the Integrations related permissions to a role in the Permissions product.
+* Choose between a Standard integration and a Browsing integration for a use case.
+* Follow the overall setup: an administrator creates a Standard integration and optionally links it to a Browsing integration, then a marketer applies the configured integrations to personalize Email, Mobile message, and Push content.
 
 **Glossary:**
 
-* **Integrations**: Feature that links Journey Optimizer to third-party systems to surface external data and composable content during authoring and at send time *(product-specific)*
-* **Path Template**: Configuration of Name and Default value for each `{{placeholder}}` added in the URL; the Name is a marketer-facing label in the editor only and is not sent on the API request *(product-specific)*
-* **Policy configuration**: Settings for API requests including Timeout, throttling, cache, and retry *(product-specific)*
-* **Response payload**: Field that defines the expected response for authoring; marketers may reference only exposed fields, and tokens for other paths fail validation in the editor *(product-specific)*
-* **Send test connection**: Action that validates the endpoint URL, authentication, and request structure against the target API prior to activation *(product-specific)*
-* **Explore references**: Menu used to review usage of a configuration, including journeys and campaigns that depend on it *(product-specific)*
-* **MessageValidityExclusion**: Event emitted when a queued message sits past its validity window (TTL) and is discarded *(product-specific)*
+* **Integrations:** *(product-specific)* The Journey Optimizer feature that links Adobe Journey Optimizer to third-party systems whose data and composable content you already manage elsewhere, and surfaces that material during authoring and at send time.
+* **Standard integration:** *(product-specific)* An integration that connects Journey Optimizer directly to a third-party API to pull data or content for personalization at authoring or send time. Its parameter values are either fixed constants or resolved from variables you map in your campaign or journey.
+* **Browsing integration:** *(product-specific)* An integration that lets marketers search, browse, and paginate through a list of items returned by an external API, then select a specific item directly in the authoring experience instead of typing a value. A Browsing integration is linked to a Standard integration's parameter so the value marketers select is automatically passed to the API call.
+* **AJO Integration Configuration:** *(product-specific)* The resource added to a role in the Permissions product to select the Integrations permissions from the drop-down menu.
 
-**Guardrails:**
+**Prerequisites and permissions:**
 
-* This integration feature is restricted to outbound channels (Email, Mobile message, and Push) and supports pulling JSON or HTML.
-* Users need the **Manage AJO integration configuration** and **View AJO integration configuration** permissions.
-* The **Name** field cannot contain spaces.
-* With throttling enabled, supported rates are 50 to 5000 TPS; limits apply to the integration, not each API endpoint.
-* With retry enabled, other failures retry three times by default, with 200 ms, 400 ms, and 800 ms between attempts.
-* For mandatory Variable parameters, if no value is resolved at runtime and no default is provided, request generation fails with an error and the outbound API call is not made.
-* At send time, responses may be up to 4 MB by default; anything larger is treated as an integration error, and retries are not attempted when the failure is caused by response size.
-* If cache is enabled, only successful responses are stored and reused until the cache TTL expires; failed responses are never cached.
-* Update applies only to Authentication details and Policy configuration, and those updates apply to live journeys and campaigns.
+* To start using Integrations, users need to be granted the Manage AJO integration configuration and View AJO integration configuration permissions.
 
 **Terminology:**
 
-* Canonical name: Integrations — Acronym: n/a — variants: external integrations, AJO integration configuration
-* Synonyms: "Manage" (from the Integrations card) = entry point to "Create Integration"
-* Do not confuse: "Send test connection" (validates the configuration before activation) ≠ "Activate" (makes the integration usable by marketers)
-* Do not confuse: "Update" (changes Authentication and Policy configuration only) ≠ "Archive" (archives an integration configuration)
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
+* Canonical name: Integrations
 
 **FAQ:**
 
-* **Q: Which channels and formats does this feature support?** — It is restricted to outbound channels (Email, Mobile message, and Push) and supports pulling JSON or HTML.
-* **Q: What permissions are required?** — The Manage AJO integration configuration and View AJO integration configuration permissions.
-* **Q: What throttling rates are supported?** — With throttling enabled, 50 to 5000 TPS, applied to the integration rather than each API endpoint.
-* **Q: What happens if a send-time response is too large?** — Responses over 4 MB by default are treated as an integration error, and retries are not attempted when the failure is caused by response size.
-* **Q: What can I change on an active integration?** — Only Authentication details and Policy configuration; those updates apply to live journeys and campaigns.
-* **Q: What is a MessageValidityExclusion event?** — It is emitted when a queued message sits past its validity window (TTL) and the system discards it.
+* **Which permissions are needed to start using Integrations?** Users need to be granted the Manage AJO integration configuration and View AJO integration configuration permissions.
+* **How do I assign the Integrations related permissions?** In the Permissions product, go to the Roles tab, select the desired Role, select Edit, add the AJO Integration Configuration resource, select the appropriate Integrations permissions from the drop-down menu, and select Save.
+* **What happens to users already assigned to a role when its Integrations permissions are saved?** Any users already assigned to this role have their permissions automatically updated.
+* **How do I give the role to new users?** Navigate to the Users tab within the Roles dashboard, select Add User, enter the user's name, email address, or choose from the list, then select Save.
+* **What are the two tabs of the Integrations menu?** Standard and Browsing.
+* **Who sets up and uses an integration?** As an administrator, you create a Standard integration and optionally link it to a Browsing integration. As a marketer, you apply your configured integrations to personalize Email, Mobile message, and Push content.
+
+**Examples:**
+
+* With the Integrations feature, you can access external data and pull content from third-party tools such as Rewards Points from loyalty systems, Price Information for products, Product Recommendations from recommendation engines, and Logistics Updates like delivery status.
+
+**Related pages:**
+
+* For details on the Integrations permissions: [Learn more on permissions](/help/using/administration/permissions.md)
+* To create a Standard integration: [Create Standard integrations](/help/using/integrations/integrations-create.md)
+* To create a Browsing integration: [Create Browsing integrations](/help/using/integrations/integrations-browsing.md)
+* To apply configured integrations to personalize Email, Mobile message, and Push content: [Use External integrations for personalization](/help/using/integrations/integrations-personalization.md)
+
+**Personas:**
+
+* **marketer:** Can apply configured integrations to personalize Email, Mobile message, and Push content. Can search, browse, and paginate through a list of items returned by an external API through a Browsing integration. Can then select a specific item directly in the authoring experience instead of typing a value. Where: "Step-by-step".
+
+**Onboarding:**
+
+* **Level:** Beginner
+* **First minimal step:** Make sure you have the Manage AJO integration configuration and View AJO integration configuration permissions before you start.
+* **Next:** As an administrator, create a Standard integration: [Create Standard integrations](/help/using/integrations/integrations-create.md); As a marketer, apply your configured integrations to personalize Email, Mobile message, and Push content: [Use External integrations for personalization](/help/using/integrations/integrations-personalization.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: d880cd5e -->
+<!-- ai-section-version: 1 | source-hash: 0920a9d8 -->

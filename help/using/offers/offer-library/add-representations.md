@@ -42,9 +42,11 @@ topic_v2:
 ---
 # Add representations to an offer {#add-representations}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers offer representations for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Decision items](../../experience-decisioning/items.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
 >[!CONTEXTUALHELP]
 >id="ajo_decisioning_representation"
@@ -59,7 +61,7 @@ To add one or multiple representations to your offer and configure them, follow 
 
 1. For the first representation, start by selecting the **[!UICONTROL Channel]** that will be used.
 
-    ![](../assets/channel-placement.png)
+    ![Add representations step of offer creation with the Channel drop-down open, listing Email (selected), Mobile, Web, Social, Non-digital and Instant messaging.](../assets/channel-placement.png)
 
     >[!NOTE]
     >
@@ -69,25 +71,25 @@ To add one or multiple representations to your offer and configure them, follow 
 
     You can also use the button next to the **[!UICONTROL Placement]** drop-down list to browse all the placements.
 
-    ![](../assets/browse-button-placements.png)
+    ![Representation 1 with the Channel set to Email and the browse button next to the Placement field highlighted in red.](../assets/browse-button-placements.png)
 
     There you can still filter the placements according to their channel and/or content type. Choose a placement and click **[!UICONTROL Select]**.
 
-    ![](../assets/browse-placements.png)
+    ![Select a placement dialog listing email placements, with Channel type and Content type filters on the left, a details panel on the right and the Select button at the top right.](../assets/browse-placements.png)
 
 1. Add content to your representation. Learn how in [this section](#content).
 
 1. When you add content such as an image or URL, you can specify a **[!UICONTROL Destination link]**: the users who click the offer will be directed to the corresponding page.
 
-    ![](../assets/offer-destination-link.png)
+    ![Representation 1 for an email with an image from the Asset library, its public location, a Destination link filled in under the preview, and a Language drop-down.](../assets/offer-destination-link.png)
 
 1. Finally, select the language of your choice to help identify and manage what to display to the users.
 
 1. To add another representation, use the **[!UICONTROL Add representation]** button and add as many representations as needed.
 
-    ![](../assets/offer-add-representation.png)
+    ![Offer representations screen showing a second representation with URL content and an empty Destination link, with the Add representation button highlighted at the bottom.](../assets/offer-add-representation.png)
 
-1. Once you added all your representations, select **[!UICONTROL Next]**.
+1. Once you have added all your representations, select **[!UICONTROL Next]**.
 
 ## Define content for your representations {#content}
 
@@ -111,23 +113,23 @@ If the selected placement is image-type, you can add content coming from the **A
 
 1. Select **[!UICONTROL Browse]**.
 
-    ![](../assets/offer-browse-asset-library.png)
+    ![Representation 1 for an email image placement with the Asset library option and the Browse button highlighted.](../assets/offer-browse-asset-library.png)
 
-1. Browse the assets to select the image of your choice
+1. Browse the assets to select the image of your choice.
 
 1. Click **[!UICONTROL Select]**.
 
-    ![](../assets/offer-select-asset.png)
+    ![Select Assets dialog showing a folder of images with one image checked, and the Cancel and Select buttons at the top right.](../assets/offer-select-asset.png)
 
 ### Add HTML or JSON files {#html-json}
 
-If the selected placement is HTML-type, you can also add HTML or JSON content coming from the [Adobe Experience Cloud Asset library](https://experienceleague.adobe.com/docs/experience-manager-assets-essentials/help/introduction.html){target="_blank"}).
+If the selected placement is HTML-type, you can also add HTML or JSON content coming from the [Adobe Experience Cloud Asset library](https://experienceleague.adobe.com/docs/experience-manager-assets-essentials/help/introduction.html){target="_blank"}.
 
 For example, you created an HTML email template in [Adobe Experience Manager](https://experienceleague.adobe.com/docs/experience-manager.html){target="_blank"} and you want to use that file for your offer content. Instead of creating a new file, you can simply upload the template into the **Asset Library** to be able to reuse it in your offer's representations.
 
 To reuse your content in a representation, browse the **Asset Library** as described in [this section](#images) and select the HTML or JSON file of your choice.
 
-![](../assets/offer-browse-asset-library-json.png)
+![Select Assets dialog listing HTML and image files in an offers folder, with one HTML file checked and the Select button at the top right.](../assets/offer-browse-asset-library-json.png)
 
 ### Add URLs {#urls}
 
@@ -135,13 +137,13 @@ To add content from an external public location, select **[!UICONTROL URL]**, th
 
 You can personalize URLs using the personalization editor. Learn more about [personalization](../../personalization/personalize.md#use-expression-editor). In Decision management, only certain functions are supported—see [Supported functions in the personalization editor](personalization-editor-supported-functions.md).
 
-![](../assets/offer-content-url.png)
+![Representation 1 with the URL content option highlighted, followed by empty Public location and Destination link fields and a Language drop-down.](../assets/offer-content-url.png)
 
 For example, you want to personalize the image that is shown as an offer. You want users who favor city vacations to see the NYC skyline and users who favor beach vacations to see the Hawaii northshore.
 
-Use the personalization editor to retrieve Profile attributes stored in Adobe Experience Platform using union schemas. [Learn more](https://experienceleague.adobe.com/docs/experience-platform/profile/union-schemas/union-schemas-overview.html){target="_blank"} For supported functions in Decision management, see [Supported functions in the personalization editor](personalization-editor-supported-functions.md).
+Use the personalization editor to retrieve Profile attributes stored in Adobe Experience Platform using union schemas. [Learn more](https://experienceleague.adobe.com/docs/experience-platform/profile/union-schemas/union-schemas-overview.html){target="_blank"}. For supported functions in Decision management, see [Supported functions in the personalization editor](personalization-editor-supported-functions.md).
 
-![](../assets/offer-content-url-personalization.png)
+![Add personalization dialog with the Profile attributes list on the left and a URL in the editor that includes profile expressions for country, state and property code.](../assets/offer-content-url-personalization.png)
 
 If you specify a **[!UICONTROL Destination link]**, you can also personalize the URL to which the users who click the offer will be directed.
 
@@ -151,7 +153,7 @@ You can also insert text-type content when selecting a compatible placement.
 
 1. Select the **[!UICONTROL Custom]** option and click **[!UICONTROL Add content]**.
     
-    ![](../assets/offer-add-content.png)
+    ![Representation 1 for an email text placement with the Custom option and the Add content button highlighted.](../assets/offer-add-content.png)
     
     >[!NOTE]
     >
@@ -159,17 +161,17 @@ You can also insert text-type content when selecting a compatible placement.
 
 1. Type the text that will display in the offer.
 
-    ![](../assets/offer-text-content.png)
+    ![Add personalization editor with a line of plain offer text typed in the code area and the Profile attributes folders listed on the left.](../assets/offer-text-content.png)
 
     You can personalize your content using the personalization editor. Learn more about [personalization](../../personalization/personalize.md#use-expression-editor). In Decision management, only certain functions are supported—see [Supported functions in the personalization editor](personalization-editor-supported-functions.md).
 
-    ![](../assets/offer-personalization.png)
+    ![Add personalization editor with a greeting that inserts the first name profile attribute above the offer text, and the First name search results listed on the left.](../assets/offer-personalization.png)
 
     >[!NOTE]
     >
     >Only the **[!UICONTROL Profile attributes]**, **[!UICONTROL Audiences]** and **[!UICONTROL Helper functions]** sources are available for Decision Management.
 
-## Personalize representations based on context data{#context-data}
+## Personalize representations based on context data {#context-data}
 
 When context data is passed in the [Edge decisioning](../api-reference/offer-delivery-api/edge-decisioning-api.md) call, you can leverage these data to personalize representations dynamically. For instance, you can tailor the representation of an offer based on real-time factors such as current weather conditions at the moment the decision is made. 
 
@@ -208,3 +210,5 @@ The corresponding Edge decisioning request including the context data is as foll
     }
 }
 ```
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-library-add-representations.md}}
