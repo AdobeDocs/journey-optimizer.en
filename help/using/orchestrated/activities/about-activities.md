@@ -48,7 +48,7 @@ Orchestrated campaign activities are grouped into several categories. Depending 
 
   >[!NOTE]
   >
-  > Orchestrated campaigns now support up to **25 message actions** on a single canvas, up from the previous limit of 10. This allows complex cross-channel orchestrations, spanning email, push, SMS, and other channels, to be built and managed as a single campaign rather than split across multiple smaller ones. This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.
+  > Orchestrated campaigns now support up to **20 message actions** on a single canvas, up from the previous limit of 10. This allows complex cross-channel orchestrations, spanning email, push, SMS, and other channels, to be built and managed as a single campaign rather than split across multiple smaller ones. This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.
 
 
 * **Canvas activities limit** - The number of activities on the canvas is limited to 500. For maintainability and performance, keep workflows under 100 activities in practice.
