@@ -27,7 +27,7 @@ For complete understanding, this information should be combined with the documen
 * **Container component** *(product-specific)*: a component that you add and then place content components inside, to apply a distinct style to the container that differs from the style applied to the content components inside.
 * **Button component** *(product-specific)*: inserts one or multiple buttons into your email to redirect your email audience to another page.
 * **Target drop-down list (Button component)**: sets how your audience is redirected. None opens the link in the same frame as it was clicked (default); Blank opens the link in a new window or tab; Self opens the link in the same frame as it was clicked; Parent opens the link in the parent frame; Top opens the link in the full body of the window.
-* **Text component** *(product-specific)*: inserts text into your email, with a toolbar to change text style, alignment, lists, headings, font size, font color, links, images, personalization and conditional content.
+* **Text component** *(product-specific)*: inserts text into your email, with a toolbar to change text style, alignment, lists, headings, font size, font color, links, images, personalization and conditional content. The toolbar formats only the text you select, while the Styles tab applies to the whole component.
 * **Divider component** *(product-specific)*: inserts a dividing line to organize the layout and content of your email.
 * **Html component** *(product-specific)*: lets you copy-paste the different parts of your existing HTML, to create free modular HTML components that reuse some external content. You add the HTML by selecting Show the source code from the contextual toolbar.
 * **Dynamic Media Template component** *(product-specific)*: inserts a Dynamic Media Template from Adobe Experience Manager into your email content and lets you edit it in the Dynamic Media Template Editor without leaving the Email Designer. You can also upload a PSD (Photoshop) file and edit it similarly.
@@ -93,4 +93,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: c1f40e08 -->
+<!-- ai-section-version: 1 | source-hash: 3de4e6b3 -->
