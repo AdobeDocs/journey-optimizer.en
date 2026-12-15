@@ -38,6 +38,7 @@ For complete understanding, this information should be combined with the documen
 * **General journeys:**
   * The number of activities in a journey is limited to **50** (hard limit). The activity limit cannot be increased. As journeys near this limit, editing and publishing performance may degrade, and save or validation failures can occur.
   * The number of live, closed, paused, and dry run journeys that can be active at one time is limited to **200** in production sandboxes and **100** in development sandboxes (hard limit, enforced when you publish a journey). Closed journeys are counted only if they are created after this guardrail is rolled out. For publication-time guardrails, organizations that already exceed a limit when the guardrail is introduced receive an exception; existing journeys are not impacted.
+  * A rule set with journey capping rules can be applied to a maximum of **10** live journeys (hard limit, enforced when you publish a journey).
   * An audience qualification activity may take up to **10 minutes** to be active and listen to profiles entering or exiting the audience.
   * A journey instance for a profile has a maximum size of **1 MB** (hard limit). When the limit is reached, the profile is in error status and is excluded from the journey.
   * Any event that starts or enters a journey, including business events and unitary events, has its payload limited to a maximum of **64 KB of uncompressed, minified JSON** (hard limit). Events exceeding this size are dropped and do not trigger the journey.

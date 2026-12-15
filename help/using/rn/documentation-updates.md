@@ -37,6 +37,8 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## December 2026 {#december-2026}
 
+* The **Journey capping & arbitration** and **Guardrails and limitations** pages now state that a rule set can be applied to a maximum of 10 live journeys, and that this limit is enforced when you publish a journey. [Read more](../conflict-prioritization/journey-capping.md#apply-capping)
+
 * The **Use Email Designer content components** page now explains that the **Text** component toolbar formats only the text you select, while the **Styles** tab applies to the whole text component. [Read more](../email/content-components.md#text)
 
 * A new **Use Coworker in Journey Optimizer** page replaces the **Work with AI** page. It explains how to open Coworker from the top bar and use its panel, and introduces the Coworker skills. The Coworker skill pages are now grouped in a new **Coworker** section, with a simpler layout and sample prompts for each task. [Read more](../start/coworker.md)

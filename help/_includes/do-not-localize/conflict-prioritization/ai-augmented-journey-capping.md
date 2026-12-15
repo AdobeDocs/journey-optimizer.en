@@ -35,6 +35,7 @@ For complete understanding, this information should be combined with the documen
 * Durations are based on the UTC time zone (for example, a Daily cap resets at midnight UTC).
 * For entry capping, the system takes into account the priority of upcoming scheduled journeys that have the same rule applied, and can suppress a profile from a lower-priority journey when a higher-priority one is scheduled.
 * If a journey is activated immediately, it can take up to 10 minutes for the system to begin suppressing customers; a message displays if you try to publish with a start time less than 10 minutes away.
+* A rule set can be applied to a maximum of 10 live journeys (enforced when you publish a journey).
 
 **Terminology:**
 
@@ -46,6 +47,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Q: What is the difference between entry and concurrency capping?** — Entry capping limits journey entries over a period; concurrency capping limits how many journeys a profile is enrolled in simultaneously.
 * **Q: How are journey entries arbitrated?** — By priority scores; the Prioritization look ahead scans upcoming scheduled Read-Audience journeys to suppress entry when a higher-priority journey is coming up.
+* **Q: How many journeys can a rule set be applied to?** — A maximum of 10 live journeys. The limit is enforced when you publish a journey.
 * **Q: Why can suppression be delayed after activation?** — If a journey is activated immediately, it can take up to 10 minutes for the system to begin suppressing customers.
 * **Q: How do I find why a profile did not enter a journey?** — Check the Journey Exclusions table in the journey report, or query the discard sub-reason (CAP_REACHED or LOWER_PRIORITY).
 

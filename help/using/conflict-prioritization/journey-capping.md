@@ -130,7 +130,8 @@ To apply a capping rule to a journey, access the journey and open its properties
 
 >[!NOTE]
 >
->If a journey is activated immediately, it can take up to 10 minutes for the system to begin suppressing customers. As a result, a message displays if you try to publish a journey with a start time thatis less than 10 minutes.
+>* A rule set can be applied to a maximum of 10 live journeys. This limit is enforced when you publish a journey.
+>* If a journey is activated immediately, it can take up to 10 minutes for the system to begin suppressing customers. As a result, a message displays if you try to publish a journey with a start time that is less than 10 minutes.
 
 ## Monitor rule set exclusions {#monitor}
 

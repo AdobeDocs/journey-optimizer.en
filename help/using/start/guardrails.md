@@ -83,6 +83,8 @@ This section covers guardrails and limitations for journeys, including general j
 
   As you publish journeys, we automatically scale and adjust to ensure maximum throughput and stability. Closed journeys are counted only if they are created after this guardrail is rolled out.
 
+* A rule set with journey capping rules can be applied to a maximum of **10** live journeys. This limit is enforced when you publish a journey. [Learn how to apply capping rules to journeys](../conflict-prioritization/journey-capping.md#apply-capping)
+
 >[!NOTE]
 >
 >For publication-time guardrails, organizations that already exceed a limit when the guardrail is introduced receive an exception. Existing journeys are not impacted.
