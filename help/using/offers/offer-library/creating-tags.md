@@ -48,7 +48,7 @@ level_v2:
 >[!CONTEXTUALHELP]
 >id="ajo_decisioning_offer_tags"
 >title="Collection qualifiers"
->abstract="Associate one or several collection qualifiers to the offer to keep your Offer Library organized and locate offers more easily. Collection qualifiers are created from the "Component" menu."
+>abstract="Associate one or several collection qualifiers to the offer to keep your Offer Library organized and locate offers more easily. Collection qualifiers are created from the **Component** menu."
 
 Associating collection qualifiers (previously known as "tags") to your offers make it easier to keep them organized. For example, you could label your Black Friday offers with the "Black Friday" collection qualifier. You can then use the search functionality in the Offer Library to easily locate all of the offers with that collection qualifier.
 

@@ -51,7 +51,7 @@ topic_v2:
 >[!CONTEXTUALHELP]
 >id="ajo_decisioning_placement"
 >title="Placement"
->abstract="A placement is a container that is used to showcase offers. It helps ensure that the right offer content shows up in the right location within your message. Placements are created from the "Components" menu."
+>abstract="A placement is a container that is used to showcase offers. It helps ensure that the right offer content shows up in the right location within your message. Placements are created from the **Components** menu."
 
 >[!CONTEXTUALHELP]
 >id="ajo_decisioning_placement_request"

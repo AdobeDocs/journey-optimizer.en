@@ -70,7 +70,7 @@ level_v2:
 >[!CONTEXTUALHELP]
 >id="ajo_decisioning_collection_dynamic_select"
 >title="Dynamic collection preview"
->abstract="Dynamic collections collect offers based on collection qualifiers. These collections are updated automatically. For example, if a new offer is created with the "sports" collection qualifier, it will automatically be added to the corresponding collection."
+>abstract="Dynamic collections collect offers based on collection qualifiers. These collections are updated automatically. For example, if a new offer is created with the **sports** collection qualifier, it will automatically be added to the corresponding collection."
 
 Collections allow you to organize your offers by regrouping them into categories of your choice. You can, for example, create a "sport" collection that will contain sport-related offers only. 
 

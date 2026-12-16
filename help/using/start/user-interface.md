@@ -376,7 +376,7 @@ The left navigation organizes Journey Optimizer capabilities into functional cat
 >[!CONTEXTUALHELP]
 >id="ajo_admin_sms_webhook_relay_auth_body"
 >title="Auth body"
->abstract="The request body Journey Optimizer sends to the authentication endpoint when requesting a token. Always enter valid JSON, even if Auth Content Type is set to `application/x-www-form-urlencoded`. Journey Optimizer serializes it to the correct format server-side before calling the token endpoint. Example: `{"grant_type":"client_credentials","client_id":"...","client_secret":"...","scope":"..."}`"
+>abstract="The request body Journey Optimizer sends to the authentication endpoint when requesting a token. Always enter valid JSON, even if Auth Content Type is set to `application/x-www-form-urlencoded`. Journey Optimizer serializes it to the correct format server-side before calling the token endpoint. The body typically includes parameters such as `grant_type`, `client_id`, `client_secret`, and `scope`."
 
 >[!CONTEXTUALHELP]
 >id="ajo_admin_sms_webhook_relay_header_parameters"

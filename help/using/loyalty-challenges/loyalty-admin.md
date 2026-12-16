@@ -109,7 +109,7 @@ For more information about loyalty insights and performance monitoring, see [Exp
 >[!CONTEXTUALHELP]
 >id="ajo_loyalty_admin_reward_providers_proxy"
 >title="Reward proxy"
->abstract="Optionally route fulfillment calls through a proxy server instead of sending them directly to your reward API endpoint. Configure host, port, credentials, and whether the proxy is enabled. Credentials value typically looks like: `{ "userName": "test", "password": "xxxx" }`"
+>abstract="Optionally route fulfillment calls through a proxy server instead of sending them directly to your reward API endpoint. Configure host, port, credentials, and whether the proxy is enabled. Enter the credentials as JSON with the `userName` and `password` properties."
 
 A **reward provider** tells [!DNL Journey Optimizer] where to send fulfillment calls when challenge progress is recorded or a challenge is completed. For example, an API that credits loyalty points or stars to a member account.
 

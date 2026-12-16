@@ -41,7 +41,7 @@ level_v2:
 >[!CONTEXTUALHELP]
 >id="ajo_admin_aem_configure_instance"
 >title="Instance Configuration"
->abstract="Select the appropriate instance configuration type for your setup. </br>Author only setup: Use content fragments from the AEM author instance. Publish instance configuration and live updates are not supported.</br>Publish instance setup: Configure publish instance settings. Optionally enable "Send token to publish instance" to provide Service Credentials for authentication."
+>abstract="Select the appropriate instance configuration type for your setup. </br>Author only setup: Use content fragments from the AEM author instance. Publish instance configuration and live updates are not supported.</br>Publish instance setup: Configure publish instance settings. Optionally enable **Send token to publish instance** to provide Service Credentials for authentication."
 
 >[!CONTEXTUALHELP]
 >id="ajo_admin_aem_send_token"
@@ -57,7 +57,7 @@ level_v2:
 >[!CONTEXTUALHELP]
 >id="ajo_admin_aem_custom_domain"
 >title="Custom domain"
->abstract="Optional. Provide a custom domain if "your-publish-instance.adobeaemcloud.com" is blocked from fetching content for your organization."
+>abstract="Optional. Provide a custom domain if `your-publish-instance.adobeaemcloud.com` is blocked from fetching content for your organization."
 
 Adobe Journey Optimizer integrates with **[!DNL Adobe Experience Manager as a Cloud Service]** and **[!DNL Adobe Experience Manager Managed Service]** so you can use **Content Fragments** in Journeys and Campaigns. **Content Fragments** are read from the Adobe Experience Manager publish repository by default. Administrators can switch to author-only or adjust publish access in the **[!UICONTROL AEM Integration]** menu.
 
