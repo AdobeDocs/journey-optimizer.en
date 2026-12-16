@@ -73,7 +73,7 @@ Use the dedicated tabs to define the push notification settings for **iOS**, **A
 <table style="table-layout:fixed"><tr style="border: 0;">
 <td>
 <a href="create-push.md">
-<img alt="Lead" src="../assets/do-not-localize/push-create.jpg">
+<img alt="Create a push notification" src="../assets/do-not-localize/push-create.jpg">
 </a>
 <div><a href="create-push.md"><strong>Create a push notification</strong></a>
 </div>
@@ -81,7 +81,7 @@ Use the dedicated tabs to define the push notification settings for **iOS**, **A
 </td>
 <td>
 <a href="design-push.md">
-<img alt="Infrequent" src="../assets/do-not-localize/push-design.jpg">
+<img alt="Design your push notification" src="../assets/do-not-localize/push-design.jpg">
 </a>
 <div>
 <a href="design-push.md"><strong>Design your push notification</strong></a>
@@ -89,7 +89,7 @@ Use the dedicated tabs to define the push notification settings for **iOS**, **A
 <p></td>
 <td>
 <a href="send-push.md">
-<img alt="Validation" src="../assets/do-not-localize/push-sending.jpg">
+<img alt="Send your push notification" src="../assets/do-not-localize/push-sending.jpg">
 </a>
 <div>
 <a href="send-push.md"><strong>Send your push notification</strong></a>
@@ -98,7 +98,7 @@ Use the dedicated tabs to define the push notification settings for **iOS**, **A
 </td>
 <td>
 <a href="push-gs.md">
-<img alt="Validation" src="../assets/do-not-localize/push-config.jpg">
+<img alt="Configure push notifications" src="../assets/do-not-localize/push-config.jpg">
 </a>
 <div>
 <a href="push-gs.md"><strong>Configure push notifications</strong></a>

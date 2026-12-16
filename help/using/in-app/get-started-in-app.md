@@ -54,7 +54,7 @@ Use Journey Optimizer to create In-app notifications, and configure experience o
 <table style="table-layout:fixed"><tr style="border: 0;">
 <td>
 <a href="inapp-configuration.md">
-<img alt="Validation" src="../assets/do-not-localize/inapp-config.jpg">
+<img alt="Configure the In-app channel" src="../assets/do-not-localize/inapp-config.jpg">
 </a>
 <div>
 <a href="inapp-configuration.md"><strong>Configure the In-app channel</strong></a>
@@ -63,7 +63,7 @@ Use Journey Optimizer to create In-app notifications, and configure experience o
 </td>
 <td>
 <a href="create-in-app.md">
-<img alt="Lead" src="../assets/do-not-localize/inapp-create.jpeg">
+<img alt="Create an In-app message" src="../assets/do-not-localize/inapp-create.jpeg">
 </a>
 <div><a href="create-in-app.md"><strong>Create an In-app message</strong></a>
 </div>
@@ -71,7 +71,7 @@ Use Journey Optimizer to create In-app notifications, and configure experience o
 </td>
 <td>
 <a href="design-in-app.md">
-<img alt="Infrequent" src="../assets/do-not-localize/inapp-design.jpg">
+<img alt="Design your In-app content" src="../assets/do-not-localize/inapp-design.jpg">
 </a>
 <div>
 <a href="design-in-app.md"><strong>Design your In-app content</strong></a>
@@ -79,7 +79,7 @@ Use Journey Optimizer to create In-app notifications, and configure experience o
 <p></td>
 <td>
 <a href="../reports/campaign-global-report-cja-inapp.md">
-<img alt="Validation" src="../assets/do-not-localize/inapp-report.jpg">
+<img alt="Access In-app reports" src="../assets/do-not-localize/inapp-report.jpg">
 </a>
 <div>
 <a href="../reports/campaign-global-report-cja-inapp.md"><strong>Access In-app reports</strong></a>

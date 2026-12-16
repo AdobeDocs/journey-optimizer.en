@@ -106,7 +106,7 @@ Now that you have an understanding of personalization in **[!DNL Journey Optimiz
 </td>
 <td>
 <a href="../personalization/personalization-syntax.md">
-<img alt="Lead" src="assets/do-not-localize/syntax.png">
+<img alt="Personalization syntax" src="assets/do-not-localize/syntax.png">
 </a>
 <div><a href="../personalization/personalization-syntax.md"><strong>Personalization syntax</strong></a>
 </div>
@@ -114,7 +114,7 @@ Now that you have an understanding of personalization in **[!DNL Journey Optimiz
 </td>
 <td>
 <a href="../personalization/functions/functions.md">
-<img alt="Infrequent" src="assets/do-not-localize/functions.png">
+<img alt="Helper functions list" src="assets/do-not-localize/functions.png">
 </a>
 <div>
 <a href="../personalization/functions/functions.md"><strong>Helper functions list</strong></a>
@@ -122,7 +122,7 @@ Now that you have an understanding of personalization in **[!DNL Journey Optimiz
 <p></td>
 <td>
 <a href="../personalization/personalization-recipes.md">
-<img alt="Infrequent" src="assets/do-not-localize/uc.png">
+<img alt="Personalization recipes" src="assets/do-not-localize/uc.png">
 </a>
 <div>
 <a href="../personalization/personalization-recipes.md"><strong>Personalization recipes</strong></a>
@@ -130,7 +130,7 @@ Now that you have an understanding of personalization in **[!DNL Journey Optimiz
 <p></td>
 <td>
 <a href="../personalization/personalization-use-case.md">
-<img alt="Infrequent" src="assets/do-not-localize/uc.png">
+<img alt="Personalization use cases" src="assets/do-not-localize/uc.png">
 </a>
 <div>
 <a href="../personalization/personalization-use-case.md"><strong>Personalization use cases</strong></a>

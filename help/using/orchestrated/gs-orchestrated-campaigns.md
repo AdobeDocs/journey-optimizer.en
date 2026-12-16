@@ -140,7 +140,7 @@ Now that you have an understanding of what orchestrated campaigns are, it's time
 </td>
 <td>
 <a href="create-orchestrated-campaign.md">
-<img alt="Lead" src="assets/do-not-localize/workflow-create.jpeg">
+<img alt="Create an Orchestrated campaign" src="assets/do-not-localize/workflow-create.jpeg">
 </a>
 <div><a href="create-orchestrated-campaign.md"><strong>Create an Orchestrated campaign</strong>
 </div>
@@ -148,7 +148,7 @@ Now that you have an understanding of what orchestrated campaigns are, it's time
 </td>
 <td>
 <a href="activities/about-activities.md">
-<img alt="Infrequent" src="assets/do-not-localize/workflow-activities.jpeg">
+<img alt="Work with activities" src="assets/do-not-localize/workflow-activities.jpeg">
 </a>
 <div>
 <a href="activities/about-activities.md"><strong>Work with activities</strong></a>

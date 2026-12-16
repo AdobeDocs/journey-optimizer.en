@@ -79,7 +79,7 @@ Learn how to manage opt-out in Journey Optimizer email and mobile messages in th
 <table style="table-layout:fixed"><tr style="border: 0;">
 <td>
 <a href="../email/email-opt-out.md">
-<img alt="Lead" src="../assets/do-not-localize/privacy-email-optout.jpeg" width="50%">
+<img alt="Email opt-out management" src="../assets/do-not-localize/privacy-email-optout.jpeg" width="50%">
 </a>
 <div><a href="../email/email-opt-out.md"><strong>Email opt-out management</strong></a>
 </div>
@@ -87,7 +87,7 @@ Learn how to manage opt-out in Journey Optimizer email and mobile messages in th
 </td>
 <td>
 <a href="../mobile/mobile-opt-out.md">
-<img alt="Infrequent" src="../assets/do-not-localize/privacy-sms-opt-out.jpeg" width="50%">
+<img alt="Mobile opt-out management" src="../assets/do-not-localize/privacy-sms-opt-out.jpeg" width="50%">
 </a>
 <div>
 <a href="../mobile/mobile-opt-out.md"><strong>Mobile opt-out management</strong></a>
