@@ -50,7 +50,7 @@ To insert custom JavaScript into landing page content, you can either do the fol
 
 * Design your landing page from scratch or from a saved template. Drag and drop the **[!UICONTROL HTML]** content component into the canvas and show the source code to add your JavaScript into the component. Learn how to use the HTML component in [this section](../email/content-components.md#HTML). <!--You can also simply switch the whole landing page content to code view and enter or paste your JavaScript code.-->
 
-    ![Content designer with the Html component highlighted in the Contents list and an HTML component selected on the canvas with its Show the source code button visible.](assets/lp_designer-html-component.png)
+    ![Html component in the Contents list and on the canvas](assets/lp_designer-html-component.png)
 
 * Enter or paste JavaScript code directly into the content designer. Learn how to code your own content [in this section](../email/code-content.md).
 

@@ -45,7 +45,7 @@ topic_v2:
 
 To start creating content for your landing [primary page](create-lp.md#configure-primary-page) or [subpage](create-lp.md#configure-subpages), hover the mouse over your page content and click **[!UICONTROL Open Designer]**. You can also click the corresponding button from the right palette.
 
-![Primary page settings of a landing page with the Content section and its Open Designer button highlighted.](assets/lp_open-designer.png)
+![Open Designer button in the Content section of the primary page settings](assets/lp_open-designer.png)
 
 From there, you can:
 
