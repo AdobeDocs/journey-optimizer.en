@@ -65,7 +65,7 @@ To create or edit email content using the code editor, follow these steps.
 
 1. From the [Email Designer](get-started-email-design.md) home page, select **[!UICONTROL Code your own]**.
 
-    ![](assets/code-your-own.png)
+    ![Create your email screen with the Code your own option](assets/code-your-own.png)
 
 1. Enter or paste your raw HTML code. 
 
@@ -75,7 +75,7 @@ To create or edit email content using the code editor, follow these steps.
 
 1. Use the left pane to leverage [!DNL Journey Optimizer] personalization capabilities. [Learn more](../personalization/personalize.md)
 
-    ![](assets/code-editor.png)
+    ![Code editor with the personalization pane on the left](assets/code-editor.png)
 
     >[!NOTE]
     >
@@ -83,7 +83,7 @@ To create or edit email content using the code editor, follow these steps.
 
 1. If you want to clear your email content and start your email from a new design, select **[!UICONTROL Change your design]** from the options menu.
     
-    ![](assets/code-editor-change-design.png)
+    ![Change your design option in the code editor options menu](assets/code-editor-change-design.png)
 
     >[!NOTE]
     >
@@ -91,11 +91,11 @@ To create or edit email content using the code editor, follow these steps.
 
 1. Click the **[!UICONTROL Preview]** button to check the message design and personalization using test profiles. [Learn more](../content-management/preview-test.md)
 
-    ![](assets/code-editor-preview.png)
+    ![Preview button in the code editor toolbar](assets/code-editor-preview.png)
 
 1. Once your code is ready, click **[!UICONTROL Save]** then go back to the message creation screen to finalize your message.
 
-    ![](assets/code-editor-save.png)
+    ![Back arrow at the top left of the code editor](assets/code-editor-save.png)
 
 >[!CAUTION]
 >

@@ -61,7 +61,7 @@ To attach a PDF file to an email message, follow the steps below.
 
 1. From the journey or campaign **[!UICONTROL Content]** tab, select **[!UICONTROL Add asset]** from the **[!UICONTROL Attachment]** section.
 
-    ![](assets/email-select-pdf.png)
+    ![Attachment section with the Add asset field on the email content screen](assets/email-select-pdf.png)
 
 1. The Assets Essentials repository displays.
 
@@ -71,7 +71,7 @@ To attach a PDF file to an email message, follow the steps below.
 
 1. Use the **[!UICONTROL PDF]** filter in the **[!UICONTROL MIME Type]** section to restrict selection to the correct file format.
 
-    ![](assets/email-assets-pdf.png)
+    ![Assets dialog filtered on the PDF MIME Type](assets/email-assets-pdf.png)
 
     >[!NOTE]
     >
@@ -86,7 +86,7 @@ To attach a PDF file to an email message, follow the steps below.
 
     You can remove the selected file using the More actions icon next to the file name.
 
-    ![](assets/email-remove-attachment.png)
+    ![More actions menu with the Remove option next to the selected PDF attachment](assets/email-remove-attachment.png)
 
 >[!NOTE]
 >

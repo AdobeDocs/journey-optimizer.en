@@ -215,13 +215,13 @@ Before enabling the option, note that:
 
 1. In [!DNL Journey Optimizer], access **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]**.
 
-    ![](assets/email_tracking_1.png){zoomable="yes"}
+    ![Channel configurations page in the General settings menu](assets/email_tracking_1.png){zoomable="yes"}
 
 1. Open the email channel configuration to update or create a new one if needed.
 
 1. From the **[!UICONTROL Open tracking]** section, enable **[!UICONTROL Honor open tracking consent]**.
 
-    ![](assets/email_tracking_2.png){zoomable="yes"}
+    ![Honor open tracking consent toggle enabled in the Open tracking section](assets/email_tracking_2.png){zoomable="yes"}
 
 1. Save or submit the configuration.
 

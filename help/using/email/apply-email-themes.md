@@ -245,17 +245,17 @@ You can switch themes at any time. The email content remains unchanged, but the 
 
 When a component is selected, you can unlock its style using the dedicated icon in the **[!UICONTROL Styles]** tab.
 
-![](assets/theme-unlock-style.png){width="90%"}
+![Unlock style icon in the Styles tab of a selected Text component](assets/theme-unlock-style.png){width="90%"}
 
 The selected theme is still applied to that component, but you can override its styling elements. If you change themes, the new theme is only applied to the styling elements that were not overridden.
 
 For example, if you unlock a text component, you can change the font color from black to red:
 
-![](assets/theme-unlock-style-ex-white.png){width="80%" align="center" zoomable="yes"}
+![Email with the Text component title in red under the Luma Fall theme](assets/theme-unlock-style-ex-white.png){width="80%" align="center" zoomable="yes"}
 
 If you change themes, the font color is still red for that component, but the background color for this component will change with the new theme:
 
-![](assets/theme-unlock-style-ex-colored.png){width="80%"}
+![Email with the Luma November Theme applied and the title still in red](assets/theme-unlock-style-ex-colored.png){width="80%"}
 
 ## Leverage themes in a fragment {#leverage-themes-fragment}
 

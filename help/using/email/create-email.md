@@ -78,7 +78,7 @@ To create an email in [!DNL Journey Optimizer], add an **[!UICONTROL Email]** ac
 
 1. Select **[!UICONTROL Email]** as the action type.
 
-    ![](assets/email_journey.png)
+    ![Action activity in the palette and the Actions: Email pane of a journey](assets/email_journey.png)
 
 1. Enter a **[!UICONTROL Label]** to identify your action in the journey canvas.
 
@@ -86,7 +86,7 @@ To create an email in [!DNL Journey Optimizer], add an **[!UICONTROL Email]** ac
 
 1. You are directed to the **[!UICONTROL Actions]** tab. From there, select or create the email configuration to use. [Learn more](email-settings.md)
 
-    ![](assets/email-action-config.png)
+    ![Email configuration field in the Actions tab of the email action](assets/email-action-config.png)
 
 1. Additionally:
 
@@ -106,13 +106,13 @@ For more information on how to create, configure and publish a journey, refer to
 
 1. Complete the steps to create an email campaign, such as the campaign properties, [audience](../audience/about-audiences.md), and [schedule](../campaigns/campaign-schedule.md).
 
-    ![](assets/email_campaign_steps.png)
+    ![Campaign page with the Email configuration field in the Action section](assets/email_campaign_steps.png)
 
 1. Select the **[!UICONTROL Email]** action.
 
 1. Select or create the email configuration. [Learn more](email-settings.md)
 
-    ![](assets/email_campaign.png)
+    ![Create campaign screen with the Email action selected](assets/email_campaign.png)
 
 <!--
 From the **[!UICONTROL Action]** section, specify if you want to track how your recipients react to your delivery: you can track email opens, and/or clicks on links and buttons in your email.
@@ -174,17 +174,17 @@ After adding the email action to your journey or campaign, you need to define th
 
 1. From the journey or campaign configuration screen, click the **[!UICONTROL Edit content]** button to configure the email content. [Learn more](get-started-email-design.md)
 
-    ![](assets/email_campaign_edit_content.png)
+    ![Edit content button of the Email action in a campaign](assets/email_campaign_edit_content.png)
 
 1. Toggle **[!UICONTROL Enable decisioning]** if you want to add decision policies in your email. 
 
    Decision policies are containers for your offers that leverage the Decisioning engine to dynamically return the best content to deliver for each audience member. [Learn how to add a decision policy in an email](../experience-decisioning/create-decision.md#create-decision)
 
-    ![](assets/../../experience-decisioning/assets/decision-policy-enable.png)
+    ![Enable decisioning toggle on the email content screen of a campaign](assets/../../experience-decisioning/assets/decision-policy-enable.png)
 
 1. In the **[!UICONTROL Header]** section, check the **[!UICONTROL From name]**, **[!UICONTROL From email]** and **[!UICONTROL BCC]** fields. They are configured in the email configuration that you selected. [Learn more](email-settings.md) <!--check if same for journey-->
 
-    ![](assets/email_designer_edit_content_header.png)
+    ![Header section of the email content screen in a campaign](assets/email_designer_edit_content_header.png)
 
 1. Add a subject line for your message. To configure and personalize the subject line with the personalization editor, click the **[!UICONTROL Open personalization dialog]** icon. [Learn more](../personalization/personalization-build-expressions.md)
 
@@ -194,11 +194,11 @@ After adding the email action to your journey or campaign, you need to define th
    
 1. Click the **[!UICONTROL Edit email body]** button to access the Email Designer and  start building your content. [Learn more](get-started-email-design.md)
 
-    ![](assets/email_designer_edit_email_body.png)
+    ![Edit email body button in the Body section of the email content screen](assets/email_designer_edit_email_body.png)
 
 1. If you are in a campaign, you can also click the **[!UICONTROL Code Editor]** button to code your own content in plain HTML using the pop-up window that displays.
 
-    ![](assets/email_designer_edit_code_editor.png)
+    ![Pop-up window to code your own HTML content of the email](assets/email_designer_edit_code_editor.png)
 
     >[!NOTE]
     >
@@ -210,7 +210,7 @@ After adding the email action to your journey or campaign, you need to define th
 
 As you are designing your messages, alerts are displayed in the interface (on top right of the screen) when key settings are missing.
 
-![](assets/email_journey_alerts_details.png)
+![Error and warning details dialog opened from the Alerts button](assets/email_journey_alerts_details.png)
 
 >[!NOTE]
 >
@@ -267,7 +267,7 @@ Two types of alerts can happen:
 
 This optimization is not applied automatically — you must manually enable it in the [Edit content](#define-email-content) screen.
 
-![](assets/email-optimize-html-size.png)
+![Optimize HTML size checkbox in the Body section of the email content screen](assets/email-optimize-html-size.png)
 
 >[!IMPORTANT]
 >
@@ -305,7 +305,7 @@ Once your message content has been defined, you can preview its content using ei
 
 You can also validate your content quality to assess readability, effectiveness, and content cohesiveness. [Learn more about content quality validation](../content-management/brands-score.md#validate-quality)
 
-![](assets/email_designer_edit_simulate.png)
+![Simulate content button on the Edit content screen of an email](assets/email_designer_edit_simulate.png)
 
 Detailed information on how to select test profiles and preview your content is available in the [Content Management](../content-management/preview-test.md) section.
 
@@ -329,7 +329,7 @@ If you have enabled the [HTML size optimization](#optimize-html-size) option, yo
 
 1. To test the optimized version, click the **[!UICONTROL Send proof]** button and select the **[!UICONTROL Optimize HTML size]** option. This will send a proof with the reduced HTML size to your test recipients.
 
-    ![](assets/email-optimize-size-proof-option.png)
+    ![Optimize HTML size option in the Send proof dialog](assets/email-optimize-size-proof-option.png)
 
     >[!NOTE]
     >

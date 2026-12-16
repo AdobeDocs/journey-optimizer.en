@@ -74,7 +74,7 @@ When configuring a new [email channel configuration](email-settings.md), in the 
 >* Enter *contact* as the **[!UICONTROL From email prefix]** - the sender email is *contact@marketing.luma.com*.
 >* Enter *error* as the **[!UICONTROL Error email prefix]** - the error address is *error@marketing.luma.com*.
 
-![](assets/preset-header.png){width="80%"}
+![Header parameters section of an email channel configuration](assets/preset-header.png){width="80%"}
 
 >[!NOTE]
 >
@@ -105,7 +105,7 @@ In this case, you can set a different **Sender** name and email address to be ad
 
 * **[!UICONTROL Sender email]**: The email address of that transmitting party.
 
-![](assets/preset-sender-header.png){width="80%"}
+![Sender headers section of an email channel configuration](assets/preset-sender-header.png){width="80%"}
 
 >[!NOTE]
 >

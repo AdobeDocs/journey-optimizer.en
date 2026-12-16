@@ -45,7 +45,7 @@ By default, the Email Designer creates a **[!UICONTROL Plain text]** version of 
 
 To access the default text version, select the **[!UICONTROL Plain text]** icon from your email content.
 
-![](assets/text_version_3.png)
+![Plain text icon in the Email Designer toolbar](assets/text_version_3.png)
 
 >[!NOTE]
 >
@@ -59,7 +59,7 @@ If you prefer using different content for the plain text version, follow the ste
 
 1. Use the **[!UICONTROL Sync with HTML]** toggle to disable synchronization. Click the check mark to confirm your choice.
 
-    ![](assets/text_version_2.png)
+    ![Sync with HTML toggle disabled in the plain text view of the Email Designer](assets/text_version_2.png)
 
 1. You can then edit the custom plain text version as desired.
 
@@ -113,7 +113,7 @@ The following examples demonstrate real-world scenarios to help you decide wheth
 
 **Scenario:** Multi-column newsletter with images, styled buttons, and color-coded sections.
 
-![](assets/text_version_ex1.png)
+![Example monthly newsletter email with a three-column layout](assets/text_version_ex1.png)
 
 **Recommendation:** Use custom plain text (disable sync).
 
@@ -152,7 +152,7 @@ Unsubscribe: https://example.com/unsubscribe
 
 **Scenario:** Order confirmation with structured data (order number, items, prices, shipping details).
 
-![](assets/text_version_ex2.png)
+![Example order confirmation email with order details and shipping address](assets/text_version_ex2.png)
 
 **Recommendation:** Use auto-sync.
 
@@ -164,7 +164,7 @@ Unsubscribe: https://example.com/unsubscribe
 
 **Scenario:** Event invitation with background images, embedded videos, and interactive elements.
 
-![](assets/text_version_ex3.png)
+![Example event invitation email with a video and a Register now button](assets/text_version_ex3.png)
 
 **Recommendation:** Use custom plain text (disable sync).
 

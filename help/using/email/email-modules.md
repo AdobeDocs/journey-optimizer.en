@@ -56,7 +56,7 @@ To display and leverage the available modules in the Email Designer, follow the 
 
 1. In the left pane, click the **[!UICONTROL Modules]** tab.
 
-    ![](assets/email_designer_modules_tab.png)
+    ![Modules tab in the left pane of the Email Designer](assets/email_designer_modules_tab.png)
 
 1. Browse the available module categories, or use the search bar to filter by name.
 
@@ -64,7 +64,7 @@ To display and leverage the available modules in the Email Designer, follow the 
 
 1. Locate the module variant you want to use, then drag and drop it directly onto your email canvas.
 
-    ![](assets/email_designer_modules_drag.png)
+    ![Hero module variant added from the Modules tab to the email canvas](assets/email_designer_modules_drag.png)
 
 1. The module is inserted with its default content. Click any element on the canvas to start editing content inline. Click any text area to type directly, or click an image to replace it using your asset library.
 
@@ -74,11 +74,11 @@ To display and leverage the available modules in the Email Designer, follow the 
 
 1. Use the **[!UICONTROL Settings]** and **[!UICONTROL Styles]** tabs in the right pane to adjust properties and [styling](get-started-email-style.md), just as you would for any other email element.
 
-    ![](assets/email_designer_modules_settings.png){width="70%"}
+    ![Settings tab in the right pane for an element of the inserted module](assets/email_designer_modules_settings.png){width="70%"}
 
 1. You can also add [content components](content-components.md) directly to the module. Switch to the **[!UICONTROL Components]** tab in the left pane, then drag and drop a component into the module. The component inherits the module's styling by default, but you can override it as needed.
 
-    ![](assets/email_designer_modules_components.png){width="60%"}
+    ![Contents list in the Components tab of the Email Designer left pane](assets/email_designer_modules_components.png){width="60%"}
 
 ## Available modules {#available-modules}
 

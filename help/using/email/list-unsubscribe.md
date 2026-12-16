@@ -55,13 +55,13 @@ topic_v2:
 
 In [!DNL Adobe Journey Optimizer], when configuring a new email channel configuration, upon [selecting a subdomain](email-settings.md#ip-pools) from the list, the **[!UICONTROL Enable List-Unsubscribe]** option displays. It is enabled by default.
 
-![](assets/preset-list-unsubscribe.png)
+![Enable List-Unsubscribe toggle displayed after selecting a subdomain](assets/preset-list-unsubscribe.png)
 
 The one-click list unsubscribe URL is an unsubscribe link or button displayed next to the email sender information, and lets recipients instantly opt out of your mailing lists with a single click.
 
 For example, the one-click unsubscribe URL displays a link as below in Gmail:
 
-![](assets/preset-list-unsubscribe-header.png)
+![Unsubscribe link next to the sender information in Gmail](assets/preset-list-unsubscribe-header.png)
 
 >[!IMPORTANT]
 >
@@ -98,7 +98,7 @@ When the **[!UICONTROL Enable List-Unsubscribe]** option is enabled, if supporte
 
 The List unsubscribe header offers two options, which are enabled by default unless you uncheck one or both:
 
-![](assets/surface-list-unsubscribe.png){width="80%"}
+![List unsubscribe preference options in the channel configuration](assets/surface-list-unsubscribe.png){width="80%"}
 
 * A **[!UICONTROL Mailto (unsubscribe)]** address, which is the destination address where unsubscribe requests are routed to for auto-processing. In [!DNL Journey Optimizer], the unsubscribe email address is the default **[!UICONTROL Mailto (unsubscribe)]** address displayed in the channel configuration, based on the [selected subdomain](email-settings.md#subdomains). <!--With this method, clicking the Unsubscribe link sends a pre-filled email to the unsubscribe address specified in the email header.-->
 
@@ -123,7 +123,7 @@ The **[!UICONTROL Mailto (unsubscribe)]** feature and the **[!UICONTROL One-clic
 
     * In the scenario where the **[!UICONTROL Enable List-Unsubscribe]** option is toggled on and the **[!UICONTROL One-click Unsubscribe URL]** feature is unchecked, if you add a [one-click opt-out link](../email/email-opt-out.md#one-click-opt-out) to a message created using this configuration, the List unsubscribe header picks up the one-click opt-out link you have inserted in the body of the email and uses that as the one-click unsubscribe URL value.
  
-        ![](assets/preset-list-unsubscribe-opt-out-url.png)
+        ![One click Opt-out link type in the Email Designer](assets/preset-list-unsubscribe-opt-out-url.png)
 
     * If you do not add a one-click opt-out link into your message content and the default **[!UICONTROL One-click unsubscribe URL]** is unchecked in the channel configuration settings, no URL is passed into the email header as part of the List unsubscribe header.
 
@@ -149,7 +149,7 @@ Currently, [!DNL Journey Optimizer] does not append a specific tag to unsubscrib
 
 If you are managing consent outside of Adobe, select the **[!UICONTROL Customer managed]** option to enter a custom unsubscribe email address and your own one-click unsubscribe URL.
 
-![](assets/surface-list-unsubscribe-custom.png){width="80%"}
+![Customer managed option in the List unsubscribe section](assets/surface-list-unsubscribe-custom.png){width="80%"}
 
 The **[!UICONTROL One-click Unsubscribe URL]** must be a POST URL.
 
