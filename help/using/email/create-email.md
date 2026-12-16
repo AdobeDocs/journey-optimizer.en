@@ -104,15 +104,15 @@ For more information on how to create, configure and publish a journey, refer to
 
 1. [Create a campaign](../campaigns/create-campaign.md), and select **[!UICONTROL Email]** as your action.
 
-1. Complete the steps to create an email campaign, such as the campaign properties, [audience](../audience/about-audiences.md), and [schedule](../campaigns/campaign-schedule.md).
+    ![Create campaign screen with the Email action selected](assets/email_campaign.png)
 
-    ![Campaign page with the Email configuration field in the Action section](assets/email_campaign_steps.png)
+1. Complete the steps to create an email campaign, such as the campaign properties, [audience](../audience/about-audiences.md), and [schedule](../campaigns/campaign-schedule.md).
 
 1. Select the **[!UICONTROL Email]** action.
 
 1. Select or create the email configuration. [Learn more](email-settings.md)
 
-    ![Create campaign screen with the Email action selected](assets/email_campaign.png)
+    ![Campaign page with the Email configuration field in the Action section](assets/email_campaign_steps.png)
 
 <!--
 From the **[!UICONTROL Action]** section, specify if you want to track how your recipients react to your delivery: you can track email opens, and/or clicks on links and buttons in your email.
