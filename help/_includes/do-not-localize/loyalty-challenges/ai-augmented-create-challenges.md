@@ -104,7 +104,7 @@ For complete understanding, this information should be combined with the documen
 * To design email content: [Design email content](/help/using/email/get-started-email-design.md)
 * For push notifications: [About push notifications](/help/using/push/get-started-push.md)
 * To design a push notification: [Design a push notification](/help/using/push/design-push.md)
-* For content card messages: [About content cards](/help/using/content-card/get-started-content-card.md)
+* For content card messages: [About content cards](/help/rp_landing_pages/content-card-landing-page.md)
 * For code-based experience messages: [About code-based experiences](/help/using/code-based/get-started-code-based.md)
 * To trigger an external system or custom endpoint: [About custom actions](/help/using/action/about-custom-action-configuration.md)
 * To add a wait after a Read Audience activity: [Wait](/help/using/building-journeys/wait-activity.md)
@@ -126,4 +126,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 123a0c1f -->
+<!-- ai-section-version: 1 | source-hash: 9a3449b7 -->

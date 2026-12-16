@@ -68,7 +68,7 @@ For complete understanding, this information should be combined with the documen
 * To design In-app content: [Design your In-app content](/help/using/in-app/design-in-app.md)
 * To access In-app reports: [Access In-app reports](/help/using/reports/campaign-global-report-cja-inapp.md)
 * To create and deliver In-app messages for web applications: [In-app for web](/help/using/in-app/create-in-app-web.md)
-* For persistent messages displayed inline in your app: [content cards](/help/using/content-card/get-started-content-card.md)
+* For persistent messages displayed inline in your app: [content cards](/help/rp_landing_pages/content-card-landing-page.md)
 * For the guardrails on custom upload (CSV) audiences: [Audience activation in Journey Optimizer](/help/using/audience/target-audiences.md#guardrails)
 
 **Personas:**
@@ -82,4 +82,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 65fc9856 -->
+<!-- ai-section-version: 1 | source-hash: fd4f3cc4 -->

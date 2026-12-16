@@ -150,7 +150,7 @@ For tailoring offers and content to each individual.
 | Generate copy, images, and message variations | AI content generation **(AI)** | [AI content generation](../content-management/gs-generative.md) · [Tutorial](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/content-management/ai-assistant/ai-assistant-for-content-generation-overview){target="_blank"} |
 | Convert a design image into an editable email template | Image to HTML converter **(AI)** | [Convert an image to an email template](../content-management/image-to-html.md) |
 | Automatically rank and personalize offers | AI ranking models **(AI)** | [AI models for decisioning](../experience-decisioning/ranking/ai-models.md) |
-| Deliver always-on contextual content (no campaign) | Content cards | [Get started with content cards](../content-card/get-started-content-card.md) · [Create content cards](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/channels/content-cards/create-content-cards){target="_blank"} |
+| Deliver always-on contextual content (no campaign) | Content cards | [Get started with content cards](../../rp_landing_pages/content-card-landing-page.md) · [Create content cards](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/channels/content-cards/create-content-cards){target="_blank"} |
 | Deliver personalized content via API to any app or surface | Code-based experience | [Get started with code-based experience](../code-based/get-started-code-based.md) |
 | Control which parts of an email template my team can edit | Content locking | [Lock content in email templates](../content-management/content-locking.md) |
 

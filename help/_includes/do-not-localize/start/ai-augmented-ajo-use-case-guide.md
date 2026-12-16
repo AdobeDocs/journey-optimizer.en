@@ -102,7 +102,7 @@ For complete understanding, this information should be combined with the documen
 * To generate copy, images, and message variations: [AI content generation](/help/using/content-management/gs-generative.md)
 * To convert a design image into an editable email template: [Convert an image to an email template](/help/using/content-management/image-to-html.md)
 * To control which parts of an email template a team can edit: [Lock content in email templates](/help/using/content-management/content-locking.md)
-* To deliver always-on contextual content: [Get started with content cards](/help/using/content-card/get-started-content-card.md)
+* To deliver always-on contextual content: [Get started with content cards](/help/rp_landing_pages/content-card-landing-page.md)
 * To deliver personalized content via API to any app or surface: [Get started with code-based experience](/help/using/code-based/get-started-code-based.md)
 * To prevent message fatigue across channels: [Set frequency capping by channel](/help/using/conflict-prioritization/channel-capping.md)
 * To resolve conflicting or competing messages: [Identify potential conflicts](/help/using/conflict-prioritization/conflicts.md)

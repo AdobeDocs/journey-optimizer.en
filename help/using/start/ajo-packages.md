@@ -116,7 +116,7 @@ Includes Deliverability Fundamentals for IP warming support on new instances. Fo
 
 Engage app users with in-session and persistent mobile experiences.
 
-**Includes:** [in-app messaging](../in-app/get-started-in-app.md), [push notifications](../push/get-started-push.md), [content cards](../content-card/get-started-content-card.md), [code-based channels](../code-based/get-started-code-based.md) for mobile surfaces
+**Includes:** [in-app messaging](../in-app/get-started-in-app.md), [push notifications](../push/get-started-push.md), [content cards](../../rp_landing_pages/content-card-landing-page.md), [code-based channels](../code-based/get-started-code-based.md) for mobile surfaces
 
 **Typical use cases:** onboarding flows, feature announcements, loyalty nudges, real-time in-app offers
 
@@ -136,7 +136,7 @@ Personalize web experiences without deploying code.
 
 The **All Channels** add-on bundles Outbound Delivery + Mobile + Web in a single purchase.
 
-**Includes:** every channel from the three individual add-ons — [email](../email/get-started-email.md), [push notifications](../push/get-started-push.md), [direct mail](../direct-mail/get-started-direct-mail.md), [in-app messaging](../in-app/get-started-in-app.md), [content cards](../content-card/get-started-content-card.md), [web channel](../web/get-started-web.md), and [code-based channels](../code-based/get-started-code-based.md)
+**Includes:** every channel from the three individual add-ons — [email](../email/get-started-email.md), [push notifications](../push/get-started-push.md), [direct mail](../direct-mail/get-started-direct-mail.md), [in-app messaging](../in-app/get-started-in-app.md), [content cards](../../rp_landing_pages/content-card-landing-page.md), [web channel](../web/get-started-web.md), and [code-based channels](../code-based/get-started-code-based.md)
 
 **Typical use cases:** coordinated omnichannel programs that span outbound, mobile app, and web — for example, a campaign that follows up an email with an in-app message and a personalized web banner
 
@@ -200,7 +200,7 @@ Most channels are available on all three base offers and require the listed add-
 | [Direct mail](../direct-mail/get-started-direct-mail.md) | All base offers | Outbound Delivery |
 | [Mobile messages](../mobile/get-started-mobile.md) | Based on your licensed configuration | Based on your licensed configuration |
 | [In-app messaging](../in-app/get-started-in-app.md) | All base offers | Mobile |
-| [Content cards](../content-card/get-started-content-card.md) | All base offers | Mobile |
+| [Content cards](../../rp_landing_pages/content-card-landing-page.md) | All base offers | Mobile |
 | [Web channel](../web/get-started-web.md) | All base offers | Web |
 | [Code-based experiences](../code-based/get-started-code-based.md) | All base offers | Mobile or Web |
 | [WhatsApp](../whatsapp/get-started-whatsapp.md) | Based on your licensed configuration | WhatsApp |
@@ -271,7 +271,7 @@ The sections above describe the current modular packaging model. If your agreeme
 | **In-app messaging** | Display messages inside your mobile app | — | ✓ | ✓ | [Learn how to use in-app messaging](../in-app/get-started-in-app.md) |
 | **Web channel** | Personalize web pages in real time | — | ✓ | ✓ | [Learn how to use the web channel](../web/get-started-web.md) |
 | **Code-based experiences** | Personalize any surface via API or SDK | — | ✓ | ✓ | [Learn how to use code-based experiences](../code-based/get-started-code-based.md) |
-| **Content cards** | Deliver persistent, non-intrusive in-product messages | — | ✓ | ✓ | [Learn how to use content cards](../content-card/get-started-content-card.md) |
+| **Content cards** | Deliver persistent, non-intrusive in-product messages | — | ✓ | ✓ | [Learn how to use content cards](../../rp_landing_pages/content-card-landing-page.md) |
 | **Direct mail** | Create and send physical mail pieces | — | Available with Prime and above | ✓ | [Learn how to use direct mail](../direct-mail/get-started-direct-mail.md) |
 | **Decisioning** | Select the best offer for each customer in real time | — | — | ✓ | [Learn how to use decisioning](../experience-decisioning/gs-experience-decisioning.md) |
 | **AI-powered ranking** | Optimize offer and content selection using machine learning | — | — | ✓ | [Learn about AI models](../offers/ranking/ai-models.md) |
@@ -287,6 +287,6 @@ Now that you understand how [!DNL Adobe Journey Optimizer] is packaged, here is 
 - **Plan your implementation** — Follow the structured onboarding path for your project. [Onboarding project guide](onboarding-hub.md)
 - **Check feature availability** — See which features are live, their lifecycle status (GA / LA / Beta), and when they shipped. [Feature availability](ajo-features-availability.md)
 - **Find the right use case** — Map your engagement goals to the capabilities that support them. [Use case guide](ajo-use-case-guide.md)
-- **Configure your channels** — Once you know which add-ons you have, set up the channels you need: [email](../email/get-started-email.md), [push notifications](../push/get-started-push.md), [Mobile messages](../mobile/get-started-mobile.md), [in-app messaging](../in-app/get-started-in-app.md), [content cards](../content-card/get-started-content-card.md), [the web channel](../web/get-started-web.md), and [code-based experiences](../code-based/get-started-code-based.md).
+- **Configure your channels** — Once you know which add-ons you have, set up the channels you need: [email](../email/get-started-email.md), [push notifications](../push/get-started-push.md), [Mobile messages](../mobile/get-started-mobile.md), [in-app messaging](../in-app/get-started-in-app.md), [content cards](../../rp_landing_pages/content-card-landing-page.md), [the web channel](../web/get-started-web.md), and [code-based experiences](../code-based/get-started-code-based.md).
 
 {{$include /help/_includes/do-not-localize/start/ai-augmented-ajo-packages.md}}

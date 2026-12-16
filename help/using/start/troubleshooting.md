@@ -232,7 +232,7 @@ Learn how to configure content cards support in the Mobile SDK in [Content cards
 
 No. Content cards are silent and persistent — they do not rely on OS-level push permissions and are not affected by a user's notification opt-in status. This makes them a useful fallback channel for reaching users who have disabled push notifications. Cards are fetched from the Edge Network while the user is in-session and displayed within your app's own UI.
 
-Learn more about the content card channel in [Get started with content card](../content-card/get-started-content-card.md).
+Learn more about the content card channel in [Get started with content card](../../rp_landing_pages/content-card-landing-page.md).
 
 +++
 

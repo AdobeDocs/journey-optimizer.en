@@ -353,7 +353,7 @@ Select the associated **[!UICONTROL Channel configuration]** and click **[!UICON
 | **[!UICONTROL In-app]** | Display a message inside your mobile or web app. [About in-app messages](../in-app/get-started-in-app.md) · [Design an in-app message](../in-app/design-in-app.md) |
 | **[!UICONTROL Email]** | Send an email notification. [About email](../email/get-started-email.md) · [Design email content](../email/get-started-email-design.md) |
 | **[!UICONTROL Push notification]** | Send a push notification to mobile devices. [About push notifications](../push/get-started-push.md) · [Design a push notification](../push/design-push.md) |
-| **[!UICONTROL Content card]** | Deliver a persistent card-style message in your app or web surface. [About content cards](../content-card/get-started-content-card.md) · [Design a content card](../content-card/design-content-card.md) |
+| **[!UICONTROL Content card]** | Deliver a persistent card-style message in your app or web surface. [About content cards](../../rp_landing_pages/content-card-landing-page.md) · [Design a content card](../content-card/design-content-card.md) |
 | **[!UICONTROL Code-based experience]** | Deliver content through a custom implementation using AJO's code-based channel. [About code-based experiences](../code-based/get-started-code-based.md) · [Create a code-based experience](../code-based/create-code-based.md) |
 | **[!UICONTROL Custom action]** | Trigger an external system or custom endpoint. [About custom actions](../action/about-custom-action-configuration.md) |
 

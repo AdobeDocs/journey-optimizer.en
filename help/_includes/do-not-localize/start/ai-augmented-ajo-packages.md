@@ -103,7 +103,7 @@ For complete understanding, this information should be combined with the documen
 * To set up push notifications: [push notifications](/help/using/push/get-started-push.md)
 * For the direct mail channel: [Learn how to use direct mail](/help/using/direct-mail/get-started-direct-mail.md)
 * To set up in-app messaging: [in-app messaging](/help/using/in-app/get-started-in-app.md)
-* To set up content cards: [content cards](/help/using/content-card/get-started-content-card.md)
+* To set up content cards: [content cards](/help/rp_landing_pages/content-card-landing-page.md)
 * To set up the web channel: [the web channel](/help/using/web/get-started-web.md)
 * To set up code-based experiences: [code-based experiences](/help/using/code-based/get-started-code-based.md)
 
@@ -120,4 +120,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 6bdbc9f4 -->
+<!-- ai-section-version: 1 | source-hash: b37e8937 -->

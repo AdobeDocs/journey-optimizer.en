@@ -159,7 +159,7 @@ To add a built-in channel action to your journey using the **[!UICONTROL Action]
       <img alt="Create push notifications" src="../assets/do-not-localize/push.jpg">
       </a>
       <div>
-      <a href="../push/create-push.md"><strong>Create push notifications<strong></a>
+      <a href="../push/create-push.md"><strong>Create push notifications</strong></a>
       </div>
       <p>
       </td>
@@ -208,7 +208,7 @@ To add a built-in channel action to your journey using the **[!UICONTROL Action]
       <img alt="Create code-based experiences" src="../assets/do-not-localize/web-design.jpg">
       </a>
       <div>
-      <a href="../code-based/create-code-based.md"><strong>Create code-based experiences<strong></a>
+      <a href="../code-based/create-code-based.md"><strong>Create code-based experiences</strong></a>
       </div>
       <p>
       </td>
