@@ -91,11 +91,11 @@ To use a subdomain that is already delegated to Adobe, follow the steps below:
 
 1. Click **[!UICONTROL Set up subdomain]**.
 
-    ![](assets/lp_set-up-subdomain.png)
+    ![Landing page subdomains list with the Set up Landing page subdomain button highlighted at the top right and Landing page subdomains selected in the left menu.](assets/lp_set-up-subdomain.png)
 
 1. Select **[!UICONTROL Use delegated domain]** from the **[!UICONTROL Configuration type]** section.
 
-    ![](assets/lp_use-delegated-subdomain.png)
+    ![Set up Landing page subdomain screen with the Use delegated subdomain option highlighted in Configuration type, above the Landing page prefix and Subdomain fields.](assets/lp_use-delegated-subdomain.png)
 
 1. Enter the prefix that will display in your landing page URL.
 
@@ -111,7 +111,7 @@ To use a subdomain that is already delegated to Adobe, follow the steps below:
     
     <!--Capital letters are not allowed in subdomains. TBC by PM-->
 
-    ![](assets/lp_prefix-and-subdomain.png)
+    ![Set up Landing page subdomain screen with the Landing page prefix field filled in and a delegated subdomain selected in the Subdomain list, both highlighted.](assets/lp_prefix-and-subdomain.png)
 
     Note that you cannot use multiple delegated subdomains of the same parent domain. For example, if 'marketing1.yourcompany.com' is already delegated to Adobe for your landing pages, you will not be able to use 'marketing2.yourcompany.com'. However, multi-level subdomains being supported for landing pages, you may proceed using a subdomain of 'marketing1.yourcompany.com' (such as 'email.marketing1.yourcompany.com'), or a different parent domain.
 
@@ -123,7 +123,7 @@ To use a subdomain that is already delegated to Adobe, follow the steps below:
 
 1. Once submitted, the subdomain displays in the list with the **[!UICONTROL Processing]** status. For more on subdomains' statuses, refer to [this section](../configuration/delegate-subdomain.md#access-delegated-subdomains).<!--Same statuses?-->
 
-    ![](assets/lp_subdomain-processing.png)
+    ![Landing page subdomains list with a subdomain showing the Processing status, which is highlighted in the Status column.](assets/lp_subdomain-processing.png)
 
     Before being able to use that subdomain to send messages, you must wait until Adobe performs the required checks, which can take **up to 4 hours**.<!--Learn more in [this section](../configuration/delegate-subdomain.md#subdomain-validation).-->
 
@@ -146,7 +146,7 @@ To configure a new subdomain, follow the steps below.
 
 1. Select **[!UICONTROL Add your own domain]** from the **[!UICONTROL Configuration type]** section.
 
-    ![](assets/lp_add-your-own-subdomain.png)
+    ![Set up Landing page subdomain screen with the Add your own domain option selected and highlighted in Configuration type, above an empty Subdomain field.](assets/lp_add-your-own-subdomain.png)
 
 1. Specify the subdomain to delegate.
 
@@ -164,7 +164,7 @@ To configure a new subdomain, follow the steps below.
 
 1. Make sure that DNS record has been generated into your domain-hosting solution. If everything is configured properly, check the box "I confirm...", then click **[!UICONTROL Submit]**.
 
-    ![](assets/lp_add-your-own-subdomain-confirm.png)
+    ![Create DNS records section listing one CNAME record with a Download CSV button, and the I confirm that I have created this record on hosting site checkbox checked and highlighted.](assets/lp_add-your-own-subdomain-confirm.png)
 
     When you configure a new landing page subdomain, it always points to a CNAME record.
 

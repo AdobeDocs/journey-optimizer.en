@@ -83,7 +83,7 @@ To create a form preset, follow the steps below.
 
 1. Update the name to retrieve it more easily and add a description if needed.
 
-    ![](assets/lp_create-form-preset.png){width=80%}
+    ![Create form preset screen with the Name, Description, Streaming connection and Select datasets fields, and the Cancel and Save as Draft buttons at the top.](assets/lp_create-form-preset.png){width=80%}
 
 1. Select the **[!UICONTROL Streaming connection]** to use for that form. This is the streaming endpoint where data is sent upon submitting the form.
 
@@ -124,7 +124,7 @@ To access the form list, select **[!UICONTROL Content Management]** > **[!UICONT
 
 All the existing forms are displayed. You can filter forms based on their status, creation or modification date.
 
-![](assets/lp_form-list.png)
+![Forms list with filters on the left for Status, creation and modification, and a table of forms showing Name, Status, Created and Modified, with the Create form button at the top right.](assets/lp_form-list.png)
     
 ## Create and design a form {#create-form}
 
@@ -140,7 +140,7 @@ To create a form, follow the steps below.
 
 1. Add a name. You can add a description if needed.
 
-    ![](assets/lp_create-form.png)
+    ![Create form dialog over the Forms list, with the Name filled in, an empty Description, a Preset drop-down showing Select a preset, and the Cancel and Create buttons.](assets/lp_create-form.png)
 
 1. Select a **[!UICONTROL Preset]** that contains the connection to be used and a predefined dataset for your form. [Learn how to create a form preset](#create-form-preset)
 
@@ -166,7 +166,7 @@ To create a form, follow the steps below.
 
 To add specific fields to your form, drag and drop a structure into the canvas, and drag a **[!UICONTROL Field]** component inside.<!--**[!UICONTROL Select field attribute]** or **[!UICONTROL Add custom field]**.-->
 
-![](assets/lp_create-form-field.png)
+![Form designer with the Field component highlighted in the Components list, a Field in the canvas, and the open drop-down in the right pane offering Select field attribute and Add custom field.](assets/lp_create-form-field.png)
 
 Then select one of the following options:
 
@@ -180,11 +180,11 @@ Use this option to select an attribute based on the dataset schema linked to you
 >
 >The dataset is defined in the preset selected for your form. [Learn more](#create-form-preset)
 
-![](assets/lp_select-field-attribute.png){width=100%}
+![Select field attribute screen listing dataset fields with their path, required status, attribute type, schema and dataset, with the Identifier field checked and the Select button available.](assets/lp_select-field-attribute.png){width=100%}
 
 For example, you can set the Email and Person ID. When users fill in these fields, the information entered is saved to the selected dataset.
 
-![](assets/lp_create-form-field-attributes.png){width=55%}
+![Form with Email and Person ID fields and a Submit button, the two fields highlighted, and Person ID marked with a required asterisk.](assets/lp_create-form-field-attributes.png){width=55%}
 
 To map the collected data with a Profile, select a profile identity field. The identity fields are marked as **[!UICONTROL Required]** in the attribute list - you can filter on them.
 
@@ -192,13 +192,13 @@ To map the collected data with a Profile, select a profile identity field. The i
 >
 >This does not apply to forms used in [public landing pages](lp-anonymous.md) with a non-profile enabled dataset (recommended): submissions are not mapped to a profile.
     
-![](assets/lp_create-form-required-attributes.png){width=65%}
+![Select field attribute list with the Required option selected in the Required fields filter, showing only required fields such as Identifier and Timestamp.](assets/lp_create-form-required-attributes.png){width=65%}
 
 >[!TAB Add custom field]
 
 With this option, you can just define a free field without mapping it to a field in the linked dataset.
 
-![](assets/lp_create-form-custom-field.png){width=85%}
+![Form designer with a Custom Field in the canvas, and the right pane showing Add custom field selected in the Select field attribute drop-down, with Field details such as Label and Field type below.](assets/lp_create-form-custom-field.png){width=85%}
 
 >[!ENDTABS]
 
@@ -227,7 +227,7 @@ Once you selected a field attribute or added a custom field, you can further adj
     * You can define a custom **[!UICONTROL Validation message]**.
     * Set a **[!UICONTROL Maximum length]**. An error message displays if the recipients of the form exceed the limit when filling in the field.
 
-    ![](assets/lp_create-form-field-details.png){width=85%}
+    ![Form designer with the Person ID field selected and the Field details section highlighted, listing Label, Field type, Placeholder, Instructions, Default value, Validation message and Max length.](assets/lp_create-form-field-details.png){width=85%}
 
 1. In the **[!UICONTROL Field behaviors]** section, you can define the following:
 
@@ -236,7 +236,7 @@ Once you selected a field attribute or added a custom field, you can further adj
     * Select **[!UICONTROL Prefilled Enabled]** to populate the field from the profile information if available.<!--Even for a custom field, or a field not mapped to a profile? What happens if no data is available?-->
     * Select **[!UICONTROL Enable input mask]** to replace users' input with generic characters. You can use *9* to mean any number, *a* to mean any letter, or * to mean any number or letter.<!--Not sure how you define that in the form-->
 
-    ![](assets/lp_create-form-field-behaviors.png){width=75%}
+    ![Form designer with the Person ID field selected and the Field behaviors section highlighted, with Required checked and Sensitive, Prefilled Enabled and Enable input mask unchecked.](assets/lp_create-form-field-behaviors.png){width=75%}
 
 ### Configure the Thank you page {#thank-you-page}
 
@@ -260,7 +260,7 @@ Set up one of the following actions:
     >
     >The conditions defined in a rule are read sequentially.
 
-    ![](assets/lp_create-form-thank-you-conditional.png){width=40%}
+    ![Thank you page settings with Follow up with set to Conditional redirect, an Add rule button, a rule for a country condition leading to a landing page, and a default rule leading to an external URL.](assets/lp_create-form-thank-you-conditional.png){width=40%}
 
 ## Edit a published form {#edit-form}
 
@@ -270,7 +270,7 @@ Once a form is published, you can still edit it. Follow the steps below.
 
 1. Click the **[!UICONTROL Edit form]** button.
 
-    ![](assets/lp_edit-form-button.png){width=90%}
+    ![Summary pane of a published form with the Edit form button highlighted in the Body section, below the Name, Description and Preset fields.](assets/lp_edit-form-button.png){width=90%}
 
 1. A new version of the form is created with the draft status. Click **[!UICONTROL Create draft version]**.
 
@@ -282,11 +282,11 @@ Once a form is published, you can still edit it. Follow the steps below.
 
 1. Back in the form summary, you can navigate between the two versions of the form.
 
-    ![](assets/lp_published-with-draft-form.png){width=70%}
+    ![Form summary with the Published with draft status and the Published and Draft tabs highlighted, the Draft version open and the Publish draft and Discard draft options displayed.](assets/lp_published-with-draft-form.png){width=70%}
 
 1. In the **[!UICONTROL Draft]** section, you can either publish or discard the draft, as well as edit the details or content of the form.
 
-    ![](assets/lp_edit-draft-form.png){width=75%}
+    ![Draft version of a form with the Summary pane highlighted, showing Publish draft, Discard draft, the Details tab with Name, Description and Preset, and the Edit form button.](assets/lp_edit-draft-form.png){width=75%}
 
 ## Leverage the form in a landing page {#leverage-form-in-lp}
 
@@ -300,7 +300,7 @@ You can now embed this form into a landing page in order to capture data corresp
 
 1. Select **[!UICONTROL Data Capture]** as the landing page type and click **[!UICONTROL Create]**.
 
-    ![](assets/lp_create-lp-data-capture.png){width=65%}
+    ![Type step of landing page creation with the options Subscription / Unsubscription and Data Capture, and Data Capture selected.](assets/lp_create-lp-data-capture.png){width=65%}
 
 1. Configure the primary page. [Learn how](create-lp.md#configure-primary-page)
 
@@ -314,7 +314,7 @@ You can now embed this form into a landing page in order to capture data corresp
 
 1. In the **[!UICONTROL Embed form]** section, select the form that you created.
 
-    ![](assets/lp_embed-form.png)
+    ![Landing page designer with a Form component in the canvas and the Embed form section highlighted in the right pane, showing a form selected in Select form and Follow up type set to Form defined.](assets/lp_embed-form.png)
 
     >[!NOTE]
     >

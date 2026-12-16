@@ -86,7 +86,7 @@ To define specific content that will enable users to select and submit their cho
 
 1. Drag and drop the landing page-specific **[!UICONTROL Form]** component from the left palette into the main workspace.
 
-    ![](assets/lp_designer-form-component.png)
+    ![Landing page designer with the Form component highlighted at the bottom of the Contents list and an arrow pointing to the main workspace.](assets/lp_designer-form-component.png)
 
     >[!NOTE]
     >
@@ -94,7 +94,7 @@ To define specific content that will enable users to select and submit their cho
 
 1. Select it. The **[!UICONTROL Form content]** tab displays in the right palette to let you edit the different fields of the form.
 
-    ![](assets/lp_designer-form-content-options.png)
+    ![Right palette of the Form component highlighted, with the Content tab showing Form fields, the Checkbox 1 label and update options, and a collapsed Call to action section.](assets/lp_designer-form-content-options.png)
 
     >[!NOTE]
     >
@@ -104,7 +104,7 @@ To define specific content that will enable users to select and submit their cho
 
 1. Define if this checkbox is to opt users in or out: do they agree to receive communications or do they ask not to be contacted anymore?
 
-    ![](assets/lp_designer-form-update.png)
+    ![Checkbox 1 section with the three update options highlighted: Opt in if checked, Opt out if checked, and Opt in if checked, opt out if unchecked.](assets/lp_designer-form-update.png)
 
     Select amongst the three options below:
 
@@ -122,11 +122,11 @@ To define specific content that will enable users to select and submit their cho
 
 1. Choose what will be updated between the three following options:
 
-    ![](assets/lp_designer-form-update-options.png)
+    ![Dropdown list below the update options expanded and highlighted, offering Subscription list, Channel for email, and Email identity.](assets/lp_designer-form-update-options.png)
 
     * **[!UICONTROL Subscription list]**: You must select the subscription list that will be updated if the profile selects this checkbox. Learn more about [subscription lists](subscription-list.md). Each subscription list can be used only once on a primary page.
 
-        <!--![](assets/lp_designer-form-subs-list.png)-->
+        <!--![Checkbox 1 section with the Subscription list option highlighted and a subscription list already selected.](assets/lp_designer-form-subs-list.png)-->
 
     * **[!UICONTROL Channel (email)]**: The opt-in or opt-out applies to the whole channel. For example, if a profile that opts out has two email addresses, both addresses will be excluded from all your communications.
 
@@ -134,11 +134,11 @@ To define specific content that will enable users to select and submit their cho
 
 1. Click **[!UICONTROL Add field]** > **[!UICONTROL Checkbox]** to add another checkbox. Repeat the steps above to define its properties.
 
-    ![](assets/lp_designer-form-checkbox-2.png)
+    ![Form fields now listing Checkbox 2, with the Add field button and the new Checkbox 2 section highlighted, and the new checkbox shown in the form preview.](assets/lp_designer-form-checkbox-2.png)
 
 1. You can also add a **[!UICONTROL Text field]**.
 
-    ![](assets/lp_designer-form-add-text-field.png)
+    ![Add field menu highlighted, offering Text field and Checkbox, with the form preview showing a new Text field above the two checkboxes.](assets/lp_designer-form-add-text-field.png)
 
     * Enter the **[!UICONTROL Label]** that will be displayed on top of the field in the form.
     
@@ -146,11 +146,11 @@ To define specific content that will enable users to select and submit their cho
 
     * Check the **[!UICONTROL Make form field mandatory]** option if needed. In that case, the landing page can only be submitted if the user has filled in this field. If a mandatory field is not filled in, an error message will display when the user submits the page.
 
-    ![](assets/lp_designer-form-text-field.png)
+    ![Text field 1 section highlighted with a label, a placeholder and the Make form field mandatory option checked, matching the text field shown in the form.](assets/lp_designer-form-text-field.png)
 
 1. Once you have added all the desired checkboxes and/or text fields, click **[!UICONTROL Call to action]** to expand the corresponding section. It enables you to define the behavior of the button in the **[!UICONTROL Form]** component.
 
-    ![](assets/lp_designer-form-call-to-action.png)
+    ![Call to action section expanded and highlighted, with the Button label, the On form submission Confirmation action and Error action dropdowns, and the Additionally update options.](assets/lp_designer-form-call-to-action.png)
 
 1. Define what will happen upon clicking the button:
 
@@ -158,7 +158,7 @@ To define specific content that will enable users to select and submit their cho
     * **[!UICONTROL Confirmation text]**: Type the confirmation text that will be displayed.
     * **[!UICONTROL Link to a subpage]**: Configure a [subpage](create-lp.md#configure-subpages) and select it from the drop-down list that displays.
 
-    ![](assets/lp_designer-form-confirmation-action.png)
+    ![Confirmation action dropdown open and highlighted, listing Redirect URL, Confirmation text and Link to a sub page.](assets/lp_designer-form-confirmation-action.png)
 
 1. Define what will happen upon clicking the button in case an error occurs:
 
@@ -167,11 +167,11 @@ To define specific content that will enable users to select and submit their cho
 
     * **[!UICONTROL Link to a subpage]**: Configure a [subpage](create-lp.md#configure-subpages) and select it from the drop-down list that displays.
 
-    ![](assets/lp_designer-form-error.png)
+    ![Error action dropdown open and highlighted, listing Redirect URL, Error text and Link to a sub page, with Redirect URL already set as the confirmation action.](assets/lp_designer-form-error.png)
 
 1. If you want to make additional updates upon submitting the form, select **[!UICONTROL Opt in]** or **[!UICONTROL Opt out]**, and define if you want to update a subscription list, the channel or just the email address used.
 
-    ![](assets/lp_designer-form-additionnal-update.png)
+    ![Additionally update section highlighted with None, Opt in and Opt out, Opt in selected, and a Subscription list dropdown with a Select subscription list button.](assets/lp_designer-form-additionnal-update.png)
 
     >[!NOTE]
     >
@@ -179,37 +179,37 @@ To define specific content that will enable users to select and submit their cho
 
 1. Save your content and click the arrow next to the page name to go back to the [landing page properties](create-lp.md#configure-primary-page).
 
-    ![](assets/lp_designer-form-save.png)
+    ![Primary page back arrow and Save button highlighted in the top bar of the designer, above the Call to action settings of the form.](assets/lp_designer-form-save.png)
 
 ## Define landing page form styles {#lp-form-styles}
 
 1. To modify the styles of your form component content, switch at any time to the **[!UICONTROL Style]** tab.
 
-    ![](assets/lp_designer-form-style.png)
+    ![Styles tab of the Form component highlighted with an arrow, next to the Content tab, with the form fields and checkboxes shown in the preview.](assets/lp_designer-form-style.png)
 
 1. The **[!UICONTROL Fields]** section is expanded by default and enables you to edit the appearance of the text field, such as the label and placeholder font, the position of the label, the field background color, or the field border.
 
-    ![](assets/lp_designer-form-style-fields.png)
+    ![Styles tab with the Fields section expanded and highlighted, showing text, label position, background and border settings for the form fields.](assets/lp_designer-form-style-fields.png)
 
 1. Expand the **[!UICONTROL Checkboxes]** section to define the appearance of the checkboxes and corresponding text. For example, you can adjust the font family or size, or the checkbox border color.
 
-    ![](assets/lp_designer-form-style-checkboxes.png)
+    ![Styles tab with the Checkboxes section expanded and highlighted, showing font family, size, color, background and border settings with a color picker open.](assets/lp_designer-form-style-checkboxes.png)
 
 1. Expand the **[!UICONTROL Buttons]** section to modify the appearance of the button in the component form. For example, you can change the font, add a border, edit the label color on hover, or adjust the alignment of the button.
 
-    ![](assets/lp_designer-form-style-buttons.png)
+    ![Styles tab with the Buttons section expanded and highlighted, showing label font, size, weight, alignment and color settings and the button background color.](assets/lp_designer-form-style-buttons.png)
 
     You can preview some of your settings such as button label color on hover using either simulation method. [Learn more about testing landing pages](create-lp.md#test-landing-page)
 
-    <!--![](assets/lp_designer-form-style-buttons-preview.png)-->
+    <!--![Preview of the landing page form with the pointer over the Register button, which changes to a light blue background with a yellow label on hover.](assets/lp_designer-form-style-buttons-preview.png)-->
 
 1. Expand the **[!UICONTROL Form layout]** section to edit the layout settings such as the background color, padding, or margin.
 
-    ![](assets/lp_designer-form-style-layout.png)
+    ![Styles tab with the Form layout section expanded and highlighted, showing background, border, size and padding settings.](assets/lp_designer-form-style-layout.png)
 
 1. Expand the **[!UICONTROL Form error]** section to adjust the display of the error message that displays in case a problem occurs. Check the corresponding option to preview the error text on the form.
 
-    ![](assets/lp_designer-form-error-preview.png)
+    ![Form error section with the Preview error text in form option highlighted, and the error message with a warning icon displayed in place of the form.](assets/lp_designer-form-error-preview.png)
 
 ## Embed a form (data capture) {#embed-form}
 
@@ -225,7 +225,7 @@ In the landing page content designer, follow the steps below.
 
 1. In the **[!UICONTROL Embed form]** section, select the form to display.
 
-    ![](assets/lp_embed-form.png)
+    ![Form component settings with the Embed form section highlighted, showing the Select form dropdown with a form selected, the Follow up type and the Edit form button.](assets/lp_embed-form.png)
 
     >[!NOTE]
     >
@@ -257,21 +257,21 @@ To do so, follow the steps below:
 
 1. On the primary page, link each checkbox of the **[!UICONTROL Form]** component to the relevant subscription list. [Learn more](#use-form-component).
 
-    ![](assets/lp_designer-form-luma-newsletter.png)
+    ![Form component with two checkboxes for a newsletter and Black Friday offers highlighted, and an arrow pointing to the highlighted Subscription list selected in the right palette.](assets/lp_designer-form-luma-newsletter.png)
 
 1. On the subpage, place the pointer of your mouse where you want to insert your text and select **[!UICONTROL Add personalization]** from the contextual toolbar.
 
-    ![](assets/lp_designer-form-subpage-perso.png)
+    ![Thank you subpage in the designer with the pointer on the Add Personalization button of the contextual toolbar, in an empty text area below an image.](assets/lp_designer-form-subpage-perso.png)
 
 1. In the **[!UICONTROL Edit personalization]** window, select **[!UICONTROL Contextual attributes]** > **[!UICONTROL Landing Pages]** > **[!UICONTROL Primary Page Context]** > **[!UICONTROL Subscription]**.
 
 1. All the subscription lists that you selected on the primary page are listed. Select the relevant items using the + icon.
 
-    ![](assets/lp_designer-form-add-subscription.png)
+    ![Edit Personalization window with Contextual attributes highlighted and the Subscription folder open, listing two subscription lists from the primary page context, each with a plus icon.](assets/lp_designer-form-add-subscription.png)
 
 1. Add the relevant conditions using the personalization editor helper functions. [Learn more](../personalization/functions/functions.md)
 
-    ![](assets/lp_designer-form-add-subscription-condition.png)
+    ![Edit Personalization window with Helper functions highlighted in the left menu and the editor holding two if conditions that show a thank you message for each subscription list.](assets/lp_designer-form-add-subscription-condition.png)
 
     >[!CAUTION]
     >
@@ -281,13 +281,13 @@ To do so, follow the steps below:
 
 Now when users select one of the checkboxes,
 
-![](assets/lp_designer-form-preview-checked-box.png)
+![Landing page preview with a personalized greeting, three checkboxes and a Register button, with the Black Friday offers checkbox selected.](assets/lp_designer-form-preview-checked-box.png)
 
 the message corresponding to the selected checkbox is displayed upon submitting the form.
 
-![](assets/lp_designer-form-thankyou-preview.png)
+![Thank you subpage displayed after submitting the form, with an image and a message confirming the subscription to Black Friday offers.](assets/lp_designer-form-thankyou-preview.png)
 
-<!--![](assets/lp_designer-form-subscription-preview.png)-->
+<!--![Landing page preview with the Black Friday offers checkbox selected and an arrow pointing to the thank you page that confirms the subscription to Black Friday offers.](assets/lp_designer-form-subscription-preview.png)-->
 
 >[!NOTE]
 >
@@ -312,23 +312,23 @@ To leverage these keys in a landing page, follow the steps below:
 
 1. When configuring the primary page, define a key and its corresponding value in the **[!UICONTROL Additional data]** section. [Learn more](create-lp.md#configure-primary-page)
 
-    ![](assets/lp_create-lp-additional-data.png)
+    ![Primary page settings with the Additional data section highlighted, showing a key named company, its parameter value, and the Add new row button.](assets/lp_create-lp-additional-data.png)
 
 1. When editing your primary page with the designer, place the pointer of your mouse where you want to insert your key and select **[!UICONTROL Add personalization]** from the contextual toolbar.
 
-    ![](assets/lp_designer-context-add-perso.png)
+    ![Primary page in the designer with the cursor placed inside the heading text and the Add Personalization button highlighted in the contextual toolbar.](assets/lp_designer-context-add-perso.png)
 
 1. In the **[!UICONTROL Edit Personalization]** window, select **[!UICONTROL Contextual attributes]** > **[!UICONTROL Landing Pages]** > **[!UICONTROL Additional Context]**.
 
-    ![](assets/lp_designer-contextual-attributes.png)
+    ![Edit Personalization window with Contextual attributes highlighted in the left menu and an arrow pointing to the Landing Pages folder in the middle column.](assets/lp_designer-contextual-attributes.png)
 
 1. All the keys that you created when configuring the primary page are listed. Select the key of your choice using the + icon.
 
-    ![](assets/lp_designer-context-select-key.png)
+    ![Edit Personalization window showing the Additional Context folder with a key named company and its plus icon, and the corresponding expression added in the editor.](assets/lp_designer-context-select-key.png)
 
 1. Save your changes and repeat the steps above as many times as needed.
 
-    ![](assets/lp_designer-context-keys-inserted.png)
+    ![Primary page in the designer with two personalization items inserted, one in the page heading and one in a text line, both highlighted with red frames.](assets/lp_designer-context-keys-inserted.png)
 
     You can see that the personalization item corresponding to your key is now displayed everywhere you inserted it.
 -->
