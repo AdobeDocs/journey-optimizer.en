@@ -133,7 +133,7 @@ Channel, content, and platform features marked **All base offers** are available
 | Transactional category in orchestrated campaigns | GA | Campaigns; Campaigns & Journeys | March 2026 | Rolled out gradually by region |
 | Wave sending of outbound messages (campaigns) | GA | Campaigns; Campaigns & Journeys | February 19, 2026 | LA in journeys |
 | Batch campaigns | GA | Campaigns; Campaigns & Journeys | Core capability | Scheduled, audience-based sends |
-| Orchestrated campaigns (multi-step workflows) | GA | Campaigns; Campaigns & Journeys | Core capability | email, SMS, push, direct mail only |
+| Orchestrated campaigns (multi-step workflows) | GA | Campaigns; Campaigns & Journeys | Core capability | email, SMS, push, direct mail, LINE, custom channels only |
 | Transactional messaging | GA | All base offers | Core capability | email, push, SMS; included with every base offer |
 
 >[!TAB Content & AI]

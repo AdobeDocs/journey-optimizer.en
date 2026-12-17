@@ -56,6 +56,8 @@ If you are already using outbound channels for message delivery, such as email, 
 
 Once you have created a journey or campaign, select **Web** as your action and define basic settings. For more information on how to configure your journey/campaign, refer to this [page](create-web.md#create-web-experience).
 
+The web channel is available in journeys and in action campaigns (Marketing) only. For the full list of channels by journey and campaign type, refer to [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
+
 >[!NOTE]
 >
 >If this is your first time creating a web experience, make sure you follow the prerequisites described in [this section](web-prerequisites.md).

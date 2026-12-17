@@ -361,7 +361,7 @@ This section covers guardrails for audience management, profile handling, and en
 
 ## Channels & Messaging {#channel-guardrails}
 
-This section covers guardrails for all communication channels including email, mobile messages, inbound channels (web, in-app, code-based, content cards), and transactional messages.
+This section covers guardrails for all communication channels including email, mobile messages, inbound channels (web, in-app, code-based, content cards), and transactional messages. To see which channels are available in journeys and in each type of campaign, refer to [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
 
 >[!NOTE]
 >

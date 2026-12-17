@@ -37,6 +37,8 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## December 2026 {#december-2026}
 
+* The **Channels in journeys & campaigns** table now lists LINE as available in Orchestrated campaigns, and the Get started page of each channel that is not available in every journey and campaign type now links to it. The Orchestrated campaigns pages, the **Packages and capabilities** page, and the **Journeys vs campaigns** page now show the same channel availability. The in-app, web, content card, LINE, and WhatsApp pages no longer suggest that these channels can be used in API-triggered campaigns. [Read more](../channels/gs-channels.md#channels)
+
 * The **Journey capping & arbitration** and **Guardrails and limitations** pages now state that a rule set can be applied to a maximum of 10 live journeys, and that this limit is enforced when you publish a journey. [Read more](../conflict-prioritization/journey-capping.md#apply-capping)
 
 * The **Use Email Designer content components** page now explains that the **Text** component toolbar formats only the text you select, while the **Styles** tab applies to the whole text component. [Read more](../email/content-components.md#text)

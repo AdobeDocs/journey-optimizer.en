@@ -48,7 +48,7 @@ For complete understanding, this information should be combined with the documen
 * Wave sending of outbound messages (campaigns) applies to Campaigns; Campaigns & Journeys. Status GA, available since February 19, 2026.
 * Wave sending of outbound messages (journeys) applies to Journeys; Campaigns & Journeys. Status LA, available since March 16, 2026.
 * Direct mail channel in journeys applies to Journeys; Campaigns & Journeys (GA, January 29, 2026). Direct mail channel in orchestrated campaigns applies to Campaigns; Campaigns & Journeys (GA, January 28, 2026).
-* Orchestrated campaigns (multi-step workflows) apply to Campaigns; Campaigns & Journeys (GA, Core capability). The Notes column reads "email, SMS, push, direct mail only".
+* Orchestrated campaigns (multi-step workflows) apply to Campaigns; Campaigns & Journeys (GA, Core capability). The Notes column reads "email, SMS, push, direct mail, LINE, custom channels only".
 
 **Terminology:**
 
@@ -93,4 +93,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 704525ed -->
+<!-- ai-section-version: 1 | source-hash: 10b12a37 -->

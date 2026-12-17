@@ -14,7 +14,7 @@ For complete understanding, this information should be combined with the documen
 **Intents:**
 
 * Add an In-app message to a journey with an Action activity that has In-app selected as the action type.
-* Add an In-app message to a Scheduled - Marketing or API-triggered - Marketing/Transactional campaign.
+* Add an In-app message to a Scheduled - Marketing campaign.
 * Choose the events and criteria that trigger an In-app message with Edit triggers, using Add condition, the Or and And conditions, and Make group.
 * Choose the display frequency of an In-app message: Everytime, Once, Until click through or X number of times.
 * Enable Re-evaluate before display to fetch the latest campaign data from the server before the In-app message is shown.
@@ -30,8 +30,6 @@ For complete understanding, this information should be combined with the documen
 * **Until click through**: A frequency setting that shows the message when the events selected in the Show message if section occur until an interact event is sent by the SDK with an action of "clicked".
 * **X number of times**: A frequency setting that shows the message X times. In a journey, the number of times is entered in the Times to display field.
 * **Scheduled - Marketing** *(product-specific)*: A campaign type that executes the campaign immediately or on a specified date. Scheduled campaigns are aimed at sending marketing messages and are configured and executed from the user interface.
-* **API-triggered - Marketing/Transactional** *(product-specific)*: A campaign type that executes the campaign using an API call. API-triggered campaigns are aimed at sending either marketing or transactional messages, that is, messages sent out following an action performed by an individual, such as a password reset or a cart purchase.
-
 **Guardrails:**
 
 * In-app messages are not impacted by the user's choice to opt-in or opt-out of push notifications at the operating system.
@@ -88,4 +86,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 966c120c -->
+<!-- ai-section-version: 1 | source-hash: b94a9175 -->

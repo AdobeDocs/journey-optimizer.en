@@ -28,6 +28,7 @@ For complete understanding, this information should be combined with the documen
 
 * In-app messages depend on an active session: when the user is not actively using the app, the message will never be displayed.
 * Custom upload (CSV) audiences are not supported for In-app messages.
+* In-app messages are available in journeys and in action campaigns (Marketing) only.
 
 **Terminology:**
 
@@ -70,6 +71,7 @@ For complete understanding, this information should be combined with the documen
 * To create and deliver In-app messages for web applications: [In-app for web](/help/using/in-app/create-in-app-web.md)
 * For persistent messages displayed inline in your app: [content cards](/help/rp_landing_pages/content-card-landing-page.md)
 * For the guardrails on custom upload (CSV) audiences: [Audience activation in Journey Optimizer](/help/using/audience/target-audiences.md#guardrails)
+* For the full list of channels by journey and campaign type: [Channels in journeys & campaigns](/help/using/channels/gs-channels.md)
 
 **Personas:**
 
@@ -82,4 +84,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: fd4f3cc4 -->
+<!-- ai-section-version: 1 | source-hash: 7d015b4e -->

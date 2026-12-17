@@ -32,8 +32,8 @@ For complete understanding, this information should be combined with the documen
 **Guardrails:**
 
 * Action campaigns: up to 10 inbound channel actions per campaign.
-* Email, push, mobile messages, LINE and WhatsApp are supported by Journeys, Action campaigns and API-triggered campaigns.
-* In-app is available in Journeys, Action campaigns and API-triggered campaigns. Web, Code-based, Content cards and Direct mail are available in Journeys and Action campaigns, and not in API-triggered campaigns.
+* Email, push and mobile messages are supported by Journeys, Action campaigns and API-triggered campaigns.
+* In-app, Web, Code-based, Content cards, Direct mail, LINE and WhatsApp are available in Journeys and Action campaigns, and not in API-triggered campaigns. Custom channels are available in API-triggered campaigns for Marketing only. iOS Live activities are available in API-triggered campaigns only.
 * Multi-step workflows, wait activities, conditional branching and send-time optimization are available in Journeys only, not in Action campaigns or API-triggered campaigns.
 * Real-time triggers are available in Journeys and API-triggered campaigns, not in Action campaigns.
 * API triggering is available in API-triggered campaigns and in Journeys (unitary event only), not in Action campaigns.
@@ -96,4 +96,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 14b7c994 -->
+<!-- ai-section-version: 1 | source-hash: d535c9ee -->

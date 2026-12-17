@@ -197,7 +197,7 @@ The table below shows the availability of each channel across different journeys
 | Code-based exp.      | ✅ | ✅ | — | — | — |
 | Content cards        | ✅ | ✅ | — | — | — |
 | WhatsApp             | ✅ | ✅ | — | — | — |
-| LINE                 | ✅ | ✅ | — | — | — |
+| LINE                 | ✅ | ✅ | — | — | ✅ |
 
 >[!NOTE]
 >

@@ -38,8 +38,8 @@ For complete understanding, this information should be combined with the documen
 
 * To learn how to create a journey: [Create your first journey](/help/using/building-journeys/journey-gs.md)
 * To learn how to create an action campaign: [an action campaign](/help/using/campaigns/campaign-action.md)
-* To learn how to create an API-triggered campaign: [an API-triggered campaign](/help/using/campaigns/api-triggered-campaigns.md)
 * To learn how to create an orchestrated campaign: [an orchestrated campaign](/help/using/orchestrated/create-orchestrated-campaign.md)
+* For the full list of channels by journey and campaign type: [Channels in journeys & campaigns](/help/using/channels/gs-channels.md)
 * To configure your LINE channel: [Configure LINE channel](/help/using/line/line-configuration.md)
 * To create your LINE message: [Create your LINE message](/help/using/line/create-line.md)
 * To send a LINE message: [Send a LINE message](/help/using/line/send-line.md)
@@ -57,4 +57,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 26aab143 -->
+<!-- ai-section-version: 1 | source-hash: c86ded0f -->

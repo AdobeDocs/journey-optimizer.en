@@ -14,7 +14,7 @@ For complete understanding, this information should be combined with the documen
 **Intents:**
 
 * Set up the Web In-app channel by installing the Web SDK tag extension, customizing triggers, and creating a Web In-app configuration.
-* Create a campaign with the Scheduled or API-triggered execution type and choose In-app message from the Actions drop-down.
+* Create a campaign with the Scheduled - Marketing campaign type and choose In-app message from the Actions drop-down.
 * Define the campaign properties, the audience to target, and the identity namespace used to identify the individuals from the selected audience.
 * Choose the events and criteria that trigger the Web In-app message, using conditions, traits, and groups.
 * Choose the frequency of the trigger, and if needed the Day of the week or Time of day when the In-app message is displayed.
@@ -45,7 +45,7 @@ For complete understanding, this information should be combined with the documen
 **FAQ:**
 
 * **Which types of triggers does Web In-app Messaging support?** Web In-app Messaging supports two types of triggers: Sent data to Platform and Manual triggers.
-* **Which campaign execution types can I choose for a Web In-app message campaign?** You can choose Scheduled or API-triggered.
+* **Which campaign type can I choose for a Web In-app message campaign?** Select the Scheduled - Marketing campaign type.
 * **Can I target a custom upload (CSV) audience with an in-app message?** No. Custom upload (CSV) audiences are not supported for in-app messages.
 * **How can I make the trigger consider multiple events or criteria?** Select Add condition. Choose the Or condition to add more Triggers and expand the rule, or the And condition to add a custom Trait and fine-tune the rule. Select Make group to group triggers together.
 * **How often is the Web In-app message shown when it is active?** It depends on the trigger frequency you choose: Everytime, Once, Until click through, or X number of times.
@@ -66,7 +66,7 @@ For complete understanding, this information should be combined with the documen
 
 **Personas:**
 
-* **marketer:** Can create a Web In-app message campaign with the Scheduled or API-triggered execution type and choose In-app message from the Actions drop-down. Can enter the Title and the Description in the Properties section. Can select an audience from the Audience tab and choose the Identity namespace used to identify the individuals from the selected audience. Can select Edit triggers to choose the events and criteria that will trigger the message, and use Add condition, Or, And and Make group. Can choose Everytime, Once, Until click through or X number of times as the frequency of the trigger. Can choose, if needed, which Day of the week or Time of day the In-app message will be displayed. Can access the Content tab to start designing the Web In-app message. The page states that custom upload (CSV) audiences are not supported for in-app messages. Where: "Define your Web In-app message campaign".
+* **marketer:** Can create a Web In-app message campaign with the Scheduled - Marketing campaign type and choose In-app message from the Actions drop-down. Can enter the Title and the Description in the Properties section. Can select an audience from the Audience tab and choose the Identity namespace used to identify the individuals from the selected audience. Can select Edit triggers to choose the events and criteria that will trigger the message, and use Add condition, Or, And and Make group. Can choose Everytime, Once, Until click through or X number of times as the frequency of the trigger. Can choose, if needed, which Day of the week or Time of day the In-app message will be displayed. Can access the Content tab to start designing the Web In-app message. The page states that custom upload (CSV) audiences are not supported for in-app messages. Where: "Define your Web In-app message campaign".
 
 **Onboarding:**
 
@@ -75,4 +75,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 15b7852a -->
+<!-- ai-section-version: 1 | source-hash: 661873ec -->

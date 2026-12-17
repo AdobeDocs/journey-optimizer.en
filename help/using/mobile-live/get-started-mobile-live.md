@@ -51,6 +51,8 @@ Live activities are persistent, glanceable UI elements displayed on the device l
 
 Unlike traditional push notifications, Live activities represent **state-based engagement**: instead of delivering one-time alerts, they maintain a continuous, contextual presence that updates dynamically as events evolve.
 
+Live activities are sent from API-triggered campaigns only. For the full list of channels by journey and campaign type, refer to [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
+
 <table style="table-layout:fixed"><tr style="border: 0;">
 <td style="text-align:center">
 <img alt="iOS Live activities on Lock Screen and Dynamic Island" src="assets/do-not-localize/live-activity.png" width="250">

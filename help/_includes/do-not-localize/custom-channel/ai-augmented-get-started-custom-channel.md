@@ -67,6 +67,7 @@ For complete understanding, this information should be combined with the documen
 * For the Create stage, in which a marketer adds the custom channel to a journey or campaign: [Create a custom channel experience](/help/using/custom-channel/create-custom-experience.md)
 * For the Monitor stage: [Monitor a custom channel](/help/using/custom-channel/monitor-custom-channel.md)
 * For copying objects between sandboxes, which custom channels do not support: [copying objects between sandboxes](/help/using/configuration/copy-objects-to-sandbox.md)
+* For the full list of channels by journey and campaign type: [Channels in journeys & campaigns](/help/using/channels/gs-channels.md)
 
 **Personas:**
 
@@ -81,4 +82,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 439d5bfe -->
+<!-- ai-section-version: 1 | source-hash: db57c399 -->

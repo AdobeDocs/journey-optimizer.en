@@ -27,7 +27,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to add and configure email, mobile, push, and direct mail channel activities to send marketing or transactional messages within an Orchestrated campaign.
+**On this page:** Learn how to add and configure email, mobile, push, direct mail, LINE, and custom channel activities to send marketing or transactional messages within an Orchestrated campaign.
 
 >[!ENDSHADEBOX]
 
@@ -82,7 +82,7 @@ UNUSED IDs in BJ
 >title="Custom channel activity"
 >abstract="The Custom channel activity lets you send messages through third-party systems or custom integrations within your Orchestrated campaign. It enables you to trigger external delivery processes — such as partner platforms or proprietary messaging tools — by exporting audience data to an external system. You can combine custom channel activities with other channel activities in the campaign canvas to create cross-channel campaigns that engage customers across both native and custom touchpoints."
 
-[!DNL Adobe Journey Optimizer] allows you to automate and execute campaigns across channels—email, Mobile messages, push notifications, direct mail, and custom—for both marketing and transactional messages. You can combine these channel activities into the campaign canvas to create cross-channel Orchestrated campaigns. These campaigns can trigger actions based on customer behavior and data.
+[!DNL Adobe Journey Optimizer] allows you to automate and execute campaigns across channels—email, Mobile messages, push notifications, direct mail, LINE, and custom—for both marketing and transactional messages. You can combine these channel activities into the campaign canvas to create cross-channel Orchestrated campaigns. These campaigns can trigger actions based on customer behavior and data.
 
 For example:
 
@@ -95,7 +95,7 @@ By using channel activities, you can create comprehensive and personalized campa
 
 ## Guardrails and limitations {#channel-guardrails}
 
-* **Supported channels** - Only Mobile message, Push, Email and Direct mail channels are supported in Orchestrated campaigns.
+* **Supported channels** - Only Mobile message, Push, Email, LINE, Custom channels and Direct mail channels are supported in Orchestrated campaigns. For the full list of channels by journey and campaign type, refer to [Channels in journeys & campaigns](../../channels/gs-channels.md#channels).
 
 * **Audience after a channel activity** - The target audience of a channel activity is not available to the activities that follow it. Each channel activity must be preceded by a **[!UICONTROL Build audience]** or **[!UICONTROL Read audience]** activity that defines the audience it sends to.
 
@@ -118,13 +118,13 @@ See [Guardrails and limitations](../guardrails.md) for all Orchestrated campaign
 >
 >Before adding a channel activity, define the target audience using a [Build audience](build-audience.md) or a [Read audience](read-audience.md) activity.
 
-1. Add a channel activity into the canvas. Available channel activities are **[!UICONTROL Email]**, **[!UICONTROL Line]**, **[!UICONTROL Mobile message]**, **[!UICONTROL Push]** and **[!UICONTROL Direct mail]**.
+1. Add a channel activity into the canvas. Available channel activities are **[!UICONTROL Email]**, **[!UICONTROL Line]**, **[!UICONTROL Mobile message]**, **[!UICONTROL Push]** and **[!UICONTROL Direct mail]**, along with the custom channels created by your administrators.
 
     ![image showing the canvas with available activities](../assets/channel-add.png)
 
 1. In the right rail, use the **[!UICONTROL Category]** field to choose **[!UICONTROL Marketing]** or **[!UICONTROL Transactional]** for this message. Transactional messages do not require opt-in and are suited for time-sensitive communications such as disruptions, emergencies, or cancellations.
 
-1. Select the activity and click **[!UICONTROL Edit email]**, **[!UICONTROL Edit mobile message]**, **[!UICONTROL Edit push]**, or **[!UICONTROL Edit direct mail]** depending on the chosen channel.
+1. Select the activity and click **[!UICONTROL Edit email]**, **[!UICONTROL Edit mobile message]**, **[!UICONTROL Edit push]**, **[!UICONTROL Edit direct mail]**, or **[!UICONTROL Edit content]** for a LINE activity, depending on the chosen channel.
 
 1. In the **[!UICONTROL Target]** section, configure the target of the delivery:
 

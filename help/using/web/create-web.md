@@ -120,11 +120,7 @@ To start building your web experience through a campaign, follow the steps below
 
 1. Create a campaign. [Learn more](../campaigns/create-campaign.md)
 
-1. Select the type of campaign that you want to execute:
-
-    * **Scheduled - Marketing**: execute the campaign immediately or on a specified date. Scheduled campaigns are aimed at sending marketing messages. They are configured and executed from the user interface.
-
-    * **API-triggered - Marketing/Transactional**: execute the campaign using an API call. API-triggered campaigns are aimed at sending either marketing, or transactional messages, i.e. messages sent out following an action performed by an individual: password reset, cart purchase etc. [Learn how to trigger a campaign using APIs](../campaigns/api-triggered-campaigns.md)
+1. Select the **Scheduled - Marketing** campaign type.
 
 1. Complete the steps to create a web campaign, such as the campaign properties, [audience](../audience/about-audiences.md), and [schedule](../campaigns/create-campaign.md#schedule).
 

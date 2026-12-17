@@ -41,7 +41,7 @@ The channel availability table marks supported contexts with a check mark and th
 * **Action campaigns (Marketing)**: applies to Email, Mobile message, Push notification, In-app, Direct mail, Custom channels, Web, Code-based exp., Content cards, WhatsApp and LINE. Does not apply to iOS Live activities.
 * **Action campaigns (Transactional)**: applies to Email, Mobile message and Push notification only. Custom channels are not supported in Transactional campaigns (action or API-triggered).
 * **API-triggered campaigns**: applies to Email, Mobile message, Push notification and iOS Live activities. Custom channels: Marketing only.
-* **Orchestrated campaigns**: applies to Email, Mobile message, Push notification, Direct mail and Custom channels.
+* **Orchestrated campaigns**: applies to Email, Mobile message, Push notification, Direct mail, LINE and Custom channels.
 
 **Terminology:**
 
@@ -60,7 +60,7 @@ The channel availability table marks supported contexts with a check mark and th
 * **Which channels can I use in Transactional Action campaigns?** Email, Mobile message and Push notification.
 * **Can I use custom channels in Transactional campaigns?** No. All messages sent through custom channels are treated as Marketing messages at send time, so custom channels are not supported in Transactional campaigns (action or API-triggered).
 * **Where can I use iOS Live activities?** Only in API-triggered campaigns.
-* **Which channels are supported in orchestrated campaigns?** Email, Mobile message, Push notification, Direct mail and Custom channels.
+* **Which channels are supported in orchestrated campaigns?** Email, Mobile message, Push notification, Direct mail, LINE and Custom channels.
 * **What is the difference between outbound and inbound channels?** Outbound channels send messages to customers without prior interaction. With Mobile App and Web inbound experiences, customers initiate interactions.
 
 **Related pages:**

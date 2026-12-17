@@ -119,19 +119,23 @@ Monday 9 AM → Send newsletter to 100,000 subscribers → All receive simultane
 
 ### Channels
 
-All three approaches support the full AJO outbound channel set: email, push, mobile messages, LINE, and WhatsApp. The table below shows differences for inbound and digital channels.
+Email, push, and mobile messages are available in journeys, action campaigns, and API-triggered campaigns. The table below shows where the other channels are available.
 
 | Channel | Journeys | Action campaigns | API-triggered campaigns |
 |---------|:--------:|:----------------:|:-----------------------:|
-| In-app | ✅ | ✅ | ✅ |
+| In-app | ✅ | ✅ | ❌ |
 | Web | ✅ | ✅ | ❌ |
 | Code-based | ✅ | ✅ | ❌ |
 | Content cards | ✅ | ✅ | ❌ |
 | Direct mail | ✅ | ✅ | ❌ |
+| LINE | ✅ | ✅ | ❌ |
+| WhatsApp | ✅ | ✅ | ❌ |
+| Custom channels | ✅ | ✅ | Marketing only |
+| iOS Live activities | ❌ | ❌ | ✅ |
 
 >[!NOTE]
 >
->For Orchestrated campaigns channel availability, see [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
+>For channel availability in transactional action campaigns and Orchestrated campaigns, see [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
 
 ### Advanced capabilities
 

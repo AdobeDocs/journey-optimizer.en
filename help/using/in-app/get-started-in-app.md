@@ -47,6 +47,8 @@ In-app messages are notifications that can be sent to users within your app, gui
 
 In-app messages are temporary overlays, such as modals or banners, that display on top of the current screen when a trigger fires. They differ from [content cards](../../rp_landing_pages/content-card-landing-page.md), which are persistent messages displayed inline in your app, for example in a feed or inbox, until the user dismisses them or your delivery rules hide them.
 
+In-app messages are available in journeys and in action campaigns (Marketing) only. For the full list of channels by journey and campaign type, refer to [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
+
 Use Journey Optimizer to create In-app notifications, and configure experience options, including the message layout and display, text, and button options.   
 
 </br>

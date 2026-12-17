@@ -185,7 +185,7 @@ Determined by your base offer.
 |-----------|:---------:|:--------:|:--------------------:|
 | Transactional messaging ([email](../email/get-started-email.md), [push](../push/get-started-push.md), [mobile message](../mobile/get-started-mobile.md)) | ✓ | ✓ | ✓ |
 | [Batch campaigns](../campaigns/get-started-with-campaigns.md) | ✓ | — | ✓ |
-| [Orchestrated campaigns](../orchestrated/gs-orchestrated-campaigns.md) _(email, mobile messages, push, direct mail only)_ | ✓ | — | ✓ |
+| [Orchestrated campaigns](../orchestrated/gs-orchestrated-campaigns.md) _(email, mobile messages, push, direct mail, LINE, custom channels only)_ | ✓ | — | ✓ |
 | [Automated journeys](../building-journeys/journey-gs.md) | — | ✓ | ✓ |
 | [Real-time event triggers](../event/about-events.md) | — | ✓ | ✓ |
 
@@ -215,7 +215,7 @@ Most channels are available on all three base offers and require the listed add-
 
 +++**Which channels are supported in Orchestrated campaigns?**
 
-[Orchestrated campaigns](../orchestrated/gs-orchestrated-campaigns.md) (multi-step audience workflows using the Campaign Orchestration feature) support **email, mobile messages, push notifications, and direct mail** only. Web, in-app, code-based, and content card channels are not supported in orchestrated campaign workflows.
+[Orchestrated campaigns](../orchestrated/gs-orchestrated-campaigns.md) (multi-step audience workflows using the Campaign Orchestration feature) support **email, mobile messages, push notifications, direct mail, LINE, and custom channels** only. Web, in-app, code-based, and content card channels are not supported in orchestrated campaign workflows. For the full list of channels by journey and campaign type, refer to [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
 
 +++
 

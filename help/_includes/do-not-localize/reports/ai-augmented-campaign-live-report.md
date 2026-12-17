@@ -53,8 +53,7 @@ For complete understanding, this information should be combined with the documen
 
 **Applicability:**
 
-* Orchestrated campaigns, Mobile, Email, and Push channels: applies. Orchestrated campaigns only support the Mobile, Email, and Push channels.
-* Orchestrated campaigns, other channels (In-app, Web, Direct mail, etc.): does not apply. In orchestrated campaigns, other channels are not available and do not appear in reporting.
+* Orchestrated campaigns, In-app and Web channels: does not apply. These channels are not available in Orchestrated campaigns, so they do not appear in the reporting of these campaigns.
 * Offers widgets and metrics (Email tab): applies only if a decision was inserted in an email.
 
 **Terminology:**
@@ -72,7 +71,7 @@ For complete understanding, this information should be combined with the documen
 
 * **How do I access the live campaign report?** From your campaign, select the Reports button, then select View last 24hrs report.
 * **How do live reports compare with Customer Journey Analytics reports?** Live reports display events that took place within the past 24 hours, with a minimum time interval of two minutes from the event occurrence. Customer Journey Analytics reports focus on events that occurred at least two hours ago and cover events over a selected time period.
-* **Which channels appear in reporting for orchestrated campaigns?** Orchestrated campaigns only support the Mobile, Email, and Push channels. Other channels (In-app, Web, Direct mail, etc.) are not available in orchestrated campaigns and do not appear in reporting.
+* **Which channels appear in reporting for orchestrated campaigns?** In-app and Web channels are not available in Orchestrated campaigns, so they do not appear in the reporting of these campaigns. The channels that Orchestrated campaigns support are listed in Channels in journeys & campaigns.
 * **When are the Offers widgets and metrics available?** The Offers widgets and metrics are only available if a decision was inserted in an email.
 * **Where can I see the factors that led to the exclusion of user profiles from the targeted audience?** In the Email tab, in the Excluded Reasons graphs and table. For push notifications, in the Excluded Reasons graphs and table of the Push notification - Excluded reasons section. For Mobile messages, in the Excluded Reasons graphs and table of the SMS - excluded reasons section. In the Direct mail tab, in the Direct Mail - Excluded reasons graphs and table. For the comprehensive list of exclusion reasons, refer to the Exclusions list page.
 * **Where can I find data related to bounced messages?** For email, the Bounce reasons and Bounce categories widgets of the Email tab compile the available data from the last 24 hours related to bounced messages. For Mobile messages, the Bounces Reasons graphs and table provide an overview of data related to bounced Mobile messages and the specific reasons behind Mobile message bounces in the last 24 hours.
@@ -87,6 +86,7 @@ For complete understanding, this information should be combined with the documen
 * To create a campaign: [Create a campaign](/help/using/campaigns/create-campaign.md)
 * To create API-triggered campaigns: [Create API-triggered campaigns](/help/using/campaigns/api-triggered-campaigns.md)
 * To modify or stop a campaign: [Modify or stop a campaign](/help/using/campaigns/manage-campaigns.md)
+* For the channels available in journeys and in each type of campaign: [Channels in journeys & campaigns](/help/using/channels/gs-channels.md)
 * For the Campaign report: [Campaign report](/help/using/reports/campaign-global-report-cja.md)
 
 **Personas:**

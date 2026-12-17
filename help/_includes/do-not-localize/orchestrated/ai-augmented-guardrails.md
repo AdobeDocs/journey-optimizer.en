@@ -61,7 +61,7 @@ For complete understanding, this information should be combined with the documen
 * An Orchestrated campaign supports a maximum of 10 channel activities (Email, Mobile message, Push, or Direct mail) (hard limit, enforced when saving or publishing). Only channel activities count toward this limit; Targeting, Data Management, and flow control activities (for example, Build audience, Load file, Wait, Split, Enrichment, Reconciliation, Fork, End, or Test) do not count. Exceeding the limit causes the save or publish operation to fail.
 * The number of activities on an Orchestrated campaign canvas is limited to 500 (hard limit), covering all activity types. This limit is separate from the channel activities limit enforced at publication.
 * Keep workflows under 100 activities in practice for maintainability and performance (recommended).
-* Only Mobile message, Push, Email, and Direct mail channels are supported in Orchestrated campaigns.
+* Only Mobile message, Push, Email, LINE, Custom channels and Direct mail channels are supported in Orchestrated campaigns.
 
 **Terminology:**
 
@@ -74,7 +74,7 @@ For complete understanding, this information should be combined with the documen
 * **Q: How many tables does the relational datastore support?** — A maximum of 200 tables (schemas).
 * **Q: How many channel activities can an Orchestrated campaign have?** — A maximum of 10 channel activities (Email, Mobile message, Push, or Direct mail); exceeding this limit causes the save or publish operation to fail.
 * **Q: How many activities total can be on the canvas?** — Up to 500 activities of any type; this is separate from the channel activities limit.
-* **Q: Which channels are supported in Orchestrated campaigns?** — Mobile message, Push, Email, and Direct mail.
+* **Q: Which channels are supported in Orchestrated campaigns?** — Mobile message, Push, Email, LINE, Custom channels and Direct mail.
 * **Q: Can relational schemas be enabled for Adobe Experience Platform Profiles?** — No; only Standard XDM schemas are supported for Adobe Experience Platform Profiles.
 * **Q: Which audiences can I use in a Read audience activity?** — Only audiences created with Orchestrated campaigns, Custom upload, Federated Audience Composition, or Segmentation Service.
 * **Q: Can I append data to a Saved Audience activity?** — No; any modifications require a full overwrite of the audience.

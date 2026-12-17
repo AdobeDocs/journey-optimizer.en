@@ -68,7 +68,7 @@ The Campaign **[!UICONTROL Live report]** page will be displayed with the follow
 * [Direct mail](#direct-mail-tab)
 
 >[!AVAILABILITY]
->Orchestrated campaigns only support the Mobile, Email, and Push channels. Other channels (In-app, Web, Direct mail, etc.) are not available in orchestrated campaigns and do not appear in reporting.
+>In-app and Web channels are not available in Orchestrated campaigns, so they do not appear in the reporting of these campaigns. For the channels that Orchestrated campaigns support, refer to [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
 
 The Campaign **[!UICONTROL Live report]** is divided into different widgets detailing your campaign's success and errors. Each widget can be resized and deleted if needed. For more information on this, refer to this [section](../reports/live-report.md#modify-dashboard).
 

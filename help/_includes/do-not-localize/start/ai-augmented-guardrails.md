@@ -244,6 +244,7 @@ For complete understanding, this information should be combined with the documen
 * For the Read Audience activity and its recommendations and configuration: [Read Audience](/help/using/building-journeys/read-audience.md)
 * To combine audiences and learn about audience compositions: [Learn how to combine audiences using composition workflows](/help/using/audience/get-started-audience-orchestration.md)
 * For compositions that are not counted in the audience composition limit: [Federated audience composition](/help/using/audience/federated-audience-composition.md)
+* For the channels available in journeys and in each type of campaign: [Channels in journeys & campaigns](/help/using/channels/gs-channels.md)
 * For the email channel: [email channel](/help/using/email/get-started-email.md)
 * For Copy to other locales: [multilingual content management](/help/using/content-management/multilingual-manual.md)
 * For the Mobile channel: [Mobile channel](/help/using/mobile/get-started-mobile.md)
@@ -275,4 +276,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: d14a6380 -->
+<!-- ai-section-version: 1 | source-hash: a85432a4 -->

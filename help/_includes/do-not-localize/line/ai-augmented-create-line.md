@@ -30,9 +30,6 @@ For complete understanding, this information should be combined with the documen
 * **Templates:** LINE message type that uses predefined templates for consistent messaging.
 * **Flex Messages** *(product-specific)*: LINE message type used to create complex layouts with rich content, using JSON-based Flex Messages.
 * **Scheduled - Marketing:** campaign type that executes the campaign immediately or on a specified date. Scheduled campaigns are aimed at sending marketing messages and are configured and executed from the user interface.
-* **API-triggered - Marketing/Transactional:** campaign type that executes the campaign using an API call. API-triggered campaigns are aimed at sending either marketing or transactional messages.
-* **Transactional messages:** messages sent out following an action performed by an individual, for example a password reset or a cart purchase.
-
 **Terminology:**
 
 * Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
@@ -72,4 +69,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 993abe27 -->
+<!-- ai-section-version: 1 | source-hash: 202e0089 -->

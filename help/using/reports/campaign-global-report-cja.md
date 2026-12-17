@@ -75,7 +75,7 @@ The KPIs will vary based on the channels used in your campaign.
 +++
 
 >[!AVAILABILITY]
->Orchestrated campaigns only support the Mobile, Email, and Push channels. Other channels (In-app, Web, Direct mail, etc.) are not available in orchestrated campaigns and do not appear in reporting.
+>In-app and Web channels are not available in Orchestrated campaigns, so they do not appear in the reporting of these campaigns. For the channels that Orchestrated campaigns support, refer to [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
 
 ### Campaign overview {#delivery-global}
 
