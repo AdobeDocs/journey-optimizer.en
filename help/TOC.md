@@ -664,6 +664,7 @@ nudge: yes
 + Reporting {#reporting}
   + [Reporting](/help/rp_landing_pages/reporting-landing-page.md)
   + [Get started with reports](using/reports/gs-reports.md)
+  + {hide-from-toc} [Business performance](using/reports/business-performance.md)
   + Live report {#live-report}
     + [Live report](/help/rp_landing_pages/live-report-landing-page.md)
     + [Get started with Live report](using/reports/live-report.md)
