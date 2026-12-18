@@ -48,7 +48,7 @@ By default, API triggered campaigns start once they are triggered, and end as so
 
 The **[!UICONTROL Campaign end]** option allows you to specify when a campaign should stop being executed. Outside of the specified dates, the campaign will not be executed.
 
-![](assets/api-triggered-schedule.png)
+![Campaign start and Campaign end sections in the Schedule tab](assets/api-triggered-schedule.png)
 
 >[!NOTE]
 >

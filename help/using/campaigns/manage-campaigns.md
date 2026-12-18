@@ -80,7 +80,7 @@ Select the **[!UICONTROL Action]** tab to access the list of Action campaigns.
 
 By default, the list shows all campaigns with the **[!UICONTROL Draft]**, **[!UICONTROL Scheduled]**, and **[!UICONTROL Live]** statuses. To display stopped, completed, and archived campaigns, you need to clear the filter.
 
-![](assets/create-campaign-list.png)
+![Action tab of the Campaigns inventory with default status filters](assets/create-campaign-list.png)
 
 >[!TAB API triggered campaigns]
 
@@ -88,13 +88,13 @@ Select the **[!UICONTROL API triggered]** tab to access the list of API triggere
 
 By default, the list shows all campaigns with the **[!UICONTROL Draft]**, **[!UICONTROL Scheduled]**, and **[!UICONTROL Live]** statuses. To display stopped, completed, and archived campaigns, you need to clear the filter.
 
-![](assets/api-triggered-list.png)
+![API triggered tab of the Campaigns inventory](assets/api-triggered-list.png)
 
 >[!TAB Orchestrated campaigns]
 
 Select the **[!UICONTROL Orchestration]** tab to access the list of Orchestrated campaigns.
 
-![image showing the Orchestrated campaigns inventory](assets/inventory.png){zoomable="yes"}
+![Orchestration tab of the Campaigns inventory listing Orchestrated campaigns](assets/inventory.png){zoomable="yes"}
 
 Each Orchestrated campaign in the list displays information such as the campaign's current [status](#statuses), the associated channel and tags, or the last time it was modified. You can customize the displayed columns by clicking the ![Configure layout button](assets/do-not-localize/inventory-configure-layout.svg) button.
 
@@ -108,7 +108,7 @@ In addition, a search bar and filters are available to facilitate easy searching
 
 In the Campaigns inventory, click the **[!UICONTROL Show folders]** icon to open the folder view and organize your campaigns. [Learn how to work with folders](../start/search-filter-categorize.md#organize-folders) in *Search, filter, organize*.
 
-![](assets/folders-view-campaigns.png)
+![Show folders icon in the Campaigns inventory](assets/folders-view-campaigns.png)
 
 >[!AVAILABILITY]
 >
@@ -116,9 +116,9 @@ In the Campaigns inventory, click the **[!UICONTROL Show folders]** icon to open
 
 ## Campaign operations {#operations}
 
-The ![image showing the More actions button](assets/do-not-localize/rule-builder-icon-more.svg) button in the campaigns inventory allows you to perform various operations.
+The ![More actions](assets/do-not-localize/rule-builder-icon-more.svg) button in the campaigns inventory allows you to perform various operations.
 
-![image showing the campaigns inventory](assets/inventory-actions.png)
+![More actions menu for a campaign in the Campaigns inventory](assets/inventory-actions.png)
 
 ### Available actions
 
@@ -172,7 +172,7 @@ Each campaign moves through a lifecycle that is reflected by its status in the i
 
 When an error occurs within one of your campaigns, a warning icon appears alongside the campaign's status. Click on it to display information regarding the alert. These alerts may occur in various situations, such as when the campaign message has not been published or if the chosen configuration is incorrect.
 
-![](assets/campaign-alerts.png)
+![Campaign Notifications dialog with a message not published alert](assets/campaign-alerts.png)
 
 >[!NOTE]
 >
@@ -192,7 +192,7 @@ To modify and create a new version of a recurring Action campaign, follow these 
 
 1. A new version of the campaign is created. You can check the live version by clicking **[!UICONTROL Open live version]**.
 
-    ![](assets/create-campaign-draft.png)
+    ![Open live version button in the top bar of a draft campaign](assets/create-campaign-draft.png)
 
     The draft version has its own version ID. The current live version remains available while you work on the draft; activating the draft replaces the live version.
 
@@ -200,7 +200,7 @@ To modify and create a new version of a recurring Action campaign, follow these 
 
     In the campaigns list, activated campaigns with a draft version in progress display with a specific icon in the **[!UICONTROL Status]** column. Click this icon to open the draft version of the campaign.
 
-    ![](assets/create-campaign-edit-list.png)
+    ![Draft version in progress icon in the Status column of a Live campaign](assets/create-campaign-edit-list.png)
 
 1. Once your changes are ready, you can activate the new version of the campaign (see [Review and activate a campaign](review-activate-campaign.md)).
 
@@ -227,7 +227,7 @@ When a campaign is activated, its messages are published and the campaign is **[
 
 To stop a recurring campaign, open it then click the **[!UICONTROL Stop campaign]** button.
 
-![](assets/create-campaign-stop.png)
+![Stop campaign button in the top bar of a live campaign](assets/create-campaign-stop.png)
 
 >[!IMPORTANT]
 >
@@ -241,15 +241,15 @@ With time, the list of campaigns keeps growing and eventually makes it more diff
 
 To prevent this, you can archive completed, stopped, and failed campaigns that you do not need anymore. To do this, click the ellipsis button then select **[!UICONTROL Archive]**.
 
-![](assets/create-campaign-archive.png)
+![Archive option in the More actions menu of a campaign](assets/create-campaign-archive.png)
 
 Archived campaigns can then be retrieved using the dedicated filter in the list.
 
 ## Delete a campaign {#delete-a-campaign}
 
-To delete a campaign, use the ellipsis ![image showing the More actions button](assets/do-not-localize/rule-builder-icon-more.svg) button and select **[!UICONTROL Delete]**.
+To delete a campaign, use the ellipsis ![More actions](assets/do-not-localize/rule-builder-icon-more.svg) button and select **[!UICONTROL Delete]**.
 
-![](assets/delete-a-campaign.png){width="70%"}
+![Delete option in the More actions menu of a campaign](assets/delete-a-campaign.png){width="70%"}
  
 >[!IMPORTANT]
 >
@@ -257,7 +257,7 @@ To delete a campaign, use the ellipsis ![image showing the More actions button](
 
 ## Duplicate a campaign {#duplicate-a-campaign}
 
-To duplicate a campaign, for example if it has been stopped, use the ellipsis ![image showing the More actions button](assets/do-not-localize/rule-builder-icon-more.svg) button and select **[!UICONTROL Duplicate]**.
+To duplicate a campaign, for example if it has been stopped, use the ellipsis ![More actions](assets/do-not-localize/rule-builder-icon-more.svg) button and select **[!UICONTROL Duplicate]**.
  
 Enter the name of the campaign and confirm.
 

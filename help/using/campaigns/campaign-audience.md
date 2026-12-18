@@ -44,7 +44,7 @@ topic_v2:
 
 Use the **[!UICONTROL Audience]** tab to define the campaign audience.
 
-![](assets/campaign-audience.png)
+![Audience tab of a campaign with the Select audience button](assets/campaign-audience.png)
 
 1. **Select the audience**
 

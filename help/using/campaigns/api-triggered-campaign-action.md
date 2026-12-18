@@ -55,7 +55,7 @@ Use the **[!UICONTROL Actions]** tab to select a channel configuration for your 
 
     Navigate to the **[!UICONTROL Actions]** tab, click the **[!UICONTROL Add action]** button and select the communication channel. 
 
-    ![](assets/api-triggered-channel.png)
+    ![Add action menu for choosing a channel in the Actions tab of the campaign](assets/api-triggered-channel.png)
 
     >[!NOTE]
     >
@@ -69,7 +69,7 @@ Use the **[!UICONTROL Actions]** tab to select a channel configuration for your 
 
     A configuration is defined by a [System Administrator](../start/path/administrator.md). It contains all the technical parameters for sending the message, such as header parameters, subdomain, mobile apps, etc. [Learn how to set up channel configurations](../configuration/channel-surfaces.md)
     
-    ![](assets/api-triggered-create-campaign-action.png)
+    ![Email action in the Actions tab with a channel configuration selected](assets/api-triggered-create-campaign-action.png)
 
 1. **Leverage Optimization**
 
