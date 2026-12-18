@@ -56,7 +56,7 @@ With Loyalty Challenges, you can:
 * **Track automatically**: Monitor customer progress through auto-generated journeys without custom development
 * **Measure performance**: Use built-in reporting dashboards to track program KPIs, challenge results, and task-level metrics
 
-![](assets/challenges-gs.png)
+![Create a challenge dialog showing the available challenge types](assets/challenges-gs.png)
 
 You can create these types of challenge experiences:
 
