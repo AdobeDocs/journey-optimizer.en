@@ -98,7 +98,7 @@ Follow these steps to configure the **[!UICONTROL Reconciliation]** activity:
 
     A match occurs when both values are equal, for example, matching by **[!UICONTROL Email]** to identify profiles.
 
-    ![](../assets/workflow-reconciliation-criteria.png)
+    ![Reconciliation rules section of the Reconciliation activity pane](../assets/workflow-reconciliation-criteria.png)
 
 1. To add more matching rules, click **[!UICONTROL Add rule]**. All conditions must be met for a match to occur.
 
@@ -112,6 +112,6 @@ Follow these steps to configure the **[!UICONTROL Reconciliation]** activity:
 
 This example uses the **[!UICONTROL Reconciliation]** activity in Adobe Journey Optimizer to ensure that emails are sent only to recognized customers. The data flows in through a **[!UICONTROL Build audience]** activity that targets users with previous orders. The **[!UICONTROL Reconciliation]** activity then matches this incoming data to existing profiles in the database using the email field.
 
-![](../assets/workflow-reconciliation-sample-1.0.png)
+![Orchestrated campaign flow from Build audience to Reconciliation to Email](../assets/workflow-reconciliation-sample-1.0.png)
 
 {{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-activities-reconciliation.md}}

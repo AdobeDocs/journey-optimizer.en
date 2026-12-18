@@ -46,11 +46,11 @@ Use the **[!UICONTROL Live report]** to measure and visualize in real time the i
 
 * If you want to target a journey in the context of a journey, from the **[!UICONTROL Journeys]** menu, access your journey's **[!UICONTROL More actions]** menu and click the **[!UICONTROL View last 24hrs report]** button. 
 
-    ![](assets/report_journey.png)
+    ![View last 24hrs report option in the More actions menu of a journey](assets/report_journey.png)
 
 * If you want to target a campaign, from the **[!UICONTROL Campaigns]** menu, access your campaign and click the **[!UICONTROL Reports]** button then **[!UICONTROL View last 24hrs report]**.
 
-    ![](assets/report_campaign.png)
+    ![Reports menu with View last 24hrs report option on a campaign](assets/report_campaign.png)
 
 For a detailed list of every metric available in Adobe Journey Optimizer, refer to [this page](#list-of-components-live).
 
@@ -68,25 +68,25 @@ Each reporting dashboard can be modified by resizing or removing widgets. Changi
 
     Note that the **[!UICONTROL Exclude test events]** option is only available for Journey reports.
 
-    ![](assets/report_modify_6.png)
+    ![Exclude test events toggle at the top of the journey report](assets/report_modify_6.png)
 
 1. To resize or remove widgets, click **[!UICONTROL Modify]**.
 
-    ![](assets/report_modify_7.png)
+    ![Modify button at the top right of the journey report](assets/report_modify_7.png)
 
 1. Adjust the widget size by dragging its bottom-right corner.
 
-    ![](assets/report_modify_8.png)
+    ![Email - Performance by date widget being resized from its bottom-right corner](assets/report_modify_8.png)
 
 1. Click **[!UICONTROL Remove]** to remove any widget you do not need.
 
-    ![](assets/report_modify_9.png)
+    ![Remove option in the More actions menu of the Email - Statistics widget](assets/report_modify_9.png)
 
 1. Once you are satisfied with the display order and the size of your widgets, click **[!UICONTROL Save]**.
 
 1. To customize the way your data is displayed, you can switch from different visualization options, such as graphs, tables, and donut charts.
 
-   ![](assets/report_modify_11.png)
+   ![Visualization options in the Actions executed and errors widget](assets/report_modify_11.png)
 
 Your dashboard is now saved. Your different changes will be reapplied for a later use of your live reports. If needed, use the **[!UICONTROL Reset]** option to restore the default widgets and widgets' order.
 
@@ -100,7 +100,7 @@ You can easily export your different reports to PDF or CSV formats, which enable
 
 1. From your report, click **[!UICONTROL Export]** and select **[!UICONTROL PDF file]**.
 
-   ![](assets/export_6.png)
+   ![Export menu with PDF file option in a campaign report](assets/export_6.png)
 
 1. From the Print window, configure your document as needed. Note that options may vary depending on your browser.
 
@@ -114,11 +114,11 @@ Your report is now available to view or share in a PDF file.
 
 1. From your report, click **[!UICONTROL Export]** and select **[!UICONTROL CSV file]** to generate a CSV file at overall report-level. 
 
-   ![](assets/export_4.png)
+   ![Export menu with CSV file option in a campaign report](assets/export_4.png)
 
 1. You can also choose to export data from a specific widget. Click **[!UICONTROL Download CSV file]** next to the selected widget.
 
-   ![](assets/export_5.png)
+   ![Download CSV file button in the Campaign's statistics widget](assets/export_5.png)
 
 1. Your file is automatically downloaded and can be located in your local files.
 

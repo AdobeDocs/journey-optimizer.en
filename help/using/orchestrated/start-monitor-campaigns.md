@@ -106,13 +106,19 @@ The campaign flow test has important execution constraints you should be aware o
 
 ### Test a channel activity {#run-test-channel}
 
+>[!AVAILABILITY]
+>
+>To run tests on your Orchestrated campaigns, you need the **Test Orchestrated Campaigns** permission. [Learn more](../administration/ootb-permissions.md)
+>
+>This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.
+
 When the campaign flow test reaches a channel activity, use **[!UICONTROL Run test]** to execute that activity without sending the message. This simulates the send so that you can validate the target population and identify exclusions before publishing the campaign.
 
 To test the channel activity and review its results:
 
 1. Select the channel activity in the canvas, then click **[!UICONTROL Run test]**.
 
-    ![](assets/run-test.png)
+    ![Run test button in the Mobile message activity pane of the campaign canvas](assets/run-test.png)
 
     >[!NOTE]
     >

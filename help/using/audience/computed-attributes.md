@@ -46,7 +46,7 @@ Computed attributes summarize individual behavioral events into computed profile
 Each computed attribute is a profile attribute that you can leverage for segmentation, personalization, and activation in journeys and campaigns. This simplification enhances the ability to deliver timely and meaningful personalized experiences to your customers.
 
 
-![](../rn/assets/do-not-localize/computed-attributes.gif)
+![Computed attribute added to an SMS message in the personalization editor](../rn/assets/do-not-localize/computed-attributes.gif)
 
 
 >[!NOTE]
@@ -59,7 +59,7 @@ To create computed attributes, browse to the **[!UICONTROL Computed attributes]*
 
 From this screen, you can construct computed attributes by building rules that combine event attributes, aggregate functions, alongside a specified lookback period, which is the length of time over which events are aggregated. For example, you can calculate the sum of purchases made in the last three months, identify the most recent item viewed by a profile who has not made a purchase in the last week, or tally up the total reward points accumulated by each profile. 
 
-![](assets/computed-attributes.png)
+![Computed attributes tab in the Profiles menu with the Create computed attribute button](assets/computed-attributes.png)
 
 Once your rule is ready, publish the computed attribute to make it available in other downstream services, including Journey Optimizer.
 
@@ -77,11 +77,11 @@ To add computed attributes to the data source, follow these steps:
 
 1. Select the built-in **[!UICONTROL Adobe Experience Platform]** data source.
 
-    ![](assets/computed-attributes-add.png)
+    ![Adobe Experience Platform data source with its field groups and the Fields edit button](assets/computed-attributes-add.png)
     
 1. Add the **[!UICONTROL SystemComputedAttributes]** field group containing all the created computed attributes.
 
-    ![](assets/computed-attributes-fieldgroup.png)
+    ![Fields dialog with the SystemComputedAttributes field group selected](assets/computed-attributes-fieldgroup.png)
 
 Computed attributes are now available for use in Journey Optimizer. [Learn how to use computed attributes in Journey Optimizer](#use).
 
@@ -101,6 +101,6 @@ Computed attributes provide versatile capabilities within Journey Optimizer. Use
 
 Since computed attributes are profile attributes grouped under the **SystemComputedAttributes** field group of your profile union schema, access them from the personalization editor within that field group. From there, add computed attributes into your expressions, treating them like any other profile attribute to perform the desired operations.
 
-![](assets/computed-attributes-ajo.png)
+![Message personalization editor with the SystemComputedAttributes field group](assets/computed-attributes-ajo.png)
 
 {{$include /help/_includes/do-not-localize/audience/ai-augmented-computed-attributes.md}}

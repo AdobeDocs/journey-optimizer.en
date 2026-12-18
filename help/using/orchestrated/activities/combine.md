@@ -60,7 +60,7 @@ The following segmentation options are available:
 
 Follow these common steps to start configuring the **[!UICONTROL Combine]** activity:
 
-![](../assets/orchestrated-union.png)
+![Combine options section in the Combine activity properties](../assets/orchestrated-union.png)
 
 1. Add multiple activities such as **[!UICONTROL Build audience]** activities to form at least two different execution branches.
 1. Add a **[!UICONTROL Combine]** activity to any of the previous branches.
@@ -83,7 +83,7 @@ Within the **[!UICONTROL Combine]** activity, you can configure a **[!UICONTROL 
 
 In the following example, a **[!UICONTROL Combine]** activity is used with a **[!UICONTROL Union]** to merge the results of two queries, **Loyalty Members** and **Purchasers**, into a single, larger audience that includes all profiles from both segments.
 
-![](../assets/orchestrated-union-example.png)
+![Combine activity with a Union of two Build audience queries](../assets/orchestrated-union-example.png)
 
 ## Intersection {#combine-intersection}
 
@@ -104,7 +104,7 @@ In the **[!UICONTROL Combine]** activity, you can configure an **[!UICONTROL Int
 
 The following example illustrates the use of the **[!UICONTROL Intersection]** between two query activities. It is used to identify profiles who are **Loyalty Members** and have made a purchase within the last month.
 
-![](../assets/orchestrated-intersection-example.png)
+![Combine activity with an Intersection of two Build audience queries](../assets/orchestrated-intersection-example.png)
 
 
 ## Exclusion {#combine-exclusion}
@@ -139,6 +139,6 @@ In the **[!UICONTROL Combine]** activity, you can configure an **[!UICONTROL Exc
 
 The following **[!UICONTROL Exclusion]** example shows two queries configured to filter profiles who purchased a product. The profiles who do not have a loyalty membership are then excluded from the first set. 
 
-![](../assets/orchestrated-exclusion-example.png)
+![Combine activity with an Exclusion of two Build audience queries](../assets/orchestrated-exclusion-example.png)
 
 {{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-activities-combine.md}}

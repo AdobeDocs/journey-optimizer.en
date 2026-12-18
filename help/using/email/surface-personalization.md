@@ -81,13 +81,13 @@ To define dynamic subdomains in an email channel configuration, follow the steps
 
 1. In the **Subdomain** section, enable the **[!UICONTROL Dynamic Subdomain]** option.
 
-    ![](assets/surface-email-dynamic-subdomain.png)
+    ![Dynamic Subdomain toggle in the Subdomain section of the Email settings](assets/surface-email-dynamic-subdomain.png)
 
 1. Select the Edit icon next to the first **[!UICONTROL Condition]** field.
 
 1. The [personalization editor](../personalization/personalization-build-expressions.md) opens. In this example, set a condition such as `Country` equals `US`.
 
-    ![](assets/surface-email-edit-condition.png)
+    ![Edit condition screen with a Country equals US condition](assets/surface-email-edit-condition.png)
 
 1. Select the subdomain you want to associate with this condition. [Learn more about subdomains](../configuration/about-subdomain-delegation.md)
 
@@ -95,13 +95,13 @@ To define dynamic subdomains in an email channel configuration, follow the steps
     >
     >Certain subdomains are currently unavailable for selection due to pending [feedback loop](../reports/deliverability.md#feedback-loops) registration. This process may take up to 10 business days. Once complete, you can choose from all available subdomains. <!--where FL registration happens? is it when delegating a subdomain and you are awaiting from subdomain validation? or is it on ISP side only?-->
 
-    ![](assets/surface-email-select-subdomain.png)
+    ![Subdomain drop-down list next to the Country equals US condition](assets/surface-email-select-subdomain.png)
 
     All recipients based in the US will receive messages using the selected subdomain for that country, meaning that all URLs involved (such as mirror page, tracking URL or unsubscribe link) will be populated based on that subdomain.
 
 1. Set other dynamic subdomains as wanted. You can add up to 50 items.
 
-    ![](assets/surface-email-add-dynamic-subdomain.png)
+    ![Add dynamic subdomain button below two condition and subdomain pairs](assets/surface-email-add-dynamic-subdomain.png)
 
     <!--Select the [IP pool](../configuration/ip-pools.md) to associate with the configuration. [Learn more](email-settings.md#ip-pools)-->
 
@@ -136,7 +136,7 @@ To use personalized variables for your configuration header parameters, follow t
 
 1. For each field, select the Edit icon.
 
-    ![](assets/surface-email-personalize-header.png)
+    ![Edit icon next to the From name field in the Header parameters section](assets/surface-email-personalize-header.png)
 
 1. The [personalization editor](../personalization/personalization-build-expressions.md) opens. Define your condition as wanted and save your changes.
 
@@ -184,7 +184,7 @@ When using a configuration with personalized settings in a campaign or a journey
 
 1. Click the **[!UICONTROL View configuration details]** button.
 
-    ![](assets/campaign-view-surface-details.png)
+    ![View configuration details button on the email content screen](assets/campaign-view-surface-details.png)
 
 1. The **[!UICONTROL Delivery settings]** window displays. You can view all the configuration settings, including the dynamic subdomains and personalized header parameters.
 
@@ -194,7 +194,7 @@ When using a configuration with personalized settings in a campaign or a journey
 
 1. Select **[!UICONTROL Expand]** to display the dynamic subdomains' details.
 
-    ![](assets/campaign-delivery-settings-subdomain-expand.png)
+    ![Expanded subdomain condition details in the Delivery settings screen](assets/campaign-delivery-settings-subdomain-expand.png)
 
 ## Check your configuration {#check-configuration}
 
@@ -209,11 +209,11 @@ To preview your content using test profiles, follow these steps:
 
 1. If an error is displayed, click the **[!UICONTROL View configuration details]** button.
 
-    ![](assets/campaign-simulate-config-error.png)
+    ![Simulate screen with configuration errors and the View configuration details button](assets/campaign-simulate-config-error.png)
 
 1. Check the **[!UICONTROL Delivery settings]** screen for the error details.
 
-    ![](assets/campaign-simulate-config-details.png)
+    ![Delivery settings screen showing subdomain and header parameter errors](assets/campaign-simulate-config-details.png)
 
 Possible errors can be as follows:
 

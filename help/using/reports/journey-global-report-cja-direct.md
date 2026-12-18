@@ -50,7 +50,7 @@ topic_v2:
 
 You can access your Direct mail journey report by clicking the **[!UICONTROL View report]** button within your journey. [Learn more](report-gs-cja.md)
 
-![](assets/report-access-jo.png)
+![View report button in the top bar of the journey](assets/report-access-jo.png)
 
 >[!ENDSHADEBOX]
 
@@ -60,7 +60,7 @@ You can access your Direct mail journey report by clicking the **[!UICONTROL Vie
 
 ## Sending Statistics {#sending-statistics-directmail}
 
-![](assets/cja-direct-sending-stat.png)
+![Sending Statistics table for direct mail in the journey report](assets/cja-direct-sending-stat.png)
 
 The **[!UICONTROL Sending Statistics]** table gives you an insight of your direct mail journeys' performance. See key metrics like the number of targeted recipients and successfully delivered pieces, helping you gauge the reach and effectiveness of your mailings.
 
@@ -82,7 +82,7 @@ The **[!UICONTROL Sending Statistics]** table gives you an insight of your direc
 
 ## Delivery status {#delivery-status-directmail}
 
-![](assets/cja-direct-delivery-status.png)
+![Delivery Status donut chart for direct mail in the journey report](assets/cja-direct-delivery-status.png)
 
 The **[!UICONTROL Delivery status]** graph provides a comprehensive view of data related to sent direct mail messages in your journey, offering insights into key metrics such as delivered and errors. This enables a detailed analysis of the direct mail messages sending process, providing valuable information on the efficiency and performance of your journeys.
 
@@ -102,7 +102,7 @@ The **[!UICONTROL Error Reasons]** table allows you to identify the specific err
 
 ## Excluded reasons {#exclude-reasons-directmail}
 
-![](assets/cja-direct-excluded.png)
+![Excluded Reasons table of profile exclusion reasons for direct mail](assets/cja-direct-excluded.png)
 
 The **[!UICONTROL Exclude Reasons]** table visually depicts the diverse factors that led to the exclusion of user profiles from the targeted audience, preventing them from receiving your direct mail messages.
 

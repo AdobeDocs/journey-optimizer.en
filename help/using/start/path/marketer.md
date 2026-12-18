@@ -78,11 +78,11 @@ Follow these core steps to start building experiences:
    * Deliver persistent, non-intrusive **content cards** within mobile apps and websites. Unlike push notifications, content cards remain visible until dismissed. [Learn about content cards](../../content-card/create-content-card.md)
    * Manage assets with **Adobe Experience Manager Assets** integration. [Learn about assets](../../integrations/assets.md)
 
-    ![](../assets/perso_ee2.png)
+    ![Edit Personalization screen with a conditional expression and an offer](../assets/perso_ee2.png)
     
 1. **Add offers and decisioning**. Deliver the best offer to each customer at the right time using AI-powered decisioning. Use Decisioning to personalize push, mobile messages, and other channels. Learn about [Decision Management](../../offers/get-started/starting-offer-decisioning.md) and [Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
-    ![](../assets/offers-e2e-offers-displayed.png)
+    ![Offer decision component with its Offer preview in the Email Designer](../assets/offers-e2e-offers-displayed.png)
     
 1. **Test and validate**. Preview and test content before sending:
    * Use **test profiles** to preview personalization and check rendering across devices
@@ -106,7 +106,7 @@ Follow these core steps to start building experiences:
     * Use **dataset lookup** to enrich journeys with real-time data from Adobe Experience Platform. [Learn about dataset lookup](../../building-journeys/dataset-lookup.md)
     * Leverage **supplemental identifiers** to allow the same profile to enter multiple journey instances (e.g., different orders or bookings). [Learn about supplemental identifiers](../../building-journeys/supplemental-identifier.md)
 
-    ![](../assets/journey-design.png)
+    ![Journey canvas with a condition splitting into email and SMS paths](../assets/journey-design.png)
 
     Learn how to [design and execute journeys](../../building-journeys/journey-gs.md) and explore [journey use cases](../../building-journeys/jo-use-cases.md). Understand [entry/exit criteria](../../building-journeys/entry-exit-criteria-guide.md) to control profile flow.
 

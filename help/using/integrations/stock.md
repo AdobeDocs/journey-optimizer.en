@@ -60,11 +60,11 @@ To add images from [!DNL Adobe Stock] to your content, follow the steps below:
 
 1. Click the **[!UICONTROL Find Adobe Stock photos]** button on the left side of the Email Designer.
 
-    ![](assets/stock-find-photos.png)
+    ![Find Adobe Stock photos button in the Image settings of the Email Designer](assets/stock-find-photos.png)
 
 1. Browse through the library or enter a term in the search field. 
 
-    ![](assets/stock-select-from-lib.png)
+    ![Adobe Stock images dialog with a search field and image results](assets/stock-select-from-lib.png)
 
 1. Select the chosen image and click **[!UICONTROL Save]**.
 
@@ -79,11 +79,11 @@ To browse similar photos, follow the steps below:
 1. Select the image to replace.
 1. Click the **[!UICONTROL Find similar Stock photos]** button to display assets in [!DNL Adobe Stock] which match the content, color, and composition of the image. 
 
-    ![](assets/stock-similar.png)
+    ![Find similar Stock photos button in the Image settings of the Email Designer](assets/stock-similar.png)
 
 1. Select the chosen image and click **[!UICONTROL Save]**. 
 
-    ![](assets/stock-similar-results.png)
+    ![Similar images dialog with the original image and similar Adobe Stock photos](assets/stock-similar-results.png)
     
     If the image you selected is not licensed, you must [get the license](#license-stock-image).
 
@@ -91,17 +91,17 @@ To browse similar photos, follow the steps below:
 
 ## Get the license from [!DNL Adobe Stock] {#license-stock-image}
 
-If your image is already licensed, it is represented by the ![](assets/stock_10.png) icon. If not, you must license it. 
+If your image is already licensed, it is represented by the ![Licensed badge](assets/stock_10.png) icon. If not, you must license it. 
 
 To license and download your image, follow the steps below:
 
 1. Select it and click the **[!UICONTROL License Adobe Stock image]** icon.
 
-    ![](assets/stock-license-icon.png)
+    ![License Adobe Stock image button in the toolbar of the selected image](assets/stock-license-icon.png)
 
     You are then redirected to the [!DNL Adobe Stock] website to buy the license.
 
-    ![](assets/stock-license-photo.png)
+    ![Adobe Stock website page with license options and the Buy License button](assets/stock-license-photo.png)
 
 1. From the [!DNL Adobe Stock] website, you need to purchase your asset to be able to download the image and remove the watermark.
 
@@ -114,7 +114,7 @@ To license and download your image, follow the steps below:
 
 1. Once your purchase has been completed, you can now head back to your email in [!DNL Adobe Journey Optimizer] and select **[!UICONTROL Import stock image]** to import your licensed image to your assets. 
 
-    ![](assets/stock_6.png)
+    ![Import Stock image button in the Adobe Stock license dialog](assets/stock_6.png)
 
 1. Select in which folder to store your asset. For more information on [!DNL Experience Manager Assets], refer to this [page](assets.md#get-started-assets).
 

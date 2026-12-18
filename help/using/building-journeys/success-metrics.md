@@ -60,30 +60,31 @@ These field groups must be selected from the built-in options, not from custom g
 
 The list of metrics varies depending on the [field groups](https://experienceleague.adobe.com/docs/experience-platform/xdm/tutorials/create-schema-ui.html#field-group){target="_blank"} included in your dataset. 
 
-If your dataset is not configured, only the following metrics will be available: **[!UICONTROL Click]**, **[!UICONTROL Unique Click]**, **[!UICONTROL Clickthrough Rate]** and **[!UICONTROL Open Rate]**.
+If your dataset is not configured, only the following metrics will be available: **[!UICONTROL Click]**, **[!UICONTROL Indirect clicks]**, **[!UICONTROL Unique Click]**, **[!UICONTROL Clickthrough Rate]** and **[!UICONTROL Open Rate]**.
 
 Note that a Customer Journey Analytics license allows you to create custom success metrics. [Learn more](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-components/cja-calcmetrics/cm-workflow/participation-metric)
 
 
-|Metrics| Related field group |
-|-|-|
-|Clicks|No field group required|
-|Unique clicks|No field group required|
-|Clickthrough rate (CTR)|No field group required|
-|Clickthrough open rate (CTOR)|No field group required|
-|Page Views|Web field group|
-|App Launches|Mobile field group|
-|First App Launches|Mobile field group|
-|App Installs|Mobile field group|
-|App Upgrades|Mobile field group|
-|Purchases|Commerce Details field group|
-|Checkouts|Commerce Details field group|
-|Cart Adds|Commerce Details field group|
-|Cart Opens|Commerce Details field group|
-|Cart Views|Commerce Details field group|
-|Cart Removes|Commerce Details field group|
-|Product Views|Commerce Details field group|
-|Save For Laters|Commerce Details field group|
+|Metrics|Related field group|Description|
+|-|-|-|
+|Clicks|No field group required|Number of times a content was clicked on in your journey messages.|
+|Unique clicks|No field group required|Number of unique profiles who clicked on a content in your journey messages.|
+|Clickthrough rate (CTR)|No field group required|Percentage of unique profiles who clicked on at least one link in the message, relative to the number of unique delivered messages.|
+|Clickthrough open rate (CTOR)|No field group required|Percentage of unique profiles who clicked on a link after opening the message, based on unique opens.|
+|Indirect clicks|No field group required|Clicks on eligible journey messages or other downstream journey actions that occur after a profile is exposed to a path experiment.|
+|Page Views|Web field group|Number of web pages viewed by profiles.|
+|App Launches|Mobile field group|Number of times profiles launched your mobile app.|
+|First App Launches|Mobile field group|Number of times profiles launched your mobile app for the first time.|
+|App Installs|Mobile field group|Number of times your mobile app was installed.|
+|App Upgrades|Mobile field group|Number of times your mobile app was upgraded.|
+|Purchases|Commerce Details field group|Number of purchases completed by profiles.|
+|Checkouts|Commerce Details field group|Number of checkouts started by profiles.|
+|Cart Adds|Commerce Details field group|Number of times profiles added a product to the cart.|
+|Cart Opens|Commerce Details field group|Number of times profiles opened a new cart.|
+|Cart Views|Commerce Details field group|Number of times profiles viewed the cart.|
+|Cart Removes|Commerce Details field group|Number of times profiles removed a product from the cart.|
+|Product Views|Commerce Details field group|Number of times profiles viewed a product.|
+|Save For Laters|Commerce Details field group|Number of times profiles saved a product for later.|
 
 ## Attribution {#attribution}
 

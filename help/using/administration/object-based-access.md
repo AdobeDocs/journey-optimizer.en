@@ -84,7 +84,7 @@ You can also create **[!UICONTROL Labels]** directly in Journey Optimizer. To cr
 
 1. From the **[!UICONTROL Manage access]** window, click **[!UICONTROL Create label]**.
 
-    ![](assets/olac_2.png)
+    ![Manage access dialog with the Create label button](assets/olac_2.png)
 
 1. Configure your label. You must specify:
 
@@ -110,7 +110,7 @@ To assign custom or core data usage labels to your Journey Optimizer objects:
 
     For more information on core data usage labels, refer to [this page](https://experienceleague.adobe.com/docs/experience-platform/data-governance/labels/reference.html){target="_blank"}.
 
-    ![](assets/olac_4.png)
+    ![Manage access dialog with a custom label selected](assets/olac_4.png)
 
 1. Click **[!UICONTROL Save]** to apply this label restriction. 
 

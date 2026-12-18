@@ -56,7 +56,7 @@ With Loyalty Challenges, you can:
 * **Track automatically**: Monitor customer progress through auto-generated journeys without custom development
 * **Measure performance**: Use built-in reporting dashboards to track program KPIs, challenge results, and task-level metrics
 
-![](assets/challenges-gs.png)
+![Create a challenge dialog showing the available challenge types](assets/challenges-gs.png)
 
 You can create these types of challenge experiences:
 
@@ -70,9 +70,6 @@ You can create these types of challenge experiences:
   *Example: "New Member Journey" - Sign up for emails → Make your first purchase → Write a product review → Refer a friend (complete in this exact order)*
 
 * **Bring your own data challenges** (restricted availability): The challenge framework (tasks and rewards) is assembled from your Loyalty Challenges data integration. You configure Settings, Content, and Messaging as you would for any other challenge type.
-
->[!TIP]
->You can also create and manage loyalty challenges using **Loyalty Challenge Management** in [Coworker skills for loyalty](loyalty-coworker-skills.md#loyalty-challenge-management) with natural language prompts for faster challenge creation.
 
 ➡️ [Watch an overview of the feature](#video)
 
@@ -117,6 +114,10 @@ Contact your administrator if the **[!UICONTROL Loyalty configurations]** menu i
 Ensure the target audience you need exists in Adobe Experience Platform before creating your challenge. During challenge configuration, you will select the audience that defines which customers are eligible to participate. [Learn how to work with audiences](../audience/about-audiences.md).
 
 +++
+
+## Ask Coworker {#coworker}
+
+If you have access to Coworker, you can use it directly within [!DNL Journey Optimizer] to create and manage loyalty challenges, analyze your program's performance, and find new challenge opportunities. Learn more about [Coworker in Journey Optimizer](../start/coworker.md) and its [skills for Loyalty Challenges](loyalty-coworker-skills.md).
 
 ## Let's dive deeper {#lets-dive-deeper}
 

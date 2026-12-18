@@ -253,11 +253,11 @@ When pausing this journey, you select if profiles are **Discarded** or **Hold**,
 
 1. **AddToCart** activity:  all new profile entrances are blocked. If a profile has already entered the journey before a pause, they continue up to the next action node.
 1. **Wait** activity: profiles continue to wait normally on the node and will exit it, even if the journey is in pause.
-1. **Optimize (Condition)**: profiles continue to go through conditions and move to the right branch, based on the expression defined on the condition.
+1. **Optimize (Data source condition)**: profiles continue to go through conditions and move to the right branch, based on the expression defined on the condition.
 1. **Push**/**Email** activities: during a paused journey, profiles start waiting or get discarded (based on the choice made by the user at the time of pause) on the next action node. So profiles will start waiting or get discarded there.
 1. **Events** after **Action** nodes: if a profile is waiting on an **Action** node and there is an **Event** activity after it, if that event is fired, the event is discarded.
 
-As per this behavior, you can see profile numbers increasing on paused journey, mostly in activities before **Action** activities. For instance, in that example, the **Wait** activity is still enabled, increasing the number of profiles going through the **Optimize (Condition)** activity, as they exit it.
+As per this behavior, you can see profile numbers increasing on paused journey, mostly in activities before **Action** activities. For instance, in that example, the **Wait** activity is still enabled, increasing the number of profiles going through the **Optimize (Data source condition)** activity, as they exit it.
 
 When you resume this journey:
 

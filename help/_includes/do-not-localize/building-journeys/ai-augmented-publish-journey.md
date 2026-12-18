@@ -39,7 +39,7 @@ For complete understanding, this information should be combined with the documen
 * Until validation is current and passed, **Validate** replaces **Publish**.
 * Journey Optimizer validates the total journey payload size at save and publish time; publication may be blocked if the limit is exceeded.
 * Publishing requires completed testing with any issues resolved, the **Publish journeys** high-level permission, and a payload within the configured limit (4 MB by default).
-* After publishing, a journey is in read-only mode; only activity labels and descriptions, the journey's name, and the journey's description can be edited.
+* After publishing, a journey is in read-only mode; only activity labels and descriptions, the journey's name, and the journey's description can be edited. Renamed activities appear under the new name only in events recorded after the change. Events already recorded keep the previous name.
 * A new version can only be created from the latest version of a journey.
 * When a journey is stopped, it is permanently stopped; to run it again, duplicate it and publish the new journey.
 * Assets and images in delivered content are accessible for up to 2 years (730 days) from their first publication in any fragment/inline message. Re-publishing after 730 days keeps them accessible for another 2 years; re-publication within 730 days of first publication does not extend their expiry.
@@ -53,7 +53,7 @@ For complete understanding, this information should be combined with the documen
 
 **FAQ:**
 * **Q: What should I do if validation fails?** - Resolve the errors in the Alerts panel and click **Validate** again before testing or publishing. Validation does not rerun automatically after an error is fixed.
-* **Q: Can I edit a journey after it is published?** - Only activity labels and descriptions, the journey's name, and the journey's description can be changed. To make other modifications, create a new version of the journey.
+* **Q: Can I edit a journey after it is published?** - Only activity labels and descriptions, the journey's name, and the journey's description can be changed. Renamed activities appear under the new name only in events recorded after the change. Events already recorded keep the previous name. To make other modifications, create a new version of the journey.
 * **Q: What happens to profiles in an older journey version when a new version is published?** — Profiles already in the previous version stay there until they finish; new profiles enter the latest version.
 * **Q: What should I do if an offer decision used in the journey changes?** — Unpublish the journey and republish it to incorporate the updated offer decision.
 * **Q: Is approval required before publishing?** — Only if your journey is subject to an approval policy; in that case, publishing submits the journey for approval instead of publishing it right away, and it is published automatically once an approver signs off.

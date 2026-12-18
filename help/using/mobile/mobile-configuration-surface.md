@@ -55,13 +55,13 @@ To create a channel configuration, follow these steps:
 
 1. In the left rail, browse to **[!UICONTROL Administration]** > **[!UICONTROL Channels]** and select **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]**. Click the **[!UICONTROL Create channel configuration]** button.
 
-    ![](assets/preset-create.png)
+    ![Channel configurations page with the Create channel configuration button](assets/preset-create.png)
 
 1. Enter a name and a description (optional) for the configuration, then select the Mobile channel. 
 
     Names must begin with a letter (A-Z). They can only contain alpha-numeric characters. You can also use underscore `_`, dot `.` and hyphen `-` characters.
 
-    ![](assets/sms-create-surface.png) 
+    ![Create channel configuration page with Mobile message selected as the channel](assets/sms-create-surface.png) 
 
 1. Select the **[!UICONTROL SMS Type]** for this configuration:
 
@@ -72,7 +72,7 @@ To create a channel configuration, follow these steps:
     >
     >**Transactional** messages can be sent to profiles who have unsubscribed from marketing communications, but only in specific contexts.
   
-    ![](assets/sms-surface-settings.png){width=80%}
+    ![Mobile message settings section of the channel configuration](assets/sms-surface-settings.png){width=80%}
     
 1. Select the **[!UICONTROL Mobile configuration]** to associate with the configuration.
         
@@ -107,7 +107,7 @@ To create a channel configuration, follow these steps:
 
 1. Once all the parameters have been configured, click **[!UICONTROL Submit]** to confirm. You can also save the channel configuration as draft and resume its configuration later on.
 
-    ![](assets/sms-submit-surface.png)
+    ![Save as draft and Submit buttons in the Create channel configuration page](assets/sms-submit-surface.png)
 
 1. Once the channel configuration has been created, it displays in the list with the **[!UICONTROL Processing]** status.
 
@@ -115,7 +115,7 @@ To create a channel configuration, follow these steps:
 
 1. Once the checks are successful, the channel configuration gets the **[!UICONTROL Active]** status. It is ready to be used to deliver messages.
 
-    ![](assets/preset-active.png)
+    ![Channel configurations list with a configuration in Active status](assets/preset-active.png)
 
 You are now ready to send Mobile messages with Journey Optimizer.
 

@@ -76,7 +76,7 @@ The **[!UICONTROL Campaign's Statistics]** widget details the main information r
 >
 >The **Objectives report** feature is currently only available for a set of organizations (Limited Availability). For more information, contact your Adobe representative.
 
-![](assets/performance_report.gif)
+![Campaign report Objective tab with the Select an objective dropdown](assets/performance_report.gif)
 
 The **[!UICONTROL Objectives]** tab allows you to better fine-tune your deliveries' reports by targeting one specific metric.
 
@@ -94,7 +94,7 @@ With the **[!UICONTROL Campaign objective]** widget, you can also choose to comp
 
 The **[!UICONTROL Experimentation]** tab provides key insights into the performance of each variant, and identifies the most successful one.
 
-Note that defining the best performer might take some time; it will be represented by this icon ![](assets/experimentation_report_1.png).
+Note that defining the best performer might take some time; it will be represented by this icon ![Not yet conclusive badge](assets/experimentation_report_1.png).
 
 +++Learn more about the different metrics and widgets available for the Experimentation report.
 

@@ -59,11 +59,11 @@ Here are the actions you can perform using audiences' enrichment attributes:
 
 * **Create multiple paths in a journey** based on rules that leverage the targeted audience's enrichment attributes. To do this, target the audience using a [Read audience](../building-journeys/read-audience.md) activity, then create rules in an [Optimize](../building-journeys/optimize.md) activity based on the audience's enrichment attributes.
 
-    ![](assets/audience-enrichment-attribute-condition.png){width="70%" zoomable="yes"}
+    ![Add an expression dialog with a condition on an audience enrichment attribute](assets/audience-enrichment-attribute-condition.png){width="70%" zoomable="yes"}
 
 * **Personalize your messages** in journeys or campaigns by adding enrichment attributes from the targeted audience in the personalization editor. [Learn how to work with the personalization editor](../personalization/personalization-build-expressions.md).
 
-    ![](assets/audience-enrichment-attribute-perso.png){width="70%" zoomable="yes"}
+    ![Message personalization editor with an audience enrichment attribute added](assets/audience-enrichment-attribute-perso.png){width="70%" zoomable="yes"}
 
 * **Set custom action parameters** in journeys by adding enrichment attributes from the targeted audience in the advanced expression editor. [Learn how to use custom actions](../building-journeys/using-custom-actions.md).
 

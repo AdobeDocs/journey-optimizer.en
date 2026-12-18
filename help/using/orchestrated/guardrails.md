@@ -49,6 +49,8 @@ You will find below guardrails and limitations when using Orchestrated campaigns
 
 * **Relational data model** - Relational data is the primary model supported for ingestion, data modeling, and segmentation use cases.
 
+* **Time-series schemas** - Relational time-series schemas are not supported in Orchestrated campaigns.
+
 * **Identity field** - Schemas used for targeting must contain at least one identity field of type `String`, mapped to a defined identity namespace.
 
 * **Attributes per schema** - The average number of attributes per schema should not exceed 50 columns to maintain manageability and performance.
@@ -121,6 +123,6 @@ You will find below guardrails and limitations when using Orchestrated campaigns
 
 ## Channel limitations
 
-Only Mobile message, Push, Email, LINE, Custom channels and Direct mail channels are supported in Orchestrated campaigns.
+Only Mobile message, Push, Email, LINE, Custom channels and Direct mail channels are supported in Orchestrated campaigns. For the full list of channels by journey and campaign type, refer to [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
 
 {{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-guardrails.md}}

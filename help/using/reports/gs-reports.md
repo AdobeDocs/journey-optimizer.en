@@ -51,12 +51,12 @@ In addition, to optimize the deliverability of your [!DNL Journey Optimizer] exp
 
 * **Last 24-hour live reports** - Use the **[!UICONTROL Live report]** to measure and visualize in real-time the impact and performances of your journeys and your messages in a built-in dashboard. Data are available in the **[!UICONTROL Live report]** as soon as your delivery is sent or your journey is executed from the **[!UICONTROL Last 24hrs]** tab. Learn more about live reports [in this section](live-report.md).
 
-    ![](assets/report_journey.png)
+    ![View last 24hrs report option in the journey More actions menu](assets/report_journey.png)
 
 
 * **All-time reports with Customer Journey Analytics** - Journey Optimizer reporting is fully integrated with Customer Journey Analytics capabilities, standardizing reporting across both platforms and improving data consistency and reliability. This seamless integration between Journey Optimizer and Customer Journey Analytics provides a clearer view of performance metrics, enabling users to make more informed decisions. Learn more about all-time reports [in this section](report-gs-cja.md).
 
-    ![](assets/gs-cja-report-1.png)
+    ![Reports dashboard with Highlights KPIs and the Analyze in CJA button](assets/gs-cja-report-1.png)
 
     If you own an Adobe Customer Journey Analytics license, you can analyze your Journey Optimizer reports into Customer Journey Analytics. This powerful option seamlessly redirects you to your Customer Journey Analytics environment, empowering you to personalize your reports extensively. You can enrich your widgets with specialized Customer Journey Analytics metrics, taking your insights to a whole new level. [Learn more](report-cja-manage.md)
 

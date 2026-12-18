@@ -29,6 +29,7 @@ For complete understanding, this information should be combined with the documen
 
 * Currently, the content associated with a configuration can only be HTML or JSON.
 * A code-based experience can change only the things that developers specify.
+* The code-based channel is available in journeys and in action campaigns (Marketing) only.
 
 **Prerequisites and permissions:**
 
@@ -72,6 +73,7 @@ For complete understanding, this information should be combined with the documen
 **Related pages:**
 
 * For specific recommendations and channel-specific prerequisites for code-based experiences: [Code-based prerequisites](/help/using/code-based/code-based-prerequisites.md)
+* For the full list of channels by journey and campaign type: [Channels in journeys & campaigns](/help/using/channels/gs-channels.md)
 * For an end-to-end use case using content experiments to compare decisions with the code-based experience channel: [Use decisioning in a code-based experience with content experiment](/help/using/experience-decisioning/experience-decisioning-uc.md)
 * For the Journey Optimizer web channel: [web channel](/help/using/web/get-started-web.md)
 * To edit web channel content with the visual editor: [web designer](/help/using/web/web-visual-editor.md)
@@ -96,4 +98,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 21005694 -->
+<!-- ai-section-version: 1 | source-hash: 9bb610be -->

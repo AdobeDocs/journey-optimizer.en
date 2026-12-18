@@ -45,7 +45,9 @@ topic_v2:
 
 In-app messages are notifications that can be sent to users within your app, guiding them to specific points of interest. These notifications can be used for different purposes, such as promoting new features, presenting special offers, or facilitating user onboarding. By leveraging In-app messages, you can effectively engage with your audience and steer them towards important aspects of your application.
 
-In-app messages are temporary overlays, such as modals or banners, that display on top of the current screen when a trigger fires. They differ from [content cards](../content-card/get-started-content-card.md), which are persistent messages displayed inline in your app, for example in a feed or inbox, until the user dismisses them or your delivery rules hide them.
+In-app messages are temporary overlays, such as modals or banners, that display on top of the current screen when a trigger fires. They differ from [content cards](../../rp_landing_pages/content-card-landing-page.md), which are persistent messages displayed inline in your app, for example in a feed or inbox, until the user dismisses them or your delivery rules hide them.
+
+In-app messages are available in journeys and in action campaigns (Marketing) only. For the full list of channels by journey and campaign type, refer to [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
 
 Use Journey Optimizer to create In-app notifications, and configure experience options, including the message layout and display, text, and button options.   
 
@@ -54,7 +56,7 @@ Use Journey Optimizer to create In-app notifications, and configure experience o
 <table style="table-layout:fixed"><tr style="border: 0;">
 <td>
 <a href="inapp-configuration.md">
-<img alt="Validation" src="../assets/do-not-localize/inapp-config.jpg">
+<img alt="Configure the In-app channel" src="../assets/do-not-localize/inapp-config.jpg">
 </a>
 <div>
 <a href="inapp-configuration.md"><strong>Configure the In-app channel</strong></a>
@@ -63,7 +65,7 @@ Use Journey Optimizer to create In-app notifications, and configure experience o
 </td>
 <td>
 <a href="create-in-app.md">
-<img alt="Lead" src="../assets/do-not-localize/inapp-create.jpeg">
+<img alt="Create an In-app message" src="../assets/do-not-localize/inapp-create.jpeg">
 </a>
 <div><a href="create-in-app.md"><strong>Create an In-app message</strong></a>
 </div>
@@ -71,7 +73,7 @@ Use Journey Optimizer to create In-app notifications, and configure experience o
 </td>
 <td>
 <a href="design-in-app.md">
-<img alt="Infrequent" src="../assets/do-not-localize/inapp-design.jpg">
+<img alt="Design your In-app content" src="../assets/do-not-localize/inapp-design.jpg">
 </a>
 <div>
 <a href="design-in-app.md"><strong>Design your In-app content</strong></a>
@@ -79,7 +81,7 @@ Use Journey Optimizer to create In-app notifications, and configure experience o
 <p></td>
 <td>
 <a href="../reports/campaign-global-report-cja-inapp.md">
-<img alt="Validation" src="../assets/do-not-localize/inapp-report.jpg">
+<img alt="Access In-app reports" src="../assets/do-not-localize/inapp-report.jpg">
 </a>
 <div>
 <a href="../reports/campaign-global-report-cja-inapp.md"><strong>Access In-app reports</strong></a>

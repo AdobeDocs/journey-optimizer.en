@@ -74,15 +74,15 @@ In Journey Optimizer, you must configure a custom action for Marketo Engage. Fol
 1. Select **[!UICONTROL Configurations]** in the ADMINISTRATION menu section. 
 1. In the **[!UICONTROL Actions]** section, click **[!UICONTROL Create Action]**. The action configuration pane opens on the right side of the screen.
 1. Enter Name, Description, and select **Adobe Marketo Engage** as **Action type**
-  ![](assets/engage-customaction-creation.png){width="40%"}
+  ![Action configuration pane with Adobe Marketo Engage selected as Action type](assets/engage-customaction-creation.png){width="40%"}
 1. Click the **Edit payload** icon for your **Request** and **Response** payloads.
 1. For both, compose your payload and paste it in the dedicated popup.
-  ![](assets/engage-customaction-payload.png){width="70%"}
+  ![Field configuration popup with the fields of the pasted payload](assets/engage-customaction-payload.png){width="70%"}
 1. Inspect and configure payload values
 
     Note: To pass values dynamically, for each field change **Constant** to **Variable**.
   
-    ![](assets/engage-customaction-payload-fields.png){width="70%"}
+    ![Dropdown to change a payload field from Constant to Variable](assets/engage-customaction-payload-fields.png){width="70%"}
 
 1. Click **Save** in the Field configuration screen, then **Save** your custom action.
 
@@ -92,11 +92,11 @@ In Journey Optimizer, you must configure a custom action for Marketo Engage. Fol
 
 ### Person
 
-![](assets/payload-person.png)
+![Table of JSON attributes for the Marketo Engage Person payload](assets/payload-person.png)
 
 ### CustomObject
 
-![](assets/payload-customobject.png)
+![Table of JSON attributes for the Marketo Engage CustomObject payload](assets/payload-customobject.png)
 
 
 **Payload Example for Person**
@@ -155,6 +155,6 @@ To use it, follow these steps:
 
 1. In the **Request parameters** section, click the **Edit** icon for each of the parameters and select the dynamic values that you have configured in the payload.
 
-  ![](assets/engage-use-canvas.png){width="70%"}
+  ![Request parameters of the Marketo Engage custom action on the journey canvas](assets/engage-use-canvas.png){width="70%"}
 
 {{$include /help/_includes/do-not-localize/action/ai-augmented-marketo-engage.md}}

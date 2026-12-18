@@ -9,7 +9,7 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page introduces the Inbox channel, which keeps marketing messages in one persistent place inside your mobile app or website so users can return to read and act on them at their convenience.
+* **TL;DR:** This page introduces the Inbox channel, which keeps marketing messages in one persistent place inside your mobile app or website so users can return to read and act on them at their convenience. Inbox is available on the web and in iOS and Android apps.
 
 **Intents:**
 
@@ -22,9 +22,9 @@ For complete understanding, this information should be combined with the documen
 
 * **Inbox**: A channel that delivers persistent, low-friction messages in one place inside your mobile app or website *(product-specific)*
 * **Persistent messaging**: Content stays in the inbox until you remove it or it expires, so users can return to it after closing a notification or leaving the app *(product-specific)*
-* **Centralized location**: A single mailbox in your app or site for relevant marketing messages *(product-specific)*
+* **Centralized location**: A single inbox in your app or site for relevant marketing messages *(product-specific)*
 * **Flexible implementation**: Use the ready-made inbox container or tailor the experience in your own UI *(product-specific)*
-* **Read-Status**: Messages can be marked as read or unread on the device where they are opened *(product-specific)*
+* **Read status**: Messages can be marked as read or unread on the device where they are opened *(product-specific)*
 
 **Guardrails:**
 
@@ -40,14 +40,14 @@ For complete understanding, this information should be combined with the documen
 **FAQ:**
 
 * **Q: How does Inbox differ from in-app and push?** — In-app and push can disappear after a swipe or tap, while Inbox keeps messages available so people can open, read, and act on them when it suits them.
-* **Q: What does Inbox build on?** — It builds on the Content Cards channel and adds persistent messaging, a centralized location, flexible implementation, and read-status.
+* **Q: What does Inbox build on?** — It builds on the Content Cards channel and adds persistent messaging, a centralized location, flexible implementation, and read status.
 * **Q: What are the quick start steps?** — Configure Adobe Journey Optimizer, create your Inbox, design your Inbox, then create your Content card and link it to your Inbox.
 * **Q: Can messages be marked as read or unread?** — Yes; messages can be marked as read or unread on the device where they are opened.
 * **Q: What are the iOS requirements for implementing Inbox?** — iOS 15 or newer, Xcode 15 or newer, and Swift 5.1 or newer with the Adobe Experience Platform Mobile SDK.
 
 **Personas:**
 
-* **marketer:** Can configure an Inbox channel configuration under Channel configurations, then create a campaign using the Content card action with Inbox as the delivery location. Can design the Inbox using templates and list or expanded layouts, then create a Content card and link it to the Inbox. The page states that Inbox builds on the Content Cards channel and keeps messages until removed or expired. Where: "Quick start guide".
+* **marketer:** Can configure an Inbox channel configuration under Channel configurations, then create a campaign and choose Inbox. Can design the Inbox by choosing a list or carousel layout and configuring the unread and empty states, then create a Content card and link it to the Inbox. The page states that Inbox builds on the Content Cards channel and keeps messages until removed or expired. Where: "Quick start guide".
 
 **Onboarding:**
 

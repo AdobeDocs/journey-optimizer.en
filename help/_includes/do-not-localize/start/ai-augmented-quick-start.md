@@ -74,7 +74,7 @@ For complete understanding, this information should be combined with the documen
 * For the Developer guide: [Get started for developers](/help/using/start/path/developer.md)
 * For the Marketer guide: [Get started for marketers](/help/using/start/path/marketer.md)
 * For practical examples and implementation patterns: [Journey Use Cases Library](/help/using/building-journeys/jo-use-cases.md)
-* To learn about AI, send-time optimization, and content generation: [AI & Intelligent Features](/help/using/start/ai-features.md)
+* To learn how to access Coworker and which skills it offers: [Coworker](/help/using/start/coworker.md)
 * To navigate Journey Optimizer: [User Interface Guide](/help/using/start/user-interface.md)
 * For the latest features, improvements, and fixes: [Release Notes](/help/using/rn/release-notes.md)
 * To track recent documentation changes: [Documentation Updates](/help/using/rn/documentation-updates.md)

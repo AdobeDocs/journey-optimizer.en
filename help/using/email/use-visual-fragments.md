@@ -62,7 +62,7 @@ To use a fragment in an email, follow the steps below.
 
 1. Select the **[!UICONTROL Fragments]** icon from the left rail.
 
-    ![](assets/fragments-in-designer.png)
+    ![Fragments pane opened from the left rail of the Email Designer](assets/fragments-in-designer.png)
 
 1. The list of all visual fragments created on the current sandbox is displayed. They are sorted by creation date: recently added visual fragments are shown first in the list. You can:
 
@@ -77,7 +77,7 @@ To use a fragment in an email, follow the steps below.
 
 1. Drag and drop any fragment from the list into the area where you want to insert it.
 
-    ![](assets/fragment-insert.png)
+    ![Fragment dragged from the Fragments pane into the email content](assets/fragment-insert.png)
 
     >[!CAUTION]
     >
@@ -87,7 +87,7 @@ To use a fragment in an email, follow the steps below.
 
 1. Select the fragment to display the corresponding pane on the right. From there, you can delete the fragment from your content, or duplicate it. You can also perform these actions directly from the contextual menu that displays on top of the fragment.
 
-    ![](assets/fragment-right-pane.png)
+    ![Fragment pane displayed on the right of the Email Designer canvas](assets/fragment-right-pane.png)
 
 1. From the **[!UICONTROL Settings]** tab, you can:
 
@@ -147,11 +147,11 @@ To customize editable fields in a fragment used in an email, follow these steps.
 
     In the example below, the image source and alt text can be edited, as well as the "Title"/"Subtitle" fields and the "More info" button URL.
 
-    ![](assets/fragment-editable-fields.png)
+    ![Editable fields of a fragment in the Settings tab](assets/fragment-editable-fields.png)
 
 1. Hover over any editable field in the central canvas. The field highlights in green and a pencil icon appears when clicking on the text it contains.
 
-    ![](assets/fragment-editable-field-selected.png){width="80%" align="center"}
+    ![Editable text field highlighted in green on the Email Designer canvas](assets/fragment-editable-field-selected.png){width="80%" align="center"}
 
 1. Edit the field text inline directly on the central Email Designer canvas.
 
@@ -187,7 +187,7 @@ To break inheritance, follow the steps below:
 
 1. Click the unlock icon from the contextual toolbar.
 
-    ![](assets/fragment-break-inheritance.png)
+    ![Unlock icon used to break fragment inheritance](assets/fragment-break-inheritance.png)
 
 1. That fragment becomes a standalone element that is not linked anymore to the original fragment. Edit it as any other content component in your content. [Learn more](content-components.md)
 
@@ -195,7 +195,7 @@ To break inheritance, follow the steps below:
 
 If the fragment was locked by its author, the unlock icon is greyed out and cannot be used to break inheritance.
 
-![](assets/fragment-locked.png)
+![Locked fragment with the unlock icon greyed out and a locked message](assets/fragment-locked.png)
 
 Locked fragments remain synchronized everywhere they appear, preventing local edits that could break brand standards or compliance requirements.
 

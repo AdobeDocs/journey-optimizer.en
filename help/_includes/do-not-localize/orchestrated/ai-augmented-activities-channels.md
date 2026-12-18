@@ -37,7 +37,7 @@ For complete understanding, this information should be combined with the documen
 
 **Guardrails:**
 
-* Supported channels in Orchestrated campaigns: only Mobile message, Push, Email, and Direct mail channels are supported (hard limit). Note: the page's contextual help also describes a Line activity and a Custom channel activity for Orchestrated campaigns, so this guardrail and that description are in conflict in the source page.
+* Supported channels in Orchestrated campaigns: only Mobile message, Push, Email, LINE, Custom channels and Direct mail channels are supported (hard limit).
 * The target audience of a channel activity is not available to the activities that follow it, so each channel activity must be preceded by a Build audience or Read audience activity that defines the audience it sends to. This differs from Adobe Campaign workflows, where several messages can be chained in a single workflow.
 * Channel activities limit: an Orchestrated campaign supports a maximum of 10 channel activities (Email, Mobile message, Push, or Direct mail) (hard limit). Only channel activities count toward this limit; targeting and flow control activities do not.
 * Exceeding the channel activities limit when saving or publishing causes the operation to fail.
@@ -69,7 +69,7 @@ For complete understanding, this information should be combined with the documen
 
 **FAQ:**
 
-* **Q: Which channels are supported in Orchestrated campaigns?** — The Guardrails and limitations section states that only Mobile message, Push, Email, and Direct mail are supported; the page's contextual help also documents Line and Custom channel activities for Orchestrated campaigns.
+* **Q: Which channels are supported in Orchestrated campaigns?** — The Guardrails and limitations section states that only Mobile message, Push, Email, LINE, Custom channels and Direct mail are supported.
 * **Q: How many channel activities can an Orchestrated campaign contain?** — A maximum of 10 channel activities (Email, Mobile message, Push, or Direct mail); targeting and flow control activities do not count toward this limit.
 * **Q: Can I add a channel activity right after another channel activity?** — Not directly. The target audience of a channel activity is not available to the activities that follow it, so add a Build audience or Read audience activity before each channel activity.
 * **Q: What is the difference between Marketing and Transactional categories?** — Marketing requires opt-in and applies business rules; Transactional does not require opt-in and bypasses business rules.
@@ -114,7 +114,7 @@ For complete understanding, this information should be combined with the documen
 
 **Personas:**
 
-* **marketer:** Can add a channel activity to an Orchestrated campaign canvas, choosing Email, Mobile message, Push, Direct mail, or Line. Can set the Category field to Marketing or Transactional, then select a Target dimension for the delivery in the Target section. The page states that transactional messages do not require opt-in and bypass business rules. Where: "Add a channel activity and define its properties".
+* **marketer:** Can add a channel activity to an Orchestrated campaign canvas, choosing Email, Mobile message, Push, Direct mail, LINE, or a custom channel. Can set the Category field to Marketing or Transactional, then select a Target dimension for the delivery in the Target section. The page states that transactional messages do not require opt-in and bypass business rules. Where: "Add a channel activity and define its properties".
 
 **Onboarding:**
 

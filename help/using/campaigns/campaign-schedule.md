@@ -51,14 +51,14 @@ By default, Action campaigns start once they are activated manually, and end as 
 
 When scheduling campaigns in [!DNL Adobe Journey Optimizer], ensure your start date/time aligns with the desired first delivery. For recurring campaigns, if the initial scheduled time has already passed, the campaigns will roll over to the next available time slot according to their recurrence rules.
 
-![](assets/campaign-start.png)
+![Campaign start section of the Schedule tab with a specific date and time](assets/campaign-start.png)
 
 ## Send at recipient's local time {#profile-timezone}
 
 >[!CONTEXTUALHELP]
 >id="ajo_campaigns_schedule_profile_timezone"
 >title="Use profile timezone"
->abstract="Send messages based on each recipient's profile timezone. All recipients will receive the message at the same local time, regardless of their geographic location. The system uses the "timeZone" field from Adobe Experience Platform profiles, with the campaign creator's timezone as fallback."
+>abstract="Send messages based on each recipient's profile timezone. All recipients will receive the message at the same local time, regardless of their geographic location. The system uses the `timeZone` field from Adobe Experience Platform profiles, with the campaign creator's timezone as fallback."
 
 When scheduling a campaign for a specific date and time, you can choose to send messages based on each recipient's profile timezone. This ensures that all recipients receive the message at the same local time, regardless of their geographic location.
 
@@ -74,7 +74,7 @@ To enable profile timezone scheduling:
 
 1. Enable the **[!UICONTROL Use profile timezone]** option.
 
-   ![](assets/campaign-profile-timezone.png)
+   ![Use profile timezone option in the Campaign start section of the Schedule tab](assets/campaign-profile-timezone.png)
 
 **How it works:**
 
@@ -92,7 +92,7 @@ For IANA naming, the identifiers are case-sensitive and must match the official 
 
 For **Email**, **Mobile message**, and **Push notification** actions, you can define a frequency at which the campaign's message should be sent. To do this, use the **[!UICONTROL Action triggers]** options in the **[!UICONTROL Schedule]** tab to specify if the campaign should be executed daily, weekly, or monthly.
 
-![](assets/campaign-frequency.png)
+![Action triggers section in the Schedule tab with a weekly frequency](assets/campaign-frequency.png)
 
 >[!NOTE]
 >
@@ -102,7 +102,7 @@ For **Email**, **Mobile message**, and **Push notification** actions, you can de
 
 The **[!UICONTROL Campaign end]** section allows you to specify when a campaign should stop being executed. Outside of the specified dates, the campaign will not be executed.
 
-![](assets/campaign-end.png)
+![Campaign end section of the Schedule tab with After number of occurrences selected](assets/campaign-end.png)
 
 ## Set rate control
 
@@ -115,7 +115,7 @@ To set rate control, enable the **[!UICONTROL Throttle delivery]** option in the
 * Minimum delivery rate supported: 1 per second.
 * Maximum delivery rate supported: 2000 per second when the "Throttle delivery" option is enabled.
 
-![](assets/throttling-rate-control.png)
+![Delivery settings section of the Schedule tab with Throttle delivery enabled](assets/throttling-rate-control.png)
 
 >[!IMPORTANT]
 >

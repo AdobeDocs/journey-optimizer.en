@@ -224,7 +224,7 @@ Timeout settings control how long a journey waits for activity execution and how
 
 When editing an action or condition activity, you can define an alternative path in case of error or timeout. If the processing of the activity interrogating a third-party system exceeds the timeout duration defined in the **[!UICONTROL Custom Action / Data Source timeout]** field of the journey's properties, the second path will be chosen to perform a potential fallback action.
 
-![](assets/journey-properties-timeout.png)
+![Custom action/ Data source timeout field in the journey properties pane](assets/journey-properties-timeout.png)
 
 The default value is 30 seconds. Recommended values are between 1 and 30 seconds.
 
@@ -245,7 +245,7 @@ By default, journey events impacted by a service interruption may be retried for
 
 For time-sensitive journeys, enable **[!UICONTROL Set internal error recovery timeout]** to control the replay window yourself instead of using the default 72-hour window and define how long Journey Optimizer retries impacted events, from 0 to 72 hours.
 
-![](assets/journey-properties-event-recovery.png)
+![Set internal error recovery timeout section in the journey properties pane](assets/journey-properties-event-recovery.png)
 
 Use a shorter recovery window only when replaying delayed events would no longer be relevant for the journey experience.
 
@@ -264,132 +264,6 @@ This global timeout stops the progress of individuals in the journey **91 days**
 Due to the 91-day journey timeout, when journey reentrance is not allowed, we cannot make sure the reentrance blocking will work more than 91 days. Indeed, as we remove all information about persons who entered the journey 91 days after they enter, we cannot know the person entered previously, more than 91 days ago.
 
 An individual can enter a wait activity only if he or she has enough time left in the journey to complete the wait duration before the 91 days journey timeout. See [this page](../building-journeys/wait-activity.md).
-
-## Time-to-Live (TTL) and data retention FAQ {#timeout-faq}
-
-Starting [!DNL Adobe Journey Optimizer] June 2024 release, the journey global timeout has moved from 30 to 91 days. Impacts are listed in the FAQ below:
-
-**For Unitary Journeys**
-
-<table style="table-layout:auto">
-  <tr style="border: 1;">
-    <td>
-      <p>What happens to journey published after the TTL extension rolled out?</p>
-    </td>
-    <td>
-      <p>Profiles entering the new journey will automatically have a TTL of 91 days.</p>
-    </td>
-  </tr>
-  <tr style="border: 1;">
-    <td>
-      <p>What happens to a profile entering a journey that was published before the TTL extension launch?</p>
-    </td>
-    <td>
-      <p>The profile will have a TTL of 30 days (7 days for HIPAA), consistent with the time the journey was originally published.</p>
-    </td>
-  </tr>
-  <tr style="border: 1;">
-    <td>
-      <p>What happens to a profile which have already entered a journey when the TTL extension is launched?</p>
-    </td>
-    <td>
-      <p>The profile will retain a TTL of 30 days (7 days for HIPAA), as per the original publication time of the journey.</p>
-    </td>
-  </tr>
-  <tr style="border: 1;">
-    <td>
-      <p>What happens to a profile in a previous journey version that is republished after the TTL extension launch?</p>
-    </td>
-    <td>
-      <p>The profile will maintain a TTL of 30 days (7 days for HIPAA), aligned with the original journey version's publication time.</p>
-    </td>
-  </tr>
-  <tr style="border: 1;">
-    <td>
-      <p>What happens to a new profile entering a republished journey version after the TTL extension launch?</p>
-    </td>
-    <td>
-      <p>The profile will have a TTL of 91 days, matching the TTL of the newly republished journey version.</p>
-    </td>
-  </tr>
-</table>
-
-**For Segment Trigger Journeys**
-
-<table style="table-layout:auto">
-  <tr style="border: 1;">
-    <td>
-      <p>What happens to new one-time journeys published after the TTL extension?</p>
-    </td>
-    <td>
-      <p>Profiles entering the new journey will have a TTL of 91 days automatically.</p>
-    </td>
-  </tr>
-  <tr style="border: 1;">
-    <td>
-      <p>What happens to new recurring journeys without forced reentrance published after the TTL extension?</p>
-    </td>
-    <td>
-      <p>Profiles entering the new journey will have a TTL of 91 days automatically.</p>
-    </td>
-  </tr>
-  <tr style="border: 1;">
-    <td>
-      <p>What happens to new recurring journeys with forced reentrance published after the TTL extension?</p>
-    </td>
-    <td>
-      <p>Profiles entering the new journey will have a TTL equal to the recurrence period. For example, if the journey runs daily, the TTL will be 1 day.</p>
-    </td>
-  </tr>
-  <tr style="border: 1;">
-    <td>
-      <p>What happens to a profile entering a journey that was published before the TTL extension launch?</p>
-    </td>
-    <td>
-      <p>The profile will have a TTL of 30 days (7 days for HIPAA), consistent with the original publication time. For recurring journeys with forced reentrance, the TTL will match the recurrence period.</p>
-    </td>
-  </tr>
-  <tr style="border: 1;">
-    <td>
-      <p>What happens to a profile running through a journey when the TTL extension is launched?</p>
-    </td>
-    <td>
-      <p>The profile will retain a TTL of 30 days (7 days for HIPAA), as per the original publication time of the journey. For recurring journeys with forced reentrance, the TTL will match the recurrence period.</p>
-    </td>
-  </tr>
-  <tr style="border: 1;">
-    <td>
-      <p>What happens to a running profile in a previous journey version that is republished after the TTL extension launch?</p>
-    </td>
-    <td>
-      <p>The profile will maintain a TTL of 30 days (7 days for HIPAA), aligned with the original journey version's publication time. For recurring journeys with forced reentrance, the TTL will match the recurrence period.</p>
-    </td>
-  </tr>
-  <tr style="border: 1;">
-    <td>
-      <p>What happens to a new profile entering a republished journey version after the TTL extension launch?</p>
-    </td>
-    <td>
-      <p>The profile will have a TTL of 91 days, matching the TTL of the newly republished journey version. For recurring journeys with forced reentrance, the TTL will match the recurrence period.</p>
-    </td>
-  </tr>
-  <tr style="border: 1;">
-    <td>
-      <p>Will my always-on recurring Read Audience journey stop after 91 days?</p>
-    </td>
-    <td>
-      <p>No. A recurring Read Audience journey with no end date remains <strong>Live</strong> as long as it is published. It moves to <strong>Finished</strong> status only 91 days after the execution of its <strong>last occurrence</strong>. The 91-day global timeout applies to individual profiles flowing through the journey (maximum active duration per profile), not to the journey's Live status.</p>
-    </td>
-  </tr>
-  <tr style="border: 1;">
-    <td>
-      <p>What is the difference between the 91-day journey timeout and the 91-day reporting window?</p>
-    </td>
-    <td>
-      <p>These are two separate concepts. The <strong>journey global timeout</strong> (91 days) is the maximum time an individual profile can remain active within a journey — after 91 days, the profile is exited and its data deleted. The <strong>reporting window</strong> (approximately 91 days) is a display limit in the UI: performance data older than ~91 days is no longer visible in reporting, but the journey itself continues to run and new profiles continue to enter.</p>
-    </td>
-  </tr>
-</table>
 
 ## Merge policy {#merge-policies}
 
@@ -547,7 +421,7 @@ To configure a holdout for your journey:
 
 1. Enter the **[!UICONTROL Holdout percentage]**: the share of your audience that will be excluded from entering the journey.
 
-    ![](assets/performance-measurement.png)
+    ![Performance measurement section in journey properties with holdout enabled](assets/performance-measurement.png)
 
     *In this example, 50% of the audience will be assigned to the holdout group and will not be entering the journey. For the rest of the audience, the journey will run as normal and the Email Opens (AJO) metric will be used by Customer Journey Analytics to measure the lift.*
 
@@ -581,7 +455,11 @@ It depends on the journey type: [Read audience](read-audience.md) and [Audience 
 
 **What is the difference between the 91-day journey timeout and the 91-day reporting window?**
 
-These are separate concepts. The **[journey global timeout](#global_timeout)** (91 days) is the maximum time an individual profile can remain active in a journey, after which the profile exits and its data is deleted. The **reporting window** (approximately 91 days) is a UI display limit: performance data older than ~91 days is no longer visible, but the journey keeps running and new profiles keep entering. For TTL and data retention details, see the [Time-to-Live (TTL) and data retention FAQ](#timeout-faq).
+These are separate concepts. The **[journey global timeout](#global_timeout)** (91 days) is the maximum time an individual profile can remain active in a journey, after which the profile exits and its data is deleted. The **reporting window** (approximately 91 days) is a UI display limit: performance data older than ~91 days is no longer visible, but the journey keeps running and new profiles keep entering.
+
+**Will my always-on recurring Read Audience journey stop after 91 days?**
+
+No. A recurring Read Audience journey with no end date remains **Live** as long as it is published. It moves to **Finished** status only 91 days after the execution of its **last occurrence**. The 91-day global timeout applies to individual profiles flowing through the journey (maximum active duration per profile), not to the journey's Live status.
 
 ## Related topics {#related-topics}
 

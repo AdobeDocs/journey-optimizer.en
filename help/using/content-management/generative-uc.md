@@ -286,7 +286,7 @@ The **[!UICONTROL Mode]** option under **[!UICONTROL Image settings]** controls 
       Choose a folder from your Digital Asset Management library to set your DAM path.
     * **[!UICONTROL Creative]** (default): AI creates images with generative AI and does not pull images directly from your Digital Asset Management library.
 
-    ![](assets/image-mode-3.png)
+    ![Asset selection mode and DAM path in the Image settings menu](assets/image-mode-3.png)
 
 1. Click **[!UICONTROL Generate]** and browse the **[!UICONTROL Variation suggestions]** to find the desired Asset.
 
@@ -294,10 +294,12 @@ The **[!UICONTROL Mode]** option under **[!UICONTROL Image settings]** controls 
 
 1. If the image is coming from your library, click the **[!UICONTROL Image options]** to browse through your other relevant assets.
 
-    ![](assets/image-mode-1.png)
+    ![Variation in the Generate Email dialog with the Image options button](assets/image-mode-1.png)
 
 1. Click **[!UICONTROL Apply]** to change your asset.
 
 1. If AI does not find a matching image in your Digital Asset Management library, the variation shows a placeholder image. Add reference content or upload an image manually, then generate again.
 
-    ![](assets/image-mode-2.png)
+    ![Variation with a No Image Available placeholder in the Generate Email dialog](assets/image-mode-2.png)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-generative-uc.md}}

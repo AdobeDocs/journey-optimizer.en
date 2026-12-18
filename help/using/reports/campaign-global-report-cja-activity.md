@@ -47,13 +47,13 @@ topic_v2:
 
 You can access your Live activity campaign report by clicking the **[!UICONTROL Reports]** button from your campaign, then selecting **[!UICONTROL View all time report]**. [Learn more](report-gs-cja.md)
 
-![](assets/report-access.png)
+![Reports button menu with View all time report in the campaign top bar](assets/report-access.png)
 
 >[!ENDSHADEBOX]
 
 ## Sending Statistics {#sending-statistics-mobile}
 
-![](assets/sending-statistics-mobile-live.png)
+![Sending Statistics table of the Live activity campaign report](assets/sending-statistics-mobile-live.png)
 
 The **[!UICONTROL Sending Statistics]** table provides a detailed overview of key metrics related to your Live activity campaign. It displays essential information such as the size of the targeted audience and the number of live activities successfully delivered, helping you assess the overall reach and performance of your live activity.
 
@@ -79,7 +79,7 @@ The reporting differs depending on whether you are using Transactional or Market
 
 ### Transactional Live activity
 
-![](assets/activity-lifecycle.png)
+![Live activity lifecycle table for Transactional campaigns](assets/activity-lifecycle.png)
 
 For Transactional campaigns, the Live activity campaign report shows all lifecycle events including remote starts, local starts, updates, and ends.
 
@@ -99,7 +99,7 @@ For Transactional campaigns, the Live activity campaign report shows all lifecyc
 
 ### Marketing Live activity
 
-![](assets/activity-lifecycle-broadcast.png)
+![Live Activity Lifecycle table for Marketing campaigns](assets/activity-lifecycle-broadcast.png)
 
 Marketing campaigns use Live activity for broadcast use cases, sending updates to multiple devices simultaneously.
 
@@ -148,13 +148,13 @@ GET /im/executions/audience/{executionId}
 
 ## Error reasons {#error-reasons}
 
-![](assets/error-reasons-activity.png)
+![Error Reasons table of the Live activity campaign report](assets/error-reasons-activity.png)
 
 The **[!UICONTROL Error Reasons]** table allows you to identify the specific errors that occurred during the sending process of your Live activity, facilitating a thorough analysis of any issues encountered.
 
 ## Excluded reasons {#excluded-reasons}
 
-![](assets/excluded-activity.png)
+![Excluded Reasons table of the Live activity campaign report](assets/excluded-activity.png)
 
 The **[!UICONTROL Excluded Reasons]** table visually depicts the diverse factors that led to the exclusion of user profiles from the targeted audience, preventing them from receiving your Live activity.
 

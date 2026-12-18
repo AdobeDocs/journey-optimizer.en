@@ -43,7 +43,7 @@ topic_v2:
 
 1. Access the **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]** menu, then click **[!UICONTROL Create channel configuration]**.
 
-    ![](assets/line-config-1.png)
+    ![Create channel configuration button in the Channel configurations list](assets/line-config-1.png)
 
 1. Enter a name and a description (optional) for the configuration, then select the channel to configure.
 
@@ -55,7 +55,7 @@ topic_v2:
 
 1. Select **LINE** channel.
 
-    ![](assets/line-config-2.png)
+    ![Select channel field with LINE selected in Create channel configuration](assets/line-config-2.png)
 
 1. Select **[!UICONTROL Marketing action]**(s) to associate consent policies to the messages using this configuration. All consent policies associated with the marketing action are leveraged in order to respect the preferences of your customers. [Learn more](../action/consent.md#surface-marketing-actions)
 
@@ -68,7 +68,7 @@ topic_v2:
 
     Reach out to your Adobe representative to set up your **[!UICONTROL Channel settings]**.
 
-    ![](assets/line-config-2.png)
+    ![LINE Settings section of the Create channel configuration screen](assets/line-config-2.png)
 
 1. Select your **[!UICONTROL LINE user ID]** you want to map. This is the identifier used to link messages to individual users within your LINE channel.
 

@@ -75,15 +75,15 @@ To create a subscription list, follow the steps below.
 
 1. To access the subscription lists, select **[!UICONTROL Customer]** > **[!UICONTROL Subscription list]**.
 
-    ![](assets/lp_subscription-lists.png)
+    ![Subscription lists page in the Customer menu](assets/lp_subscription-lists.png)
 
 1. Select the **[!UICONTROL Create subscription list]** button.
 
-    ![](assets/lp_create-subscription-list.png)
+    ![Subscription lists page with the Create subscription list button](assets/lp_create-subscription-list.png)
 
 1. Add a title and a description. These fields are mandatory.
 
-    ![](assets/lp_subscription-list-name.png)
+    ![Create subscription list screen with Title and Description filled in](assets/lp_subscription-list-name.png)
 
     >[!CAUTION]
     >
@@ -91,7 +91,7 @@ To create a subscription list, follow the steps below.
 
 1. You can define a start date and end date.
 
-    ![](assets/lp_subscription-list-dates.png)
+    ![Create subscription list screen with the Date range calendar open](assets/lp_subscription-list-dates.png)
 
 1. Select or create Adobe Experience Platform tags from the **[!UICONTROL Tags]** field to categorize your landing page for improved search. [Learn more](../start/search-filter-categorize.md#tags)
 
@@ -123,7 +123,7 @@ Learn how to use your subscription list in [this use case](lp-use-cases.md#subsc
 
 The list displays all the subscription lists created. You can filter them based on the creation date or modification date, and their status.
 
-![](assets/lp_subscription-filters.png)
+![Subscription lists page with the filters panel](assets/lp_subscription-filters.png)
 
 The possible statuses are as follows:
 

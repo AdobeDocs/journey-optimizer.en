@@ -64,11 +64,11 @@ To create a new API triggered campaign, follow these steps:
 
         +++
 
-    ![](assets/api-triggered-modal.png)
+    ![Create your campaign dialog with API triggered - Transactional selected](assets/api-triggered-modal.png)
 
 1. In the **[!UICONTROL Properties]** tab, enter a name and a description for your campaign.
 
-    ![](assets/create-campaign-properties.png)
+    ![Properties tab for entering the name and description of a campaign](assets/create-campaign-properties.png)
 
 1. Use the **Tags** field to assign Adobe Experience Platform Unified Tags to your campaign. This allows you to easily classify it and improve search from the campaigns list. [Learn how to work with tags](../start/search-filter-categorize.md#tags).
 

@@ -67,17 +67,17 @@ To assign a **[!UICONTROL Role]**:
 
 1. To assign a role to a user in the [!DNL Permissions] product, navigate to the **[!UICONTROL Roles]** tab and select the desired role.
 
-    ![](assets/do-not-localize/access_control_2.png)
+    ![Roles list in Permissions with the Journey Viewers role to select](assets/do-not-localize/access_control_2.png)
 
 1. From the **[!UICONTROL Users]** tab, click **[!UICONTROL Add user]**.
 
-    ![](assets/do-not-localize/access_control_3.png)
+    ![Users tab of the Journey Viewers role with the Add Users button](assets/do-not-localize/access_control_3.png)
 
 1. Type in your user's name or email address or select the user from the list, and click **[!UICONTROL Save]**.
 
    If the user was not previously created in the [!DNL Admin Console], refer to the [Add users documentation](https://experienceleague.adobe.com/docs/experience-platform/access-control/ui/users.html){target="_blank"}.
 
-    ![](assets/do-not-localize/access_control_4.png)
+    ![Add Users dialog with a user selected and the Save button](assets/do-not-localize/access_control_4.png)
 
 Your user receives an email redirecting them to your instance.
 
@@ -91,24 +91,24 @@ When accessing the instance, your user sees a specific view depending on the ass
 
 For built-in or custom **[!UICONTROL Roles]**, you can decide at any time to add or delete permissions.
 
-In the example below, we want to add **[!UICONTROL Permissions]** related to the **[!UICONTROL Journeys]** resource for users assigned to the Journey viewer **[!UICONTROL Role]**. The users will then be able to publish journeys.
+In the example below, we want to add **[!UICONTROL Permissions]** related to the **[!UICONTROL Journeys]** resource for users assigned to the Journey Viewer **[!UICONTROL Role]**. The users will then be able to publish journeys.
 
 >[!IMPORTANT]
 >
 >Changes made to a built-in or custom role will affect all users assigned to that role.
 
-1. To edit a role in the [!DNL Permissions] product, navigate to the **[!UICONTROL Roles]** tab and select the desired role, here the Journey viewer **[!UICONTROL Role]**.
-    ![](assets/do-not-localize/access_control_5.png)
+1. To edit a role in the [!DNL Permissions] product, navigate to the **[!UICONTROL Roles]** tab and select the desired role, here the Journey Viewer **[!UICONTROL Role]**.
+    ![Roles page with the Journey Viewers role listed](assets/do-not-localize/access_control_5.png)
 
 1. From your **[!UICONTROL Role]** dashboard, click **[!UICONTROL Edit]**.
 
-    ![](assets/do-not-localize/access_control_6.png)
+    ![Edit button on the Journey Viewers role details page](assets/do-not-localize/access_control_6.png)
 
 1. The **[!UICONTROL Resources]** menu displays the list of resources that apply to the **[!UICONTROL Experience Cloud - Platform powered applications]** product. Drag and drop resources to assign permissions.
 
-    From the **[!UICONTROL Journeys]** resource drop-down, we choose here the Publish journey **[!UICONTROL Permission]**.
+    From the **[!UICONTROL Journeys]** resource drop-down, we choose here the Publish journeys **[!UICONTROL Permission]**.
 
-    ![](assets/do-not-localize/access_control_14.png)
+    ![Journeys resource drop-down with the Publish Journeys permission](assets/do-not-localize/access_control_14.png)
 
 1. If needed, under **[!UICONTROL Included Permission Items]**, click the X icon to remove permissions or resources from your role.
 
@@ -126,29 +126,29 @@ In this example, we create a role named **Journeys read-only**, where we grant r
 
 To create our **Journeys read-only** **[!UICONTROL Role]**:
 
-1. To assign a role to a user in the [!DNL Permissions] product, navigate to the **[!UICONTROL Roles]** tab and click **[!UICONTROL Create role]**.
+1. To create a role in the [!DNL Permissions] product, navigate to the **[!UICONTROL Roles]** tab and click **[!UICONTROL Create role]**.
 
-    ![](assets/do-not-localize/access_control_9.png)
+    ![Create role button on the Roles page of Permissions](assets/do-not-localize/access_control_9.png)
 
 1. Add a **[!UICONTROL Name]** and **[!UICONTROL Description]** for your new **[!UICONTROL Role]**. Then, click **[!UICONTROL Confirm]**.
 
-    ![](assets/do-not-localize/access_control_10.png)
+    ![Create new role dialog with a role name and the Confirm button](assets/do-not-localize/access_control_10.png)
 
 1. From the **[!UICONTROL Sandbox]** resource drop-down, choose which sandbox(es) to assign to your **[!UICONTROL Role]**. [Learn more about sandboxes](sandboxes.md).
 
-    ![](assets/do-not-localize/access_control_13.png)
+    ![Sandboxes resource drop-down listing sandboxes to assign to the role](assets/do-not-localize/access_control_13.png)
 
 1. Select from the different resources such as **[!DNL Journeys]**, **[!DNL Segments]**, or **[!DNL Decision management]** available in [!DNL Journey Optimizer] listed in the left-hand menu. 
 
     Here we select the **[!UICONTROL Journeys]** resource.
 
-    ![](assets/do-not-localize/access_control_11.png)
+    ![Journeys resource dragged from the Resources list into the role editor](assets/do-not-localize/access_control_11.png)
 
 1. From the **[!UICONTROL Journeys]** drop-down, select the permissions to assign to your **[!UICONTROL Role]**.
 
     Here we select **[!DNL View journeys]**, **[!DNL View journeys report]**  and **[!DNL View journeys event, data sources, actions]**.
 
-    ![](assets/do-not-localize/access_control_12.png)
+    ![Journeys permissions drop-down with the view permissions selected](assets/do-not-localize/access_control_12.png)
 
 1. When finished, click **[!UICONTROL Save]**.
 

@@ -50,7 +50,7 @@ topic_v2:
 
 This section presents a use case that combines a Read Audience, an event, reaction events and email/push messages.
 
-![Multi-channel journey with Read Audience, first email, Email opened reaction, purchase event, Thank you push and follow-up email](assets/jo-uc1.png)
+![Multi-channel journey with a Read audience, events, reactions, email and push messages](assets/jo-uc1.png)
 
 ## Description of the use case
 

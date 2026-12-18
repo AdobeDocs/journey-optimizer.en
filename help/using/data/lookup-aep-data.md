@@ -110,7 +110,7 @@ The schema associated with your dataset that you wish to enable for lookup must 
 
 +++Example
 
-![](assets/data-lookup-schema.png)
+![Schema details with the Other base class selected](assets/data-lookup-schema.png)
 
 +++
 
@@ -118,7 +118,7 @@ The schema must have a primary identity defined.
 
 +++Example
 
-![](assets/data-lookup-primary.png)
+![Schema field properties with Primary identity checked](assets/data-lookup-primary.png)
 
 +++
 
@@ -126,7 +126,7 @@ If a custom namespace was not yet defined, ensure that the identity is a non-per
 
 +++Example
 
-![](assets/aep-data-namespace.png)
+![Create identity namespace screen with Non-people identifiers selected](assets/aep-data-namespace.png)
 
 +++
 
@@ -134,7 +134,7 @@ If a custom namespace was not yet defined, ensure that the identity is a non-per
 
 In the dataset management user interface, use the toggle to enable the dataset for lookup.  
  
-![](assets/aep-data-enable.png)
+![Enable for lookup toggle in the dataset management interface](assets/aep-data-enable.png)
 
 ### API Method
 
@@ -144,7 +144,7 @@ Follow the directions detailed in [this documentation](https://developer.adobe
 
 * The developer project must have the Adobe Journey Optimizer and Adobe Experience Platform APIs added to their project. 
 
-    ![](assets/aep-data-api.png)
+    ![Developer project with Experience Platform API and Adobe Journey Optimizer added](assets/aep-data-api.png)
 
 * You must have manage datasets permission as part of your role.
 
@@ -181,7 +181,7 @@ Once a dataset has been enabled for lookup, you can review the status of ingesti
 
 This process indicator helps in understanding when new batches of data are available in the lookup service.  
 
-![](assets/aep-data-monitoring.png)
+![Monitoring Journey Optimizer tab with ingestion status of Data lake and Lookup Store](assets/aep-data-monitoring.png)
 
 ## Next steps
 

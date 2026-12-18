@@ -57,17 +57,17 @@ The steps to add dynamic content in expressions are as follows:
 
     You can also create a new rule by selecting **[!UICONTROL Create new]**. [Learn how to create conditions](create-conditions.md)
 
-    ![](assets/conditions-expression.png)
+    ![Conditions menu with the plus button next to a rule in the personalization editor](assets/conditions-expression.png)
 
 1. Add between the `{%if}` and `{%/if}` tags the content that you want to display if the conditional rule is met. You can add as many rules as needed to create several variants of an expression.
 
     In the example below, two variants have been created for a mobile message content, depending on the recipient's preferred language.
 
-    ![](assets/conditions-language-sample.png)
+    ![Message content with English and French variants in the personalization editor](assets/conditions-language-sample.png)
 
 1. Once your content is ready, you can preview different variants using either simulation method: click **[!UICONTROL Simulate content]** to test content variations with sample input data or AI auto-generation, or click **[!UICONTROL Simulate content]**, then select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown to preview with test profiles. [Learn how to test and preview messages](../content-management/preview-test.md)
 
-    ![](assets/conditions-preview.png)
+    ![Preview & test screens showing the message variant for each test profile](assets/conditions-preview.png)
 
 >[!CAUTION]
 >
@@ -95,27 +95,27 @@ The steps to create variants of a content component in the Email Designer are as
 
 1. In the [Email Designer](../email/content-from-scratch.md), select a content component, then click **[!UICONTROL Enable conditional content]**.
 
-    ![](assets/conditions-enable-conditional.png)
+    ![Enable conditional content button in the toolbar of a text component](assets/conditions-enable-conditional.png)
 
 1. The **[!UICONTROL Conditional Content]** pane displays on the left. In this pane, you can create multiple variants of the selected content component using conditions.
     
     Configure your first variant by selecting the **[!UICONTROL Select condition]** button.
 
-    ![](assets/conditions-apply.png)
+    ![Select condition button for a variant in the Conditional Content pane](assets/conditions-apply.png)
 
 1. The conditions library displays. Select the conditional rule to associate to the variant, then click **[!UICONTROL Select]**. In this example, we want to adapt the component text depending on the recipient's preferred language.
 
-    ![](assets/conditions-select.png)
+    ![Select condition dialog with a conditional rule selected from the library](assets/conditions-select.png)
 
     You can also create a new rule by clicking **[!UICONTROL Create new]**. [Learn how to create conditions](create-conditions.md)
 
 1. The conditional rule is associated to the variant. For better readability, rename the variant by selecting the **[!UICONTROL Rename]** action from the More actions icon.
 
-    ![](assets/conditions-rename.png)
+    ![Rename action in the More actions menu of a conditional content variant](assets/conditions-rename.png)
 
 1. Configure how the component should display if the rule is met when sending the message. In this example, we want to display the text in French if it is the recipient's preferred language.
 
-    ![](assets/conditions-design.png)
+    ![French variant of the text component in the Email Designer](assets/conditions-design.png)
 
 1. Add as many variants as needed for the content component. You can switch at any time between the different variants to check how the content component will display depending on the conditional rules.
 
@@ -130,6 +130,6 @@ The steps to create variants of a content component in the Email Designer are as
 
 1. To delete a variant, click the More actions icon next to the desired variant and select **[!UICONTROL Delete]**.
 
-    ![](assets/conditions-delete.png)
+    ![Delete action in the More actions menu of a conditional content variant](assets/conditions-delete.png)
 
 {{$include /help/_includes/do-not-localize/personalization/ai-augmented-dynamic-content.md}}

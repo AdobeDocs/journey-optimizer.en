@@ -69,7 +69,7 @@ Once you have created an email, you can start designing your email content.
 
 1. From the journey or campaign configuration screen, go through the **[!UICONTROL Edit content]** screen to access the Email Designer. [Learn more](create-email.md#define-email-content)
 
-    ![](assets/email_designer_edit_email_body.png)
+    ![Edit email body button on the Edit content screen](assets/email_designer_edit_email_body.png)
 
 1. On the Email Designer home page, choose how you want to design your email from the following options:
 
@@ -87,7 +87,7 @@ Once you have created an email, you can start designing your email content.
 
     * **Select an existing content** from a list of built-in or custom templates. Learn how to work with email templates in [this section](../email/use-email-templates.md).
 
-    ![](assets/email_designer_create_options.png)
+    ![Create your email screen with design options and sample templates](assets/email_designer_create_options.png)
 
 1. Once your email content has been defined and personalized, you can verify your email content with **automated content checks** to catch HTML and CSS issues — such as unsupported tags, empty divs, and size limit violations — directly in the authoring panel, before sending. [Learn more](content-check.md)
 
@@ -99,11 +99,11 @@ Once you have created an email, you can start designing your email content.
 
 1. You can also validate your content quality to identify potential issues with readability, content cohesiveness, and effectiveness. [Learn more about content quality validation](../content-management/brands-score.md#validate-quality)
 
-    ![](../content-management/assets/brand-score-7.png)
+    ![Content quality pane with the alignment score in the Email Designer](../content-management/assets/brand-score-7.png)
 
 1. Finally, you can export your content for validation or for later use. Click **[!UICONTROL Export HTML]** to save on your computer a zip file which will include your HTML and assets.
 
-   ![](assets/email_designer_export.png)
+   ![Export HTML option in the More menu of the Email Designer](assets/email_designer_export.png)
 
 ## Email design best practices {#best-practices}
 
@@ -167,6 +167,7 @@ Outlook has a number of rendering quirks that can affect your email layout if no
 * Include Alt text on all images. This prevents display and security issues when images are blocked.
 * Apply borders to table cells, not to the table element itself. If a border is not rendering as expected, move it from the `<table>` to the `<td>`.
 * Avoid rounded corners. CSS `border-radius` is not reliably supported in Outlook — square corners are the safe default.
+* Test with the default components before you add custom code. A generic selector in a custom style tag, such as `p` with `margin: 0 !important`, can make Outlook render the email incorrectly, for example by showing mobile-only content. Custom components can also give inconsistent Outlook output.
 
 For dark mode design considerations, including how to use media queries and Outlook.com-specific image swap techniques, refer to [this page](dark-mode.md).
 

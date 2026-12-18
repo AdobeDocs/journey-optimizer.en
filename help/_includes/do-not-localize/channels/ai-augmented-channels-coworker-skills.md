@@ -9,59 +9,66 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page describes the Coworker skills Channel Operation, to view and inspect your Journey Optimizer channel configurations, and Channel Builder, to create and test a new custom channel, with sample prompts.
+* **TL;DR:** Coworker offers two skills for channels in Adobe Journey Optimizer: Channel Operation to view and inspect existing channel configurations, and Channel Builder to create, test and manage custom outbound channels by chatting with Coworker.
 
 **Intents:**
 
-* List and search channel configurations with Channel Operation, filtering them by name, status (draft, active, archived, deactivated), or channel type.
-* Retrieve the full details of a channel configuration with Channel Operation, including sender and reply-to addresses, subdomains, IP pools, and unsubscribe settings, before using the channel configuration in a journey or campaign.
-* List and inspect the resources referenced by channel configurations with Channel Operation, such as push credentials, email subdomains, IP pools, SMS credentials, and WhatsApp credentials.
-* Get an overview of your channel configurations across all channels with Channel Operation.
-* Create a custom channel with Channel Builder, including its authentication method, sending rate limits (throttling), and the payload that the channel sends to the provider.
-* Test a new custom channel with Channel Builder before using it in a campaign or journey, and list, fetch, update, or delete existing custom channels.
+* List and search channel configurations by name, status or channel type with Channel Operation.
+* Inspect the full details of a channel configuration, such as sender and reply-to addresses, subdomains, IP pools and unsubscribe settings.
+* Review the resources referenced by channel configurations, such as push credentials, email subdomains, IP pools, SMS credentials and WhatsApp credentials.
+* Create a custom channel with Channel Builder through a guided manual setup, from a curl command, or from an API document link.
+* Configure the authentication, throttling and payload of a custom channel, then test it before using it in a campaign or journey.
+* List, fetch, update or delete existing custom channels.
 
 **Glossary:**
 
-* **Coworker** *(product-specific)*: Brings natural-language tools into Adobe Journey Optimizer to help you inspect and set up channels.
-* **Channel Operation** *(product-specific)*: A Coworker skill that lets you view, list, search, and inspect your Journey Optimizer channel configurations (presets) and credentials for standard channels such as email, mobile message, push, direct mail, in-app, and web. It also covers related credentials and resources: push credentials and app IDs, email subdomains, SMS credentials, WhatsApp credentials, file routings, LINE channel settings, and the Live Activity registry.
-* **Channel Builder** *(product-specific)*: A Coworker skill that helps administrators manage custom outbound channels in Journey Optimizer by chatting with Coworker. It guides you through the required setup steps: channel configuration, authentication, throttling, and payload definition.
+* **Coworker** *(product-specific)*: brings natural-language tools into Adobe Journey Optimizer to help you inspect and set up channels.
+* **Channel Operation** *(product-specific)*: a Coworker skill to view, list, search and inspect Journey Optimizer channel configurations (presets) and credentials for standard channels such as email, mobile message, push, direct mail, in-app and web. It also covers push credentials and app IDs, email subdomains, SMS credentials, WhatsApp credentials, file routings, LINE channel settings and the Live Activity registry.
+* **Channel Builder** *(product-specific)*: a Coworker skill that helps administrators manage custom outbound channels in Journey Optimizer by chatting with Coworker. It guides you through the required setup steps: channel configuration, authentication, throttling and payload definition.
+* **API document link** *(product-specific)*: an OpenAPI/Swagger spec or an API reference page, used by Channel Builder as a starting point to create a custom channel.
 
 **Guardrails:**
 
-* Channel Operation is read-only. It does not create, update, or delete channel configurations.
+* Channel Operation is read-only. It does not create, update or delete channel configurations.
 * Channel Operation is intended for standard channel configurations (presets). To manage custom outbound channels, use Channel Builder.
-* Channel Builder is intended for custom outbound channels only. To inspect standard channel configurations such as email, mobile message, push, or web, use Channel Operation.
+* Channel Builder is intended for custom outbound channels only. To inspect standard channel configurations such as email, mobile message, push or web, use Channel Operation.
 
 **Prerequisites and permissions:**
 
-* Channel Operation is available to all customers who have access to Coworker.
+* Channel Operation: access to Coworker. Channel Operation is available to all customers who have access to Coworker.
 
 **Terminology:**
 
-* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
-* Canonical name: channel configuration — variants: preset, channel preset
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer.
+* Channel configuration = channel preset (the page writes "channel configurations (presets)" and uses "channel presets" in a sample prompt).
+* Custom channel = custom outbound channel.
+* Mobile message: channel name; variant: SMS (the page keeps SMS for SMS credentials and an SMS provider).
+* Channel configuration status labels used for filtering: draft, active, archived, deactivated.
+* Do not confuse: "Channel Operation" ≠ "Channel Builder": two separate Coworker skills.
 
 **FAQ:**
 
-* **Can Channel Operation create or update channel configurations?** No. Channel Operation is read-only and does not create, update, or delete channel configurations.
-* **Which skill manages custom outbound channels?** Channel Builder. Channel Operation is intended for standard channel configurations (presets).
-* **Who can use Channel Operation?** Channel Operation is available to all customers who have access to Coworker.
-* **Are the Channel Operation tools available through the Journey Optimizer MCP server?** Yes. The same read-only channel configuration tools are also available through the Journey Optimizer MCP server.
-* **How can I create a custom channel with Channel Builder?** Through a guided manual setup, from a curl command, or from an API document link (an OpenAPI/Swagger spec or an API reference page).
-* **What does Coworker do when I test the connection of a custom channel?** Coworker asks which payload scenario to run before it executes the test.
+* **Can Channel Operation change a channel configuration?** No. Channel Operation is read-only: it does not create, update or delete channel configurations.
+* **Are the Channel Operation tools available elsewhere?** The same read-only channel configuration tools are also available through the Journey Optimizer MCP server.
+* **Who can use Channel Operation?** It is available to all customers who have access to Coworker.
+* **How can I start creating a custom channel with Channel Builder?** Through a guided manual setup, from a curl command, or from an API document link (an OpenAPI/Swagger spec or an API reference page).
+* **What happens when I test the connection of a custom channel?** Coworker asks which payload scenario to run before it executes the test.
+* **Who is Channel Builder designed for?** Channel Builder is designed for the administrator persona.
 
 **Examples:**
 
-* Channel Operation sample prompt to list channel configurations: "Show me all my email channel configurations."
-* Channel Operation sample prompt to inspect a channel configuration: "What sender address and reply-to are configured for my marketing email configuration?"
-* Channel Operation sample prompt to review supporting resources: "Which IP pools are used by my email channel configurations?"
-* Channel Builder sample prompt to create a custom channel: "Create a custom channel from this curl command."
-* Channel Builder sample prompt to manage an existing custom channel: "Update the throttling settings of my [channel name] custom channel."
+* Channel Operation, list and search: "What channel presets are available in my sandbox?", "Show me all my email channel configurations.", "Do I have any WhatsApp configurations set up?"
+* Channel Operation, inspect: "What sender address and reply-to are configured for my marketing email configuration?"
+* Channel Operation, supporting resources: "Which IP pools are used by my email channel configurations?"
+* Channel Operation, audit: "Which channel configurations are missing or incomplete?"
+* Channel Builder, create: "Help me create a new custom channel for my SMS provider.", "Create a custom channel from this curl command.", "Create a custom channel from this API reference: [link]."
+* Channel Builder, authentication and payload: "What authentication does my custom channel need?", "Define the payload for my custom channel."
+* Channel Builder, test and manage: "Test my new custom channel.", "List my custom channels.", "Update the throttling settings of my [channel name] custom channel."
 
 **Related pages:**
 
-* For an overview of Coworker skills across Journeys, Loyalty, Content Management, Decisioning, and Channels in Journey Optimizer: [Coworker skills for Journey Optimizer](/help/using/start/ai-features.md#cx-coworker-skills)
-* For the same read-only channel configuration tools as Channel Operation: [Journey Optimizer MCP server](/help/using/integrations/ajo-mcp.md)
+* For an overview of Coworker skills across Journeys, Loyalty, Content Management, Decisioning and Channels in Journey Optimizer: [Coworker skills for Journey Optimizer](/help/using/start/coworker.md#cx-coworker-skills)
+* For the same read-only channel configuration tools through the Journey Optimizer MCP server: [Journey Optimizer MCP server](/help/using/integrations/ajo-mcp.md)
 * To learn more about custom channels: [Get started with custom channels](/help/using/custom-channel/get-started-custom-channel.md)
 * For more details on the manual steps to create a custom channel: [Create a custom channel](/help/using/custom-channel/create-custom-channel.md)
 * For more details on custom channel authentication: [Configure OAuth 2.0 authentication](/help/using/custom-channel/custom-channel-oauth2.md)
@@ -69,13 +76,14 @@ For complete understanding, this information should be combined with the documen
 
 **Personas:**
 
-* **admin:** Can list and search channel configurations with Channel Operation, filtering them by name, status, or channel type. Can retrieve the full details of a channel configuration with Channel Operation, including sender and reply-to addresses, subdomains, IP pools, and unsubscribe settings. Can create a custom channel with Channel Builder, including its authentication method, sending rate limits (throttling), and payload. Can test a new custom channel with Channel Builder, and list, fetch, update, or delete existing custom channels. Where: "Intents".
+* **admin:** Can create, test, update, list, fetch and delete custom outbound channels with Channel Builder, including channel configuration, authentication, throttling and payload definition. The page states that Channel Builder is intended for custom outbound channels only. Where: "Channel Builder".
 
 **Onboarding:**
 
 * **Level:** Beginner
-* **First minimal step:** Use Channel Operation to look up your existing channel configurations and their settings.
+* **First minimal step:** Provide a curl command or an API document link to Coworker, and let it guide you through the custom channel setup.
+* **Next:** For more details on the manual steps to create a custom channel: [Create a custom channel](/help/using/custom-channel/create-custom-channel.md); For more details on testing a custom channel before using it in a campaign or journey: [Test your custom channel experience](/help/using/custom-channel/test-custom-channel.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: aad4c6b0 -->
+<!-- ai-section-version: 1 | source-hash: c323faa7 -->

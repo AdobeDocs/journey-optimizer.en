@@ -64,23 +64,23 @@ To create a channel rule set, follow these steps:
 
 1. Access the **[!UICONTROL Rules sets]** list, then click **[!UICONTROL Create rule set]**.
 
-    ![](assets/rule-sets-create-button.png)
+    ![Rule Sets list with the Create rule set button](assets/rule-sets-create-button.png)
 
 1. Select the rule set where you want to add the capping rule, or create a new rule set:
 
     * To use an existing rule set, select it from the list. Channel capping rules can only be added to rule sets with the "channel" domain. You can check this information in the rule sets lists, in the **[!UICONTROL Domain]** column.
 
-        ![](assets/journey-capping-list.png)
+        ![Rule Sets list with the Domain column](assets/journey-capping-list.png)
 
     * To create the capping rule inside a new rule set, click **[!UICONTROL Create rule set]**, specify a unique name for the rule set and select "Channel" from the **[!UICONTROL Rule Set Domain]** drop-down, then click **[!UICONTROL Save]**.
 
-      ![](assets/rule-sets-create.png)
+      ![Create rule set dialog with the Rule Set Domain drop-down](assets/rule-sets-create.png)
 
 1. In the rule set screen, click the **[!UICONTROL Add Rule]** button and define a unique name for the rule.
 
 1. The **Category** field specifies the category of message the rule applies to. For now, this field is read-only as only the **[!UICONTROL Marketing]** category is available.
 
-   ![](assets/rule-set-channels.png)
+   ![Add Rule dialog for a channel capping rule with Marketing as the Category](assets/rule-set-channels.png)
 
 1. In the **[!UICONTROL Capping count]** field, set the capping for your rule, meaning the maximum number of messages that can be sent to an individual user profile each month, week or day or hour - according to your selection in the following fields.
 
@@ -105,7 +105,7 @@ To create a channel rule set, follow these steps:
 
 1. Select the channel(s) you want to use for this rule: **[!UICONTROL Email]**, **[!UICONTROL Mobile message]**, **[!UICONTROL Push notification]**, **[!UICONTROL Direct mail]**, **[!UICONTROL WhatsApp]**, or any [custom channel](../custom-channel/get-started-custom-channel.md) you have created.
 
-   ![](assets/rule-sets-channels.png)
+   ![Channel field of a capping rule with Push notification and WhatsApp selected](assets/rule-sets-channels.png)
 
    Select several channels if you want to apply capping across all selected channels as a total count.
 
@@ -113,7 +113,7 @@ To create a channel rule set, follow these steps:
 
 1. Click **[!UICONTROL Save]** to confirm the rule creation. Your message is added to the rule set, with the **[!UICONTROL Draft]** status.
 
-   ![](assets/rule-set-rule-created.png)
+   ![Rule set screen with the new capping rule in Draft status](assets/rule-set-rule-created.png)
 
 1. Repeat the steps above to add as many rules as needed to the rule set.
 
@@ -129,7 +129,7 @@ To apply a rule set to a message, follow these steps:
 
 1. Select the rule set you created.
 
-   ![](assets/rule-set-campaign-add-rule-button.png)
+   ![Add Business Rule button and Rule Set selector in the content edition screen](assets/rule-set-campaign-add-rule-button.png)
 
    >[!NOTE]
    >
@@ -141,7 +141,7 @@ To apply a rule set to a message, follow these steps:
 
    This allows for sufficient time to populate the counter values on the profile for the business rule you selected. If you activate the campaign immediately, the rule set counter values will not populate on the profiles of the recipients, and the message will not be counted toward their frequency capping rules for the custom rule sets. In addition, the capping may not work correctly for journeys and campaigns activated immediately and API triggered campaigns.
 
-   ![](assets/rule-set-schedule-campaign.png)
+   ![Campaign start options in the Schedule section of a campaign](assets/rule-set-schedule-campaign.png)
 
 1. You can view the number of profiles excluded from delivery in the [Customer Journey Analytics report](../reports/report-gs-cja.md), and in the [Live report](../reports/live-report.md), where frequency rules will be listed as a possible reason for users excluded from delivery.
 

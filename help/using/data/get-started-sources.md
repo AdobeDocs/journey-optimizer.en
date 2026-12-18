@@ -146,7 +146,7 @@ Once configured, sources run automatically in the background, keeping your custo
 
 ## Learn more {#learn-more}
 
-![](assets/sources-home.png)
+![Sources Catalog tab with the list of source connectors](assets/sources-home.png)
 
 Watch this video to understand source connectors and how to configure them in Journey Optimizer:
 
@@ -164,4 +164,4 @@ Now that you understand what sources are and why they're important:
 * See how to [use imported data in journeys](../building-journeys/journey-gs.md)
 * Review the [Get started with data management](gs-data.md) overview to understand how sources fit into the full data setup for Journey Optimizer
 
-{{$include /help/_includes/do-not-localize/start/ai-augmented-get-started-sources.md}}
+{{$include /help/_includes/do-not-localize/data/ai-augmented-get-started-sources.md}}

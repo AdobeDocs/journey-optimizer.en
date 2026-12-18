@@ -45,7 +45,7 @@ topic_v2:
 
 To configure the message content, navigate to the **[!UICONTROL Content]** tab or click the **[!UICONTROL Edit content]** button.
 
-![](assets/campaign-content.png)
+![Content tab of a campaign for configuring an email message](assets/campaign-content.png)
 
 ## Design the content {#design}
 
@@ -78,7 +78,7 @@ To do this, you need to pass them into the API payload, and add them in your mes
 
 Note that, for now, no contextual attribute is available for use in the left rail menu. Attributes must be typed directly in your personalization expression, with no check being performed by [!DNL Journey Optimizer].
 
-![](assets/api-triggered-context.png)
+![Personalization editor with a contextual attribute typed in the message](assets/api-triggered-context.png)
 
 **Must read**
 
@@ -100,7 +100,7 @@ Once your content is defined, use the **[!UICONTROL Simulate content]** button t
 
 [Learn how to preview and test content](../content-management/preview-test.md). To browse back to the campaign creation screen, click the left arrow.
 
-![](assets/create-campaign-design.png)
+![Left arrow at the top left of the Edit content screen of a campaign](assets/create-campaign-design.png)
 
 ## Next steps {#next}
 

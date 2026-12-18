@@ -48,7 +48,7 @@ level_v2:
 >[!CONTEXTUALHELP]
 >id="ajo_decisioning_offer_tags"
 >title="Collection qualifiers"
->abstract="Associate one or several collection qualifiers to the offer to keep your Offer Library organized and locate offers more easily. Collection qualifiers are created from the "Component" menu."
+>abstract="Associate one or several collection qualifiers to the offer to keep your Offer Library organized and locate offers more easily. Collection qualifiers are created from the **Component** menu."
 
 Associating collection qualifiers (previously known as "tags") to your offers make it easier to keep them organized. For example, you could label your Black Friday offers with the "Black Friday" collection qualifier. You can then use the search functionality in the Offer Library to easily locate all of the offers with that collection qualifier.
 
@@ -58,7 +58,7 @@ Collection qualifiers can also be used to group offers together into offer colle
 
 The list of created collection qualifiers is accessible in the **[!UICONTROL Components]** menu.
 
-![](../assets/tags_list.png)
+![Collection qualifier tab of the Components menu](../assets/tags_list.png)
 
 To create a collection qualifier, follow these steps:
 
@@ -66,11 +66,11 @@ To create a collection qualifier, follow these steps:
 
 1. Specify the collection qualifier's name, then click **[!UICONTROL Save]**.
 
-    ![](../assets/tags_create.png)
+    ![New collection qualifier dialog with the Name field filled in](../assets/tags_create.png)
 
 1. Once the collection qualifier is created, it displays in the list. You can select it to display its properties and edit or suppress it.
 
-    ![](../assets/tags_created.png)
+    ![New collection qualifier selected in the list with its properties panel](../assets/tags_created.png)
 
 ## How-to video {#video}
 

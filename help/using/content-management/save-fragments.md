@@ -62,7 +62,7 @@ To save content from the Email Designer as a fragment, follow these steps:
 
 1. Select **[!UICONTROL Save as fragment]** from the drop-down menu.
 
-    ![](assets/fragment-save-as.png)
+    ![Save as fragment option in the More menu of the Email Designer](assets/fragment-save-as.png)
 
     >[!NOTE]
     >
@@ -70,7 +70,7 @@ To save content from the Email Designer as a fragment, follow these steps:
 
 1. The **[!UICONTROL Save as fragment]** screen displays. There, select the elements you want to include in your fragment, including personalization fields and dynamic content.
 
-    ![](assets/fragment-save-as-screen.png)
+    ![Save as fragment screen with email structures selected](assets/fragment-save-as-screen.png)
 
     >[!CAUTION]
     >
@@ -109,7 +109,7 @@ To save content as an expression fragment, follow the steps below.
 
 1. In the right pane, enter a name and a description for the expression to help users find it more easily.
 
-    ![](assets/expression-fragment-save-as.png)
+    ![Save as Fragment pane for an expression in the Edit Personalization dialog](assets/expression-fragment-save-as.png)
 
 1. Click **[!UICONTROL Save fragment]**.
 

@@ -82,16 +82,16 @@ The following schemas are created:
 * Journey Step Event schema for [!DNL Journey Orchestration] – Journey step event that is tied to a Journey Metadata.
 * Journey schema with Journey Fields for [!DNL Journey Orchestration] – Journey Metadata to describe Journeys.
 
-![](assets/sharing1.png)
+![Schemas list with the Journey Step Event schema and the Journey schema](assets/sharing1.png)
 
-![](assets/sharing2.png)
+![Structure of the Journey Step Event schema for Journey Orchestration](assets/sharing2.png)
 
 The following datasets are passed:
 
 * Journey Step Events
 * Journeys
 
-![](assets/sharing3.png)
+![Datasets list with the Journey Step Events and Journeys datasets](assets/sharing3.png)
 
 The lists of XDM fields passed to Adobe Experience Platform are detailed here:
 

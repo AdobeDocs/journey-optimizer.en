@@ -72,7 +72,7 @@ To create a push notification, follow the steps below:
 
 1. Select **[!UICONTROL Push]** as the action type.
 
-    ![](assets/push_create_1.png)
+    ![Select action type dialog with Push selected](assets/push_create_1.png)
 
 1. Enter a **[!UICONTROL Label]** to identify your action in the journey canvas.
 
@@ -80,7 +80,7 @@ To create a push notification, follow the steps below:
 
 1. You are directed to the **[!UICONTROL Actions]** tab. From there, select or create the push configuration to use. [Learn more](push-configuration.md)
 
-    ![](assets/push_create_2.png)
+    ![Push notification channel configuration field in the journey action Actions tab](assets/push_create_2.png)
 
 1. Additionally:
 
@@ -122,7 +122,7 @@ For more information on how to create, configure and publish a journey, refer to
 
     Learn more about Push configuration for mobile on [this page](push-configuration.md) and for web on [this page](push-configuration-web.md).
 
-    ![](assets/push_create_3.png)
+    ![Push notification channel configuration field in the campaign Actions tab](assets/push_create_3.png)
 
 1. Click **[!UICONTROL Create experiment]** to start configuring your content experiment and create treatments to measure their performance and identify the best option for your target audience. [Learn more](../content-management/content-experiment.md)
 
@@ -178,7 +178,7 @@ Rapid delivery messaging comes with the following requirements:
 
 1. Create a push notification campaign and toggle on the **[!UICONTROL Rapid delivery]** option.
 
-    ![](assets/create-campaign-burst.png)
+    ![Rapid delivery mode toggle turned on in the campaign Actions tab](assets/create-campaign-burst.png)
 
 1. Configure the message content and select the audience to target. [Learn how to create a campaign](#create)
     

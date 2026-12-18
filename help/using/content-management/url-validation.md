@@ -48,11 +48,11 @@ URL validation is available for channel actions in journeys and campaigns across
     * If all URLs are valid, the icon shows a green check mark.
     * If any URLs are invalid, the icon flags it.
     
-        ![](assets/simulate-urls-invalid.png){width=70%}
+        ![URL validation icon flagging 2 invalid URLs on the Simulate screen](assets/simulate-urls-invalid.png){width=70%}
         
         Click the icon to open a pop-up window that lists each invalid URL and the reason why it is invalid.
 
-      ![](assets/simulate-url-validation-failed.png)
+      ![URL validation failed dialog listing each invalid URL and its reason](assets/simulate-url-validation-failed.png)
 
 1. Click **[!UICONTROL Copy]** to copy the list to your clipboard, then paste it into a document or email for review.
 
@@ -60,7 +60,7 @@ URL validation is available for channel actions in journeys and campaigns across
 
 1. Simulate the content again for validation to re-run automatically. Repeat until the icon shows a green check mark.
 
-    ![](assets/simulate-urls-valid.png){width=70%}
+    ![URL validation icon indicating that all URLs are valid](assets/simulate-urls-valid.png){width=70%}
 
 ## How it works {#how-it-works}
 

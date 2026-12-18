@@ -63,13 +63,13 @@ The parameters defined in the corresponding section will be appended to the end 
 
 You can add up to 10 tracking parameters using the **[!UICONTROL Add new parameter]** button.
 
-![](assets/preset-url-tracking.png){width="80%"}
+![URL tracking parameters section with three parameters defined](assets/preset-url-tracking.png){width="80%"}
 
 To configure a URL tracking parameter, you can directly enter the desired values in the **[!UICONTROL Name]** and **[!UICONTROL Value]** fields.
 
 You can also edit each **[!UICONTROL Value]** field using the [personalization editor](../personalization/personalization-build-expressions.md). Click the edition icon to open the editor. From there, you can select the available contextual attributes and/or directly edit the text.
 
-![](assets/preset-url-tracking-editor.png)
+![Personalization editor opened from a URL tracking parameter Value field](assets/preset-url-tracking-editor.png)
 
 The following predefined values are available through the personalization editor:
 
@@ -105,7 +105,7 @@ Below are examples of Adobe Analytics and Google Analytics compatible URLs.
 
 You can dynamically preview the resulting tracking URL. Each time you add, edit or remove a parameter, the preview is automatically updated.
 
-![](assets/preset-url-tracking-preview.png)
+![Preview tracking URL section below the URL tracking parameters](assets/preset-url-tracking-preview.png)
 
 >[!NOTE]
 >

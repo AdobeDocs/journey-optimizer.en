@@ -147,7 +147,7 @@ To add a built-in channel action to your journey using the **[!UICONTROL Action]
       <tr style="border: 0;">
       <td>
       <a href="../email/create-email.md">
-      <img alt="Lead" src="../assets/do-not-localize/email.jpg">
+      <img alt="Create emails" src="../assets/do-not-localize/email.jpg">
       </a>
       <div><a href="../email/create-email.md"><strong>Create emails</strong></a>
 
@@ -156,16 +156,16 @@ To add a built-in channel action to your journey using the **[!UICONTROL Action]
       </td>
       <td>
       <a href="../push/create-push.md">
-      <img alt="Infrequent" src="../assets/do-not-localize/push.jpg">
+      <img alt="Create push notifications" src="../assets/do-not-localize/push.jpg">
       </a>
       <div>
-      <a href="../push/create-push.md"><strong>Create push notifications<strong></a>
+      <a href="../push/create-push.md"><strong>Create push notifications</strong></a>
       </div>
       <p>
       </td>
       <td>
       <a href="../mobile/create-mobile-message.md">
-      <img alt="Validation" src="../assets/do-not-localize/sms.jpg">
+      <img alt="Create Mobile messages (SMS/RCS/MMS)" src="../assets/do-not-localize/sms.jpg">
       </a>
       <div>
       <a href="../mobile/create-mobile-message.md"><strong>Create Mobile messages (SMS/RCS/MMS)</strong></a>
@@ -181,7 +181,7 @@ To add a built-in channel action to your journey using the **[!UICONTROL Action]
       <tr style="border: 0;">
       <td>
       <a href="../in-app/create-in-app.md">
-      <img alt="Lead" src="../assets/do-not-localize/in-app.jpg">
+      <img alt="Create In-app messages" src="../assets/do-not-localize/in-app.jpg">
       </a>
       <div><a href="../in-app/create-in-app.md"><strong>Create In-app messages</strong>
       </div>
@@ -189,7 +189,7 @@ To add a built-in channel action to your journey using the **[!UICONTROL Action]
       </td>
       <td>
       <a href="../web/create-web.md">
-      <img alt="Lead" src="../assets/do-not-localize/web-create.jpg">
+      <img alt="Create web experiences" src="../assets/do-not-localize/web-create.jpg">
       </a>
       <div><a href="../web/create-web.md"><strong>Create web experiences</strong>
       </div>
@@ -197,7 +197,7 @@ To add a built-in channel action to your journey using the **[!UICONTROL Action]
       </td>
       <td>
       <a href="../content-card/create-content-card.md">
-      <img alt="Lead" src="../assets/do-not-localize/sms-config.jpg">
+      <img alt="Create content cards" src="../assets/do-not-localize/sms-config.jpg">
       </a>
       <div><a href="../content-card/create-content-card.md"><strong>Create content cards</strong>
       </div>
@@ -205,10 +205,10 @@ To add a built-in channel action to your journey using the **[!UICONTROL Action]
       </td>
       <td>
       <a href="../code-based/create-code-based.md">
-      <img alt="Infrequent" src="../assets/do-not-localize/web-design.jpg">
+      <img alt="Create code-based experiences" src="../assets/do-not-localize/web-design.jpg">
       </a>
       <div>
-      <a href="../code-based/create-code-based.md"><strong>Create code-based experiences<strong></a>
+      <a href="../code-based/create-code-based.md"><strong>Create code-based experiences</strong></a>
       </div>
       <p>
       </td>

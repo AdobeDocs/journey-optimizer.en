@@ -54,7 +54,7 @@ topic_v2:
 
 A fragment is a reusable component that can be referenced in one or more emails across [!DNL Journey Optimizer] campaigns and journeys. This functionality allows you to prebuild multiple custom content blocks that can be used by marketing users to quickly assemble email contents in an improved design process.
 
-![](../rn/assets/do-not-localize/fragments.gif)
+![Email content assembly from the Fragments pane of the Email Designer](../rn/assets/do-not-localize/fragments.gif)
 
 ➡️ [Learn how to manage, author and use fragments in these videos](#video-fragments)
 
@@ -93,7 +93,7 @@ Two types of fragments are available:
 
 All created fragments are accessible from the **[!UICONTROL Content Management]** > **[!UICONTROL Fragments]**  left menu. [Learn how to manage fragments](../content-management/manage-fragments.md)
 
-![](assets/fragment-list.png)
+![Fragments list opened from the Content Management left menu](assets/fragment-list.png)
 
 ## How-to video {#video-fragments}
 

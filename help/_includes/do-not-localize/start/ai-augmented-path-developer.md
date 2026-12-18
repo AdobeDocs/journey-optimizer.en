@@ -108,6 +108,7 @@ For complete understanding, this information should be combined with the documen
 * For rate limits on external systems: [capping and throttling](/help/using/configuration/external-systems.md)
 * For a custom action use case: [Writing journey events to Experience Platform](/help/using/building-journeys/custom-action-aep.md)
 * To find the API for a task: [Work with Journey Optimizer APIs](/help/using/configuration/ajo-apis.md)
+* To query campaigns, journeys, and offers from Claude Web, Claude Desktop, or Cursor without writing API calls: [Work with AI tools via MCP](/help/using/integrations/ajo-mcp.md)
 * To confirm the API setup: [make your first API call](/help/using/configuration/first-api-call.md)
 * For high-volume API-triggered campaigns: [High Throughput mode](/help/using/campaigns/api-triggered-high-throughput.md)
 * For API-triggered campaigns: [Work with API-triggered campaigns](/help/using/campaigns/api-triggered-campaigns.md)

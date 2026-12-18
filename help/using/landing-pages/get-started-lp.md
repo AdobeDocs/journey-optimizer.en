@@ -87,7 +87,7 @@ Creating and deploying a landing page follows this sequence:
 <table style="table-layout:fixed"><tr style="border: 0;">
 <td>
 <a href="create-lp.md">
-<img alt="Lead" src="../assets/do-not-localize/lp-subscription.jpeg">
+<img alt="Create landing pages" src="../assets/do-not-localize/lp-subscription.jpeg">
 </a>
 <div><a href="create-lp.md"><strong>Create landing pages</strong></a>
 </div>
@@ -95,7 +95,7 @@ Creating and deploying a landing page follows this sequence:
 </td>
 <td>
 <a href="subscription-list.md">
-<img alt="Infrequent" src="../assets/do-not-localize/lp-list.jpg">
+<img alt="Create subscription lists" src="../assets/do-not-localize/lp-list.jpg">
 </a>
 <div>
 <a href="subscription-list.md"><strong>Create subscription lists</strong></a>
@@ -103,7 +103,7 @@ Creating and deploying a landing page follows this sequence:
 <p></td>
 <td>
 <a href="lp-forms.md">
-<img alt="Forms list for landing pages in Journey Optimizer" src="../assets/do-not-localize/lp-design.jpg">
+<img alt="Use forms in your landing pages" src="../assets/do-not-localize/lp-design.jpg">
 </a>
 <div>
 <a href="lp-forms.md"><strong>Use forms in your landing pages</strong></a>
@@ -112,7 +112,7 @@ Creating and deploying a landing page follows this sequence:
 </td>
 <td>
 <a href="../reports/lp-report-live.md">
-<img alt="Validation" src="../assets/do-not-localize/lp-reporting.jpg">
+<img alt="Reporting" src="../assets/do-not-localize/lp-reporting.jpg">
 </a>
 <div>
 <a href="../reports/lp-report-live.md"><strong>Reporting</strong></a>

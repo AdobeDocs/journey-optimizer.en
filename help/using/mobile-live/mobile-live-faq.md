@@ -45,7 +45,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Find answers to common questions about Live activities so you can implement, deliver, and troubleshoot them more confidently across your iOS apps and campaigns.
+**On this page:** Find answers to common questions about Live activities so you can implement, deliver, and troubleshoot them more confidently across your iOS and Android apps and campaigns.
 
 >[!ENDSHADEBOX]
 
@@ -53,14 +53,14 @@ topic_v2:
 
 +++What is the difference between a Live activity and a Push notification?
 
-A Live Update is a persistent, continuously-updating notification (delivery status, live scores, ride/ETA, etc.) that stays on the Lock Screen, in the notification shade, or as a status-bar chip, and refreshes in place without the user reopening the app. A regular push notification is a one-shot alert that disappears once dismissed. 
+A Live activity, called a Live Update on Android, is a persistent, continuously-updating notification (delivery status, live scores, ride/ETA, etc.) that stays on the Lock Screen, in the notification shade, or as a status-bar chip, and refreshes in place without the user reopening the app. A regular push notification is a one-shot alert that disappears once dismissed. 
 
 * **iOS**: Implemented as a Live Activity.
 * **Android**: Implemented as a promoted ongoing notification.
 
 +++
 
-+++How does an Android Live Update relate to an iOS Live Activity?
++++How does an Android Live activity relate to an iOS Live Activity?
 
 They are the same product concept in Journey Optimizer and use the same Headless API and campaign model. iOS renders a system widget, Android renders an ongoing notification from an FCM data message. You author campaigns the same way, only the payload block and the app-side rendering differ.
 +++
@@ -70,7 +70,7 @@ They are the same product concept in Journey Optimizer and use the same Headless
 An iOS app can run multiple Live activity instances simultaneously, including several that use the same `ActivityAttributes` type. There is no developer-imposed limit, but iOS enforces a system-level cap on how many can be active or visible at once.
 
 * **iOS**: Typically supports up to about five concurrent instances per app. Beyond that, the system may stop displaying or terminate older instances to conserve resources. Each instance has a unique `Activity.id`, letting you update or end it individually.
-* **Android**: No equivalent instance cap. Each Android Live Update is an ongoing notification your app manages directly, and a broadcast Android Live Update is a single channel that many devices subscribe to. Limits come from how many notifications you want visible to users and your own tracking, not a hard OS ceiling.
+* **Android**: No equivalent instance cap. Each Android Live activity is an ongoing notification your app manages directly, and a broadcast Android Live activity is a single channel that many devices subscribe to. Limits come from how many notifications you want visible to users and your own tracking, not a hard OS ceiling.
 
 +++
 
@@ -92,32 +92,32 @@ No. Start, update, and end are delivered remotely and work with the app in the b
 
 +++ Which Android versions are supported? 
 
-Native Android Live Updates require Android 16. On earlier Android versions, the same campaign falls back to a standard ongoing notification, which your app posts and updates from the FCM data message. You will also need a Mobile SDK version that supports Android Live Update handling.
+Native Android Live activities require Android 16. On earlier Android versions, the same campaign falls back to a standard ongoing notification, which your app posts and updates from the FCM data message. You will also need a Mobile SDK version that supports Android Live activity handling.
 
 +++
 
 +++How long can a Live activity remain active?
 
-* **iOS**: Apple limits a Live activity to **8 hours of active updates**. After that, the system automatically ends the activity, though it may remain visible in a static state for up to **12 additional hours** before removal. You can also end a Live activity sooner by setting a `dismissalDate` or explicitly calling `activity.end()` in your app.
+* **iOS**: Apple limits a Live activity to **8 hours of active updates**. After that, the system automatically ends the activity, though it may remain visible in a static state for up to **12 additional hours** before removal. You can also end a Live activity sooner by setting a `dismissal-date` or explicitly calling `activity.end()` in your app.
 * **Android**: There is no fixed 8-hour expiry like iOS. An ongoing notification stays active until your app sends an end event or the app/user dismisses it, subject to FCM delivery and device battery/Doze behavior.
 
 +++
 
 +++ What are the rate limits?
 
-Campaigns have a default rate limit of 500 transactional messages per second across all channels, including iOS Live activities. This limit applies to all channels combined, and there is no separate rate limit specifically for iOS Live activities or Android Live updates.
+Campaigns have a default rate limit of 500 transactional messages per second across all channels, including iOS Live activities. This limit applies to all channels combined, and there is no separate rate limit specifically for iOS Live activities or Android Live activities.
 
 +++
 
-+++ Where does an Android Live Update appear?
++++ Where does an Android Live activity appear?
 
-Android has no equivalent to Dynamic Island. Instead, an Android Live Update surfaces in the notification shade, as a status-bar chip, and, on supported devices running the Android 16 progress style, on the Always-On Display. Its appearance is defined by your app's notification, not by a separate widget extension.
+Android has no equivalent to Dynamic Island. Instead, an Android Live activity surfaces in the notification shade, as a status-bar chip, and, on supported devices running the Android 16 progress style, on the Always-On Display. Its appearance is defined by your app's notification, not by a separate widget extension.
 
 +++
 
 +++ Can a single campaign target both iOS and Android?
 
-No. A Live Update channel configuration targets a single platform, so iOS and Android are always set up as separate campaigns, each with its own channel configuration, this applies to both unitary and broadcast. You need to create one campaign for iOS and one for Android.
+No. A Live activity channel configuration targets a single platform, so iOS and Android are always set up as separate campaigns, each with its own channel configuration, this applies to both unitary and broadcast. You need to create one campaign for iOS and one for Android.
 
 +++
 
@@ -125,13 +125,13 @@ No. A Live Update channel configuration targets a single platform, so iOS and An
 
 +++ What do I need to build in the Android app? 
 
-There is no widget extension, this is exclusive to iOS. Instead, you implement an ongoing notification, using the Android 16 promoted/progress style where availablee, plus a service that receives the FCM data message and posts, updates, or cancels the notification. Register Android Live Update handling with the Mobile SDK so tokens are collected and events are tracked.
+There is no widget extension, this is exclusive to iOS. Instead, you implement an ongoing notification, using the Android 16 promoted/progress style where available, plus a service that receives the FCM data message and posts, updates, or cancels the notification. Register Android Live activity handling with the Mobile SDK so tokens are collected and events are tracked.
 
 Requirements:
 
 * Your app must target API level 36.
 * Your Android manifest must declare the `POST_PROMOTED_NOTIFICATION` permission.
-* The Android Live Update notification must use one of the following styles: Standard, BigTextStyle, CallStyle, ProgressStyle, or MetricStyle (Android 37).
+* The Android Live activity notification must use one of the following styles: Standard, BigTextStyle, CallStyle, ProgressStyle, or MetricStyle (Android 37).
 +++
 
 +++Do I need to create a separate widget extension for Live activities?
@@ -143,7 +143,7 @@ Yes. Live activities are displayed through WidgetKit, so you need to create a wi
 
 +++ Do I need a foreground service and notification permission? 
 
-Yes. You need the runtime `POST_NOTIFICATIONS` permission (Android 13+), and, depending on how you keep the notification alive, an appropriately declared service. Refer to the [SDK's Android Live Updates guidance](https://developer.android.com/design/ui/mobile/guides/home-screen/live-updates) for the exact service type and foreground-service requirements.
+Yes. You need the runtime `POST_NOTIFICATIONS` permission (Android 13+), and, depending on how you keep the notification alive, an appropriately declared service. Refer to the [SDK's Android Live activities guidance](https://developer.android.com/design/ui/mobile/guides/home-screen/live-updates) for the exact service type and foreground-service requirements.
 +++
 
 +++ Does my app code run on every update? How does Doze/battery optimization affect it?
@@ -214,36 +214,36 @@ To minimize throttling:
 * **Use high priority sparingly**: Reserve high priority for time-critical updates, such as delivery progress, order status, or live sports scores.
 * **Support frequent updates**: Include `NSSupportsLiveActivitiesFrequentUpdates` in your app's `Info.plist` and set it to **YES** if you need frequent updates.
 
-**Android**: Live Updates are sent as high-priority FCM messages so they wake the app promptly. There is no Apple-style per-app budget; instead, FCM enforces quotas on high-priority data messages, and the OS may throttle a misbehaving app. Send high priority only for genuinely time-sensitive updates.
+**Android**: Live activities are sent as high-priority FCM messages so they wake the app promptly. There is no Apple-style per-app budget; instead, FCM enforces quotas on high-priority data messages, and the OS may throttle a misbehaving app. Send high priority only for genuinely time-sensitive updates.
 
 +++
 
-+++What is the difference between the Android Live Update ID and the channel ID?
++++What is the difference between the Android Live activity ID and the channel ID?
 
 The channel ID, sent as `topic_name`, identifies the broadcast channel that all devices subscribe to. Unitary sends also carry a notification ID. Since Android has no OS-level "activity ID," that notification ID, together with the channel, is used to correlate the notification on the device.
 +++
 
-+++ What happens if I send update/end for an Android Live Update that was never started or does not exist?
++++ What happens if I send update/end for an Android Live activity that was never started or does not exist?
 
 It depends on unitary vs. broadcast:
 
 * **Broadcast**: `update`/`end` are sent to the broadcast channel, and a device only subscribes to that channel when it receives `start`. So an `update`/`end` for a channel that was never started has no subscribers and reaches no devices, always send `start` first. Also, if you use a brand-new `requestId`, the request is treated as a `start` rather than an `update`, so it will not error but will not behave as the update you intended.
-* **Unitary**: `update`/`end` target the recipient's device directly, so an update can physically reach the device even without a prior `start`. Whether the app renders an Android Live Update that was never started is SDK/app-dependent, best practice is still to start first.
+* **Unitary**: `update`/`end` target the recipient's device directly, so an update can physically reach the device even without a prior `start`. Whether the app renders an Android Live activity that was never started is SDK/app-dependent, best practice is still to start first.
 * **Already ended**: An `update` is rejected with an error, while an `end` is idempotent (a no-op that returns success).
 +++
 
-+++ Are there limits on how much content an Android Live Update can carry?
++++ Are there limits on how much content an Android Live activity can carry?
 
-Yes. Android Live Updates are delivered through Firebase Cloud Messaging, which caps each message at roughly 4 KB. Keep your content compact: long text or large data can exceed the limit and prevent delivery.
+Yes. Android Live activities are delivered through Firebase Cloud Messaging, which caps each message at roughly 4 KB. Keep your content compact: long text or large data can exceed the limit and prevent delivery.
 +++
 
 ### Marketer Questions
 
 +++ Unitary vs broadcast — which should I use?
 
-Use unitary to target and, optionally, personalize an Android Live Update per individual recipient. 
+Use unitary to target and, optionally, personalize an Android Live activity per individual recipient. 
 
-Use broadcast to push one shared Android Live Update to everyone subscribed to a channel, e.g. all fans of a match, highly scalable. 
+Use broadcast to push one shared Android Live activity to everyone subscribed to a channel, e.g. all fans of a match, highly scalable. 
 
 This choice is identical to iOS.
 
@@ -254,14 +254,14 @@ This choice is identical to iOS.
 No. Broadcast sends identical content to every subscriber of the channel. If you need per-user personalization, use a unitary campaign that targets individual recipients. The same rule applies to iOS.
 +++
 
-+++ Can a broadcast Android Live Update be transactional (non-marketing)?
++++ Can a broadcast Android Live activity be transactional (non-marketing)?
 
-No. Broadcast Android Live Updates are supported only for marketing campaigns. For a transactional, e.g. order- or account-triggered, Android Live Update, use a unitary campaign that targets an individual recipient, unitary supports transactional use cases.
+No. Broadcast Android Live activities are supported only for marketing campaigns. For a transactional, e.g. order- or account-triggered, Android Live activity, use a unitary campaign that targets an individual recipient, unitary supports transactional use cases.
 +++
 
-+++ Does push consent affect Android Live Updates?
++++ Does push consent affect Android Live activities?
 
-Yes. Android Live Updates are marketing messages, so a recipient's push-marketing consent is respected in both unitary and broadcast. Recipients who have opted out of push marketing are excluded at start, so they are not subscribed and will not receive it.
+Yes. Android Live activities are marketing messages, so a recipient's push-marketing consent is respected in both unitary and broadcast. Recipients who have opted out of push marketing are excluded at start, so they are not subscribed and will not receive it.
 
 +++
 
@@ -310,19 +310,19 @@ You will need to work with your development team to track and pass this preferen
 
 ### API Questions
 
-+++What does an Android Live Update start request look like?
++++What does an Android Live activity start request look like?
 
 It is a POST to the audience execution endpoint, containing the campaign, a unique request ID, the target audience (broadcast), and an `fcm` provider block.
 +++
 
 +++ What does an update or end request look like? 
 
-It has the same shape as the start request, but reuses the same `requestId` so it resolves to the running Android Live Update, with `event_type` set to `update` or `end`. No separate "operation" field is needed, the action is inferred from `event_type`.
+It has the same shape as the start request, but reuses the same `requestId` so it resolves to the running Android Live activity, with `event_type` set to `update` or `end`. No separate "operation" field is needed, the action is inferred from `event_type`.
 +++
 
 +++ What is `event_type` and what values does it take?
 
-`event_type` drives the lifecycle: start: begin the Android Live Update, update: change its content, end: terminate it. This is the Android analog of the iOS event field.
+`event_type` drives the lifecycle: start: begin the Android Live activity, update: change its content, end: terminate it. This is the Android analog of the iOS event field.
 
 +++
 
@@ -345,7 +345,7 @@ It has the same shape as the start request, but reuses the same `requestId` so i
 
 +++ Do I need to send all content fields on every update? 
 
-Send the fields your app needs to render the current state. Android reads the Android Live Update content from the `data` block in your FCM payload. Unlike iOS, there is no strict "all attributes every call" contract, but you should still include everything your notification needs, since your app re-posts the whole notification and it must be able to render completely each time.
+Send the fields your app needs to render the current state. Android reads the Android Live activity content from the `data` block in your FCM payload. Unlike iOS, there is no strict "all attributes every call" contract, but you should still include everything your notification needs, since your app re-posts the whole notification and it must be able to render completely each time.
 
 +++
 
@@ -367,7 +367,7 @@ Use Unix epoch time in **seconds** not milliseconds. For example: `1759937682`
 
 +++Can I use the same `requestId` for multiple API calls?
 
-The `requestId` must be unique per new Android Live Update, and it is what ties `update`/`end` requests back to the running Android Live Update. A new `requestId` starts a new Android Live Update, while reusing the existing one is how you update or end the current one. Sending `start` again with the same `requestId` is safely ignored, so no duplicate is created.
+The `requestId` must be unique per new Android Live activity, and it is what ties `update`/`end` requests back to the running Android Live activity. A new `requestId` starts a new Android Live activity, while reusing the existing one is how you update or end the current one. Sending `start` again with the same `requestId` is safely ignored, so no duplicate is created.
 
 +++
 
@@ -407,7 +407,7 @@ Yes, that is the intended behavior. Your backend calls the Adobe Journey Optimiz
 
 +++Do I need a different campaign for start, update, and end events?
 
-No. You can use the same campaign and change the `event` field in the payload. However, some organizations prefer separate campaigns for better analytics tracking.
+No. You can use the same campaign and change the `event` field in the payload (`event_type` on Android). However, some organizations prefer separate campaigns for better analytics tracking.
 
 +++
 
@@ -457,7 +457,7 @@ No.
 
 +++Can I delete or clear all Live activity instances for a user?
 
-Send an `end` event. For broadcast, a single `end` to the channel terminates it for all subscribers. For unitary, end each active Android Live Update individually. There is no bulk "clear all," so track active Android Live Updates in your systems so you can end them cleanly.
+Send an `end` event. For broadcast, a single `end` to the channel terminates it for all subscribers. For unitary, end each active Android Live activity individually. There is no bulk "clear all," so track active Android Live activities in your systems so you can end them cleanly.
 
 +++
 
@@ -470,13 +470,13 @@ Send an `end` event. For broadcast, a single `end` to the channel terminates it 
 * Use the `LiveActivityAssuranceDebuggable` protocol to debug the schema.
 * Test with Adobe Assurance to see if data is being received.
 
-**Android**: This is usually an app-side issue: the service is not reading the Android Live Update data block, a field the notification expects is missing, or the notification channel is not created. Verify the payload the device receives, provide sensible defaults, and test with Adobe Assurance or logcat.
+**Android**: This is usually an app-side issue: the service is not reading the Android Live activity data block, a field the notification expects is missing, or the notification channel is not created. Verify the payload the device receives, provide sensible defaults, and test with Adobe Assurance or logcat.
 
 +++
 
 +++ A broadcast update/end was rejected as malformed. Why? 
 
-For broadcast `update`/`end` requests, `topic_name` is mandatory. A missing or empty value makes the Android Live Update invalid, so it will not be sent. Make sure every broadcast `start`, `update`, and `end` request carries a non-empty `topic_name`.
+For broadcast `update`/`end` requests, `topic_name` is mandatory. A missing or empty value makes the Android Live activity invalid, so it will not be sent. Make sure every broadcast `start`, `update`, and `end` request carries a non-empty `topic_name`.
 
 +++
 

@@ -84,7 +84,7 @@ For iOS and Android, start with this check. For broadcasts, repeat it for severa
    * `ActivityAttributes` properly implemented.
 * Mobile SDK Integration: 
    * Adobe Experience Platform Mobile SDK (messaging SDK 5.11.0+)
-   * `Messaging.registerLiveActivities` implemented and called with Live activity push token.
+   * `Messaging.registerLiveActivity` implemented and called with Live activity push token.
 
 ### Debugging steps
 
@@ -103,7 +103,7 @@ You can also check in Adobe Experience Platform profile.
 1. Search for `liveActivity.pushToStart` events.
 1. Check the event timestamp and payload.
 
-If no events are found, the app is not calling `Messaging.registerLiveActivities` correctly. Fix the SDK integration.
+If no events are found, the app is not calling `Messaging.registerLiveActivity` correctly. Fix the SDK integration.
 
 +++
 
@@ -138,7 +138,7 @@ If no events are found, the app is not calling `Messaging.registerLiveActivities
 | `denylisted` | Must be `false` | Token marked as invalid or user opted out |
 | `token` | Valid APNs push token | Token expired or app reinstalled |
 
-If any field is incorrect, update the mobile app, re-register using `Messaging.registerLiveActivities`, wait 5-10 minutes, then re-check.
+If any field is incorrect, update the mobile app, re-register using `Messaging.registerLiveActivity`, wait 5-10 minutes, then re-check.
 
 If `liveActivityPushNotificationDetails` is missing, the token has not synced yet. Wait 5-10 minutes after you see the `liveActivity.pushToStart` event in Assurance, then re-check.
 
@@ -611,7 +611,7 @@ Skip this step if the [campaign report](#check-campaign-reports) shows no send e
 
    | Field | Possible Values | What it means |
    |---|---|---|
-   | `feedbackStatus` | `sent`, `error`, `denylist` | Delivery outcome from service provider |
+   | `feedbackStatus` | `sent`, `error`, `denylist`, `exclude`, `delay`, `duplicate`, `bounce` | Delivery outcome from service provider. See [feedbackStatus values](#feedbackstatus-values) |
    | `serviceProvider` | `apns/apnsSandbox` | Should be APNs for iOS Live activities |
    | `errorCode` | Numeric code or `null` | APNs-specific error code if failed |
    | `errorMessage` | Error description or `null` | Human-readable error message |
@@ -722,7 +722,7 @@ Skip this step if the [campaign report](#check-campaign-reports) shows no send e
 
    | Field | Possible Values | What it means |
    |---|---|---|
-   | `feedbackStatus` | `sent`, `error`, `denylist` | Delivery outcome from service provider |
+   | `feedbackStatus` | `sent`, `error`, `denylist`, `exclude`, `delay`, `duplicate`, `bounce` | Delivery outcome from service provider. See [feedbackStatus values](#feedbackstatus-values) |
    | `serviceProvider` | `fcm` | FCM handled Android push delivery |
    | `errorCode` | Provider error code or `null` | FCM-specific error code if delivery failed |
    | `errorMessage` | Error description or `null` | Human-readable error message |

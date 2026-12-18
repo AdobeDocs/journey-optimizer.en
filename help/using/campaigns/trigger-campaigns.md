@@ -61,7 +61,7 @@ For other guardrails and limitations, see [API triggered campaign guardrails](ap
 
 1. Open the campaign, then copy-paste the payload request from the **[!UICONTROL cURL request]** section. This payload includes all personalization (profile and context) variables used in the message. It is available once the campaign is live.
 
-    ![](assets/api-triggered-curl.png)
+    ![Copy button in the cURL request section of an API triggered campaign](assets/api-triggered-curl.png)
 
     >[!IMPORTANT]
     >

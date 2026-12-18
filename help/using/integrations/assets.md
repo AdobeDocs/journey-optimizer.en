@@ -92,17 +92,17 @@ To import files to **[!DNL Assets Essentials]** or **[!DNL Assets as a Cloud Ser
 
 1. From [!DNL Adobe Journey Optimizer] home page, select the **[!UICONTROL Assets]** tab under the **[!UICONTROL Content management]** menu to access **[!DNL Assets Essentials]** or **[!DNL Assets as a Cloud Service]**.
 
-    ![](assets/media_library_1.png)
+    ![Assets option under Content management in the Journey Optimizer menu](assets/media_library_1.png)
 
 1. Choose the repository for your Assets in Journey Optimizer. You can opt for either an **[!DNL Assets Essentials]** or **[!DNL Assets as a Cloud Service]** repository, provided you own this solution.
 
-    ![](assets/media_library_4.png)
+    ![Select Repository screen with a Select button for each Assets repository](assets/media_library_4.png)
 
     +++ Learn how to switch Assets repository.
 
     To change your Assets repository, select the Account icon in the upper right and click **[!UICONTROL Select Repository]**. 
 
-    ![](assets/media_library_3.png)
+    ![Select Repository option in the account menu of the Assets page](assets/media_library_3.png)
 
     +++
 
@@ -174,11 +174,11 @@ If assets fail to load from an IP-restricted Adobe Experience Manager Assets rep
 
     You can also click **[!UICONTROL Create folder]** to create a new folder.
 
-    ![](assets/media_library_8.png)
+    ![Create Folder button at the top right of the Assets page](assets/media_library_8.png)
 
 1. Once in the selected or created folder, click **[!UICONTROL Add Assets]** to upload a new asset to your folder.
 
-    ![](assets/media_library_2.png)
+    ![Add Assets button at the top right of an empty Assets folder](assets/media_library_2.png)
 
 1. From the **[!UICONTROL Upload files]**, click **[!UICONTROL Browse]** and choose if you want to **[!UICONTROL Browse files]** or **[!UICONTROL Browse folders]**.
 
@@ -186,21 +186,21 @@ If assets fail to load from an IP-restricted Adobe Experience Manager Assets rep
 
 1. To further edit your assets with Adobe Photoshop Express, double-click the assets. Then, from the right-hand menu, select the **[!UICONTROL Edit mode]** icon. [Learn more](https://experienceleague.adobe.com/docs/experience-manager-assets-essentials/help/edit-images.html){target="_blank"}.
 
-    ![](assets/media_library_12.png)
+    ![Edit Image button in the right-hand menu of an open asset](assets/media_library_12.png)
 
 1. From [!DNL Adobe Journey Optimizer], select the **[!UICONTROL Asset picker]** menu from the left pane of the Email Designer.
 
-    ![](assets/media_library_5.png)
+    ![Asset picker menu in the left pane of the Email Designer](assets/media_library_5.png)
 
 1. Select your previously created **[!UICONTROL Assets]** folder. You can also search for your asset or your folder in the search bar.
 
 1. Drag and drop your asset in your email content.
 
-    ![](assets/media_library_6.png)
+    ![Asset dragged from the Asset picker into the email content](assets/media_library_6.png)
 
 1. You can further customize your assets such as adding an external link or a text using the **[!UICONTROL Settings]** and **[!UICONTROL Styles]** tabs. [Learn more about components settings](../email/content-components.md)
 
-    ![](assets/media_library_13.png)
+    ![Image component settings in the right pane of the Email Designer](assets/media_library_13.png)
 
 ## Frequently asked questions {#faq-assets}
 

@@ -54,13 +54,13 @@ topic_v2:
 
 You can access your In-app campaign report by clicking the **[!UICONTROL Reports]** button from your campaign, then selecting **[!UICONTROL View all time report]**. [Learn more](report-gs-cja.md)
 
-![](assets/report-access.png)
+![Reports menu with the View all time report option in a campaign](assets/report-access.png)
 
 >[!ENDSHADEBOX]
 
 ## Display & click trend {#impression-click-trend}
 
-![](assets/cja-inapp-impressions-click.png)
+![Display & Click trend graph of the In-app campaign report](assets/cja-inapp-impressions-click.png)
 
 The **[!UICONTROL Impression & Click trend]** graph presents a detailed analysis of your profiles' engagement with your In-app messages, offering valuable insights into how profiles interact with your content.
 
@@ -74,7 +74,7 @@ The **[!UICONTROL Impression & Click trend]** graph presents a detailed analysis
 
 ## Clicks {#clicks-inapp}
 
-![](assets/cja-campaign-inapp-clicks.png)
+![Clicks bar chart for total and unique clicks of an In-app campaign](assets/cja-campaign-inapp-clicks.png)
 
 The **[!UICONTROL Clicks]** graph displays In-app click metrics, illustrating both the total number of content clicks and the number of unique profiles who clicked on the content. 
 
@@ -88,7 +88,7 @@ The **[!UICONTROL Clicks]** graph displays In-app click metrics, illustrating bo
 
 ## Display {#display-inapp}
 
-![](assets/cja-campaign-inapp-displays.png)
+![Bar chart of displays and unique displays in the Displays panel of the In-app campaign report](assets/cja-campaign-inapp-displays.png)
 
 The **[!UICONTROL Displays]** graph helps you understand both the overall reach of the message and the number of unique profiles engaging with it.
 
@@ -102,7 +102,7 @@ The **[!UICONTROL Displays]** graph helps you understand both the overall reach 
 
 ## Tracking data {#tracking-data-inapp}
 
-![](assets/cja-campaign-inapp-tracking-data.png)
+![Tracking Data table of the In-app campaign report](assets/cja-campaign-inapp-tracking-data.png)
 
 The **[!UICONTROL Tracking data]** table offers a detailed snapshot of profile activity tied to your In-app messages, providing essential insights into engagement and In-app messages effectiveness.
 
@@ -133,7 +133,7 @@ The **[!UICONTROL Tracking data]** table offers a detailed snapshot of profile a
 
 ## Tracked link labels {#track-link-label-inapp}
 
-![](assets/cja-inapp-tracked-link-labels.png)
+![Tracked Link Labels table of the In-app campaign report](assets/cja-inapp-tracked-link-labels.png)
 
 The **[!UICONTROL Tracked link labels]** table offers a comprehensive overview of the link labels within your In-app messages, highlighting those that generate the highest visitor traffic. This feature empowers you to identify and prioritize the most popular links.
 
@@ -151,7 +151,7 @@ The **[!UICONTROL Tracked link labels]** table offers a comprehensive overview o
 
 ## Tracked link URLs {#track-link-url-inapp}
 
-![](assets/cja-inapp-tracked-link-urls.png)
+![Tracked link URLs table of the In-app campaign report](assets/cja-inapp-tracked-link-urls.png)
 
 The **[!UICONTROL Tracked link URLs]** table provides a comprehensive overview of the URLs within your In-app messages that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your In-app messages.
 

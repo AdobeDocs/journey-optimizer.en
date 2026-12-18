@@ -39,11 +39,13 @@ level_v2:
 
 You can now send WhatsApp messages directly through Journey Optimizer via Meta's [Cloud API](https://developers.facebook.com/docs/whatsapp/cloud-api/). This feature enables seamless integration of WhatsApp into journeys and campaigns, enhancing communication and engagement with recipients.
 
-* In a **Journey**. Create a journey, add a **WhatsApp** activity, and define basic settings, then browse to the **[!UICONTROL Actions: WhatsApp]** right pane to create the content for the WhatsApp message. Learn how to create a journey on [this page](../building-journeys/journey-gs.md).
+* In a **Journey**. Create a journey, add a **WhatsApp** channel from the **Action** activity, and define basic settings, then browse to the **[!UICONTROL Actions: WhatsApp]** right pane to create the content for the WhatsApp message. Learn how to create a journey on [this page](../building-journeys/journey-gs.md).
 
-* In a **Campaign**. Create a campaign, select **WhatsApp** as your action and define basic settings, then edit the message content to define the WhatsApp message to send. Learn how to create [an action campaign](../campaigns/campaign-action.md#action-campaign-action) | [an API-triggered campaign](../campaigns/api-triggered-campaigns.md) | [an orchestrated campaign](../orchestrated/create-orchestrated-campaign.md#create)
+* In a **Campaign**. Create a campaign, select **WhatsApp** as your action and define basic settings, then edit the message content to define the WhatsApp message to send. Learn how to create [an action campaign](../campaigns/campaign-action.md#action-campaign-action).
 
-![](assets/do-not-localize/whatsapp-beta.png){zoomable="yes"}
+WhatsApp is available in journeys and in action campaigns (Marketing) only. For the full list of channels by journey and campaign type, refer to [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
+
+![Four-stage WhatsApp process from channel configuration to sending the message](assets/do-not-localize/whatsapp-beta.png){zoomable="yes"}
 
 ## Use cases {#use-cases}
 
@@ -81,13 +83,13 @@ You also need to acknowledge the following before proceeding with integration:
 
 * [WhatsApp content rules](https://www.whatsapp.com/legal/messaging-guidelines)
 * [Compliance with Meta Policies](https://www.whatsapp.com/legal)
-* [24 Hour conversation limits](https://developers.facebook.com/docs/whatsapp/messaging-limits/)
+* [24 Hour conversation limits](https://developers.facebook.com/docs/whatsapp/messaging-limits/): Meta limits the number of unique users that your business can message outside of a customer service window within a moving 24-hour period.
 
 ## Limitations {#limitations}
 
 The following limitations apply to the WhatsApp channel:
 
-* The WhatsApp channel in Adobe Journey Optimizer is HIPAA-ready, but third-party vendors are not covered under Adobe's BAA. Customers are responsible for their own compliance and vendor validation.
+* The WhatsApp channel in Adobe Journey Optimizer is HIPAA-ready, but third-party vendors are not covered under Adobe's BAA. Customers are responsible for their own compliance and vendor validation. HIPAA-ready services are the Adobe products designated for use with protected health information (PHI). To process PHI, you need the correct license and a signed Business Associate Agreement (BAA) with Adobe. [Learn more](https://www.adobe.com/trust/compliance/hipaa-ready.html){target="_blank"}
 
 * Note that automated or predefined response messages are not yet supported.
 

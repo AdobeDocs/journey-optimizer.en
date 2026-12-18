@@ -34,7 +34,7 @@ For complete understanding, this information should be combined with the documen
 
 * Capacity is the maximum number of content cards the inbox is configured to hold.
 * For dark mode, add a dark-mode URL for the unread icon image, set background colors for dark mode if needed, and optionally provide a Dark image URL for the empty state.
-* When you are ready, review your settings and activate the inbox; after activation, you can use it with Content cards.
+* When you are ready, review your settings and activate the campaign; after activation, you can use it with Content cards.
 
 **Terminology:**
 

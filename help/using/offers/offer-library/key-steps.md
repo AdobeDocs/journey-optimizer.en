@@ -47,7 +47,7 @@ level_v2:
 
 The main steps to create, configure and manage offers, as well as use them in a decision, are presented below.
 
-![](../assets/offer-create-manage-process.png)
+![Three key steps: define components, create and manage offers, configure decision](../assets/offer-create-manage-process.png)
 
 For a full end-to-end example showing how to configure offers, use them in a decision and leverage this decision in an email, check out [this page](../offers-e2e.md).
 

@@ -69,7 +69,7 @@ This information can be useful to improve your website users' experience. For ex
 
 1. Select an element in your page and choose **[!UICONTROL Click track element]** from the contextual menu.
 
-    ![](assets/web-designer-click-track.png)
+    ![Click Track Element button in the contextual menu bar of the web designer](assets/web-designer-click-track.png)
     
     >[!NOTE]
     >
@@ -77,13 +77,13 @@ This information can be useful to improve your website users' experience. For ex
 
 1. The corresponding tracked action automatically displays in the **[!UICONTROL Click track]** pane on the left. 
 
-    ![](assets/web-designer-click-track-pane.png)
+    ![Click track pane with the tracked action of the selected element](assets/web-designer-click-track-pane.png)
 
 1. Add a meaningful label to manage all your tracked elements and find them easily in the reports. The **[!UICONTROL CSS selector]** field shows information to locate the selected element.
 
 1. Repeat the steps above to select as many other elements as you need for click tracking. The corresponding actions are all listed on the left pane.
 
-    ![](assets/web-designer-click-tracking-actions.png)
+    ![Click track pane listing the tracked actions of the page](assets/web-designer-click-tracking-actions.png)
 
 1. To remove click tracking on an element, select the corresponding delete icon.
 

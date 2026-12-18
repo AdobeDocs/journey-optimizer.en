@@ -130,7 +130,7 @@ The Live Activities view in Adobe Experience Platform Assurance validates your a
 | --- | --- |
 | iOS device | Physical device running iOS 16.1 or later |
 | Xcode Simulator | iOS 16.1 or later. **Local start only**; remote push via APNs is not supported on the simulator. |
-| Remote start from Assurance | iOS 17.1 or later, valid push-to-start token, and valid channel configuration |
+| Remote start from Assurance | iOS 17.2 or later, valid push-to-start token, and valid channel configuration |
 | Mobile SDK | Adobe Experience Platform Mobile SDK 5.11.0 or later |
 | Session | An active Assurance session |
 

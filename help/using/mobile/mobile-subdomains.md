@@ -87,11 +87,11 @@ To use a subdomain that is already delegated to Adobe, follow the steps below.
 
 1. Click **[!UICONTROL Set up subdomain]**.
 
-    ![](assets/sms_set-up-subdomain.png)
+    ![SMS Subdomains page with the Set up subdomain button](assets/sms_set-up-subdomain.png)
 
 1. Select **[!UICONTROL Use delegated subdomain]** from the **[!UICONTROL Configuration type]** section.
 
-    ![](assets/sms_use-delegated-subdomain.png)
+    ![SMS subdomain details with Use delegated subdomain selected](assets/sms_use-delegated-subdomain.png)
 
 1. Enter the prefix that will display in your SMS URL.
 
@@ -107,7 +107,7 @@ To use a subdomain that is already delegated to Adobe, follow the steps below.
     
     <!--Capital letters are not allowed in subdomains. TBC by PM-->
 
-    ![](assets/sms_prefix-and-subdomain.png)
+    ![SMS subdomain details with a prefix and a delegated subdomain](assets/sms_prefix-and-subdomain.png)
 
     <!--Note that you cannot use multiple delegated subdomains of the same parent domain. For example, if 'marketing1.yourcompany.com' is already delegated to Adobe for your SMS messages, you will not be able to use 'marketing2.yourcompany.com'. However, multi-level subdomains being supported for SMS, you may proceed using a subdomain of 'marketing1.yourcompany.com' (such as 'email.marketing1.yourcompany.com'), or a different parent domain.-->
 
@@ -136,11 +136,11 @@ To configure a new subdomain, follow the steps below.
 
 1. Click **[!UICONTROL Set up subdomain]**.
 
-    ![](assets/sms_set-up-subdomain.png)
+    ![SMS Subdomains page with the Set up subdomain button](assets/sms_set-up-subdomain.png)
 
 1. Select **[!UICONTROL Add your own domain]** from the **[!UICONTROL Configuration type]** section.
 
-    ![](assets/sms_add-your-own-subdomain.png)
+    ![SMS subdomain details with Add your own domain selected](assets/sms_add-your-own-subdomain.png)
 
 1. Specify the subdomain to delegate.
 
@@ -158,7 +158,7 @@ To configure a new subdomain, follow the steps below.
 
 1. Make sure that DNS record has been generated into your domain-hosting solution. If everything is configured properly, check the box "I confirm...", then click **[!UICONTROL Submit]**.
 
-    ![](assets/sms_add-your-own-subdomain-confirm.png)
+    ![Create DNS records section with the confirmation checkbox selected](assets/sms_add-your-own-subdomain-confirm.png)
 
     When you configure a new SMS subdomain, it always points to a CNAME record.
 

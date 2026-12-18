@@ -105,7 +105,7 @@ The **[!UICONTROL Status]** column provides information on the subdomain delegat
 
 To access detailed information about a subdomain with the **[!UICONTROL Success]** status, open it from the list.
 
-![](assets/subdomain-delegated.png)
+![Details page of a delegated subdomain with Subdomain Verified status](assets/subdomain-delegated.png)
 
 You can:
     
@@ -154,17 +154,17 @@ To set up a new subdomain in [!DNL Journey Optimizer], follow the steps below.
     >
     >After creating a new subdomain with your DNS provider, allow 24-48 hours for DNS propagation before attempting delegation to Adobe.
 
-    ![](assets/subdomain-name.png)
+    ![Subdomain field in the Subdomain details section of Set up subdomain](assets/subdomain-name.png)
 
 1. Set up **[!UICONTROL DMARC record]** in the dedicated section. If the subdomain has an existing [DMARC record](dmarc-record.md), and if it is fetched by [!DNL Journey Optimizer], you can use the same values or change them as needed. If you do not add any values, the default values will be used. [Learn how to manage DMARC record](dmarc-record.md#set-up-dmarc)
 
-    ![](assets/dmarc-record-found.png)
+    ![DMARC record section with a record found on the parent domain](assets/dmarc-record-found.png)
 
 1. In the **[!UICONTROL DNS record]** section, the list of records to be placed in your DNS servers is displayed. Copy these records, either one by one, or by downloading a CSV file, then navigate to your domain hosting solution to generate the matching DNS records.
 
 1. Make sure that all the DNS records have been generated into your domain hosting solution. If everything is configured properly, check the box "I confirm...".
 
-    ![](assets/subdomain-submit.png)
+    ![DNS records and confirmation checkbox in the Set up subdomain page](assets/subdomain-submit.png)
 
 1. If you are setting up a subdomain with **CNAMEs**, go to [this section](#cname-subdomain-setup).
 

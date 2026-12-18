@@ -45,7 +45,7 @@ For complete understanding, this information should be combined with the documen
 * Total Data Volume entitlement depends on the base offer: Journey Optimizer – Campaigns customers receive 15 KB per addressable profile; Journey Optimizer – Journeys and Journey Optimizer – Campaigns & Journeys customers receive 75 KB per addressable profile.
 * Batch campaigns and Orchestrated campaigns are available with Journey Optimizer – Campaigns and Journey Optimizer – Campaigns & Journeys, not with Journey Optimizer – Journeys.
 * Automated journeys and Real-time event triggers are available with Journey Optimizer – Journeys and Journey Optimizer – Campaigns & Journeys, not with Journey Optimizer – Campaigns.
-* Orchestrated campaigns support email, mobile messages, push notifications, and direct mail only. Web, in-app, code-based, and content card channels are not supported in orchestrated campaign workflows.
+* Orchestrated campaigns support email, mobile messages, push notifications, direct mail, LINE, and custom channels only. Web, in-app, code-based, and content card channels are not supported in orchestrated campaign workflows.
 * Code-based experiences require the Mobile or Web add-on.
 * Transactional SMS (real-time, event-triggered) is supported with every base offer; broader marketing use of Mobile messages depends on your licensed configuration.
 * Mobile messages and WhatsApp are not part of the standard Outbound Delivery, Mobile, or Web add-ons; their availability depends on your licensed configuration and agreement.
@@ -71,7 +71,7 @@ For complete understanding, this information should be combined with the documen
 
 * **Does every base offer include every channel?** No. The base offer determines your orchestration capability (Campaigns, Journeys, or both), and channel add-ons determine which messaging surfaces you can engage. You choose the combination that fits your use case and budget.
 * **What is the difference between Campaigns and Journeys?** Campaigns are audience-based and marketer-planned: you define an audience, create a message, and schedule or trigger it as a batch send. Journeys are real-time and event-driven: they react to individual customer behavior as it happens and orchestrate 1:1 experiences across touchpoints. Campaigns & Journeys gives you both capabilities in a single license.
-* **Which channels are supported in Orchestrated campaigns?** Email, mobile messages, push notifications, and direct mail only.
+* **Which channels are supported in Orchestrated campaigns?** Email, mobile messages, push notifications, direct mail, LINE, and custom channels only.
 * **Is Decisioning included in every configuration?** No. Decisioning is a distinct advanced capability add-on. Contact your Adobe representative to add Decisioning to your configuration.
 * **Are Select, Prime, or Ultimate still the current packaging model?** Adobe Journey Optimizer is now offered through a modular packaging model built around base offers and add-ons. Existing customers using Select, Prime, or Ultimate terminology can use the legacy packaging reference of the page, or contact their Adobe representative to confirm their current entitlements. To move to the modular model, contact your Adobe representative.
 * **Is the All Channels bundle more cost-effective than licensing Outbound Delivery, Mobile, and Web separately?** It is typically more cost-effective. If you expect to use all three, ask your Adobe representative to compare bundle pricing against individual add-ons.
@@ -103,14 +103,14 @@ For complete understanding, this information should be combined with the documen
 * To set up push notifications: [push notifications](/help/using/push/get-started-push.md)
 * For the direct mail channel: [Learn how to use direct mail](/help/using/direct-mail/get-started-direct-mail.md)
 * To set up in-app messaging: [in-app messaging](/help/using/in-app/get-started-in-app.md)
-* To set up content cards: [content cards](/help/using/content-card/get-started-content-card.md)
+* To set up content cards: [content cards](/help/rp_landing_pages/content-card-landing-page.md)
 * To set up the web channel: [the web channel](/help/using/web/get-started-web.md)
 * To set up code-based experiences: [code-based experiences](/help/using/code-based/get-started-code-based.md)
 
 **Personas:**
 
 * **admin:** Can confirm which base offer the organization has: Journey Optimizer – Campaigns, Journey Optimizer – Journeys, or Journey Optimizer – Campaigns & Journeys. Can check the Total Data Volume entitlement, which depends on the base offer. The page states that Campaigns customers receive 15 KB per addressable profile, while Journeys and Campaigns & Journeys customers receive 75 KB per addressable profile. Where: "Step 1 — Identify your base offer".
-* **marketer:** Can use the Orchestration capabilities table to see which base offer supports each orchestration capability. Can use the Channels and advanced capabilities table to see which add-on each channel requires. The page states that Orchestrated campaigns support email, mobile messages, push notifications, and direct mail only. Where: "Compare at a glance".
+* **marketer:** Can use the Orchestration capabilities table to see which base offer supports each orchestration capability. Can use the Channels and advanced capabilities table to see which add-on each channel requires. The page states that Orchestrated campaigns support email, mobile messages, push notifications, direct mail, LINE, and custom channels only. Where: "Compare at a glance".
 
 **Onboarding:**
 
@@ -120,4 +120,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 6bdbc9f4 -->
+<!-- ai-section-version: 1 | source-hash: 6f3521fe -->

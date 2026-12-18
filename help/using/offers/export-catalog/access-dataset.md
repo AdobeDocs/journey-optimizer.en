@@ -53,12 +53,12 @@ level_v2:
 
 The exported offer catalog is accessible in Adobe Experience Platform **[!UICONTROL Datasets]** menu. One dataset is created for each object of your Offer Library.
 
-![](../assets/datasets-list.png)
+![Datasets browse screen with the Decision Object Repository datasets](../assets/datasets-list.png)
 
 Click a dataset to access its details.
 
 The **[!UICONTROL Preview dataset]** button allows you to display the most recent successful batch in the dataset.
 
-![](../assets/dataset-activity.png)
+![Dataset activity tab of the Personalized Offers dataset](../assets/dataset-activity.png)
 
 For more information on how to browse and use datasets, refer to [this page](../../data/get-started-datasets.md).

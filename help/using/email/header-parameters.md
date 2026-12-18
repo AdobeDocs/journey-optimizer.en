@@ -74,7 +74,7 @@ When configuring a new [email channel configuration](email-settings.md), in the 
 >* Enter *contact* as the **[!UICONTROL From email prefix]** - the sender email is *contact@marketing.luma.com*.
 >* Enter *error* as the **[!UICONTROL Error email prefix]** - the error address is *error@marketing.luma.com*.
 
-![](assets/preset-header.png){width="80%"}
+![Header parameters section of an email channel configuration](assets/preset-header.png){width="80%"}
 
 >[!NOTE]
 >
@@ -93,7 +93,7 @@ Learn how in the following sections:
 >[!CONTEXTUALHELP]
 >id="ajo_admin_preset_sender_header"
 >title="Sender headers"
->abstract="Use these optional fields when the transmitting entity (Sender) differs from the authoring entity (From), for example a corporate parent dispatching messages for a child brand, or an agency sending for multiple customers. Email clients that support this typically render it as "Sender on behalf of From" or show a "via" indicator."
+>abstract="Use these optional fields when the transmitting entity (Sender) differs from the authoring entity (From), for example a corporate parent dispatching messages for a child brand, or an agency sending for multiple customers. Email clients that support this typically render it as 'Sender on behalf of From' or show a 'via' indicator."
 
 Some use cases require the mailbox that transmits the message to be different from the **From** author—for example a parent organization sending on behalf of a subsidiary, a shared marketing team for several brands, or an agency sending for multiple clients.
 
@@ -105,7 +105,7 @@ In this case, you can set a different **Sender** name and email address to be ad
 
 * **[!UICONTROL Sender email]**: The email address of that transmitting party.
 
-![](assets/preset-sender-header.png){width="80%"}
+![Sender headers section of an email channel configuration](assets/preset-sender-header.png){width="80%"}
 
 >[!NOTE]
 >

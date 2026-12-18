@@ -46,11 +46,11 @@ In the Email Designer interface, when you select an element and display its sett
 
 1. From the **[!UICONTROL Styles]** tab, look for the **[!UICONTROL Styles Inline]** settings under the **[!UICONTROL Advanced]** drop-down.
 
-   ![](assets/styles_1.png)
+   ![Advanced section in the Styles tab of the Email Designer](assets/styles_1.png)
 
 1. Modify the values of the existing attributes, or add new ones using the **+** button. You can add any attribute and value that is CSS-compliant.
 
-   ![](assets/styles_2.png)
+   ![Styles inline attributes with the add button in the Advanced section](assets/styles_2.png)
 
 The styling is then applied to the selected element. If the child elements do not have specific styling attributes defined, the styling of the parent element is inherited.
 

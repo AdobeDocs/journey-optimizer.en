@@ -117,13 +117,13 @@ The table below shows which metrics will be added to the **[!UICONTROL Objective
 
 1. From the **[!UICONTROL Administration]** menu, select **[!UICONTROL Configurations]**. In the **[!UICONTROL Reporting]** section, click **[!UICONTROL Manage]**.
 
-    ![](assets/reporting-config-menu.png)
+    ![Configurations page with the Manage button in the Reporting section](assets/reporting-config-menu.png)
 
     The list of datasets that were already added is displayed.
 
 1. From the **[!UICONTROL Dataset]** tab, click **[!UICONTROL Add dataset]**.
 
-    ![](assets/reporting-config-add.png)
+    ![Add dataset button in the Dataset tab of Reporting Setup](assets/reporting-config-add.png)
 
     >[!NOTE]
     >
@@ -135,13 +135,13 @@ The table below shows which metrics will be added to the **[!UICONTROL Objective
     >
     >You can only select an event-type dataset, which must contain at least one of the supported [field groups](https://experienceleague.adobe.com/docs/experience-platform/xdm/tutorials/create-schema-ui.html#field-group){target="_blank"}: **Application Details**, **Commerce Details**, **Web Details**. If you select a dataset not matching those criteria, you will not be able to save your changes.
 
-    ![](assets/reporting-config-datasets.png)
+    ![Dataset drop-down list on the Add dataset page](assets/reporting-config-datasets.png)
 
     Learn more about datasets in the [Adobe Experience Platform documentation](https://experienceleague.adobe.com/docs/experience-platform/catalog/datasets/overview.html){target="_blank"}.
 
 1. From the **[!UICONTROL Profile ID]** drop-down list, select the dataset field attribute that will be used to identify each profile in your reports.
 
-    ![](assets/reporting-config-profile-id.png)
+    ![Profile ID drop-down list on the Add dataset page](assets/reporting-config-profile-id.png)
 
     >[!NOTE]
     >
@@ -149,7 +149,7 @@ The table below shows which metrics will be added to the **[!UICONTROL Objective
 
 1. The **[!UICONTROL Use Primary ID namespace]** option is enabled by default. If the selected **[!UICONTROL Profile ID]** is **[!UICONTROL Identity Map]**, you can disable this option and choose another namespace from the drop-down list that displays.
 
-    ![](assets/reporting-config-namespace.png)
+    ![Add dataset page with the Use Primary ID namespace option disabled](assets/reporting-config-namespace.png)
 
     Learn more about namespaces in the [Adobe Experience Platform documentation](https://experienceleague.adobe.com/docs/experience-platform/identity/namespaces.html){target="_blank"}.
 

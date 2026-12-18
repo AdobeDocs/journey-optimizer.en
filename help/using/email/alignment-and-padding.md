@@ -48,17 +48,17 @@ In this example, we will adjust padding and vertical alignment inside a structur
 
    The editable parameters for that column are displayed in the **[!UICONTROL Styles]** tab.
 
-   ![](assets/alignment_2.png)
+   ![Select a column button in the toolbar of a Structure component](assets/alignment_2.png)
 
 1. Under **[!UICONTROL Alignment]**, select **[!UICONTROL Top]**, **[!UICONTROL Middle]** or **[!UICONTROL Bottom]**.
 
-   ![](assets/alignment_3.png)
+   ![Alignment options in the Styles tab of a column](assets/alignment_3.png)
 
 1. Under **[!UICONTROL Padding]**, define the padding for all sides. 
 
    Select **[!UICONTROL Different padding for each side]** if you want to fine tune the padding. Click the lock icon to break synchronization.
 
-   ![](assets/alignment_4.png)
+   ![Padding section in the Styles tab of a column](assets/alignment_4.png)
 
 1. Proceed similarly to adjust the other columns' alignment and padding.
 
@@ -67,6 +67,8 @@ In this example, we will adjust padding and vertical alignment inside a structur
 >[!TIP]
 >
 >When designing email content for Gmail on Android devices, ensure that images and dividers use column padding rather than large, fixed margins. Gmail on Android often renders oversized images and margins incorrectly, causing layout overflow or reduced divider lines. Use a smaller image width or rely on column-based padding for consistent display.
+>
+>To position a button, use the button **[!UICONTROL Margin]** setting rather than the container margin. Container margin on a button can render inconsistently in some email clients, such as Gmail mobile.
 
 ## Manage fragment padding with breadcrumb navigation {#fragment-padding-breadcrumb}
 

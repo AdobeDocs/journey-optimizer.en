@@ -14,7 +14,7 @@ For complete understanding, this information should be combined with the documen
 **Intents:**
 
 * Add a content card to a journey with an Action activity, selecting Card as the action type.
-* Add a content card to a Scheduled - Marketing or API-triggered - Marketing/Transactional campaign by selecting the Content card action.
+* Add a content card to a Scheduled - Marketing campaign by selecting the Content card action.
 * Select or create the content card configuration, and select an Inbox configuration that defines the inbox surface for the content card.
 * Enable additional delivery rules and use Edit rules to define when the message should be shown, dismissed, or permanently hidden, based on events and traits.
 * In a campaign, test the content of the message with Create experiment.
@@ -28,8 +28,6 @@ For complete understanding, this information should be combined with the documen
 * **Or condition**: In the delivery rules, adds more Triggers to further expand the rule.
 * **And condition**: In the delivery rules, adds Traits to better fine-tune the rule.
 * **Scheduled - Marketing** *(product-specific)*: A campaign type executed immediately or on a specified date, aimed at sending marketing messages, and configured and executed from the user interface.
-* **API-triggered - Marketing/Transactional** *(product-specific)*: A campaign type executed using an API call, aimed at sending either marketing or transactional messages (messages sent out following an action performed by an individual, such as a password reset or a cart purchase).
-
 **Guardrails:**
 
 * Legacy native channel activities (Email, Push, Mobile message, In-app, Web, Code-based experience, and Content Card) are deprecated as of the March 2026 release. Existing journeys using these activities continue to work without any changes, and no migration is required.
@@ -66,15 +64,13 @@ For complete understanding, this information should be combined with the documen
 * To design the content of the card: [Design content cards](/help/using/content-card/design-content-card.md)
 * To add one or more inbound actions to a content card: [Add multiple inbound actions](/help/using/delivery/multiple-inbound-actions.md)
 * To complete the journey flow with additional actions or events: [Get started with journey activities](/help/using/building-journeys/about-journey-activities.md)
-* To create a campaign: [Create an Action campaign](/help/using/campaigns/create-campaign.md)
-* To trigger a campaign using APIs: [Learn how to trigger a campaign using APIs](/help/using/campaigns/api-triggered-campaigns.md)
-* To select the campaign audience: [Learn more about audiences](/help/using/audience/about-audiences.md)
+* To create a campaign: [Create an Action campaign](/help/using/campaigns/create-campaign.md)* To select the campaign audience: [Learn more about audiences](/help/using/audience/about-audiences.md)
 * To choose the identity namespace: [Learn more about namespaces](/help/using/event/about-creating.md#select-the-namespace)
 * To test the content of a campaign message: [Learn more about content experiment](/help/using/content-management/content-experiment.md)
 
 **Personas:**
 
-* **marketer:** Can add a content card to a journey with an Action activity, select Card as the action type, and enter a Label. Can select the Configure action button, then select or create the content card configuration and select an Inbox configuration. Can add a content card to a Scheduled - Marketing or API-triggered - Marketing/Transactional campaign by selecting the Content card action. Can enable the Enable additional delivery rules option and select Edit rules to define when the message should be shown, dismissed, or permanently hidden. Can start designing the content with Edit content. The page states that as Card is an inbound experience activity, it comes with a 3-day Wait activity. Where: "Create content cards".
+* **marketer:** Can add a content card to a journey with an Action activity, select Card as the action type, and enter a Label. Can select the Configure action button, then select or create the content card configuration and select an Inbox configuration. Can add a content card to a Scheduled - Marketing campaign by selecting the Content card action. Can enable the Enable additional delivery rules option and select Edit rules to define when the message should be shown, dismissed, or permanently hidden. Can start designing the content with Edit content. The page states that as Card is an inbound experience activity, it comes with a 3-day Wait activity. Where: "Create content cards".
 
 **Onboarding:**
 
@@ -83,4 +79,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 78610a85 -->
+<!-- ai-section-version: 1 | source-hash: 6ca2edac -->

@@ -62,7 +62,7 @@ In statistical significance, the goal is to try assessing the strength of the ev
 
 Effective experimentation requires taking into account different types of errors that could cause incorrect inferences.
 
-![](assets/technote_1.png)
+![Table of error types in hypothesis testing, by decision and reality](assets/technote_1.png)
 
 The table above illustrates the different types of errors:
 
@@ -79,7 +79,7 @@ A **Confidence Sequence** is a sequential analog of a **Confidence Interval**, e
 
 The difference between confidence sequences and confidence intervals for a single experiment is shown in the animation below:
 
-![](assets/technote_2.gif)
+![Chart comparing confidence interval and confidence sequence as visitors increase](assets/technote_2.gif)
 
 **Confidence sequences** shift the focus of Experimentations to estimation rather than hypothesis testing i.e., focusing on accurate estimation of the difference in means between treatments, rather than whether or not to reject a null hypothesis based on a threshold of statistical significance.
 
@@ -95,7 +95,7 @@ It is important to note that since confidence sequences are "any time valid", th
 
 ## Declaring an experiment to be conclusive
 
-![](assets/experimentation_report_2.png)
+![Experiment results table marked Conclusive in the Experimentation report](assets/experimentation_report_2.png)
 
 Every time you view the experimentation report, Adobe analyzes the data that has accumulated in the experiment up to this point and will declare an experiment to be "Conclusive" when the anytime valid confidence crosses a threshold of 95% for at least one of the treatments.
 

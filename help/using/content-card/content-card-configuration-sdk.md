@@ -50,7 +50,7 @@ This sample showcases how to retrieve Content Cards from Adobe Journey Optimizer
 
 Upon the initial page load, the page displays its default state. However, if you interact with the **Deposit Funds** or **Share on social media** buttons, additional content cards will appear. These cards are triggered by client-side conditions, ensuring they are displayed only when specific actions are taken.
 
-![](assets/content-card-web-1.png)
+![Sample web page in its default state with two content cards](assets/content-card-web-1.png)
 
 ## Running the sample {#run-sample}
 
@@ -247,23 +247,23 @@ Content cards support custom triggers evaluated on the client side. When a trigg
     </tr>
     <tr>
         <td>None</td>
-        <td><img src="assets/content-card-web-2.png"></td>
+        <td><img src="assets/content-card-web-2.png" alt="Content card titled New Episode! with a Listen now button"></td>
         <td>sendEvent command. No client side rule to satisfy.</td>
     </tr>
     <tr>
         <td>None</td>
-        <td><img src="assets/content-card-web-3.png"></td>
+        <td><img src="assets/content-card-web-3.png" alt="Content card titled Did you know? with a Learn more button"></td>
         <td>sendEvent command. No client side rule to satisfy.</td>
     </tr>
     <tr>
-        <td><img src="assets/content-card-web-4.png"></td>
-        <td><img src="assets/content-card-web-5.png"></td>
-        <td><img src="assets/content-card-web-6.png"></td>
+        <td><img src="assets/content-card-web-4.png" alt="Trigger rule with Manual trigger and Custom trait action equals deposit-funds"></td>
+        <td><img src="assets/content-card-web-5.png" alt="Content card titled Start investing with a Download free e-book button"></td>
+        <td><img src="assets/content-card-web-6.png" alt="evaluateRulesets command with decisionContext action set to deposit-funds"></td>
     </tr>
     <tr>
-        <td><img src="assets/content-card-web-7.png"></td>
-        <td><img src="assets/content-card-web-8.png"></td>
-        <td><img src="assets/content-card-web-9.png"></td>
+        <td><img src="assets/content-card-web-7.png" alt="Trigger rule with Manual trigger and Custom trait action equals social-media"></td>
+        <td><img src="assets/content-card-web-8.png" alt="Content card titled Ka-ching! with a Tell another friend button"></td>
+        <td><img src="assets/content-card-web-9.png" alt="evaluateRulesets command with decisionContext action set to social-media"></td>
     </tr>
 </table>
 

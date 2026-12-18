@@ -51,7 +51,7 @@ For example, consider the phone number 555-555-1234. In this case, the string "5
 
 The **Identities** menu in [!DNL Adobe Journey Optimizer] allows users to efficiently browse through the various identifiers that make up the customers in their database.
 
-![](assets/identities-home.png)
+![Identities Overview tab with the Getting started with identities section](assets/identities-home.png)
 
 It provides an **Identity Graph**, which is a map of relationships between different identities for a particular customer. This graph offers a visual representation of how a customer interacts with a brand across different channels. All customer identity graphs are collectively managed and updated by Adobe Experience Platform Identity Service in response to customer activity.
 

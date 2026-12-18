@@ -33,11 +33,11 @@ From the left navigation, open **[!UICONTROL Journey Management]** > **[!UICONTR
 
     To save filters you use frequently, select **[!UICONTROL Save]** at the bottom of the filters panel and name your search. You can save up to 10 searches and select them from the **[!UICONTROL Saved searches]** dropdown at the top of the panel.
 
-    ![](assets/calendar-filters.png)
+    ![Save search dialog for naming a set of Calendar filters](assets/calendar-filters.png)
 
 * **Show or hide journeys and campaigns**: Use the **[!UICONTROL Journeys]** and **[!UICONTROL Campaigns]** toggles to show or hide each type of item. The counters show the number of items currently displayed and the total available items. Orchestrated campaigns appear only if they are available to you.
 
-    ![](assets/calendar-toggle.png)
+    ![Journeys and Campaigns toggles with item counters in the Calendar toolbar](assets/calendar-toggle.png)
 
 * **Move between dates**: Use **[!UICONTROL Today]**, the previous and next date buttons, or the date picker to move through the calendar. The calendar displays a week at a time.
 
@@ -49,11 +49,11 @@ Calendar items appear as scheduled blocks in the weekly grid. Select an item to 
 
 Campaign details include the channel breakdown, channel configuration, audience used, and tags. You can view orchestrated campaign details only if orchestrated campaigns are available to you.
 
-![](assets/calendar-details.png)
+![Journey details in the right rail of the Calendar](assets/calendar-details.png)
 
 When multiple items overlap, select the overlapping block to display a scrolling detail list of events. Select an event in the list to view its details.
 
-![](assets/calendar-overlap.png)
+![Overlapping events list opened from a block of 3 events in the Calendar](assets/calendar-overlap.png)
 
 ### How campaigns display {#campaign-representation}
 
@@ -81,7 +81,7 @@ To add a placeholder, follow these steps:
 
 1. In the **[!UICONTROL Add placeholder]** dialog, select a type, enter a name, and optionally add a description.
 
-    ![](assets/calendar-add-draft.png)
+    ![Add placeholder dialog in the Calendar with the list of existing placeholders](assets/calendar-add-draft.png)
 
 1. Set the start and end dates and times, then select **[!UICONTROL Add placeholder]**.
 
@@ -105,7 +105,7 @@ To add an external calendar, follow these steps:
 
 1. Select the **[!UICONTROL Manage external calendars]** icon.
 
-    ![](assets/calendar-import.png)
+    ![Manage external calendars dialog with the Upload CSV area](assets/calendar-import.png)
 
 1. Select **[!UICONTROL Upload CSV]** and choose your file.
 
@@ -118,6 +118,6 @@ Select the **[!UICONTROL Calendar settings]** icon to configure the display of:
 
 These settings control what appears in your Calendar view and do not change the underlying journey or campaign configuration.
 
-![](assets/calendar-settings.png)
+![Calendar settings panel with the display toggles](assets/calendar-settings.png)
 
 {{$include /help/_includes/do-not-localize/start/ai-augmented-calendar.md}}

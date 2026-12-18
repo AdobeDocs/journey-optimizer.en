@@ -139,7 +139,7 @@ To capture the response of a custom action, define a sample of the payload your 
 
 1. Click inside the **Response** (success response) field. 
 
-    ![](assets/action-response2.png){width="80%"}
+    ![Response field in the Payloads section of the custom action](assets/action-response2.png){width="80%"}
 
 1. Paste an example of the successful response your endpoint returns. Verify that the sample's field types match the actual response. In this example, the local endpoint sends the number of loyalty points and the status of a profile.
 
@@ -151,7 +151,7 @@ To capture the response of a custom action, define a sample of the payload your 
     }
     ```
 
-    ![](assets/action-response4.png){width="80%"}
+    ![Field configuration dialog listing the fields of the response sample](assets/action-response4.png){width="80%"}
 
     The sample defines the fields that Journey Optimizer retrieves each time the action is called.
 
@@ -167,7 +167,7 @@ To capture the response of a custom action, define a sample of the payload your 
 
 1. Add any required request parameters. In this example, `customerID` is a query parameter.
 
-    ![](assets/action-response9.png){width="80%"}
+    ![Query parameters section of the custom action with a customerID variable](assets/action-response9.png){width="80%"}
 
 1. Click **Save**.
 
@@ -177,21 +177,21 @@ Add the custom action to a journey. You can then use the response fields in cond
 
 For example, you can add a condition to check the number of loyalty points. When the person enters the restaurant, your local endpoint sends a call with the profile's loyalty information. You can send a push if the profile is a gold customer. And if an error is detected in the call, send a custom action to notify your system administrator.
 
-![](assets/action-response5.png)
+![Example journey with a loyalty custom action, a push and an error path](assets/action-response5.png)
 
 1. Add your event and the Loyalty custom action created earlier. 
 
 1. In the Loyalty custom action, map the required input parameters, such as the customer ID query parameter with the profile ID. Select **Add an alternative path in case of a timeout or error** to handle those outcomes separately.
 
-    ![](assets/action-response10.png)
+    ![Custom action pane in the journey with query parameter mapping and error path option](assets/action-response10.png)
 
 1. In the success path, add a condition and use the action response fields. In the advanced editor, the response fields are available under the **Context** node.
 
-    ![](assets/action-response6.png)
+    ![Add an expression dialog with the action response fields under the Context node](assets/action-response6.png)
 
 1. Add a push or another action, and personalize your message using the response fields. In this example, the content uses the number of loyalty points and the customer status. The response fields are available under **Contextual attributes** > **Journey Orchestration** > **Actions**.
 
-    ![](assets/action-response8.png)
+    ![Body editor with custom action response fields inserted in the message text](assets/action-response8.png)
 
     >[!NOTE]
     >
@@ -209,17 +209,17 @@ For example, you can add a condition to check the number of loyalty points. When
     @action{ActionLoyalty.errorResponse.message} == "customer not found"
     ```
 
-    ![](assets/action-response7.png)
+    ![Add an expression dialog with a condition on the action status code](assets/action-response7.png)
 
 1. Add a custom action that notifies your organization.
 
-    ![](assets/action-response11.png)
+    ![Journey with the error path ending in a custom action that notifies the organization](assets/action-response11.png)
 
 ## Test mode logs {#test-mode-logs}
 
 Use test mode to inspect the payload returned by the action in the **actionsHistory** section of the logs. For failed calls, the logs include the failure payload if one is configured. This is useful for debugging.
 
-![](assets/action-response12.png)
+![Test mode logs with the actionsHistory section showing action payloads](assets/action-response12.png)
 
 ## Error status {#error-status}
 

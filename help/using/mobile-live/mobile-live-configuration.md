@@ -45,7 +45,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Set up your push credentials and Live activity channel configuration so you can authorize Adobe Journey Optimizer to deliver real-time updates to your iOS app.
+**On this page:** Set up your push credentials and Live activity channel configuration so you can authorize Adobe Journey Optimizer to deliver real-time updates to your iOS or Android app.
 
 >[!ENDSHADEBOX]
 
@@ -65,13 +65,13 @@ Step 1 is optional if your push credentials have already been configured, as the
 
 1. Click **[!UICONTROL Create push credential]**.
 
-    ![](assets/credential-1.png)
+    ![Create push credential button in the Push credentials list](assets/credential-1.png)
 
 1. From the **[!UICONTROL Platform]** drop-down, select iOS.
 
 1. Enter the mobile app **[!UICONTROL App ID]**.
 
-    ![](assets/credential-2.png)
+    ![App Id field in the Create push credential screen for iOS](assets/credential-2.png)
 
 1. Enable the **[!UICONTROL Apply to all sandboxes]** option to make these Push credentials available across all sandboxes. If a specific sandbox has its own credentials for the same Platform and App ID pair, those sandbox-specific credentials will take precedence.
 
@@ -91,19 +91,19 @@ Step 1 is optional if your push credentials have already been configured, as the
 
 1. Click **[!UICONTROL Create push credential]**.
 
-    ![](assets/credential-1.png)
+    ![Create push credential button in the Push credentials list](assets/credential-1.png)
 
 1. From the **[!UICONTROL Platform]** drop-down, select Android.
 
 1. Enter the mobile app **[!UICONTROL App ID]**.
 
-    ![](assets/config-4.png)
+    ![App Id field in the Create push credential screen for Android](assets/config-4.png)
 
 1. Enable the **[!UICONTROL Apply to all sandboxes]** option to make these Push credentials available across all sandboxes. If a specific sandbox has its own credentials for the same Platform and App ID pair, those sandbox-specific credentials will take precedence.
 
 1. Switched on the **[!UICONTROL Manually enter push Credentials]** button to add your credentials.
 
-    ![](assets/config-5.png)
+    ![Manually enter push credentials toggle in the Create push credential screen](assets/config-5.png)
 
 1. Drag and drop your .json private key file.
 
@@ -115,7 +115,7 @@ Step 1 is optional if your push credentials have already been configured, as the
 
 1. In the left rail, browse to **[!UICONTROL Administration]** > **[!UICONTROL Channels]** and select **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]**. Click the **[!UICONTROL Create channel configuration]** button.
 
-    ![](assets/config-1.png)
+    ![Create channel configuration button in the Channel configurations list](assets/config-1.png)
 
 1. Enter a name and a description (optional) for the configuration, then select the Live activity channel.
 
@@ -125,7 +125,7 @@ Step 1 is optional if your push credentials have already been configured, as the
 
 1. Select **[!DNL Live activity]** as your channel.
 
-    ![](assets/config-2.png)
+    ![Select channel field with Live Activity selected in Create channel configuration](assets/config-2.png)
 
 1. Select **[!UICONTROL Marketing action(s)]** to associate consent policies to the messages using this configuration. All consent policies associated with the marketing action are leveraged in order to respect the preferences of your customers. Learn more
 
@@ -133,7 +133,7 @@ Step 1 is optional if your push credentials have already been configured, as the
 
 1. Select from the drop-down the same **[!UICONTROL App ID]** as for your [push credential](#push-credentials-launch) configured above or choose an existing one.
 
-    ![](assets/config-3.png)
+    ![App id field in the Android settings of the Live Activity configuration](assets/config-3.png)
 
 1. Once all the parameters have been configured, click **[!UICONTROL Submit]** to confirm. You can also save the channel configuration as draft and resume its configuration later on.
 

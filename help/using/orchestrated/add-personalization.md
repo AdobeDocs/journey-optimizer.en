@@ -64,7 +64,7 @@ When you configure an **[!UICONTROL Enrichment]** activity with a 1:N link and *
 
 * **Collection array** — One array for all collected lines, named from the link label (for example, **purchases**). Use this when you need to work on the full set of records—with [array functions](#array-functions).
 
-![](assets/enrichment-target-attributes-picker.png)
+![Enrichment attributes under Target attributes in the expression editor](assets/enrichment-target-attributes-picker.png)
 
 To identify the flattend lines from the collection array, insert the attribute in the expression editor and read the path that is generated. The collection array is the entry whose path is **plural** (for example `purchases`) and has **no line number** (`purchase1`, `purchase2`, and so on).
 

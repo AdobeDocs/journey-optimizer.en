@@ -59,7 +59,7 @@ To start creating an email, you need to set up email channel configurations that
 
 Define the email settings in the dedicated section of the channel configuration, as detailed below. 
 
-![](assets/surface-email-settings.png){width="50%"}
+![Email settings section of the channel surface configuration](assets/surface-email-settings.png){width="50%"}
 
 The email configuration gets picked up for sending communications following the logic below:
 
@@ -104,7 +104,7 @@ To preserve the reputation of your domain, speed up the IP warming process and i
 
 Select the IP pool to associate with the configuration. [Learn more](../configuration/ip-pools.md)
 
-![](assets/surface-subdomain-ip-pool.png){width="50%"}
+![IP pool details section of the email channel configuration](assets/surface-subdomain-ip-pool.png){width="50%"}
 
 You cannot proceed with configuration creation while the selected IP pool is under [edition](../configuration/ip-pools.md#edit-ip-pool) (**[!UICONTROL Processing]** status) and has never been associated with the selected subdomain. Otherwise, the oldest version of the IP pool/subdomain association will still be used. If this is the case, save the configuration as draft and retry once the IP pool has the **[!UICONTROL Success]** status.
 
@@ -138,7 +138,7 @@ You can send an identical copy (or blind carbon copy) of emails sent by [!DNL Jo
 
 To do this, enable the **[!UICONTROL BCC email]** optional feature at the channel configuration level. [Learn more](../configuration/archiving-support.md#bcc-email)
 
-![](assets/preset-bcc.png)
+![Bcc email field in the email channel configuration](assets/preset-bcc.png)
 <!--replace screenshot-->
 
 Additionally, when defining the **[!UICONTROL Bcc email]** address, make sure to use a subdomain that has a valid MX record configuration, otherwise the email configuration processing will fail.
@@ -171,7 +171,7 @@ Indeed, transactional messages generally contain useful and expected information
 
 To include email addresses suppressed due to spam complaint in your transactional message audience, select the corresponding option from the **[!UICONTROL Send to suppressed email addresses]** section.
 
-![](assets/preset-suppressed-email-addresses.png)
+![Send to suppressed email addresses option in the email channel configuration](assets/preset-suppressed-email-addresses.png)
 
 >[!NOTE]
 >
@@ -202,7 +202,7 @@ A seed list in [!DNL Journey Optimizer] enables you to automatically include spe
 
 Select the list that is relevant to you in the **[!UICONTROL Seed list]** section. Learn how to create a seed list in [this section](../configuration/seed-lists.md#create-seed-list).
 
-![](../configuration/assets/seed-list-surface.png){width="80%"}
+![Seed list section in the email channel configuration](../configuration/assets/seed-list-surface.png){width="80%"}
 
 When the current configuration is used in a campaign or journey, the email addresses on the selected seed list are included at the delivery execution time, meaning they will receive a copy of the delivery for assurance purposes.
 
@@ -218,7 +218,7 @@ Learn how to use a seed list in a campaign or a journey in [this section](../con
 
 You can configure the **Email retry parameters**.
 
-![](assets/preset-retry-parameters.png)
+![Email retry parameters section in the email channel configuration](assets/preset-retry-parameters.png)
 
 By default, the [retry time period](../configuration/retries.md#retry-duration) is set to 84 hours, but you can adjust this setting to better suit your needs.
 
@@ -248,6 +248,6 @@ However, you can change this default execution field at the email channel config
 
 To do this, edit the **[!UICONTROL Delivery address]** field and select an item from the list of available email-type XDM fields. [Learn more](../configuration/primary-email-addresses.md#override-execution-address-channel-config)
 
-![](assets/email-config-delivery-address.png)
+![Delivery address dialog opened from the Execution Address section](assets/email-config-delivery-address.png)
 
 {{$include /help/_includes/do-not-localize/email/ai-augmented-email-settings.md}}

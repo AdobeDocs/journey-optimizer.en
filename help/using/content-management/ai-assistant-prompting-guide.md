@@ -61,27 +61,27 @@ The prompt assistant helps you strengthen your opening prompt so content generat
 
 1. From the **[!UICONTROL Generate Content]** menu, open **[!UICONTROL Prompt assistant]** to refine your prompt before you generate content.
 
-    ![](assets/prompt-assistant-1.png)
+    ![Prompt assistant button in the AI Assistant pane of the Email Designer](assets/prompt-assistant-1.png)
 
 1. Enter your prompt. Suggestions may show inline after your text and in a list below. Click **[!UICONTROL Try this]** on a suggestion to replace your current prompt with that version.
 
-    ![](assets/prompt-assistant-2.png)
+    ![Prompt assistant dialog with a prompt entered and suggestions below it](assets/prompt-assistant-2.png)
 
 1. Click **[!UICONTROL Analyze prompt]** when you want the prompt assistant to review your text.
 
 1. The message area summarizes issues or gaps the assistant found in your prompt. If a suggested rewrite appears, review it and apply it when you want that wording.
 
-    ![](assets/prompt-assistant-3.png)
+    ![Prompt assistant results with a warning, a suggested rewrite and clarifying questions](assets/prompt-assistant-3.png)
 
 1. Answer clarifying questions to give the assistant the context it needs. Your answers are incorporated into the refined prompt used for generation.
 
     Click **[!UICONTROL Update context]**, then click **[!UICONTROL Analyze prompt]** again if you want another pass.
 
-    ![](assets/prompt-assistant-4.png)
+    ![Clarifying questions answered in the Prompt assistant with the Update context button](assets/prompt-assistant-4.png)
 
 1. After you review the assistant feedback and are satisfied with your prompt, click **[!UICONTROL Use this prompt]** to apply it and continue with content generation.
 
-    ![](assets/prompt-assistant-5.png)
+    ![Use this prompt button in the Prompt assistant dialog with a Ready status](assets/prompt-assistant-5.png)
 
 Following this workflow establishes objectives and required detail in the prompt prior to generation, which tends to improve relevance and reduce subsequent revision.
 

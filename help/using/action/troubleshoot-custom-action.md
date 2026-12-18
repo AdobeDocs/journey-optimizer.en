@@ -61,7 +61,7 @@ You can test your custom actions by sending API calls from the administration se
 
 As an administrator, use the **[!UICONTROL Send test request]** capability to validate your custom action configurations by making real API calls directly from Adobe Journey Optimizer. This feature ensures that the request structure, headers, authentication, and payload are correctly formatted before being used in a journey.
 
-![](assets/send-test-request.png){width="70%"}
+![Send a test request dialog for a custom action](assets/send-test-request.png){width="70%"}
 
 This capability streamlines the testing and validation process, ensuring that custom actions function correctly in live journeys.
 

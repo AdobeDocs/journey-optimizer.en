@@ -17,6 +17,7 @@ For complete understanding, this information should be combined with the documen
 * Count email interactions (opens, clicks) or email feedback statuses (sent, bounce) for a given message or by message for a given journey.
 * Distinguish test executions from non-test executions in the Message Feedback Event Dataset with the `isTestExecution` field.
 * Identify email addresses wrongly marked as bounces (quarantined) for specific domains during a timeframe after an Internet Service Provider (ISP) outage.
+* Identify push notifications rejected with the `malformedNotification` reason in the Message Feedback Event Dataset and check the possible causes.
 * Get the journey details, message template or email subject of messages from the Entity Dataset, joined with other datasets.
 * Validate custom channel deliveries, investigate failures and report on custom channel activity with the Entity Dataset and the Message Feedback Event Dataset.
 
@@ -71,6 +72,7 @@ For complete understanding, this information should be combined with the documen
   * For datasets that use batch ingestion, such as the Message Feedback Event Dataset, allow up to two hours for data to become available.
   * For custom actions, query the Journey Step Event dataset rather than expecting a Message Feedback Event record for the external delivery.
   * If the dataset should contain data and the table remains unavailable, collect the sandbox name, dataset name, query ID, and timestamp before contacting Adobe Support.
+* **`malformedNotification` errors for push:** In the Message Feedback Event Dataset, these events have `feedbackStatus` set to `error` and `messageFailure.reason` set to `malformedNotification`. The dataset does not show which field caused the error. Journey Optimizer detects six causes before the notification reaches FCM or APNs: missing IMS org, empty push token, missing or null push provider payload, missing App ID, missing platform, and invalid payload JSON. FCM or APNs can also reject the notification: on iOS with `PayloadTooLarge`, `PayloadEmpty`, `InvalidPushType`, `BadTopic` or `MissingTopic`, and on Android with `INVALID_ARGUMENT`.
 * **Table not provisioned for dataset (CJM Consent Service Dataset or CJM Push Profile Dataset):** These system datasets, used by Journey Optimizer for consent and push profile data, are not available as queryable tables in Query Service. This is expected and does not indicate a provisioning failure.
 
 **Examples:**
@@ -79,6 +81,7 @@ For complete understanding, this information should be combined with the documen
 * Message Feedback Event Dataset: email sends on a daily basis, the hard bounce rate at aggregate level, and permanent errors grouped by bounce code.
 * Message Feedback Event Dataset: find whether a particular email address received an email and, if not, the error and bounce type, over the last 7 days.
 * Message Feedback Event Dataset, after an ISP outage: list bounced addresses for a domain between two dates in the format `YYYY-MM-DD HH:MM:SS`, then remove those addresses from the Journey Optimizer suppression list.
+* Message Feedback Event Dataset: list the push `malformedNotification` events of the last 7 days with the message execution ID and platform, using `feedbackStatus = 'error'` and `messageFailure.reason = 'malformedNotification'`.
 * Journey Step Events: the breakdown of step entered counts by `nodeID` and `nodeLabel` for a given journey; `nodeID` is included because `nodeLabel` can be the same for different journey nodes.
 * AJO Secondary Recipient Feedback Event Dataset: all BCC messages within 2 days for a particular campaign, using `messageExecutionID`.
 * Custom channels: list the custom channel messages that use a specific channel configuration (`<CHANNEL_CONFIG_ID>`), or find the failed and bounced deliveries of a campaign (`<CAMPAIGN_ID>`) with the response code and response time of the endpoint.

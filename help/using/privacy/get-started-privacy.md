@@ -64,7 +64,7 @@ Adobe Experience Platform and Journey Optimizer provide various tools to help yo
 <table style="table-layout:fixed"><tr style="border: 0;">
 <td>
 <a href="requests.md">
-<img alt="Lead" src="../assets/do-not-localize/privacy-request.jpeg">
+<img alt="Manage data requests" src="../assets/do-not-localize/privacy-request.jpeg">
 </a>
 <div><a href="requests.md"><strong>Manage data requests</strong>
 </div>
@@ -72,7 +72,7 @@ Adobe Experience Platform and Journey Optimizer provide various tools to help yo
 </td>
 <td>
 <a href="audit-logs.md">
-<img alt="Infrequent" src="../assets/do-not-localize/privacy-audit.jpeg">
+<img alt="Audit users' actions" src="../assets/do-not-localize/privacy-audit.jpeg">
 </a>
 <div>
 <a href="audit-logs.md"><strong>Audit users' actions</strong></a>
@@ -80,7 +80,7 @@ Adobe Experience Platform and Journey Optimizer provide various tools to help yo
 <p></td>
 <td>
 <a href="opt-out.md">
-<img alt="Validation" src="../assets/do-not-localize/privacy-track-consent.jpeg">
+<img alt="Track and manage consent" src="../assets/do-not-localize/privacy-track-consent.jpeg">
 </a>
 <div>
 <a href="opt-out.md"><strong>Track & manage consent</strong></a>
@@ -89,7 +89,7 @@ Adobe Experience Platform and Journey Optimizer provide various tools to help yo
 </td>
 <td>
 <a href="../action/consent.md">
-<img alt="Validation" src="../assets/do-not-localize/privacy-consent-policies.jpeg">
+<img alt="Apply consent policies" src="../assets/do-not-localize/privacy-consent-policies.jpeg">
 </a>
 <div>
 <a href="../action/consent.md"><strong>Apply consent policies</strong></a>
@@ -98,7 +98,7 @@ Adobe Experience Platform and Journey Optimizer provide various tools to help yo
 </td>
 <td>
 <a href="../action/action-privacy.md">
-<img alt="Validation" src="../assets/do-not-localize/privacy-governance.jpeg">
+<img alt="Apply governance policies" src="../assets/do-not-localize/privacy-governance.jpeg">
 </a>
 <div>
 <a href="../action/action-privacy.md"><strong>Apply governance policies</strong></a>

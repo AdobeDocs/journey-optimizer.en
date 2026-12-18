@@ -70,18 +70,18 @@ All data that is ingested into Adobe Experience Platform is persisted within the
 
 The **Datasets** workspace in [!DNL Adobe Journey Optimizer] user interface allows you to explore data and create datasets. To open the Datasets dashboard, select **Datasets** in the left-navigation.
 
-![](assets/datasets-home.png)
+![Datasets dashboard Overview tab with the Getting started with data section](assets/datasets-home.png)
 
 Select the **Browse** tab to display the list of all available datasets for your organization. Details are displayed for each listed dataset, including its name, the schema the dataset adheres to, and status of the most recent ingestion run. By default, only the datasets that you have ingested into are shown. If you want to see the system-generated datasets, enable the **Show system datasets** toggle from the filter.
 
-![](assets/ajo-system-datasets.png)
+![Datasets Browse tab with the Show system datasets toggle turned on](assets/ajo-system-datasets.png)
 
 
 Select the name of a dataset to access its Dataset activity screen and see details of the dataset you selected. The activity tab includes a graph visualizing the rate of messages being consumed as well as a list of successful and failed batches.
 
 To preview a dataset, select **Preview dataset** near the top-right corner of your screen to preview the most recent successful batch in this dataset. When a dataset is empty, the preview link is deactivated.
 
-![](assets/dataset-preview.png)
+![Dataset preview dialog with the dataset schema and its records](assets/dataset-preview.png)
 
 ## [!DNL Journey Optimizer] system datasets {#system-datasets}
 

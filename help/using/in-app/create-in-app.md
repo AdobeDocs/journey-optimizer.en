@@ -75,7 +75,7 @@ To add an In-app message in a journey, follow these steps:
 
 1. Select **[!UICONTROL In-app]** as the action type.
 
-    ![](assets/in_app_journey_1.png)
+    ![Select action type dialog with In-app message selected](assets/in_app_journey_1.png)
 
     >[!NOTE]
     >
@@ -87,7 +87,7 @@ To add an In-app message in a journey, follow these steps:
 
 1. You are directed to the **[!UICONTROL Actions]** tab. From there, select or create the in-app configuration to use. [Learn more](inapp-configuration.md#channel-prerequisites)
 
-    ![](assets/in_app_journey_2.png)
+    ![Select audience button on the Audience tab of the campaign](assets/in_app_journey_2.png)
 
 1. Enable the **[!UICONTROL Re-evaluate before display]** option to fetch the latest campaign data from the server before the message is shown. The SDK verifies that the campaign is still active and that its targeting rules have not changed, so users do not see outdated content or messages from closed campaigns. This is recommended for time-sensitive campaigns.
 
@@ -123,7 +123,7 @@ To add an In-app message in a journey, follow these steps:
 
     1. Choose the **[!UICONTROL Or]** condition if you want to add more **[!UICONTROL Triggers]** to further expand your rule.
 
-        ![](assets/in_app_create_3.png)
+        ![In-app message trigger with two triggers joined by the Or condition](assets/in_app_create_3.png)
 
     1. Choose the **[!UICONTROL And]** condition if you want to add **[!UICONTROL Traits]** and better fine-tune your rule.
 
@@ -152,11 +152,11 @@ To add an In-app message in a journey, follow these steps:
 
         +++
 
-        ![](assets/in_app_create_8.png)
+        ![In-app message trigger with an And condition for a Day of week trait](assets/in_app_create_8.png)
 
     1. Click **[!UICONTROL Make group]** to group triggers together.
 
-        ![](assets/in_app_journey_3.png)
+        ![In-app message trigger with Make group button and Frequency settings](assets/in_app_journey_3.png)
 
     1. Choose the frequency of your trigger when your In-app message is active:
 
@@ -183,11 +183,7 @@ To add an In-app message in a campaign, follow these steps:
 
 1. Access the **[!UICONTROL Campaigns]** menu, then click **[!UICONTROL Create campaign]**.
 
-1. Select the type of campaign that you want to execute:
-
-    * **Scheduled - Marketing**: execute the campaign immediately or on a specified date. Scheduled campaigns are aimed at sending marketing messages. They are configured and executed from the user interface.
-
-    * **API-triggered - Marketing/Transactional**: execute the campaign using an API call. API-triggered campaigns are aimed at sending either marketing, or transactional messages, i.e. messages sent out following an action performed by an individual: password reset, cart purchase etc.
+1. Select the **Scheduled - Marketing** campaign type.
 
 1. From the **[!UICONTROL Properties]** section, enter the **[!UICONTROL Title]** and the **[!UICONTROL Description]**.
 
@@ -195,7 +191,7 @@ To add an In-app message in a campaign, follow these steps:
 
 1. Click the **[!UICONTROL Select audience]** button to define the audience to target from the list of available Adobe Experience Platform audiences. [Learn more](../audience/about-audiences.md).
 
-    ![](assets/in_app_create_2.png)
+    ![Select audience button in the Audience section of the campaign](assets/in_app_create_2.png)
 
     >[!CAUTION]
     >
@@ -207,7 +203,7 @@ To add an In-app message in a campaign, follow these steps:
 
     Learn more about In-app configuration on [this page](inapp-configuration.md).
 
-    ![](assets/in_app_create_1.png)
+    ![In-app message channel configuration field in the campaign Actions tab](assets/in_app_create_1.png)
 
 1. Enable the **[!UICONTROL Re-evaluate before display]** option to fetch the latest campaign data from the server before the message is shown. The SDK verifies that the campaign is still active and that its targeting rules have not changed, so users do not see outdated content or messages from closed campaigns. This is recommended for time-sensitive campaigns.
 
@@ -239,7 +235,7 @@ To add an In-app message in a campaign, follow these steps:
 
     1. Choose the **[!UICONTROL Or]** condition if you want to add more **[!UICONTROL Triggers]** to further expand your rule.
 
-        ![](assets/in_app_create_3.png)
+        ![In-app message trigger with two triggers joined by the Or condition](assets/in_app_create_3.png)
 
     1. Choose the **[!UICONTROL And]** condition if you want to add **[!UICONTROL Traits]** and better fine-tune your rule.
 
@@ -268,13 +264,13 @@ To add an In-app message in a campaign, follow these steps:
 
         +++
 
-        ![](assets/in_app_create_8.png)
+        ![In-app message trigger with an And condition for a Day of week trait](assets/in_app_create_8.png)
 
     1. Click **[!UICONTROL Make group]** to group triggers together.
 
 1. From the **[!UICONTROL Audience]** tab, click the **[!UICONTROL Select audience]** button to define the audience to target from the list of available Adobe Experience Platform audiences. [Learn more](../audience/about-audiences.md).
 
-    ![](assets/in_app_journey_2.png)
+    ![Select audience button on the Audience tab of the campaign](assets/in_app_journey_2.png)
 
 1. From the **[!UICONTROL Schedule]** tab, choose the frequency of your trigger when your In-app message is active. The following options are available:
 
@@ -287,7 +283,7 @@ To add an In-app message in a campaign, follow these steps:
 
 1. Access the **[!UICONTROL Content]** tab to start designing your In-app message. [Learn more](design-in-app.md)
 
-    ![](assets/in_app_create_4.png)
+    ![Content tab of the campaign opened to design the In-app message](assets/in_app_create_4.png)
 
 For more information on how to create, configure and activate a campaign, refer to [this page](../campaigns/get-started-with-campaigns.md).
 

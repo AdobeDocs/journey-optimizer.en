@@ -14,7 +14,7 @@ For complete understanding, this information should be combined with the documen
 **Intents:**
 
 * Add a web experience to a journey with an Action activity that has Web selected as the action type, and select or create the web configuration to use.
-* Create a web campaign of type Scheduled - Marketing or API-triggered - Marketing/Transactional, and select or create the web configuration.
+* Create a web campaign of type Scheduled - Marketing, and select or create the web configuration.
 * Edit web content with the web designer (Edit web page) or with the non-visual editor (Add a modification).
 * Preview modified web pages with Simulate content or Simulate content (AEP profiles), and share the test URL with your team and stakeholders.
 * Redirect visitors to another existing URL instead of authoring a new variation in the web designer.
@@ -28,9 +28,7 @@ For complete understanding, this information should be combined with the documen
 * **Simulate content (AEP profiles)** *(product-specific)*: selected from the Simulate content dropdown to preview with test profiles and add a test profile to check your web page.
 * **Test URL**: a URL you can copy and paste in any browser so that your team and stakeholders can preview the new web experience before the campaign goes live. The content it displays is the one personalized for the test profile used when the content simulation was generated in Journey Optimizer.
 * **Redirect to URL** *(product-specific)*: redirects the visitors of your page to another existing URL rather than authoring a new variation in the web designer.
-* **Scheduled - Marketing**: a campaign type that executes the campaign immediately or on a specified date. Scheduled campaigns are aimed at sending marketing messages and are configured and executed from the user interface.
-* **API-triggered - Marketing/Transactional**: a campaign type that executes the campaign using an API call. API-triggered campaigns are aimed at sending either marketing or transactional messages, that is messages sent out following an action performed by an individual, such as a password reset or a cart purchase.
-* **Live** (status): the status a web journey takes after it is published and a web campaign takes after it is activated. Each recipient can see the modifications you added to your website.
+* **Scheduled - Marketing**: a campaign type that executes the campaign immediately or on a specified date. Scheduled campaigns are aimed at sending marketing messages and are configured and executed from the user interface.* **Live** (status): the status a web journey takes after it is published and a web campaign takes after it is activated. Each recipient can see the modifications you added to your website.
 * **Scheduled** (status): the status of a web campaign with a defined schedule until the start date and time are reached.
 
 **Guardrails:**
@@ -77,9 +75,7 @@ For complete understanding, this information should be combined with the documen
 * To select or create the web configuration: [Web configuration](/help/using/web/web-configuration.md)
 * To add one or more inbound actions to your web experience: [Add multiple inbound actions](/help/using/delivery/multiple-inbound-actions.md)
 * For the Wait activity that comes with Web in a journey: [Wait activity](/help/using/building-journeys/wait-activity.md)
-* To create a campaign: [Create an Action campaign](/help/using/campaigns/create-campaign.md)
-* To trigger a campaign using APIs: [Learn how to trigger a campaign using APIs](/help/using/campaigns/api-triggered-campaigns.md)
-* For the guardrail on custom upload (CSV) audiences: [About Adobe Experience Platform audiences](/help/using/audience/target-audiences.md)
+* To create a campaign: [Create an Action campaign](/help/using/campaigns/create-campaign.md)* For the guardrail on custom upload (CSV) audiences: [About Adobe Experience Platform audiences](/help/using/audience/target-audiences.md)
 * To author your experience using a visual editor: [web designer](/help/using/web/web-visual-editor.md)
 * To edit web content without loading the visual editor: [non-visual editor](/help/using/web/web-non-visual-editor.md)
 * To simulate content variations: [Learn how to simulate content variations](/help/using/test-approve/simulate-sample-input.md)
@@ -95,7 +91,7 @@ For complete understanding, this information should be combined with the documen
 
 **Personas:**
 
-* **marketer:** Can add an Action activity with Web selected as the action type to a journey, enter a Label and select or create the web configuration to use. Can create a web campaign of type Scheduled - Marketing or API-triggered - Marketing/Transactional, select the Web action and select or create the web configuration. Can edit the web content with the web designer through Edit web page, or with the non-visual editor through Add a modification. Can select Redirect to URL in a treatment to compare two different experiences in a content experiment. The page states that custom upload (CSV) audiences are not supported for web experiences. Where: "Define a web experience through a journey or a campaign".
+* **marketer:** Can add an Action activity with Web selected as the action type to a journey, enter a Label and select or create the web configuration to use. Can create a web campaign of type Scheduled - Marketing, select the Web action and select or create the web configuration. Can edit the web content with the web designer through Edit web page, or with the non-visual editor through Add a modification. Can select Redirect to URL in a treatment to compare two different experiences in a content experiment. The page states that custom upload (CSV) audiences are not supported for web experiences. Where: "Define a web experience through a journey or a campaign".
 
 **Onboarding:**
 
@@ -107,4 +103,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 061d5848 -->
+<!-- ai-section-version: 1 | source-hash: 3be8aea9 -->

@@ -81,7 +81,7 @@ Follow these steps to configure the **[!UICONTROL Split]** activity:
 
 1. The activity configuration pane opens with a default subset. Click the **[!UICONTROL Add segment]** button to add as many subsets as desired to segment the incoming population.
 
-    ![](../assets/orchestrated-split-1.png)
+    ![Add segment button in the Split activity configuration pane](../assets/orchestrated-split-1.png)
 
     >[!IMPORTANT]
     >
@@ -97,7 +97,7 @@ Follow these steps to configure the **[!UICONTROL Split]** activity:
 
     1. Click **[!UICONTROL Create filter]** to define filtering rules using the rule builder, for example, select profiles with a valid email address.
 
-        ![](../assets/orchestrated-split-1.png)
+        ![Add segment button in the Split activity configuration pane](../assets/orchestrated-split-1.png)
 
         >[!NOTE]
         >
@@ -135,6 +135,6 @@ In the following example, the **[!UICONTROL Split]** activity is used to segment
 
 * **Complement transition**: captures any remaining profiles who do not meet the criteria for either subset.
 
-![](../assets/orchestrated-split-3.png)
+![Split activity with email, sms and Complement transitions to Email, SMS and Wait](../assets/orchestrated-split-3.png)
 
 {{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-activities-split.md}}

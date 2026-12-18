@@ -50,11 +50,11 @@ From the Adobe Journey Optimizer interface, use the unified [!DNL Adobe CX Enter
 
 Start entering content to display top results. Help articles about the entered keywords also show up in the results.
 
-![](assets/unified-search.png)
+![Unified search dropdown with quick access links and top results for a keyword](assets/unified-search.png)
 
 Press **Enter** to access all results and filter by business object.
 
-![](assets/search-and-filter.png)
+![Experience Cloud search results page with filters by business object type](assets/search-and-filter.png)
 
 ## Filter lists {#filter-lists}
 
@@ -70,7 +70,7 @@ Additionally, you can use Unified tags to filter a list depending on the tags as
 
 In the lists, you can perform basic actions on each element. For example, you can duplicate or delete an item.
 
-![](assets/journey4.png)
+![More actions menu opened for a journey in the Journeys list](assets/journey4.png)
 
 ## Organize journeys and campaigns with folders {#organize-folders}
 
@@ -86,23 +86,23 @@ Folders complement tags and list filters by grouping journeys and campaigns in t
 
 To access folders, access the campaigns or journeys inventory and select the **[!UICONTROL Show folders]** icon. For journeys, you can also access folders from the **[!UICONTROL Folders view]** tab.
 
-![](../campaigns/assets/folders-view-campaigns.png)
+![Show folders icon above the Campaigns list on the Action tab](../campaigns/assets/folders-view-campaigns.png)
 
 When a folder is selected, the list is filtered to that folder. To return to the full inventory list, select **[!UICONTROL All journeys]** or **[!UICONTROL All campaigns]**.
 
-![](assets/folders-all-campaigns.png)
+![All Campaigns entry in the folders pane of the Campaigns list](assets/folders-all-campaigns.png)
 
-To create a new folder, access the folders view and select **[!UICONTROL Create folder]**. To rename, delete, or move a folder, click the ![image showing the More actions button](../campaigns/assets/do-not-localize/rule-builder-icon-more.svg) button next to a folder and choose the desired operation.
+To create a new folder, access the folders view and select **[!UICONTROL Create folder]**. To rename, delete, or move a folder, click the ![More actions](../campaigns/assets/do-not-localize/rule-builder-icon-more.svg) button next to a folder and choose the desired operation.
 
 ### Move journeys and campaigns to a folder
 
 To move a journey or campaign to a folder:
 
-1. Access the journey or campaign inventory and click the ![image showing the More actions button](../campaigns/assets/do-not-localize/rule-builder-icon-more.svg) button next to a journey or campaign name.
+1. Access the journey or campaign inventory and click the ![More actions](../campaigns/assets/do-not-localize/rule-builder-icon-more.svg) button next to a journey or campaign name.
 1. Select **[!UICONTROL Move to folder]**.
 1. Choose an existing folder or create a new folder to move the object into it.
 
-    ![](assets/folder-move.png)
+    ![Dialog for moving a campaign into an existing or new folder](assets/folder-move.png)
     
 ## Bulk actions {#bulk-actions}
 
@@ -121,7 +121,7 @@ The following operations are available:
 >
 >Journeys also support bulk **[!UICONTROL Pause]** and **[!UICONTROL Resume]**. [Learn more →](../building-journeys/journey-ui.md#bulk-operations)
 
-![](assets/bulk-actions-fragments.png)
+![Campaigns list with 25 items selected and the bulk actions bar](assets/bulk-actions-fragments.png)
 
 ## Work with Unified tags {#tags}
 
@@ -132,7 +132,7 @@ The following operations are available:
 
 With Adobe Experience Platform [Unified Tags](https://experienceleague.adobe.com/docs/experience-platform/administrative-tags/overview.html), you can easily classify your Journey Optimizer objects to improve search from the lists.
 
-![](../rn/assets/do-not-localize/campaigns-tag.gif)
+![Tags field in the campaign properties and tag filter in the Campaigns list](../rn/assets/do-not-localize/campaigns-tag.gif)
 
 Adding meaningful tags to audiences in Journey Optimizer lets you later filter and search on to more easily find audiences. Tags can additionally be used to organize audiences in relevant, searchable folders, create personalized offers and experiences, and use in experience decision rules.
 
@@ -154,7 +154,7 @@ You can either select an existing tag, or create a new one. To do so, follow the
 
 1. Start typing the name of the desired tag and/or select it from the list.
 
-    ![](assets/tags1.png)
+    ![Tags field in the Journey Properties pane for typing a tag name](assets/tags1.png)
 
     >[!NOTE]
     >
@@ -162,7 +162,7 @@ You can either select an existing tag, or create a new one. To do so, follow the
 
 1. If the tag you are searching for is not available, click **[!UICONTROL Create ""]** to define a new one - it is automatically added to the current object and becomes available for all other objects.
 
-    ![](assets/tags4.png)
+    ![Create option for a new tag in the Tags list of Journey Properties](assets/tags4.png)
 
 1. The list of the selected or created tags is displayed below the **[!UICONTROL Tags]** field. You can define as many tags as needed.
 
@@ -176,11 +176,11 @@ Each object list displays a dedicated column so you can easily visualize your ta
 
 A filter is also available to only display objects with certain tags.
 
-![](assets/tags2.png)
+![Journeys list with the Tags filter and the Tags column](assets/tags2.png)
 
-You can add or remove tags from any type of journey or campaign (live, draft, etc.). To do this, click the ![image showing the More actions button](../campaigns/assets/do-not-localize/rule-builder-icon-more.svg) button next to the object, and select **[!UICONTROL Edit tags]**. 
+You can add or remove tags from any type of journey or campaign (live, draft, etc.). To do this, click the ![More actions](../campaigns/assets/do-not-localize/rule-builder-icon-more.svg) button next to the object, and select **[!UICONTROL Edit tags]**. 
 
-![](assets/tags3.png)
+![Add or remove tags dialog opened from the Journeys list](assets/tags3.png)
 
 ### Manage tags {#manage-tags}
 

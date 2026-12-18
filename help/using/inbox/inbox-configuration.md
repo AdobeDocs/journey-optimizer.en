@@ -44,7 +44,7 @@ Before you can deliver Content card experiences through the Inbox, you must defi
 
 1. Access the **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]** menu, then click **[!UICONTROL Create channel configuration]**.
 
-    ![](assets/inbox-configuration-1.png)
+    ![Create channel configuration button in the Channel configurations list](assets/inbox-configuration-1.png)
 
 1. Enter a name and a description (optional) for the configuration.
 
@@ -56,13 +56,13 @@ Before you can deliver Content card experiences through the Inbox, you must defi
 
 1. Select **[!UICONTROL Inbox]** channel.
 
-    ![](assets/inbox-configuration-2.png)
+    ![Select channel field with Inbox selected in Create channel configuration](assets/inbox-configuration-2.png)
 
 1. Select **[!UICONTROL Marketing action]**(s) to associate consent policies to the messages using this configuration. All consent policies associated with the marketing action are leveraged in order to respect the preferences of your customers. [Learn more](../action/consent.md#surface-marketing-actions)
 
 1. Select the platform for which the Inbox experience will be applied.
 
-    ![](assets/inbox-configuration-3.png)
+    ![Platform options in the Inbox settings of a channel configuration](assets/inbox-configuration-3.png)
 
 1. For Web:
 
@@ -70,7 +70,7 @@ Before you can deliver Content card experiences through the Inbox, you must defi
 
     * In **[!UICONTROL Location on page]**, define the in-page placement, for example, the region or identifier your site uses for the inbox surface. [Learn more](../web/web-configuration.md)
 
-        ![](assets/inbox-configuration-4.png)
+        ![Web settings in the Inbox channel configuration](assets/inbox-configuration-4.png)
 
 1. For iOS and Android:
 

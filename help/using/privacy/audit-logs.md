@@ -61,7 +61,7 @@ This allows you to increase the visibility of activities performed in the system
 
 Each action is recorded with metadata in "audit logs" which are accessible in Adobe Experience Platform. For more on audit logs, including how to view and manage them in UI or API, refer to [Adobe Experience Platform documentation](https://experienceleague.adobe.com/docs/experience-platform/landing/governance-privacy-security/audit-logs/overview.html).
 
-![](assets/audit-logs.png)
+![Audits Activity log filtered on the Journey category with event details](assets/audit-logs.png)
 
 ## Event types captured by audit logs {#events}
 

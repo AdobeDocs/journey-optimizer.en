@@ -69,7 +69,7 @@ To define an action and use the helper for personalization, follow these steps:
 
     Note the Action ID and copy it.
 
-    ![](assets/external-data-action.png)
+    ![Action ID with copy button in the Edit Action pane of the Actions list](assets/external-data-action.png)
 
 1. Create an inbound campaign or journey action. For this example, we are showing how to use the externalDataLookup helper in a Code-based Experience JSON action, but it can be used in a personalization field in any inbound channel.
 
@@ -77,7 +77,7 @@ To define an action and use the helper for personalization, follow these steps:
 
 1. Click the `+` button to insert the externalDataLookup helper. The helper expression is inserted in the editor, with placeholder values for the `actionId` and `result`.
 
-    ![](assets/external-data-personalization.png)
+    ![externalDataLookup helper inserted with placeholder values in the editor](assets/external-data-personalization.png)
 
     Replace the placeholder values as follows:
     
@@ -86,11 +86,11 @@ To define an action and use the helper for personalization, follow these steps:
 
 1. Add any variable parameter values to be passed as part of the endpoint call. For example, here is how you might pass a language parameter and a max items parameter.
 
-    ![](assets/external-data-personalization-example.png)
+    ![externalDataLookup helper with language and max items query parameters](assets/external-data-personalization-example.png)
 
 1. Use the result variable to access the fetched data and insert it into the content for the inbound action. For example, here is how you might return a JSON array of items fetched from the endpoint.
 
-    ![](assets/external-data-personalization-result.png)
+    ![JSON array of fetched items built from the result variable with the each helper](assets/external-data-personalization-result.png)
 
 ## How it works
 
@@ -229,7 +229,7 @@ For example:
 
 Under the Edge Delivery Section of assurance trace as part of execution details a new customActions block has been added with request and response details similar to the one below. The errors section should help with debugging if there were any issues while executing custom action.
 
-![](assets/external-data-troubleshoot.png "width=50%")
+![customActions block in the execution details of the Edge Delivery trace](assets/external-data-troubleshoot.png "width=50%")
 
 ## Frequently asked questions {#faq-external-data}
 

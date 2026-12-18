@@ -31,7 +31,7 @@ For complete understanding, this information should be combined with the documen
 
 **Guardrails:**
 
-* Web, Code-based, Content cards, and Direct mail are not available in API-triggered campaigns. Email, Push, Mobile messages, In-app, LINE, and WhatsApp are available in Journeys, Action campaigns, and API-triggered campaigns.
+* In-app, Web, Code-based, Content cards, Direct mail, LINE, and WhatsApp are not available in API-triggered campaigns. Email, Push, and Mobile messages are available in Journeys, Action campaigns, and API-triggered campaigns. Custom channels are available in API-triggered campaigns for Marketing only. iOS Live activities are available in API-triggered campaigns only.
 * Multi-step workflows, wait activities, conditional branching, and send-time optimization are available in Journeys and not in Action campaigns or API-triggered campaigns.
 * Real-time triggers are not available in Action campaigns. A/B testing is not available in API-triggered campaigns.
 * In Journeys, API triggering is available for unitary event journeys only (event sent via API). API triggering is not available in Action campaigns.
@@ -91,4 +91,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: b72723b7 -->
+<!-- ai-section-version: 1 | source-hash: a62960dc -->

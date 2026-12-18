@@ -55,6 +55,7 @@ For complete understanding, this information should be combined with the documen
 * To design a content card: [Design a content card](/help/using/content-card/design-content-card.md)
 * To implement content cards in landing pages: [Content cards in landing pages](/help/using/content-card/content-card-lp.md)
 * To track and analyze content card performance: [Content card reporting](/help/using/content-card/content-card-report.md)
+* For the full list of channels by journey and campaign type: [Channels in journeys & campaigns](/help/using/channels/gs-channels.md)
 
 **Personas:**
 
@@ -67,4 +68,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 05d190de -->
+<!-- ai-section-version: 1 | source-hash: 903305f1 -->

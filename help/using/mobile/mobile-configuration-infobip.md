@@ -106,7 +106,7 @@ To configure Infobip with Journey Optimizer, follow these steps:
     >
     >The message must be structured to align with the provider's payload format.
 
-    ![](assets/verify-connection.png)
+    ![Verify SMS Connection dialog for an API credential](assets/verify-connection.png)
 
 After creating and configuring your API credential, you now need to create a channel configuration for SMS and MMS messages. [Learn more](mobile-configuration-surface.md)
 

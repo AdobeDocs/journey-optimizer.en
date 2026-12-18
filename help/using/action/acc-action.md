@@ -146,7 +146,7 @@ To create a Campaign action, follow these steps:
 1. Create a new action. [Learn how to create custom actions](../action/action.md).
 1. Enter a name and description.
 1. In the **[!UICONTROL Action type]** field, select **[!UICONTROL Adobe Campaign Classic]**.
-    ![](assets/accintegration1.png)
+    ![Action configuration pane with the Adobe Campaign Classic action type](assets/accintegration1.png)
 1. Click in the **[!UICONTROL Payload]** field and paste an example of the JSON payload corresponding to the Campaign message. Contact Adobe to get this payload.
 1. Set each field as either static or variable based on whether you want it to be mapped on the Journey canvas. For example, fields like email channel parameters and personalization fields (`ctx`) should typically be set as variables so they can dynamically adapt within the journey.
 1. Click **[!UICONTROL Save]**.

@@ -69,7 +69,7 @@ Experiments are a set of randomized trials, which in the context of online testi
 
 ## Why run Experiments?
 
-![](assets/content_experiment_schema.png)
+![Key elements for Experimentation as a cycle from Research to Deploy best performer](assets/content_experiment_schema.png)
 
 Experiments allow you to isolate the changes that lead to improvements in your metrics. As illustrated in the image above: some randomly selected users are exposed to each treatment group meaning that on average the groups will share the same characteristics. Thus, any difference in outcomes can be interpreted as being due to the differences in the treatments received i.e., you are able to establish a causal link between the changes you made, and the outcomes you are interested in.
 
@@ -103,14 +103,14 @@ Objective metrics can be grouped into two main classes:
 
 For direct objective metrics where Adobe Journey Optimizer tracks your messages, the response events of end users are automatically tagged with the campaign and treatment identifiers, allowing direct association of the response metric with a treatment. [Learn more about tracking](../email/message-tracking.md).
 
-![](assets/technote_2.png)
+![Direct conversion data flow from treatment assignment to the experimentation report](assets/technote_2.png)
 
 For indirect or "bottom of funnel" objectives such as purchases, the response events of end users are not tagged with campaign and treatment identifiers i.e., a purchase event happens after the exposure to a treatment, there is no direct association of that purchase with a prior treatment assignment. For these metrics, Adobe will associate the treatment with the bottom of funnel conversion event if:
 
 * The user identity is the same at assignment and conversion event time. 
 * The conversion happens within seven days of the treatment assignment. 
 
-![](assets/technote_3.png)
+![Indirect conversion data flow with purchases matched to a treatment within 7 days](assets/technote_3.png)
 
 Adobe Journey Optimizer then uses advanced "anytime valid" statistical methods to interpret this raw reporting data, which allows you to interpret your experimentation reports. For more on this, refer to [this page](../content-management/experiment-calculations.md).
 
@@ -156,7 +156,7 @@ To gain true business insights, you should stick to just one Experiment. Instead
 >title="Summary widget"
 >abstract="The Summary widget provides an overview of your experiment results, including whether they are conclusive or not. It offers a quick and easy way to understand the outcome of your experiment."
 
-![](assets/experimentation_report_3.png)
+![Campaign experimentation report comparing three treatments on outbound clicks](assets/experimentation_report_3.png)
 
 This section describes the Experiment reports and how to understand the various statistical quantities that are presented.
 

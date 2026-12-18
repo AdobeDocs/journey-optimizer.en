@@ -51,19 +51,19 @@ Manage your generative models from a centralized location. View all available mo
 
 1. From the **[!UICONTROL Brands]** menu, select the **[!UICONTROL Generative models]** tab.
 
-    ![](assets/gen-model-manage-1.png){zoomable="yes"}
+    ![Generative models tab of the Brands page with the list of models](assets/gen-model-manage-1.png){zoomable="yes"}
 
-1. Click the ![](assets/do-not-localize/Smock_Filter_18_N.svg) icon to access the filter menu. Filter models by **[!UICONTROL Type]** or **[!UICONTROL Status]**.
+1. Click the ![Filter](assets/do-not-localize/Smock_Filter_18_N.svg) icon to access the filter menu. Filter models by **[!UICONTROL Type]** or **[!UICONTROL Status]**.
 
-    ![](assets/gen-model-manage-2.png){zoomable="yes"}
+    ![Filter menu on the Generative models tab of the Brands page](assets/gen-model-manage-2.png){zoomable="yes"}
 
 1. Use the search bar to find a specific generative model by name.
 
-1. Click the ![](assets/do-not-localize/Smock_More_18_N.svg) icon to access the advanced menu, where you can enable or disable your model, or delete it.
+1. Click the ![More actions](assets/do-not-localize/Smock_More_18_N.svg) icon to access the advanced menu, where you can enable or disable your model, or delete it.
 
     Note that only **[!UICONTROL Custom models]** can be deleted.
 
-    ![](assets/gen-model-manage-6.png){zoomable="yes"}
+    ![Advanced menu for a custom model in the Generative models list](assets/gen-model-manage-6.png){zoomable="yes"}
 
 1. Click **[!UICONTROL Add model]** to create a new generative model from scratch.
 
@@ -83,7 +83,7 @@ By creating custom Firefly model providers, you can expand your AI capabilities 
 
 1. From the **[!UICONTROL Brands]** menu, access the **[!UICONTROL Generative Models]** tab and click **[!UICONTROL Add model]**.
 
-    ![](assets/gen-model-manage-4.png){zoomable="yes"}
+    ![Add model button on the Generative models tab of the Brands page](assets/gen-model-manage-4.png){zoomable="yes"}
 
 1. Enter a **[!UICONTROL Name]** for your model.
 
@@ -97,13 +97,13 @@ By creating custom Firefly model providers, you can expand your AI capabilities 
 
     For more information, refer to the [Firefly custom models documentation](https://helpx.adobe.com/firefly/web/work-with-enterprise-features/train-custom-models/manage-custom-models.html). 
     
-    ![](assets/gen-model-manage-10.png){zoomable="yes"}
+    ![Firefly Text to Image Preview and Test page with the custom model ID in the URL](assets/gen-model-manage-10.png){zoomable="yes"}
 
     +++
 
     <br/>
 
-    ![](assets/gen-model-manage-5.png){zoomable="yes"}
+    ![Model id field in the Model details form of the Add model page](assets/gen-model-manage-5.png){zoomable="yes"}
 
 1. Optionally, enter a **[!UICONTROL Description]** to help identify the model.
 
@@ -111,11 +111,11 @@ By creating custom Firefly model providers, you can expand your AI capabilities 
 
 1. Once the connection test is successful, click **[!UICONTROL Save]** to save your model configuration.
 
-     ![](assets/gen-model-manage-7.png){zoomable="yes"}
+     ![Add model page with successful connection test message and the Save button](assets/gen-model-manage-7.png){zoomable="yes"}
 
 1. After saving, your custom model is added to your models list. You can disable or delete it at any time.
 
-     ![](assets/gen-model-manage-8.png){zoomable="yes"}
+     ![Delete and Disable buttons on the details page of a custom model](assets/gen-model-manage-8.png){zoomable="yes"}
 
 <!--
 1. Once the connection test is successful, choose whether to enable the model for selected brands.
@@ -127,6 +127,6 @@ By creating custom Firefly model providers, you can expand your AI capabilities 
 
 Once configured, you can select any of your custom generative models when creating images in your content. [Learn more about generating images](generative-image.md).
 
-![](assets/gen-model-manage-9.png){zoomable="yes"}
+![Generative model dropdown in the Image settings with a custom model selected](assets/gen-model-manage-9.png){zoomable="yes"}
 
 {{$include /help/_includes/do-not-localize/content-management/ai-augmented-generative-models.md}}

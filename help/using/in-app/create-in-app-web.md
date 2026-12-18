@@ -57,11 +57,11 @@ To set up your Web In-app channel, follow the steps below:
 
 1. Access the **[!UICONTROL Campaigns]** menu, then click **[!UICONTROL Create campaign]**.
 
-1. Choose your campaign execution type: Scheduled or API-triggered. Learn more about campaign types on [this page](../campaigns/create-campaign.md#campaigntype).
+1. Select the **Scheduled - Marketing** campaign type. Learn more about campaign types on [this page](../campaigns/get-started-with-campaigns.md#campaign-types).
 
 1. From the **[!UICONTROL Actions]** drop-down, choose the **[!UICONTROL In-app message]**. 
 
-    ![](assets/in_app_web_surface_1.png)
+    ![In-app message option in the Add action drop-down on the campaign Actions tab](assets/in_app_web_surface_1.png)
 
 1. Choose or create your Web In-app configuration. [Learn more](inapp-configuration.md#channel-prerequisites)
 
@@ -73,7 +73,7 @@ To set up your Web In-app channel, follow the steps below:
 
 1. From the **[!UICONTROL Audience]** tab, click the **[!UICONTROL Select audience]** button to define the audience to target from the list of available Adobe Experience Platform audiences. [Learn more](../audience/about-audiences.md).
 
-    ![](assets/in_app_web_surface_5.png)
+    ![Select audience button on the Audience tab of the campaign](assets/in_app_web_surface_5.png)
 
     >[!CAUTION]
     >
@@ -102,7 +102,7 @@ To set up your Web In-app channel, follow the steps below:
 
     1. Choose the **[!UICONTROL Or]** condition if you want to add more **[!UICONTROL Triggers]** to further expand your rule.
 
-        ![](assets/in_app_web_surface_8.png)
+        ![In-app message trigger with two triggers joined by the Or condition](assets/in_app_web_surface_8.png)
 
     1. Choose the **[!UICONTROL And]** condition if you want to add a custom **[!UICONTROL Trait]** and better fine-tune your rule.
 
@@ -115,7 +115,7 @@ To set up your Web In-app channel, follow the steps below:
         
         +++
 
-        ![](assets/in_app_web_surface_9.png)
+        ![In-app message trigger with an And condition on an XDM event type](assets/in_app_web_surface_9.png)
 
     1. Click **[!UICONTROL Make group]** to group triggers together.
 
@@ -130,11 +130,11 @@ To set up your Web In-app channel, follow the steps below:
 
 1. From the **[!UICONTROL Schedule]** tab, Campaigns are designed to be executed on a specific date or on a recurring frequency. Learn how to configure the **[!UICONTROL Schedule]** of your campaign in [this section](../campaigns/create-campaign.md#schedule). 
 
-    ![](assets/in_app_web_surface_6.png)
+    ![Schedule tab of the campaign with start and end settings](assets/in_app_web_surface_6.png)
 
 1. Access the **[!UICONTROL Content]** tab to start designing your Web In-app message. [Learn more](design-in-app.md)
 
-    ![](assets/in_app_web_surface_7.png)
+    ![Content tab of the campaign opened to design the Web In-app message](assets/in_app_web_surface_7.png)
 
 **Related topics:**
 

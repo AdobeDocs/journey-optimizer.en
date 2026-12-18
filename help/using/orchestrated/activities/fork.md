@@ -42,7 +42,7 @@ The **[!UICONTROL Fork]** activity is a **[!UICONTROL Flow control]** component 
 
 Follow these steps to configure the **[!UICONTROL Fork]** activity:
 
-![](../assets/workflow-fork.png)
+![Fork activity properties with the Transitions section](../assets/workflow-fork.png)
 
 1. Add a **[!UICONTROL Fork]** activity to your Orchestrated campaign.
 
@@ -50,7 +50,7 @@ Follow these steps to configure the **[!UICONTROL Fork]** activity:
 
 1. Assign a label to each outbound transition. By default, two transitions are provided.
 
-1. To remove a transition, click the ![](../assets/do-not-localize/Smock_Delete_18_N.svg) icon.
+1. To remove a transition, click the ![Delete](../assets/do-not-localize/Smock_Delete_18_N.svg) icon.
 
 1. If needed, click **[!UICONTROL Add transition]** to add an additional outbound transition. 
 
@@ -63,7 +63,7 @@ After a **[!UICONTROL Build audience]** activity selects the target population, 
 * **Branch 1** connects to a Marketing email channel activity. Messages follow standard business rules and are sent only to opted-in profiles.
 * **Branch 2** connects to a Transactional email channel activity. Messages bypass business rules and are delivered to all profiles regardless of opt-in status.
 
-![](../assets/workflow-fork.png)
+![Fork activity properties with the Transitions section](../assets/workflow-fork.png)
 
 This pattern is useful for understanding how channel category settings affect delivery behavior, and for sending different message types to the same audience in a single campaign run.
 

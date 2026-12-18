@@ -49,6 +49,7 @@ For complete understanding, this information should be combined with the documen
 * To track and analyze the performance of your web campaigns with detailed reporting: [Monitor web experiences](/help/using/web/monitor-web-experiences.md)
 * To create and optimize web content with text and images using AI: [Generate web content with AI](/help/using/content-management/generative-full-content.md)
 * To personalize web experiences with decision policies: [Use Decisioning in web experiences](/help/using/experience-decisioning/use-decision-policy.md)
+* For the full list of channels by journey and campaign type: [Channels in journeys & campaigns](/help/using/channels/gs-channels.md)
 
 **Personas:**
 
@@ -63,4 +64,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: c9a7e9e2 -->
+<!-- ai-section-version: 1 | source-hash: c379666a -->

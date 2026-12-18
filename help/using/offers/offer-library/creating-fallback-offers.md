@@ -61,7 +61,7 @@ The fallback offer is sent to customers if they are not eligible for other offer
 
 The list of fallback offers is accessible in the **[!UICONTROL Offers]** menu.
 
-![](../assets/offers_list.png)
+![Offers list on the Offers tab](../assets/offers_list.png)
 
 To create a fallback offer, follow these steps:
 
@@ -71,17 +71,17 @@ To create a fallback offer, follow these steps:
 
 1. Click **[!UICONTROL Create offer]**, then select **[!UICONTROL Fallback offer]**.
 
-    ![](../assets/create_fallback.png)
+    ![New offer dialog with the Fallback offer option selected](../assets/create_fallback.png)
 
 1. Specify the fallback offer's name. You can also associate one or several existing collection qualifier(s) (previously known as "tags") to it, allowing you to search and organize the Offer Library more easily.
 
-    ![](../assets/fallback_details.png)
+    ![Offer details step of the Create new fallback offer screen](../assets/fallback_details.png)
 
 1. To assign custom or core data usage labels to the offer, select **[!UICONTROL Manage access]**. [Learn more about Object Level Access Control (OLAC)](../../administration/object-based-access.md)
 
 1. Create one or several representations for the fallback offer. To do this, drag and drop placements from the left pane, like when creating a personalized offer. See [Create personalized offers](../offer-library/creating-personalized-offers.md).
 
-    ![](../assets/fallback_content.png)
+    ![Add representations step of the fallback offer creation](../assets/fallback_content.png)
 
     >[!CAUTION]
     >
@@ -91,13 +91,13 @@ To create a fallback offer, follow these steps:
 
     You can also save the fallback offer as a draft, in order to edit and approve it later on.
 
-    ![](../assets/fallback_review.png)
+    ![Review step of the fallback offer with the Save offer dialog](../assets/fallback_review.png)
 
 1. The fallback offer displays in the list with the **[!UICONTROL Live]** or **[!UICONTROL Draft]** status, depending on whether you approved it or not in the previous step.
 
     It is now ready to be delivered to customers. You can select it to display its properties and edit it. <!-- no suppression? -->
 
-    ![](../assets/fallback_created.png)
+    ![Offers list with the new fallback offer selected and its details panel](../assets/fallback_created.png)
 
 ## How-to video {#video}
 

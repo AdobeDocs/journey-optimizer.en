@@ -67,7 +67,7 @@ AI & Intelligent Features
 
 Discover how AI helps you create content, optimize send times, and make smarter decisions.
 
-[Explore AI capabilities](../using/start/ai-features.md)
+[Explore Coworker](../using/start/coworker.md)
 :::
 
 ::::

@@ -46,17 +46,17 @@ Once you designed your [landing page content](lp-content.md), you can save it fo
 
 1. Select **[!UICONTROL Save as content template]** from the drop-down menu.
 
-    ![](assets/lp_designer-save-template.png)
+    ![More menu in the content designer with Save as content template](assets/lp_designer-save-template.png)
 
 1. Add a name for this template.
 
-    ![](assets/lp_designer-template-name.png)
+    ![Save as content template dialog with a template name](assets/lp_designer-template-name.png)
 
 1. Click **[!UICONTROL Save]**.
 
 Next time you create a landing page, you can use this template to build your content. Learn how in the [section](#use-saved-template) below.
 
-![](assets/lp_designer-saved-template.png)
+![Create your primary landing page screen with the new template in Saved templates](assets/lp_designer-saved-template.png)
 
 ## Use a saved template {#use-saved-template}
 
@@ -64,13 +64,13 @@ Next time you create a landing page, you can use this template to build your con
 
 1. You can sort them **[!UICONTROL By name]**, **[!UICONTROL Last modified]** and **[!UICONTROL Last created]**.
 
-    ![](assets/lp_designer-saved-templates.png)
+    ![Sort by menu in the Copy from existing landing page section](assets/lp_designer-saved-templates.png)
 
 1. Select the template of your choice from the list.
 
 1. Once selected, you can navigate between all the saved templates using the right and left arrrows.
 
-    ![](assets/lp_designer-saved-templates-navigate.png)
+    ![Select design template preview of a saved template with navigation arrows](assets/lp_designer-saved-templates-navigate.png)
 
 1. Click **[!UICONTROL Use this template]**.
 

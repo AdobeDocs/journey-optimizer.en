@@ -70,7 +70,7 @@ To make your code-based experience live from a journey, follow the steps below.
 
 1. From the journey, select the **[!UICONTROL Publish]** option, located in the top right drop-down menu.
 
-    ![](assets/code-based-journey-publish.png)
+    ![Publish button in the top bar of the journey canvas](assets/code-based-journey-publish.png)
 
     >[!NOTE]
     >
@@ -86,13 +86,13 @@ Your code-based journey takes the **[!UICONTROL Live]** status and is now visibl
 
 1. From your code-based campaign, select **[!UICONTROL Review to activate]**.
 
-    ![](assets/code-based-campaign-review.png)
+    ![Review to activate button in the top bar of a code-based campaign](assets/code-based-campaign-review.png)
 
 1. Check and edit if needed the content, properties, configuration, audience and schedule.
 
 1. Select **[!UICONTROL Activate]**.
 
-    ![](assets/code-based-campaign-activate.png)
+    ![Activate button on the Review to activate screen of a code-based campaign](assets/code-based-campaign-activate.png)
 
     >[!NOTE]
     >
@@ -116,11 +116,11 @@ When a code-based experience is live, you can stop it to prevent your audience f
 
     * From the campaign top menu, select **[!UICONTROL Stop campaign]**.
 
-        ![](assets/code-based-campaign-stop.png)
+        ![Stop campaign button in the top bar of a live code-based campaign](assets/code-based-campaign-stop.png)
 
     * From the journey top menu, click the **[!UICONTROL More]** button and select **[!UICONTROL Stop]**.
 
-        ![](assets/code-based-journey-stop.png)
+        ![Stop option in the More menu of a live code-based journey](assets/code-based-journey-stop.png)
 
 1. The modifications you added will not be visible anymore to the audience you defined.
 

@@ -71,7 +71,7 @@ When a recipient clicks the opt-out link, their unsubscribe request is processed
 
 To check that the corresponding profile's choice has been updated, go to Experience Platform and [browse to that profile](https://experienceleague.adobe.com/en/docs/experience-platform/profile/ui/user-guide?lang=en#browse-tab){target="_blank"}. In the [Attributes tab](https://experienceleague.adobe.com/en/docs/experience-platform/profile/ui/user-guide#attributes){target="_blank"}, you can see the value for **[!UICONTROL choice]** has changed to **[!UICONTROL no]**. Learn more about consent processing in the [Experience Platform documentation](https://experienceleague.adobe.com/docs/experience-platform/landing/governance-privacy-security/consent/adobe/overview.html){target="_blank"}.
 
-![](assets/opt-out-profile-choice.png)
+![Profile Attributes tab with the marketing email consent choice set to no](assets/opt-out-profile-choice.png)
 
 >[!NOTE]
 >
@@ -92,7 +92,7 @@ To set a personalized unsubscribe URL, insert a one-click opt-out link into the 
 1. Access your email content and [insert a link](../email/message-tracking.md#insert-links).
 1. Select **[!UICONTROL One click Opt-out]** as the type of link.
 
-    ![](assets/message-tracking-opt-out.png)
+    ![One click Opt-out link type in the Email Designer link settings](assets/message-tracking-opt-out.png)
 
 1. Enter the URL of the landing page where the user is redirected once unsubscribed. This page is here to confirm that opting out was successful.
 
@@ -100,13 +100,13 @@ To set a personalized unsubscribe URL, insert a one-click opt-out link into the 
     >
     >If you enabled the **[!UICONTROL List-Unsubscribe]** option at the [channel configuration level](email-settings.md#list-unsubscribe) and have the default **[!UICONTROL One-click unsubscribe URL]** option unchecked, this landing page URL is also used when users click the unsubscribe link in the email header. [Learn more](list-unsubscribe.md)
 
-    ![](assets/message-tracking-opt-out-confirmation.png)
+    ![Url field of a One click Opt-out link in the Email Designer](assets/message-tracking-opt-out-confirmation.png)
 
     You can personalize your links. Learn more about personalized URLs in [this section](../personalization/personalization-syntax.md).
 
 1. Select how you want to apply the opting out: at the channel or identity level.
 
-    ![](assets/message-tracking-opt-out-level.png)
+    ![Output Level drop-down for the One click Opt-out link](assets/message-tracking-opt-out-level.png)
 
     * **[!UICONTROL Channel]**: The opt-out applies to future messages sent to the profile's target (i.e. email address) for the current channel. If several targets are associated with a profile, the opt-out applies to all targets (i.e. email addresses) in the profile for that channel.
     * **[!UICONTROL Identity]**: The opt-out applies to future messages sent to the specific target (i.e. email address) being used for the current message.
@@ -147,7 +147,7 @@ Query parameters:
 
 These two parameters will be included into the third-party landing page URL sent to your recipient:
 
-![](assets/opt-out-parameters.png)
+![Third-party landing page URL with the params and pid parameters](assets/opt-out-parameters.png)
 
 Header requirements:
 
@@ -182,17 +182,17 @@ You first need to add an unsubscribe link into a message. To do this, follow the
 
 1. Create a message and [insert a link](../email/message-tracking.md#insert-links) using the contextual toolbar.
 
-    ![](assets/opt-out-insert-link.png)
+    ![Insert link button in the Email Designer contextual toolbar](assets/opt-out-insert-link.png)
 
 1. Select the **[!UICONTROL Landing page]** from the **[!UICONTROL Type]** drop-down list, and select your opt-out landing page in the **[!UICONTROL Landing page]** field.
 
     If you are using an external landing page, select **[!UICONTROL External Opt-out/Unsubscription]** from the **[!UICONTROL Type]** drop-down list.
 
-    ![](assets/opt-out-link-type.png)
+    ![Type drop-down list of link types in the Email Designer link settings](assets/opt-out-link-type.png)
     
     In the **[!UICONTROL Link]** field, paste the link to your third-party landing page.
 
-    ![](assets/opt-out-link-url.png)
+    ![Url field in the External Opt-out/Unsubscription link settings](assets/opt-out-link-url.png)
 
 1. Click **[!UICONTROL Save]**.
 
@@ -207,7 +207,7 @@ For the entire landing page opt-out flow to complete successfully, the following
 
 1. **Visit** - The landing page loads and is displayed to the recipient.
 
-    ![](assets/opt-out-lp-example.png)
+    ![Unsubscribe landing page with a reason drop-down and an Unsubscribe button](assets/opt-out-lp-example.png)
 
 1. **Submit** - The recipient submits the opt-out form by clicking the unsubscribe button on the landing page.
 
@@ -217,7 +217,7 @@ For the entire landing page opt-out flow to complete successfully, the following
 
 1. **Unsubscribe** - The system processes the unsubscription request. The opted-out recipient is redirected to a confirmation message screen indicating that opting out was successful.
 
-    ![](assets/opt-out-confirmation-example.png)
+    ![Opt-out confirmation message shown after unsubscribing](assets/opt-out-confirmation-example.png)
 
 1. **Consent update** - The profile data is updated with the consent in profile attributes through the API call, which excludes the profile from future email sends.
 

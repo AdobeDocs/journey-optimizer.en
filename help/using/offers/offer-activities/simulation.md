@@ -69,7 +69,7 @@ This enables you to test and refine various versions of your offers with no impa
 
 To access this feature, select the **[!UICONTROL Simulation]** tab from the **[!UICONTROL Decision management]** > **[!UICONTROL Offers]** menu.
 
-![](../assets/offers_simulation-tab.png)
+![Simulation tab of the Offers screen in the Decision management menu](../assets/offers_simulation-tab.png)
 
 >[!NOTE]
 >
@@ -94,7 +94,7 @@ First you need to select the test profiles that you are going to use for simulat
 
 1. Click **[!UICONTROL Manage profile]**.
 
-    ![](../assets/offers_simulation-manage-profile.png)
+    ![Simulation tab with the Manage profile button](../assets/offers_simulation-manage-profile.png)
 
 1. Select the identity namespace you want to use to identify test profiles. In this example, we will use the **Email** namespace.
 
@@ -104,15 +104,15 @@ First you need to select the test profiles that you are going to use for simulat
 
 1. Enter the identity value and click **[!UICONTROL View]** to list the available profiles.
 
-    ![](../assets/offers_simulation-add-profile.png)
+    ![Add profile dialog with an Email identity value and the View button](../assets/offers_simulation-add-profile.png)
 
 1. Add other profiles if you want to test different profile data, and save your selection.
 
-    ![](../assets/offers_simulation-save-profiles.png)
+    ![Add profile dialog listing test profiles with the Save button](../assets/offers_simulation-save-profiles.png)
 
 1. Once added, all profiles are listed in the drop-down list under **[!UICONTROL Test profile]**. You can switch between the saved test profiles to display the results for each selected profile.
 
-    ![](../assets/offers_simulation-saved-profiles.png)
+    ![Test profile drop-down open with the saved test profiles](../assets/offers_simulation-saved-profiles.png)
 
     >[!NOTE]
     >
@@ -126,11 +126,11 @@ Now select the offer decisions that you want to simulate on your test profiles.
 
 1. Select **[!UICONTROL Add decision scope]**.
 
-    ![](../assets/offers_simulation-add-decision.png)
+    ![Empty Simulation tab with the Add decision scope button](../assets/offers_simulation-add-decision.png)
 
 1. Select a placement from the list.
 
-    ![](../assets/offers_simulation-add-decision-scope.png)
+    ![Add decision scope dialog with the Placement drop-down open](../assets/offers_simulation-add-decision-scope.png)
 
 1. The available decisions are displayed.
 
@@ -139,13 +139,13 @@ Now select the offer decisions that you want to simulate on your test profiles.
     
     Select the decision of your choice and click **[!UICONTROL Add]**.
 
-    ![](../assets/offers_simulation-add-decision-scope-add.png)
+    ![Add decision scope dialog with a decision checked and the Add button](../assets/offers_simulation-add-decision-scope-add.png)
 
 1. The decision scope you just defined displays in the main workspace.
 
     You can adjust the number of offers that you want to request. For example, if you select 2, the best 2 offers will display for this decision scope.
 
-    ![](../assets/offers_simulation-request-offer.png)
+    ![Decision scopes list with the Request offer field set to 2](../assets/offers_simulation-request-offer.png)
 
     >[!NOTE]
     >
@@ -153,7 +153,7 @@ Now select the offer decisions that you want to simulate on your test profiles.
 
 1. Repeat the steps above to add as many decisions as you need.
 
-    ![](../assets/offers_simulation-add-more-decisions.png)
+    ![Decision scopes list with the Add decision button](../assets/offers_simulation-add-more-decisions.png)
 
     >[!NOTE]
     >
@@ -165,11 +165,11 @@ To edit the default settings for your simulations, follow the steps below.
 
 1. Click **[!UICONTROL Settings]**.
 
-    ![](../assets/offers_simulation-settings.png)
+    ![Simulation tab with a decision scope added and the Settings button](../assets/offers_simulation-settings.png)
 
 1. In the **[!UICONTROL Deduplication]** section, you can choose to allow duplicate offers across decisions and/or placements. It means that multiple decisions/placements may get assigned the same offer.
 
-    ![](../assets/offers_simulation-settings-deduplication.png)
+    ![Settings dialog with the Deduplication section](../assets/offers_simulation-settings-deduplication.png)
 
     >[!NOTE]
     >
@@ -177,7 +177,7 @@ To edit the default settings for your simulations, follow the steps below.
 
 1. In the **[!UICONTROL Response format]** section, you can choose to include metadata in the code view. Check the corresponding option, and select the metadata of your choice. They will be displayed in the request and response payloads when selecting **[!UICONTROL View code]**. Learn more in the [View simulation results](#simulation-results) section.
 
-    ![](../assets/offers_simulation-settings-response-format.png)
+    ![Settings dialog with the Simulation response format section](../assets/offers_simulation-settings-response-format.png)
 
     >[!NOTE]
     >
@@ -209,13 +209,13 @@ Once you have added a decision scope and selected a test profile, you can view t
 
 1. Click **[!UICONTROL View results]**.
 
-    ![](../assets/offers_simulation-view-results.png)
+    ![Simulation tab with two decision scopes and the View results button](../assets/offers_simulation-view-results.png)
 
 1. The best available offer(s) are displayed according to the selected profile for each decision.
 
     Select an offer to display its details.
 
-    ![](../assets/offers_simulation-offer-details.png)
+    ![Simulation results with the Offer information panel for a selected offer](../assets/offers_simulation-offer-details.png)
 
 1. Click **[!UICONTROL View code]** to display the request and response payloads. [Learn more](#view-code)
 
@@ -231,19 +231,19 @@ Once you have added a decision scope and selected a test profile, you can view t
 
 1. Use the **[!UICONTROL View code]** button to display the request and response payloads.
 
-    ![](../assets/offers_simulation-view-code.png)
+    ![Simulation results with the View code button](../assets/offers_simulation-view-code.png)
 
     The code view shows the developer information for the current user. By default, the **[!UICONTROL Response payload]** is displayed.
 
-    ![](../assets/offers_simulation-request-payload.png)
+    ![Developer information dialog with the Request payload tab selected](../assets/offers_simulation-request-payload.png)
 
 1. Click **[!UICONTROL Response payload]** or **[!UICONTROL Request payload]** to navigate between the two tabs.
 
-    ![](../assets/offers_simulation-response-payload.png)
+    ![Developer information dialog with the Response payload tab selected](../assets/offers_simulation-response-payload.png)
 
 1. To use the request payload outside of [!DNL Journey Optimizer] - for troubleshooting purpose for example, copy it using the **[!UICONTROL Copy to clipboard]** button on top of the code view.
 
-    ![](../assets/offers_simulation-copy-payload.png)
+    ![Developer information dialog with the Copy to clipboard icon](../assets/offers_simulation-copy-payload.png)
     
     <!--You cannot copy the response payload. ACTUALLY YES YOU CAN > to confirm with PM/dev? -->
 

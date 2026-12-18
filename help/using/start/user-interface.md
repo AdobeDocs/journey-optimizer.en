@@ -87,17 +87,17 @@ The home page provides:
 
 ### Coworker and AI Recommendations {#cx-enterprise-coworker}
 
-CX Enterprise Coworker is the in-product conversational experience. On the Journey Optimizer home page, enter a business goal in the **"What would you like to accomplish today?"** prompt to start a conversation. It provides instant help and operational insights. [Learn more about CX Enterprise Coworker](ai-features.md#cx-coworker).
+CX Enterprise Coworker is the in-product conversational experience. On the Journey Optimizer home page, enter a business goal in the **"What would you like to accomplish today?"** prompt to start a conversation. It provides instant help and operational insights. [Learn more about CX Enterprise Coworker](coworker.md).
 
 Coworker can also start working for you. The **[!UICONTROL AI Recommendations]** panel, on the right side of the home page, surfaces AI-generated recommendations when specific alerts are triggered. For now, AI recommendations support two alerts: **Journey Anomaly Detected** and **Custom action error rate exceeded**. [Learn more about these alerts](../reports/alerts.md#available-alerts).
 
-![](assets/ai-recommendations-home.png)
+![AI Recommendations panel on the right side of the home page](assets/ai-recommendations-home.png)
 
 By default, AI monitoring is disabled. To enable it, locate the **[!UICONTROL AI Recommendations]** panel on the home page, then select **[!UICONTROL Enable]**.
 
 Once enabled, select a recommendation card to open Coworker and review the analysis and recommended next steps already prepared, without having to request an investigation first. The analysis includes the detected issue, relevant findings, and recommended actions. Continue the conversation to explore the findings and decide how to address the issue.
 
-![](assets/ai-recommendations-coworker.png)
+![Coworker analysis and next steps for a custom action failure alert](assets/ai-recommendations-coworker.png)
 
 >[!AVAILABILITY]
 >
@@ -376,7 +376,7 @@ The left navigation organizes Journey Optimizer capabilities into functional cat
 >[!CONTEXTUALHELP]
 >id="ajo_admin_sms_webhook_relay_auth_body"
 >title="Auth body"
->abstract="The request body Journey Optimizer sends to the authentication endpoint when requesting a token. Always enter valid JSON, even if Auth Content Type is set to `application/x-www-form-urlencoded`. Journey Optimizer serializes it to the correct format server-side before calling the token endpoint. Example: `{"grant_type":"client_credentials","client_id":"...","client_secret":"...","scope":"..."}`"
+>abstract="The request body Journey Optimizer sends to the authentication endpoint when requesting a token. Always enter valid JSON, even if Auth Content Type is set to `application/x-www-form-urlencoded`. Journey Optimizer serializes it to the correct format server-side before calling the token endpoint. The body typically includes parameters such as `grant_type`, `client_id`, `client_secret`, and `scope`."
 
 >[!CONTEXTUALHELP]
 >id="ajo_admin_sms_webhook_relay_header_parameters"

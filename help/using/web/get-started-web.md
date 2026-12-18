@@ -50,11 +50,13 @@ topic_v2:
 
 Through an intuitive visual interface, use the web channel to modify your web properties easily to experiment, optimize and personalize your end-user campaigns.
 
-![](../rn/assets/do-not-localize/web-authoring.gif)
+![Authoring a web page in the web designer, from a new heading to click tracking](../rn/assets/do-not-localize/web-authoring.gif)
  
 If you are already using outbound channels for message delivery, such as email, mobile messages or push notifications, you can leverage the inbound web channel to offer a truly personalized experience that spans across all channels.
 
 Once you have created a journey or campaign, select **Web** as your action and define basic settings. For more information on how to configure your journey/campaign, refer to this [page](create-web.md#create-web-experience).
+
+The web channel is available in journeys and in action campaigns (Marketing) only. For the full list of channels by journey and campaign type, refer to [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
 
 >[!NOTE]
 >

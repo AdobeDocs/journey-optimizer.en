@@ -14,7 +14,7 @@ For complete understanding, this information should be combined with the documen
 **Intents:**
 
 * Create an audience from the Audiences menu by selecting Create audience, then Build rule, and adding attributes and events to the workspace.
-* Give the audience a name and an optional description in the Audience properties pane, and check the estimated profiles shown there.
+* Give the audience a name and an optional description in the Audience properties pane, and check the estimated profiles shown there. The estimate is based on a sample of the profiles, so it can differ from the actual number of qualified profiles.
 * Choose the streaming, batch, or edge evaluation method for a segment definition, and check which methods the segment definition qualifies for in the Evaluation method eligibility popover.
 * Run flexible audience evaluation from the Audience Portal to evaluate selected audiences on demand before using them in journeys and campaigns.
 * Plan the timing of batch audiences before a journey or campaign uses them.

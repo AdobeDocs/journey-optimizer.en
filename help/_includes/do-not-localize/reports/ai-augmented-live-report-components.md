@@ -62,7 +62,7 @@ For complete understanding, this information should be combined with the documen
 * Visits (Landing page metrics): Number of visits to your landing page, including multiple visits of one recipient.
 * Actions (Push notification metrics): Total number of actions on the push notification delivered, for example a button click or a dismissal.
 * Engagements (Push notification metrics): Total number of opens and actions for the push notification, that is, if the profile opened the push or if a button was clicked on.
-* Opens (Push notification metrics): Total number of push notifications delivered to the device and clicked on by users, thus opening the app.
+* Opens (Push notification metrics): Number of push notifications delivered to the device and clicked on by users, thus opening the app. Opens can be 0 or lower than the actual number if the app does not send the app-open event.
 * Targeted (Push notification metrics): Total number of push messages processed during the delivery analysis.
 
 **Terminology:**

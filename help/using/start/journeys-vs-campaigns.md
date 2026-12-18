@@ -220,17 +220,19 @@ Everyone gets the same message at the same time.
 | Email | ✅ | ✅ | ✅ |
 | Push | ✅ | ✅ | ✅ |
 | Mobile messages | ✅ | ✅ | ✅ |
-| In-app | ✅ | ✅ | ✅ |
+| In-app | ✅ | ✅ | ❌ |
 | Web | ✅ | ✅ | ❌ |
 | Code-based | ✅ | ✅ | ❌ |
 | Content cards | ✅ | ✅ | ❌ |
 | Direct mail | ✅ | ✅ | ❌ |
-| LINE | ✅ | ✅ | ✅ |
-| WhatsApp | ✅ | ✅ | ✅ |
+| LINE | ✅ | ✅ | ❌ |
+| WhatsApp | ✅ | ✅ | ❌ |
+| Custom channels | ✅ | ✅ | Marketing only |
+| iOS Live activities | ❌ | ❌ | ✅ |
 
 >[!NOTE]
 >
->For Orchestrated campaigns channel availability, see [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
+>For channel availability in transactional action campaigns and Orchestrated campaigns, see [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
 
 ### Advanced capabilities
 

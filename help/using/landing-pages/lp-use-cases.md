@@ -51,7 +51,7 @@ Below are some examples of how you can use [!DNL Journey Optimizer] landing page
 
 One of the most common use cases consists in inviting your customers to [subscribe to a service](subscription-list.md) (such as a newsletter or an event) through a landing page. The main steps are presented on the graph below:
 
-![](assets/lp_subscription-uc.png)
+![Subscription flow from list creation to report generation](assets/lp_subscription-uc.png)
 
 For example, let us say you organize an event next month and you want to launch an event registration campaign<!--to keep your customers that are interested updated on that event-->. To do this, you are going to send an email including a link to a landing page that will enable your recipients to register for this event. The users who register will be added to the subscription list that you created for this purpose.
 
@@ -61,17 +61,17 @@ To set up a landing page for event registration, you will create a subscription 
 
 1. Create the event registration's subscription list, which will store the registered users. Learn how to create a subscription list [here](subscription-list.md#define-subscription-list).
 
-    ![](assets/lp_subscription-uc-list.png)
+    ![Create subscription list screen with the Details section filled in](assets/lp_subscription-uc-list.png)
 
 1. [Create a landing page](create-lp.md) to enable your recipients to register for your event.
 
-    ![](assets/lp_create-lp-details.png)
+    ![Create landing page screen with the Landing page details section](assets/lp_create-lp-details.png)
 
 1. Configure the registration [primary landing page](create-lp.md#configure-primary-page).
 
 1. When designing the [landing page content](design-lp.md), select the subscription list that you created to update it with the profiles who select the registration checkbox.
 
-    ![](assets/lp_subscription-uc-lp-list.png)
+    ![Form pane with Opt in if checked and the Subscription list field](assets/lp_subscription-uc-lp-list.png)
 
     >[!NOTE]
     >
@@ -79,19 +79,19 @@ To set up a landing page for event registration, you will create a subscription 
 
 1. Create a 'thank you' page that will be displayed to your recipients once they submit the registration form. Learn how to configure landing subpages [here](create-lp.md#configure-subpages).
 
-    ![](assets/lp_subscription-uc-thanks.png)
+    ![Thank you page in the landing page designer](assets/lp_subscription-uc-thanks.png)
 
 1. [Publish](create-lp.md#publish-landing-page) the landing page.
 
 1. In a [journey](../building-journeys/journey.md), add an **Email** activity to drive traffic to the registration landing page.
 
-    ![](assets/lp_subscription-uc-journey.png)
+    ![Journey canvas with an Email activity after Read audience](assets/lp_subscription-uc-journey.png)
 
 1. [Design the email](../email/get-started-email-design.md) to announce that registration is now open for your event.
 
 1. [Insert a link](../email/message-tracking.md#insert-links) into your message content. Select **[!UICONTROL Landing page]** as the **[!UICONTROL Link type]** and choose the [landing page](create-lp.md#configure-primary-page) that you created for registration.
 
-    ![](assets/lp_subscription-uc-link.png)
+    ![Email Designer with a Register Now button and its Landing page link settings](assets/lp_subscription-uc-link.png)
 
     >[!NOTE]
     >
@@ -105,17 +105,17 @@ Additionally, you can send a confirmation email to the recipients who registered
 
 1. Create another [journey](../building-journeys/journey.md). You can do it directly from the landing page by clicking the **[!UICONTROL Create journey]** button. [Learn more](create-lp.md#configure-primary-page)
 
-    ![](assets/lp_subscription-uc-create-journey.png)
+    ![Create journey button in the Confirmation journey section](assets/lp_subscription-uc-create-journey.png)
 
 1. Unfold the **[!UICONTROL Events]** category and drop an **[!UICONTROL Audience Qualification]** activity into your canvas. [Learn more](../building-journeys/audience-qualification-events.md)
 
 1. Click in the **[!UICONTROL Audience]** field and select the subscription list that you created.
 
-    ![](assets/lp_subscription-uc-confirm-journey.png)
+    ![Audience Qualification event pane with a subscription list as audience](assets/lp_subscription-uc-confirm-journey.png)
 
 1. Add a confirmation email of your choice and send it through the journey.
 
-    ![](assets/lp_subscription-uc-confirm-email.png)
+    ![Journey canvas with an Email action after the Audience Qualification event](assets/lp_subscription-uc-confirm-email.png)
 
 All the users who registered for your event will receive the confirmation email.
 
@@ -148,13 +148,13 @@ To enable the recipients of an email to unsubscribe from your communications thr
 
 1. [Design](design-lp.md) the primary page content: use the landing page-specific **[!UICONTROL Form]** component, define an **[!UICONTROL Opt-out]** checkbox and choose to update **[!UICONTROL Channel (email)]**: the profile that checks the opt-out box on your landing page will be opted out from all your communications.
 
-    ![](assets/lp_opt-out-primary-lp.png)
+    ![Form pane with Opt out if checked and the Channel field](assets/lp_opt-out-primary-lp.png)
 
     <!--You can also build your own landing page and host it on the third-party system of your choice.-->
 
 1. Add a confirmation [subpage](create-lp.md#configure-subpages) that will be displayed to the users who submit the form.
 
-    ![](assets/lp_opt-out-subpage.png)
+    ![Confirmation subpage tab of a landing page](assets/lp_opt-out-subpage.png)
 
     >[!NOTE]
     >
@@ -168,7 +168,7 @@ To enable the recipients of an email to unsubscribe from your communications thr
 
 1. Select **[!UICONTROL Landing page]** from the **[!UICONTROL Link type]** drop-down list and select the [landing page](create-lp.md#configure-primary-page) that you created for opting out.
 
-    ![](assets/lp_opt-out-landing-page.png)
+    ![Email Designer with the Unsubscribe link and its Landing page link settings](assets/lp_opt-out-landing-page.png)
 
     >[!NOTE]
     >
@@ -178,7 +178,7 @@ To enable the recipients of an email to unsubscribe from your communications thr
 
 1. Once the message is received, if a recipient clicks the unsubscribe link in the email, your landing page is displayed.
 
-    ![](assets/lp_opt-out-submit-form.png)
+    ![Unsubscribe landing page with an opt-out checkbox and a Submit button](assets/lp_opt-out-submit-form.png)
 
     >[!WARNING]
     >
@@ -192,7 +192,7 @@ To enable the recipients of an email to unsubscribe from your communications thr
 
 To check that the corresponding profile's choice has been updated, go to Experience Platform and access the profile by selecting an identity namespace and a corresponding identity value. Learn more in the [Experience Platform documentation](https://experienceleague.adobe.com/docs/experience-platform/profile/ui/user-guide.html#getting-started){target="_blank"}.
 
-![](assets/lp_opt-out-profile-choice.png)
+![Profile Attributes tab with the choice attribute set to no](assets/lp_opt-out-profile-choice.png)
 
 In the **[!UICONTROL Attributes]** tab, you can see that the value for **[!UICONTROL choice]** has changed to **[!UICONTROL no]**.
 
@@ -240,17 +240,17 @@ Follow the steps below.
 
 1. Go to **[!UICONTROL Administration]** > **[!UICONTROL Configurations]**, and in the **[!UICONTROL Events]** section, select **[!UICONTROL Manage]**.
 
-    ![](assets/lp_subscription-uc-configurations.png)
+    ![Admin Controls dashboard with the Configurations menu and Events card](assets/lp_subscription-uc-configurations.png)
 
 1. The list of events displays. Select **[!UICONTROL Create Event]**.
 
-    ![](assets/lp_subscription-uc-create-event.png)
+    ![Events list with the Create Event button](assets/lp_subscription-uc-create-event.png)
 
 1. The event configuration pane opens on the right side of the screen. Configure a rule-based unitary event. [Learn more](../event/about-creating.md)
 
 1. Define the schema: select **[!UICONTROL AJO Email Tracking Experience Event Schema v.1]** (available by default in [!DNL Journey Optimizer]).
 
-    ![](assets/lp_subscription-uc-event-schema.png)
+    ![Edit event pane with the schema drop-down list](assets/lp_subscription-uc-event-schema.png)
 
 1. In the **[!UICONTROL Fields]** section, select the following elements:
 
@@ -258,31 +258,31 @@ Follow the steps below.
     
     * **[!UICONTROL _experience]** > **[!UICONTROL customerJourneyManagement]** > **[!UICONTROL messageInteraction]** > **[!UICONTROL Landing Page Details]** > **[!UICONTROL Landing Page ID]**
 
-    ![](assets/lp_subscription-uc-event-fields.png)
+    ![Fields dialog with the Interaction Type and Landing Page ID fields](assets/lp_subscription-uc-event-fields.png)
 
 1. Click inside the **[!UICONTROL Event ID condition]** field. Using the simple personalization editor, define the condition for the **[!UICONTROL Interaction Type]** and **[!UICONTROL Landing Page ID]** fields. This will be used by the system to identify the events that will trigger your journey.
 
-    ![](assets/lp_subscription-uc-event-id-condition.png)
+    ![Add an event id condition dialog for Interaction Type and Landing Page ID](assets/lp_subscription-uc-event-id-condition.png)
 
     >[!NOTE]
     >
     >To find the landing page ID, you can insert the landing page as a link into an email and select the source code from the contextual toolbar to display the landing page information.
     >
-    >![](assets/lp_subscription-uc-lp-id.png)
+    >![HTML source of a landing page link with the data-landingpage-id attribute](assets/lp_subscription-uc-lp-id.png)
 
 1. Save your changes.
 
 1. Create a [journey](../building-journeys/journey.md). You can do it directly from the landing page by clicking the **[!UICONTROL Create journey]** button. Learn more [here](create-lp.md#configure-primary-page)
 
-    ![](assets/lp_subscription-uc-event-create-journey.png)
+    ![Primary page tab of a landing page with the Create journey button](assets/lp_subscription-uc-event-create-journey.png)
 
 1. In the journey, unfold the **[!UICONTROL Events]** category and drop the event that you created into the canvas. Learn more [here](../building-journeys/audience-qualification-events.md)
 
-    ![](assets/lp_subscription-uc-journey-event.png)
+    ![Journey canvas with the Events category and a landing page event added](assets/lp_subscription-uc-journey-event.png)
 
 1. Unfold the **[!UICONTROL Actions]** category and drop an email action into the canvas.
 
-    ![](assets/lp_subscription-uc-journey-email.png)
+    ![Journey canvas with the Actions category and an Email action added](assets/lp_subscription-uc-journey-email.png)
 
 ///How do you use the information from the event to send an email to the users? 
 -->

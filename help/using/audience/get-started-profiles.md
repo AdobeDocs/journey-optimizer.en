@@ -98,7 +98,7 @@ To access profiles, navigate to the **[!UICONTROL Customer]** / **[!UICONTROL Pr
 
 You can bring data fragments together from multiple sources and combine them to see a complete view of each of your individual customers. When bringing this data together, merge policies are the rules used to determine how data is prioritized and what data is combined to create the unified view. Learn more about **Merge policies** in this [documentation](https://experienceleague.adobe.com/docs/experience-platform/profile/merge-policies/ui-guide.html){target="_blank"}.
 
-![](assets/profiles-home.png)
+![Profiles dashboard on the Overview tab with profile count and identity widgets](assets/profiles-home.png)
 
 ## How-to video {#video}
 

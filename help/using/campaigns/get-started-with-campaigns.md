@@ -138,7 +138,7 @@ Use [!DNL Journey Optimizer] campaigns to:
 * Trigger **automated responses** via API calls for real-time, event-driven messaging
 * Design **complex marketing workflows** with visual orchestration tools
 
-![](assets/gs-campaigns.png)
+![List of Action campaigns in the Campaigns menu](assets/gs-campaigns.png)
 
 ➡️ **Ready to start building?** [Create your first campaign](create-campaign.md) in minutes.
 
@@ -146,7 +146,7 @@ Use [!DNL Journey Optimizer] campaigns to:
 
 **Before you start building**, it's important to understand which type of campaign fits your use case. Adobe Journey Optimizer supports three campaign types, each designed for different scenarios and activation mechanisms:
 
-![](assets/campaign-modal.png)
+![Create your campaign dialog for choosing a campaign type](assets/campaign-modal.png)
 
 >[!BEGINTABS]
 
@@ -320,6 +320,10 @@ Track how your campaign performs:
 **Type-specific guides:** [Action campaign reports](../reports/campaign-global-report-cja.md) | [API-triggered campaign monitoring](api-triggered-campaigns.md#monitor) | [Orchestrated campaign analytics](../orchestrated/create-orchestrated-campaign.md)
 
 +++
+
+## Ask Coworker {#coworker}
+
+If you have access to Coworker, you can use it directly within [!DNL Journey Optimizer] to create and edit your Action and API-triggered campaigns, check whether they're ready to publish, copy or retire them, and browse and inspect your Orchestrated campaigns. Learn more about [Coworker in Journey Optimizer](../start/coworker.md) and its [skills for campaigns](campaigns-coworker-skills.md).
 
 ## Let's dive deeper {#get-started-types}
 

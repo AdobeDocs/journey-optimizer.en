@@ -49,7 +49,7 @@ To access the **[!UICONTROL Spam report]**, follow the steps below.
 
 1. From the **[!UICONTROL Simulate]** screen, click the **[!UICONTROL Spam report]** button.
 
-    ![](assets/spam-report-button.png)
+    ![Spam report button in the Simulate screen](assets/spam-report-button.png)
 
 <!--
     You can also open the [Email Designer](../email/content-from-scratch.md), click the **[!UICONTROL More]** button and select **[!UICONTROL Check spam score]** from the menu.
@@ -59,7 +59,7 @@ To access the **[!UICONTROL Spam report]**, follow the steps below.
 
 1. An anti-spam check is automatically performed and the **[!UICONTROL Spam report]** window displays the results. It shows how your content is doing in terms of body layout, structure, image size, spam trigger words if any, etc.
 
-    ![](assets/spam-report-high-score.png)
+    ![Spam report window showing a high spam score with a warning](assets/spam-report-high-score.png)
 
 1. Check the scores and descriptions for each item.
 
@@ -74,7 +74,7 @@ To access the **[!UICONTROL Spam report]**, follow the steps below.
 
 1. Once your changes are done, browse back to the **[!UICONTROL Spam report]** screen to ensure your score has improved.
 
-    ![](assets/spam-report-low-score.png)
+    ![Spam report window showing a low spam score with no risk](assets/spam-report-low-score.png)
 
 <!--
 You can also check the message's alerts for warnings on potential risk of spam detection. Follow the steps below.

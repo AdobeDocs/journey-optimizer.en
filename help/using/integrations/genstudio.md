@@ -150,7 +150,7 @@ Start by exporting a [!DNL Journey Optimizer] HTML template including your brand
 
 1. In the Email Designer, select **[!UICONTROL Export HTML]** from the **[!UICONTROL More]** button.
 
-    ![](assets/genstudio-export-template.png){zoomable="yes"}
+    ![Export HTML option in the More menu of the Email Designer](assets/genstudio-export-template.png){zoomable="yes"}
 
 1. Upload this HTML exported template into [!DNL GenStudio for Performance Marketing]. <!--Make sure you detect the fields that the generative AI uses to insert content in order to create an actionable template.-->
 
@@ -174,7 +174,7 @@ Once you have created email variations in GenStudio, import them back into [!DNL
 
 1. On the Email Designer home page, select **[!UICONTROL Import HTML]** and click the **[!UICONTROL Adobe GenStudio for Performance Marketing]** button.
 
-    ![](assets/genstudio-pem-import-email.png){zoomable="yes"}
+    ![Import your email dialog with the Adobe GenStudio for Performance Marketing button](assets/genstudio-pem-import-email.png){zoomable="yes"}
 
 1. Browse the GenStudio experiences to start building your content. You can filter the experiences on several criteria such as products, personas, brands, or even colors.
 
@@ -182,15 +182,15 @@ Once you have created email variations in GenStudio, import them back into [!DNL
 
 1. Select an experience and click **[!UICONTROL Use]**.
 
-    ![](assets/genstudio-use-experience.png){zoomable="yes"}
+    ![Select an Experience dialog with one experience selected and the Use button](assets/genstudio-use-experience.png){zoomable="yes"}
 
 1. Select the folder where you want to import the GenStudio experience.
 
-    ![](assets/genstudio-choose-destination.png){zoomable="yes"}
+    ![Choose destination dialog for selecting the folder of the GenStudio experience](assets/genstudio-choose-destination.png){zoomable="yes"}
 
 1. The selected content displays in the Email Designer.
 
-    ![](assets/genstudio-email-content.png){zoomable="yes"}
+    ![Imported GenStudio experience displayed in the Email Designer](assets/genstudio-email-content.png){zoomable="yes"}
 
     >[!NOTE]
     >
@@ -204,7 +204,7 @@ Once you have created email variations in GenStudio, import them back into [!DNL
 
 1. Create several treatments and repeat the steps above to import and quickly leverage the other email experience variations that you created in [!DNL GenStudio].
 
-    ![](assets/genstudio-define-treatments.png){zoomable="yes"}
+    ![Treatments panel of a campaign with three email treatments](assets/genstudio-define-treatments.png){zoomable="yes"}
 
 1. Save your changes and [activate](../campaigns/review-activate-campaign.md) the campaign.
 

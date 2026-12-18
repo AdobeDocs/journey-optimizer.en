@@ -51,11 +51,11 @@ To start building your content with one of these templates, follow the steps bel
 
 1. Select **[!UICONTROL Apply content template]**.
 
-    ![](assets/content-template-button.png)
+    ![Content template menu with the Apply content template option in the content editor](assets/content-template-button.png)
 
 1. Select the template of your choice from the list. Only templates compatible with the selected channel and/or type are displayed.
 
-    ![](assets/content-template-select.png)
+    ![Content templates dialog with a template selected from the list](assets/content-template-select.png)
 
     >[!NOTE]
     >

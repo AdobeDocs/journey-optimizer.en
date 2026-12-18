@@ -84,7 +84,7 @@ This rule set contains global rules that you can apply to control how often user
 
 In addition to this "Global Default Rule Set" rule set, you can create **rule sets** that you can apply to any journey or campaign to apply specific capping rules. [Learn how to create custom rule sets](#create)
 
-![](assets/rule-sets-default.png)
+![Rule Sets list in Business rules with the Global Default Rule Set](assets/rule-sets-default.png)
 
 ## Create and activate rule sets {#Create}
 
@@ -134,7 +134,7 @@ To create a rule set, follow the steps below.
 
 1. Access the **[!UICONTROL Rules sets]** list, then click **[!UICONTROL Create rule set]**.
 
-    ![](assets/rule-sets-create-button.png)
+    ![Create rule set button at the top right of the Rule Sets list](assets/rule-sets-create-button.png)
 
 1. Define a unique name for the rule set and add a description.
 
@@ -143,7 +143,7 @@ To create a rule set, follow the steps below.
    * **Channel** domain: apply capping rules or quiet hours rules to communication channels.
    * **Journey** domain: apply entry and concurrency capping rules to a journey.
 
-   ![](assets/rule-sets-create.png)
+   ![Create rule set dialog with the Rule Set Domain drop-down](assets/rule-sets-create.png)
 
 1. Define the rules you want to add to this rule set. To do so, access the rule set and click **[!UICONTROL Add rule]**.
 
@@ -157,17 +157,17 @@ To create a rule set, follow the steps below.
 
 1. Click **[!UICONTROL Save]** to confirm the rule creation. Your message is added to the rule set, with the **[!UICONTROL Draft]** status.
 
-   ![](assets/rule-set-rule-created.png)
+   ![Rule set with the new rule listed in Draft status](assets/rule-set-rule-created.png)
 
 1. Repeat the steps above to add as many rules as needed to the rule set.
 
 1. When created, a rule has the **[!UICONTROL Draft]** status and is not yet impacting any message. To enable it, click the **[!UICONTROL More actions]** button next to the rule and select **[!UICONTROL Activate]**.
 
-   ![](assets/rule-set-activate-rule.png)
+   ![More actions menu of a Draft rule with the Activate option](assets/rule-set-activate-rule.png)
 
 1. Activate the rule set to be able to apply it to your journeys and messages.
 
-   ![](assets/rule-set-activate-set.png)
+   ![Contextual menu of the rule set with the Activate Rule Set option](assets/rule-set-activate-set.png)
 
    >[!NOTE]
    >
@@ -189,19 +189,19 @@ To create a rule set, follow the steps below.
 
 All created rule sets display in the **[!UICONTROL Administration]** > **[!UICONTROL Business rules]** menu. They are sorted by last modification date.
 
-![](assets/rule-sets-list.png)
+![Rule Sets list with all created rule sets](assets/rule-sets-list.png)
 
 Click a rule set name to view and edit its content. All rules included in that rule set are listed. The contextual menu on top right enables you to edit the name and description of the rule set, activate it, and delete it.
 
-![](assets/rule-set-example.png)
+![Rule set contents with the contextual menu open at the top right](assets/rule-set-example.png)
 
 For each rule in the rule set, the **[!UICONTROL More actions]** button enables you to edit the rule, activate it and delete it.
 
-![](assets/rule-set-example-rules.png)
+![More actions menu for a rule in the rule set](assets/rule-set-example-rules.png)
 
 To deactivate a rule or a rule set, click the **[!UICONTROL More actions]** button next to the desired item and select **[!UICONTROL Deactivate]**.
 
-![](assets/rule-set-inactive-rule.png)
+![Rule with the Inactive status in the rule set](assets/rule-set-inactive-rule.png)
    
 Its status will change to **[!UICONTROL Inactive]** and the rule will not apply to future message executions. Any messages currently in execution will not be affected.
 

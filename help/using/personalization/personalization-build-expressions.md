@@ -36,7 +36,7 @@ The personalization editor is the centerpiece of the personalization in [!DNL Jo
 
 In the personalization editor interface, you can select, arrange, customize and validate all the data to create a customized personalization for your content.
 
- ![](assets/perso_ee1.png)
+ ![Message personalization editor with the Profile attributes pane open](assets/perso_ee1.png)
 
 ## Where can I add personalization {#where}
 
@@ -46,7 +46,7 @@ You can add personalization in **[!DNL Journey Optimizer]** in every field with 
 
 In messages, personalization can be added at different locations in your messages, such as the **[!UICONTROL Subject line]** field.
 
-![](assets/perso_subject.png)
+![Subject line field with a personalized expression and the personalization button](assets/perso_subject.png)
 
 It can also be added in other sections of your content. For example, for [push notifications](../push/push-gs.md), personalization can be added in **Title**, **Body**, **Custom sound**, **Badges** and **Custom data** fields.
 
@@ -56,7 +56,7 @@ It can also be added in other sections of your content. For example, for [push n
 
 When editing email content in the [Email Designer](../email/get-started-email-design.md), you can add personalization in most of the text elements using the icon in the contextual tool bar.
 
-![](assets/perso_insert.png)
+![Add Personalization button in the contextual toolbar of the Email Designer](assets/perso_insert.png)
 
 +++
 
@@ -64,7 +64,7 @@ When editing email content in the [Email Designer](../email/get-started-email-de
 
 Journey Optimizer also allows you to personalize **URLs** in your messages. Personalized URLs take recipients to specific pages of a website, or to a personalized microsite, depending on the profile attributes. [Learn more](../email/url-personalization.md)
 
-![](assets/perso-url.png){width="50%"}
+![Add Personalization button next to the Url field of a link in the Email Designer](assets/perso-url.png){width="50%"}
 
 >[!NOTE]
 >
@@ -107,27 +107,27 @@ The navigation pane lets you select the source for personalization. Available so
 
 The central workspace is where you build your personalization syntax. To use an attribute to personalize your message, locate it into the left navigation pane and click the `+` button to add it into the expression. 
 
- ![](assets/personalization-add-attribute.png)
+ ![Add First name button in the Profile attributes pane of the personalization editor](assets/personalization-add-attribute.png)
 
 The ellipsis menu next to the `+` icon allows you to get more details for each attribute and to add your most frequently used attributes to favorites. Attributes added to favorites are accessible from the **[!UICONTROL Favorites]** menu in the navigation pane.
 
 >[!NOTE]
 >
->By default, the attributes pane shows only populated attributes. To display all attributes, select the ![](assets/do-not-localize/settings-icon.svg) button located above the search field and toggle off the **[!UICONTROL Show only populated attributes]** option.
+>By default, the attributes pane shows only populated attributes. To display all attributes, select the ![Settings](assets/do-not-localize/settings-icon.svg) button located above the search field and toggle off the **[!UICONTROL Show only populated attributes]** option.
 
 Additionally, you can define default fallback text that will display if a string-type profile attribute is empty. To do this, click the ellipsis button next to the attribute and select **[!UICONTROL Insert with fallback text]**. Write the text that should display by default if the attribute's value is empty for a profile then click **[!UICONTROL Add]**.
 
-![](assets/attribute-details.png)
+![Insert with fallback text option in the ellipsis menu of a profile attribute](assets/attribute-details.png)
 
 In the following example, the personalization editor lets you select the profiles that have their birthday today then complete the customization by inserting a specific offer corresponding to this day.
 
- ![](assets/perso_ee2.png)
+ ![Birthday offer expression with the Offer decisions pane in the editor](assets/perso_ee2.png)
 
 ## Options for expression editing {#options}
 
 The central workspace provides various tools to help you write your personalization expression.
 
-![](assets/perso-workspace.png)
+![Personalization editor workspace with numbered editing options](assets/perso-workspace.png)
 
 Available options are:
 
@@ -135,7 +135,7 @@ Available options are:
 1. **[!UICONTROL Undo]** / **[!UICONTROL Redo]**: Undo / Redo the last operation.
 1. **[!UICONTROL Auto complete]**: Automatically suggests and completes code as you type. This feature is available only for HTML and Text formats and supports Profile and Context attributes. If disabled via the toggle, the editor will provide native HTML code auto-completion instead.
 
-    ![](assets/perso-complete.png){width="70%" align="center" zoomable="yes"}
+    ![Auto complete suggestions for person name attributes while typing an expression](assets/perso-complete.png){width="70%" align="center" zoomable="yes"}
 
 1. **[!UICONTROL HTML]** / **[!UICONTROL JSON]** / **[!UICONTROL Text]**: Identify the format of your code. This allows the system to adapt the validation and auto complete feature based on the selected language.
 1. **[!UICONTROL Validate]**: Check the syntax of your expression. Learn more in [this section](../personalization/personalization-build-expressions.md).
@@ -154,7 +154,7 @@ Available options are:
 
 In the navigation pane, additional features are available to help you build your personalization expression.
 
-![](assets/perso-features.png)
+![Additional features in the navigation pane of the personalization editor](assets/perso-features.png)
 
 * **[!UICONTROL Helper functions]** - Helper functions allow you to perform operations on data, such as calculations, data formatting or conversions, conditions, and manipulate them in the context of personalization. [Learn more about available helper functions](functions/functions.md)
 
@@ -176,7 +176,7 @@ The validation of your expression is automatically executed when you click on th
 
 When a PQL syntax validation error is detected, the **[!UICONTROL Fix with AI]** option appears in the bottom pane. Select it to open the expression generation tool in the right rail and get help fixing the error. Learn more about [editing, fixing, or explaining existing code](../content-management/generative-personalization-expressions.md#edit-existing).
 
-![](assets/fix-with-ai.png)
+![Fix with AI button next to a validation error in the personalization editor](assets/fix-with-ai.png)
 
 Expand the section below to see common errors that may occur when validating personalization.
 

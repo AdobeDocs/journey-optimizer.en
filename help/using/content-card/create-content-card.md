@@ -69,7 +69,7 @@ To add a Content card to a journey, follow these steps:
     >
     >Legacy native channel activities (Email, Push, Mobile message, In-app, Web, Code-based experience, and Content Card) are deprecated as of the March 2026 release. Existing journeys using these activities continue to work without any changes—no migration is required.
 
-    ![](assets/content-card-jo-1.png)
+    ![Action activity in the Actions section of the journey palette](assets/content-card-jo-1.png)
 
 1. Select **[!UICONTROL Card]** as the action type.
 
@@ -83,7 +83,7 @@ To add a Content card to a journey, follow these steps:
 
 1. You are directed to the **[!UICONTROL Actions]** tab. From there, select or create the content card configuration to use. [Learn more](content-card-configuration.md)
 
-    ![](assets/content-card-jo-2.png)
+    ![Content card channel configuration field on the Actions tab](assets/content-card-jo-2.png)
 
 1. Select an [Inbox configuration](../inbox/inbox-configuration.md) that defines the inbox surface for this **Content card**.
 
@@ -91,7 +91,7 @@ To add a Content card to a journey, follow these steps:
 
 1. Enable the **[!UICONTROL Enable additional delivery rules]** option then select **[!UICONTROL Edit rules]** to define when your message should be shown, dismissed, or permanently hidden.
 
-    ![](assets/content-card-jo-3.png)
+    ![Enable additional delivery rules option with the Edit rules button](assets/content-card-jo-3.png)
 
     1. Click **[!UICONTROL Add condition]** to select your event.
         
@@ -150,13 +150,9 @@ To start building your content cards through a campaign, follow the steps below.
 
 1. Create a campaign. [Learn more](../campaigns/create-campaign.md)
 
-1. Select the type of campaign that you want to execute.
+1. Select the **[!UICONTROL Scheduled - Marketing]** campaign type.
 
-    * **[!UICONTROL Scheduled - Marketing]**: execute the campaign immediately or on a specified date. Scheduled campaigns are aimed at sending **marketing** messages. They are configured and executed from the user interface.
-
-    * **[!UICONTROL API-triggered - Marketing/Transactional]**: execute the campaign using an API call. API-triggered campaigns are aimed at sending either **marketing**, or **transactional** messages, i.e. messages sent out following an action performed by an individual: password reset, cart purchase etc. [Learn how to trigger a campaign using APIs](../campaigns/api-triggered-campaigns.md)
-
-    ![](assets/content-card-create-1.png)
+    ![Create campaign dialog with the Scheduled - Marketing type selected](assets/content-card-create-1.png)
 
 1. In the **[!UICONTROL Properties]** section, specify a name and a description for the campaign.
 
@@ -166,13 +162,13 @@ To start building your content cards through a campaign, follow the steps below.
 
 1. Select the **[!UICONTROL Content card]** action.
 
-    ![](assets/content-card-create-2.png)
+    ![Add action menu on the campaign Actions tab with Content Card selected](assets/content-card-create-2.png)
 
 1. Select or create a new [Content card configuration](content-card-configuration.md).
 
 1. Select an [Inbox configuration](../inbox/inbox-configuration.md) that defines the inbox surface for this **Content card**.
 
-    ![](assets/content-card-create-3.png)
+    ![Inbox configuration field in the Content Card action of a campaign](assets/content-card-create-3.png)
 
 1. To test the content of your message, click **[!UICONTROL Create experiment]**. This allows you to test multiple variables of a delivery on sample populations to determine which treatment has the greatest impact on the targeted audience. [Learn more about content experiment](../content-management/content-experiment.md).
 
@@ -225,13 +221,13 @@ To start building your content cards through a campaign, follow the steps below.
 
     1. Click **[!UICONTROL Make group]** to group triggers together.
 
-    ![](assets/content-card-rules.png)
+    ![Cards rules dialog with rule builders to show, dismiss or disqualify a message](assets/content-card-rules.png)
 
 1. You can schedule your campaign to a specific date or set to recur at regular intervals. [Learn more](../campaigns/create-campaign.md#schedule)
 
 1. You can now start designing your content with the **[!UICONTROL Edit content]**. [Learn more](design-content-card.md)
 
-    ![](assets/content-card-create-4.png)
+    ![Edit content button in the Content Card action of a campaign](assets/content-card-create-4.png)
 
 >[!ENDTABS]
 

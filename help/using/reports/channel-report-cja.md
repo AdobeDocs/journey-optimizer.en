@@ -60,7 +60,7 @@ To learn more about Customer Journey Analytics Workspace and how to filter and a
 
 ## Highlights {#highlights}
 
-![](assets/cja-highlights.png)
+![Highlights KPIs in the Channel-level reports dashboard](assets/cja-highlights.png)
 
 The **[!UICONTROL Highlights]** KPIs serve as a comprehensive dashboard, offering a detailed breakdown of key metrics for all campaigns and journeys within your environment, enabling you to quickly assess performance and identify areas for improvement.
 
@@ -88,7 +88,7 @@ The **[!UICONTROL Highlights]** KPIs serve as a comprehensive dashboard, offerin
 
 ## Journey {#journey}
 
-![](assets/cja-channel-journeys.png)
+![Journeys table with engagement metrics per journey](assets/cja-channel-journeys.png)
 
 The **[!UICONTROL Journey]** table serves as a comprehensive dashboard, providing an analysis of key metrics related to your journey. It includes details such as the number of profiles entered and instances of failed individual journeys, offering a thorough understanding of your journey's effectiveness and engagement levels.
 
@@ -108,7 +108,7 @@ By clicking on the name of any journey listed in this table, you can easily expl
 
 ## Campaigns {#campaign}
 
-![](assets/cja-channel-campaigns.png)
+![Campaigns table with delivery and click metrics per campaign](assets/cja-channel-campaigns.png)
 
 The **[!UICONTROL Campaign]** table functions as an all-encompassing dashboard, presenting a detailed overview of critical metrics for your campaign. It features essential data such as the number of profiles and sends, giving you a comprehensive insight into your campaign's performance and engagement levels.
 
@@ -138,7 +138,7 @@ By clicking on the name of any campaign listed in this table, you can easily exp
 
 ### Channels
 
-![](assets/cja-channels.png)
+![Channels table with delivery and click metrics per channel](assets/cja-channels.png)
 
 The **[!UICONTROL Channels]** table provides a detailed breakdown of your profiles' engagement with your messages at the channel level. This allows you to gain deeper insights into how different channels are performing.
 
@@ -162,13 +162,13 @@ The **[!UICONTROL Channels]** table provides a detailed breakdown of your profil
 
 ### Outbound errors
 
-![](assets/cja-channels-outbound-errors.png)
+![Outbound errors table by message failure type](assets/cja-channels-outbound-errors.png)
 
 The **[!UICONTROL Outbound errors]** table empowers you to pinpoint the precise errors that occurred throughout the sending process, facilitating a clear understanding of any issues encountered.
 
 ### Outbound exclusions
 
-![](assets/cja-channels-outbound-excluded.png)
+![Outbound exclusions table by message exclusion reason](assets/cja-channels-outbound-excluded.png)
 
 The **[!UICONTROL Outbound exclusions]** table presents a comprehensive view of the different factors that resulted in the exclusion of user profiles from the targeted audience, resulting in the message not being received.
 
@@ -200,7 +200,7 @@ To investigate these exclusions at the Data Lake level using Adobe Experience Pl
 
 ## Optimization models {#optimization-models}
 
-![](assets/sto-report.png)
+![Send-Time Optimization tables for Email and Push, Optimized versus Control](assets/sto-report.png)
 
 The **[!UICONTROL Send-Time Optimization]** tables give you insights into how your Optimized and Control Email or Push messages are performing. Use it to compare key metrics, such as sends, opens, clicks, and bounces—so you can see how each variant is doing and inform your optimization decisions.
 

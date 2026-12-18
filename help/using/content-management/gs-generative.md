@@ -128,7 +128,7 @@ To access Generate Content in Adobe Journey Optimizer, users need to be granted 
 
 1. Add the **AI Assistant** resource, then select **Generate Content** from the drop-down menu.
 
-    ![](assets/gen-ai-role.png){zoomable="yes"}
+    ![AI Assistant resource set to Generate Content in the role editor](assets/gen-ai-role.png){zoomable="yes"}
 
 1. Click **Save** to apply changes.
 

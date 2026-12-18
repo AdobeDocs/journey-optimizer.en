@@ -51,7 +51,7 @@ To direct your customers to a defined web page that you want to display when the
 
 The main steps to create landing pages are as follows:
 
-![](assets/lp-creation-process.png)
+![Five steps to create and publish a landing page](assets/lp-creation-process.png)
 
 >[!NOTE]
 >
@@ -78,11 +78,11 @@ To create a landing page, you must select a preset, then configure the primary p
 
 1. From the landing page list, click **[!UICONTROL Create landing page]**.
 
-    ![](assets/lp_create-lp.png)
+    ![Create landing page button on the All Landing Pages list](assets/lp_create-lp.png)
 
 1. Add a title. You can add a description if needed.
 
-    ![](assets/lp_create-lp-details.png){width=75%}
+    ![Create landing page screen with the Landing page details form](assets/lp_create-lp-details.png){width=75%}
 
 1. To assign custom or core data usage labels to the landing page, select **[!UICONTROL Manage access]**. [Learn more about Object Level Access Control (OLAC)](../administration/object-based-access.md)
 
@@ -92,7 +92,7 @@ To create a landing page, you must select a preset, then configure the primary p
 
 1. Select the type of landing page you want to create.
 
-    ![](assets/lp_create-lp-data-capture.png){width=60%}
+    ![Type section with the Data Capture option selected](assets/lp_create-lp-data-capture.png){width=60%}
 
     * **[!UICONTROL Subscription/Unsubscription]**: Use this type to create a landing page for subscription or unsubscription use cases. [Learn more](lp-use-cases.md#subscription-to-a-service)
     * **[!UICONTROL Data Capture]**: Use this type to create a landing page for data capture use cases. [Learn more](get-started-lp.md#data-capture-lp)
@@ -101,11 +101,11 @@ To create a landing page, you must select a preset, then configure the primary p
 
 1. The primary page and its properties display. Learn how to configure the primary page settings [here](#configure-primary-page).
 
-    ![](assets/lp_primary-page.png)
+    ![Primary page of a new landing page in Draft status](assets/lp_primary-page.png)
 
 1. Click the + icon to add a subpage. Learn how to configure the subpage settings [here](#configure-subpages).
 
-    ![](assets/lp_add-subpage.png)
+    ![+ tab next to Primary page to add a subpage](assets/lp_add-subpage.png)
 
 Once you have configured and designed the [primary page](#configure-primary-page), and the [subpages](#configure-subpages) if any, you can [test](#test-landing-page) and [publish](#publish-landing-page) your landing page.
 
@@ -140,7 +140,7 @@ To define the primary page settings, follow the steps below. The primary page ne
 
 1. Edit the content of your page using the content designer. Learn how to define landing page content [here](design-lp.md).
 
-    ![](assets/lp_open-designer.png)
+    ![Content section with the Open Designer button on the primary page](assets/lp_open-designer.png)
 
 1. Define your landing page URL. The first part of the URL requires you previously set up a landing page subdomain as part of the [preset](../landing-pages/lp-presets.md#lp-create-preset) you selected. [Learn more](../landing-pages/lp-subdomains.md)
 
@@ -152,17 +152,17 @@ To define the primary page settings, follow the steps below. The primary page ne
     >
     >This does not apply to [public landing pages](lp-anonymous.md), which are publicly accessible once published.
 
-    ![](assets/lp_access-url.png)
+    ![URL field in the Access settings section](assets/lp_access-url.png)
 
 1. If you want the landing page to preload the form data that is already available, select the **[!UICONTROL Pre-fill form fields with profile information]** option.
 
-    ![](assets/lp_prefill-form-fields.png)
+    ![Pre-fill form fields with profile information checkbox in Access settings](assets/lp_prefill-form-fields.png)
 
     When this option is enabled, if a profile has already opted in/out or was already added to a subscription list, their choices will be reflected upon displaying the landing page.
 
     For example, if a profile has opted in to receive communications about future events, the corresponding checkbox will be already selected the next time the landing page is displayed to that profile.
 
-    ![](assets/lp_prefill-form-ex.png)
+    ![Primary page preview with the Keep me updated about the events checkbox already selected](assets/lp_prefill-form-ex.png)
 
 1. You can define an expiry date for your page. In that case, you must select an action upon page expiry:
 
@@ -170,21 +170,21 @@ To define the primary page settings, follow the steps below. The primary page ne
     * **[!UICONTROL Custom page]**: [Configure a subpage](#configure-subpages) and select it from the drop-down list that displays. This subpage cannot contain contextual attributes of the primary page.
     * **[!UICONTROL Browser error]**: Type the error text that will be displayed instead of the page.
 
-    ![](assets/lp_expiry-date.png)
+    ![Page expiry section with the On page expiry drop-down open](assets/lp_expiry-date.png)
 
 <!--
 1. In the **[!UICONTROL Additional data]** section, define one or more keys and their corresponding parameter values. You will be able to leverage these keys in the content of your primary page and subpages using the [personalization editor](../personalization/personalization-build-expressions.md). Learn more in [this section](lp-content.md#use-additional-data).
 
-    ![](assets/lp_create-lp-additional-data.png)
+    ![Additional data section of the primary page](assets/lp_create-lp-additional-data.png)
 -->
 
 1. If you selected one or more subscription lists when [designing the primary page](design-lp.md), they display in the **[!UICONTROL Subscription list]** section.
 
-    ![](assets/lp_subscription-list.png)
+    ![Subscription list section of the primary page](assets/lp_subscription-list.png)
 
 1. From the landing page, you can directly [create a journey](../building-journeys/journey-gs.md#jo-build) that will send a confirmation message to users when they submit the form. Learn how to build such a journey at the end of this [use case](lp-use-cases.md#subscription-to-a-service).
 
-    ![](assets/lp_create-journey.png)
+    ![Confirmation journey section with the Create journey button](assets/lp_create-journey.png)
 
     Click **[!UICONTROL Create journey]** to be redirected to the **[!UICONTROL Journey Management]** > **[!UICONTROL Journeys]** list.
 
@@ -223,7 +223,7 @@ To define the subpage settings, follow the steps below. Each subpage needs a nam
     >
     >You cannot access your subpage by simply copy-pasting this URL into a web browser, even if published. Instead you can test it using the preview function such as described in [this section](#test-landing-page).
 
-![](assets/lp_subpage-settings.png)
+![Subpage 1 settings next to an empty preview](assets/lp_subpage-settings.png)
 
 ## Test the landing page {#test-landing-page}
 
@@ -243,7 +243,7 @@ Once your landing page settings and content have been defined, you can use test 
 
 1. From the landing page interface, click the **[!UICONTROL Simulate content]** button to access the test profile selection.
 
-    ![](assets/lp_simulate-button.png)
+    ![Simulate Content button in the top toolbar of the content designer](assets/lp_simulate-button.png)
 
     >[!NOTE]
     >
@@ -251,17 +251,17 @@ Once your landing page settings and content have been defined, you can use test 
 
 1. From the **[!UICONTROL Simulate]** screen, select one or more test profiles.
 
-    ![](assets/lp_test-profiles.png)
+    ![Add test profile screen with the table of test profiles](assets/lp_test-profiles.png)
 
     The steps to select test profiles are the same as when testing a message. They are detailed in the [Content Management](../content-management/test-profiles.md) section.
 
 1. Select **[!UICONTROL Open preview]** to test your landing page.
 
-    ![](assets/lp_open-preview.png)
+    ![Open preview button on the Simulate screen](assets/lp_open-preview.png)
 
 1. The preview of your landing page opens in a new tab. Personalized elements are replaced by the selected test profile data.
 
-    <!--![](assets/lp_preview.png)-->
+    <!--![Landing page preview with the personalized first name in the headline](assets/lp_preview.png)-->
 
 1. Select other test profiles to preview the rendering for each variant of your landing page.
 
@@ -271,7 +271,7 @@ While you are creating your landing page, alerts warn you when you must take imp
 
 Alerts are displayed on the top right of the screen, as shown below:
 
-![](assets/lp_alerts.png)
+![Alerts drop-down listing four warnings](assets/lp_alerts.png)
 
 >[!NOTE]
 >
@@ -308,7 +308,7 @@ The settings and elements checked by the system are listed below. You will also 
 
 Once your landing page is ready, you can publish it to make it available for use in a message.
 
-![](assets/lp_publish.png)
+![Publish button on the primary page of a Draft landing page](assets/lp_publish.png)
 
 Once your landing page is published, it is added to the landing page list with the **[!UICONTROL Published]** status.
 

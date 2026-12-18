@@ -53,7 +53,7 @@ For complete understanding, this information should be combined with the documen
 **FAQ:**
 
 * **How do I find the right capability if I do not know the feature name?** Find the goal that matches your need in this guide, then follow the link to start with the recommended capability.
-* **Which capabilities use AI?** Look for the (AI) tag in the tables. The conversational AI Assistant can also answer product questions and surface operational insights about your journeys at any time.
+* **Which capabilities use AI?** Look for the (AI) tag in the tables. Coworker is available from the right rail at any time to help you build, analyze, and troubleshoot.
 * **What if there is no end-to-end tutorial for my scenario?** Where an end-to-end tutorial is not available for a specific scenario, the link takes you to the best current starting point to learn the capability and begin.
 * **Can I build a welcome or abandoned cart journey with Coworker?** Yes. You can also build these journeys with Coworker by describing them in natural language.
 * **Should I use a journey or a scheduled campaign for a newsletter?** Scheduled campaigns are the right choice, not journeys, if this is a one-time or recurring send with no branching logic.
@@ -76,7 +76,6 @@ For complete understanding, this information should be combined with the documen
 **Related pages:**
 
 * For step-by-step implementation samples: [Journey use cases library](/help/using/building-journeys/jo-use-cases.md)
-* For the full set of intelligent features: [Work with AI](/help/using/start/ai-features.md)
 * For the essentials when new to Journey Optimizer: [What is Journey Optimizer](/help/using/start/get-started.md)
 * To configure email, mobile, or push channels before sending: [Get started with channel configuration](/help/using/configuration/get-started-configuration.md)
 * To warm up a new IP address for email sending: [Get started with IP warmup](/help/using/configuration/ip-warmup-gs.md)
@@ -103,7 +102,7 @@ For complete understanding, this information should be combined with the documen
 * To generate copy, images, and message variations: [AI content generation](/help/using/content-management/gs-generative.md)
 * To convert a design image into an editable email template: [Convert an image to an email template](/help/using/content-management/image-to-html.md)
 * To control which parts of an email template a team can edit: [Lock content in email templates](/help/using/content-management/content-locking.md)
-* To deliver always-on contextual content: [Get started with content cards](/help/using/content-card/get-started-content-card.md)
+* To deliver always-on contextual content: [Get started with content cards](/help/rp_landing_pages/content-card-landing-page.md)
 * To deliver personalized content via API to any app or surface: [Get started with code-based experience](/help/using/code-based/get-started-code-based.md)
 * To prevent message fatigue across channels: [Set frequency capping by channel](/help/using/conflict-prioritization/channel-capping.md)
 * To resolve conflicting or competing messages: [Identify potential conflicts](/help/using/conflict-prioritization/conflicts.md)

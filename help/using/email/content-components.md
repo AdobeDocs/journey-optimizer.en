@@ -141,7 +141,7 @@ Use the **[!UICONTROL Text]** component to insert text into your email, and adju
 
 1. Click your newly added component to personalize the text and to have access to the **[!UICONTROL Settings]** and **[!UICONTROL Styles]** tabs in the right pane of the Email Designer.
 
-1. Change your text with the following options available in the toolbar:
+1. Change your text with the following options available in the toolbar. These options apply to the text you select, so you can use different styles within the same component:
 
     ![Text formatting toolbar in the Email Designer](assets/email_designer_27.png)
 
@@ -160,6 +160,8 @@ Use the **[!UICONTROL Text]** component to insert text into your email, and adju
     * **[!UICONTROL Delete]**: delete the selected text component from your email.
 
 1. Adjust the other styling attributes such as text color, font family, border, padding, margin, etc. from the **[!UICONTROL Styles]** tab.
+
+    The settings in the **[!UICONTROL Styles]** tab apply to the whole text component, while the toolbar formats only the text you select. The **[!UICONTROL Styles]** tab can therefore show a different value, such as the font size, than the one you set from the toolbar.
 
     ![Text component Styles tab showing font and background options](assets/email_designer_text_component_2.png)
 

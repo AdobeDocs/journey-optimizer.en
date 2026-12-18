@@ -72,6 +72,7 @@ For complete understanding, this information should be combined with the documen
 * For Outlook, include Alt text on all images. This prevents display and security issues when images are blocked.
 * For Outlook, apply borders to table cells, not to the table element itself. If a border is not rendering as expected, move it from the `<table>` to the `<td>`.
 * For Outlook, avoid rounded corners. CSS `border-radius` is not reliably supported in Outlook, and square corners are the safe default.
+* For Outlook, test with the default components before you add custom code. A generic selector in a custom style tag, such as `p` with `margin: 0 !important`, can make Outlook render the email incorrectly, for example by showing mobile-only content. Custom components can also give inconsistent Outlook output.
 
 **Related pages:**
 

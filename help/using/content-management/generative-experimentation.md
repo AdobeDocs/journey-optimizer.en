@@ -63,11 +63,11 @@ Once you've crafted and personalized your messages, elevate your content with Ge
 
     In this example, we generated a subscription confirmation email with a promo code.
 
-    ![](assets/experiment-genai-1.png)
+    ![Generate content pane with a text prompt in the Email Designer](assets/experiment-genai-1.png)
 
 1. Browse through the generated **[!UICONTROL Variations]** and click **[!UICONTROL Preview]** to view a full-screen version of the selected variation.
 
-    ![](assets/experiment-genai-2.png)
+    ![Variations pane listing generated text with the Preview button](assets/experiment-genai-2.png)
 
 1. Select **[!UICONTROL Enable Experiment]** to start creating **[!UICONTROL Treatments]** for your Experimentation.
 
@@ -75,7 +75,7 @@ Once you've crafted and personalized your messages, elevate your content with Ge
 
 1. Click **Add to experiment**.
 
-    ![](assets/experiment-genai-3.png)
+    ![Generate Text dialog with a variation selected and the Add to experiment button](assets/experiment-genai-3.png)
 
 1. From your Content Experiment, you can now start configuring your content experimentation. [Learn more about Content Experiment](../content-management/content-experiment.md)
 

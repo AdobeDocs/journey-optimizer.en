@@ -224,11 +224,11 @@ To copy objects to another sandbox, you first need to add them as a package in t
 
 1. Navigate to the inventory where the first object you want to copy is stored, such as the journeys list. Click the **More actions** icon (the three dots next to the object name) and click **Add to package**.
 
-   ![](assets/journey-sandbox1.png)
+   ![More actions menu with Add to package option in the Journeys list](assets/journey-sandbox1.png)
 
 1. In the **Add to package** window, choose if you want to add the object to an existing package or create a new package:
 
-   ![](assets/journey-sandbox2.png)
+   ![Add to package dialog with Existing package selected](assets/journey-sandbox2.png)
 
    * **Existing package**: select the package from the drop-down menu.
    * **Create a new package**: type the package name. You can also add a description.
@@ -245,11 +245,11 @@ Once your package is ready to be exported, follow these steps to publish it:
 
    In this example, we want to export a journey, a content template and a fragment.
 
-   ![](assets/journey-sandbox4.png)
+   ![Package page with objects selected for export and the Publish button](assets/journey-sandbox4.png)
 
 1. Track the status of the package's publication from the **[!UICONTROL Jobs]** tab. For more details on a job, select it from the list and click the **[!UICONTROL View import details]** button.
 
-   ![](assets/journey-sandbox9.png)
+   ![Jobs tab of Sandboxes with an export job selected and View job details button](assets/journey-sandbox9.png)
 
 ## Import the package in the target sandbox {#import}
 
@@ -259,7 +259,7 @@ Once the package is published, you need to import it into the target sandbox. Fo
 
 1. Search for the sandbox where you want to import the package, then click the + icon next to its name.
 
-   ![](assets/journey-sandbox5.png)
+   ![Import package button next to a sandbox in the Browse tab of Sandboxes](assets/journey-sandbox5.png)
 
    >[!NOTE]
    >
@@ -267,13 +267,13 @@ Once the package is published, you need to import it into the target sandbox. Fo
 
 1. In the **Target sandbox** field, check that the correct target sandbox is selected and select the package to import from the **[!UICONTROL Package name]** drop-down list. Click **Next**. 
 
-   ![](assets/journey-sandbox6.png)
+   ![Import settings step of the Import package workflow with a package selected](assets/journey-sandbox6.png)
 
 1. Review the package objects and dependencies. This is the list of objects that have been added to the package, along with other objects journeys depend on such as audiences, schemas, events or actions. 
 
    For each object, you can choose to create a new one or use an existing one in the target sandbox. This allows you, for example, to avoid fragment duplication which may happen when importing content templates using common fragments.
 
-   ![](assets/journey-sandbox7.png)
+   ![Package objects and dependencies in the View dependencies step of Import package](assets/journey-sandbox7.png)
 
 1. Click the **Finish** button, in the top-right corner to start copying the package to the target sandbox. The copying process varies based on the complexity of the objects and how many objects need to be copied over. 
 
@@ -282,7 +282,7 @@ Once the package is published, you need to import it into the target sandbox. Fo
    * Click the **View imported objects** button to display each individual object copied. 
    * Click the **View import details** button to check the import results for each object.
 
-   ![](assets/journey-sandbox8.png)
+   ![Import job in the Jobs tab with View imported objects and View job details buttons](assets/journey-sandbox8.png)
 
 1. Access your target sandbox and perform a thorough check of all the copied objects.
 

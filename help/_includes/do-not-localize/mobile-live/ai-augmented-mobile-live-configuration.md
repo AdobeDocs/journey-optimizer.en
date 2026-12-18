@@ -15,7 +15,7 @@ For complete understanding, this information should be combined with the documen
 
 * Add app push credentials for an iOS app (.p8 Apple Push Notification Authentication Key file, Key ID and Team ID) or for an Android app (.json private key file) in Journey Optimizer.
 * Reuse push credentials that are already configured for the Live activity channel configuration.
-* Create a Live activity channel configuration with a name, an optional description, marketing actions, a Platform and an App ID.
+* Create a Live activity channel configuration with a name, an optional description, marketing actions, a Platform and an App ID. The Live activity channel delivers Live activities on iOS and Live Updates on Android, and you choose the platform in the configuration.
 * Select the same App ID as for your push credential, or choose an existing one, in the Live activity channel configuration.
 * Follow the status of the channel configuration in the list until it is ready to be used to deliver messages.
 

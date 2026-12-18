@@ -46,7 +46,7 @@ topic_v2:
 
 Use the **[!UICONTROL Audience]** tab to define the campaign audience.
 
-![](assets/campaign-audience.png)
+![Audience tab of a campaign with the Select audience button](assets/campaign-audience.png)
 
 ## Select the audience
 
@@ -70,7 +70,7 @@ In some cases, you may need to send transactional messages to profiles that do n
 
 To activate profile creation at campaign execution, toggle the **[!UICONTROL Create new profiles]** option on. If this option is disabled, unknown profiles will be rejected for any sending and the API call will fail.
 
-![](assets/api-triggered-create-profile.png)
+![Create new profiles option in the Audience section of an API triggered campaign](assets/api-triggered-create-profile.png)
 
 >[!IMPORTANT]
 >
@@ -84,7 +84,7 @@ To activate profile creation at campaign execution, toggle the **[!UICONTROL Cre
 
 For Transactional API triggered campaigns, you can enable webhooks to receive real-time feedback on the execution status of your messages. To do this, toggle the **[!UICONTROL Enable webhooks]** option to send delivery status events to a configured webhook.  
 
-![](assets/api-triggered-webhook.png)
+![Enable webhooks option in the Audience tab of an API triggered campaign](assets/api-triggered-webhook.png)
 
 Webhook configurations are managed centrally in the **[!UICONTROL Administration]** / **[!UICONTROL Channels]** / **[!UICONTROL Feedback Webhook]** menu. From there, administrators can create and edit webhook endpoints. [Learn how to create Feedback Webhooks](../configuration/feedback-webhooks.md)
 

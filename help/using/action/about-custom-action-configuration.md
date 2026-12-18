@@ -75,7 +75,7 @@ Here are the main steps required to configure a custom action:
 
 1. In the ADMINISTRATION menu section, select **[!UICONTROL Configurations]**. In the **[!UICONTROL Actions]** section, click **[!UICONTROL Manage]**. Click **[!UICONTROL Create Action]** to create a new action. The action configuration pane opens on the right side of the screen.
 
-    ![](assets/custom2.png)
+    ![Action configuration pane opened on the right side of the Actions list](assets/custom2.png)
 
 1. Enter a name for your action.
 
@@ -155,7 +155,7 @@ In Journey Optimizer, you can apply data governance and consent policies to your
 
 When configuring a custom action, you need to define the following **[!UICONTROL Endpoint Configuration]** parameters:
 
-![](assets/action-response1bis.png){width="70%"}
+![Endpoint configuration section of the custom action configuration pane](assets/action-response1bis.png){width="70%"}
 
 1. In the **[!UICONTROL URL]** field, specify the URL of the external service:
 
@@ -185,17 +185,17 @@ When configuring a custom action, you need to define the following **[!UICONTROL
 
    * In the **[!UICONTROL Headers]** section, click **[!UICONTROL Add a header field]** to define the HTTP headers of the request message to be sent to the external service. The **[!UICONTROL Content-Type]** and **[!UICONTROL Charset]** header fields are set by default. You cannot delete these fields. Only the **[!UICONTROL Content-Type]** header can be modified. Its value should respect the JSON format. Here is the default value:
 
-    ![](assets/content-type-header.png)
+    ![Headers section with the default Content-Type header](assets/content-type-header.png)
 
    * In the **[!UICONTROL Query parameters]** section, click **[!UICONTROL Add a Query parameter field]** to define the parameters you want to add in the URL.
 
-    ![](assets/journeyurlconfiguration2bis.png)
+    ![Headers and Query parameters sections of the custom action configuration](assets/journeyurlconfiguration2bis.png)
 
 1. Enter the label or name of the field.
 
 1. Select the type: **[!UICONTROL Constant]** or **[!UICONTROL Variable]**. If you have selected **[!UICONTROL Constant]**, then enter the constant value in the **[!UICONTROL Value]** field. If you have selected **[!UICONTROL Variable]**, then you will specify this variable when adding the custom action to a journey. [Learn more](../building-journeys/using-custom-actions.md).
 
-    ![](assets/journeyurlconfiguration2.png)
+    ![Header fields in the custom action with Constant and Variable types](assets/journeyurlconfiguration2.png)
 
     >[!NOTE]
     >
@@ -246,22 +246,22 @@ You can define the payload parameter as detailed below:
 
     Enable the **[!UICONTROL Allow NULL values]** option to keep Null values in the external call. Note that sending arrays of int, string, etc. with Null values within is not fully supported. For example, the following array of integers `[1, null, 2, 3]` is sent as `[1, 2, 3]` even if this option is checked. In addition to that, if such an array is null, it is sent as an empty array.
 
-    ![](assets/null-values.png){width="70%"}
+    ![Allow null values option in the Payloads section of the custom action](assets/null-values.png){width="70%"}
 
 1. In the **[!UICONTROL Response]** section, paste an example of the payload returned when the call succeeds. This field is optional and available for all calling methods. For detailed information on how to leverage API call responses in custom actions, refer to [this page](../action/action-response.md). 
 
-    ![](assets/response-values.png){width="70%"}
+    ![Payloads section of the custom action with a failure response payload defined](assets/response-values.png){width="70%"}
 
 1. (Optional) Select **[!UICONTROL Define a failure response payload]** to enable the error response payload field. When enabled, use the **[!UICONTROL Error Response]** section to paste an example of the payload returned when the call fails. The same requirements apply as for the response payload (field types and format). Learn how to leverage the failure response payload in journeys [here](../action/action-response.md).
 
-    ![](assets/response-values.png){width="70%"}
+    ![Payloads section of the custom action with a failure response payload defined](assets/response-values.png){width="70%"}
 
 >[!NOTE]
 >
 >Field names in the payload cannot contain a dot `.` character, nor start with a `$` character.
 >
 
-![](assets/customactionpayloadmessage2.png)
+![Field configuration screen for the payload fields of a custom action](assets/customactionpayloadmessage2.png)
 
 In this field configuration, you must: 
 

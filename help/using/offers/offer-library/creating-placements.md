@@ -51,7 +51,7 @@ topic_v2:
 >[!CONTEXTUALHELP]
 >id="ajo_decisioning_placement"
 >title="Placement"
->abstract="A placement is a container that is used to showcase offers. It helps ensure that the right offer content shows up in the right location within your message. Placements are created from the "Components" menu."
+>abstract="A placement is a container that is used to showcase offers. It helps ensure that the right offer content shows up in the right location within your message. Placements are created from the **Components** menu."
 
 >[!CONTEXTUALHELP]
 >id="ajo_decisioning_placement_request"
@@ -69,17 +69,17 @@ A placement helps ensure that the right offer content shows up in the right loca
 
 In the example below, there are three placements, corresponding to different types of content (image, text, HTML).
 
-![](../assets/offers_placement_schema.png)
+![Message layout with hero image, body text and HTML block placements](../assets/offers_placement_schema.png)
 
 The list of placements is accessible in the **[!UICONTROL Components]** menu. Filters are available to help you retrieve placements according to a specific channel or content.
 
-![](../assets/placements_filter.png)
+![Placements tab of the Components menu with the filter pane open](../assets/placements_filter.png)
 
 To create a placement, follow these steps:
 
 1. Click **[!UICONTROL Create placement]**.
 
-    ![](../assets/offers_placement_creation.png)
+    ![Placements list with the Create placement button](../assets/offers_placement_creation.png)
 
 1. Define the placement's properties:
 
@@ -88,7 +88,7 @@ To create a placement, follow these steps:
     * **[!UICONTROL Content type]**: The type of content that the placement will be allowed to display: Text, HTML, Image Link, or JSON.
     * **[!UICONTROL Description]**: A description of the placement (optional).
 
-    ![](../assets/offers_placement_creation_properties.png)
+    ![Create placement screen with the Details fields](../assets/offers_placement_creation_properties.png)
 
 1. The **[!UICONTROL Request settings]** and **[!UICONTROL Response format]** sections provide additional parameters:
 
@@ -112,7 +112,7 @@ To create a placement, follow these steps:
 
 1. Once the placement is created, it displays in the placements list. You can select it to display its properties and edit it.
 
-    ![](../assets/placement_created.png)
+    ![Components list with a placement selected and its properties panel](../assets/placement_created.png)
 
 ## How-to video{#video}
 

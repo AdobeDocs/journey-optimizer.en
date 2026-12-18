@@ -167,11 +167,11 @@ To access dark mode in the Email Designer and get a preview of the default dark 
 
 1. On top right of the central canvas, switch the toggle to **[!UICONTROL Dark mode]**.
 
-    ![](assets/light-mode-toggle.png)
+    ![Dark mode toggle at the top right of the Email Designer canvas](assets/light-mode-toggle.png)
 
 1. The default dark mode preview displays.
 
-    ![](assets/dark-mode-default.png)
+    ![Email Designer canvas showing the default dark mode preview](assets/dark-mode-default.png)
 
 By default, the Email Designer dark mode preview applies the 'full color invert' color scheme to all elements except images and icons.
 
@@ -218,13 +218,13 @@ To define custom dark mode settings, follow the steps below.
 
 1. You cannot change the colors of images and icons, but you can define specific assets for dark mode only. To do so, select any image. Switch to **[!UICONTROL Dark mode]** using the dedicated toggle in the **[!UICONTROL Settings]** pane and select a different asset.
 
-    ![](assets/dark-mode-image.png)
+    ![Dark mode toggle in the Image settings of the Email Designer](assets/dark-mode-image.png)
 
     <!--![](assets/dark-mode-custom.png)-->
 
 1. At any time you can **[!UICONTROL Switch to live view]** in order to check how your content might render on various device sizes. From this view, select the Dark mode toggle on top of the screen to preview the dark mode version of your content across the different devices.
 
-    ![](assets/dark-mode-live-view.png){width="80%" align="center"}
+    ![Live view of the email with the dark mode toggle in the Email Designer](assets/dark-mode-live-view.png){width="80%" align="center"}
 
     >[!CAUTION]
     >
@@ -232,7 +232,7 @@ To define custom dark mode settings, follow the steps below.
 
 1. Once you are satisfied with the changes for dark mode, click **[!UICONTROL Simulate content]**, then select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown to check email rendering.
 
-    ![](assets/dark-mode-simulate.png)
+    ![Simulate content button in the Email Designer toolbar](assets/dark-mode-simulate.png)
 
 1. Select **[!UICONTROL Render email]** and connect to your Litmus account. You can see the final dark mode rendering for various email clients. Learn more on [Email rendering](../content-management/rendering.md). To test content variations with sample input data or AI auto-generation instead, click **[!UICONTROL Simulate content]** directly. [Learn how to simulate content variations](../test-approve/simulate-sample-input.md)
 

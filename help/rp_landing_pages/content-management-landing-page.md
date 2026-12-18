@@ -78,6 +78,9 @@ Integrate Adobe solutions like Experience Manager, Stock, and GenStudio for stre
 
 ::::
 
+## Ask Coworker {#coworker}
+
+If you have access to Coworker, you can use it directly within [!DNL Journey Optimizer] to find and manage your content templates, fragments, and landing pages, and to create on-brand copy and images for your messages. Learn more about [Coworker in Journey Optimizer](../using/start/coworker.md) and its [tools and skills for content management](../using/content-management/content-management-coworker-skills.md).
 
 ## Additional Resources
 

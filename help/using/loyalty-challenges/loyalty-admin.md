@@ -60,7 +60,7 @@ To open the configuration interface, select the **[!UICONTROL Loyalty configurat
 
 Open the **[!UICONTROL Global settings]** tab to configure global settings for Loyalty Challenges.
 
-![](assets/admin-global-settings.png)
+![Organization configuration in the Global settings tab of Loyalty configurations](assets/admin-global-settings.png)
 
 * In the **[!UICONTROL Organization configuration]** section, select the Adobe Experience Platform [identity namespace](https://experienceleague.adobe.com/en/docs/experience-platform/identity/features/namespaces) for Loyalty Challenges. This namespace must match how member profiles are identified in your data.
 
@@ -70,7 +70,7 @@ Open the **[!UICONTROL Global settings]** tab to configure global settings for L
 
 Open the **[!UICONTROL Performance settings]** tab to select the datasets and priority metric used for loyalty performance insights.
 
-![](assets/admin-performance-settings.png)
+![Performance configuration in the Performance settings tab of Loyalty configurations](assets/admin-performance-settings.png)
    
 1. In the **[!UICONTROL Performance configuration]** section, select the **[!UICONTROL Loyalty profile dataset]** containing your loyalty member profile data. The selected dataset's schema must include the **Loyalty details** field group.
 
@@ -109,7 +109,7 @@ For more information about loyalty insights and performance monitoring, see [Exp
 >[!CONTEXTUALHELP]
 >id="ajo_loyalty_admin_reward_providers_proxy"
 >title="Reward proxy"
->abstract="Optionally route fulfillment calls through a proxy server instead of sending them directly to your reward API endpoint. Configure host, port, credentials, and whether the proxy is enabled. Credentials value typically looks like: `{ "userName": "test", "password": "xxxx" }`"
+>abstract="Optionally route fulfillment calls through a proxy server instead of sending them directly to your reward API endpoint. Configure host, port, credentials, and whether the proxy is enabled. Enter the credentials as JSON with the `userName` and `password` properties."
 
 A **reward provider** tells [!DNL Journey Optimizer] where to send fulfillment calls when challenge progress is recorded or a challenge is completed. For example, an API that credits loyalty points or stars to a member account.
 
@@ -119,7 +119,7 @@ To create a reward provider, follow these steps:
 
 1. Open the **[!UICONTROL Reward providers]** tab and select **[!UICONTROL Create reward provider]**.
 
-   ![](assets/admin-reward.png)
+   ![New reward provider screen opened from the Reward providers tab](assets/admin-reward.png)
 
 1. Enter a **[!UICONTROL Name]** and **[!UICONTROL Description]**.
 
@@ -140,7 +140,7 @@ To create a reward provider, follow these steps:
 
    For more information, see [Reward definition guide](reward-definition-guide.md#writing-the-rewardjsonata-expression).
 
-   ![](assets/admin-reward-definition.png)
+   ![Create reward definition dialog for a reward provider](assets/admin-reward-definition.png)
 
    +++
 
@@ -157,7 +157,7 @@ To create a reward provider, follow these steps:
      { "userName": "test", "password": "xxxx" }
      ```
 
-   ![](assets/admin-reward-proxies.png)
+   ![Create proxy dialog for a reward provider](assets/admin-reward-proxies.png)
 
    +++
 
@@ -174,7 +174,7 @@ To create a reward provider, follow these steps:
 
    [!DNL Journey Optimizer] uses this configuration to obtain a fresh token before each call to your reward API.
 
-   ![](assets/admin-reward-auth.png)
+   ![Create auth token generator dialog for a reward provider](assets/admin-reward-auth.png)
 
    +++
 
@@ -215,15 +215,15 @@ To create an event mapping, follow these steps:
 
 1. In **[!UICONTROL Event details]**, enter the required **[!UICONTROL Event name]** and select the desired **[!UICONTROL Experience event schema]**.
 
-   ![](assets/admin-event-definition.png)
+   ![Event details section of the New event mapping screen](assets/admin-event-definition.png)
 
 1. In the **[!UICONTROL Mapping]** section, click the **[!UICONTROL Select fields]** button. Search or filter the schema field tree, then select the incoming fields to map.
 
-   ![](assets/admin-mapping-fields.png)
+   ![Fields dialog for selecting schema fields to map to the loyalty event](assets/admin-mapping-fields.png)
 
 1. In the mapping table, use the drop-downs in **[!UICONTROL Incoming data fields]** to connect each field to the corresponding **[!UICONTROL Loyalty event fields]**.
 
-   ![](assets/admin-mapping-map.png)
+   ![Event mapping table and JSONata expression in the New event mapping screen](assets/admin-mapping-map.png)
 
 1. In **[!UICONTROL JSONata and output preview]**, review the generated JSONata expression in the code editor.
 
@@ -246,7 +246,7 @@ To upload a product inventory file, follow these steps:
 
    +++Product inventory CSV example
 
-   ![](assets/admin-inventory-csv.png)
+   ![Product inventory CSV example mapping items to product groups](assets/admin-inventory-csv.png)
 
    +++
 
@@ -254,15 +254,15 @@ To upload a product inventory file, follow these steps:
 
 1. Select **[!UICONTROL Upload]** and choose your CSV file.
 
-   ![](assets/admin-inventory-upload.png)
+   ![Upload product inventory list dialog on the Product inventory tab](assets/admin-inventory-upload.png)
 
 1. Review the imported data in the inventory list. The list shows one row per item. The **[!UICONTROL Groups included in]** column shows every product group for that item as a pill, or several pills when the item belongs to multiple groups.
 
-   ![](assets/admin-inventory-imported.png)
+   ![Upload product inventory list dialog with a CSV file ready to upload](assets/admin-inventory-imported.png)
 
 1. To see all items in a product group, select that group's pill in the **[!UICONTROL Groups included in]** column on any row. The group details view lists every item in the group.
 
-   ![](assets/admin-inventory-group.png)
+   ![Group details view listing every item in a product group](assets/admin-inventory-group.png)
 
 1. Open **[!UICONTROL Upload history]** to view previous CSV uploads.
 
@@ -283,7 +283,7 @@ To upload exclusions, follow these steps:
 
    +++Exclusions CSV example
 
-   ![](assets/admin-exclusions-csv.png)
+   ![Exclusions CSV example mapping items to exclusion groups](assets/admin-exclusions-csv.png)
 
    +++
 
@@ -291,7 +291,7 @@ To upload exclusions, follow these steps:
 
 1. Select **[!UICONTROL Upload]** and choose your CSV file.
 
-   ![](assets/admin-exclusions-upload.png)
+   ![Upload global exclusions list dialog with a CSV file ready to upload](assets/admin-exclusions-upload.png)
 
 1. Review the imported data in the exclusions list. The list shows one row per item. The **[!UICONTROL Groups included in]** column s'ows every exclusion group for that item as a pill, or several pills when the item belongs to multiple groups.
 

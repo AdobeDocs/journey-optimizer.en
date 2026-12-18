@@ -180,7 +180,7 @@ Follow these steps on the campaign that should run first:
 
 1. Optionally, add parameters: use the same names as on the downstream campaign's schedule, and set each value.
 
-   ![](assets/end-signal.png)
+   ![External signal section in the End activity pane of the campaign canvas](assets/end-signal.png)
 
 1. To test the downstream campaign in draft mode before publishing it, follow the steps in the [test the campaign](#build-and-test) section to trigger it in draft with the REST API.
 

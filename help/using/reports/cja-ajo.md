@@ -48,7 +48,7 @@ topic_v2:
 
 The following section outlines how to manually leverage Journey Optimizer-generated data for in-depth analysis within Customer Journey Analytics. Note that this integration can be automatically set up. [Learn more](report-gs-cja.md) 
 
-![](assets/cja.png)
+![Customer Journey Analytics project with freeform tables of journey data](assets/cja.png)
 
 After creating your journey in [!DNL Journey Optimizer], you can import your customer data to [!DNL Customer Journey Analytics] to start reports and understand the impact of every interaction a customer has with your journeys. 
 

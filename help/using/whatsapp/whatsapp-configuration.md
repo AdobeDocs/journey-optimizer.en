@@ -85,13 +85,13 @@ These steps must be performed by an Adobe Journey Optimizer [System Administrato
     * **API Token**: Enter your API token. Learn more in [Meta Documentation](https://developers.facebook.com/blog/post/2022/12/05/auth-tokens/)
     * **Business Account ID**: Enter the unique number related to your business portfolio. Learn more in [Meta Documentation](https://www.facebook.com/business/help/1181250022022158?id=180505742745347).
 
-    ![](assets/whatsapp-api.png)
+    ![WhatsApp Credentials Initial Setup form for new API credentials](assets/whatsapp-api.png)
 
 1. Click **[!UICONTROL Continue]**.
 
 1. Choose the **WhatsApp Business Account** you want to connect to your WhatsApp API credentials.
 
-    ![](assets/whatsapp-api-2.png)
+    ![Select Business Account drop-down on the Create WhatsApp API credentials page](assets/whatsapp-api-2.png)
 
 1. Select the **Sender name** used to send your WhatsApp messages.
 
@@ -161,13 +161,13 @@ Meta allows only one webhook, callback URL, and Verify Token per **WhatsApp Busi
 
 1. In the left rail, navigate to **[!UICONTROL Administration]** `>` **[!UICONTROL Channels]**, select the **[!UICONTROL WhatsApp Webhooks]** menu under **[!UICONTROL WhatsApp settings]**, and click the **[!UICONTROL Create Webhook]** button.
 
-    ![](assets/webhook-1.png)
+    ![Create Webhook button on the WhatsApp webhooks page](assets/webhook-1.png)
 
 1. Enter a **[!UICONTROL Name]** for your webhook.
 
 1. From the **[!UICONTROL Select configuration]** drop-down, select the [API Credentials](#whatsapp-credentials) you previously created.
 
-    ![](assets/webhook-2.png)
+    ![Select Configuration drop-down in the WhatsApp Webhook Settings](assets/webhook-2.png)
 
 1. Choose your **[!UICONTROL Inbound keyword category]** such as:
 
@@ -178,11 +178,11 @@ Meta allows only one webhook, callback URL, and Verify Token per **WhatsApp Busi
 
 1. Enter your **[!UICONTROL Keywords]** and click ![add](assets/do-not-localize/Smock_AddCircle_18_N.svg).
 
-    ![](assets/webhook-3.png)
+    ![Enter a keyword field with the add button in the WhatsApp Webhook Settings](assets/webhook-3.png)
 
 1. From the **[!UICONTROL Reply Message]** field, enter the message sent when a configured keyword is received, or select a pre-defined option from the drop-down menu.
 
-    ![](assets/webhook-4.png)
+    ![Reply Message drop-down with predefined replies in the webhook settings](assets/webhook-4.png)
 
 <!--
 1. Click **[!UICONTROL View payload editor]** to validate and customize your request payloads. 
@@ -195,15 +195,15 @@ Meta allows only one webhook, callback URL, and Verify Token per **WhatsApp Busi
 
 1. In the **[!UICONTROL Webhooks]** menu, click the ![bin icon](assets/do-not-localize/Smock_Delete_18_N.svg) to delete your WhatsApp Webhook.
 
-    ![](assets/webhook-5.png)
+    ![Delete button of a webhook in the WhatsApp webhooks list](assets/webhook-5.png)
 
 1. To access the generated webhook values, locate the webhook you submitted and click **[!UICONTROL Edit]**.
 
 1. Copy the **[!UICONTROL Webhook URL]** and **Verify Token** from this webhook. Use both values from the same webhook in the sandbox selected to receive inbound events.
 
-    ![](assets/webhook-6.png)
+    ![Webhook URL field with the copy button in the WhatsApp webhook settings](assets/webhook-6.png)
 
-1. In Meta's webhook configuration for the connected WhatsApp Business Account, paste the **Webhook URL** into **Callback URL** and the **Verify Token** into **Verify Token**, then complete the verification. The Verify Token is not your API Token. For Meta's setup and subscription steps, see [Meta documentation](https://developers.meta.com/vr/documentation/unity/ps-webhooks-getting-started/).
+1. In Meta's webhook configuration for the connected WhatsApp Business Account, paste the **Webhook URL** into **Callback URL** and the **Verify Token** into **Verify Token**, then complete the verification. The Verify Token is not your API Token. For Meta's setup and subscription steps, see [Meta documentation](https://developers.facebook.com/documentation/business-messaging/whatsapp/webhooks/overview).
 
 Now that your Webhook is configured, you can create your WhatsApp configuration.
 
@@ -211,9 +211,9 @@ Now that your Webhook is configured, you can create your WhatsApp configuration.
 
 1. In the left rail, browse to **[!UICONTROL Administration]** > **[!UICONTROL Channels]** and select **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]**. Click the **[!UICONTROL Create channel configuration]** button.
 
-    ![](assets/whatsapp-config-1.png)
+    ![Create channel configuration button on the Channel configurations page](assets/whatsapp-config-1.png)
 
-1. Enter a name and a description (optional) for the configuration, then select the WhatsApp channel.
+1. Enter a name and a description (optional) for the configuration.
 
     >[!NOTE]
     >
@@ -221,13 +221,13 @@ Now that your Webhook is configured, you can create your WhatsApp configuration.
 
 1. Select **[!DNL WhatsApp]** as your channel.
 
-    ![](assets/whatsapp-config-2.png){width=80%}
+    ![Select channel field set to WhatsApp in the channel configuration details](assets/whatsapp-config-2.png){width=80%}
 
 1. Select **[!UICONTROL Marketing action(s)]** to associate consent policies to the messages using this configuration. All consent policies associated with the marketing action are leveraged in order to respect the preferences of your customers. [Learn more](../action/consent.md#surface-marketing-actions)
 
 1. In the **[!UICONTROL WhatsApp Settings]** section, select the previously created **[!UICONTROL WhatsApp configuration]**.
 
-    ![](assets/whatsapp-config-3.png){width=80%}
+    ![WhatsApp configuration drop-down in the WhatsApp Settings section](assets/whatsapp-config-3.png){width=80%}
 
 1. Enter the **[!UICONTROL Sender Phone Number]** you want to use for your communications. Do not include a '+' sign before the number, as this can prevent the opt-out flow from working correctly.
 
@@ -261,7 +261,7 @@ If you encounter an HTTP 500 error when configuring WhatsApp API credentials, fo
 
 1. **Validate business account fields**: Ensure all mandatory fields are correctly filled:
     * **API Token**: Must be a valid Meta access token with appropriate permissions. [Learn more](https://developers.facebook.com/blog/post/2022/12/05/auth-tokens/)
-    * **Business Account ID**: Must match your Meta Business Account ID exactly. [Learn more](https://www.facebook.com/business/help/1181250022022158?id=180505742745347)
+    * **Business Account ID**: Must match your Meta business portfolio ID exactly. [Learn more](https://www.facebook.com/business/help/1181250022022158?id=180505742745347)
 
 1. **Test credentials externally**: Verify your credentials directly with the Meta API to confirm whether the issue is with the credentials or with Journey Optimizer credential handling.
 

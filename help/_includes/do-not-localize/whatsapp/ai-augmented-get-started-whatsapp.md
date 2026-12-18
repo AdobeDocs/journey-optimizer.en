@@ -28,7 +28,7 @@ For complete understanding, this information should be combined with the documen
 
 **Guardrails:**
 
-* The WhatsApp channel in Adobe Journey Optimizer is HIPAA-ready, but third-party vendors are not covered under Adobe's BAA. Customers are responsible for their own compliance and vendor validation.
+* The WhatsApp channel in Adobe Journey Optimizer is HIPAA-ready, but third-party vendors are not covered under Adobe's BAA. Customers are responsible for their own compliance and vendor validation. HIPAA-ready services are the Adobe products designated for use with protected health information (PHI). To process PHI, you need the correct license and a signed Business Associate Agreement (BAA) with Adobe.
 * Automated or predefined response messages are not yet supported in the WhatsApp channel.
 * Starting April 2025, delivery of all marketing template messages to WhatsApp users who have a United States phone number has been temporarily suspended.
 * The native integration functionality does not allow integration with a third-party Business Service Provider (BSP).
@@ -41,7 +41,7 @@ For complete understanding, this information should be combined with the documen
 * Approved Meta templates.
 * Acknowledgment of the WhatsApp content rules before proceeding with integration.
 * Acknowledgment of compliance with Meta Policies before proceeding with integration.
-* Acknowledgment of the 24 Hour conversation limits before proceeding with integration.
+* Acknowledgment of the 24 Hour conversation limits before proceeding with integration: Meta limits the number of unique users that your business can message outside of a customer service window within a moving 24-hour period.
 
 **Terminology:**
 
@@ -51,7 +51,7 @@ For complete understanding, this information should be combined with the documen
 
 **FAQ:**
 
-* **Where can I send WhatsApp messages in Journey Optimizer?** In journeys and in campaigns, including action campaigns, API-triggered campaigns and orchestrated campaigns.
+* **Where can I send WhatsApp messages in Journey Optimizer?** In journeys and in action campaigns (Marketing) only.
 * **What do I need before integrating WhatsApp with Journey Optimizer?** A Meta Business Manager account, a WhatsApp Business Account with verified sender name and phone number, a user authorization token with appropriate permissions, and approved Meta templates.
 * **Can I integrate a third-party Business Service Provider (BSP)?** No. The native integration functionality does not allow integration with a third-party BSP.
 * **Are automated or predefined response messages supported?** No, automated or predefined response messages are not yet supported.
@@ -80,12 +80,11 @@ For complete understanding, this information should be combined with the documen
 
 * To create a journey: [Create your first journey](/help/using/building-journeys/journey-gs.md)
 * To create an action campaign: [an action campaign](/help/using/campaigns/campaign-action.md)
-* To create an API-triggered campaign: [an API-triggered campaign](/help/using/campaigns/api-triggered-campaigns.md)
-* To create an orchestrated campaign: [an orchestrated campaign](/help/using/orchestrated/create-orchestrated-campaign.md)
+* For the full list of channels by journey and campaign type: [Channels in journeys & campaigns](/help/using/channels/gs-channels.md)
 
 **Personas:**
 
-* **marketer:** Can add an Action activity with the WhatsApp channel selected in a journey, define basic settings and create content in the Actions: WhatsApp right pane. Can create a campaign, select WhatsApp as the action, define basic settings and edit the message content to define the WhatsApp message to send. Can create action campaigns, API-triggered campaigns and orchestrated campaigns with WhatsApp. The page states that, starting April 2025, delivery of all marketing template messages to WhatsApp users with a United States phone number has been temporarily suspended. Where: "Get started with WhatsApp messages".
+* **marketer:** Can add an Action activity with the WhatsApp channel selected in a journey, define basic settings and create content in the Actions: WhatsApp right pane. Can create a campaign, select WhatsApp as the action, define basic settings and edit the message content to define the WhatsApp message to send. Can create action campaigns with WhatsApp. The page states that, starting April 2025, delivery of all marketing template messages to WhatsApp users with a United States phone number has been temporarily suspended. Where: "Get started with WhatsApp messages".
 
 **Onboarding:**
 

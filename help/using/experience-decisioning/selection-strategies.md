@@ -55,13 +55,13 @@ A selection strategy is reusable, and consists of a collection associated with a
 
 1. All the selection strategies created so far are listed. Filters are available to help you retrieve strategies according to the ranking method.
 
-    ![](assets/strategy-list-filters.png)
+    ![Selection strategies list with the Ranking method filters](assets/strategy-list-filters.png)
 
 1. Click a selection strategy name to edit it.
 
 1. The collection, ranking method and eligibility selected for each strategy are also displayed. You can click the icon next to each collection name to directly edit a collection.
 
-    ![](assets/strategy-list-edit-collection.png)
+    ![Selection strategies list with the icon next to a collection name](assets/strategy-list-edit-collection.png)
 
 ## Create a selection strategy {#create-selection-strategy}
 
@@ -69,7 +69,7 @@ To create a selection strategy, follow the steps below.
 
 1. From the **[!UICONTROL Selection strategies]** inventory, click **[!UICONTROL Create selection strategy]**.
 
-    ![](assets/strategy-create-button.png)
+    ![Create selection strategy button in the Selection strategies inventory](assets/strategy-create-button.png)
 
 1. Add a name for your strategy.
 
@@ -79,13 +79,13 @@ To create a selection strategy, follow the steps below.
 
 1. Fill in the details for your selection strategy, starting by the name.
 
-    ![](assets/strategy-create-screen.png)
+    ![Create selection strategy screen with empty fields](assets/strategy-create-screen.png)
 
 1. Select the [collection](collections.md) that contains the offers to consider.
 
 1. Use the **[!UICONTROL Eligibility]** field to restrict the selection of offers for this selection strategy.
 
-    ![](assets/strategy-create-eligibility.png)
+    ![Eligibility drop-down on the Create selection strategy screen](assets/strategy-create-eligibility.png)
 
     * To restrict the selection of the offers to the members of an Experience Platform audience, select **[!UICONTROL Audiences]** and choose an audience from the list. [Learn how to work with audiences](../audience/about-audiences.md)
 
@@ -93,7 +93,7 @@ To create a selection strategy, follow the steps below.
 
 1. Define the ranking method you want to use to select the best offer for each profile. [Learn more](#select-ranking-method)
 
-    ![](assets/strategy-create-ranking.png)
+    ![Ranking method drop-down on the Create selection strategy screen](assets/strategy-create-ranking.png)
 
     * By default, if multiple offers are eligible for this strategy, the [Offer priority](#offer-priority) method uses the value defined in the offers.
 
@@ -119,7 +119,7 @@ If several offers are eligible for a given selection strategy, you can choose th
 
 By default, when several offers are eligible in a decision policy, the items with the highest **priority** will be delivered to the customers first.
 
-![](assets/item-priority.png){width=85%}
+![Priority field on the Attributes step of the Create offer item screen](assets/item-priority.png){width=85%}
 
 Offers' priority scores are assigned when creating a [decision item](items.md).
 

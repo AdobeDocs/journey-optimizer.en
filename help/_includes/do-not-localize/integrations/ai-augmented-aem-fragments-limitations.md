@@ -37,7 +37,7 @@ For complete understanding, this information should be combined with the documen
 * After a successful update, changes are typically available within about 5 minutes for unitary journeys and in the next batch for batch use cases.
 * Proofs always reflect the most recently published version; you cannot lock a historical version for proofing.
 * Only approved and published Content Fragments are displayed in the Journey Optimizer selector.
-* The Adobe Experience Manager tag must use the format `ajo-enabled:{OrgId}/{SandboxName}` with the correct Organization ID and Sandbox Name and no spaces or incorrect separators.
+* The Adobe Experience Manager tag must use the format `ajo-enabled:{OrgId}/{SandboxName}` with the correct Organization ID, in uppercase, and Sandbox Name and no spaces or incorrect separators.
 * Image fields must use absolute URLs (`https://...`); relative paths from Adobe Experience Manager are not supported.
 
 **Terminology:**
@@ -52,7 +52,10 @@ For complete understanding, this information should be combined with the documen
 * **Q: Which errors can occur when Journey Optimizer fetches or publishes an Adobe Experience Manager fragment?** — Unauthorized (AJOCBS-1101, CJMMAS-8101), forbidden (AJOCBS-1102, CJMMAS-8102), not found (AJOCBS-1103), timeout or bad request (AJOCBS-1105, AJOCBS-1108), and fragment publication failures (CJMMAS-1161, 1162, 1175); the troubleshooting table gives the resolution of each.
 * **Q: What personalization is not supported in Content Fragments?** — Derived or computed attributes; supported inputs are profile attributes, contextual attributes, static strings, and pre-declared variables.
 * **Q: How long after publishing are changes available?** — Typically within about 5 minutes for unitary journeys and in the next batch for batch use cases, after manual republication in Adobe Experience Manager.
-* **Q: Why is my Content Fragment not visible in the selector?** — The tag syntax may not match `ajo-enabled:{OrgId}/{SandboxName}`, or the fragment may be in draft or unpublished state; correct the tag and republish, and ensure the fragment is approved and published.
+* **Q: Why is my Content Fragment not visible in the selector?** — The tag syntax may not match `ajo-enabled:{OrgId}/{SandboxName}` (the Organization ID must be in uppercase), or the fragment or its Content Fragment model may be in draft or unpublished state; correct the tag and republish, and ensure the fragment and its model are published and the fragment is approved.
+* **Q: Why does publishing my campaign or journey fail with a Forbidden error?** — You may miss access to one of the Adobe Experience Manager repositories used by its fragments; ask your administrator for access to every repository that your content uses.
+* **Q: Why do no Adobe Experience Manager repositories appear in the selector?** — The Journey Optimizer Healthcare Shield and the Adobe Experience Manager Extended Security for Healthcare add-on must be set up the same way, either both enabled or neither. Enable the add-on on your Adobe Experience Manager program, or connect a program where it is enabled.
+* **Q: Why does a Content Fragment request return HTML instead of JSON?** — The rewrite rules of your Dispatcher rewrite Content Fragment API requests (`/adobe/sites/cf/*`) to site pages; exclude these requests from the rewrite rules.
 * **Q: Why does an image in my Content Fragment not render?** — The image URL may be a relative path; use absolute URLs (`https://...`), since relative paths from Adobe Experience Manager are not supported.
 * **Q: Can I proof a specific historical version of a fragment?** — No; proofs always reflect the most recently published version and you cannot lock a historical version for proofing.
 

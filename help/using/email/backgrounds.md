@@ -70,7 +70,7 @@ The following settings let you apply a background color or image at any level of
 
 1. **Viewport background color** - Set a **[!UICONTROL Viewport color]** to apply the same background color across all structure components, independently of the body's background color.
 
-    ![Email Designer Styles panel with the Viewport color option highlighted and a color picker open to choose the background color applied to all structures](assets/background_2.png)
+    ![Viewport color option in the Body Styles tab of the Email Designer](assets/background_2.png)
 
 1. **Structure background color** - To apply a background color to a single structure component, select it directly in the canvas or from the left palette, and set a specific color for that structure.
 
@@ -96,7 +96,7 @@ You can also set a **[!UICONTROL Background image]** for the content of a struct
 >
 >Some email programs do not support background images. When not supported, the row background color will be used instead. Make sure you select an appropriate fallback background color in case the image cannot be displayed.
 
-![Email Designer Styles panel with Background image enabled and Image placement set to Full Height - Right, showing the image filling a column](assets/background_4.png)
+![Background image settings in the Styles tab of a structure in the Email Designer](assets/background_4.png)
 
 >[!TIP]
 >

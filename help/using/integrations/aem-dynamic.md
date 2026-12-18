@@ -84,13 +84,13 @@ To add an Adobe Experience Manager asset in your HTML content, follow these step
 
 1. Select **[!UICONTROL Show the source code]**.
 
-    ![](assets/dynamic-media-1.png)
+    ![Show the source code button in the HTML component toolbar](assets/dynamic-media-1.png)
 
 1. In the **[!UICONTROL Edit HTML]** menu, navigate to **[!UICONTROL Assets]** then click **[!UICONTROL Open asset selector]**.
 
     Alternatively, you can copy and paste the URL of your asset.
 
-    ![](assets/dynamic-media-2.png)
+    ![Assets panel with the Open asset selector button in the Edit HTML dialog](assets/dynamic-media-2.png)
 
 1. Browse your AEM assets and select the one you wish to add to your content.
 
@@ -98,7 +98,7 @@ To add an Adobe Experience Manager asset in your HTML content, follow these step
 
     For a comprehensive list of image parameters that can be added to the URL, refer to [Experience Manager documentation](https://experienceleague.adobe.com/en/docs/dynamic-media-developer-resources/image-serving-api/image-serving-api/http-protocol-reference/command-reference/c-command-reference){target="_blank"}.
 
-    ![](assets/dynamic-media-3.png)
+    ![Image parameters in the HTML code of an AEM asset in the Edit HTML dialog](assets/dynamic-media-3.png)
 
 1. Click **[!UICONTROL Save]**.
 
@@ -110,7 +110,7 @@ Easily customize any dynamic media by replacing the existing text overlay with n
 
 For example, using the experimentation functionality, you can update the existing text overlay by replacing it with a different text for each treatment, ensuring it is customized for each profile when they open their messages.
 
-![](assets/dynamic-media-layout-1.png)
+![Same image with a different text overlay for Treatment A and Treatment B](assets/dynamic-media-layout-1.png)
 
 >[!AVAILABILITY]
 >
@@ -124,13 +124,13 @@ To personalize your text overlay, follow these steps:
 
 1. From the **[!UICONTROL Edit HTML]** menu, access **[!UICONTROL Assets]** then **[!UICONTROL Open asset selector]**.
 
-    You can also simply copy and paste your assets URL.
+    You can also simply copy and paste your asset's URL.
 
 1. Browse through your AEM assets and select the one you want to add to your content.
 
 1. Replace the overlay with the desired text.
 
-    ![](assets/do-not-localize/dynamic_media_layout.gif)
+    ![Text overlay replacement for an AEM asset in the Edit HTML dialog](assets/do-not-localize/dynamic_media_layout.gif)
 
 1. Update the image parameters:
 
@@ -143,13 +143,13 @@ To personalize your text overlay, follow these steps:
     >
     >The Layer parameter is required to update your dynamic media.
 
-    ![](assets/dynamic-media-layout-2.png)
+    ![Text overlay parameters of the image URL in the Edit HTML dialog](assets/dynamic-media-layout-2.png)
 
 1. Click **[!UICONTROL Save]**.
 
 Your content now includes your updated text overlay.
 
-![](assets/dynamic-media-layout-3.png)
+![Email Designer with the updated text overlay on the image](assets/dynamic-media-layout-3.png)
 
 ## Add and manage your Dynamic media template {#dynamic-media-template}
 
@@ -179,13 +179,13 @@ Customers who do not have an Adobe Dynamic Media license use the **[!UICONTROL I
 
     The available fields depend on the parameters added during the [template creation](https://experienceleague.adobe.com/en/docs/dynamic-media-classic/using/template-basics/creating-template-parameters#creating_template_parameters){target="_blank"} in Adobe Experience Manager.
 
-    ![](assets/dynamic-media-template-3.png)
+    ![Parameters section of the Settings tab for a Dynamic Media template](assets/dynamic-media-template-3.png)
 
 1. Fill in the different fields and use the personalization editor to add personalized content. You can use any attribute, such as the profile name, city, or other relevant details, to create a more customized experience.
 
     Learn more about personalization on [this page](../personalization/personalize.md).
 
-    ![](assets/do-not-localize/dynamic_media_template.gif)
+    ![Dynamic Media template parameters in the Settings tab](assets/do-not-localize/dynamic_media_template.gif)
 
 1. Conditional content can be applied to generate different variants of the content. [Learn more](../personalization/dynamic-content.md)
 
@@ -209,30 +209,30 @@ You can insert your dynamic template directly into your content using the **Dyna
 
     For more information on content components, refer to [this page](../email/content-components.md).
 
-    ![](assets/dynamic-media-template-1.png)
+    ![Dynamic Media Template component and its drop zone in the Email Designer](assets/dynamic-media-template-1.png)
 
 1. Choose how you want to add your dynamic media template:
 
     * **[!UICONTROL Browse]** — browse through your AEM assets and select the Dynamic Media Template or PSD file you want to add to your content.
 
-        ![](assets/dynamic-media-template-2.png){width="80%"}
+        ![Content Advisor listing Dynamic Media templates and PSD files](assets/dynamic-media-template-2.png){width="80%"}
 
     * **[!UICONTROL Import PSD]** — drag and drop or select a Photoshop (PSD) file. Click **[!UICONTROL Next]** and choose a destination to store it.
 
-        ![](assets/dynamic-media-template-psd.png){width="80%"}
+        ![Select Destination dialog for storing an imported PSD file](assets/dynamic-media-template-psd.png){width="80%"}
 
         Adobe Journey Optimizer automatically <!--converts the file into a Dynamic Media Template and -->imports the file into the repository that you selected.
 
 1. Once your file is uploaded and rendered, select the **[!UICONTROL Edit in Dynamic Media Template Editor]** button that displays in the right panel.
 
-    ![](assets/dynamic-media-template-editor-button.png){width="90%"}
+    ![Edit in Dynamic Media Template Editor button in the Settings panel](assets/dynamic-media-template-editor-button.png){width="90%"}
 
 
     This opens the Dynamic Media Template Editor directly within Journey Optimizer, where you can update your template or PSD file without leaving the application.
 
 1. In the Dynamic Media Template Editor, go to the **[!UICONTROL Parameters]** tab, select **[!UICONTROL Include Param]** for each Dynamic Media Template's parameter you want to enable and click **[!UICONTROL Done]**.
 
-    ![](assets/dynamic-media-template-editor.png){width="70%"}
+    ![Parameters tab with Include Param toggles in the Dynamic Media Template Editor](assets/dynamic-media-template-editor.png){width="70%"}
 
     >[!NOTE]
     >
@@ -240,7 +240,7 @@ You can insert your dynamic template directly into your content using the **Dyna
 
 1. Once back in the Email Designer, the parameters you enabled are available in the **[!UICONTROL Settings]** tab.
 
-    ![](assets/dynamic-media-template-parameters.png){width="80%"}
+    ![Parameters section of the Settings tab with the enabled template parameters](assets/dynamic-media-template-parameters.png){width="80%"}
 
     The parameters you see here reflect how they were defined in the Dynamic Media Template in Adobe Experience Manager or in Photoshop.
     
@@ -266,19 +266,19 @@ You can insert your dynamic template directly into your content using the Html c
 
 1. Drag and drop an **[!UICONTROL Html]** component into your layout. 
 
-    ![](assets/dynamic-media-template-4.png)
+    ![Html component dragged into the email layout in the Email Designer](assets/dynamic-media-template-4.png)
 
 1. Select **[!UICONTROL Show the source code]**.
 
-    ![](assets/dynamic-media-template-5.png)
+    ![Show the source code button in the HTML component toolbar](assets/dynamic-media-template-5.png)
 
 1. From the **[!UICONTROL Edit HTML]** menu, access **[!UICONTROL Assets]** then **[!UICONTROL Open asset selector]**.
 
-    You can also simply copy and paste your assets URL.
+    You can also simply copy and paste your asset's URL.
 
 1. Adjust the image text parameters as needed to match your asset requirements.
 
-    ![](assets/do-not-localize/dynamic_media_template_html.gif)
+    ![Image text parameters in the Edit HTML code editor](assets/do-not-localize/dynamic_media_template_html.gif)
 
 1. Click **[!UICONTROL Save]**.
 
@@ -299,7 +299,7 @@ For more information on how to add countdown timers to your Dynamic Media templa
 
 1. In **[!DNL Adobe Experience Manager]**, create a Dynamic Media template and add a countdown timer component to it.
 
-    ![](assets/timer-1.png)
+    ![Timer settings of the Timer Layer in the Dynamic Media template editor](assets/timer-1.png)
 
 1. In **[!DNL Journey Optimizer]**, create a new campaign or open an existing one, then access the Email Designer.
 
@@ -307,21 +307,21 @@ For more information on how to add countdown timers to your Dynamic Media templa
 
 1. Hover over the component and click **[!UICONTROL Show the source code]** (for HTML components) or **[!UICONTROL Browse]** (for Asset components).
 
-    ![](assets/timer-2.png)
+    ![Show the source code button in the HTML component toolbar](assets/timer-2.png)
 
 1. From the **[!UICONTROL Edit HTML]** menu, navigate to **[!UICONTROL Assets]** and click **[!UICONTROL Open asset selector]** to browse and select your published Dynamic Media template.
 
-    ![](assets/timer-3.png)
+    ![Assets panel with the Open asset selector button in the Edit HTML dialog](assets/timer-3.png)
 
 1. Enable the pills experience by toggling Pills to On. This improves readability by hiding long attribute paths.
 
-    ![](assets/timer-6.png)
+    ![Pills: On button below the code editor in the Edit HTML dialog](assets/timer-6.png)
 
 1. In the **[!UICONTROL Custom attributes]** menu, configure any customizable URL parameters as needed for your template.
 
     Click **[!UICONTROL Save]** when finished.
 
-    ![](assets/timer-4.png)
+    ![Custom attributes pane with customizable URL parameters in the Edit HTML dialog](assets/timer-4.png)
 
 1. Alternatively, you can also access the parameters of the Dynamic Media template by selecting the asset in the Email Designer, then accessing the **[!UICONTROL Settings]** menu.
 
@@ -331,7 +331,7 @@ For more information on how to add countdown timers to your Dynamic Media templa
     * **End time**: The date and time when the countdown expires. Enter the time in GMT (Greenwich Mean Time) only. The system does not accept other time zones.
     * **Fallback text**: The message shown after the timer ends
 
-    ![](assets/timer-5.png)
+    ![Parameters section of the Settings tab for the countdown timer image](assets/timer-5.png)
 
 1. Click **[!UICONTROL Preview]** to view the timer with real-time countdown updates and verify your configuration.
 

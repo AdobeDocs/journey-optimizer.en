@@ -57,7 +57,7 @@ With Journey Optimizer, you have the possibility to create multilingual content 
 
 <br>
 
-![](assets/translation_schema.png)
+![Manual and automated translation workflows from setup to campaign activation](assets/translation_schema.png)
 
 ## Prerequisites {#prerequisites}
 
@@ -88,7 +88,7 @@ For the Multilingual content, the following settings must be defined:
 
     1. Add the **Translation service** resource, then select the appropriate multilingual permissions from the drop-down menu. 
 
-        ![](assets/multilingual-permission.png){zoomable="yes"}
+        ![Translation Service permissions drop-down while editing a role](assets/multilingual-permission.png){zoomable="yes"}
 
     1. Click **Save** to apply changes.
 
@@ -108,7 +108,7 @@ For the Multilingual content, the following settings must be defined:
 
     1. If you are seeing the following error page, it indicates that the **[!UICONTROL Translation]** feature has not been enabled yet. Contact your Organization and Sandbox administrator to request access.
 
-    ![](assets/multi-troubleshoot.png)
+    ![Trouble enabling Translations feature error page](assets/multi-troubleshoot.png)
 
     1. Your Administrator will need to navigate to the **[!UICONTROL Translation]** menu in the left sidebar. 
 

@@ -61,7 +61,7 @@ To add one or multiple representations to your offer and configure them, follow 
 
 1. For the first representation, start by selecting the **[!UICONTROL Channel]** that will be used.
 
-    ![](../assets/channel-placement.png)
+    ![Add representations step with the Channel drop-down open](../assets/channel-placement.png)
 
     >[!NOTE]
     >
@@ -71,23 +71,23 @@ To add one or multiple representations to your offer and configure them, follow 
 
     You can also use the button next to the **[!UICONTROL Placement]** drop-down list to browse all the placements.
 
-    ![](../assets/browse-button-placements.png)
+    ![Representation 1 with the browse button next to the Placement field](../assets/browse-button-placements.png)
 
     There you can still filter the placements according to their channel and/or content type. Choose a placement and click **[!UICONTROL Select]**.
 
-    ![](../assets/browse-placements.png)
+    ![Select a placement dialog with Channel type and Content type filters](../assets/browse-placements.png)
 
 1. Add content to your representation. Learn how in [this section](#content).
 
 1. When you add content such as an image or URL, you can specify a **[!UICONTROL Destination link]**: the users who click the offer will be directed to the corresponding page.
 
-    ![](../assets/offer-destination-link.png)
+    ![Representation 1 with an image and a Destination link filled in](../assets/offer-destination-link.png)
 
 1. Finally, select the language of your choice to help identify and manage what to display to the users.
 
 1. To add another representation, use the **[!UICONTROL Add representation]** button and add as many representations as needed.
 
-    ![](../assets/offer-add-representation.png)
+    ![Second representation with the Add representation button](../assets/offer-add-representation.png)
 
 1. Once you have added all your representations, select **[!UICONTROL Next]**.
 
@@ -113,13 +113,13 @@ If the selected placement is image-type, you can add content coming from the **A
 
 1. Select **[!UICONTROL Browse]**.
 
-    ![](../assets/offer-browse-asset-library.png)
+    ![Representation 1 with the Asset library option and the Browse button](../assets/offer-browse-asset-library.png)
 
 1. Browse the assets to select the image of your choice.
 
 1. Click **[!UICONTROL Select]**.
 
-    ![](../assets/offer-select-asset.png)
+    ![Select Assets dialog with an image checked](../assets/offer-select-asset.png)
 
 ### Add HTML or JSON files {#html-json}
 
@@ -129,7 +129,7 @@ For example, you created an HTML email template in [Adobe Experience Manager](ht
 
 To reuse your content in a representation, browse the **Asset Library** as described in [this section](#images) and select the HTML or JSON file of your choice.
 
-![](../assets/offer-browse-asset-library-json.png)
+![Select Assets dialog with an HTML file checked](../assets/offer-browse-asset-library-json.png)
 
 ### Add URLs {#urls}
 
@@ -137,13 +137,13 @@ To add content from an external public location, select **[!UICONTROL URL]**, th
 
 You can personalize URLs using the personalization editor. Learn more about [personalization](../../personalization/personalize.md#use-expression-editor). In Decision management, only certain functions are supported—see [Supported functions in the personalization editor](personalization-editor-supported-functions.md).
 
-![](../assets/offer-content-url.png)
+![Representation 1 with the URL content option](../assets/offer-content-url.png)
 
 For example, you want to personalize the image that is shown as an offer. You want users who favor city vacations to see the NYC skyline and users who favor beach vacations to see the Hawaii northshore.
 
 Use the personalization editor to retrieve Profile attributes stored in Adobe Experience Platform using union schemas. [Learn more](https://experienceleague.adobe.com/docs/experience-platform/profile/union-schemas/union-schemas-overview.html){target="_blank"}. For supported functions in Decision management, see [Supported functions in the personalization editor](personalization-editor-supported-functions.md).
 
-![](../assets/offer-content-url-personalization.png)
+![Add personalization dialog with profile expressions in a URL](../assets/offer-content-url-personalization.png)
 
 If you specify a **[!UICONTROL Destination link]**, you can also personalize the URL to which the users who click the offer will be directed.
 
@@ -153,7 +153,7 @@ You can also insert text-type content when selecting a compatible placement.
 
 1. Select the **[!UICONTROL Custom]** option and click **[!UICONTROL Add content]**.
     
-    ![](../assets/offer-add-content.png)
+    ![Representation 1 with the Custom option and the Add content button](../assets/offer-add-content.png)
     
     >[!NOTE]
     >
@@ -161,11 +161,11 @@ You can also insert text-type content when selecting a compatible placement.
 
 1. Type the text that will display in the offer.
 
-    ![](../assets/offer-text-content.png)
+    ![Add personalization editor with plain offer text typed](../assets/offer-text-content.png)
 
     You can personalize your content using the personalization editor. Learn more about [personalization](../../personalization/personalize.md#use-expression-editor). In Decision management, only certain functions are supported—see [Supported functions in the personalization editor](personalization-editor-supported-functions.md).
 
-    ![](../assets/offer-personalization.png)
+    ![Add personalization editor with a greeting using the first name attribute](../assets/offer-personalization.png)
 
     >[!NOTE]
     >

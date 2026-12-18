@@ -9,62 +9,78 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to create AI models that dynamically rank journeys based on trained model scores, and how to reference them in ranking formulas so the best-performing journey is selected per profile when journey entry caps apply.
+* **TL;DR:** Create an AI model in Decisioning > Orchestration ranking, then reference it in a ranking formula assigned to a rule set, so journeys are ranked dynamically based on trained model scores when the cap is applied.
 
 **Intents:**
 
-* Create an AI model in Decisioning > Orchestration ranking > AI models tab
-* Choose an Optimization metric from the default Customer Journey Analytics data view
-* Select the datasets where conversion and impression events are collected, and the segments used to train the model
-* Reference an AI model in a ranking formula using AI model score as the ranking method
-* Assign the formula to a rule set and apply it to journeys so ranking applies when a cap is reached
+* Create an AI model for journey ranking from the AI models tab of Orchestration ranking.
+* Select the optimization metric, the datasets and the audiences used by the AI model.
+* Reference the AI model in a ranking formula with the Select AI model button.
+* Use AI model score as the ranking method in a Criterion section of a ranking formula.
+* Select the ranking formula as the ranking method of a rule set and apply the rule set to journeys.
 
 **Glossary:**
 
-* **AI model**: A trained model whose scores dynamically rank journeys, used in ranking formulas instead of priority *(product-specific)*
-* **Ranking object**: The entity that the ranking formula applies to; by default set to Journey *(product-specific)*
-* **Conversion rate**: Total number of conversion events / Total number of impression events; the basis on which Journey Optimizer ranks *(product-specific)*
-* **Impression events**: Items that are displayed *(product-specific)*
-* **Conversion events**: Items that result in clicks or conversions *(product-specific)*
-* **AI model score**: Ranking method that uses the AI model's score in a formula criterion *(product-specific)*
+* **AI model** *(product-specific)*: a model used in ranking formulas to dynamically rank journeys based on trained model scores, instead of using priority.
+* **Ranking object** *(product-specific)*: the entity that the ranking formula will apply to. By default, the ranking object is set to Journey.
+* **Optimization metric** *(product-specific)*: the metric that the AI model is optimized on, selected from the metrics of your default Customer Journey Analytics data view.
+* **Conversion rate**: the basis of the ranking, calculated as Total number of conversion events / Total number of impression events.
+* **Impression events**: items that are displayed.
+* **Conversion events**: items that result in clicks or conversions.
+* **AI model score** *(product-specific)*: a ranking method selected in a Criterion section of a ranking formula.
+* **Rule set** *(product-specific)*: defines caps on journey entry or concurrency.
 
 **Guardrails:**
 
-* This feature is currently in Limited Availability; contact your Adobe representative to gain access.
-* AI models are only available to organizations that have purchased the **Decisioning** add-on offering.
-* Only datasets created from schemas associated with the Experience Event - Proposition Interactions field group are displayed in the drop-down list.
-* You can select up to 5 datasets where the conversion and impression events are collected.
-* You can select up to 50 audiences to train the AI model.
-* Impression and conversion events are automatically captured using the Web SDK or the Mobile SDK.
+* Only the datasets created from schemas associated with the Experience Event - Proposition Interactions field group are displayed in the dataset drop-down list.
+* You can select up to 5 datasets.
+* You can select up to 50 audiences.
 * Only one rule set can be applied to a journey at a time.
+* The AI model requires a unique name; the description is optional ("if needed").
+
+**Prerequisites and permissions:**
+
+* The feature is in Limited Availability. Contact your Adobe representative to gain access.
+* AI models are only available to organizations that have purchased the Decisioning add-on offering.
 
 **Terminology:**
 
-* Canonical name: AI model — variants: AI models
-* Synonyms: none
-* Do not confuse: "AI model" (trained model whose scores can be used to rank journeys) ≠ "ranking formula" (the formula in which you select the AI model and set AI model score as the ranking method in a criterion) ≠ "priority" (the value assigned to each journey that determines which journeys are selected; AI models in ranking formulas are used instead of it)
-* Do not confuse: "impression events" (items that are displayed) ≠ "conversion events" (items that result in clicks or conversions)
+* Canonical name: AI model.
+* Canonical name: Customer Journey Analytics — Acronym: CJA.
+* Do not confuse: "priority" ≠ "AI model". The priority assigned to each journey determines which journeys are selected; instead of priority, AI models in ranking formulas rank journeys dynamically based on trained model scores.
+* Do not confuse: "ranking formula" ≠ "rule set". The ranking formula references the AI model; the rule set uses the formula as its ranking method, holds the journey capping rules and is applied to journeys.
 
 **FAQ:**
 
-* **Q: When are AI model rankings applied?** — When a profile is eligible for more journeys than the cap allows; all journeys using the rule set are ranked with the formula referencing the AI model.
-* **Q: What metric does the AI model optimize on?** — A metric you select from the default Customer Journey Analytics data view; ranking is based on conversion rate (Total number of conversion events / Total number of impression events).
-* **Q: How many datasets and audiences can I use?** — Up to 5 datasets and up to 50 audiences.
-* **Q: Which datasets can I select?** — Only datasets created from schemas associated with the Experience Event - Proposition Interactions field group.
-* **Q: How do I use the AI model in a formula?** — Use the Select AI model button, then in at least one Criterion set AI model score as the ranking method.
+* **Who can use AI models to rank journeys?** Organizations that have purchased the Decisioning add-on offering, once they have access to this Limited Availability feature.
+* **On what does Journey Optimizer rank?** On the conversion rate, calculated from the impression events and conversion events captured using the Web SDK or the Mobile SDK.
+* **Why does a dataset not display in the drop-down list?** Only datasets created from schemas associated with the Experience Event - Proposition Interactions field group are displayed.
+* **When is the AI model available in a ranking formula?** After you save and activate it, the AI model is available for selection when you create a ranking formula.
+* **Can a journey use several rule sets?** No. Only one rule set can be applied to a journey at a time.
+* **When are journeys ranked with the AI model?** All journeys that use the rule set are ranked with the formula referencing the selected AI model when the cap is applied.
+
+**Examples:**
+
+* Ranking formula with an AI model: in a Criterion section, if the journey has a "Promo" tag, the ranking score is the AI model score.
+
+**Related pages:**
+
+* To define caps on journey entry or concurrency: [rule sets](/help/using/conflict-prioritization/rule-sets.md)
+* To create the dataset where conversion and impression events are collected: [Create a dataset](/help/using/experience-decisioning/data-collection/create-dataset.md)
+* To create a ranking formula, assign it to a rule set and apply the rule set to a journey: [Create a ranking formula](/help/using/conflict-prioritization/journey-ranking-formulas.md)
 
 **Personas:**
 
-* **marketer:** Can create an AI model in Decisioning > Orchestration ranking under the AI models tab, specifying an Optimization metric, datasets, and segments. Can reference the AI model in a ranking formula using AI model score, then assign the formula to a rule set applied to journeys. The page states that you can select up to 5 datasets and up to 50 audiences to train the AI model. Where: "Create an AI model".
+* **marketer:** Can create an AI model from the AI models tab of Orchestration ranking, then select its optimization metric, datasets and audiences before saving and activating it. Can reference the AI model in a ranking formula with the Select AI model button and select AI model score as the ranking method in a Criterion section. The page states that you can select up to 5 datasets and up to 50 audiences. Where: "Create an AI model".
 
 **Onboarding:**
 
 * **Level:** Intermediate
 * **First minimal step:** Create a dataset where conversion events will be collected.
-* **Success check:** All journeys that use this rule set will be ranked with the formula referencing the selected AI model when the cap is applied.
-* **Previous:** Defining journey entry or concurrency caps using rule sets before applying AI model ranking: [Work with rule sets](/help/using/conflict-prioritization/rule-sets.md); Creating a dataset to collect conversion events before creating the AI model: [Create a dataset to collect events](/help/using/experience-decisioning/data-collection/create-dataset.md)
-* **Next:** Creating a ranking formula to reference the AI model after creating it: [Journey arbitration ranking formulas](/help/using/conflict-prioritization/journey-ranking-formulas.md)
+* **Success check:** The AI model is available for selection when you create a ranking formula.
+* **Previous:** To create the dataset where conversion events will be collected: [Create a dataset](/help/using/experience-decisioning/data-collection/create-dataset.md)
+* **Next:** To create a ranking formula that references the AI model: [Create a ranking formula](/help/using/conflict-prioritization/journey-ranking-formulas.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: ad8a4fdc -->
+<!-- ai-section-version: 1 | source-hash: f213ea72 -->

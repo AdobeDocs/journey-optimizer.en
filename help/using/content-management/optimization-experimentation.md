@@ -67,11 +67,11 @@ To set up experimentation and determine which message drives the most purchases,
 
 1. In the **[!UICONTROL Optimization]** section, select **[!UICONTROL Create experiment]**.
 
-    ![](../campaigns/assets/msg-optimization-select-experiment.png){width=85%}
+    ![Create experiment button in the Optimization section of the Actions tab](../campaigns/assets/msg-optimization-select-experiment.png){width=85%}
 
 1. Design and configure your content experiment as wanted. [Learn how](../content-management/content-experiment.md)
 
-    ![](../campaigns/assets/msg-optimization-create-experiment.png){width=85%}
+    ![Create experiment screen with treatments and their distribution](../campaigns/assets/msg-optimization-create-experiment.png){width=85%}
 
     Once the experiment is defined, it applies to all the actions inserted in that campaign or through the journey **[!UICONTROL Action]** activity, meaning that the same customers see the same offers across all surfaces.
 

@@ -30,7 +30,7 @@ topic_v2:
 
 In the [simple expression editor](../conditions.md#about_condition), and in the [advanced expression editor](../expression/expressionadvanced.md), below the **Event** and **Data source** categories, you can access the **Journey Properties** category. This category contains technical fields related to the journey for a given profile. This is the information retrieved by the system from live journeys, such as the journey ID, or the specific errors encountered.
 
-![](../assets/journey-properties.png)
+![Journey properties category expanded in the advanced expression editor](../assets/journey-properties.png)
 
 It contains information, for example, about:
 

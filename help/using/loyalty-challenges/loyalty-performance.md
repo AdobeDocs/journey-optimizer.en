@@ -50,7 +50,7 @@ The reporting interface has three tabs:
 
 The **Reports** tab gives you an overview of how your program is doing for the selected period. Use the date picker at the top of the page and select the **[!UICONTROL Apply filter]** button to change the reporting period and see updated numbers and charts. 
 
-![](assets/reporting-challenge-key.png)
+![Reports tab of the Loyalty performance page with Key metrics](assets/reporting-challenge-key.png)
 
 The **Key metrics** area shows four numbers at a glance. Each metric also displays a percentage change compared to the previous period.
 
@@ -63,14 +63,14 @@ The **Latest insights** panel on the right shows the most recent insights from y
 
 Below the key metrics, the **Challenges** section gives you two views of challenge activity.
 
-![](assets/reporting-challenge-challenges.png)
+![Challenges section with Challenge engagement chart and Challenge reports table](assets/reporting-challenge-challenges.png)
 
 * **Challenge engagement**: A timeline showing how many members started, are in progress, and completed challenges over the period.
 * **Challenge reports**: A table of all your challenges with details like type, status, and enrollment numbers. Use the search bar to find a specific challenge. Select a challenge to see its full report with engagement trends and performance details.
 
     +++Challenge report example
 
-    ![](assets/reporting-challenge-report.png)
+    ![Challenge report example with engagement trends and performance details](assets/reporting-challenge-report.png)
 
     +++
 
@@ -80,7 +80,7 @@ The **[!UICONTROL Opportunities]** tab surfaces grounded, specific challenge opp
 
 Opportunities are surfaced only when the analysis identifies a statistically significant trend and a solution that can address it.
 
-![](assets/reporting-opportunities.png)
+![Opportunity cards with category tags in the Opportunities tab](assets/reporting-opportunities.png)
 
 Opportunity cards include a category tag that identifies which part of your program the opportunity relates to.
 
@@ -97,13 +97,13 @@ From the **Opportunities** tab, you can take the following actions on each card:
 
 * **Review the opportunity details** - Select **[!UICONTROL View details]** to open a dialog that previews the AI-drafted challenge, including its summary, tasks, rewards, and the rationale for the opportunity.
 
-  ![](assets/reporting-opportunity-details.png)
+  ![Opportunity details dialog previewing the AI-drafted challenge](assets/reporting-opportunity-details.png)
 
-* **Create or edit a challenge with Coworker** - Select **[!UICONTROL Create with AI]** to open Coworker in the right rail. Use the [Coworker's Loyalty Challenge Management skill](../start/ai-features.md#loyalty-coworker-skills) to create or edit a challenge based on the selected opportunity, provide any missing details, and continue without leaving the reporting page.
+* **Create or edit a challenge with Coworker** - Select **[!UICONTROL Create with AI]** to open Coworker in the right rail. Use the [Coworker's Loyalty Challenge Management skill](loyalty-coworker-skills.md) to create or edit a challenge based on the selected opportunity, provide any missing details, and continue without leaving the reporting page.
 
   Once the challenge is created, select the **Open in Loyalty Challenges** link in the chat to open the draft challenge and verify the challenge dates, tasks, and other fields before publishing.
 
-  ![](assets/reporting-opportunity-create.png)
+  ![Coworker in the right rail with the Open in Loyalty Challenges link](assets/reporting-opportunity-create.png)
 
 ## Trends tab {#trends-view}
 
@@ -111,7 +111,7 @@ The **[!UICONTROL Trends]** tab displays loyalty insights and performance patter
 
 To explore a trend with AI, select **[!UICONTROL Ask AI]** on a trend card. This opens Coworker in the right rail with a prefilled request to provide a concise summary of the selected insight. You can then ask follow-up questions or explore its implications.
 
-![](assets/reporting-challenge-trends.png)
+![Trends tab with Ask AI buttons on trend cards and Coworker in the right rail](assets/reporting-challenge-trends.png)
 
 ## How-to videos {#video}
 

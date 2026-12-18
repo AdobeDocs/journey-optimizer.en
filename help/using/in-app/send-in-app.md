@@ -51,13 +51,13 @@ To perform this, follow the steps below:
 
 1. Click **[!UICONTROL Preview on device]**.
 
-    ![](assets/in_app_create_6.png)
+    ![Preview on device button in the In-App Message editor](assets/in_app_create_6.png)
 
 1. From the **[!UICONTROL Connect to device]** window, click **[!UICONTROL Start]**.
 
 1. Enter the **[!UICONTROL Base URL]** of your application and click **[!UICONTROL Next]**.
 
-    ![](assets/in_app_create_7.png)
+    ![Connect to device dialog asking for the Base URL of the app](assets/in_app_create_7.png)
 
 1. Scan the QR code with your device and enter the PIN code displayed. 
  
@@ -86,7 +86,7 @@ To perform this, follow the steps below:
 
     The summary allows you to modify your campaign if necessary, and to check if any parameter is incorrect or missing.
 
-    ![](assets/in_app_create_5.png)
+    ![Review to activate button at the top right of the campaign page](assets/in_app_create_5.png)
 
 1. Check that your campaign is correctly configured, then click **[!UICONTROL Activate]**.
 

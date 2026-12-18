@@ -47,7 +47,7 @@ level_v2:
 
 To edit the In-app message content click the **[!UICONTROL Edit content]** button from the **[!UICONTROL Action]** menu of your Campaign.
 
-![](assets/in_app_web_surface_7.png)
+![Web In-app message content editor with the Content tab selected](assets/in_app_web_surface_7.png)
 
 The **[!UICONTROL Advanced formatting]** toggle activates additional options to customize the experience.
 
@@ -57,7 +57,7 @@ Once your In-app message is created, and its content defined and personalized, y
 
 From the **[!UICONTROL Message Layout]** section, select one of the four different layout options to choose from depending on your messaging needs. 
 
-![](assets/in_app_web_design_1.png)
+![Message layout section with the Fullscreen layout selected](assets/in_app_web_design_1.png)
 
 * **[!UICONTROL Fullscreen]**: This type of layout covers the entire screen of your audience devices.
     
@@ -85,7 +85,7 @@ From the **Content** tab, you can define and personalize the content of the noti
 
 ### Close button {#close-button}
 
-![](assets/in_app_web_design_2.png)
+![Close button Style dropdown in the In-app message Content tab](assets/in_app_web_design_2.png)
 
 Choose the **[!UICONTROL Style]** of your **[!UICONTROL Close button]**.
 
@@ -105,7 +105,7 @@ If the **[!UICONTROL Advanced formatting mode]** is switched on, you can check t
 
 The **[!UICONTROL Media]** field allows you to add media to your In-app message to create a compelling experience for end user.
 
-![](assets/in_app_web_design_3.png)
+![Media section with a Media URL in the In-app message Content tab](assets/in_app_web_design_3.png)
 
 Type-in your Media URL or click the **[!UICONTROL Select Assets]** icon to directly add assets stored in your Assets library to your In-app message. <!--[Learn more about asset management](../content-management/assets-essentials.md).-->
 
@@ -121,7 +121,7 @@ If the **[!UICONTROL Advanced formatting mode]** is switched on, you can customi
 
 To compose your message, enter the content in the **[!UICONTROL Header]** and **[!UICONTROL Body]** fields.
 
-![](assets/in_app_web_design_4.png)
+![Content section with Header and Body text for the In-app message](assets/in_app_web_design_4.png)
 
 Use the **[!UICONTROL Personalization]** icon to add personalization. Learn more about personalization in Adobe Journey Optimizer personalization editor [in this section](../personalization/personalize.md).
 
@@ -139,7 +139,7 @@ If the **[!UICONTROL Advanced formatting mode]** is switched on, you can choose 
 
 Add buttons for users to interact with your In-app message.
 
-![](assets/in_app_web_design_5.png)
+![Buttons section of the In-app message with the Add button option](assets/in_app_web_design_5.png)
 
 To personalize your button:
 
@@ -171,7 +171,7 @@ From the **Settings** tab, you can define the message layout and preview your In
 
 ### Layout {#layout-options}
 
-![](assets/in_app_web_design_6.png)
+![Layout section in the Settings tab of the In-app message](assets/in_app_web_design_6.png)
 
 The **[!UICONTROL Background image]** field allows you to add a background to your In-app message:
 
@@ -181,7 +181,7 @@ The **[!UICONTROL Background image]** field allows you to add a background to yo
 
 ### Message {#message-tab}
 
-![](assets/in_app_web_design_7.png)
+![Message section in the Settings tab with UI takeover enabled](assets/in_app_web_design_7.png)
 
 The UI takeover option, enabled by default, allows you to darken the background behind your In-app message to emphasize the focus on your content.
 

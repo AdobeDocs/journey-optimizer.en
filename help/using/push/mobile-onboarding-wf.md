@@ -55,7 +55,7 @@ This new workflow automates Data Collection setup by reducing the total clicks a
 
 To access the new mobile onboarding quick start workflow, browse to **[!DNL Data Collection]** from the solution switcher. Then select the **[!DNL Start Collecting Mobile Data]** card on the home page.
 
-![](assets/mobile-wf-home.png)
+![Data Collection home page with the Start Collecting Mobile Data card](assets/mobile-wf-home.png)
 
 Below are a few additional features:
  
@@ -72,7 +72,7 @@ The first step of this workflow auto creates and configures all necessary Data C
 
 After accepting Beta Terms & Conditions, enter the name of your mobile app and click **[!DNL Next]**.
 
-![](assets/mobile-wf-setup.png)
+![Setup step with the progress of the Mobile Property creation](assets/mobile-wf-setup.png)
 
 Provide information for iOS and Android platforms, including your App ID and authentication keys or key file.
 
@@ -80,21 +80,21 @@ Provide information for iOS and Android platforms, including your App ID and aut
 
 The next step provides step-by-step guidance to install the code to your mobile app.
 
-![](assets/mobile-wf-add-code.png)
+![Implement step with the Add Code to Your App instructions for iOS](assets/mobile-wf-add-code.png)
 
 
 ## Validate{#valid-mobile-wf}
 
 Review and check the implementation to validate it. You can send a test push notification.
 
-![](assets/mobile-wf-valid.png)
+![Validate step with the Send Test Push tab and test results](assets/mobile-wf-valid.png)
 
 
 ## Review {#review-mobile-wf}
 
 Automated setup is done. You can now visit your tag mobile property and configure your rules or data element, and start sending push notifications with Adobe Journey Optimizer.
 
-![](assets/mobile-wf-done.png)
+![Review step with Next Steps for the completed mobile setup](assets/mobile-wf-done.png)
 
 
 **Related topics**

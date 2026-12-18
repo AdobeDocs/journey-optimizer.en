@@ -115,7 +115,7 @@ To apply Message Export to your campaigns and journeys, you must enable the dedi
 
 1. Select the **[!UICONTROL Enable Message Export]** option.
 
-    ![](assets/config-message-export.png)
+    ![Enable Message Export option in the channel configuration](assets/config-message-export.png)
 
 1. Save your changes and submit your channel configuration.
 
@@ -137,11 +137,11 @@ To view the exported message data:
 
 1. Select the **AJO Message Export Dataset** from the list.
 
-    ![](assets/datasets-list.png)
+    ![AJO Message Export Dataset in the list of system datasets](assets/datasets-list.png)
 
 1. On the dataset details page, click **[!UICONTROL Preview dataset]** to view the most recent records.
 
-    ![](assets/ajo-message-export-dataset.png)
+    ![Dataset preview of AJO Message Export Dataset](assets/ajo-message-export-dataset.png)
 
 The dataset contains comprehensive information for each message sent via the channel configuration with Message Export enabled, including: subject line, message body, recipient email address or phone number, sender address or phone number, date and time sent, personalization data, and more.
 

@@ -318,6 +318,7 @@ Find the right API for your task, with its API reference and user guide, in [Wor
 
 * **Developer Console**: Access the [Adobe Developer Console](https://developer.adobe.com){target="_blank"} to create integrations and manage API credentials.
 * **Sample code**: Explore [sample implementations on GitHub](https://github.com/adobe/alloy-samples/tree/main/ajo){target="_blank"}.
+* **AI tools via MCP**: Query campaigns, journeys, and offers from Claude Web, Claude Desktop, or Cursor with the [Journey Optimizer MCP server](../../integrations/ajo-mcp.md), without writing API calls.
 * **Tutorial videos**: Learn through hands-on tutorials on [Experience League](https://experienceleague.adobe.com/docs/journey-optimizer-learn/tutorials/overview.html){target="_blank"}.
 * **Developer community**: Connect with other developers and get support in the Adobe community forums.
 

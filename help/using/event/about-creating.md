@@ -65,11 +65,11 @@ Below are the first steps to configure a new event:
 
 1. In the ADMINISTRATION menu section, browse to **[!UICONTROL Configurations]**, and in the  **[!UICONTROL Events]** section, click **[!UICONTROL Manage]**. The list of events is displayed. 
 
-   ![](assets/jo-event1.png)
+   ![Manage button in the Events section of the Configurations dashboard](assets/jo-event1.png)
 
 1. Click **[!UICONTROL Create Event]** to create a new event. The event configuration pane opens on the right side of the screen.
 
-   ![](assets/jo-event2.png)
+   ![Create Event button on the Events list page](assets/jo-event2.png)
 
 1. Enter the name of your event. You can also add a description.
 
@@ -77,19 +77,19 @@ Below are the first steps to configure a new event:
     >
     >Only alphanumeric characters and underscores are allowed. The maximum length is 30 characters.
 
-   ![](assets/jo-event3.png)
+   ![Event configuration pane with the event name and description entered](assets/jo-event3.png)
 
 1. In the **[!UICONTROL Type]** field, choose **Unitary**.
 
 1. In the **[!UICONTROL Event ID type]** field, select the event ID type you want to use: **Rule Based** or **System Generated**. Read more on event ID types in [this section](../event/about-events.md#event-id-type).
 
-   ![](assets/jo-event4.png)
+   ![Event ID type field set to Rule based in the event configuration pane](assets/jo-event4.png)
 
 1. The number of journeys that use this event is displayed in the **[!UICONTROL Used in]** field. You can click the **[!UICONTROL View journeys]** icon to display the list of journeys using this event.
 
 1. Define the schema and payload fields: this is where you select the event information (usually called a payload) journeys expects to receive. You will then be able to use this information in your journey. See [this section](../event/about-creating.md#define-the-payload-fields).
 
-   ![](assets/jo-event5.png)
+   ![Parameters section of the event configuration pane with a schema selected](assets/jo-event5.png)
 
    >[!NOTE]
    >
@@ -119,7 +119,7 @@ The payload definition allows you to choose the information the system expects t
 
 1. Select an XDM schema from the list and click on the **[!UICONTROL Fields]** field or on the **[!UICONTROL Edit]** icon.
 
-    ![](assets/journey8.png)
+    ![Edit icon next to the Fields parameter in the event configuration pane](assets/journey8.png)
 
     All the fields defined in the schema are displayed. The list of fields varies from one schema to another. You can search for a specific field or use the filters to display all nodes and fields or only the selected fields. According to the schema definition, some fields may be mandatory and pre-selected. You cannot unselect them. All fields that are mandatory for the event to be received properly by journeys are selected by default.
 
@@ -129,7 +129,7 @@ The payload definition allows you to choose the information the system expects t
     >* Make sure you have added the `orchestration` field group to the XDM schema — this ensures your schema contains all the information required to work with [!DNL Journey Optimizer].
     >* The **[!UICONTROL eventID]** field is automatically added to the list of selected fields so that [!DNL Journey Optimizer] can identify the event. The system pushing the event should not generate an ID — use the one available in the payload preview instead. [Learn more](../event/about-creating.md#preview-the-payload)
 
-    ![](assets/journey9.png)
+    ![Fields dialog for selecting the payload fields of the event](assets/journey9.png)
 
 1. Select the fields that you expect to receive from the event. These are the fields which the business user will leverage in the journey. They must also include the key that will be used to identify the person associated to the event (see [this section](../event/about-creating.md#define-the-event-key)).
 
@@ -137,7 +137,7 @@ The payload definition allows you to choose the information the system expects t
 
     The number of selected fields appears in the **[!UICONTROL Fields]** field.
 
-    ![](assets/journey12.png)
+    ![Fields parameter showing 4 fields selected in the event configuration pane](assets/journey12.png)
 
 ## Select the identity type {#select-the-namespace}
 
@@ -154,11 +154,11 @@ If you select a schema that has a primary identity, then the **[!UICONTROL Profi
 
 When selecting fields, primary identity fields are tagged. 
 
-![](assets/primary-identity.png)
+![Primary identity tag next to the identityMap field](assets/primary-identity.png)
 
 Select an identity type from the drop-down list.
 
-![](assets/journey17.png)
+![Identity type drop-down list with the Email option in the event configuration pane](assets/journey17.png)
 
 Only one identity type is allowed per journey. If you use several events in the same journey, they need to use the same identity type. See [this page](../building-journeys/journey.md).
 
@@ -176,13 +176,13 @@ The profile identifier allows the system to perform the reconciliation between t
 
 When selecting fields, primary identity fields are tagged. 
 
-![](assets/primary-identity.png)
+![Primary identity tag next to the identityMap field](assets/primary-identity.png)
 
 If you need to use a different profile identifier, such as a CRM ID or an email address, you need to add it manually, as explained below:
 
 1. Click inside the **[!UICONTROL Profile identifier]** field, or on the pencil icon.
 
-    ![](assets/journey16.png)
+    ![Profile identifier field in the event configuration pane](assets/journey16.png)
 
 1. Select the field chosen as the key in the list of payload fields. 
 
@@ -193,7 +193,7 @@ The profile identifier is also used to check that a person is in a journey. Inde
 
 When defining the Event ID condition or the Profile identifier, you can switch to the advanced expression editor to create more complex keys (for example, a concatenation of two fields of the events).
 
-![](assets/journey20.png)
+![Select the event key dialog with the Advanced mode button](assets/journey20.png)
 
 You have access to the advanced expression functions from the **[!UICONTROL Advanced mode]** button if you want to perform additional manipulations. These functions let you manipulate the values used to carry out specific queries such changing formats, performing field concatenations, taking into account only a part of a field (for example the 10 first characters). See this [page](../building-journeys/expression/expressionadvanced.md).  
 
@@ -208,11 +208,11 @@ The payload preview allows you to validate the payload definition.
 
 1. Click the **[!UICONTROL View Payload]** icon to preview the payload expected by the system.
 
-    ![](assets/journey13.png)
+    ![View payload icon next to the Fields parameter in the event configuration pane](assets/journey13.png)
 
     You can notice that the fields selected are displayed.
 
-    ![](assets/journey14.png)
+    ![Payload dialog with a JSON preview of the expected event payload](assets/journey14.png)
 
 1. Check the preview to validate the payload definition.
 

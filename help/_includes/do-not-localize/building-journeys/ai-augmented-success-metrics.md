@@ -34,7 +34,7 @@ For complete understanding, this information should be combined with the documen
 
 * Before using journey metrics, a dataset that includes the Commerce Details, Web and Mobile field groups must be added under Configuration > Reporting in Adobe Experience Platform.
 * The Commerce Details, Web and Mobile field groups must be selected from the built-in options, not from custom groups.
-* Clicks, Unique clicks, Clickthrough rate (CTR) and Clickthrough open rate (CTOR): no field group required.
+* Clicks, Unique clicks, Clickthrough rate (CTR), Clickthrough open rate (CTOR) and Indirect clicks: no field group required.
 * Page Views: the related field group is the Web field group.
 * App Launches, First App Launches, App Installs and App Upgrades: the related field group is the Mobile field group.
 * Purchases, Checkouts, Cart Adds, Cart Opens, Cart Views, Cart Removes, Product Views and Save For Laters: the related field group is the Commerce Details field group.

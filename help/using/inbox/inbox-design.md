@@ -48,7 +48,7 @@ For the complete procedure to create an inbox campaign, refer to [Create an Inbo
 
    * **[!UICONTROL Carousel layout]**: shows cards in a horizontal carousel so profiles can swipe or move sideways through highlights without leaving the inbox surface.
    
-    ![](assets/inbox-design-1.png)
+    ![Inbox layout options in the Inbox settings pane](assets/inbox-design-1.png)
 
 1. Specify the inbox **capacity**, the maximum number of content cards the inbox is configured to hold.
 
@@ -60,7 +60,7 @@ For the complete procedure to create an inbox campaign, refer to [Create an Inbo
 
    * **[!UICONTROL Placement]**: Use the drop-down to choose where the unread icon appears to align with your layout.
 
-    ![](assets/inbox-design-2.png)
+    ![Unread settings section in the Inbox settings pane](assets/inbox-design-2.png)
 
 1. Under **[!UICONTROL Empty state]**, configure what profiles see when there are no messages to display:
 
@@ -70,18 +70,19 @@ For the complete procedure to create an inbox campaign, refer to [Create an Inbo
 
    * **[!UICONTROL Dark image URL]**: Optional image tuned for dark mode so the empty state looks correct without low contrast or harsh edges.
 
-    ![](assets/inbox-design-3.png)
+    ![Empty state settings section in the Inbox settings pane](assets/inbox-design-3.png)
 
 1. Click the ![rail icon](assets/do-not-localize/Smock_Rail_18_N.svg) to open the preview panel and review how the empty inbox appears.
 
-    ![](assets/inbox-design-3.png)
+    ![Empty state preview button above the inbox preview](assets/inbox-design-5.png)
 
 1. In the **[!UICONTROL Data]** section, click **[!UICONTROL Add meta]** to add custom key/value pairs to the payload.
 
-1. Click the ![](assets/do-not-localize/Smock_StarOutline_18_N.svg) icon to open a dark mode preview of the inbox and confirm your dark theme colors and images.
+1. Click the ![Dark mode preview](assets/do-not-localize/Smock_StarOutline_18_N.svg) icon to open a dark mode preview of the inbox and confirm your dark theme colors and images.
 
-    ![](assets/inbox-design-4.png)
+    ![Dark mode preview button above the inbox preview](assets/inbox-design-4.png)
 
-When you are ready, review your settings and activate the inbox. After activation, you can use it with [Content cards](../content-card/create-content-card.md).
+When you are ready, review your settings and activate the campaign. After activation, you can use it with [Content cards](../content-card/create-content-card.md).
 
 {{$include /help/_includes/do-not-localize/inbox/ai-augmented-inbox-design.md}}
+

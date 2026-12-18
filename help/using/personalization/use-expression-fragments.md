@@ -66,7 +66,7 @@ To add expression fragments to your content, follow the steps below.
     The list displays all the expression fragments that have been created or saved as fragments on the current sandbox. [Learn how to create fragments](../content-management/create-fragments.md)
     They are sorted by creation date: recently added expression fragments are shown first in the list.
 
-    ![](assets/expression-fragments-pane.png)
+    ![Fragments pane of the personalization editor listing expression fragments](assets/expression-fragments-pane.png)
 
     You can also refresh this list. 
     
@@ -80,7 +80,7 @@ To add expression fragments to your content, follow the steps below.
     >
     >You can also add expression fragments to the `<head>` section of an email or content template.
 
-    ![](assets/expression-fragment-add.png)
+    ![Add button next to an expression fragment and its inserted fragment ID](assets/expression-fragment-add.png)
 
     >[!CAUTION]
     >
@@ -90,11 +90,11 @@ To add expression fragments to your content, follow the steps below.
 
 1. Click the **[!UICONTROL More actions]** button next to a fragment. From the contextual menu that opens, select **[!UICONTROL View fragment]** to get more information about that fragment. The **[!UICONTROL Fragment ID]** is also displayed and can be copied from here.
 
-    ![](assets/expression-fragment-view.png)
+    ![Fragment info pane opened with View fragment from the More actions menu](assets/expression-fragment-view.png)
 
 1. You can open the expression fragment in another window to edit its content and properties - either using the **[!UICONTROL Open fragment]** option in the contextual menu or from the **[!UICONTROL Fragment info]** pane. [Learn how to edit a fragment](../content-management/manage-fragments.md#edit-fragments)
 
-    ![](assets/expression-fragment-open.png)
+    ![Open draft version menu option and open control in the Fragment info pane](assets/expression-fragment-open.png)
 
 1. You can then customize and validate your content as usual using all the personalization and authoring capabilities of the [personalization editor](personalization-build-expressions.md).
 
@@ -120,7 +120,7 @@ The following use cases are possible:
 
     When a fragment is used in a campaign/journey action content, it has the ability to leverage variables that were declared outside of the fragment. Below is an example: 
 
-    ![](../personalization/assets/variable-in-a-fragment.png)
+    ![Variables declared in the content and the Hero block fragment that uses them](../personalization/assets/variable-in-a-fragment.png)
 
     We can see above the `utm_content` variable is declared in the campaign content. When the fragment **Hero block** is used, it will show a link to which the `utm_content` parameter value will be appended. The final result is: `https://luma.enablementadobe.com?utm_campaign= Product_launch&utm_content= start_shopping`.
     
@@ -128,11 +128,11 @@ The following use cases are possible:
 
     Variables calculated or defined inside a fragment are available for use in your contents. In the following example, a fragment **F1** declares a set of variables:
 
-    ![](../personalization/assets/personalize-with-variables.png)
+    ![Fragment editor declaring the utm_campaign and utm_content variables](../personalization/assets/personalize-with-variables.png)
 
     In an email content, you can have the following personalization:
 
-    ![](../personalization/assets/use-fragment-variable.png)
+    ![Link using the utm_campaign and utm_content variables from the inserted fragment](../personalization/assets/use-fragment-variable.png)
 
     The fragment F1 initializes the following variables: `utm_campaign` and `utm_content`. Then the link in the message content will have these parameters appended. The final result is: `https://luma.enablementadobe.com?utm_campaign= Product_launch&utm_content= start_shopping`.
 
@@ -236,7 +236,7 @@ To customize the fields, follow these steps:
 
     In the example below, we are overriding the value of a variable whose ID is "sports" with the "yoga" value. This will display "yoga" in your fragment content everywhere the "sport" variable is referenced.
 
-    ![](../content-management/assets/fragment-expression-use.png)
+    ![Fragment syntax in the Subject line editor with the sport field set to yoga](../content-management/assets/fragment-expression-use.png)
 
 An example showing how to add editable fields into an expression fragment and override their values when creating an email is available in [this section](../content-management/customizable-fragments.md#example).
 
@@ -252,7 +252,7 @@ When adding a fragment ID to the personalization editor, the changes made to the
 
 However, you can also paste the content of an expression fragment into the editor. From the contextual menu, select **[!UICONTROL Paste fragment]** to insert that content.
 
-![](assets/expression-fragment-paste.png)
+![Paste fragment option in the fragment menu with the pasted content in the editor](assets/expression-fragment-paste.png)
 
 In that case, the inheritance from the original fragment is broken. The content of the fragment is copied into the editor, and the changes are not synchronized anymore.
 

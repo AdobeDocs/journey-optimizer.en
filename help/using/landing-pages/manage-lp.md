@@ -43,19 +43,19 @@ topic_v2:
 
 To access the landing page list, select **[!UICONTROL Content Management]** > **[!UICONTROL Landing pages]** from the left menu.
 
-![](assets/lp_access-list.png)
+![All Landing Pages list accessed from the Content Management menu](assets/lp_access-list.png)
 
 All the existing landing pages are displayed.
 
 The pane on the left allows you to organize landing pages into folders. By default, all items are displayed. When selecting a folder, only the landing pages and folders included in the selected folder are displayed. [Learn more](#folders)
 
-![](assets/lp-access-list-folders.png)
+![Landing pages list with the folder pane on the left](assets/lp-access-list-folders.png)
 
 To find a specific item, start typing a name in the search field. When a [folder](#folders) is selected, the search applies to all landing pages or folders in the first level of hierarchy of that folder<!--(not nested items)-->.
 
 You can filter landing pages based on their status, modification date, or tags.
 
-![](assets/lp_access-list-filter.png)
+![Landing pages list with the filters panel](assets/lp_access-list-filter.png)
 
 From this list, you can click the three dots next to a landing page and select the desired action:
 
@@ -75,7 +75,7 @@ From this list, you can click the three dots next to a landing page and select t
 
 * Move the landing page to a folder. [Learn more](#folders)
 
-![](assets/lp_access-list-actions.png)
+![Three dots menu on a published landing page in the Landing pages list](assets/lp_access-list-actions.png)
 
 ## Use folders to manage landing pages {#folders}
 
@@ -88,7 +88,7 @@ To easily navigate your landing pages, you can use folders to organize them more
 
 1. Click the **[!UICONTROL All Landing Pages]** button to display all the items previously created without the folder grouping.
 
-    ![](assets/lp-folders.png)
+    ![All Landing Pages entry in the folder pane](assets/lp-folders.png)
 
 1. Click the **[!UICONTROL Root]** folder to display all the folders created.
 
@@ -100,18 +100,18 @@ To easily navigate your landing pages, you can use folders to organize them more
 
 1. Upon clicking the **[!UICONTROL Root]** folder or any other folder, the **[!DNL Create folder]** button displays. Select it.
 
-    ![](assets/lp-create-folder.png)
+    ![Root folder view with the Create folder button](assets/lp-create-folder.png)
 
 1. Type a name for the new folder and click **[!UICONTROL Save]**. The new folder displays inside the **[!UICONTROL Root]** folder, or inside the folder currently selected.
 
 1. You can click the **[!UICONTROL More actions]** button to rename or delete the folder.
 
-    ![](assets/lp-folder-more-actions.png)
+    ![Three dots menu on a newly created folder](assets/lp-folder-more-actions.png)
 
 1. Using the **[!UICONTROL More actions]** button, you can also move landing pages to another existing folder.
 
 1. Now you can navigate to the folder that you just created. Each new landing page you [create](create-lp.md#create-landing-page) from here is saved into the current folder.
 
-    ![](assets/lp-folder-create.png)
+    ![Empty folder view with the Create landing page button](assets/lp-folder-create.png)
 
 {{$include /help/_includes/do-not-localize/landing-pages/ai-augmented-manage-lp.md}}

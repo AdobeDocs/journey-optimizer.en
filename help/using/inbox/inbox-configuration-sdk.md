@@ -47,11 +47,11 @@ A message inbox is a persistent notification inbox driven by two Adobe Journey O
 
 Before you implement the Web SDK, set up the datastream, channels, and campaigns in Journey Optimizer that deliver content to the inbox.
 
-1. Configure a **datastream** configured with **Adobe Experience Platform** as a service, with **Journey Optimizer** enabled and an **event dataset** selected.
+1. Configure a **datastream** with **Adobe Experience Platform** as a service, with **Journey Optimizer** enabled and an **event dataset** selected.
 
 1. Create two channel configurations that share the same surface: one **Content Cards** channel and one **Inbox** channel. [Learn how to configure a content card channel](../content-card/content-card-configuration.md) and [learn how to configure an Inbox channel](inbox-configuration.md).
 
-    Set the **Page URL** and **Location on page** of both channels to the surface you defined in the prerequisites. This location must match the surface you query for in your Web SDK code.
+    Set the **Page URL** and **Location on page** of both channels to the surface that you use in your Web SDK code (the `SURFACE` constant). A surface identifies the page and the location where messages are delivered. This location must match the surface you query for in your Web SDK code.
 
 1. [Create a Content Card campaign](../content-card/create-content-card.md) that uses the Content Cards channel for its content card configuration.
 
@@ -85,7 +85,7 @@ The inbox relies on two Web SDK commands:
     alloy("configure", {
       datastreamId: "YOUR_DATASTREAM_ID",
       orgId: "YOUR_ORG_ID@AdobeOrg",
-      defaultConsent: "in", // May not be usable in your implementation, but should be used for testing
+      defaultConsent: "in", // Grants consent by default. Use it for testing only, as it may not suit your implementation
       personalizationStorageEnabled: true,
     })
     ```
@@ -153,7 +153,7 @@ The inbox relies on two Web SDK commands:
 
     The `subscribeRulesetItems` callback runs again with any newly qualified cards included alongside the existing ones.
 
-1. Install dependencies and start the sample server:
+1. Install dependencies and start the server:
 
     ```bash
     npm install

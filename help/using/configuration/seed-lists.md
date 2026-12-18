@@ -97,11 +97,11 @@ To access the seed lists already created, go to **[!UICONTROL Administration]** 
 >
 >To be able to view, edit and manage seed lists, you must have the **[!UICONTROL Manage Seedlist]** permission.
 
-![](assets/seed-list-access.png)
+![Seed lists page in the Email settings with the existing seed lists](assets/seed-list-access.png)
 
 You can search seed lists by name, and/or filter on the user who created the list or on the creation date. Once selected, you can clear the filter displayed on top of the list.
 
-![](assets/seed-list-filtering.png)
+![Seed lists page filtered by creator and creation date](assets/seed-list-filtering.png)
 
 Use the **[!UICONTROL Delete]** button to permanently remove an entry.
 
@@ -134,7 +134,7 @@ To create a seed list, follow the steps below.
 
 1. Fill in the details. Start by adding a name.
 
-    ![](assets/seed-list-details.png)
+    ![Seed list details section of the Create seed list page](assets/seed-list-details.png)
 
     >[!NOTE]
     >
@@ -150,7 +150,7 @@ To create a seed list, follow the steps below.
 
 1. Add the seed addresses you want to send your deliveries to. You can either import a CSV file or manually enter email addresses.
 
-    ![](assets/seed-list-email-addresses.png)
+    ![Seed Addresses section of the Create seed list page with email addresses added](assets/seed-list-email-addresses.png)
 
     >[!NOTE]
     >
@@ -174,7 +174,7 @@ Now that your seed list is created, you can use it in any campaign or journey to
     >
     >Only one seed list can be selected at a time.
 
-    ![](assets/seed-list-surface.png)
+    ![Seed list section in the email channel configuration with a seed list selected](assets/seed-list-surface.png)
 
 1. Submit the configuration.
 
@@ -182,7 +182,7 @@ Now that your seed list is created, you can use it in any campaign or journey to
 
 1. Select the **[!UICONTROL Email]** action and select the [configuration](channel-surfaces.md) including the seed list that is relevant to you.
 
-    ![](assets/seed-list-campaign-email.png)
+    ![Email action with an Email surface selected in the Create campaign screen](assets/seed-list-campaign-email.png)
 
 1. Activate your [campaign](../campaigns/review-activate-campaign.md) or publish your [journey](../building-journeys/publish-journey.md).
 

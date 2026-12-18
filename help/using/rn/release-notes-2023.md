@@ -64,7 +64,7 @@ This release brings the new capabilities listed below.
 <tr>
 <td>
 <p>With the SMS Channel, you can now enhance your communication by sending Multimedia Message Service (MMS) messages, enabling the sharing of images, GIFs, or videos with your customers. Note that this feature is currently available with Sinch only.</p>
-<img src="assets/do-not-localize/mms.gif"/>
+<img src="assets/do-not-localize/mms.gif" alt="MMS option in the Compose message panel of an SMS campaign"/>
 <p>For more information, refer to the <a href="../mobile/create-mobile-message.md#mms-content">detailed documentation</a>.</p>
 </tr>
 </tbody>
@@ -131,7 +131,7 @@ This release brings the new capabilities listed below.
 <td>
 <p>Computed attributes enables capability to easily summarize event data into profile attributes via an intuitive user interface for enhanced behavior-based segmentation, personalization, and activation. With this feature, you can create computed attributes in a self serve manner, manage them, and use them in segmentation, Real-time Customer Profile destinations or Journey Optimizer.<br/><br/>
 Additionally, computed attributes simplifies segmentation and journey workflows to help you seamlessly deliver relevant experiences. Learn more in the <a href="../audience/computed-attributes.md">detailed documentation</a>.</p>
-<img src="assets/do-not-localize/computed-attributes.gif">
+<img src="assets/do-not-localize/computed-attributes.gif" alt="Computed attribute added in the Message personalization editor">
 </tr>
 </tbody>
 </table>
@@ -148,7 +148,7 @@ Additionally, computed attributes simplifies segmentation and journey workflows 
 <td>
 <p>The Channel Report feature offers analysts and marketers a comprehensive overview of traffic and engagement metrics at the channel level.</p>
 <p>To access the <b>Report</b> menu, you must have the <b>View Channel Reports</b> permission.</p>
-<img src="assets/channel-reports.png"/>
+<img src="assets/channel-reports.png" alt="Channel report for Email with total sending and tracking statistics"/>
 <p>For more information, refer to the <a href="../reports/channel-report-cja.md">detailed documentation</a>.</p>
 </tr>
 </tbody>
@@ -165,7 +165,7 @@ Additionally, computed attributes simplifies segmentation and journey workflows 
 <tr>
 <td>
 <p>Journey Optimizer datasets export to Cloud Storage Destinations is now generally available. This feature allows you to establish a live connection with cloud storage locations in order to export the content of your datasets.</p>
-<img src="../data/assets/dataset-export-setup.png">
+<img src="../data/assets/dataset-export-setup.png" alt="Cloud storage destinations in the Catalog tab of Destinations">
 <p>For more information, refer to the <a href="../data/export-datasets.md">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -264,7 +264,7 @@ This release brings the new capabilities listed below.
 <tr>
 <td>
 <p>You can now send personalized In-app messages to your app users within a journey. Use Journey Optimizer to design notifications and customize the message layout, display, text, and buttons to create a seamless experience.</p>
-<img src="assets/do-not-localize/in-app-jo.gif"/>
+<img src="assets/do-not-localize/in-app-jo.gif" alt="In-app message action added in a journey canvas"/>
 <p>For more information, refer to the <a href="../in-app/create-in-app.md">detailed documentation</a>.</p>
 </tr>
 </tbody>
@@ -281,7 +281,7 @@ This release brings the new capabilities listed below.
 <tr>
 <td>
 <p>You can now create and manage seed lists in Journey Optimizer. A seed list consists of internal addresses which can be added to your actual audience and receive the exact same message as the targeted profiles at the delivery execution time. Use this capability to monitor the sent out communications and ensure that all display formats, URLs, images and links are correct.</p>
-<img src="../configuration/assets/seed-list-details.png">
+<img src="../configuration/assets/seed-list-details.png" alt="Create seed list screen with the seed list details form">
 <p>For more information, refer to the <a href="../configuration/seed-lists.md">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -354,7 +354,7 @@ A new option is available in the email surface settings to include email address
 <tr>
 <td>
 <p>You can now create composition workflows to combine existing Adobe Experience Platform audiences into a visual canvas and leverage various activities (split, enrich...) to create new audiences. Newly created audiences are saved back into Adobe Experience Platform along with existing audiences and can be leveraged in Journey Optimizer campaigns to target customers.</p>
-<img src="assets/do-not-localize/gif-ao.gif"/>
+<img src="assets/do-not-localize/gif-ao.gif" alt="Audience composition canvas with a Split activity"/>
 <p>For more information, refer to the <a href="../audience/get-started-audience-orchestration.md">detailed documentation</a>.</p>
 <p>Audience composition comes fully integrated with the new Adobe Experience Platform "Audiences" menu which serves as a centralized portal to audiences. You can now use a browse page that includes a new dashboard with segment trends and overlaps to find new insights and explore organizational tools for foldering and tagging. Embedded within this experience are governance controls for standardized audience labeling as well as audience lifecycle management capabilities to manage activation workflows. With this new management experience, you can now easily and securely manage audiences from one place. For more information, refer to <a href="https://experienceleague.adobe.com/docs/experience-platform/segmentation/ui/overview.html" target="_blank">Adobe Experience Platform documentation</a>.</p></p>
 </td>
@@ -374,7 +374,7 @@ A new option is available in the email surface settings to include email address
 <p>You can now add direct mail messages in your campaigns. Direct mail is an offline channel that allows you to personalize and generate the files required by direct mail providers to send mail to your customers.</p>
 <p>When you prepare a direct mail delivery, Journey Optimizer generates a file including all the targeted profiles and the chosen contact information (postal address for example). You will then be able to send this file to your direct mail provider who will take care of the actual sending.</p>
 <p>For now, Direct mail channel is not available for organizations that have purchased the Adobe Healthcare Shield add-on offering.</p>
-<img src="assets/do-not-localize/gif-dm.gif"/>
+<img src="assets/do-not-localize/gif-dm.gif" alt="Direct mail campaign creation and file content setup"/>
 <p>For more information, refer to the <a href="../direct-mail/get-started-direct-mail.md">detailed documentation</a>.</p>
 </tr>
 </tbody>
@@ -390,7 +390,7 @@ A new option is available in the email surface settings to include email address
 <tr>
 <td>
 <p>You can now import and convert any HTML content in Journey Optimizer's email editor. Content blocks are automatically identified, and available in the Email Designer: use its powerful design capabilities to update and personalize it!</p>
-<img src="assets/html-convert.png">
+<img src="assets/html-convert.png" alt="Html converter tab with the Convert button in the Email Designer">
 <p>For more information, refer to the <a href="../email/existing-content.md">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -408,7 +408,7 @@ A new option is available in the email surface settings to include email address
 <tr>
 <td>
 <p>In addition to campaigns and journeys, you can now assign Adobe Experience Platform Unified Tags to your landing pages, content templates, fragments, and subscription lists. This allows you to easily classify them, and improve search and navigation in all lists. </p>
-<img src="assets/do-not-localize/campaigns-tag.gif"/>
+<img src="assets/do-not-localize/campaigns-tag.gif" alt="Tag assignment in campaign properties and tag filter in the campaigns list"/>
 <p>For more information, refer to the <a href="../start/search-filter-categorize.md#tags">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -477,7 +477,7 @@ Journey Optimizer datasets export to Cloud Storage Destinations is now available
 <td>
 <p>You can now use APIs to trigger marketing campaigns in Adobe Journey Optimizer from an external system.</p>
 <p>Until this release, API-triggered campaigns capability was covering various operational and transactional messaging needs like password resets or OTP token, but could not be used to create marketing campaigns. Available channels for API-triggered campaigns are: Email, SMS and Push messages.</p>
-<img src="assets/do-not-localize/api-triggered.gif"/>
+<img src="assets/do-not-localize/api-triggered.gif" alt="Create campaign screen with the API-triggered campaign type"/>
 <p>For more information, refer to the <a href="../campaigns/api-triggered-campaigns.md">detailed documentation</a>.
 </td>
 </tr>
@@ -530,7 +530,7 @@ Enhancements have been made to the audience picker in journeys or campaigns, wit
 <tr>
 <td>
 <p>Adobe Journey Optimizer now supports experiments in campaigns. Experiments are randomized trials, which in the context of online testing, means that you expose some randomly selected users to a given variation of a message, and another randomly selected set of users to some other variation or treatment. After exposure, you can then measure the outcome metrics you are interested in, such as opens of emails, subscriptions, or purchases.</p>
-<img src="assets/do-not-localize/experiment.gif"/>
+<img src="assets/do-not-localize/experiment.gif" alt="Create experiment screen for a campaign with two treatments"/>
 <p>For more information, refer to the <a href="../content-management/content-experiment.md">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -567,7 +567,7 @@ Enhancements have been made to the audience picker in journeys or campaigns, wit
 <tr>
 <td>
 <p>You can now author, use, and manage fragments to quickly assemble your emails and content templates. A fragment is a prebuilt reusable component that can be referenced in multiple emails across Journey Optimizer campaigns and journeys for an improved and accelerated design process.</p>
-<img src="assets/do-not-localize/fragments.gif"/>
+<img src="assets/do-not-localize/fragments.gif" alt="Fragments pane and Save as fragment screen in the Email Designer"/>
 <p>For more information, refer to the <a href="../content-management/fragments.md">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -585,7 +585,7 @@ Enhancements have been made to the audience picker in journeys or campaigns, wit
 <tr>
 <td>
 <p>You can now assign Adobe Experience Platform Unified Tags to your campaigns. This allows you to easily classify them and improve search from the campaigns list. Note that Unified tags feature is currently in beta.</p>
-<img src="assets/do-not-localize/campaigns-tag.gif"/>
+<img src="assets/do-not-localize/campaigns-tag.gif" alt="Tag assignment in campaign properties and tag filter in the campaigns list"/>
 <p>For more information, refer to the <a href="../start/search-filter-categorize.md#tags">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -604,7 +604,7 @@ Enhancements have been made to the audience picker in journeys or campaigns, wit
 <tr>
 <td>
 <p>Personalized Optimization AI ranking models are now generally available in Decision Management. This new type of model allows you to optimize and personalize offers based on audiences and offer performance.</p>
-<img src="assets/do-not-localize/ai-ranking.gif"/>
+<img src="assets/do-not-localize/ai-ranking.gif" alt="Create new AI model screen for a Personalized optimization model"/>
 <p>For more information, refer to the <a href="../offers/ranking/personalized-optimization-model.md">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -687,7 +687,7 @@ Information below is subject to change without prior notice until the release av
 <tr>
 <td>
 <p>Adobe Journey Optimizer is expanding its cross-channel capabilities by adding support for web channel. You can now author, change, and preview web experiences as any other channel, through a smart and intuitive visual interface to personalize your end-users experience. Note that currently in Journey Optimizer you can only create web experiences in campaigns.</p>
-<img src="assets/do-not-localize/web-authoring.gif"/>
+<img src="assets/do-not-localize/web-authoring.gif" alt="Web channel visual editor for authoring a web page experience"/>
 <p>For more information, refer to the <a href="../web/get-started-web.md">detailed documentation</a>.</p>
 </tr>
 </tbody>
@@ -703,7 +703,7 @@ Information below is subject to change without prior notice until the release av
 <tr>
 <td>
 <p>The new mobile onboarding quick start workflow is now available. Use this new product feature to rapidly configure the Mobile SDK to start collecting and validating mobile event data, and send mobile push notifications with Adobe Journey Optimizer. This capability is accessible via the Data Collection home page as a public beta.</p>
-<img src="../push/assets/mobile-wf-home.png"/>
+<img src="../push/assets/mobile-wf-home.png" alt="Get Started button on the Start Collecting Mobile Data card in Data Collection"/>
 <p>For more information, refer to the <a href="../push/mobile-onboarding-wf.md">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -723,7 +723,7 @@ Information below is subject to change without prior notice until the release av
 <ul><li>Use the <strong>Overview</strong> tab to access a new dashboard which displays key metrics related to your journeys.</li>
 <li>Use the <strong>Browse</strong> tab to access the list of all journeys.</li></ul>
 <p>This capability is accessible in all journeys as a public beta.</p>
-<img src="assets/do-not-localize/journey-dashboard.gif"/>
+<img src="assets/do-not-localize/journey-dashboard.gif" alt="Journeys dashboard split into Overview and Browse tabs"/>
 <p>For more information, refer to the <a href="../building-journeys/journey-gs.md#journey-access">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -764,7 +764,7 @@ Information below is subject to change without prior notice until the release av
 <tr>
 <td>
 <p>You can now send personalized In-app messages to your app users within a campaign. Use Journey Optimizer to design notifications and customize the message layout, display, text, and buttons to create a seamless experience.</p>
-<img src="assets/do-not-localize/in-app.gif"/>
+<img src="assets/do-not-localize/in-app.gif" alt="In-app message creation and design in a campaign"/>
 <p>For more information, refer to the <a href="../../rp_landing_pages/in-app-landing-page.md">detailed documentation</a>.</p>
 </tr>
 </tbody>
@@ -780,7 +780,7 @@ Information below is subject to change without prior notice until the release av
 <tr>
 <td>
 <p>With SMS click tracking, you can monitor the performance of your shortened URLs, identify who clicked on them, and use this data to retarget those customers with subsequent campaigns.</p>
-<img src="assets/do-not-localize/sms-tracking.gif"/>
+<img src="assets/do-not-localize/sms-tracking.gif" alt="Tracked URL added to an SMS message in the Message personalization editor"/>
 <p>For more information, refer to the <a href="../mobile/create-mobile-message.md#sms-content">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -862,7 +862,7 @@ Information below is subject to change without prior notice until the release av
 <td>
 <p>You can now send personalized In-app messages to your app users within a campaign. Use Journey Optimizer to design notifications and customize the message layout, display, text, and buttons to create a seamless experience.</p>
 <p><strong>Caution</strong> - This feature is currently in beta version and only available to beta customers. To join the beta program, contact Adobe Customer Care.</p>
-<img src="assets/do-not-localize/in-app.gif"/>
+<img src="assets/do-not-localize/in-app.gif" alt="In-app message creation and design in a campaign"/>
 <p>For more information, refer to the <a href="../../rp_landing_pages/in-app-landing-page.md">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -880,7 +880,7 @@ Information below is subject to change without prior notice until the release av
 <td>
 <p>You can now establish a live connection with cloud storage locations in order to export the content of your datasets. Available destinations are: Amazon S3 Cloud Storage, Azure Blob, Azure Data Lake Gen 2, Data Landing Zone, Google Cloud Storage, SFTP.</p>
 <p><strong>Caution</strong> - This feature is currently in beta and available to all Adobe Journey Optimizer users. Please work with your Adobe representative on getting access to Destinations if you do not already have access.</p>
-<img src="assets/do-not-localize/gif-destinations.gif"/>
+<img src="assets/do-not-localize/gif-destinations.gif" alt="Destinations Catalog tab with the cloud storage destinations"/>
 <p>For more information, refer to the <a href="../data/export-datasets.md">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -1004,7 +1004,7 @@ Note that each widget can be resized and deleted as needed.
 <td>
 <p>You can now create standalone content templates that can be leveraged across journeys and campaigns for quick reuse.</p> 
 </p>
-<img src="assets/do-not-localize/content-template.gif"/>
+<img src="assets/do-not-localize/content-template.gif" alt="Content template creation in the Email Designer"/>
 <p>Learn how to create, edit, and use content templates in <a href="https://experienceleague.adobe.com/docs/journey-optimizer-learn/tutorials/email-channel/content-templates.html">this video</a>. For more information, refer to the <a href="../content-management/content-templates.md">detailed documentation</a>.
 </p>
 </td>

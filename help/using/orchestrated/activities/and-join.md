@@ -49,7 +49,7 @@ This activity only triggers its outbound transition once all the inbound transit
 
 Follow these steps to configure the **[!UICONTROL AND-join]** activity:
 
-![](../assets/workflow-andjoin.png)
+![Merging options section in the AND-join activity properties](../assets/workflow-andjoin.png)
 
 1. Add multiple activities, such as channel activities, to create at least two distinct execution branches.
 
@@ -63,6 +63,6 @@ Follow these steps to configure the **[!UICONTROL AND-join]** activity:
 
 This example illustrates two coordinated campaign branches, each featuring an email delivery, one targeting gold members and the other silver. The **[!UICONTROL AND-join]** activates once both incoming transitions are triggered, and the SMS will be sent only after both email deliveries are completed, following a 7-day delay.
 
-![](../assets/workflow-andjoin-example.png){zoomable="yes"}
+![Two email branches from a Split joined by AND-join before an SMS](../assets/workflow-andjoin-example.png){zoomable="yes"}
 
 {{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-activities-and-join.md}}

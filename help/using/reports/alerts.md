@@ -75,7 +75,7 @@ Adobe Journey Optimizer provides two types of alerts:
 
 Alerts are sent via email and/or in-app notifications in the Journey Optimizer notification center (bell icon in the top-right corner). Configure your preferred delivery channels in your [Adobe Experience Cloud Preferences](../start/user-interface.md#in-product-uc).
 
-![](assets/alert-pulse.png)
+![Notifications tab of the notification center with alert notifications](assets/alert-pulse.png)
 
 Journey Optimizer provides both one-time alerts (informational events like "journey published") and repeating alerts (monitoring thresholds). Repeating alerts continue evaluating and notifying until the condition is resolved.
 
@@ -110,7 +110,7 @@ Journey Optimizer provides pre-configured alert rules that monitor specific aspe
 
 Navigate to **[!UICONTROL Administration]** > **[!UICONTROL Alerts]** in the left menu. The **Browse** tab displays all pre-configured alerts available for Journey Optimizer.
 
-![](assets/updated-alerts-list.png){width=60%}
+![Browse tab of the Alerts page with the list of pre-configured alerts](assets/updated-alerts-list.png){width=60%}
 
 Browse the tabs below to review journey, campaign, and channel configuration alerts. Select an alert name in a tab to expand its full description.
 
@@ -146,11 +146,11 @@ To troubleshoot **Read Audience** alerts, check your audience count in the Exper
 
 +++ Profile discard rate exceeded
 
-This alert warns you if the ratio of profile discards to entered profiles over the last 5 minutes exceeded threshold. The default threshold is set to 20% but you can define a custom threshold.
+This alert warns you if the ratio of profile discards to entered profiles over the last 5 minutes exceeded threshold. The default threshold is set to 20% but you can define a custom threshold. On a journey with few entries in a 5-minute window, a single discard can exceed the threshold.
 
 Click the name of the alert to check the alert details and configuration.
 
-![](assets/profile-discard-alert.png)
+![Alerts page with the details panel of a selected alert](assets/profile-discard-alert.png)
 
 There are several reasons a profile could be discarded, which will inform the method of troubleshooting. Some common reasons are listed below:
 
@@ -711,7 +711,7 @@ Open the same dialog, deselect the alert(s), and click **[!UICONTROL Save]**.
 You can check the details of an alert by clicking on its line. The name, status and notification channels are displayed in the left panel.
 For Journey alerts, use the **[!UICONTROL More actions]** button to edit them. You can then define a [custom threshold](#custom-threshold) for these alerts.
 
-![](assets/alert-more-actions.png){width=60%}
+![More actions menu for an alert in the Alerts list](assets/alert-more-actions.png){width=60%}
 
 ### Define a custom threshold {#custom-threshold}
 
@@ -730,7 +730,7 @@ To change the threshold:
 1. Click the **[!UICONTROL More actions]** button of the alert to update
 1. Enter the new threshold and confirm. The new threshold applies to **all** journeys
 
-![](assets/alert-threshold.png){width=60%}
+![Customize alert dialog with the Threshold field and Confirm button](assets/alert-threshold.png){width=60%}
 
 >[!CAUTION]
 >
@@ -752,7 +752,7 @@ The possible alert statuses are listed below:
 
 Select **[!UICONTROL Manage alert subscribers]** to view the list of users who subscribed to the alert. 
 
-![](assets/alert-subscribers.png){width=80%}
+![Manage alert subscribers dialog with the list of current subscribers](assets/alert-subscribers.png){width=80%}
 
 To add more subscribers, enter their email separated by a comma, and select **[!UICONTROL Update]**.
 

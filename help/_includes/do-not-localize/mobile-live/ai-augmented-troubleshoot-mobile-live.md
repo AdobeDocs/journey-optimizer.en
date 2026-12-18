@@ -43,7 +43,7 @@ For complete understanding, this information should be combined with the documen
 **Prerequisites and permissions:**
 
 * iOS app: iOS 16.1+, `NSSupportsLiveActivities` set to `YES` in `Info.plist`, and `ActivityAttributes` properly implemented.
-* iOS Mobile SDK integration: Adobe Experience Platform Mobile SDK (messaging SDK 5.11.0+), with `Messaging.registerLiveActivities` implemented and called with the Live activity push token.
+* iOS Mobile SDK integration: Adobe Experience Platform Mobile SDK (messaging SDK 5.11.0+), with `Messaging.registerLiveActivity` implemented and called with the Live activity push token.
 * Android app: Android 16.1 (API level 36.1) or later with `targetSdk` set to `36`, the `POST_NOTIFICATIONS` and `POST_PROMOTED_NOTIFICATIONS` permissions granted, and the notification channel used by the Live activity created.
 * Android Mobile SDK integration: Adobe Experience Platform Mobile SDK with Messaging and the Live Activities extension, with the FCM registration token forwarded to the SDK using `MobileCore.setPushIdentifier(token)`.
 * Campaign type: API-triggered Transactional for unitary Live activities, API-triggered Marketing for broadcast Live activities.
@@ -80,7 +80,7 @@ For complete understanding, this information should be combined with the documen
 **Troubleshooting:**
 
 * Profile not found in Customer > Profiles: the profile does not exist or ingestion has not completed. Create the profile or wait for ingestion to complete before triggering the Live activity.
-* No `liveActivity.pushToStart` events found (iOS): the app is not calling `Messaging.registerLiveActivities` correctly. Fix the SDK integration.
+* No `liveActivity.pushToStart` events found (iOS): the app is not calling `Messaging.registerLiveActivity` correctly. Fix the SDK integration.
 * `liveActivityPushNotificationDetails` (iOS) or `pushNotificationDetails` (Android) missing on the profile: the token has not synced yet. After confirming token registration in Assurance, wait 5-10 minutes, then re-check.
 * `liveActivity.updateToken` event not found in the profile (iOS): the event may not have been ingested to the profile yet. Wait 5-10 minutes and re-check; if it is still missing after 15 minutes, there may be an event ingestion issue.
 * No `message.feedback` event found: the push notification may not have been attempted. Check whether the profile was excluded in the campaign report.

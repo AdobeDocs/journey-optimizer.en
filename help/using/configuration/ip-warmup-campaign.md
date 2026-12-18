@@ -68,7 +68,7 @@ To create an IP warmup campaign, follow the steps below.
 
 1. Select the configuration that you created for IP warmup.
 
-    ![](assets/ip-warmup-campaign-surface.png)
+    ![Email action with its Email surface selected in the Create campaign page](assets/ip-warmup-campaign-surface.png)
 
     <!--You must use the same configuration as the one that will be used for the asociated IP warmup plan. [Learn how to create an IP warmup plan](#create-ip-warmup-plan)-->
 
@@ -76,7 +76,7 @@ To create an IP warmup campaign, follow the steps below.
 
 1. From the **[!UICONTROL Schedule]** section, select **[!UICONTROL IP warmup plan activation]**.
 
-    ![](assets/ip-warmup-campaign-plan-activation.png)
+    ![IP warmup plan activation option in the Schedule section of the campaign](assets/ip-warmup-campaign-plan-activation.png)
 
     The campaign [schedule](../campaigns/campaign-schedule.md) will be driven by the IP warmup plan it will be associated with, meaning that the schedule is not defined anymore in the campaign itself.
 
@@ -109,7 +109,7 @@ To create an IP warmup campaign, follow the steps below.
 
 1. The campaign is displayed in the **[!UICONTROL Campaigns]** list. To easily retrieve all the IP warmup campaigns created on the current sandbox, you can filter on the **[!UICONTROL IP warmup]** campaign option.
 
-    ![](assets/ip-warmup-campaign-filter.png)
+    ![Campaigns list filtered with the IP warmup campaign option](assets/ip-warmup-campaign-filter.png)
 
 Once live, the campaign is ready for use in an IP warmup plan. [Learn more](ip-warmup-plan.md)
 

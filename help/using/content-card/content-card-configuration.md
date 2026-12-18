@@ -93,7 +93,7 @@ The tables below list some surface URI definition examples for various devices.
 
 1. Access the **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]** menu, then click **[!UICONTROL Create channel configuration]**.
 
-    ![](assets/content_card_config_1.png)
+    ![Create channel configuration button on the Channel configurations page](assets/content_card_config_1.png)
 
 1. Enter a name and a description (optional) for the configuration.
 
@@ -105,13 +105,13 @@ The tables below list some surface URI definition examples for various devices.
 
 1. Select **[!UICONTROL Content card]** channel.
 
-    ![](assets/content_card_config_2.png)
+    ![Content Cards option in the Select channel dropdown of a channel configuration](assets/content_card_config_2.png)
 
 1. Select **[!UICONTROL Marketing action]**(s) to associate consent policies to the messages using this configuration. All consent policies associated with the marketing action are leveraged in order to respect the preferences of your customers. [Learn more](../action/consent.md#surface-marketing-actions)
 
 1. Select the platform for which the content card experience will be applied.
 
-    ![](assets/content_card_config_3.png)
+    ![Platform field in the Content cards settings section](assets/content_card_config_3.png)
 
 1. For Web:
 
