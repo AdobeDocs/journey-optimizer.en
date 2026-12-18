@@ -53,7 +53,7 @@ To enter simulation mode:
 
 1. In your Action campaign, access the **[!UICONTROL Review to activate]** interface then select the **[!UICONTROL Simulate actions]** tab.
 
-    ![](assets/simulation-mode-enter.png)
+    ![Simulate actions tab in Review to activate with the Enter simulation mode button](assets/simulation-mode-enter.png)
 
 1. Select the simulated users you want to use for the simulation using one of the available methods:
 
@@ -61,13 +61,13 @@ To enter simulation mode:
     * **[!UICONTROL Create from form]** - Create a simulated user field by field.
     * **[!UICONTROL Create from JSON]** - Import a JSON file simulated user profile payload.
 
-    ![](assets/simulation-mode-ui.png)
+    ![Simulation settings panel with the options to add simulated users](assets/simulation-mode-ui.png)
     
     For more details on creating and managing simulated users, refer to [Create and manage simulated users](../building-journeys/simulate-journey.md#test-users).
 
 1. Once simulated users are selected or created, they appear in the center pane. For each user, you can view details, update the user information, or remove the user from the simulation list.
 
-    ![](assets/simulation-mode-users.png)
+    ![Simulated users list with controls to view, edit or remove each user](assets/simulation-mode-users.png)
 
 1. To generate the simulated output for each user, select **[!UICONTROL Generate link]**. This generates:
 
@@ -76,7 +76,7 @@ To enter simulation mode:
 
 1. For each simulated user, use the generated controls to validate the experience:
 
-    ![](assets/simulation-mode-generate.png)
+    ![Generated simulation link and QR code controls for a simulated user](assets/simulation-mode-generate.png)
 
     | Button | What it does |
     | --- | --- |
