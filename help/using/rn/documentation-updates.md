@@ -43,6 +43,8 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 * The **Use Email Designer content components** page now explains that the **Text** component toolbar formats only the text you select, while the **Styles** tab applies to the whole text component. [Read more](../email/content-components.md#text)
 
+* The **Content cards configuration Web SDK** page now explains how to keep a web content card hidden after a user dismisses it: with Web SDK 2.37.0 or later, sending the `dismiss` event is enough and no `evaluateRulesets` call is needed. The page includes an example and describes what to do with earlier versions, and the **Create content cards** page has been updated accordingly. [Read more](../content-card/content-card-configuration-sdk.md#dismiss-content-cards)
+
 * A new **Use Coworker in Journey Optimizer** page replaces the **Work with AI** page. It explains how to open Coworker from the top bar and use its panel, and introduces the Coworker skills. The Coworker skill pages are now grouped in a new **Coworker** section, with a simpler layout and sample prompts for each task. [Read more](../start/coworker.md)
 
 * The **Coworker for Orchestrated campaigns** page now documents the **Orchestrated Campaign Workflow** skill, which replaces the Orchestrated Campaign List, Orchestrated Campaign Get, and Orchestrated Campaign Workflow Renderer skills. [Read more](../campaigns/campaigns-coworker-skills.md#orchestrated-campaign-workflow)

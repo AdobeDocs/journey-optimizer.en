@@ -19,6 +19,7 @@ For complete understanding, this information should be combined with the documen
 * Subscribe to content cards for a specific surface with the `subscribeRulesetItems` command.
 * Manage the rendering of content cards and send `interact` and `display` events with the `contentCardsManager` object found in `script.js`.
 * Display additional content cards through client-side trigger rules with the `evaluateRulesets` command and a `decisionContext`.
+* Keep a content card hidden after the user dismisses it by sending a `dismiss` event with `collectEvent`.
 
 **Glossary:**
 
@@ -33,6 +34,7 @@ For complete understanding, this information should be combined with the documen
 * You need to install node and npm.
 * The samples require locally signed SSL certificates to serve content over HTTPS.
 * To use disqualification rules with content cards, Web SDK version 2.28.0 or later is required.
+* To disqualify a content card when the user dismisses it without calling the `evaluateRulesets` command, Web SDK version 2.37.0 or later is required. With an earlier version, call `evaluateRulesets` after sending the `dismiss` event.
 
 **Terminology:**
 
@@ -47,6 +49,7 @@ For complete understanding, this information should be combined with the documen
 * **Why do additional content cards appear after interacting with the Deposit Funds or Share on social media buttons?** These cards are triggered by client-side conditions. The `evaluateRulesets` command is triggered when these buttons are selected, and each button specifies the relevant `decisionContext` to fulfill the rules defined for the respective campaigns.
 * **How do previously qualified content cards continue to be displayed across user sessions?** The `personalizationStorageEnabled` option is set to `true` in the `configure` command.
 * **Which Web SDK version is required to use disqualification rules with content cards?** Web SDK version 2.28.0 or later.
+* **How do I keep a content card hidden after a user dismisses it?** Send a `dismiss` event for the card's proposition with `collectEvent`, for example `collectEvent("dismiss", [card.getProposition()])`. With Web SDK version 2.37.0 or later, this is enough when the delivery rules of the card disqualify it on dismiss. With an earlier version, also call the `evaluateRulesets` command after sending the `dismiss` event.
 * **What happens when a content card is selected in this sample?** `collectEvent` sends an `interact` event. If the button on the content card is selected, the browser is directed to the `actionUrl` specified by the campaign.
 * **Where do I open the sample once it is started?** Go to `https://localhost` in your web browser.
 
@@ -56,6 +59,7 @@ For complete understanding, this information should be combined with the documen
 * The sample uses four different campaigns, one for each content card, all sharing the same surface: `web://alloy-samples.adobe.com/#content-cards-sample`. For two cards the trigger rule is None: the way to satisfy it is the `sendEvent` command, with no client side rule to satisfy.
 * In the sample code, the click on `action-button-1` calls `evaluateRulesets` with the `decisionContext` `action: "deposit-funds"`, and the click on `action-button-2` calls it with `action: "social-media"`.
 * Each card includes a `title`, `body`, `imageUrl`, and other custom data values, rendered based on the details defined for each campaign.
+* A dismiss handler calls `collectEvent("dismiss", [card.getProposition()])` to record that the user dismissed a card.
 
 **Personas:**
 

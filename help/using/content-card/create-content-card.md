@@ -54,6 +54,8 @@ This page explains how to author a content card and define its content, either a
 >By default, the close button hides the card. To add more functionality, you can manually define dismissal or disqualification rules.
 >
 >Disqualification rules require Web SDK version 2.28.0 or later.
+>
+>With Web SDK version 2.37.0 or later, when the delivery rules of a card disqualify it on dismiss, sending the dismiss event is enough to apply the rule. With an earlier version, you must also call the `evaluateRulesets` command after sending the dismiss event. [Learn more](content-card-configuration-sdk.md#dismiss-content-cards)
 
 >[!BEGINTABS]
 

@@ -37,6 +37,7 @@ For complete understanding, this information should be combined with the documen
 **Prerequisites and permissions:**
 
 * Disqualification rules require Web SDK version 2.28.0 or later.
+* With Web SDK version 2.37.0 or later, when the delivery rules of a card disqualify it on dismiss, sending the dismiss event is enough to apply the rule. With an earlier version, the `evaluateRulesets` command must also be called after sending the dismiss event.
 
 **Terminology:**
 
@@ -48,6 +49,7 @@ For complete understanding, this information should be combined with the documen
 * **How do I add a content card to a journey?** Choose an Action activity, select Card as the action type, enter a Label, then use the Configure action button to select or create the content card configuration.
 * **Does a content card in a journey come with a Wait activity?** Yes. As Card is an inbound experience activity, it comes with a 3-day Wait activity.
 * **What hides a content card by default?** The close button hides the card. You can manually define dismissal or disqualification rules to add more functionality.
+* **Do I need to call `evaluateRulesets` when a user dismisses a web content card?** Not with Web SDK version 2.37.0 or later: sending the dismiss event is enough when the delivery rules of the card disqualify it on dismiss. With an earlier version, call `evaluateRulesets` after sending the dismiss event.
 * **Which events can I select with Add condition in the delivery rules?** Events from the Send data to Platform, Core tracking and Application lifecycle packages, for example Application launch, Track action or Collect PII.
 * **Which traits can I add with the And condition?** Traits from the Device info and Application lifecycle packages, for example Locale, OS version, Day of week or Launches.
 * **Do existing journeys that use the legacy Content Card activity need a migration?** No. Existing journeys using the deprecated legacy native channel activities continue to work without any changes, and no migration is required.
