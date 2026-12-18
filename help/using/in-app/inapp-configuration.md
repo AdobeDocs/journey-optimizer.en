@@ -81,7 +81,7 @@ For the In-app messages to be delivered correctly, the following settings must b
     >
     >The use of `context.datastream` attributes is currently supported only for Web channel campaigns in Journey Optimizer. Attempting to use `context.datastream` in In-App messages will result in validation errors such as `Invalid syntax Missing schema field: 'datastream`.
 
-    ![](assets/inapp_config_6.png)
+    ![Datastream Add Service screen with the Adobe Journey Optimizer option enabled](assets/inapp_config_6.png)
 
 * In [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/profile/home.html){target="_blank"}, make sure you have the default merge policy with the **[!UICONTROL Active-On-Edge Merge Policy]** option enabled. To do this, select a policy under the **[!UICONTROL Customer]** > **[!UICONTROL Profiles]** > **[!UICONTROL Merge Policies]** Experience Platform menu. [Learn more](https://experienceleague.adobe.com/docs/experience-platform/profile/merge-policies/ui-guide.html#configure){target="_blank"}
 
@@ -91,7 +91,7 @@ For the In-app messages to be delivered correctly, the following settings must b
     >
     >When using a custom **[!UICONTROL Dataset preference]** merge policy, make sure to add the **[!UICONTROL Journey Inbound]** dataset within the specified merge policy.
 
-    ![](assets/inapp_config_8.png)
+    ![Edit merge policy screen with Active-On-Edge Merge Policy enabled](assets/inapp_config_8.png)
 
 * To troubleshoot the delivery of Journey Optimizer mobile experiences, you can use the **Edge Delivery** view within **Adobe Experience Platform Assurance**. This view enables you to inspect request calls in detail, verify whether the expected edge calls occur as anticipated, and examine profile data, including identity maps, segment memberships, and consent settings. Additionally, you can review the activities the request qualified for and identify those it did not.
 
@@ -105,7 +105,7 @@ To create an In-app configuration in Journey Optimizer, follow these steps:
 
 1. Access the **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]** menu, then click **[!UICONTROL Create channel configuration]**.
 
-    ![](assets/inapp_config_1.png)
+    ![Channel configurations list with the Create channel configuration button](assets/inapp_config_1.png)
 
 1. Enter a name and a description (optional) for the configuration.
 
@@ -119,7 +119,7 @@ To create an In-app configuration in Journey Optimizer, follow these steps:
 
 1. From the **[!UICONTROL Select channel]** drop-down, select **[!UICONTROL In-app messaging]**.
 
-    ![](assets/inapp_config_9.png)
+    ![Create channel configuration screen with In-app messaging selected](assets/inapp_config_9.png)
 
 1. Select the platform for which you want to define the settings. This allows you to specify the target app for each platform and ensures consistent content delivery across multiple platforms.
 
@@ -128,7 +128,7 @@ To create an In-app configuration in Journey Optimizer, follow these steps:
     >For iOS and Android platforms, delivery is based solely on the app ID. If both apps share the same app ID, content will be delivered to both, regardless of the platform selected in the **[!UICONTROL Channel configuration]**.
     >To restrict In-app messages delivery to a specific platform, you must implement device-specific rules within your journey or campaign logic.
 
-    ![](assets/inapp_config_10.png)
+    ![Platform selection in the In-app messaging settings of the configuration](assets/inapp_config_10.png)
 
 1. For Web: 
 
@@ -145,7 +145,7 @@ To create an In-app configuration in Journey Optimizer, follow these steps:
 
             Here, for example, to edit elements that are displayed on all the sales product pages of your Luma website, select Domain > Starts with > luma and Page > Contains > sales.
 
-            ![](assets/in_app_web_surface_4.png)
+            ![Pages matching rule with Domain and Path conditions in the In-app configuration](assets/in_app_web_surface_4.png)
 
         1. Click **[!UICONTROL Add another page rule]** to create another rule if needed.
 
