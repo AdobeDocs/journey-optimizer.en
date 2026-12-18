@@ -72,7 +72,7 @@ When authoring a journey or campaign, Journey Optimizer allows you to check when
 
 1. At the time of authoring a journey or campaign, click the **[!UICONTROL View Potential Conflicts]** button in the journey or campaign properties.
 
-    ![](assets/view-conflicts.png)
+    ![View potential conflicts button in the journey properties pane](assets/view-conflicts.png)
 
     >[!NOTE]
     >
@@ -82,7 +82,7 @@ When authoring a journey or campaign, Journey Optimizer allows you to check when
 
     You can open an overlapping journey or campaign directly from this screen by selecting its name.
 
-    ![](assets/potential-conflicts.png)
+    ![Potential conflicts window listing the elements that overlap a journey](assets/potential-conflicts.png)
 
     >[!NOTE]
     >

@@ -82,7 +82,7 @@ To set quiet hours, create a rule inside a custom rule set. [Learn how to create
 
    Select the rule set from the inventory. Quiet hours rules can only be added to rule sets with the "channel" domain. You can check this information in the **[!UICONTROL Domain]** column.
 
-      ![](assets/journey-capping-list.png)
+      ![Rule Sets inventory with the Domain column](assets/journey-capping-list.png)
 
    +++
 
@@ -90,7 +90,7 @@ To set quiet hours, create a rule inside a custom rule set. [Learn how to create
 
    Click **[!UICONTROL Create rule set]**, enter a unique name, and select "Channel" from the **[!UICONTROL Rule Set Domain]** drop-down.
 
-      ![](assets/rule-sets-create.png)
+      ![Create rule set dialog with the Rule Set Domain drop-down](assets/rule-sets-create.png)
 
    +++
 
@@ -104,7 +104,7 @@ To set quiet hours, create a rule inside a custom rule set. [Learn how to create
 
 1. In the **[!UICONTROL Rule type]** drop-down, select **[!UICONTROL Quiet hours]**.
 
-   ![](assets/quiet-hours-type.png)
+   ![Rule type drop-down with the Quiet hours option on the Create Rule page](assets/quiet-hours-type.png)
 
 1. In the **[!UICONTROL Dates & times]** section, define when to apply quiet hours:
 
@@ -120,7 +120,7 @@ To set quiet hours, create a rule inside a custom rule set. [Learn how to create
 
       * **[!UICONTROL Weekly]** - Choose specific days of the week and a timeslot. You can also enforce the rule **[!UICONTROL All day]**.
 
-         ![](assets/quiet-hours-weekly.png)
+         ![Weekly period pop-up in the Dates & times section of a Quiet hours rule](assets/quiet-hours-weekly.png)
 
          When a weekly period crosses midnight, the selected day is the day the period starts. For example, a Monday 9:00 PM–9:00 AM period covers Monday 9:00 PM through Tuesday 9:00 AM; it does not cover Monday 12:00 AM–9:00 AM.
 
@@ -128,15 +128,15 @@ To set quiet hours, create a rule inside a custom rule set. [Learn how to create
 
       * **[!UICONTROL Custom date]** - Choose specific dates in the calendar and a timeslot. You can also enforce the rule **[!UICONTROL All day]**.
 
-         ![](assets/quiet-hours-custom.png)
+         ![Custom date calendar pop-up in the Dates & times section of a Quiet hours rule](assets/quiet-hours-custom.png)
 
    1. Click the **[!UICONTROL Add more dates]** button to add up to 5 separate periods.
 
-      ![](assets/quiet-hours-date.png)
+      ![Add more dates button in the Dates & times section of a Quiet hours rule](assets/quiet-hours-date.png)
 
 1. In the **[!UICONTROL Handling actions during quiet hours]** section, choose how messages are treated during the selected period of time:
 
-   ![](assets/quiet-hours-queue.png)
+   ![Handling actions during quiet hours section with Queue message selected](assets/quiet-hours-queue.png)
 
    * **[!UICONTROL Queue message]** - Messages are sent at the completion of the quiet hours period unless in Paused state.
   
@@ -152,7 +152,7 @@ To set quiet hours, create a rule inside a custom rule set. [Learn how to create
 
 The rule now displays in the rule set. You can select it to display its details in the properties pane.
 
-![](assets/quiet-hours-preview.png)
+![Rule Details pane of a Quiet hours rule selected in the rule set](assets/quiet-hours-preview.png)
 
 If your rule is ready, activate it and complete the configuration of your rule set. [Learn how to create and activate rule sets](../conflict-prioritization/rule-sets.md#Create)
 
@@ -193,7 +193,7 @@ Once your rule is saved and the rule set is activated, you can apply it to actio
 1. Open your journey, select a [channel action](../building-journeys/journey-action.md) and edit the content of your message.
 1. Click the **[!UICONTROL Add Business Rule]** button and select the rule set containing the Quiet hours rule.
 
-   ![](assets/quiet-hours-apply.png)
+   ![Business Rule dialog opened from the Add Business Rule button in a channel action](assets/quiet-hours-apply.png)
 
    >[!NOTE]
    >
@@ -206,7 +206,7 @@ Once your rule is saved and the rule set is activated, you can apply it to actio
 1. Edit your campaign and access the **[!UICONTROL Actions]** tab.
 1. In the **[!UICONTROL Business rules]** section, select the rule set containing the Quiet hours rule.
 
-   ![](assets/quiet-hours-campaign.png)
+   ![Business rules section with the Rule set drop-down in the campaign Actions tab](assets/quiet-hours-campaign.png)
 
    >[!NOTE]
    >
@@ -220,7 +220,7 @@ Once your rule is saved and the rule set is activated, you can apply it to actio
 
 Once your journey or campaign has been activated and executed, you can view the number of profiles excluded from the communication in the [Customer Journey Analytics report](../reports/report-gs-cja.md), and in the [Live report](../reports/live-report.md), where Quiet hours rules will be listed as a possible reason for users excluded from delivery.
 
-   ![](assets/quiet-hours-report.png)
+   ![Excluded Reasons report with quiet hours listed as an exclusion reason](assets/quiet-hours-report.png)
 
 ## Validate quiet hours enforcement {#validate}
 
