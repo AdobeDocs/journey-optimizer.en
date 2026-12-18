@@ -63,6 +63,8 @@ To set up targeting in a journey, follow the steps below.
 
     ![Loyalty status targeting rule for Gold and non-Gold members](assets/journey-targeting-rule.png)
 
+    Your rule can also use the enrichment attributes of an audience created with audience composition (Limited Availability). This is supported in batch and unitary journeys, for outbound channels only. [Learn how to use enrichment attributes in targeting rules](../audience/enrichment-attributes.md#rules)
+
 1. You can also click **[!UICONTROL Create rule]** > **[!UICONTROL Select rule]** to select an existing targeting rule created from the **[!UICONTROL Rules]** menu. [Learn more](../experience-decisioning/rules.md)
 
     ![Select existing targeting rule from Rules menu](assets/journey-targeting-select-rule.png){width=70%}

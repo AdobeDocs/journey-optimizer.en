@@ -67,6 +67,10 @@ Here are the actions you can perform using audiences' enrichment attributes:
 
 * **Set custom action parameters** in journeys by adding enrichment attributes from the targeted audience in the advanced expression editor. [Learn how to use custom actions](../building-journeys/using-custom-actions.md).
 
+* **Route profiles with targeting rules** in a journey, by using the enrichment attributes of an audience created with audience composition in the **[!UICONTROL Targeting rule]** method of an [Optimize](../building-journeys/optimize.md) activity (Limited Availability). [Learn how to use enrichment attributes in targeting rules](#rules)
+
+* **Build decision rules** in Decisioning by using the enrichment attributes of an audience created with audience composition (Limited Availability). [Learn how to use enrichment attributes in decision rules](#rules)
+
 ## Add enrichment attributes from audience composition to a Field Group {#field-group}
 
 To use enrichment attributes from audiences created using composition workflows, ensure that they are added to a Field Group within the built-in [Adobe Experience Platform data source](../datasource/adobe-experience-platform-data-source.md).
@@ -83,6 +87,28 @@ Detailed information on data sources is available in these sections:
 
 * [Work with the Adobe Experience Platform data source](../datasource/adobe-experience-platform-data-source.md)
 * [Configure a data source](../datasource/configure-data-sources.md)
+
+## Use enrichment attributes in targeting rules and decision rules {#rules}
+
+>[!AVAILABILITY]
+>
+>This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.
+
+You can use the enrichment attributes of an audience created with audience composition in the targeting rules of the **[!UICONTROL Optimize]** activity in a journey, and in the decision rules of Decisioning. Your journey paths and decisions can then take into account exactly what qualified a profile for the audience, such as the product or item IDs, without building and maintaining a separate audience for each product or item variation.
+
+* **In a journey**, add an **[!UICONTROL Optimize]** activity, select the **[!UICONTROL Targeting rule]** method, and build your rule. [Learn how to leverage path targeting](../building-journeys/path-targeting.md)
+
+    ![Targeting rule with a condition on an enrichment attribute](assets/audience-enrichment-attribute-targeting-rule.png){width="70%" zoomable="yes"}
+
+* **In Decisioning**, create a decision rule and build it in the rule builder. [Learn how to create rules](../experience-decisioning/rules.md#create)
+
+    ![Decision rule with a condition on an enrichment attribute](assets/audience-enrichment-attribute-decision-rule.png){width="70%" zoomable="yes"}
+
+To find the enrichment attributes in the rule builder, open the **[!UICONTROL Fields]** panel and select the **[!UICONTROL Attributes]** tab. The **[!UICONTROL Browse enrichment schemas]** section lists each audience as **[!UICONTROL Schema for audienceId:]** followed by the audience ID. Select a schema to browse its attributes. The enrichment attributes must first be [added to a Field Group](#field-group).
+
+![Fields panel with the Browse enrichment schemas section](assets/audience-enrichment-attribute-rule-fields.png){width="40%" zoomable="yes"}
+
+This capability is supported in batch and unitary journeys, for outbound channels only. Enrichment attributes are not available in ranking formulas.
 
 ## Frequently asked questions {#faq-enrichment}
 
@@ -103,8 +129,18 @@ Enrichment attributes are linked to an audience through an [Enrich activity](htt
 Enrichment attributes from audiences can be used in the following areas. [Learn how to use audiences enrichment attributes](#enrichment)
 
 * Optimize activity, Condition method (Journeys)
+* Optimize activity, Targeting rule method (Journeys) - Limited Availability, audiences created with audience composition
 * Custom action attributes (Journeys)
 * Message personalization (Journeys and campaigns)
+* Decision rules (Decisioning) - Limited Availability, audiences created with audience composition
+
+[Learn how to use enrichment attributes in targeting rules](#rules)
+
++++
+
++++ Can I use enrichment attributes in ranking formulas?
+
+No. You can use enrichment attributes in the targeting rules of the Optimize activity and in decision rules, but they are not available in ranking formulas.
 
 +++
 

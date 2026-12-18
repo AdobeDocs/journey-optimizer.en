@@ -16,6 +16,7 @@ For complete understanding, this information should be combined with the documen
 * Set up targeting in a journey with the Optimize activity, using the Targeting rule method of the Method drop-down list.
 * Add an optional label to the Optimize activity, which can be useful to identify the activity in reporting and test mode logs.
 * Define targeting criteria with the rule builder (Create rule > Create new), or select an existing targeting rule (Create rule > Select rule).
+* Base a targeting rule on the enrichment attributes of an audience created with audience composition (Limited Availability).
 * Modify a rule after adding it, with Edit inline or Select rule.
 * Create a fallback path for the audience that does not meet any of the targeting rules, with the Enable fallback path option.
 * Customize each path with specific actions, and design appropriate content for each action corresponding to each group defined by the targeting rule settings.
@@ -31,6 +32,7 @@ For complete understanding, this information should be combined with the documen
 
 * Creating targeting rules from the dedicated Journey Optimizer menu is currently available to organizations that have purchased the Decisioning add-on offering, and is available on demand for the other organizations (Limited Availability). This capacity will be progressively rolled out to all customers; in the meantime, contact your Adobe representative to gain access.
 * If the Enable fallback path option is not selected, any audience that does not qualify for a targeting rule does not enter the fallback path and exits the journey.
+* Using the enrichment attributes of an audience created with audience composition in a targeting rule is only available for a set of organizations (Limited Availability). It is supported in batch and unitary journeys, for outbound channels only.
 
 **Terminology:**
 
@@ -46,6 +48,7 @@ For complete understanding, this information should be combined with the documen
 * **Does editing a rule inline affect the rule it originates from?** No. Editing a rule inline does not affect the existing rule it originates from.
 * **Do changes made to a rule from the Rules menu affect the journey?** No. When you select an existing targeting rule, its formula is simply copied into the journey activity, and any subsequent changes to that rule from the Rules menu will not affect the journey's copy.
 * **Who can create targeting rules from the dedicated Journey Optimizer menu?** Organizations that have purchased the Decisioning add-on offering; it is available on demand for the other organizations (Limited Availability). Contact your Adobe representative to gain access.
+* **Can a targeting rule use the enrichment attributes of an audience?** Yes, for audiences created with audience composition, if your organization has access to this capability (Limited Availability). It is supported in batch and unitary journeys, for outbound channels only.
 
 **Examples:**
 
@@ -57,6 +60,7 @@ For complete understanding, this information should be combined with the documen
 **Related pages:**
 
 * For targeting rules created from the Rules menu: [Build rules](/help/using/experience-decisioning/rules.md)
+* To use enrichment attributes in a targeting rule: [Use audience enrichment attributes](/help/using/audience/enrichment-attributes.md)
 * To define an alternate action if issues occur (Add an alternative path in case of a timeout or an error): [Design your journey](/help/using/building-journeys/using-the-journey-designer.md)
 * To test the journey after resolving validation errors: [testing the journey](/help/using/building-journeys/choose-validation-method.md)
 * For journey validation (Validate in the journey header): [Learn about journey validation](/help/using/building-journeys/publish-journey.md)
@@ -64,7 +68,7 @@ For complete understanding, this information should be combined with the documen
 
 **Personas:**
 
-* **marketer:** Can set up targeting in a journey by dragging and dropping the Optimize activity from the Orchestration section into the journey canvas. Can select Targeting rule from the Method drop-down list, then select Create targeting rule. Can define criteria with the rule builder (Create rule > Create new) or select an existing targeting rule (Create rule > Select rule). Can modify an added rule with Edit inline or Select rule. Can select the Enable fallback path option to create a fallback path for the audience that does not meet any of the targeting rules. Can drop specific actions to customize each path and design appropriate content for each action. Can use Add an alternative path in case of a timeout or an error to define an alternate action if issues occur. Can follow the success of the journey with the Journey report. The page states that, if Enable fallback path is not selected, any audience that does not qualify for a targeting rule exits the journey. Where: "Leverage path targeting".
+* **marketer:** Can set up targeting in a journey by dragging and dropping the Optimize activity from the Orchestration section into the journey canvas. Can select Targeting rule from the Method drop-down list, then select Create targeting rule. Can define criteria with the rule builder (Create rule > Create new) or select an existing targeting rule (Create rule > Select rule). Can also use the enrichment attributes of an audience created with audience composition in the rule (Limited Availability). Can modify an added rule with Edit inline or Select rule. Can select the Enable fallback path option to create a fallback path for the audience that does not meet any of the targeting rules. Can drop specific actions to customize each path and design appropriate content for each action. Can use Add an alternative path in case of a timeout or an error to define an alternate action if issues occur. Can follow the success of the journey with the Journey report. The page states that, if Enable fallback path is not selected, any audience that does not qualify for a targeting rule exits the journey. Where: "Leverage path targeting".
 
 **Onboarding:**
 
@@ -75,4 +79,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: fbc02174 -->
+<!-- ai-section-version: 1 | source-hash: f44eb4b3 -->

@@ -147,7 +147,7 @@ To create a rule, follow these steps:
 1. Build the rule to suit your needs using the Adobe Experience Platform Segment Builder. To do this, you can leverage various data sources such as:
     * Profile attributes;
     * Decision item attributes - only available when creating a **[!UICONTROL Decision item]** rule;
-    * Audiences;
+    * Audiences, including the [enrichment attributes](../audience/enrichment-attributes.md#rules) of audiences created with audience composition (Limited Availability);
     * Context data coming from Adobe Experience Platform. [Learn how to leverage context data](context-data.md)
 
     ![Rule builder with the Fields pane and two conditions](assets/decision-rules-build.png){width=85%}
