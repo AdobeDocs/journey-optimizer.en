@@ -50,7 +50,7 @@ Once you have created a push notification, you can design its content for iOS, A
 >
 >The layout picker is only available for Android push notifications.
 
-![](assets/android-layout.png)
+![Push Notification Layout picker for Android notifications](assets/android-layout.png)
 
 For Android push notifications, use the **[!UICONTROL Push Notification Layout]** picker to choose how the notification is displayed:
 
@@ -67,7 +67,7 @@ For Android push notifications, use the **[!UICONTROL Push Notification Layout]*
 >title="Personalize your push notification."
 >abstract="To compose your message, enter the content in the **Title** and **Body** fields. To include personalization tokens, open the personalization dialog."
 
-![](assets/title-body.png)
+![Title and Body fields in the Compose Message section of a push notification](assets/title-body.png)
 
 Click the **[!UICONTROL Title]** and **[!UICONTROL Body]** fields to compose your message. Use the personalization editor to add personalized and dynamic content. Learn more about [personalization](../personalization/personalize.md) and [dynamic content](../personalization/get-started-dynamic-content.md).
 
@@ -88,7 +88,7 @@ To speed up content creation, use Generate Content: [Generate text with AI](../c
 
 Configure the action that occurs when recipients tap the body of your push notification. Choose from the following options:
 
-![](assets/title-body-push.png)
+![Body click behavior dropdown in the On click behavior section](assets/title-body-push.png)
 
 * **[!UICONTROL Open app]**: Launches the application associated with the notification. The app is specified in your [channel configuration](../configuration/channel-surfaces.md) (i.e. message preset).
 * **[!UICONTROL Deeplink]**: Directs users to specific content within your app, such as a particular view, page section, or tab. Enter the deep link URL in the provided field.
@@ -111,7 +111,7 @@ Enhance your push notification by adding visual media. The available media types
 
 When a URL in any link or media field is too long to display, a tooltip icon is always visible next to the field; hover over it to see the complete URL.
 
-![](assets/push-link-tooltip.png)
+![Add media field with a tooltip showing the complete URL](assets/push-link-tooltip.png)
 
 >[!BEGINTABS]
 
@@ -133,7 +133,7 @@ Enable the **[!UICONTROL Show entire image]** option to scale the image to fit t
 
 For iOS, you can add an image, video, or GIF to display within your notification.
 
-![](assets/push-config-add-media-ios.png)
+![Add media section for an iOS push notification](assets/push-config-add-media-ios.png)
 
 You can add media using either of the following methods:
 
@@ -153,7 +153,7 @@ Enter the media URL in the **[!UICONTROL Add media]** field. You can also includ
 
 Click ![Edit text with Generate Content](assets/do-not-localize/Smock_ImageAdd_18_N.svg) to quickly generate media using Journey Optimizer's Generate Content.
 
-![](assets/web-media.png)
+![Add media field for a web push notification](assets/web-media.png)
 
 >[!ENDTABS]
 
@@ -176,19 +176,19 @@ For Android, you can add up to three buttons.
 
 1. Use the **[!UICONTROL Add button]** to define settings: the label and associated action. Possible actions are the same as for [on-click behavior](#on-click-behavior). 
 
-    ![](assets/push_buttons.png)
+    ![Add button in the Buttons section for an Android push notification](assets/push_buttons.png)
 
 1. Use the **[!UICONTROL Expand view]** icon under the central preview image to preview your personalized buttons.
 
 >[!TAB iOS]
 
-![](assets/push_buttons-ios.png)
+![iOS category field in the Buttons section](assets/push_buttons-ios.png)
 
 For iOS, a notification category identifier is specified. Notification categories need to be preconfigured in the iOS app which will define the buttons to be displayed and actions taken. See the [Apple documentation](https://developer.apple.com/documentation/usernotifications/declaring_your_actionable_notification_types) for more details.
 
 >[!TAB Web]
 
-![](assets/push_buttons-web.png)
+![Add button in the Buttons section for a web push notification](assets/push_buttons-web.png)
 
 Use the **[!UICONTROL Add Button]** option to define each button's label and associated action, as detailed below:
 

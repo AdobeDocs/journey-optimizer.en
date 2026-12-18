@@ -64,7 +64,7 @@ Steps to configure push channel in [!DNL Adobe Journey Optimizer] are detailed o
 
 The following pictorial shows the systems and services involved with associated data flows highlighting how push notifications are delivered from an end-to-end service standpoint.
 
-![](assets/push-flow.png)
+![End-to-end data flow of push notification delivery across systems and services](assets/push-flow.png)
 
 1. Registration of your branded mobile app (Android or iOS) with Apple's APNs and Google FCM push messaging services
 1. Messaging services generate a push token, which is an identifier that [!DNL Adobe Journey Optimizer] will use to target the specific device with a push notification.
@@ -108,7 +108,7 @@ The following pictorial shows the systems and services involved with associated 
 
 The following pictorial shows the various steps, end-to-end, involved in configuring the components that form the skeleton of push data flow. The action items have been categorized based on the role performing the configuration and the component being configured. 
 
-![](assets/user-flow.png)
+![Push setup workflow across business admin, mobile app developer and marketer roles](assets/user-flow.png)
 
 **Related topics**
 

@@ -55,7 +55,7 @@ Once your message content has been defined, you can preview its content using ei
 * Click **[!UICONTROL Simulate content]** to test content variations with sample input data or AI auto-generation. [Learn how to simulate content variations](../test-approve/simulate-sample-input.md)
 * Click **[!UICONTROL Simulate content]**, then select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown to preview with test profiles. You can then select the type of device to preview content: **[!UICONTROL iOS]**, **[!UICONTROL Android]**, or **[!UICONTROL Web]**.
 
-![](assets/push_preview_3.png)
+![Preview and test screen of a push notification with iOS and Android options](assets/push_preview_3.png)
 
 Detailed information on how to preview & test content is available in the [Content Management](../content-management/preview-test.md) section.
 
@@ -73,7 +73,7 @@ You must check alerts in the upper section of the editor. Some of them are simpl
 
     * **[!UICONTROL Push iOS/Android payload has exceeded limit of 4KB]**: the push notification size cannot exceed 4KB. To respect this limit, try to reduce the use of images or emojis. Learn how to manage your push notification content in [this section](../push/create-push.md).
 
-    ![](assets/push_alert.png)
+    ![Alerts menu on the Review to activate screen with an empty push message error](assets/push_alert.png)
 
 
 >[!NOTE]
