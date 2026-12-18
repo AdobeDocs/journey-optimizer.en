@@ -44,7 +44,7 @@ These functions leverage the [!DNL Journey Optimizer] templating language. Learn
 
 Helper functions are available from the personalization editor's function menu:
 
-![](../assets/access-helper-functions.png)
+![Helper functions pane of the personalization editor with three categories](../assets/access-helper-functions.png)
 
 Functions are organized into three categories for easy navigation:
 

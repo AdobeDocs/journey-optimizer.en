@@ -56,7 +56,7 @@ Once a dataset has been enabled for lookup personalization, you can use its data
 
 1. Navigate to the helper functions list and add the **datasetLookup** helper function to the code pane.
 
-    ![](assets/aep-data-helper.png)
+    ![datasetLookup helper function added to the code pane of the personalization editor](assets/aep-data-helper.png)
 
 1. This function provides a predefined syntax to allow you to call fields from your Adobe Experience Platform datasets. The syntax is as follows:
 
@@ -83,7 +83,7 @@ Once a dataset has been enabled for lookup personalization, you can use its data
 
     Dataset IDs can be retrieved in Adobe Experience Platform user interface. Learn how to work with datasets in the [Adobe Experience Platform documentation](https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/user-guide#view-datasets){target="_blank"}.
 
-    ![](assets/aep-data-dataset.png)
+    ![Dataset ID in the details pane of a dataset in Adobe Experience Platform](assets/aep-data-dataset.png)
 
     +++
 
@@ -120,7 +120,7 @@ Once a dataset has been enabled for lookup personalization, you can use its data
 
         Field IDs can be retrieved when previewing a dataset in Adobe Experience Platform user interface. Learn how to preview datasets in the [Adobe Experience Platform documentation](https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/user-guide#preview){target="_blank"}.
 
-        ![](assets/aep-data-field.png)
+        ![Schema field Path in the Field properties pane of Adobe Experience Platform](assets/aep-data-field.png)
 
         +++
 
@@ -132,6 +132,6 @@ Once a dataset has been enabled for lookup personalization, you can use its data
 1. Now that your code is ready, you can complete your content as usual, and test it using either simulation method: click **[!UICONTROL Simulate content]** to test content variations with sample input data or AI auto-generation, or click **[!UICONTROL Simulate content]**, then select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown to preview with test profiles. [Learn how to preview and test content](../content-management/preview-test.md)
 
 
-    ![](assets/aep-data-sample.png)
+    ![Personalization editor with a datasetLookup example for boarding time and gate](assets/aep-data-sample.png)
 
 {{$include /help/_includes/do-not-localize/personalization/ai-augmented-aep-data-perso.md}}

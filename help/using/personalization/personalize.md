@@ -74,7 +74,7 @@ This playground provides a simulated environment to write and test personalizati
 
 In the **[!UICONTROL Personalization Editor]** or from the Email Designer toolbar (**[!UICONTROL Add expression]**), **[!UICONTROL Generate Content]** helps you generate new expressions from natural language, explain what existing code does, and fix issues in a selection, then apply the output when it matches your intent.
 
-![](../content-management/assets/ai-perso-generate.png)
+![Generate expression pane with a prompt in the Message personalization editor](../content-management/assets/ai-perso-generate.png)
 
 ➡️ [Learn how to work with Generate content for personalization expressions](../content-management/generative-personalization-expressions.md)
 
@@ -88,7 +88,7 @@ To do so, follow these steps:
 1. Start typing to filter available profile attributes.
 1. Select the attribute you need — it is inserted as a personalization token at the cursor position.
 
-![](assets/inline-profile-attributes.png)
+![Inline autocomplete dropdown of profile attributes in the Title field](assets/inline-profile-attributes.png)
 
 ## Let us dive deeper
 

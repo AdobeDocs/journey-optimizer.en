@@ -51,11 +51,11 @@ Conditional rules are created from the **[!UICONTROL Conditions]** menu within t
 
 * From the Email Designer, when enabling dynamic content for a component in the email body. [Learn how to add dynamic content into emails](dynamic-content.md#emails)
 
-    ![](assets/conditions-access-email.png)
+    ![Email Designer Conditional Content pane with the Apply condition button](assets/conditions-access-email.png)
 
 * In any field where you can add personalization using the [personalization editor](personalization-build-expressions.md).
 
-    ![](assets/conditions-access-editor.png)
+    ![Conditions menu with the Create new button in the personalization editor](assets/conditions-access-editor.png)
 
 ## Create a conditional rule {#create-condition}
 
@@ -77,7 +77,7 @@ The steps to create a conditional rule are as follows:
 
     The steps to combine attributes into the canvas are similar to the segment building experience. For more information on how to work with the rule builder canvas, refer to [this documentation](https://experienceleague.adobe.com/docs/experience-platform/segmentation/ui/segment-builder.html#rule-builder-canvas).
     
-    ![](assets/conditions-create.png)
+    ![Create condition screen with a conditional rule built in the canvas](assets/conditions-create.png)
 
     Attributes are organized into three tabs:
 
@@ -104,7 +104,7 @@ If there are condition rules that you will frequently reuse, you can save them t
 
 1. Give a name and a description (optional) to the rule, then click **[!UICONTROL Add]**.
 
-    ![](assets/conditions-name-description.png)
+    ![Save condition pane for naming a conditional rule in the Edit condition screen](assets/conditions-name-description.png)
 
 1. The conditional rule is saved to the library. You can now use it to create dynamic content into your messages. [Learn how to add dynamic content](dynamic-content.md)
 
@@ -117,7 +117,7 @@ If there are condition rules that you will frequently reuse, you can save them t
 
 You can delete a conditional rule at any time using the ellipsis button.
 
-![](assets/conditions-open.png)
+![Ellipsis menu of a saved condition in the Conditions list](assets/conditions-open.png)
 
 Conditional rules saved to the library cannot be modified. However, you can still use them to create new rules. To do this, open the conditional rule, make the desired changes then save it to the library. [Learn how to save a condition to the library](#save)
 
