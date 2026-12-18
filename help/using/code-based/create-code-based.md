@@ -68,7 +68,7 @@ To add a **code-based experience** activity to a journey, follow these steps:
 
 1. Select **[!UICONTROL Code-based experience]** as the action type.
 
-   ![](assets/code-based-activity-journey.png)
+   ![Code-based experience action on the journey canvas with its configuration pane](assets/code-based-activity-journey.png)
 
     >[!NOTE]
     >
@@ -80,7 +80,7 @@ To add a **code-based experience** activity to a journey, follow these steps:
 
 1. You are directed to the **[!UICONTROL Actions]** tab. From there, select or create the code-based experience configuration to use. [Learn more](code-based-configuration.md)
 
-    ![](assets/code-based-activity-config.png)
+    ![Actions tab with the Code-based experience configuration field](assets/code-based-activity-config.png)
 
     >[!NOTE]
     >
@@ -114,7 +114,7 @@ To start building your **code-based experience** through a campaign, follow the 
 
 1. Select or create the code-based experience configuration to use. [Learn more](code-based-configuration.md)
 
-    ![](assets/code-based-campaign-surface.png)
+    ![Action section of a campaign with the Code-based experience configuration field](assets/code-based-campaign-surface.png)
 
     >[!NOTE]
     >
@@ -144,7 +144,7 @@ To edit the content of your code-based experience, follow the steps below.
 
 1. From the journey activity or the campaign edition screen, select **[!UICONTROL Edit code]**.
 
-    ![](assets/code-based-campaign-edit-code.png)
+    ![Edit code button in the Code-based experience pane of a campaign](assets/code-based-campaign-edit-code.png)
 
     >[!NOTE]
     >
@@ -154,7 +154,7 @@ To edit the content of your code-based experience, follow the steps below.
 
 1. You can switch the authoring mode from HTML to JSON, and vice versa.
 
-    ![](assets/code-based-campaign-code-editor.png)
+    ![Mode drop-down in the personalization editor for switching between HTML and JSON](assets/code-based-campaign-code-editor.png)
 
     >[!CAUTION]
     >
@@ -168,7 +168,7 @@ To edit the content of your code-based experience, follow the steps below.
 
 1. With code-based experiences, you can use the Decisioning feature. Select the **[!UICONTROL Decision policy]** icon from the left bar and click **[!UICONTROL Add decision policy]**. [Learn more](../experience-decisioning/create-decision.md#create-decision)
 
-    ![](assets/code-based-campaign-create-decision.png)
+    ![Decision policy section of the code editor with the Add decision policy button](assets/code-based-campaign-create-decision.png)
 
     <!--![](../experience-decisioning/assets/decision-code-based-create.png)-->
 

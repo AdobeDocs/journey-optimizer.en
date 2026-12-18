@@ -178,7 +178,7 @@ Requests to Adobe Experience Platform API are required to get propositions and s
 
 **Flow Diagram**
 
-![](assets/code-based-client-side-implementation.png)
+![Client-side implementation flow from page load to display notifications](assets/code-based-client-side-implementation.png)
 
 ## Server-side implementation {#server-side-implementation}
 
@@ -343,7 +343,7 @@ Requests to Adobe Experience Platform API are required to get propositions and s
 
 **Flow Diagram**
 
-![](assets/code-based-server-side-implementation.png)
+![Server-side implementation flow from page request to rendered HTML](assets/code-based-server-side-implementation.png)
 
 ## Hybrid implementation {#hybrid-implementation}
 

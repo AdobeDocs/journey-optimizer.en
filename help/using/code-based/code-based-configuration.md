@@ -77,7 +77,7 @@ To create a code-based experience channel configuration, follow these steps:
 
 1. Access the **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]** menu, then click **[!UICONTROL Create channel configuration]**.
 
-    ![](assets/code_config_1.png)
+    ![Channel configurations page with the Create channel configuration button](assets/code_config_1.png)
 
 1. Enter a name and a description (optional) for the configuration.
 
@@ -91,7 +91,7 @@ To create a code-based experience channel configuration, follow these steps:
 
 1. Select the **Code-based experience** channel.
 
-    ![](assets/code_config_2.png)
+    ![Create channel configuration page with Code-based experience selected](assets/code_config_2.png)
 
 1. Select the platform for which the code-based experience will be applied:
 
@@ -105,7 +105,7 @@ To create a code-based experience channel configuration, follow these steps:
 
 1. Choose the format expected by the application for this particular location. This will be used when authoring the code-based experience in campaigns and journeys.
 
-    ![](assets/code_config_4.png)
+    ![Content format selection in the Code-based experience settings](assets/code_config_4.png)
 
 1. Click **[!UICONTROL Submit]** to save your changes.
 
@@ -128,7 +128,7 @@ To define the code-based experience configuration settings for web platforms, fo
 
    * **[!UICONTROL Single page]** - If you want to apply the changes to a single page exclusively, enter a **[!UICONTROL Page URL]**.
 
-      ![](assets/code_config_single_page.png)
+      ![Web section of the Code-based experience settings with Single page selected](assets/code_config_single_page.png)
 
    * **[!UICONTROL Pages matching rule]** - To target multiple URLs matching the same rule, build one or more rules. [Learn more](../web/web-configuration.md#web-page-matching-rule)
 
@@ -136,14 +136,14 @@ To define the code-based experience configuration settings for web platforms, fo
 
        For example, if you want to edit elements that are displayed on all the women product pages of your Luma website, select **[!UICONTROL Domain]** > **[!UICONTROL Starts with]** > `luma` and **[!UICONTROL Page]** > **[!UICONTROL Contains]** > `women`.
 
-       ![](assets/code_config_matching_rules.png)
+       ![Pages matching rule option with a domain and path rule in the Web settings](assets/code_config_matching_rules.png)
 
 1. The following applies for the preview URL:
 
     * If a single page URL is entered, that URL will be used for the preview - no need to enter another URL.
     * If a [pages matching rule](../web/web-configuration.md#web-page-matching-rule) is selected, you must enter a **[!UICONTROL Default authoring and preview URL]** that will be used to preview the experience in a browser. [Learn more](test-code-based.md#preview-on-device)
 
-        ![](assets/code_config_matching_rules_preview.png)
+        ![Default authoring and preview URL field below the pages matching rule](assets/code_config_matching_rules_preview.png)
 
 1. The **[!UICONTROL Location on page]** field specifies the exact destination inside the page you want users to access. It can be a particular section on a page within the site's navigation structure, such as 'hero-banner' or 'product-rail'.
 
@@ -151,7 +151,7 @@ To define the code-based experience configuration settings for web platforms, fo
     >
     >The string or path entered in this field must match the one declared in your app or page implementation. This ensures that the content is delivered to the desired location inside the specified app or page. [Learn more](code-based-surface.md#uri-composition)
 
-    ![](assets/code_config_location_on_page.png)
+    ![Location on page field in the Web section of the settings](assets/code_config_location_on_page.png)
 
 ### Mobile platforms (iOS and Android) {#mobile}
 
@@ -171,7 +171,7 @@ To define the code-based experience configuration settings for mobile platforms,
     
 1. Provide the **[!UICONTROL Location or path inside the app]**. This field specifies the exact destination within the app you want users to access. It can be a particular section or page deep within the app's navigation structure, such as 'hero-banner' or 'product-rail'.
 
-    ![](assets/code_config_3.png)
+    ![iOS and Android sections of the Code-based experience settings](assets/code_config_3.png)
 
 1. Fill in the **[!UICONTROL Preview URL]** field to enable on-device previews. This URL informs the preview service of the specific URL to use when triggering preview on device. [Learn more](test-code-based.md#preview-on-device)
 
@@ -203,7 +203,7 @@ To define the code-based experience configuration settings for other platforms (
 
 1. Enter the **[!UICONTROL Surface URI]**. A surface URI is a unique identifier corresponding to the entity where you want to deliver your experience. [Learn more](code-based-surface.md#surface-uri)
 
-    ![](assets/code_config_5.png)
+    ![Other platform settings with the Surface URI field](assets/code_config_5.png)
 
     >[!CAUTION]
     >
