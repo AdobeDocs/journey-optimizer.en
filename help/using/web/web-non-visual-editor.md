@@ -52,11 +52,11 @@ To author your web experiences with the non-visual editor, follow the steps belo
 
 1. Click **[!UICONTROL Add a modification]** to start editing your web content.
 
-    ![](assets/web-campaign-add-modification-button.png)
+    ![Add a modification button in the Web screen with Visual editor turned off](assets/web-campaign-add-modification-button.png)
 
 1. The non-visual editor displays. You can add your first modification using the left pane.
 
-    ![](assets/web-non-visual-editor.png)
+    ![Add a modification pane of the non-visual editor](assets/web-non-visual-editor.png)
 
 1. In the drop-down list, select the modification type. 
     
@@ -71,13 +71,13 @@ To author your web experiences with the non-visual editor, follow the steps belo
 
 1. Enter your content and **[!UICONTROL Save]** your changes.
 
-    ![](assets/web-non-visual-editor-ex-save.png)
+    ![Save button in the Add a modification pane of the non-visual editor](assets/web-non-visual-editor-ex-save.png)
 
 1. Your first modification displays on top of the **[!UICONTROL Modifications]** pane.
 
     Click the **[!UICONTROL More actions]** button next to your modification and select **[!UICONTROL Info]** to display its details. You can also **[!UICONTROL Delete the modification]** if needed.
 
-    ![](assets/web-non-visual-editor-ex-more.png){width="50%"}
+    ![Info and Delete modification options in a modification's More actions menu](assets/web-non-visual-editor-ex-more.png){width="50%"}
 
     >[!NOTE]
     >
@@ -88,14 +88,14 @@ To author your web experiences with the non-visual editor, follow the steps belo
 
 1. In addition, you can select any element of your website and track the clicks on that element. To enable click tracking, and define the actions to track, click the second icon on the left rail, as shown below:
     
-    ![](assets/web-campaign-click.png){width="50%"}
+    ![Click track pane of the non-visual editor with Add Component button](assets/web-campaign-click.png){width="50%"}
 
     Use the **Add Component** button to select a new action to track. Learn more about click tracking usage in [this section](monitor-web-experiences.md#use-click-tracking).
 
 
 1. Click the arrow on top left of the screen to browse back to the journey or campaign edition screen. You can see the current number of changes and add more modifications.
 
-    ![](assets/web-campaign-modifications.png)
+    ![Web screen of a campaign with the current number of modifications](assets/web-campaign-modifications.png)
 
     You can also switch to the web designer if desired. All your modifications will be preserved.
 

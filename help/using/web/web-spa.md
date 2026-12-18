@@ -74,15 +74,15 @@ Once SPA setup is done in the Adobe Experience Platform Web SDK implementation, 
 
     The view you are currently in is displayed on top left.
 
-    ![](assets/web-designer-view-home.png)
+    ![Current view name displayed at the top left of the web designer](assets/web-designer-view-home.png)
 
 1. Swap to **[!UICONTROL Browse]** mode. [Learn more](web-visual-editor.md#browse-mode)
 
-    ![](assets/web-designer-view-browse.png)
+    ![Browse mode button in the web designer top bar](assets/web-designer-view-browse.png)
 
 1. Navigate between the different pages of the website to discover them all. The view name displayed on top changes when you go through another page.
 
-    ![](assets/web-designer-other-view.png)
+    ![Web designer in Browse mode with the view name changed to blog](assets/web-designer-other-view.png)
 
 ## Apply modifications to other views {#apply-modifications-views}
 
@@ -94,21 +94,21 @@ Once you have added a modification while being in a specific view, you can apply
 
 1. Select the **[!UICONTROL Modifications]** icon to display the corresponding pane on the left.
 
-    ![](assets/web-designer-view-modifications-pane.png)
+    ![Modifications icon and pane on the left of the web designer](assets/web-designer-view-modifications-pane.png)
 
 1. Select any modification and click the **[!UICONTROL More actions]** button next to it. Select **[!UICONTROL Apply to more views]**.
 
-    ![](assets/web-designer-modifications-more-actions.png)
+    ![More actions menu of a modification with Apply to more views option](assets/web-designer-modifications-more-actions.png)
 
 1. Select the views you want to apply your changes to.
 
-    ![](assets/web-designer-modifications-apply-to.png)
+    ![Apply to more views dialog with views selected and Apply button](assets/web-designer-modifications-apply-to.png)
 
 1. Click **[!UICONTROL Apply]**.
 
 1. Swap to **[!UICONTROL Browse]** mode to check the modifications are applied on the desired pages.
 
-    ![](assets/web-designer-modifications-applied-view.png)
+    ![Browse mode showing the modification applied on the yoga view](assets/web-designer-modifications-applied-view.png)
 
 ## How-to video{#video}
 

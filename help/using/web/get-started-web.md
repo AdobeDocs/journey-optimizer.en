@@ -50,7 +50,7 @@ topic_v2:
 
 Through an intuitive visual interface, use the web channel to modify your web properties easily to experiment, optimize and personalize your end-user campaigns.
 
-![](../rn/assets/do-not-localize/web-authoring.gif)
+![Authoring a web page in the web designer, from a new heading to click tracking](../rn/assets/do-not-localize/web-authoring.gif)
  
 If you are already using outbound channels for message delivery, such as email, mobile messages or push notifications, you can leverage the inbound web channel to offer a truly personalized experience that spans across all channels.
 

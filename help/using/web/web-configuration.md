@@ -54,7 +54,7 @@ To create a web channel configuration, follow the steps below.
 
 1. Access the **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]** menu, then click **[!UICONTROL Create channel configuration]**.
 
-    ![](assets/web_config_1.png)
+    ![Channel configurations page with the Create channel configuration button](assets/web_config_1.png)
 
 1. Enter a name and a description (optional) for the configuration.
 
@@ -66,7 +66,7 @@ To create a web channel configuration, follow the steps below.
 
 1. Select the **Web** channel.
 
-    ![](assets/web_config_2.png)
+    ![Select channel field set to Web in the Create channel configuration screen](assets/web_config_2.png)
 
 1. Select **[!UICONTROL Marketing action]**(s) to associate consent policies to the messages using this configuration. All consent policies associated with the marketing action are leveraged in order to respect the preferences of your customers. [Learn more](../action/consent.md#surface-marketing-actions)
 
@@ -106,7 +106,7 @@ For example, you may want to apply the changes to a hero banner across a whole w
 
     For example, if you want to edit elements that are displayed on all the women product pages of your Luma website, select **[!UICONTROL Domain]** > **[!UICONTROL Starts with]** > `luma` and **[!UICONTROL Page]** > **[!UICONTROL Contains]** > `women`.
 
-    ![](assets/web_config_3.png)
+    ![Pages matching rule in the Web settings of a channel configuration](assets/web_config_3.png)
 
 1. If your use case cannot be modeled using one rule, you have the option to add multiple rules. Click **[!UICONTROL Add another page rule]** and repeat the step above.
 
@@ -118,7 +118,7 @@ For example, you may want to apply the changes to a hero banner across a whole w
 
    **[!UICONTROL Exclude]** is useful when one of the pages that match the rule defined should not be targeted. For example, you can target all `luma.com` pages that contain `product`, excluding the following page: `https://luma.com/blogs/productinfo`.
 
-    ![](assets/web_config_4.png)
+    ![Or and Exclude operators between two page rules in the Web settings](assets/web_config_4.png)
 
 1. Enter the **[!UICONTROL Default authoring and preview URL]**. This step ensures that the pages generated or matched by the rule have a designated URL for both content creation and preview purposes.
 
