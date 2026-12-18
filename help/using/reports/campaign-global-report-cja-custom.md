@@ -41,13 +41,13 @@ level_v2:
 
 You can access your Custom channel campaign report by clicking the **[!UICONTROL Reports]** button from your campaign, then selecting **[!UICONTROL View all time report]**. [Learn more](report-gs-cja.md)
 
-![](assets/report-access.png)
+![Reports menu with the View all time report option in a campaign](assets/report-access.png)
 
 >[!ENDSHADEBOX]
 
 ## KPIs {#kpis-custom}
 
-![](assets/kpis-custom.png)
+![KPIs section of the Custom channel campaign report](assets/kpis-custom.png)
 
 The **[!UICONTROL KPIs]** section provides a consolidated view of the operational health and reliability of your custom channel calls.
 
@@ -69,7 +69,7 @@ The **[!UICONTROL KPIs]** section provides a consolidated view of the operationa
 
 ## Custom channel outcomes {#outcomes-custom}
 
-![](assets/outcomes-custom.png)
+![Custom channel outcomes graph and outcome breakdown table](assets/outcomes-custom.png)
 
 The **[!UICONTROL Outcomes]** graph shows the HTTP call KPI trend over the selected time period, with a granularity that depends on the selected time range (per day for a 7-day report, per hour for a 1-day time range, or per minute for a 1-hour time range), while the **[!UICONTROL Outcome breakdown]** table provides a hierarchical breakdown of these HTTP call metrics, from overall metrics per endpoint at the top level, to metrics per custom channel using that endpoint, down to the campaigns and journeys that rely on them at the bottom level.
 
@@ -91,7 +91,7 @@ The **[!UICONTROL Outcomes]** graph shows the HTTP call KPI trend over the selec
 
 ## Latency {#latency-custom}
 
-![](assets/latency-custom.png)
+![Custom channel latency graph and latency breakdown table](assets/latency-custom.png)
 
 The **[!UICONTROL Latency]** graph and tables visualize the trend of latency metrics. These views allow you to track performance patterns, identify peak latency periods, and monitor the impact of optimizations or system changes over time.
 

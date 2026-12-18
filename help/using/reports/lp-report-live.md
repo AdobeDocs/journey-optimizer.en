@@ -55,7 +55,7 @@ Live reports, accessible from the Last 24 hrs tab, display events that took plac
 
 To access your reports, select **[!UICONTROL View Last 24hrs report]** from the advanced menu of your selected landing page.
 
-![](assets/landing_page_report.png)
+![View last 24hrs report option in the advanced menu of a landing page](assets/landing_page_report.png)
 
 The landing page **[!UICONTROL Live report]** is divided into different widgets detailing your delivery's success and errors. Each widget can be resized and deleted if needed. For more information on this refer to this [section](live-report.md).
 

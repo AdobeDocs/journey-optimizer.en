@@ -48,13 +48,13 @@ topic_v2:
 
 You can access your Mobile campaign report by clicking the **[!UICONTROL Reports]** button from your campaign, then selecting **[!UICONTROL View all time report]**. [Learn more](report-gs-cja.md)
 
-![](assets/report-access.png)
+![Reports menu with the View all time report option in a campaign](assets/report-access.png)
 
 >[!ENDSHADEBOX]
 
 ## Delivered vs Click trend {#delivered-click-sms}
 
-![](assets/cja-campaign-sms-delivered.png)
+![Delivered vs Click trend graph of the Mobile campaign report](assets/cja-campaign-sms-delivered.png)
 
 The **[!UICONTROL Delivered vs Click trend]** graph presents a detailed analysis of your profiles' engagement with your emails, offering valuable insights into how profiles interact with your content.
 
@@ -68,7 +68,7 @@ The **[!UICONTROL Delivered vs Click trend]** graph presents a detailed analysis
 
 ## Delivery status {#delivery-status-sms}
 
-![](assets/cja-campaign-sms-status.png)
+![Delivery status donut chart of the Mobile campaign report](assets/cja-campaign-sms-status.png)
 
 The **[!UICONTROL Delivery status]** table offers a detailed account of profile activity related to your Mobile campaigns. This includes metrics on delivered, clicks, and other relevant engagement indicators, offering a comprehensive view of how profiles interact with your Mobile content.
 

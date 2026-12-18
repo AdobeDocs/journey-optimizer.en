@@ -56,17 +56,17 @@ Access to these reporting capabilities depends on the context and product areas:
 
     From the list of existing journeys, you can also select **[!UICONTROL Report]** from the advanced menu of your selected journey. [Learn more about the Journey report](journey-global-report-cja.md)
 
-    ![](assets/gs-cja-report-3.png)
+    ![View report button in the header of a live journey](assets/gs-cja-report-3.png)
 
 * **Campaigns** - If you want to target a campaign, from the **[!UICONTROL Campaigns]** menu, access your campaign and click the **[!UICONTROL Reports]** button then **[!UICONTROL View all time report]**.
 
     From the list of existing campaigns, you can also select **[!UICONTROL Report]** from the advanced menu of your selected campaign. [Learn more about the Campaign report](campaign-global-report-cja.md)
 
-    ![](assets/gs-cja-report-2.png)
+    ![View report button in the Campaign statistics section of a campaign](assets/gs-cja-report-2.png)
 
 * **Global** - If you want to target metrics for all campaigns and journeys within your environment, access the **Overview** report by navigating to the **[!UICONTROL Reports]** menu within the **[!UICONTROL Journey Management]** section. [Learn more about the Overview report](channel-report-cja.md)
 
-    ![](assets/gs-cja-report-1.png)
+    ![Reports menu in the Journey Management section of the left navigation](assets/gs-cja-report-1.png)
 
 >[!IMPORTANT]
 >

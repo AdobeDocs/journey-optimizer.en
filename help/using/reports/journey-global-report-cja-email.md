@@ -63,13 +63,13 @@ topic_v2:
 
 You can access your email journey report by clicking the **[!UICONTROL View report]** button within your journey. [Learn more](report-gs-cja.md)
 
-![](assets/report-access-jo.png)
+![View report button in the top bar of the journey](assets/report-access-jo.png)
 
 >[!ENDSHADEBOX]
 
 ## Delivered vs Click trend {#delivered-click}
 
-![](assets/cja-journey-email-delivered.png)
+![Delivered vs Click Trend line chart of email deliveries and clicks over time](assets/cja-journey-email-delivered.png)
 
 The **[!UICONTROL Delivered vs Click trend]** graph presents a detailed analysis of your profiles' engagement with your emails, offering valuable insights into how various domains interact with your content.
 
@@ -83,7 +83,7 @@ The **[!UICONTROL Delivered vs Click trend]** graph presents a detailed analysis
 
 ## Delivery status {#delivery-status}
 
-![](assets/cja-journey-email-delivery-stat.png)
+![Delivery Status donut chart for emails in the journey report](assets/cja-journey-email-delivery-stat.png)
 
 The **[!UICONTROL Delivery status]** graph lets you see how your emails are performing at a glance. Track key metrics like deliveries and bounces, giving you a quick understanding of your email journey's efficiency.
 
@@ -101,7 +101,7 @@ The **[!UICONTROL Delivery status]** graph lets you see how your emails are perf
 
 ## Sending Statistics {#email-sending-statistics}
 
-![](assets/cja-journey-email-sending-stat.png)
+![Sending Statistics table for emails in the journey report](assets/cja-journey-email-sending-stat.png)
 
 The **[!UICONTROL Sending Statistics]** table provides a clear view of how your emails are performing within your journeys. It tracks key metrics like delivery rates and interactions, giving you valuable insights to optimize your email strategy for better reach and engagement.
 
@@ -125,7 +125,7 @@ The **[!UICONTROL Sending Statistics]** table provides a clear view of how your 
 
 ## Tracking statistics {#email-tracking}
 
-![](assets/cja-journey-email-track-stat.png)
+![Tracking statistics table for emails in the journey report](assets/cja-journey-email-track-stat.png)
 
 The **[!UICONTROL Email - Tracking statistics]** table offers a detailed account of profile activity related to emails included in your journey. This includes metrics on opens, clicks, and other relevant engagement indicators, offering a comprehensive view of how profiles interact with your email content.
 
@@ -155,7 +155,7 @@ The **[!UICONTROL Email - Tracking statistics]** table offers a detailed account
 
 ## Email domains {#email-domains}
 
-![](assets/cja-email-email-domains.png)
+![Email Domains table of email performance by recipient domain](assets/cja-email-email-domains.png)
 
 The **[!UICONTROL Email Domains]** table offers an in-depth breakdown of emails categorized by domain, providing extensive insights into the performance metrics of your email journeys. This comprehensive analysis enables you to understand the behavior of different domains in response to your email content.
 
@@ -179,7 +179,7 @@ The **[!UICONTROL Email Domains]** table offers an in-depth breakdown of emails 
 
 ## Tracked labels {#track-link-label}
 
-![](assets/cja-journey-tracked-link-labels.png)
+![Tracked Labels table of the most clicked link labels in emails](assets/cja-journey-tracked-link-labels.png)
 
 The **[!UICONTROL Tracked labels]** table offers a comprehensive overview of the link labels within your emails, highlighting those that generate the highest visitor traffic. This feature empowers you to identify and prioritize the most popular links.
 
@@ -194,7 +194,7 @@ The **[!UICONTROL Tracked labels]** table offers a comprehensive overview of the
 
 ## Tracked link URLs {#track-link-url}
 
-![](assets/cja-journey-tracked-link-urls.png)
+![Tracked Link Urls table of the most clicked URLs in emails](assets/cja-journey-tracked-link-urls.png)
 
 The **[!UICONTROL Tracked link URLs]** table provides a comprehensive overview of the URLs within your email that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your emails.
 
@@ -210,7 +210,7 @@ The **[!UICONTROL Tracked link URLs]** table provides a comprehensive overview o
 
 ## Email subjects {#email-subject}
 
-![](assets/cja-email-subject.png)
+![Email Subjects table of open rates by email subject](assets/cja-email-subject.png)
 
 The **[!UICONTROL Email subjects]** table presents a thorough overview of email subjects that have attracted the highest visitor traffic. This resource offers valuable insights into audience engagement dynamics.
 
@@ -223,7 +223,7 @@ The **[!UICONTROL Email subjects]** table presents a thorough overview of email 
 
 ## Bounce reasons {#email-bounce-reasons}
 
-![](assets/cja-journey-email-bounce.png)
+![Bounce Reasons table listing the reasons emails bounced](assets/cja-journey-email-bounce.png)
 
 The **[!UICONTROL Bounce Reasons]** table compiles the available data related to bounced messages, providing detailed insights into the specific reasons behind email bounces.
 
@@ -231,7 +231,7 @@ For more information on bounces, refer to the [Suppression list](../reports/supp
 
 ## Excluded reasons {#email-excluded}
 
-![](assets/cja-journey-email-excluded.png)
+![Excluded Reasons table of profile exclusion reasons for emails](assets/cja-journey-email-excluded.png)
 
 The **[!UICONTROL Excluded reasons]** table presents a comprehensive view of the different factors that resulted in the exclusion of user profiles from the targeted audience, resulting in the message not being received.
 

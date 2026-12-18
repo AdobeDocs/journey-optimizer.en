@@ -50,13 +50,13 @@ topic_v2:
 
 You can access your Campaign report by clicking the **[!UICONTROL Reports]** button from your campaign, then selecting **[!UICONTROL View all time report]**. [Learn more](report-gs-cja.md)
 
-![](assets/report-access.png)
+![View all time report option in the Reports menu of a campaign](assets/report-access.png)
 
 >[!ENDSHADEBOX]
 
 ## Campaign KPIs {#campaign-kpis}
 
-![](assets/cja-email-kpis.png)
+![Campaign KPIs panel in the Campaign report](assets/cja-email-kpis.png)
 
 The **[!UICONTROL Campaign]** Key Performance Indicators (KPIs) function as an all-encompassing dashboard, delivering an analysis of essential metrics associated with your campaign. This encompasses details such as the count of clicks and number of delivered messages, offering a comprehensive insight into your campaign's effectiveness and level of engagement.
 
@@ -79,7 +79,7 @@ The KPIs will vary based on the channels used in your campaign.
 
 ### Campaign overview {#delivery-global}
 
-![](assets/cja-campaign-overview.png)
+![Campaign overview table in the Campaign report](assets/cja-campaign-overview.png)
 
 The **[!UICONTROL Campaign overview]** table serves as a comprehensive dashboard, offering a detailed breakdown of key metrics related to your campaign. This includes essential information such as the number of profiles and the actions delivered, providing a thorough understanding of your campaign's performance and engagement.
 
@@ -115,7 +115,7 @@ Note that metrics will vary based on the channels used in your campaign.
 
 ### Campaign funnel results {#campaign-funnel}
 
-![](assets/cja-campaign-funnel.png)
+![Campaign funnel results chart from delivered to clicks](assets/cja-campaign-funnel.png)
 
 The **[!UICONTROL Campaign funnel results]** graph presents a detailed analysis of your profiles' engagement with your messages, offering valuable insights into how various profiles interacted with your content.
 
@@ -128,7 +128,7 @@ The **[!UICONTROL Campaign funnel results]** graph presents a detailed analysis 
 
 ### Tracked link label {#campaign-track}
 
-![](assets/cja-campaign-tracked-link.png)
+![Tracked link label table in the Campaign report](assets/cja-campaign-tracked-link.png)
 
 The **[!UICONTROL Tracked link label]** table offers essential insights into your visitors' engagement with the URLs included in your messages, providing valuable information about which links attract the most interaction.
 
@@ -142,7 +142,7 @@ The **[!UICONTROL Tracked link label]** table offers essential insights into you
 
 ## Targeting overview {#targeting}
 
-![](assets/cja-journey-targeting-overview.png)
+![Targeting overview table in the Campaign report](assets/cja-journey-targeting-overview.png)
 
 If you set up **[!UICONTROL Targeting rules]** for your content, the **[!UICONTROL Targeting overview]** table provides a detailed view of key engagement metrics, showing how the targeted profiles for each rule interacted with your content.
 

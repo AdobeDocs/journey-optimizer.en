@@ -48,13 +48,13 @@ topic_v2:
 
 You can access your Direct mail campaign report by clicking the **[!UICONTROL Reports]** button from your campaign, then selecting **[!UICONTROL View all time report]**. [Learn more](report-gs-cja.md)
 
-![](assets/report-access.png)
+![Reports menu with the View all time report option in a campaign](assets/report-access.png)
 
 >[!ENDSHADEBOX]
 
 ## Sending Statistics {#sending-statistics-directmail}
 
-![](assets/cja-direct-sending-stat.png)
+![Sending Statistics table of the Direct mail campaign report](assets/cja-direct-sending-stat.png)
 
 The **[!UICONTROL Sending Statistics]** table provides a comprehensive summary of essential data regarding your direct mail campaigns. It details key metrics such as the size of the targeted audience and number of direct mail successfully delivered, offering valuable insights into the effectiveness and reach of your direct mail messages.
 
@@ -76,7 +76,7 @@ The **[!UICONTROL Sending Statistics]** table provides a comprehensive summary o
 
 ## Delivery status {#delivery-status-directmail}
 
-![](assets/cja-direct-delivery-status.png)
+![Delivery status donut chart of the Direct mail campaign report](assets/cja-direct-delivery-status.png)
 
 The **[!UICONTROL Delivery status]** graph provides a comprehensive view of data related to sent direct mail messages in your campaign, offering insights into key metrics such as delivered and errors. This enables a detailed analysis of the direct mail messages sending process, providing valuable information on the efficiency and performance of your campaigns.
 
@@ -96,7 +96,7 @@ The **[!UICONTROL Error Reasons]** table allows you to identify the specific err
 
 ## Excluded reasons {#exclude-reasons-directmail}
 
-![](assets/cja-direct-excluded.png)
+![Excluded Reasons table of the Direct mail campaign report](assets/cja-direct-excluded.png)
 
 The **[!UICONTROL Exclude Reasons]** table visually depicts the diverse factors that led to the exclusion of user profiles from the targeted audience, preventing them from receiving your direct mail messages.
 
