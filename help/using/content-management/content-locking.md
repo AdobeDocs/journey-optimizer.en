@@ -109,7 +109,7 @@ You can enable content locking for an email template directly in the Email Desig
     * **[!UICONTROL Content locking]**: Lock specific sections of content within the template. By default, all structures and components become editable. You can then selectively lock individual elements.
     * **[!UICONTROL Read only]**: Lock the entire content of the template, preventing any modifications.
 
-    ![](assets/template-lock-enable.png)
+    ![Governance option with Content locking mode in the Body pane of the Email Designer](assets/template-lock-enable.png)
 
 1. If you selected the **[!UICONTROL Content locking]** mode, you can further define how users can interact with the template. Toggle on the **[!UICONTROL Enable content addition]** option and choose one of the following:
 
@@ -126,7 +126,7 @@ You can enable content locking for an email template directly in the Email Desig
 
 You can adjust the **[!UICONTROL Governance]** settings at any time when designing your template by selecting the template body. To do this, click the **[!UICONTROL Body]** link in the navigation rail located at the top of the right-hand side pane.
 
-![](assets/template-lock-body.png)
+![Body link in the navigation rail at the top of the right pane in the Email Designer](assets/template-lock-body.png)
 
 ### Lock structures {#lock-structures}
 
@@ -141,7 +141,7 @@ To lock a structure within your template:
 
 1. In the **[!UICONTROL Lock type]** drop-down list, choose **[!UICONTROL Locked]**.
 
-    ![](assets/template-lock-structure.png)
+    ![Content locking section for a structure with Lock type set to Locked](assets/template-lock-structure.png)
 
     >[!NOTE]
     >
@@ -155,7 +155,7 @@ After locking a structure, no further content components or fragments can be dup
 
 1. In the **[!UICONTROL Lock type]** drop-down list, choose **[!UICONTROL Editable]**. To allow content editing while locking styles, select **[!UICONTROL Editable content only]**. [Learn how to lock components](#lock-components)
 
-    ![](assets/template-lock-editable-component.png)
+    ![Lock type drop-down list with Editable selected for a component with specific locking](assets/template-lock-editable-component.png)
 
 ### Lock components {#lock-components}
 
@@ -170,7 +170,7 @@ To lock a specific component within a structure:
 
 1. From the **[!UICONTROL Lock type]** drop-down list, select your preferred locking option:
 
-    ![](assets/template-lock-component.png)
+    ![Lock type drop-down list for choosing the locking option of a component](assets/template-lock-component.png)
     
     * **[!UICONTROL Editable content only]**: Lock the component's styles but allow content editing.
     * **[!UICONTROL Locked]**: Fully lock both the content and styles of the component.
@@ -187,7 +187,7 @@ To easily identify locked structures and components within your template, use th
 
 In the example below, governance is enabled for the template body. *Structure 2* is locked with *Component 1* editable, while *Structure 3* is entirely locked.
 
-![](assets/template-lock-navigation.png)
+![Navigation tree showing locked and editable structures and components in the Email Designer](assets/template-lock-navigation.png)
 
 ## Use templates with locked content {#use}
 
@@ -202,7 +202,7 @@ Depending on the type of locking applied to the template, you can perform differ
 
 For example, in the template below, all areas are editable except for the top image, which has been locked, meaning that you cannot edit or remove it.
 
-![](assets/template-lock-highlight.png)
+![Highlight editable areas option and locked content message in the Email Designer](assets/template-lock-highlight.png)
 
 Detailed information on the different types of locking that can be applied is available in these sections:
 
@@ -213,11 +213,11 @@ Here are some examples of email editions and the associated content locking conf
 
 | Content locking type | Template configuration | Email edition |
 | ------- | ------- | ------- |
-| Read-only content template | ![](assets/locking-sample-read-only-conf.png){zoomable="yes"} | ![](assets/locking-sample-read-only.png){zoomable="yes"} |
-| Full content is editable but users cannot add any structure or component | ![](assets/locking-sample-no-addition-conf.png){zoomable="yes"} | ![](assets/locking-sample-no-addition.png){zoomable="yes"} |
-| Locked structure that cannot be deleted | ![](assets/locking-sample-structure-locked-conf.png){zoomable="yes"} | ![](assets/locking-sample-structure-locked.png){zoomable="yes"} |
-| Component with locked styles and that cannot be deleted. Users can only modify the content. | ![](assets/locking-sample-content-only-conf.png){zoomable="yes"} | ![](assets/locking-sample-content-only.png){zoomable="yes"} |
-| Editable component within a locked structure.| ![](assets/locking-sample-editable-component-conf.png){zoomable="yes"} | ![](assets/locking-sample-editable-component.png){zoomable="yes"} |
+| Read-only content template | ![Governance option set to Read only mode in the Body pane of the template](assets/locking-sample-read-only-conf.png){zoomable="yes"} | ![Read only message in the Body pane when editing an email from the template](assets/locking-sample-read-only.png){zoomable="yes"} |
+| Full content is editable but users cannot add any structure or component | ![Governance option with Content locking mode and Enable content addition switched off](assets/locking-sample-no-addition-conf.png){zoomable="yes"} | ![Governance enabled message in the Body pane when editing an email from the template](assets/locking-sample-no-addition.png){zoomable="yes"} |
+| Locked structure that cannot be deleted | ![Content locking section of a locked Image component with Allow delete switched off](assets/locking-sample-structure-locked-conf.png){zoomable="yes"} | ![Lock design & content message for a locked Image component in the Email Designer](assets/locking-sample-structure-locked.png){zoomable="yes"} |
+| Component with locked styles and that cannot be deleted. Users can only modify the content. | ![Lock type set to Editable content only for a Text component with specific locking](assets/locking-sample-content-only-conf.png){zoomable="yes"} | ![Editable content only message in the Body pane for a Text component of the email](assets/locking-sample-content-only.png){zoomable="yes"} |
+| Editable component within a locked structure.| ![Lock type set to Editable for a Text component with specific locking](assets/locking-sample-editable-component-conf.png){zoomable="yes"} | ![Highlight editable areas option switched on in the Email Designer](assets/locking-sample-editable-component.png){zoomable="yes"} |
 
 ## How-to video {#video}
 

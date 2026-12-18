@@ -47,7 +47,7 @@ You can also send test deliveries of your email messages to specific recipients 
 
 All these actions can be performed using the **[!UICONTROL Simulate content]** button, which is accessible from the edit content screen of your message, or from the email and web designers for the email and web channels. Click **[!UICONTROL Simulate content]** to test content variations using sample input data. To preview with test profiles, select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown. You can send proofs and check email rendering with either method.
 
-![](../email/assets/email-preview-button.png)
+![Simulate Content button in the top bar of the Edit Content screen](../email/assets/email-preview-button.png)
 
 >[!IMPORTANT]
 >

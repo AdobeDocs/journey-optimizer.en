@@ -54,7 +54,7 @@ By leveraging customizable fragments, you can efficiently manage and personalize
 
 Both visual and expression fragments can be marked as customizable. For detailed instructions on how to proceed with each type of fragment, refer to the sections below.
 
-![](../content-management/assets/do-not-localize/gif-fragments.gif)
+![Walkthrough of making fields editable in a fragment](../content-management/assets/do-not-localize/gif-fragments.gif)
 
 ## Add editable fields to visual fragments {#visual}
 
@@ -74,13 +74,13 @@ To make portions of a visual fragment editable, follow these steps:
 
     In the example below, we allow the editing of the "Click here" button URL.
 
-    ![](assets/fragment-param-enable.png)
+    ![Editable fields tab of the Button component with Enable edition turned on](assets/fragment-param-enable.png)
 
 1. Click the **Overview** to check all the editable fields and their default values.
 
     In this example, the button URL field displays with the default value defined in the component. This value will be customizable by users after they have added the fragment to their content.
 
-    ![](assets/fragment-param-preview.png)
+    ![Editable fields dialog previewing the default URL of the Button component](assets/fragment-param-preview.png)
 
 1. When ready, save your changes to update the fragment.
 
@@ -117,13 +117,13 @@ However, if you created fragments and defined editable fields before the rich-te
 
 * A compatibility warning is displayed in the fragment editor.
 
-    ![](assets/fragment-custom-compatibility.png){width="100%"}
+    ![Compatibility warning with Enable button in the fragment editor](assets/fragment-custom-compatibility.png){width="100%"}
 
     To unlock rich-text mode for these editable fields when using the fragment in an email, click the **Enable** button and save the fragment.
 
 * Once you have added the fragment to an email, a compatibility warning is also displayed when selecting the fragment in the Email Designer.
 
-    ![](assets/email-fragment-custom-compatibility.png)
+    ![Fragment pane of the Email Designer with a compatibility warning](assets/email-fragment-custom-compatibility.png)
 
     To upgrade the fragment to rich-text mode, use the **Open fragment** button to access the fragment editor and click the **Enable** button and save the fragment.
 
@@ -151,7 +151,7 @@ The elements below can become editable fields in an HTML component:
 
 For example, in the code below, each element highlighted in red can become a property:
 
-![](assets/fragment-html.png){width="70%"}
+![HTML code of a fragment with style values that can become editable properties](assets/fragment-html.png){width="70%"}
 
 +++
 
@@ -159,13 +159,13 @@ To declare a variable and use it in your fragment, follow these steps:
 
 1. Open your expression fragment, then edit its content in the personalization editor. 
 
-    ![](assets/fragment-html-edit.png)
+    ![Show the source code button in the toolbar of an HTML component](assets/fragment-html-edit.png)
 
     For HTML components, select the component in the fragment and click the **Show the source code** button. 
 
 1. Declare the variable you want users to edit. Navigate to the **Helper functions** menu in the left navigation pane and add the **inline** helper function. The syntax to declare and call the variable is automatically added in your content.
     
-    ![](assets/fragment-add-helper.png)
+    ![Inline helper function in the Helper functions menu of the personalization editor](assets/fragment-add-helper.png)
 
 1. Replace `"name"` with a unique ID to identify the editable field.
 
@@ -184,7 +184,7 @@ To declare a variable and use it in your fragment, follow these steps:
 
 1. Use the `{{{name}}}` syntax in your code at every place where you want to display the value of the editable field. Replace `name` with the unique ID of the field defined earlier.
 
-    ![](assets/fragment-call-variable.png)
+    ![Editable field variable called in the code of an expression fragment](assets/fragment-call-variable.png)
 
 1. Save and publish your fragment.
 
@@ -208,11 +208,11 @@ To do so:
 
 1. Add the ``{{{sport}}}`` syntax in the fragment content where you want to display the variable value, i.e. "sports" by default, or the value chosen by users.
 
-    ![](assets/fragment-expression-custom.png)
+    ![Expression fragment with a sport variable declared and displayed in its content](assets/fragment-expression-custom.png)
 
 1. When adding the expression fragment to their content, users can change the variable's value with their choice directly from the expression editor. [Learn how to customize editable fields in an expression fragment](../personalization/use-expression-fragments.md#customize-fields)
 
-    ![](assets/fragment-expression-use.png)
+    ![Expression editor with a fragment added and a custom value for its variable](assets/fragment-expression-use.png)
 
 <!--
 ## Add rich text to a customizable fragment {#rich-text}

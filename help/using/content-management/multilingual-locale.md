@@ -47,10 +47,10 @@ When configuring your language settings, as described in the [Create your langua
 
 1. From the **[!UICONTROL Locale dictionary]** tab, click **[!UICONTROL Add locale]**.
 
-    ![](assets/locale_1.png)
+    ![Add locale button in the Locale Dictionary tab of the Translations page](assets/locale_1.png)
 
 1. Select your Locale code from the **[!UICONTROL Language]** list and the associated **[!UICONTROL Region]**.
 
 1. Click **[!UICONTROL Save]** to create your Locale.
 
-    ![](assets/locale_2.png)
+    ![Save button on the Add locale page with a language and region selected](assets/locale_2.png)

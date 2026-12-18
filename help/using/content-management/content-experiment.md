@@ -60,7 +60,7 @@ topic_v2:
 
 The Journey Optimizer Content Experiment enables you to define multiple delivery treatments in order to measure which one performs best for your target audience. You can choose to vary the delivery content or subject. The audience of interest is randomly allocated to each treatment to determine which one works best in terms of the specified metric.
 
-![](../rn/assets/do-not-localize/experiment.gif)
+![Content experiment setup in a campaign with two treatments and a holdout group](../rn/assets/do-not-localize/experiment.gif)
 
 In the example below, the delivery target has been split into two groups, each representing 45% of the targeted population, and a holdout group of 10%, who will not receive the delivery.
 
@@ -71,7 +71,7 @@ Each person in the targeted audience will receive one version of an email, with 
 
 The goal here is to see if recipients will interact with the email depending on the received experiment. We therefore will choose **[!UICONTROL Email Opens]** as the primary goal metric in this Content Experiment.
 
-![](assets/content_experiment.png)
+![Content experiment flow from random assignment to two treatments and a holdout group](assets/content_experiment.png)
 
 ➡️ Learn how to use content experiments to compare decisions with the code-based experience channel in [this use case](../experience-decisioning/experience-decisioning-uc.md).
 
@@ -83,7 +83,7 @@ The goal here is to see if recipients will interact with the email depending on 
 
     For this treatment, we will specify the special offer directly in the subject line and add personalization.
 
-    ![](assets/content_experiment_5.png)
+    ![Subject line field with the offer and personalization in the campaign Content tab](assets/content_experiment_5.png)
 
 1. Create or import your original content and personalize it as needed.
 
@@ -119,13 +119,13 @@ For your content experiment, you can choose between three types of experiment:
 
 1. When your message is personalized, from the **[!UICONTROL Actions]** tab, click **[!UICONTROL Create experiment]** to start configuring your content experiment.
 
-    ![](assets/content_experiment_3.png)
+    ![Create experiment button in the Optimization section of the Actions tab](assets/content_experiment_3.png)
 
 1. Select the **[!UICONTROL Success metric]** you want to set for your experiment.
 
     For this example, select **[!UICONTROL Email open]** to test if profiles open their emails if the promo code is in the subject line.
 
-    ![](assets/content_experiment_11.png)
+    ![Success metric field with Email Opens selected in the Create experiment dialog](assets/content_experiment_11.png)
 
 1. When setting up an experiment using the In-app or Web channel and choosing the **[!UICONTROL Inbound Clicks]**, **[!UICONTROL Unique Inbound Clicks]**, **[!UICONTROL Page Views]**, or **[!UICONTROL Unique Page Views]** metrics, the **[!UICONTROL Dimensions]** field enables you to precisely track and monitor clicks and views on specific pages.
 
@@ -133,7 +133,7 @@ For your content experiment, you can choose between three types of experiment:
 
 1. Click **[!UICONTROL Add treatment]** to create as many new treatment as needed.
 
-    ![](assets/content_experiment_8.png)
+    ![Add treatment button in the Audience distribution section of the Create experiment dialog](assets/content_experiment_8.png)
 
     >[!CAUTION]
     >
@@ -151,7 +151,7 @@ For your content experiment, you can choose between three types of experiment:
     >
     >When a holdout group is used in an action for content experimentation, the holdout assignment only applies to that specific action. After the action is completed, profiles in the holdout group will continue down the journey path and can receive messages from other actions. Therefore, ensure that any subsequent messages do not rely on the receipt of a message by a profile that might be in a holdout group. If they do, you may need to remove the holdout assignment.
 
-    ![](assets/content_experiment_12.png)
+    ![Holdout toggle switched on with a 10% holdout in the Create experiment dialog](assets/content_experiment_12.png)
 
 1. You can then choose to allocate a precise percentage to each **[!UICONTROL Treatment]** or simply switch on the **[!UICONTROL Distribute evenly]** toggle bar.
 
@@ -159,7 +159,7 @@ For your content experiment, you can choose between three types of experiment:
 
 1. Enable the auto-scale experiment to automatically roll out the winning variation of your experiment. [Learn more on how to scale the winner](#scale-winner)
 
-    ![](assets/content_experiment_14.png)
+    ![Auto scale toggle in the Auto scale experiment section of the Create experiment dialog](assets/content_experiment_14.png)
 
 1. Click **[!UICONTROL Create]** when your configuration is set.
 
@@ -174,21 +174,21 @@ Note that Multi-armed bandit experiment is only available with the following:
 
 1. When your message is personalized, from the **[!UICONTROL Actions]** tab, click **[!UICONTROL Create experiment]** to start configuring your content experiment.
 
-    ![](assets/content_experiment_3.png)
+    ![Create experiment button in the Optimization section of the Actions tab](assets/content_experiment_3.png)
 
 1. Select the **[!UICONTROL Success metric]** you want to set for your experiment.
 
     For this example, select **[!UICONTROL Email open]** to test if profiles open their emails if the promo code is in the subject line.
 
-    ![](assets/content_experiment_11.png)
+    ![Success metric field with Email Opens selected in the Create experiment dialog](assets/content_experiment_11.png)
 
 1. If you created an API-triggered campaign, select **[!UICONTROL Multi-armed bandit]** from the **[!UICONTROL Experiment type]** drop-down.
 
-    ![](assets/content-experiment-mab-1.png)
+    ![Experiment type field set to Multi-armed Bandit in the Create experiment dialog](assets/content-experiment-mab-1.png)
 
 1. Click **[!UICONTROL Add treatment]** to create as many new treatment as needed.
 
-    ![](assets/content-experiment-mab-2.png)
+    ![Add treatment button in the Treatments section of the Create experiment dialog](assets/content-experiment-mab-2.png)
 
 1. Change the **[!UICONTROL Title]** of your treatment to better differentiate them.
 
@@ -200,7 +200,7 @@ Note that Multi-armed bandit experiment is only available with the following:
     >
     >When a holdout group is used in an action for content experimentation, the holdout assignment only applies to that specific action. After the action is completed, profiles in the holdout group will continue down the journey path and can receive messages from other actions. Therefore, ensure that any subsequent messages do not rely on the receipt of a message by a profile that might be in a holdout group. If they do, you may need to remove the holdout assignment.
 
-    ![](assets/content-experiment-mab-3.png)
+    ![Holdout toggle switched on in the Treatments section of the Create experiment dialog](assets/content-experiment-mab-3.png)
 
 >[!TAB Bring your own Multi-armed bandit]
 
@@ -213,21 +213,21 @@ Note that Bring your own Multi-armed bandit experiment is only available with th
 
 1. When your message is personalized, from the **[!UICONTROL Actions]** tab, click **[!UICONTROL Create experiment]** to start configuring your content experiment.
 
-    ![](assets/content_experiment_3.png)
+    ![Create experiment button in the Optimization section of the Actions tab](assets/content_experiment_3.png)
 
 1. Select the **[!UICONTROL Success metric]** you want to set for your experiment.
 
     For this example, select **[!UICONTROL Email open]** to test if profiles open their emails if the promo code is in the subject line.
 
-    ![](assets/content_experiment_11.png)
+    ![Success metric field with Email Opens selected in the Create experiment dialog](assets/content_experiment_11.png)
 
 1. If you created an API-triggered campaign, select **[!UICONTROL Bring your own Multi-armed bandit]** from the **[!UICONTROL Experiment type]** drop-down.
 
-    ![](assets/content-experiment-mab-4.png)
+    ![Experiment type drop-down list in the Create experiment dialog](assets/content-experiment-mab-4.png)
 
 1. Click **[!UICONTROL Add treatment]** to create as many new treatment as needed.
 
-    ![](assets/content-experiment-mab-5.png)
+    ![Add treatment button in the Treatments section of the Create experiment dialog](assets/content-experiment-mab-5.png)
 
 1. Change the **[!UICONTROL Title]** of your treatment to better differentiate them.
 
@@ -239,7 +239,7 @@ Note that Bring your own Multi-armed bandit experiment is only available with th
     >
     >When a holdout group is used in an action for content experimentation, the holdout assignment only applies to that specific action. After the action is completed, profiles in the holdout group will continue down the journey path and can receive messages from other actions. Therefore, ensure that any subsequent messages do not rely on the receipt of a message by a profile that might be in a holdout group. If they do, you may need to remove the holdout assignment.
 
-    ![](assets/content-experiment-mab-6.png)
+    ![Holdout toggle switched on in the Treatments section of the Create experiment dialog](assets/content-experiment-mab-6.png)
 
 >[!ENDTABS]
 
@@ -249,15 +249,15 @@ Note that Bring your own Multi-armed bandit experiment is only available with th
 
     Here, we choose to not specify the offer in the **[!UICONTROL Subject line]**.
 
-    ![](assets/content_experiment_18.png)
+    ![Subject line field for Treatment B in the campaign Content tab](assets/content_experiment_18.png)
 
 1. Click **[!UICONTROL Edit email body]** to further personalize your treatment B.
 
-    ![](assets/content_experiment_9.png)
+    ![Edit email body button in the Body section of the campaign Content tab](assets/content_experiment_9.png)
 
 1. If needed, from the **[!UICONTROL Action]** tab, access the **[!UICONTROL Experiment settings]** menu to change your treatments configuration.
 
-    ![](assets/content_experiment_19.png)
+    ![Experiment settings button in the Optimization section of the Actions tab](assets/content_experiment_19.png)
 
 1. Once your message content has been defined, use either simulation method to control the rendering of your delivery and check personalization settings: 
 
@@ -295,7 +295,7 @@ To enable auto-scale in your experiments:
 
 1. Enable the auto-scale option when setting up your experiment.
 
-    ![](assets/scale-winner-1.png)
+    ![Auto scale toggle in the Auto scale experiment section of the Experiment settings dialog](assets/scale-winner-1.png)
 
 1. Select when the winner should be scaled:
 
@@ -304,7 +304,7 @@ To enable auto-scale in your experiments:
     
     The auto-scale time must be scheduled before the experiment's end date. If it is set for a time after the end date, a validation warning will appear, and the campaign or journey will not be published.
 
-    ![](assets/scale-winner-2.png)
+    ![Auto scale winner treatment options in the Experiment settings dialog](assets/scale-winner-2.png)
 
 1. Choose the fallback behavior if no winner is found by scale time:
 
@@ -329,15 +329,15 @@ To manually scale the winner of your experiments:
     
     Review the results in the **[!UICONTROL Content Experiment]** menu to identify the top-performing treatment.
 
-    ![](assets/scale-winner-jo.png)
+    ![Scale treatment button in the Experiment section of a journey channel activity pane](assets/scale-winner-jo.png)
 
 1. Click **[!UICONTROL Scale treatment]** to push the winning treatment to the rest of your audience.
 
-    ![](assets/scale-winner-campaign.png)
+    ![Scale treatment button in the Content experiment section of a live campaign](assets/scale-winner-campaign.png)
 
 1. Select the treatment you want to scale from the drop-down menu and click **[!UICONTROL Scale]**.
 
-    ![](assets/scale-winner-3.png)
+    ![Select a treatment to scale drop-down list in the Scale treatment dialog](assets/scale-winner-3.png)
 
 Note that scaling the treatment may take up to one hour. You will receive a notification once the manual scaling process is finished.
 

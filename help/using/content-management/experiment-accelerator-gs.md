@@ -47,7 +47,7 @@ topic_v2:
 >
 >**Journey Optimizer Experimentation Accelerator** requires a paid license for customers and integrates seamlessly with either Adobe Target or Adobe Journey Optimizer.
 
-![](../rn/assets/do-not-localize/experimentation-accelerator.gif)
+![Walkthrough of the Experimentation Accelerator from the experiments list to experiment details](../rn/assets/do-not-localize/experimentation-accelerator.gif)
 
 The **Journey Optimizer Experimentation Accelerator** is a powerful tool designed to streamline and enhance the experimentation process. By integrating with Adobe Target and Adobe Journey Optimizer, it provides a centralized platform for managing, analyzing, and optimizing experiments. Leveraging AI-driven insights and adaptive testing, the Journey Optimizer Experimentation Accelerator empowers you to make data-driven decisions, improve marketing strategies, and drive measurable results.
 

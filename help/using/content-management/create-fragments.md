@@ -70,7 +70,7 @@ To create a fragment, follow the steps below.
 
 1. Select **[!UICONTROL Create fragment]** and fill in the fragment name and description (if needed).
 
-    ![](assets/fragment-details.png)
+    ![Create fragment screen with Visual fragment type selected](assets/fragment-details.png)
 
 1. Select or create Adobe Experience Platform tags from the **[!UICONTROL Tags]** field to categorize your fragment for improved search. [Learn how to work with Unified Tags](../start/search-filter-categorize.md#tags)
 
@@ -82,7 +82,7 @@ To create a fragment, follow the steps below.
 
 1. If you are creating an expression fragment, select the type of code you want to use: **[!UICONTROL HTML]**, **[!UICONTROL JSON]** or **[!UICONTROL Text]**.
 
-    ![](assets/fragment-expression-type.png)
+    ![Type dropdown for an expression fragment on the Create fragment screen](assets/fragment-expression-type.png)
 
 1. To assign custom or core data usage labels to the fragment, click the **[!UICONTROL Manage access]** button in the upper section of the screen. [Learn more about Object Level Access Control (OLAC)](../administration/object-based-access.md).
 
@@ -100,11 +100,11 @@ After you have configured the fragment's properties, the Email Designer or the p
 
 * For visual fragments, edit your content as needed, the same way you would do for any email inside a journey or a campaign. [Learn more](../email/get-started-email-design.md) 
 
-    ![](assets/fragment-designer.png)
+    ![Email Designer with a visual fragment open for editing](assets/fragment-designer.png)
 
     To quickly apply a specific styling that fits your brand and design, you can apply a [theme](../email/apply-email-themes.md) to your fragment.
 
-    ![](assets/fragment-themes.png)
+    ![Email theme pane in the visual fragment designer](assets/fragment-themes.png)
 
     >[!CAUTION]
     >
@@ -112,7 +112,7 @@ After you have configured the fragment's properties, the Email Designer or the p
 
 * For expression fragments, leverage the [!DNL Journey Optimizer] personalization editor with all its personalization and authoring capabilities to build your fragment content. [Learn more](../personalization/personalization-build-expressions.md)
 
-    ![](assets/fragment-expression-editor.png)
+    ![Personalization editor for an expression fragment](assets/fragment-expression-editor.png)
 
     >[!NOTE]
     >
@@ -144,7 +144,7 @@ To lock a visual fragment, follow the steps below.
     >
     >This setting can be updated at any time. However, changes apply to future usages only. Existing emails using this fragment are not modified.
 
-![](assets/fragment-lock.png){width="70%" align="center"}
+![Fragment inheritance setting with Prevent inheritance from being broken selected](assets/fragment-lock.png){width="70%" align="center"}
 
 Now when using this fragment in an email, it is locked and cannot be detached from the original fragment. [Learn more](../email/use-visual-fragments.md#locked-fragments)
 
@@ -162,13 +162,13 @@ If your fragment is ready to go live, you can preview and publish it to make it 
 
 1. A preview of the fragment is available under the **[!UICONTROL Tags]** field, allowing you to check its rendering. If you need to make any change, click the **[!UICONTROL Edit]** button in the upper section of the screen to open the Email Designer or the personalization editor, depending on the fragment type. [Learn more](manage-fragments.md#edit-fragments)
 
-    ![](assets/fragment-preview.png)
+    ![Fragment details page with a preview of the fragment under the Tags field](assets/fragment-preview.png)
 
 1. Click the **[!UICONTROL Publish]** button in the upper-right corner to publish the fragment.
 
 1. If the fragment is being used in a live journey or campaign, a message opens to inform you. Click the **[!UICONTROL See more]** link to access the list of journeys and/or campaigns where it is referenced. [Learn how to explore references of a fragment](../content-management/manage-fragments.md#explore-references)
 
-    ![](assets/fragment-publish.png){width="70%" align="center"}
+    ![Publish fragment dialog showing where the fragment is used, with Confirm button](assets/fragment-publish.png){width="70%" align="center"}
 
     Click **[!UICONTROL Confirm]** to publish the fragment and update it in the live journeys/campaigns that are using it.
 

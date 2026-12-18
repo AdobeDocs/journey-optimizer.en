@@ -148,7 +148,7 @@ To use Generate Content for push notifications, you will need to set up your pus
 
 1. Access the **[!UICONTROL Show Generate Content]** menu.
 
-    ![Screenshot showing the Show Generate Content menu](assets/push-genai-1.png){zoomable="yes"}
+    ![Show AI Assistant button in the Content tab of a push notification](assets/push-genai-1.png){zoomable="yes"}
 
 ### Generate image {#mobile-generate-content}
 
