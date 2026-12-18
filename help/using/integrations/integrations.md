@@ -60,7 +60,7 @@ To start using Integrations, users need to be granted the **[!UICONTROL Manage A
 
 1. Add the **[!UICONTROL AJO Integration Configuration]** resource, then select the appropriate Integrations permissions from the drop-down menu.
 
-    ![](assets/external-integration-config-9.png)
+    ![AJO Integration Configuration resource with the permissions drop-down menu](assets/external-integration-config-9.png)
 
 1. Click **[!UICONTROL Save]** to apply changes.
 

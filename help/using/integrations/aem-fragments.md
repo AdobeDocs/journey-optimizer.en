@@ -90,7 +90,7 @@ To create the tag in Experience Manager:
 
 1. Go to **Tools** > **General** > **Tagging**.
 
-    ![](assets/do-not-localize/aem_tag_1.png)
+    ![Tagging option in the Tools menu of the Adobe Experience Manager home page](assets/do-not-localize/aem_tag_1.png)
 
 1. Create a nested tag structure so the full tag ID matches the format above:
 
@@ -122,11 +122,11 @@ After creating and personalizing your AEM Content Fragments, you can now import 
 
 1. To access your AEM content fragment, click ![Personalization icon](assets/do-not-localize/Smock_PersonalizationField_18_N.svg) within any text field, or open the source code through an HTML content component.
 
-    ![](assets/aem_campaign_2.png)
+    ![Add Personalization button in the text component toolbar of the Email Designer](assets/aem_campaign_2.png)
 
 1. From the **[!UICONTROL AEM Content Fragment]** menu in the left-pane, click **[!UICONTROL Open AEM Content Advisor]**.
 
-    ![](assets/cf-variation-1.png)
+    ![Open AEM Content Advisor button in the AEM content fragment menu](assets/cf-variation-1.png)
 
 1. Browse the list and select a **[!UICONTROL Content Fragment]** to import into your Journey Optimizer content.
 
@@ -138,17 +138,17 @@ After creating and personalizing your AEM Content Fragments, you can now import 
 
     By default, the Content Fragment filter is preset to display only approved Content.
 
-    ![](assets/aem_campaign_4.png)
+    ![Show filters button in the Select Fragments dialog](assets/aem_campaign_4.png)
 
 1. After selecting your **[!UICONTROL Content Fragment]**, click **[!UICONTROL Select]** to add it.
 
-    ![](assets/aem_campaign_5.png)
+    ![Select button in the Select Fragments dialog with a fragment selected](assets/aem_campaign_5.png)
 
 1. Click **[!UICONTROL View fragment]** to display your Fragment information. Note that opening the **[!UICONTROL Fragment Info]** menu places the editor in read-only mode.
 
     Select **[!UICONTROL Preview]** from the right-hand menu to view your fragment in Adobe Experience Manager.
 
-    ![](assets/aem_campaign_7.png)
+    ![View fragment button next to a fragment in the Edit personalization dialog](assets/aem_campaign_7.png)
 
 1. Click ![More actions icon](assets/do-not-localize/Smock_MoreSmallList_18_N.svg) to access the advanced menu of your Fragment:
 
@@ -156,7 +156,7 @@ After creating and personalizing your AEM Content Fragments, you can now import 
     * **[!UICONTROL Explore references]**
     * **[!UICONTROL Open in AEM]**
 
-    ![](assets/aem_campaign_8.png)
+    ![Advanced menu of a fragment in the Edit personalization dialog](assets/aem_campaign_8.png)
 
 1. Choose the desired fields from your **[!UICONTROL Fragment]** to add to your content.
 
@@ -165,7 +165,7 @@ After creating and personalizing your AEM Content Fragments, you can now import 
     
     -->
 
-    ![](assets/aem_campaign_6.png)
+    ![List of fragment fields in the AEM content fragment menu](assets/aem_campaign_6.png)
 
 1. To surface an image URL that is stored in a Content Fragment attribute, e.g. a path or URL field from the fragment model, insert it in your HTML with an `<img>` tag and the fragment attribute as the source, for example:
 
@@ -179,7 +179,7 @@ After creating and personalizing your AEM Content Fragments, you can now import 
 
 1. Select **Pills: Off** to enable the pills experience to improve readability by hiding long attribute paths. 
 
-    ![](assets/aem_campaign_10.png)
+    ![Pills: Off button in the footer of the Edit personalization dialog](assets/aem_campaign_10.png)
 
 1. To use **personalization placeholders** authored in Adobe Experience Manager inside your fragment text, define them in the Content Fragment in Adobe Experience Manager as follows: `{{name}}`. 
 
@@ -200,7 +200,7 @@ After creating and personalizing your AEM Content Fragments, you can now import 
 
     In the example below, the **_month_** placeholder is mapped to the **_profile.person.birthDate_** attribute within the fragment.
 
-    ![](assets/aem_campaign_9.png){zoomable="yes"}
+    ![Custom Attributes panel with the month placeholder mapped to a profile attribute](assets/aem_campaign_9.png){zoomable="yes"}
 
     You can also use attribute paths such as `profile.person.name.firstName` directly in fragment fields. Learn more in [Use attribute paths in Content Fragments](#aem-attribute-paths).
 
@@ -319,17 +319,17 @@ To select a variation:
 
 1. From **[!UICONTROL AEM Content Fragment]**, click **[!UICONTROL Open AEM Content Advisor]**.
 
-    ![](assets/cf-variation-1.png)
+    ![Open AEM Content Advisor button in the AEM content fragment menu](assets/cf-variation-1.png)
 
 1. To select a locale-specific Adobe Experience Manager Content Fragment in table view, use **[!UICONTROL Customize table]** to add the **[!UICONTROL Language]** column. Locale values are displayed in the table, enabling you to identify and select the appropriate fragment.
 
-    ![](assets/cf-variation-2.png)
+    ![Customize table button in the Content Advisor](assets/cf-variation-2.png)
 
 1. Select your **[!UICONTROL Content Fragment]**.
 
 1. Click the ![information icon](assets/do-not-localize/info-icon.svg) to open the **[!UICONTROL Details]** menu. If the fragment has one or more published variations, a **[!UICONTROL Variation]** dropdown appears next to the fragment details.
 
-    ![](assets/cf-variation-5.png)
+    ![Variations dropdown in the Quick Details panel of the Select Fragments dialog](assets/cf-variation-5.png)
 
 1. From the **[!UICONTROL Quick details]** menu, click **[!UICONTROL Explore references]** to open related options in Adobe Experience Manager for variation details, preview, and proof when available.
 

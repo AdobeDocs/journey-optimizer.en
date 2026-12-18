@@ -49,7 +49,7 @@ To learn more about AEM Content Fragments, refer to [Working with Content Fragme
 
 ## Content Fragment lifecycle
 
-![](assets/do-not-localize/AEM_CF.png)
+![Content Fragment lifecycle between Experience Manager and Journey Optimizer](assets/do-not-localize/AEM_CF.png)
 
 Content Fragments follow different lifecycle stages depending on the Adobe Experience Manager tier in which they exist. [Learn more in Adobe Experience Manager documentation](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/sites/authoring/author-publish).
 

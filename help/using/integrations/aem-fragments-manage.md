@@ -39,7 +39,7 @@ When you republish a Fragment already used in a Journey or Campaign, the sync ti
 
 1. From the Fragment list, click ![advanced menu](assets/do-not-localize/Smock_FolderSearch_18_N.svg) to **[!UICONTROL Explore references]**. 
 
-    ![](assets/fragment-list-1.png)
+    ![Explore references button next to a fragment in the AEM fragments list](assets/fragment-list-1.png)
 
 1. Select a Fragment to review its status and available actions:
 
@@ -47,7 +47,7 @@ When you republish a Fragment already used in a Journey or Campaign, the sync ti
     * **[!UICONTROL Open in AEM]**: open the Fragment in Adobe Experience Manager to edit or republish it.
     * **[!UICONTROL Sync]**: pull the latest published version from Adobe Experience Manager into Journey Optimizer, for example when republished content has not appeared after the usual sync window. If the control is disabled, the Fragment already matches the published version in Experience Manager.
 
-      ![](assets/fragment-list-2.png)
+      ![Action buttons at the top of an AEM fragment details page](assets/fragment-list-2.png)
 
 1. The **[!UICONTROL Details]** menu allows you to review metadata and preview the synced payload:
 
@@ -61,7 +61,7 @@ When you republish a Fragment already used in a Journey or Campaign, the sync ti
 
 1. In **[!UICONTROL Explore references]**, use the tabs to see journeys, campaigns, orchestrated campaigns, and templates that reference the Fragment.
 
-      ![](assets/fragment-list-3.png)
+      ![AEM content fragment usage dialog opened from Explore references](assets/fragment-list-3.png)
 
 ➡️ [Learn more about Content Fragment](aem-fragments.md)
 
