@@ -60,7 +60,7 @@ This release brings several new and improved [Coworker](../start/coworker.md) fe
 <tr>
 <td>
 <p>Email header fields and delivery settings can now be overridden at the journey or campaign action level, without requiring a separate channel configuration. From name, From email prefix, Reply-To, recipient address, and list-unsubscribe values can each be set using profile attributes or contextual data.</p><p>This change allows each individual journey or campaign to carry its own sender identity, useful when the same channel configuration serves multiple programs, regions, or teams that each need a distinct From address or reply routing.</p>
-<p><img src="assets/do-not-localize/override-email-config.gif"></p>
+<p><img src="assets/do-not-localize/override-email-config.gif" alt="Override email channel configuration toggle with header and delivery overrides"></p>
 <p>For more information, refer to the <a href="../email/create-email.md#override-email-channel-configuration">detailed documentation</a>.</p>
 <p>Availability date: October 26, 2026</p>
 </td>
@@ -78,7 +78,7 @@ This release brings several new and improved [Coworker](../start/coworker.md) fe
 <tr>
 <td>
 <p>If you have purchased the High throughput transactional messaging add-on, you can now set up High throughput for API-triggered email and push campaigns yourself in the product UI through a dedicated channel configuration. You no longer need to request a manual setup for each resource. </p>
-<p><img src="assets/do-not-localize/high-throughput-config.gif"></p>
+<p><img src="assets/do-not-localize/high-throughput-config.gif" alt="High throughput option in the Email settings of a channel configuration"></p>
 <p>For more information, refer to the <a href="../campaigns/api-triggered-high-throughput.md">detailed documentation</a>.</p>
 <p>Availability date: October 26, 2026</p>
 </td>
@@ -104,7 +104,7 @@ This release brings several new and improved [Coworker](../start/coworker.md) fe
 <!--<li>Define a reporting webhook for a custom channel and attach it to a channel configuration, so you can enrich your Journey Optimizer reports with interaction events.</li>-->
 </ul>
 <p>Previously available in Limited Availability, this capability is now available to all environments (General Availability), with the enhancements described above.</p>
-<p><img src="assets/do-not-localize/custom-channel.gif"></p>
+<p><img src="assets/do-not-localize/custom-channel.gif" alt="Custom channels list and Create custom outbound channel screen"></p>
 <p>For more information, refer to the <a href="../custom-channel/get-started-custom-channel.md">detailed documentation</a>.</p>
 <p>Availability date: October 2, 2026</p>
 </td>
@@ -124,7 +124,7 @@ This release brings several new and improved [Coworker](../start/coworker.md) fe
 <p>To support compliance with open-tracking consent requirements such as the CNIL guidance in France, you can now honor a recipient's tracking consent without excluding them from an otherwise eligible email send. Tracking consent is stored in the Adobe Experience Platform profile and evaluated for each recipient at send time.</p>
 <p>A new <strong>Honor open tracking consent</strong> option in the email settings of the channel configuration removes the Journey Optimizer open-tracking pixel for recipients who have not consented. Email delivery, content, and unsubscribe links are unaffected.</p>
 <p>You can turn on the option at any time, without editing your existing journeys and campaigns. Note that some existing messages, such as transactional messages, need to be republished for the setting to apply.</p>
-<p><img src="assets/do-not-localize/honor-tracking-consent.gif"></p>
+<p><img src="assets/do-not-localize/honor-tracking-consent.gif" alt="Honor open tracking consent option in the email channel configuration"></p>
 <p>For more information, refer to the <a href="../email/open-tracking-consent.md#existing-messages">detailed documentation</a>.</p>
 <p>Availability date: October 29, 2026</p>
 </td>
@@ -155,7 +155,7 @@ This release brings several new and improved [Coworker](../start/coworker.md) fe
 <td>
 <p>Five new alerts help you monitor journey message bounce and delivery error rates, receive notifications when journey <strong>Read Audience</strong> exports start and complete, and detect journey event delays due to queueing when the event throughput guardrail has been exceeded. Threshold-based alerts support configurable thresholds, and <strong>Read Audience</strong> export notifications support journey-level subscriptions.</p>
 <p>This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.</p>
-<p><img src="assets/do-not-localize/journey-alerts.gif"></p>
+<p><img src="assets/do-not-localize/journey-alerts.gif" alt="Alerts page in Administration with the list of available alerts"></p>
 <p>For more information, refer to the <a href="../reports/alerts.md#available-alerts">detailed documentation</a>.</p>
 <p>Availability date: October 29, 2026</p>
 </td>
@@ -173,7 +173,7 @@ This release brings several new and improved [Coworker](../start/coworker.md) fe
 <tr>
 <td>
 <p>A new "Stop action" activity in the journey canvas now allows you to remove a profile from up to five inbound activities or experiences directly from a journey. This decouples inbound disqualification from journey exit.</p>
-<p><img src="assets/do-not-localize/stop-action.gif"></p>
+<p><img src="assets/do-not-localize/stop-action.gif" alt="Stop action activity and its configuration pane in the journey canvas"></p>
 <p>For more information, refer to the <a href="../building-journeys/stop-action.md">detailed documentation</a>.</p>
 <p>Availability date: October 12, 2026</p>
 </td>
@@ -191,7 +191,7 @@ This release brings several new and improved [Coworker](../start/coworker.md) fe
 <tr>
 <td>
 <p>A new <strong>Validate</strong> button lets you run configuration checks, including message checks, when you're ready to test or publish, reducing repeated checks during editing and helping keep larger journey canvases responsive.</p>
-<p><img src="assets/do-not-localize/journey-validate.gif"></p>
+<p><img src="assets/do-not-localize/journey-validate.gif" alt="Validate button in the journey canvas top bar and validation success message"></p>
 <p>For more information, refer to the <a href="../building-journeys/publish-journey.md#validate">detailed documentation</a>.</p>
 <p>Availability date: October 9, 2026</p>
 </td>
@@ -284,7 +284,7 @@ The following improvements are coming to campaigns in this release.
 <p>Journey Optimizer now allows you to create public landing pages accessible to anyone, and from there capture data from anonymous visitors into Experience Platform non-profile enabled datasets. You can share the landing page URL anywhere, such as in emails, SMS messages or on your website.</p>
 <p>To reuse your existing Journey Optimizer branded subdomains for public landing pages, you need to migrate them to Cloudflare.</p>
 <p>This capability is available in Limited Availability. Contact your Adobe representative to request access.</p>
-<p><img src="assets/do-not-localize/anonymous-lp.gif"></p>
+<p><img src="assets/do-not-localize/anonymous-lp.gif" alt="Create landing page screen for a public landing page"></p>
 <p>For more information, refer to the <a href="../landing-pages/lp-anonymous.md">detailed documentation</a>.</p>
 <p>Availability date: October 28, 2026</p>
 </td>
@@ -305,7 +305,7 @@ The following improvements are coming to campaigns in this release.
 <td>
 <p>Define your own business fields, such as line of business, product or cost center, in the schemas provided for Action campaigns, journeys and Orchestrated campaigns. Select up to 10 fields per entity type, then fill them in from the <strong>Metadata fields</strong> section of the properties of each journey or campaign. The values are recorded in dedicated datasets that you can use for reporting, exports and audience creation.</p>
 <p>This capability is available in Limited Availability for a set of customers. Contact your Adobe representative to request access.</p>
-<p><img src="assets/do-not-localize/custom-metadata.gif"></p>
+<p><img src="assets/do-not-localize/custom-metadata.gif" alt="Custom metadata schema and Metadata page with the Add fields button"></p>
 <p>For more information, refer to the <a href="../administration/custom-metadata.md">detailed documentation</a>.</p>
 <p>Availability date: October 29, 2026</p>
 </td>
@@ -392,7 +392,7 @@ The following capabilities and improvements are coming to content management in 
 <td>
 <p>When you preview your content, Journey Optimizer now automatically checks the web links it contains and flags broken, insecure, or unreachable URLs before you send.</p>
 <p>This capability is available in Limited Availability for a set of customers. Contact your Adobe representative to request access.</p>
-<p><img src="assets/do-not-localize/url-validation.gif"></p>
+<p><img src="assets/do-not-localize/url-validation.gif" alt="URL validation failed dialog listing invalid links in the Simulate screen"></p>
 <p>For more information, refer to the <a href="../content-management/url-validation.md">detailed documentation</a>.</p>
 <p>Availability date: September 30, 2026</p>
 </td>
@@ -761,7 +761,7 @@ The following capabilities and improvements are coming to the Email Designer in 
 <tr>
 <td>
 <p>The Email Designer now includes built-in <strong>collaboration tools</strong> for commenting and resolution, so marketing teams can review, discuss, and finalize email content directly within Journey Optimizer instead of sharing drafts over external tools like chat, email threads, or spreadsheets. Invite collaborators and reviewers, add general or component-specific comments, and reply to, resolve, and manage comment threads — all without leaving the Email Designer.</p>
-<p><img src="assets/do-not-localize/email-collaboration-tools.gif"></p>
+<p><img src="assets/do-not-localize/email-collaboration-tools.gif" alt="Comments pane of the collaboration tools in the Email Designer"></p>
 <p>For more information, refer to the <a href="../email/email-collaboration.md">detailed documentation</a>.</p>
 <p>Availability date: September 25, 2026.</p>
 </td>
@@ -779,7 +779,7 @@ The following capabilities and improvements are coming to the Email Designer in 
 <tr>
 <td>
 <p>The Email Designer now includes a built-in <strong>Table component</strong>, allowing you to structure content in rows and columns directly within your email. Drag and drop the component onto your canvas, customize the number of rows and columns, and style each cell independently to create clear, organized layouts without relying on custom HTML.</p>
-<p><img src="assets/do-not-localize/table-component.gif"></p>
+<p><img src="assets/do-not-localize/table-component.gif" alt="Table component and Table layout settings in the Email Designer"></p>
 <p>For more information, refer to the <a href="../email/content-components.md#table">detailed documentation</a>.</p>
 <p>Availability date: September 24, 2026.</p>
 </td>
@@ -798,7 +798,7 @@ The following capabilities and improvements are coming to the Email Designer in 
 <td>
 <p>Email themes now support dark mode, so each color variant can render with a look tailored to recipients viewing your email in a dark mode-enabled client.</p>
 <p>When enabled, a default dark palette is generated automatically for every variant, and you can further customize it with a different palette or your own custom colors — independently from the light mode design, so changes made in one mode do not affect the other.</p>
-<p><img src="../email/assets/theme-dark-mode-support.gif"></p>
+<p><img src="../email/assets/theme-dark-mode-support.gif" alt="Enable dark mode option in the Colors panel of the Create theme screen"></p>
 <p>For more information, refer to the <a href="../email/apply-email-themes.md">detailed documentation</a>.</p>
 <p>Availability date: September 24, 2026.</p>
 </td>
@@ -1090,7 +1090,7 @@ The following capabilities and improvements have been introduced to Content mana
 <tr>
 <td>
 <p>Generating content in Journey Optimizer now sources brand-approved images directly from Adobe Experience Manager Assets Essentials and up. Three modes control the balance: Balanced (Digital Asset Management-first, AI fills gaps, default), Assets (Digital Asset Management-sourced), and Creative (AI).</p>
-<p><img src="../content-management/assets/image-mode-3.png"></p>
+<p><img src="../content-management/assets/image-mode-3.png" alt="Asset selection mode under Image settings in the Email Designer generate panel"></p>
 <p>For more information, refer to the <a href="../content-management/generative-uc.md#image-mode">detailed documentation</a>.</p>
 <p> Availability date: August 5, 2026</p>
 </td>
@@ -1310,7 +1310,7 @@ Journey Optimizer introduces Loyalty Challenges, a new capability in this releas
 <p>Loyalty Challenges turn loyalty initiatives into engaging, gamified experiences that motivate customers to take valuable actions, such as making purchases, writing reviews, or any desired behavior.</p>
 <p>Administrators can use the Loyalty configurations menu to connect Journey Optimizer with your loyalty ecosystem, including reward fulfillment APIs, event definitions, product inventory, exclusions, and identity settings. Marketers can then design standard, streak, or sequential challenges, define tasks and rewards, deliver branded content cards and messages, and monitor performance with AI-powered reporting dashboards. Journey Optimizer generates the journeys that orchestrate each challenge in the background, so teams can focus on the customer experience and business goals.</p>
 <p>Loyalty also introduces Coworker skills that let teams perform key challenge operations more efficiently, including creating challenges, setting challenge properties, managing audiences and related configuration, and reviewing insights to monitor challenge participation and reward performance.</p>
-<p><img src="assets/do-not-localize/loyalty.png"></p>
+<p><img src="assets/do-not-localize/loyalty.png" alt="Create a challenge dialog with the Standard challenge type selected"></p>
 <p>This capability is only available for organizations licensed for Journey Optimizer Loyalty. To gain access, contact your Adobe representative.</p>
 <p>For more information, refer to the <a href="../loyalty-challenges/get-started.md">detailed documentation</a>.</p>
 <p> Availability date: July 28, 2026</p>
@@ -1336,7 +1336,7 @@ The following capabilities and improvements have been introduced in this release
 <p>Once configured, custom channels are available across campaigns, journeys, and orchestrated campaigns, with the same full set of capabilities as native channels: personalization with the expression editor, content experimentation, preview and proof, out-of-the-box reporting, and consent and governance enforcement.</p>
 <p>This fills a gap previously addressed by custom actions, which are limited only to journeys and lack dedicated channel capabilities.</p>
 <p>Custom outbound channels are currently available as Limited Availability. To gain access, contact your Adobe representative.</p>
-<p><img src="assets/do-not-localize/custom-channel.gif"></p>
+<p><img src="assets/do-not-localize/custom-channel.gif" alt="Custom channels list and Create custom outbound channel screen"></p>
 <p>For more information, refer to the <a href="../custom-channel/get-started-custom-channel.md">detailed documentation</a>.</p>
 <p> Availability date: July 31, 2026</p>
 </td>
@@ -1361,7 +1361,7 @@ The following capabilities and improvements have been introduced in this release
 </ul>
 <p>When the top-ranked channel is unavailable (not opted-in, frequency-capped, or not configured), the system falls back to the next available channel.</p>
 <p>This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.</p>
-<p><img src="assets/do-not-localize/channel-optimization.gif"></p>
+<p><img src="assets/do-not-localize/channel-optimization.gif" alt="Channel optimization section with the method for selecting the best channel"></p>
 <p>For more information, refer to the <a href="../building-journeys/channel-optimization.md">detailed documentation</a>.</p>
 <p>Availability date: July 22, 2026</p>
 </td>
@@ -1394,7 +1394,7 @@ The following capabiolities and improvements have been added to administration a
 <td>
 <p>Adobe Journey Optimizer now supports Web Application Firewall IP allowlisting for landing pages, enabling organizations to enforce that all incoming requests are routed exclusively through their configured Web Application Firewall infrastructure. With this enhancement, customers can configure Journey Optimizer to reject any direct requests that bypass the Web Application Firewall layer, ensuring that security policies defined in tools such as Imperva are consistently applied.</p>
 <p>This capability strengthens the security posture for enterprises with strict network access requirements, giving them full control over the traffic flow to their Journey Optimizer-hosted landing pages.</p>
-<p><img src="assets/do-not-localize/allowed-ips.gif"></p>
+<p><img src="assets/do-not-localize/allowed-ips.gif" alt="Allowed list - IPs page and Subdomain details form for adding allowed IPs"></p>
 <p>For more information, refer to the <a href="../configuration/waf-ip-allowlist.md">detailed documentation</a>.</p>
 <p>Availability date: July 30, 2026</p>
 </td>
@@ -1423,7 +1423,7 @@ The following capabilities and improvements have been added to email design in t
 <td>
 <p>The Email Designer now includes a library of ready-to-use layout modules — such as headers, product cards, information blocks, and footers — that you can drag and drop directly into your email canvas.</p>
 <p>Each module comes pre-configured with editable properties (image, title, text, button, links) and can be fully customized through the WYSIWYG interface, speeding up email creation without requiring you to build structures from scratch.</p>
-<p><img src="assets/do-not-localize/email-modules.gif"></p>
+<p><img src="assets/do-not-localize/email-modules.gif" alt="Modules panel in the Email Designer with layout modules"></p>
 <p>For more information, refer to the <a href="../email/email-modules.md">detailed documentation</a>.</p>
 <p>Availability date: July 29, 2026</p>
 </td>
@@ -1444,7 +1444,7 @@ The following capabilities and improvements have been added to email design in t
 <p>Checks cover unsupported elements such as <code>&lt;script&gt;</code> and <code>&lt;base&gt;</code> tags, empty divs that can break layout in Microsoft Outlook, HTML meta refresh tags, and CSS or HTML size thresholds that trigger rendering failures in Gmail.</p>
 <p>Results are surfaced as errors, warnings, or informational notices directly in the authoring panel, with contextual details and one-click fixes where available, so issues can be resolved without leaving the editor.</p>
 <p>Previously available in Limited Availability, this capability is now generally available to all customers.</p>
-<p><img src="assets/do-not-localize/content-check.gif"></p>
+<p><img src="assets/do-not-localize/content-check.gif" alt="Content check pane in the Email Designer with Apply fix button"></p>
 <p>For more information, refer to the <a href="../email/content-check.md">detailed documentation</a>.</p>
 <p>Availability date: July 16, 2026</p>
 </td>
@@ -1469,9 +1469,9 @@ The following capabilities and improvements have been added to journeys in this 
 <tr>
 <td>
 <p>A <b>new user interface</b> has been introduced for the journey canvas, delivering improved performance for large journeys, automatic layout for better readability, and a guided authoring experience.</p>
-<p><img src="../building-journeys/assets/journey-new-canvas.png"></p>
+<p><img src="../building-journeys/assets/journey-new-canvas.png" alt="Journey canvas in the new experience with the add activity menu open"></p>
 <p>To switch to the new UI, click the <b>New experience</b> button. This setting is saved at the journey level, so the journey reopens in the new experience by default. To revert, click <b>Old experience</b>. <a href="../building-journeys/using-the-journey-designer.md#canvas-capabilities">Learn more</a>.</p>
-<p><img src="../building-journeys/assets/journey-new-experience-switch.png"></p>
+<p><img src="../building-journeys/assets/journey-new-experience-switch.png" alt="New experience button in the journey canvas top bar"></p>
 <p> Availability date: July 16, 2026</p>
 </td>
 </tr>
@@ -1552,7 +1552,7 @@ The following capabilities and improvements have been added to content managemen
 <td>
 <p>Transitioning to Adobe Journey Optimizer from another marketing platform is easier with guided capabilities that help you move existing email content and journeys into Journey Optimizer. A dedicated workspace lets you reuse what you have instead of rebuilding from scratch.</p>
 <p>This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.</p>
-<p><img src="assets/do-not-localize/guided-adoption.gif"></p>
+<p><img src="assets/do-not-localize/guided-adoption.gif" alt="Migration workspace for reviewing and migrating an email"></p>
 <p>For more information, refer to the <a href="../start/migrate-content-and-journeys.md">detailed documentation</a>.</p>
 <p> Availability date: July 30, 2026</p>
 </td>
@@ -1635,11 +1635,11 @@ The following improvement is coming to reporting in this release.
 
 * **Quick launch shortcuts in Fragments inventory** - You can now quickly access common actions from the Fragments list using the **[!UICONTROL More actions]** button. Available shortcuts include editing the fragment, opening its details, and discarding the draft version. [Learn more](../content-management/manage-fragments.md#quick-launch-fragments)
 
-  ![](../content-management/assets/fragment-quick-launch.png)
+  ![More actions menu with quick launch shortcuts in the Fragments list](../content-management/assets/fragment-quick-launch.png)
 
 * **Quick launch shortcuts in Templates inventory** - The **[!UICONTROL More actions]** button in the Content Templates list now provides quick access to common actions: editing template details, simulating content, and deleting a template. Additional channel-specific shortcuts are also available: for email templates, edit the email body, view or send a proof, run a spam report, and render the email; for mobile message templates, check the character count and number of segments. [Learn more](../content-management/access-content-templates.md#edit)
 
-  ![](../content-management/assets/content-template-quick-launch-email.png)
+  ![More actions menu with email shortcuts in the Content templates list](../content-management/assets/content-template-quick-launch-email.png)
 
 ## June '26 release notes {#june-26-rn}
 
@@ -1659,7 +1659,7 @@ The following capabilities and improvements have been added to journeys in this 
 <td>
 <p>You can now set your journey to Simulation. This mode allows you to validate your logic using simulated users. These are temporary profiles created specifically for the simulation, allowing you to test freely without needing to manage persistent test profiles in Adobe Experience Platform. </p>
 <p>Previously released in Limited Availability, Journey Simulation is now available to all environments. With this General Availability release, you can now use Journey Agent to generate simulated users and events directly in the Simulation menu.</p>
-<p><img src="assets/do-not-localize/journey-simulation.gif"></p>
+<p><img src="assets/do-not-localize/journey-simulation.gif" alt="Simulation settings panel for generating test users and events in a journey"></p>
 <p>For more information, refer to the <a href="../building-journeys/simulate-journey-gs.md">detailed documentation</a>.</p>
 <p>Availability date: June 9, 2026</p>
 </td>
@@ -1698,7 +1698,7 @@ The following capabilities and improvements have been added to journeys in this 
 <p>The <strong>Optimize activity</strong> now supports <strong>Targeting rules</strong> which enable you to define specific criteria that customers must meet to qualify for a particular journey path, based on audience segments or profile attributes.</p>
 <p>Unlike experimentation, where customers are assigned to paths randomly, targeting uses deterministic logic to ensure that the appropriate audience or customer profile is routed to the intended path.</p>
 <p>Previously released in Limited Availability, this capability is now available to all environments (General Availability).</p>
-<p><img src="assets/do-not-localize/optimize.gif"></p>
+<p><img src="assets/do-not-localize/optimize.gif" alt="Optimize activity with the Targeting rule method in the journey canvas"></p>
 <p>For more information, refer to the <a href="../building-journeys/path-targeting.md">detailed documentation</a>.</p>
 <p>Availability date: June 8, 2026</p>
 </td>
@@ -1717,7 +1717,7 @@ The following capabilities and improvements have been added to journeys in this 
 <td>
 <p>AI Assistant now operates in the journey advanced expression editor to convert natural-language prompts into valid expressions and conditional logic. Describe the expression you want to build, and AI Assistant generates ready-to-use code you can apply immediately or refine through follow-up prompts.</p>
 <p>This capability is available to all customers as a Public Beta.</p>
-<p><img src="assets/do-not-localize/expression-assistant.gif"></p>
+<p><img src="assets/do-not-localize/expression-assistant.gif" alt="AI Assistant in the advanced expression editor of a journey activity"></p>
 <p>For more information, refer to the <a href="../building-journeys/expression/generate-expression.md">detailed documentation</a>.</p>
 <p>Availability date: June 3, 2026</p> 
 </td>
@@ -1772,7 +1772,7 @@ The following capabilities and improvements have been added to Decisioning in th
 <tr>
 <td>
 <p>You can now add Decision policies into Direct Mail journeys and campaigns. Decision policies are containers for your offers that leverage the Decisioning engine to dynamically return the best content for each audience member. Direct Mail decisioning also supports batch decisioning use cases, enabling you to export the corresponding offer items for every profile in a given Adobe Experience Platform audience. </p>
-<p><img src="assets/do-not-localize/exd-dm.gif"></p>
+<p><img src="assets/do-not-localize/exd-dm.gif" alt="Direct mail campaign Content tab with a decision policy in Data Fields"></p>
 <p>For more information, refer to the <a href="../experience-decisioning/use-decision-policy.md">detailed documentation</a>.</p>
 <p>Availability date: June 3, 2026</p>
 </td>
@@ -1825,7 +1825,7 @@ The following capabilities have been added to the email channel in this release.
 <td>
 <p>Journey Optimizer now includes an option to reduce the size of your email's HTML by stripping unnecessary whitespace, comments, and redundant code — without affecting how the email renders.</p>
 <p>This can improve deliverability by avoiding size thresholds that some email providers use to flag or reject messages and may reduce load time for recipients.</p>
-<p><img src="assets/do-not-localize/email-size-optimization.gif"></p>
+<p><img src="assets/do-not-localize/email-size-optimization.gif" alt="Optimize HTML size option in the Body section of an email campaign"></p>
 <p>For more information, refer to the <a href="../email/create-email.md#optimize-html-size">detailed documentation</a>.</p>
 <p>Availability date: June 26, 2026</p>
 </td>
@@ -1844,7 +1844,7 @@ The following capabilities have been added to the email channel in this release.
 <td>
 <p>You can now add rich text to customizable fragments that are used in your emails content.</p>
 <p>For example, when using the Text component as an editable field in the Email Designer, you can directly format the content (for example, bold and italics) and insert hyperlinks.</p>
-<p><img src="assets/do-not-localize/rich-text-editable-fields.gif"></p>
+<p><img src="assets/do-not-localize/rich-text-editable-fields.gif" alt="Rich text toolbar for an editable fragment field in the Email Designer"></p>
 <p>For more information, refer to the <a href="../content-management/customizable-fragments.md#rich-text-visual">detailed documentation</a>.</p>
 <p>Availability date: June 19, 2026</p>
 </td>
@@ -1865,7 +1865,7 @@ The following capabilities have been added to the email channel in this release.
 <p>Checks cover unsupported elements such as <code>&lt;script&gt;</code> and <code>&lt;base&gt;</code> tags, empty divs that can break layout in Microsoft Outlook, HTML meta refresh tags, and CSS or HTML size thresholds that trigger rendering failures in Gmail.</p>
 <p>Results are surfaced as errors, warnings, or informational notices directly in the authoring panel, with contextual details and one-click fixes where available, so issues can be resolved without leaving the editor.</p>
 <p>This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.</p>
-<p><img src="assets/do-not-localize/content-check.gif"></p>
+<p><img src="assets/do-not-localize/content-check.gif" alt="Content check pane in the Email Designer with Apply fix button"></p>
 <p>For more information, refer to the <a href="../email/content-check.md">detailed documentation</a>.</p>
 <p>Availability date: June 18, 2026</p>
 </td>
@@ -2058,7 +2058,7 @@ The following capabilities and improvements have been added to journeys in this 
 <td>
 <p>You can now set your journey to <strong>Simulation</strong>. This mode allows you to validate your logic using <strong>simulated users</strong>. These are temporary profiles created specifically for the simulation, allowing you to test freely without needing to manage persistent test profiles in Adobe Experience Platform.</p>
 <p>This capability is available to all customers as a Limited Availability with essential capabilities.</p>
-<p><img src="assets/do-not-localize/simulate-user.gif"></p>
+<p><img src="assets/do-not-localize/simulate-user.gif" alt="Simulate button and Create Simulated Users screen for a journey"></p>
 <p>For more information, refer to the <a href="../building-journeys/simulate-journey.md">detailed documentation</a>.</p>
 <p>Availability date: May 5, 2026</p>
 </td>
@@ -2118,7 +2118,7 @@ The following capabilities and improvements have been added to orchestrated camp
 <td>
 <p>Orchestrated campaigns can now be linked together by triggering an orchestrated campaign directly from another orchestrated campaign's <strong>End activity</strong>.</p>
 <p>This makes it possible to break complex orchestration logic into smaller, reusable flows that can be called from multiple parent campaigns rather than rebuilt each time. The payload passed at runtime is available for segmentation and personalization in the downstream campaign, so each linked campaign can behave based on the context it receives.</p>
-<p><img src="assets/do-not-localize/oc-trigger.gif"></p>
+<p><img src="assets/do-not-localize/oc-trigger.gif" alt="End activity with an external signal to trigger another orchestrated campaign"></p>
 <p>For more information, refer to the <a href="../orchestrated/trigger-orchestrated-campaign.md#signal-end">detailed documentation</a>.</p>
 <p>Availability date: May 20, 2026</p>
 </td>
@@ -2179,7 +2179,7 @@ The following capabilities and improvements have been added to Decisioning in th
 <tr>
 <td>
 <p>[!DNL Adobe Journey Optimizer] now uses AI to detect Decisioning rules and ranking formulas that can be simplified. In the inventory, a red indicator appears on any rule for which the AI has identified an optimization opportunity. Clicking the indicator displays the original expression alongside the AI-suggested version. From there, you can download a file to review how simulated profiles are evaluated by each version and confirm they behave identically, then replace the expression with the optimized one.</p>
-<p><img src="assets/do-not-localize/rule-ai.gif"></p>
+<p><img src="assets/do-not-localize/rule-ai.gif" alt="Rules inventory with the AI optimization indicator and Optimize dialog"></p>
 <p>For more information, refer to the <a href="../experience-decisioning/ranking/ai-models.md">detailed documentation</a>.</p>
 <p>Availability date: May 5, 2026</p>
 </td>
@@ -2216,7 +2216,7 @@ The following capabilities and improvements have been added to the email channel
 <td>
 <p>It is now possible to add deep links to your email content through a dedicated option in the Email Designer. This ensures users are taken directly to the right in-app content instead of being redirected to browsers or app stores, preserving context and engagement.</p>
 <p>Note that although the Deeplink option is available to all customers, deep links only work if you have completed the required configuration and mobile app implementation steps.</p>
-<p><img src="assets/do-not-localize/deeplinks.gif"></p>
+<p><img src="assets/do-not-localize/deeplinks.gif" alt="Deeplink link type in the button link settings of the Email Designer"></p>
 <p>For more information, refer to the <a href="../email/deeplinks.md">detailed documentation</a>.</p>
 <p>Availability date: May 12, 2026</p>
 </td>
@@ -2349,7 +2349,7 @@ The following usability improvements were also released in May 2026.
 
 * **Bulk actions** - You can now select multiple items at once in the **Campaigns**, **Fragments**, and **Templates** lists and perform bulk operations from a single action bar, including adding items to a package, moving them to a folder, editing tags, managing access, and archiving or deleting them. [Learn more](../start/search-filter-categorize.md#bulk-actions)
 
-  ![](../start/assets/bulk-actions-campaigns.png)
+  ![Bulk action bar for selected campaigns in the Campaigns list](../start/assets/bulk-actions-campaigns.png)
 
 * **Sorting and column resizing** - The **Campaigns**, **Fragments**, and **Templates** lists now support sorting by clicking any column header. In the Campaigns folders view, sorting and filtering by **[!UICONTROL Priority]** and **[!UICONTROL Channel configuration]** is also available. Column widths in the **Fragments** and **Templates** lists are also resizable — drag the column border to fit the data you care about most. [Learn more](../start/search-filter-categorize.md#filter-lists)
 
@@ -2357,11 +2357,11 @@ The following usability improvements were also released in May 2026.
 
 * **Inline profile attribute editing** - Inline profile attribute editing in the Email Designer was initially released in April. As part of the May release, this capability has been decoupled from AI Assistant and extended to the Push channel editor. [Learn more](../personalization/personalize.md#inline-personalization)
 
-  ![](../personalization/assets/inline-profile-attributes.png)
+  ![Inline profile attribute suggestions in the Title field of the push editor](../personalization/assets/inline-profile-attributes.png)
 
 * **Link URL tooltip in Push channel editor** - When a URL in any link or media field is too long to display, a tooltip icon is always visible next to the field — hover over it to see the complete URL. [Learn more](../push/design-push.md#on-click-behavior)
 
-  ![](../rn/assets/do-not-localize/push-link-tooltip.png)
+  ![Link URL tooltip in the Add media field of the push editor](../rn/assets/do-not-localize/push-link-tooltip.png)
 
 <!--
 #### Simulation & Preview
@@ -2418,7 +2418,7 @@ This keeps recurring campaigns focused on net-new audiences (new sign-ups, newly
 <tr>
 <td>
 <p>With Journey Optimizer, you can now send emails where the transmitting entity (Sender) differs from the authoring entity (From). Email clients that support this will typically render it as "Sender on behalf of From" or show a "via" indicator. Fill in the optional <strong>Sender headers</strong> fields in the email channel settings to configure this capability.</p>
-<p><img src="assets/do-not-localize/sender-headers.gif"></p>
+<p><img src="assets/do-not-localize/sender-headers.gif" alt="Sender headers section in the email channel configuration"></p>
 <p>For more information, refer to the <a href="../email/header-parameters.md#sender-header">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -2437,7 +2437,7 @@ This keeps recurring campaigns focused on net-new audiences (new sign-ups, newly
 <p>You can now configure an optional CC (carbon copy) field in your email channel settings. Unlike BCC, CC recipients are visible to the primary recipient, enabling transparent communication and clearer ownership.</p>
 <p>This allows you to automatically copy the right stakeholder on each message—such as a relationship manager or account owner—while ensuring the customer knows who to contact for follow-up.</p>
 <p>The CC field supports personalization, so a single configuration can dynamically route copies based on profile data, making it scalable across multiple use cases without additional setup.</p>
-<p><img src="../configuration/assets/email-config-cc.png"></p>
+<p><img src="../configuration/assets/email-config-cc.png" alt="Cc email field in the email channel configuration"></p>
 <p>For more information, refer to the <a href="../configuration/cc-email-field.md">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -2454,7 +2454,7 @@ This keeps recurring campaigns focused on net-new audiences (new sign-ups, newly
 <tr>
 <td>
 <p>Sandbox Tooling now supports packaging and copying orchestrated campaigns from one sandbox to another. This eliminates the need to manually rebuild campaigns in each environment. When a campaign is packaged, its core dependent objects such as merge policies, messages, are automatically included, so the imported campaign arrives ready to configure and validate. To protect production environments, all imported campaigns land in draft status in the target sandbox, giving teams a review and approval step before any campaign goes live.</p>
-<p><img src="assets/do-not-localize/oc-sandbox.gif"></p>
+<p><img src="assets/do-not-localize/oc-sandbox.gif" alt="Add to package dialog for an orchestrated campaign in the Campaigns list"></p>
 <p>For more information, refer to the <a href="../configuration/copy-objects-to-sandbox.md">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -2489,7 +2489,7 @@ This keeps recurring campaigns focused on net-new audiences (new sign-ups, newly
 <td>
 <p>You can now use <strong>AI models</strong> in your ranking formulas to automatically boost journey priority scores based on customer profile attributes and contextual factors, ensuring customers enter the most relevant journeys.</p>
 <p>This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.</p>
-<p><img src="assets/do-not-localize/journey-arbitration-ai-models.gif"></p>
+<p><img src="assets/do-not-localize/journey-arbitration-ai-models.gif" alt="AI models list and Create AI model screen for journey ranking"></p>
 <p>For more information, refer to the <a href="../conflict-prioritization/journey-ai-models.md">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -2508,7 +2508,7 @@ This keeps recurring campaigns focused on net-new audiences (new sign-ups, newly
 <p>The <b>Adobe Express integration</b> in Adobe Journey Optimizer lets you use Adobe Express's editing tools directly during content creation, enabling you to resize, remove backgrounds, crop, and convert assets to JPEG or PNG.
 </p>
 <p>Previously released in Limited Availability, this capability is now available to all environments (General Availability).</p>
-<p><img src="assets/do-not-localize/express_resize.gif"></p>
+<p><img src="assets/do-not-localize/express_resize.gif" alt="Adobe Express editing tools and Resize image dialog for an image asset"></p>
 <p>For more information, refer to the <a href="../integrations/express.md">detailed documentation</a>.</p>
 <p>Availability date: April 23, 2026</p>
 </td>
@@ -2527,7 +2527,7 @@ This keeps recurring campaigns focused on net-new audiences (new sign-ups, newly
 <td>
 <p>Adobe Journey Optimizer now includes a new capability that ensures your emails are optimally structured for AI-powered inboxes such as Apple Intelligence and Google Gemini in Gmail.</p>
 <p>As AI assistants increasingly control how recipients read and act on email, this feature helps you generate and author content that performs well across downstream AI tasks including summarization, triage, prioritization, and intent extraction.</p>
-<p><img src="assets/do-not-localize/optimize-for-ai.gif"></p>
+<p><img src="assets/do-not-localize/optimize-for-ai.gif" alt="AI Inbox Optimizer opened from the Optimize for AI Inbox button"></p>
 <p>For more information, refer to <a href="../email/llm-email-optimizer.md">Optimize email for AI inboxes</a>.</p>
 <p>Availability date: April 17, 2026</p>
 </td>
@@ -2546,7 +2546,7 @@ This keeps recurring campaigns focused on net-new audiences (new sign-ups, newly
 <td>
 <p>[!DNL Adobe Journey Optimizer] now includes <strong>AI Assistant</strong> directly in the personalization editor and the Email Designer that converts natural-language prompts into valid personalization expressions and conditional logic, no syntax expertise required. Describe the personalization you want to achieve, and AI generates ready-to-use code you can apply immediately or refine through follow-up prompts.</p>
 <p>The assistant also works in reverse. Select any existing expression and ask it to explain the logic, identify issues, or suggest improvements. This makes it useful not just for authoring new expressions, but for reviewing and debugging existing ones across your team.</p>
-<p><img src="assets/do-not-localize/assistant-perso.gif"></p>
+<p><img src="assets/do-not-localize/assistant-perso.gif" alt="AI Assistant generating an expression in the personalization editor"></p>
 <p>For more information, refer to <a href="../content-management/generative-personalization-expressions.md">AI Assistant for Personalization Expressions</a>.</p>
 <p>Availability date: April 13, 2026</p>
 </td>
@@ -2567,7 +2567,7 @@ This keeps recurring campaigns focused on net-new audiences (new sign-ups, newly
 </p>
 <p>Previously released in Limited Availability, this capability is now available to all environments (General Availability).</p>
 <p>As part of the General Availability, this release introduces <strong>experiment type</strong> selection (A/B or multi-armed bandit) and <strong>Scale the winner</strong> for unitary journeys.</p>
-<p><img src="assets/do-not-localize/optimize-experiment.gif"></p>
+<p><img src="assets/do-not-localize/optimize-experiment.gif" alt="Optimize activity with the Create experiment screen in a journey"></p>
 <p>For more information, refer to the <a href="../building-journeys/path-experimentation.md">detailed documentation</a>.</p>
 <p>Availability date: April 7, 2026</p>
 </td>
@@ -2585,7 +2585,7 @@ This keeps recurring campaigns focused on net-new audiences (new sign-ups, newly
 <tr>
 <td>
 <p><strong>Inbox</strong> is a mobile functionality, available with Content Cards, that enables customers to create a centralized location within their app or website to display messages sent to their users. This extends the lifetime of marketing communications by ensuring messages remain accessible even after they are dismissed.</p>
-<p><img src="assets/do-not-localize/inbox.gif"/></p>
+<p><img src="assets/do-not-localize/inbox.gif" alt="Inbox Editor with Inbox settings in the Content tab of a campaign"/></p>
 <p>For more information, refer to the <a href="../inbox/inbox-gs.md">detailed documentation</a>.</p>
 <p>Availability date: April 7, 2026</p>
 </td>
@@ -2604,7 +2604,7 @@ This keeps recurring campaigns focused on net-new audiences (new sign-ups, newly
 <td>
 <p>You can now use <strong>Decisioning</strong> to personalize and optimize the content of your email messages. Leverage Priority Scores, Formulas, or AI Models to display the most relevant offers and content to each recipient.</p>
 <p>Previously released in Limited Availability, this capability is now available to all environments (General Availability). With this General Availability release, mirror pages are now supported.</p>
-<p><img src="assets/do-not-localize/exd-email.gif"></p>
+<p><img src="assets/do-not-localize/exd-email.gif" alt="Decisioning panel with a decision policy in the Email Designer"></p>
 <p>For more information, refer to the <a href="../experience-decisioning/create-decision-policy.md">detailed documentation</a>.</p>
 <p>Availability date: April 6, 2026</p>
 </td>
@@ -2721,7 +2721,7 @@ See also [Adobe Experience Platform pre-release notes](https://experienceleague.
 <li>Use the new `Encrypt` helper function in expressions to encrypt sensitive data in URLs for the query parameters you want to protect at render time.</li>
 </ul>
 <p>This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.</p>
-<p><img src="assets/do-not-localize/encrypt-helper.gif"></p>
+<p><img src="assets/do-not-localize/encrypt-helper.gif" alt="Encrypt helper function inserted in the personalization editor"></p>
 <p>For more information, refer to the <a href="../personalization/url-parameter-encryption.md">detailed documentation</a>.</p>
 <p>Availability date: March 31, 2026</p>
 </td>
@@ -2740,7 +2740,7 @@ See also [Adobe Experience Platform pre-release notes](https://experienceleague.
 <td>
 <p>You can now convert images into email content templates directly in Journey Optimizer. Use AI-powered analysis to automatically generate structured HTML templates from visual references, significantly reducing email design time.</p>
 <p>Previously released in Limited Availability, this capability is now available to all environments (General Availability).</p>
-<p><img src="assets/do-not-localize/image-converter.gif"></p>
+<p><img src="assets/do-not-localize/image-converter.gif" alt="Convert image to template section of an email content template"></p>
 <p>For more information, refer to the <a href="../content-management/image-to-html.md">detailed documentation</a>.</p>
 <p>Availability date: March 31, 2026</p>
 </td>
@@ -2760,7 +2760,7 @@ See also [Adobe Experience Platform pre-release notes](https://experienceleague.
 <p>With [!DNL Journey Optimizer], you can capture profile attributes through your landing pages.</p>
 <p>Create, design and manage custom forms tailored to your needs based on a specific dataset. You can then leverage these forms in landing pages to add the profile attributes of your choice into the dataset defined for each form.</p>
 <p>Previously released in Limited Availability for customers in the United States and Australia, this capability is now available to all environments (General Availability).</p>
-<p><img src="assets/do-not-localize/forms.gif"/></p>
+<p><img src="assets/do-not-localize/forms.gif" alt="Forms list and form designer with the Select field attribute dialog"/></p>
 <p>For more information, refer to the <a href="../landing-pages/lp-forms.md">detailed documentation</a>.</p>
 <p>Availability date: March 26, 2026.</p>
 </td>
@@ -2778,7 +2778,7 @@ See also [Adobe Experience Platform pre-release notes](https://experienceleague.
 <tr>
 <td>
 <p>A new <strong>Test</strong> activity is now available in Orchestrated Campaigns. This activity routes workflow execution to different branches based on defined conditions, enabling you to validate campaign logic and configurations before activating live deliveries.</p>
-<p><img src="../orchestrated/assets/test-1.png"></p>
+<p><img src="../orchestrated/assets/test-1.png" alt="Test activity with True and False branches in an orchestrated campaign"></p>
 <p>For more information, refer to the <a href="../orchestrated/activities/test.md">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -2796,7 +2796,7 @@ See also [Adobe Experience Platform pre-release notes](https://experienceleague.
 <td>
 <p>A new <strong>Dataset lookup</strong> activity in journeys lets you dynamically retrieve data from Adobe Experience Platform record datasets at runtime — giving you access to information that is not part of the profile or event payload, so customer interactions stay relevant and timely.</p>
 <p>Previously released in Limited Availability to a restricted set of organizations, the Dataset lookup activity in journeys is now available to all customers entitled to [dataset lookup](../data/lookup-aep-data.md), while remaining in Limited Availability.</p>
-<p><img src="../building-journeys/assets/aep-data-activity.png"></p>
+<p><img src="../building-journeys/assets/aep-data-activity.png" alt="Dataset lookup activity configuration pane in a journey"></p>
 <p>For more information, refer to the <a href="../building-journeys/dataset-lookup.md">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -2815,7 +2815,7 @@ See also [Adobe Experience Platform pre-release notes](https://experienceleague.
 <p>Following the General Availability of the <strong>Action activity</strong> in February 2026, legacy native channel activities (Email, Push, SMS, In-app, Web, Code-based experience, and Content Card) in the journey canvas are now deprecated.</p>
 <p>You must now use the single Action activity to configure all channel actions, replacing the need for separate channel-specific nodes.</p>
 <p>Existing journeys using legacy channel activities continue to function without any changes or migration required.</p>
-<p><img src="assets/do-not-localize/action-activity.gif"></p>
+<p><img src="assets/do-not-localize/action-activity.gif" alt="Action activity and its action configuration page in a journey"></p>
 <p>For more information, refer to the <a href="../building-journeys/journey-action.md">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -2833,7 +2833,7 @@ See also [Adobe Experience Platform pre-release notes](https://experienceleague.
 <td>
 <p>Advanced HTML mode for email content templates lets you edit the HTML source of your content in the Email Designer, add advanced expressions (such as conditions) in the source, and toggle between HTML view and Desktop view without losing your changes.</p>
 <p>This capability is available in content templates for the Email channel only. It is currently in Limited Availability — contact your Adobe representative to gain access.</p>
-<p><img src="assets/do-not-localize/expert-mode.gif"/></p>
+<p><img src="assets/do-not-localize/expert-mode.gif" alt="Advanced HTML Editor with the email HTML source in the Email Designer"/></p>
 <p>For more information, refer to the <a href="../email/email-expert-mode.md">detailed documentation</a>.</p>
 <p>Availability date: March 10, 2026</p>
 </td>
@@ -2907,7 +2907,7 @@ See also [Adobe Experience Platform pre-release notes](https://experienceleague.
 <td>
 <p>Journey Optimizer now allows you to monitor the health, training status, and performance of your Decisioning AI models. This allows you to verify training success, troubleshoot failures, and understand impact on your outcomes in order to select the best offers for each customer using AI. Note that this capability is available for <strong>Decisioning</strong> only (not for legacy Decision Management models).</p>
 <p>This capability is currently available for <strong>personalized optimization</strong> models only (not auto-optimization).</p>
-<p><img src="assets/do-not-localize/ai-model-observability.gif"/></p>
+<p><img src="assets/do-not-localize/ai-model-observability.gif" alt="AI model details page for monitoring training status and performance"/></p>
 <p>For more information, refer to the <a href="../experience-decisioning/ranking/ai-model-observability.md">detailed documentation</a>.</p>
 <p>Availability date: March 9, 2026</p>
 </td>
@@ -2925,7 +2925,7 @@ See also [Adobe Experience Platform pre-release notes](https://experienceleague.
 <tr>
 <td>
 <p>Orchestrated campaigns can now be triggered via an <strong>API signal</strong>. To set this up, configure the target campaign as <strong>Triggered by a signal</strong>, publish it, then fire it using an API call. Any parameters included in the API call are available as variables within the running campaign. Note that signal-triggered orchestrated campaigns remain <strong>batch</strong> campaigns and are distinct from API-triggered campaigns.</p>
-<p><img src="assets/do-not-localize/oc-triggered.gif"></p>
+<p><img src="assets/do-not-localize/oc-triggered.gif" alt="Scheduler dialog set to Triggered by a signal with API parameters"></p>
 <p>For more information, refer to the <a href="../orchestrated/trigger-orchestrated-campaign.md">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -2942,7 +2942,7 @@ See also [Adobe Experience Platform pre-release notes](https://experienceleague.
 <tr>
 <td>
 <p>In Orchestrated campaigns, you can now set a channel activity to the <strong>Transactional</strong> category. This applies transactional channel configurations to that activity and is useful when business rules should not apply or when customers' opt-in is not required.</p>
-<p><img src="assets/do-not-localize/oc-transactional.gif"></p>
+<p><img src="assets/do-not-localize/oc-transactional.gif" alt="Category dropdown of an Email channel activity set to Transactional"></p>
 <p>For more information, refer to the <a href="../orchestrated/activities/channels.md#add">detailed documentation</a>.</p>
 <p>This capability will be gradually rolled out to all regions over the next few days.</p>
 </td>
@@ -3050,7 +3050,7 @@ WAITING RELEASE DATE CONFIRMATION
 <tr>
 <td>
 <p>You can now use <strong>ranking formulas</strong> to automatically boost journey priority scores based on customer profile attributes and contextual factors, ensuring customers enter the most relevant journeys.</p>
-<p><img src="assets/do-not-localize/journey-arbitration-formulas.gif"/></p>
+<p><img src="assets/do-not-localize/journey-arbitration-formulas.gif" alt="Criteria section of a ranking formula for journeys"/></p>
 <p>This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.</p>
 <p>For more information, refer to the <a href="../conflict-prioritization/journey-ranking-formulas.md">detailed documentation</a>.</p>
 <p>Availability date: February 24, 2026</p>
@@ -3075,7 +3075,7 @@ WAITING RELEASE DATE CONFIRMATION
 <li>The ability to add optimization to any built-in channel action.</li>
 <li>The ability to add both experimentation and multilingual options to any action.</li>
 </ul>
-<p><img src="assets/do-not-localize/action-activity.gif"/></p>
+<p><img src="assets/do-not-localize/action-activity.gif" alt="Action activity and its action configuration page in a journey"/></p>
 <p>Previously released in Limited Availability, this capability is now available to all environments (General Availability).</p>
 <p>For more information, refer to the <a href="../building-journeys/journey-action.md">detailed documentation</a>.</p>
 <p>Availability date: February 20, 2026</p>
@@ -3101,7 +3101,7 @@ WAITING RELEASE DATE CONFIRMATION
 <li>Load control – Avoid overwhelming downstream systems (e.g. call centers, landing pages) by limiting how many messages go out at once.</li>
 <li>High-volume and time-sensitive use cases – Suited to large audiences or when you need to control timing (e.g. call center capacity, ramp-up, or time-bound offers).</li>
 </ul>
-<p><img src="assets/do-not-localize/waves.gif"/></p>
+<p><img src="assets/do-not-localize/waves.gif" alt="Schedule tab with Deliver campaign actions in waves selected"/></p>
 <p>In <strong>campaigns</strong>, this capability is available to all environments (General Availability). For more information, refer to the <a href="../campaigns/send-using-waves.md">detailed documentation</a>.</p>
 
 <p>In <strong>journeys</strong>, this capability is only available for a set of organizations (Limited Availability) – To gain access, contact your Adobe representative. For more information, refer to the <a href="../building-journeys/send-using-waves.md">detailed documentation</a>.</p>
@@ -3121,7 +3121,7 @@ WAITING RELEASE DATE CONFIRMATION
 <tr>
 <td>
 <p>You can now migrate subdomains using the CNAME delegation mode to custom delegation directly from the interface, so you can meet stricter security policies in line with your company's guidelines without re-creating channel configurations.</p>
-<p><img src="assets/do-not-localize/subdomain-migration.gif"/></p>
+<p><img src="assets/do-not-localize/subdomain-migration.gif" alt="Migrate to new setup section on the subdomain details page"/></p>
 <p>This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.</p>
 <p>For more information, refer to the <a href="../configuration/custom-subdomain-migration.md">detailed documentation</a>.</p>
 <p>Availability date: February 19, 2026</p>
@@ -3140,7 +3140,7 @@ WAITING RELEASE DATE CONFIRMATION
 <tr>
 <td>
 <p>Adobe Journey Optimizer now supports <strong>Web push notifications</strong>, expanding the push channel beyond mobile. You can seamlessly deliver notifications to both <strong>mobile and desktop browsers</strong>, enabling you to reach customers directly on their devices without requiring an app. This enhancement allows you to engage users with timely, personalized messages in real time, leveraging the same authoring workflows and targeting capabilities already available for mobile push.</p>
-<p><img src="assets/do-not-localize/web-push.gif"/></p>
+<p><img src="assets/do-not-localize/web-push.gif" alt="Web tab of the Push Notification content in a campaign"/></p>
 <p>Previously released in Beta, this capability will be available to all environments (General Availability).</p>
 <p>For more information, refer to the <a href="../push/push-configuration-web.md">detailed documentation</a>.</p>
 <p>Availability date: February 13, 2026</p>
@@ -3160,7 +3160,7 @@ WAITING RELEASE DATE CONFIRMATION
 <td>
 <p>A new <strong>Content decision activity</strong> is now available in the journey canvas for integrating personalized offers directly into your customer journeys. This activity enables you to deliver decision-based content and reference those offers throughout your journey—in conditions for creating eligibility-based branching, in custom actions for passing offer data to external systems, and in other activities for building fully personalized customer experiences.</p>
 <p>Previously released in Limited Availability, this capability is now available to all environments (General Availability).</p>
-<p><img src="assets/do-not-localize/content-decision.gif"/></p>
+<p><img src="assets/do-not-localize/content-decision.gif" alt="Content decision activity with a decision policy in the journey canvas"/></p>
 <p>For more information, refer to the <a href="../building-journeys/content-decision.md">detailed documentation</a>.</p>
 <p>Availability date: February 10, 2026</p>
 </td>
@@ -3324,7 +3324,7 @@ THIS WAS FINALLY NOT RELEASED IN FEBRUARY
 <td>
 <p>Previously limited to Campaigns, <strong>Direct Mail</strong> channel is now available on the journey canvas, enabling you to incorporate Direct Mail into your journeys. Direct Mail can now be used in both <strong>batch and 1:1 journey scenarios</strong>, with support for file extraction configuration and time-based frequency settings.</p>
 <p>Previously released in Limited Availability, this capability is now available to all environments (General Availability).</p>
-<p><img src="assets/do-not-localize/dm-journey.gif"/></p>
+<p><img src="assets/do-not-localize/dm-journey.gif" alt="Direct mail extraction file configuration in a journey"/></p>
 <p>For more information, refer to the <a href="../direct-mail/get-started-direct-mail.md">detailed documentation</a>.</p>
 <p>Availability date: January 29, 2026</p>
 </td>
@@ -3343,7 +3343,7 @@ THIS WAS FINALLY NOT RELEASED IN FEBRUARY
 <td>
 <p><strong>Quiet hours</strong> let you define time-based exclusions for Email, SMS, Push, and WhatsApp channels. They ensure that no messages are sent during specific periods of time, helping you respect customer preferences and compliance requirements. You can apply quiet hours through <strong>rule sets</strong>, which can be assigned to individual actions in campaigns or journeys for precise control.</p>
 <p>Previously released in Limited Availability, this feature is now available to all environments. With this General Availability release, the feature now includes the ability for customer to queue a campaign action until the completion of Quiet Hours, and the ability to preview the activated Quiet Hours rule.</p>
-<p><img src="assets/do-not-localize/quiet-hour-ga.gif"/></p>
+<p><img src="assets/do-not-localize/quiet-hour-ga.gif" alt="Create Rule screen with the Quiet Hours rule type in a rule set"/></p>
 <p>For more information, refer to the <a href="../conflict-prioritization/quiet-hours.md">detailed documentation</a>.</p>
 <p>Availability date: January 29, 2026</p>
 </td>
@@ -3368,7 +3368,7 @@ THIS WAS FINALLY NOT RELEASED IN FEBRUARY
 </ul>
 <p>Records are retained in the AJO Message Export Dataset for 7 calendar days from ingestion. During this retention period, you can export them to your own storage via Experience Platform destinations. The feature is enabled at the channel configuration level, giving you <strong>granular control</strong> over which messages are exported.</p>
 <p>This capability is only available for the email and SMS channel, for organizations that have purchased the Message Export add-on offering. For more information, contact your Adobe representative.</p>
-<p><img src="assets/do-not-localize/message-export.gif"/></p>
+<p><img src="assets/do-not-localize/message-export.gif" alt="Channel configuration with the Enable Message Export toggle"/></p>
 <p>For more information, refer to the <a href="../configuration/message-export.md#message-export">detailed documentation</a>.</p>
 <p>Availability date: January 28, 2026</p>
 </td>
@@ -3386,7 +3386,7 @@ THIS WAS FINALLY NOT RELEASED IN FEBRUARY
 <tr>
 <td>
 <p>Direct mail channel is now available in orchestrated campaigns. The <strong>Direct mail activity</strong> facilitates direct mail sending within your Orchestrated campaign, for both one-time and recurring messages. It serves to automate the process of generating the <strong>extraction file</strong> required by direct mail providers. You can combine channel activities into the Orchestrated campaign canvas to create cross-channel campaigns that can trigger actions based on customer behavior and data.</p>
-<p><img src="assets/do-not-localize/dm-oc.gif"/></p>
+<p><img src="assets/do-not-localize/dm-oc.gif" alt="Direct mail activity in an orchestrated campaign canvas"/></p>
 <p>For more information, refer to the <a href="../orchestrated/activities/channels.md#channel">detailed documentation</a>.</p>
 <p>Availability date: January 28, 2026</p>
 </td>
@@ -3438,7 +3438,7 @@ THIS WAS FINALLY NOT RELEASED IN FEBRUARY
 <tr>
 <td>
 <p>You can now quickly apply <strong>pre-approved themes</strong> to ensure <strong>brand consistency</strong> across all emails, speed up your campaign creation process, and independently produce high-quality emails while reducing dependency on design teams.</p>
-<p><img src="assets/do-not-localize/themes.gif"/></p>
+<p><img src="assets/do-not-localize/themes.gif" alt="Create a theme screen for defining email brand styles"/></p>
 <p>Previously released in beta version, this capability is now available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.</p>
 <p>For more information, refer to the <a href="../email/apply-email-themes.md">detailed documentation</a>.</p>
 <p>Availability date: November 5, 2025</p>

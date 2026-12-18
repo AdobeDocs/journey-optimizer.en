@@ -109,7 +109,7 @@ You can subscribe to **email and in-product alerts** for [!DNL Journey Optimizer
 1. Under **Notifications**, find **Journey Optimizer**
 1. Enable **New releases** In-app and email notifications
 
-![Adobe Experience Cloud notification preferences panel for Journey Optimizer, with In-app and Email notifications enabled for Alerts, Approvals, and New releases categories](assets/do-not-localize/pulse-notif.png){width="70%"}
+![Journey Optimizer notification preferences with New releases enabled](assets/do-not-localize/pulse-notif.png){width="70%"}
 
 ## Frequently Asked Questions {#faq}
 

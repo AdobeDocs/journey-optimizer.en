@@ -127,7 +127,7 @@ Each month, [!DNL Adobe Journey Optimizer] delivers usability improvements to ma
 <td>
 <p>Spend less time investigating journey issues and get a head start on resolving them. When a <strong>Journey Custom Action failure</strong> or <strong>Journey Anomaly Detected</strong> alert fires, an <strong>AI Recommendations</strong> card on the Journey Optimizer home page highlights the issue. Select the card to review analysis and recommended next steps already prepared in Coworker, without having to request an investigation first. Continue the conversation to explore the findings and decide how to address the issue.</p>
 <p>This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.</p>
-<p><img src="assets/do-not-localize/ai-recommendations.gif"></p>
+<p><img src="assets/do-not-localize/ai-recommendations.gif" alt="AI Recommendations card on the Journey Optimizer home page"></p>
 <p>For more information, refer to the <a href="../start/user-interface.md#cx-enterprise-coworker">detailed documentation</a>.</p>
 <p>Availability date: November 16, 2026</p>
 </td>
@@ -195,7 +195,7 @@ Each month, [!DNL Adobe Journey Optimizer] delivers usability improvements to ma
 <td>
 <p>You can now enrich Personalized optimization AI models with profile and context features, in addition to or instead of audiences. When creating an AI model, select up to 50 profile attributes from your profile schema, such as loyalty tier or churn propensity score, and up to 20 context attributes sent with the decision request, such as device type, language or page URL. Models use these signals to score decision items in real time and deliver more relevant offers. Context features are only available for decisioning policies used in inbound channels.
 <p>This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.</p>
-<p><img src="assets/do-not-localize/perso-optmization-model-profile-context.gif"></p>
+<p><img src="assets/do-not-localize/perso-optmization-model-profile-context.gif" alt="Profile and context features in the Create AI model screen"></p>
 <p>For more information, refer to the <a href="../experience-decisioning/ranking/create-ai-models.md#create-ranking-strategy">detailed documentation</a>.</p>
 <p>Availability date: November 3, 2026</p>
 </td>

@@ -28,7 +28,7 @@ This hidden page is a review copy of the September, October, and November 2026 r
 <td>
 <p>Spend less time investigating journey issues and get a head start on resolving them. When a <strong>Journey Custom Action failure</strong> or <strong>Journey Anomaly Detected</strong> alert fires, an <strong>AI Recommendations</strong> card on the Journey Optimizer home page highlights the issue. Select the card to review analysis and recommended next steps already prepared in Coworker, without having to request an investigation first. Continue the conversation to explore the findings and decide how to address the issue.</p>
 <p>This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.</p>
-<p><img src="assets/do-not-localize/ai-recommendations.gif"></p>
+<p><img src="assets/do-not-localize/ai-recommendations.gif" alt="AI Recommendations card on the Journey Optimizer home page"></p>
 <p>For more information, refer to the <a href="../start/user-interface.md#cx-enterprise-coworker">detailed documentation</a>.</p>
 <p>Availability date: November 16, 2026</p>
 
@@ -169,7 +169,7 @@ This hidden page is a review copy of the September, October, and November 2026 r
 <td>
 <p>You can now enrich Personalized optimization AI models with profile and context features, in addition to or instead of audiences. When creating an AI model, select up to 50 profile attributes from your profile schema, such as loyalty tier or churn propensity score, and up to 20 context attributes sent with the decision request, such as device type, language or page URL. Models use these signals to score decision items in real time and deliver more relevant offers. Context features are only available for decisioning policies used in inbound channels.
 <p>This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.</p>
-<p><img src="assets/do-not-localize/perso-optmization-model-profile-context.gif"></p>
+<p><img src="assets/do-not-localize/perso-optmization-model-profile-context.gif" alt="Profile and context features in the Create AI model screen"></p>
 <p>For more information, refer to the <a href="../experience-decisioning/ranking/create-ai-models.md#create-ranking-strategy">detailed documentation</a>.</p>
 <p>Availability date: November 3, 2026</p>
 
@@ -275,7 +275,7 @@ This release brings several new and improved [Coworker](../start/coworker.md) fe
 <tr>
 <td>
 <p>Email header fields and delivery settings can now be overridden at the journey or campaign action level, without requiring a separate channel configuration. From name, From email prefix, Reply-To, recipient address, and list-unsubscribe values can each be set using profile attributes or contextual data.</p><p>This change allows each individual journey or campaign to carry its own sender identity, useful when the same channel configuration serves multiple programs, regions, or teams that each need a distinct From address or reply routing.</p>
-<p><img src="assets/do-not-localize/override-email-config.gif"></p>
+<p><img src="assets/do-not-localize/override-email-config.gif" alt="Override email channel configuration toggle in an Email action"></p>
 <p>For more information, refer to the <a href="../email/create-email.md#override-email-channel-configuration">detailed documentation</a>.</p>
 <p>Availability date: October 26, 2026</p>
 
@@ -311,7 +311,7 @@ This release brings several new and improved [Coworker](../start/coworker.md) fe
 <tr>
 <td>
 <p>If you have purchased the High throughput transactional messaging add-on, you can now set up High throughput for API-triggered email and push campaigns yourself in the product UI through a dedicated channel configuration. You no longer need to request a manual setup for each resource. </p>
-<p><img src="assets/do-not-localize/high-throughput-config.gif"></p>
+<p><img src="assets/do-not-localize/high-throughput-config.gif" alt="Email settings of a channel configuration with High throughput setup"></p>
 <p>For more information, refer to the <a href="../campaigns/api-triggered-high-throughput.md">detailed documentation</a>.</p>
 <p>Availability date: October 26, 2026</p>
 
@@ -354,7 +354,7 @@ This release brings several new and improved [Coworker](../start/coworker.md) fe
 <!--<li>Define a reporting webhook for a custom channel and attach it to a channel configuration, so you can enrich your Journey Optimizer reports with interaction events.</li>-->
 </ul>
 <p>Previously available in Limited Availability, this capability is now available to all environments (General Availability), with the enhancements described above.</p>
-<p><img src="assets/do-not-localize/custom-channel.gif"></p>
+<p><img src="assets/do-not-localize/custom-channel.gif" alt="Custom channels list with the Create custom outbound channel button"></p>
 <p>For more information, refer to the <a href="../custom-channel/get-started-custom-channel.md">detailed documentation</a>.</p>
 <p>Availability date: October 2, 2026</p>
 
@@ -392,7 +392,7 @@ This release brings several new and improved [Coworker](../start/coworker.md) fe
 <p>To support compliance with open-tracking consent requirements such as the CNIL guidance in France, you can now honor a recipient's tracking consent without excluding them from an otherwise eligible email send. Tracking consent is stored in the Adobe Experience Platform profile and evaluated for each recipient at send time.</p>
 <p>A new <strong>Honor open tracking consent</strong> option in the email settings of the channel configuration removes the Journey Optimizer open-tracking pixel for recipients who have not consented. Email delivery, content, and unsubscribe links are unaffected.</p>
 <p>You can turn on the option at any time, without editing your existing journeys and campaigns. Note that some existing messages, such as transactional messages, need to be republished for the setting to apply.</p>
-<p><img src="assets/do-not-localize/honor-tracking-consent.gif"></p>
+<p><img src="assets/do-not-localize/honor-tracking-consent.gif" alt="Honor open tracking consent option in the email settings of the channel configuration"></p>
 <p>For more information, refer to the <a href="../email/open-tracking-consent.md#existing-messages">detailed documentation</a>.</p>
 <p>Availability date: October 29, 2026</p>
 
@@ -473,7 +473,7 @@ This release brings several new and improved [Coworker](../start/coworker.md) fe
 <td>
 <p>Five new alerts help you monitor journey message bounce and delivery error rates, receive notifications when journey <strong>Read Audience</strong> exports start and complete, and detect journey event delays due to queueing when the event throughput guardrail has been exceeded. Threshold-based alerts support configurable thresholds, and <strong>Read Audience</strong> export notifications support journey-level subscriptions.</p>
 <p>This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.</p>
-<p><img src="assets/do-not-localize/journey-alerts.gif"></p>
+<p><img src="assets/do-not-localize/journey-alerts.gif" alt="Journey alerts setup starting from the Journeys list"></p>
 <p>For more information, refer to the <a href="../reports/alerts.md#available-alerts">detailed documentation</a>.</p>
 <p>Availability date: October 29, 2026</p>
 
@@ -511,7 +511,7 @@ This release brings several new and improved [Coworker](../start/coworker.md) fe
 <tr>
 <td>
 <p>A new "Stop action" activity in the journey canvas now allows you to remove a profile from up to five inbound activities or experiences directly from a journey. This decouples inbound disqualification from journey exit.</p>
-<p><img src="assets/do-not-localize/stop-action.gif"></p>
+<p><img src="assets/do-not-localize/stop-action.gif" alt="Stop action activity added in the journey canvas"></p>
 <p>For more information, refer to the <a href="../building-journeys/stop-action.md">detailed documentation</a>.</p>
 <p>Availability date: October 12, 2026</p>
 
@@ -546,7 +546,7 @@ This release brings several new and improved [Coworker](../start/coworker.md) fe
 <tr>
 <td>
 <p>A new <strong>Validate</strong> button lets you run configuration checks, including message checks, when you're ready to test or publish, reducing repeated checks during editing and helping keep larger journey canvases responsive.</p>
-<p><img src="assets/do-not-localize/journey-validate.gif"></p>
+<p><img src="assets/do-not-localize/journey-validate.gif" alt="Validate button in the top bar of the journey canvas"></p>
 <p>For more information, refer to the <a href="../building-journeys/publish-journey.md#validate">detailed documentation</a>.</p>
 <p>Availability date: October 9, 2026</p>
 
@@ -736,7 +736,7 @@ The following improvements are coming to campaigns in this release.
 <p>Journey Optimizer now allows you to create public landing pages accessible to anyone, and from there capture data from anonymous visitors into Experience Platform non-profile enabled datasets. You can share the landing page URL anywhere, such as in emails, SMS messages or on your website.</p>
 <p>To reuse your existing Journey Optimizer branded subdomains for public landing pages, you need to migrate them to Cloudflare.</p>
 <p>This capability is available in Limited Availability. Contact your Adobe representative to request access.</p>
-<p><img src="assets/do-not-localize/anonymous-lp.gif"></p>
+<p><img src="assets/do-not-localize/anonymous-lp.gif" alt="Create landing page screen for a public landing page"></p>
 <p>For more information, refer to the <a href="../landing-pages/lp-anonymous.md">detailed documentation</a>.</p>
 <p>Availability date: October 28, 2026</p>
 
@@ -776,7 +776,7 @@ The following improvements are coming to campaigns in this release.
 <td>
 <p>Define your own business fields, such as line of business, product or cost center, in the schemas provided for Action campaigns, journeys and Orchestrated campaigns. Select up to 10 fields per entity type, then fill them in from the <strong>Metadata fields</strong> section of the properties of each journey or campaign. The values are recorded in dedicated datasets that you can use for reporting, exports and audience creation.</p>
 <p>This capability is available in Limited Availability for a set of customers. Contact your Adobe representative to request access.</p>
-<p><img src="assets/do-not-localize/custom-metadata.gif"></p>
+<p><img src="assets/do-not-localize/custom-metadata.gif" alt="Custom metadata schema for campaigns in the schema editor"></p>
 <p>For more information, refer to the <a href="../administration/custom-metadata.md">detailed documentation</a>.</p>
 <p>Availability date: October 29, 2026</p>
 
@@ -947,7 +947,7 @@ The following capabilities and improvements are coming to content management in 
 <td>
 <p>When you preview your content, Journey Optimizer now automatically checks the web links it contains and flags broken, insecure, or unreachable URLs before you send.</p>
 <p>This capability is available in Limited Availability for a set of customers. Contact your Adobe representative to request access.</p>
-<p><img src="assets/do-not-localize/url-validation.gif"></p>
+<p><img src="assets/do-not-localize/url-validation.gif" alt="URL validation in the Simulate content screen of an email"></p>
 <p>For more information, refer to the <a href="../content-management/url-validation.md">detailed documentation</a>.</p>
 <p>Availability date: September 30, 2026</p>
 
@@ -1886,7 +1886,7 @@ The following capabilities and improvements are coming to the Email Designer in 
 <tr>
 <td>
 <p>The Email Designer now includes built-in <strong>collaboration tools</strong> for commenting and resolution, so marketing teams can review, discuss, and finalize email content directly within Journey Optimizer instead of sharing drafts over external tools like chat, email threads, or spreadsheets. Invite collaborators and reviewers, add general or component-specific comments, and reply to, resolve, and manage comment threads — all without leaving the Email Designer.</p>
-<p><img src="assets/do-not-localize/email-collaboration-tools.gif"></p>
+<p><img src="assets/do-not-localize/email-collaboration-tools.gif" alt="Email Designer with collaboration tools for commenting"></p>
 <p>For more information, refer to the <a href="../email/email-collaboration.md">detailed documentation</a>.</p>
 <p>Availability date: September 25, 2026.</p>
 
@@ -1921,7 +1921,7 @@ The following capabilities and improvements are coming to the Email Designer in 
 <tr>
 <td>
 <p>The Email Designer now includes a built-in <strong>Table component</strong>, allowing you to structure content in rows and columns directly within your email. Drag and drop the component onto your canvas, customize the number of rows and columns, and style each cell independently to create clear, organized layouts without relying on custom HTML.</p>
-<p><img src="assets/do-not-localize/table-component.gif"></p>
+<p><img src="assets/do-not-localize/table-component.gif" alt="Table component in the Components list of the Email Designer"></p>
 <p>For more information, refer to the <a href="../email/content-components.md#table">detailed documentation</a>.</p>
 <p>Availability date: September 24, 2026.</p>
 
@@ -1955,7 +1955,7 @@ The following capabilities and improvements are coming to the Email Designer in 
 <td>
 <p>Email themes now support dark mode, so each color variant can render with a look tailored to recipients viewing your email in a dark mode-enabled client.</p>
 <p>When enabled, a default dark palette is generated automatically for every variant, and you can further customize it with a different palette or your own custom colors — independently from the light mode design, so changes made in one mode do not affect the other.</p>
-<p><img src="../email/assets/theme-dark-mode-support.gif"></p>
+<p><img src="../email/assets/theme-dark-mode-support.gif" alt="Enable dark mode toggle in the Colors panel of the Create theme screen"></p>
 <p>For more information, refer to the <a href="../email/apply-email-themes.md">detailed documentation</a>.</p>
 <p>Availability date: September 24, 2026.</p>
 
