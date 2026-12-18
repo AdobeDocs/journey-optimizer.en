@@ -412,7 +412,7 @@ Yes, follow the best practices below:
 
 Segmentation is performed on Recipients while sending against the Adobe Experience Platform Profile. The Recipient target dimension extends the unified Profile with additional data that is used for segmentation within Orchestrated campaigns, while Recipient is reconciled with Profile at runtime for sending messages and check the consent policy and business rules. This reconciliation is useful for unifying business rules and consent application at profile level.
 
-![](assets/recipients-and-profiles.png)
+![Profile target dimension reconciled with the Real-Time Customer Profile for personalization](assets/recipients-and-profiles.png)
 
 **Learn more**
 

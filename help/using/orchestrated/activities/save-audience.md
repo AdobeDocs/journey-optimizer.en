@@ -61,13 +61,13 @@ Follow these steps to configure the **[!UICONTROL Save audience]** activity:
 
     ➡️ [Follow the steps detailed in this page to create your Campaign Targeting dimension](../target-dimension.md)
 
-    ![](../assets/save-audience-1.png)
+    ![Profile mapping field in the Save Audience activity pane](../assets/save-audience-1.png)
 
 1. Click **[!UICONTROL Add audience mappings]** to include additional data from attributes of the **[!UICONTROL Target dimension]** or enriched **[!UICONTROL Profile attributes]**.
 
     This allows you to associate more information with the **[!UICONTROL Saved audience]** activity beyond the primary profile mapping, enhancing targeting and personalization options.
 
-    ![](../assets/save-audience-2.png)
+    ![Add audience mappings button in the Save audience activity pane](../assets/save-audience-2.png)
 
 1. Finalize your setup by saving and publishing the Orchestrated campaign. This will generate and store your audience.
 
@@ -79,7 +79,7 @@ Follow these steps to configure the **[!UICONTROL Save audience]** activity:
 
 The content of the saved audience is then available in the detail view of the audience, which can be accessed from the **[!UICONTROL Audiences]** menu, or can be selected when targeting an audience, for example with a **[!UICONTROL Read audience]** activity.
 
- ![](../assets/save-audience-4.png)
+ ![Select audience dialog with the saved audience selected](../assets/save-audience-4.png)
 
 >[!NOTE]
 >
@@ -89,6 +89,6 @@ The content of the saved audience is then available in the detail view of the au
 
 The following example demonstrates how to create a simple audience using targeting. A query identifies all recipients who booked a trip in the last 30 days by filtering this population within your Orchestrated campaign. By choosing **Recipients - CRMID** as the **Targeting dimension**, the audience targets each individual booking event rather than just the recipient as a whole. The **[!UICONTROL Save audience]** activity then captures these profiles to create a reusable audience of recent purchasers.
 
-![](../assets/save-audience-3.png)
+![Query and Save audience activities with the Recipients - crmid mapping](../assets/save-audience-3.png)
 
 {{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-activities-save-audience.md}}

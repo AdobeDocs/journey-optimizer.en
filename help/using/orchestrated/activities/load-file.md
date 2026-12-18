@@ -98,7 +98,7 @@ Configure the activity in two parts: define the expected file structure with a s
 
 1. Add a **[!UICONTROL Load file]** activity to your Orchestrated campaign canvas.
 
-    ![](../assets/load-file.png)
+    ![Load file activity on the canvas with its properties pane](../assets/load-file.png)
 
 1. Enter a **[!UICONTROL Label]** for the activity.
 
@@ -114,11 +114,11 @@ Use a sample file to configure **[!UICONTROL Columns]** and **[!UICONTROL Format
 
 1. In the **[!UICONTROL File type]** drop-down, specify whether the file uses **delimited columns** or **fixed-width columns**.
 
-    ![](../assets/load-file-sample.png)
+    ![Use file dialog for the sample file with the File type drop-down](../assets/load-file-sample.png)
 
 1. In the **[!UICONTROL Columns]** section, expand each column and configure its properties.
 
-    ![](../assets/load-file-sample-columns.png)
+    ![Columns section of the Use file dialog with an expanded column](../assets/load-file-sample-columns.png)
 
     After you select a **[!UICONTROL Data type]**, additional options appear for that type. Expand the sections below for parameters common to all columns and for type-specific options.
 
@@ -198,7 +198,7 @@ Use a sample file to configure **[!UICONTROL Columns]** and **[!UICONTROL Format
 
 1. In the **[!UICONTROL Formatting]** section, specify how the file is structured so rows and columns are read correctly when the campaign runs. The target file must use the same formatting as the sample file.
 
-    ![](../assets/load-file-sample-formatting.png)
+    ![Formatting section of the Use file dialog for the sample file](../assets/load-file-sample-formatting.png)
 
     * **[!UICONTROL Use first line as column header]** — When selected, the first line of the file is treated as column names. This option is typically enabled when you configure the sample from a file that includes a header row.
     * **[!UICONTROL Use a line number as identifier]** — When selected, each row is identified by its line number in the file.
@@ -217,7 +217,7 @@ Specify the file to load at campaign execution and how each row is matched to ex
 
 1. In the **[!UICONTROL Target file]** section, select the CSV or TXT file containing the audience to target.
 
-    ![](../assets/load-file-target.png)
+    ![Target file section of the Load file activity with a file selected](../assets/load-file-target.png)
 
     >[!CAUTION]
     >

@@ -73,11 +73,11 @@ Set the targeting dimension, build your query, and choose how the activity decid
 
 1. In **[!UICONTROL Audience]**, pick the **[!UICONTROL Targeting dimension]**, e.g. recipients, subscribers, and click **[!UICONTROL Continue]**. Learn more on [Targeting dimensions](../target-dimension.md).
 
-     ![](../assets/incremental-query.png)
+     ![Targeting dimension field in the Audience section of the Incremental query activity](../assets/incremental-query.png)
 
 1. Click **[!UICONTROL Add condition]** to define the query. [Learn how to use the rule builder](../orchestrated-rule-builder.md).
 
-     ![](../assets/incremental-query-2.png)
+     ![Edit audience dialog of the rule builder with a custom condition](../assets/incremental-query-2.png)
 
 1. Under **[!UICONTROL Processed data]**, choose your **[!UICONTROL Path to the date field]**. A date field is required, and the attribute must use the **Date Time** format. Each run returns only rows whose date is after the last execution.
 

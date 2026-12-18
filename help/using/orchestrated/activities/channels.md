@@ -120,7 +120,7 @@ See [Guardrails and limitations](../guardrails.md) for all Orchestrated campaign
 
 1. Add a channel activity into the canvas. Available channel activities are **[!UICONTROL Email]**, **[!UICONTROL Line]**, **[!UICONTROL Mobile message]**, **[!UICONTROL Push]** and **[!UICONTROL Direct mail]**, along with the custom channels created by your administrators.
 
-    ![image showing the canvas with available activities](../assets/channel-add.png)
+    ![Channel activities section in the activity list on the canvas](../assets/channel-add.png)
 
 1. In the right rail, use the **[!UICONTROL Category]** field to choose **[!UICONTROL Marketing]** or **[!UICONTROL Transactional]** for this message. Transactional messages do not require opt-in and are suited for time-sensitive communications such as disruptions, emergencies, or cancellations.
 
@@ -135,7 +135,7 @@ See [Guardrails and limitations](../guardrails.md) for all Orchestrated campaign
        * **[!UICONTROL One message per profile]**: Send one message per profile, even when several rows from the secondary dimension exist.
        * **[!UICONTROL One message per secondary dimension]**: Send one message per qualifying row from the secondary dimension. When several rows match the same profile, that profile can receive multiple messages.
 
-    ![image showing the Target section with secondary dimension options](../assets/secondary-dimension.png)
+    ![Target section of the Email activity with the secondary dimension options](../assets/secondary-dimension.png)
 
     **Example** – Suppose a "flights" table is linked to your recipients table and you want each profile to receive one message per flight that applies to them. Select **[!UICONTROL One message per secondary dimension]**. Use **[!UICONTROL One message per profile]** when you only want one message per profile regardless of how many related flight rows qualify.
 
@@ -167,7 +167,7 @@ Use the **[!UICONTROL Actions]** tab to select a channel configuration for your 
 
     The list of channel configurations is filtered according to the target you set for the delivery in the properties pane when selecting it from the canvas. Only configurations that are compatible with that target appear.
 
-    ![image showing the Actions section](../assets/channel-actions.png)
+    ![Actions tab of the Email activity with the Email channel configuration field](../assets/channel-actions.png)
 
 1. **Apply capping rules**
 
@@ -181,7 +181,7 @@ Use the **[!UICONTROL Actions]** tab to select a channel configuration for your 
 
     Use the **[!UICONTROL Languages]** section to create content in multiple languages within your campaign. To do so, click the **[!UICONTROL Add languages]** button and select the desired **[!UICONTROL Language settings]**. Detailed information on how to set up and use multilingual capabilities are available in this section: [Get started with multilingual content](../../content-management/multilingual-gs.md).
 
-    ![image showing the Content experiment section](../assets/channel-experiment.png)
+    ![Content experiment and Languages sections of the Actions tab](../assets/channel-experiment.png)
 
 Additional settings are available depending on the selected communication channel. Expand the sections below for more information.
 
@@ -205,7 +205,7 @@ After selecting your channel configuration, enable **[!UICONTROL Override email 
 
 For any field you leave blank, [!DNL Journey Optimizer] uses the value from the selected channel configuration.
 
-![image showing the email header personalization settings](../assets/email-header.png)
+![Override email delivery settings section with Email header overrides](../assets/email-header.png)
 +++
 
 +++**Track engagement** (Email and Mobile).
@@ -241,13 +241,13 @@ From the message editor on a channel activity, insert **[!UICONTROL Profile attr
 
 ➡️ [Learn how to add personalization in Orchestrated campaigns](../add-personalization.md), including enrichment collection arrays, array functions, and `{{#each}}` iteration.
 
-![](../assets/oc-personalization.png)
+![Edit personalization dialog in the Email Designer with Profile attributes selected](../assets/oc-personalization.png)
 
 When creating conditional content for an email delivery, you can use **[!UICONTROL Target]** attributes from the campaign worktable. These attributes include incoming audience or enrichment data from relational schemas, so you can show different content based on the target record. Conditions are specific to the current delivery and cannot be saved as reusable conditions.
 
 ➡️ [Learn how to create conditional content in the Email Designer](../../personalization/dynamic-content.md#emails).
 
-![](../assets/conditional-content-target.png)
+![Create condition dialog in the Email Designer with the Target attributes folder](../assets/conditional-content-target.png)
 
 >[!NOTE]
 >
@@ -262,7 +262,7 @@ Once the content is created, you can preview and test it using either simulation
 * Click **[!UICONTROL Simulate content]** to test content variations with sample input data or AI auto-generation. [Learn how to simulate content variations](../../test-approve/simulate-sample-input.md)
 * Click **[!UICONTROL Simulate content]**, then select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown to preview and test your content with test profiles. [Learn more](../../content-management/preview-test.md)
 
-![image showing the Simulate Content button](../assets/channel-simulate.png)
+![Simulate Content button in the top bar of the Email Designer](../assets/channel-simulate.png)
 
 When you simulate content with **test profiles** in an Orchestrated campaign, two important constraints apply:
 
@@ -294,11 +294,11 @@ When sending a proof message to test a channel activity in an Orchestrated campa
 
 By default, for non-recurring orchestrated campaigns, message delivery is paused until you explicitly approve the send. After publishing the campaign, confirm the send request from **[!UICONTROL Properties]** in the **right rail** while the channel activity is selected.
 
-![image showing the Confirm button](../assets/confirm-sending.png)
+![Confirm button in the properties of the SMS activity in a live campaign](../assets/confirm-sending.png)
 
 Sending confirmation can be disabled before publishing the orchestrated campaign. To do so, select the channel activity on the canvas, go to **[!UICONTROL Properties]** in the **right rail**, and turn on **[!UICONTROL Send without confirmation]**.
 
-![image showing the Send without confirmation button](../assets/send-without-confirmation.png)
+![Send without confirmation toggle in the SMS activity properties](../assets/send-without-confirmation.png)
 
 >[!NOTE]
 >
@@ -314,7 +314,7 @@ To set rate control, follow these steps:
 
 1. Select an outbound channel activity in the canvas and click **[!UICONTROL Edit email]**, **[!UICONTROL Edit Mobile message]**, or **[!UICONTROL Edit Push]** depending on the chosen channel.
 
-    ![image showing the canvas with an Email activity](../assets/channel-edit.png)
+    ![Edit email button in the properties pane of an Email activity on the canvas](../assets/channel-edit.png)
 
 1. Navigate to the **[!UICONTROL Schedule]** tab, and enable the **[!UICONTROL Throttle delivery]** option in the **[!UICONTROL Delivery settings]** section.
 
@@ -349,7 +349,7 @@ This pattern lets you extend your campaign reach beyond native channels and enga
 
 When the message content is ready, navigate back to your Orchestrated campaign using the **[!UICONTROL Back]** arrow. You can then complete the activities orchestration in the canvas and publish the campaign to start sending messages. [Learn how to start and monitor Orchestrated campaigns](../start-monitor-campaigns.md)
 
-![image showing the back button](../assets/channel-back.png)
+![Back arrow in the header of the email Content tab](../assets/channel-back.png)
 
 <!--
 ## Examples {#cross-channel-workflow-sample}

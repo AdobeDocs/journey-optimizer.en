@@ -58,7 +58,7 @@ Start by setting up campaign orchestration by mapping a relational schema to the
 
 1. From **[!UICONTROL Administration]**, access the **[!UICONTROL Configurations]** menu and select **[!UICONTROL Campaign Target Dimension]**.
      
-     ![](assets/target-dimension-1.png)
+     ![Campaign Target Dimension card with its Manage button on the Admin Controls dashboard](assets/target-dimension-1.png)
 
 1. Click **[!UICONTROL Create]** to start creating your **[!UICONTROL Targeting dimension]**.
 
@@ -72,13 +72,13 @@ Start by setting up campaign orchestration by mapping a relational schema to the
 
      [Learn more in Adobe Experience Platform documentation](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/schema/composition#identity)
 
-     ![](assets/target-dimension-2.png)
+     ![Create Target Dimension pane for choosing the schema and identity value](assets/target-dimension-2.png)
 
 1. Click **[!UICONTROL Save]** to complete the setup. Note that once created, a **[!UICONTROL Target dimension]** cannot be edited. 
 
 1. Access ![advanced menu](assets/do-not-localize/rule-builder-icon-more.svg) to delete your **[!UICONTROL Target dimension]**. You cannot delete a **[!UICONTROL Target dimension]** that is referenced by an active channel configuration.
 
-     ![](assets/target-dimension-5.png)
+     ![More actions menu with Delete in the Profile target dimension list](assets/target-dimension-5.png)
 
 After configuring the **[!UICONTROL Target Dimension]**, proceed to create and set up your **[!UICONTROL Channel Configuration]** and define the corresponding **[!UICONTROL Execution Details]**.
 

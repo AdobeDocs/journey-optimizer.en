@@ -118,7 +118,7 @@ To test the channel activity and review its results:
 
 1. Select the channel activity in the canvas, then click **[!UICONTROL Run test]**.
 
-    ![](assets/run-test.png)
+    ![Run test button in the Mobile message activity pane of the campaign canvas](assets/run-test.png)
 
     >[!NOTE]
     >

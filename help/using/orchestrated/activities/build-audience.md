@@ -46,7 +46,7 @@ Follow these steps to configure the **[!UICONTROL Build audience]** activity:
 
 1. Add a **[!UICONTROL Build audience]** activity.
 
-    ![](../assets/build-audience.png)
+    ![Build audience activity properties with the Audience section](../assets/build-audience.png)
 
 1. Define a **[!UICONTROL Label]**.
 
@@ -68,11 +68,11 @@ You can also add a **[!UICONTROL Build audience]** activity after another activi
 
 Here is an example of an Orchestrated campaign with two **[!UICONTROL Build audience]** activities. The first targets profiles that have items in their cart, followed by an email delivery. The second targets profiles with a wishlist, followed by an SMS delivery.
 
-![](../assets/build-audience-2.png)
+![Orchestrated campaign with two Build audience activities, followed by Email and SMS](../assets/build-audience-2.png)
 
 In the example below, the **[!UICONTROL Build audience]** activity uses the rule builder to filter profiles by their subscription plan. A condition is set on the `plan` attribute to include only profiles where `plan = "basic"`, narrowing the audience to basic-tier subscribers before passing them to the next activity.
 
-![](../assets/build-audience-plan.png){width="50%"}
+![Custom condition panel for the Plan Name attribute with the Basic value to select](../assets/build-audience-plan.png){width="50%"}
 
 ## Extended data enrichment {#extended-data-enrichment}
 
@@ -100,7 +100,7 @@ In this example, you target the products whose highest purchase price exceeds 10
 
 1. A first **[!UICONTROL Build audience]** activity targets the **Purchases** table. Its enrichment data contains the **Price** attribute with the `Max` aggregate function, and the **Product** attribute with the **[!UICONTROL Group]** option selected. In **[!UICONTROL Advanced parameters]**, **[!UICONTROL Disable automatic adding of the primary keys of the targeting dimension]** is selected. The outbound transition contains one row per product, with its highest price.
 
-    ![First Build audience activity on the Purchases table, with Max(Price) and Product grouped in its enrichment data, followed by a Reconciliation activity](../assets/build-audience-enrichment-example.png)
+    ![First Build audience on Purchases with maximum price and grouped Product enrichment data](../assets/build-audience-enrichment-example.png)
 
 1. A **[!UICONTROL Reconciliation]** activity links the **Product** value of each row to the products table, so that the population has a targeting dimension again.
 
@@ -108,7 +108,7 @@ In this example, you target the products whose highest purchase price exceeds 10
 
 1. A second **[!UICONTROL Build audience]** activity, added after the **[!UICONTROL Reconciliation]** activity, keeps the rows where the price is greater than 100.
 
-    ![Second Build audience activity after the Reconciliation activity, with Reconciliation as its targeting dimension and the query Max(Price) greater than 100](../assets/build-audience-inbound-example.png)
+    ![Second Build audience after Reconciliation, with maximum price greater than 100](../assets/build-audience-inbound-example.png)
 
 +++
 

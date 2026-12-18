@@ -38,7 +38,7 @@ Retargeting allows you to follow up with recipients based on how they responded 
 * **[!UICONTROL Message Feedback]**: captures delivery-related events, e.g. message sent, opened, bounced, etc. It also stores the execution metadata added to your messages, which you can [use to target recipients](#feedback-metadata) (Limited Availability).
 * **[!UICONTROL Email Tracking]**: captures user actions, e.g. clicks and opens.
 
-![](assets/do-not-localize/retarget-schema.png){zoomable="yes"}
+![Retargeting cycle from initial campaign to monitoring, analysis and follow-up campaign](assets/do-not-localize/retarget-schema.png){zoomable="yes"}
 
 
 ## Create a feedback-based retargeting rule {#feedback-retarget}
@@ -69,7 +69,7 @@ Using this data, you can define rules to identify recipients who received a prev
 
 1. Alternatively, you can manually build custom rules. In the **[!UICONTROL Rule Builder]**, click **[!UICONTROL Add Condition]** and select **[!UICONTROL Message Feedback]** from the **[!UICONTROL Attributes Picker]**. Click **[!UICONTROL Confirm]** to create a **Message Feedback Exists such as** condition.
 
-    ![](assets/retarget_1.png){zoomable="yes"}
+    ![Select attribute dialog with Message Feedback selected under Recipients](assets/retarget_1.png){zoomable="yes"}
 
 Once the **Message Feedback Exists such as** condition is created, add conditions linked to the **[!UICONTROL Message feedback]** attribute to define which messages to target. Choose among the following options, and combine them as needed.
 
@@ -81,11 +81,11 @@ Use the **[!UICONTROL Feedback Status]** attribute to target message delivery ev
 
 1. Search for the **[!UICONTROL Feedback Status]** attribute and click **[!UICONTROL Confirm]**.
 
-   ![](assets/retarget_3.png){zoomable="yes"}
+   ![Select attribute dialog with Feedback Status found under Message Feedback](assets/retarget_3.png){zoomable="yes"}
 
 1. In the **[!UICONTROL Custom condition]** menu, choose which delivery status to track in the **[!UICONTROL Value]** drop-down. 
 
-   ![](assets/retarget_4.png){zoomable="yes"}
+   ![Value drop-down of delivery statuses in the Custom condition pane](assets/retarget_4.png){zoomable="yes"}
 
 ### Target a specific Orchestrated campaign {#feedback-campaign-name}
 
@@ -97,7 +97,7 @@ Use the **[!UICONTROL Orchestrated Campaign Name]** attribute to target a specif
 
 1. Select **[!UICONTROL Orchestrated Campaign Name]**.
 
-   ![](assets/retarget_5.png){zoomable="yes"}
+   ![Select attribute dialog with Orchestrated Campaign Name selected](assets/retarget_5.png){zoomable="yes"}
 
 1. In the **[!UICONTROL Custom condition]** menu, specify the campaign name in the **[!UICONTROL Value]** field.
 
@@ -111,7 +111,7 @@ Use the **[!UICONTROL Orchestrated Campaign Action Name]** attribute to target a
 
 1. Select **[!UICONTROL Orchestrated Campaign Action Name]**.
 
-   ![](assets/retarget_6.png){zoomable="yes"}
+   ![Select attribute dialog with Orchestrated Campaign Action Name selected](assets/retarget_6.png){zoomable="yes"}
 
 1. In the **[!UICONTROL Custom condition]** menu, specify the campaign action name in the **[!UICONTROL Value]** field.
 
@@ -133,7 +133,7 @@ If your messages carry execution metadata, you can target them by the key-value 
 
    `Recipients > message_feedback > _experience > customerJourneyManagement > messageExecution > metadata`.
 
-   ![](assets/retarget_metadata.png){zoomable="yes"}
+   ![Select attribute dialog with the metadata attribute under Message Execution](assets/retarget_metadata.png){zoomable="yes"}
 
 1. Click **[!UICONTROL Confirm]**. This attribute is a map, a list of key-value pairs, so your condition is based on a key.
 
@@ -141,13 +141,13 @@ If your messages carry execution metadata, you can target them by the key-value 
 
 1. Select an operator, then enter the value to compare, if needed. [Learn more about the operators for map attributes](edit-expressions.md#map-operators)
 
-   ![](assets/retarget_metadata_condition.png){zoomable="yes"}
+   ![Custom condition pane for a metadata key and value](assets/retarget_metadata_condition.png){zoomable="yes"}
 
 ### Next steps {#feedback-next-steps}
 
 You have now configured a Feedback-based retargeting rule to identify recipients based on the delivery status or the execution metadata of a previous message, such as sent, opened, bounced, or marked as spam. With this audience defined, you can either add a follow-up email or further refine your targeting by [configuring a Tracking-based retargeting rule](#tracking-based), which uses user interaction data.
 
-![](assets/retarget_9.png){zoomable="yes"}
+![Completed feedback-based retargeting rule in the rule builder](assets/retarget_9.png){zoomable="yes"}
 
 ## Create a Tracking-based retargeting rule {#tracking-based}
 
@@ -165,11 +165,11 @@ To retarget recipients based on message interactions (e.g., open or click), use 
 
    1. In the **[!UICONTROL Rule Builder]**, click **[!UICONTROL Select or save a filter]** and choose **[!UICONTROL Campaign feedback]** from the list.
 
-      ![](assets/retarget_11.png){zoomable="yes"}
+      ![Campaign feedback option in the Select or save filter menu](assets/retarget_11.png){zoomable="yes"}
 
    1. Select the filter rule and choose the **[!UICONTROL Behavior]** you want to target, such as **[!UICONTROL Message opened]**, or **[!UICONTROL Message clicked]**.
 
-      ![](assets/retarget_13.png){zoomable="yes"}
+      ![Behavior drop-down in the Campaign feedback pane of the rule builder](assets/retarget_13.png){zoomable="yes"}
 
    1. Click ![folder icon ](assets/do-not-localize/folder-search.svg) to select the specific campaign you want to retarget. You have two options:
    
@@ -183,19 +183,19 @@ To retarget recipients based on message interactions (e.g., open or click), use 
 
    Click **[!UICONTROL Confirm]** to create a **Email Tracking Exists such as** condition.
 
-    ![](assets/retarget_2.png){zoomable="yes"}
+    ![Select attribute dialog with Email Tracking selected under Recipients](assets/retarget_2.png){zoomable="yes"}
 
 1. To target recipients' interactions with a message, add another condition linked to the **[!UICONTROL Email tracking]** attribute and search for the **[!UICONTROL Interaction Type]** attribute.
 
-   ![](assets/retarget_7.png){zoomable="yes"}
+   ![Select attribute dialog with Interaction Type found under Email Tracking](assets/retarget_7.png){zoomable="yes"}
 
 1. From the custom condition options, use **[!UICONTROL Included in]** as the operator and select one or more values depending on your use case, e.g. **[!UICONTROL Message Opened]** or **[!UICONTROL Message Link Clicked]**.
 
-   ![](assets/retarget_8.png){zoomable="yes"}
+   ![Value drop-down of interaction types in the Custom condition pane](assets/retarget_8.png){zoomable="yes"}
 
 You have now configured a Tracking-based retargeting rule to target recipients based on their interactions with a previous message, such as email opens or link clicks, using data from the **[!UICONTROL Email Tracking]** attribute. With this audience defined, you can either add a follow-up action or further refine your targeting by combining it with a [Feedback-Based retargeting rule](#feedback-retarget) to include message outcomes such as sent, bounced, or marked as spam.
 
 
-![](assets/retarget_10.png){zoomable="yes"}
+![Tracking-based retargeting rule combining Message Feedback and Email Tracking conditions](assets/retarget_10.png){zoomable="yes"}
 
 {{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-retarget.md}}

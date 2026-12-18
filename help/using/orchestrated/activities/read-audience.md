@@ -60,11 +60,11 @@ Follow these steps to configure the **[!UICONTROL Read audience]** activity:
 
 1. Before adding your **[!UICONTROL Read audience]** activity, make sure to select a **[!UICONTROL Merge policy]** in your Campaign settings.
 
-    ![](../assets/read-audience-6.png)
+    ![Campaign settings dialog with the Merge policy field](../assets/read-audience-6.png)
 
 1. Add a **[!UICONTROL Read audience]** activity to your Orchestrated campaign.
     
-    ![](../assets/read-audience-1.png)
+    ![Read audience in the Targeting activities menu of the canvas](../assets/read-audience-1.png)
 
 1. Enter a **[!UICONTROL Label]** to your activity. This label will serve as the name of your audience.
 
@@ -74,13 +74,13 @@ Follow these steps to configure the **[!UICONTROL Read audience]** activity:
     >
     >Currently, the **[!UICONTROL Read audience]** activity only supports audiences created with Orchestrated campaigns, Custom upload, Federated Audience Composition, or Segmentation Service.
 
-   ![](../assets/read-audience-2.png)
+   ![Select audience dialog with one audience selected](../assets/read-audience-2.png)
 
 1. Choose an **[!UICONTROL Entity​]** from your Campaign Targeting dimension. This setting defines the target entity and the attribute used to reconcile the audience with the target dimension.
 
     ➡️ [Follow the steps detailed in this page to create your Campaign Targeting dimension](../target-dimension.md)
 
-    ![](../assets/read-audience-3.png)
+    ![Entity field in the Read audience activity pane](../assets/read-audience-3.png)
 
 1. Select **[!UICONTROL Add attribute]** to enrich your selected audience with additional data. This step lets you add profile attributes to the audience, resulting in a list of recipients enhanced with those attributes.
 
@@ -96,7 +96,7 @@ Follow these steps to configure the **[!UICONTROL Read audience]** activity:
     >
     > While some attributes may appear in the picker, their availability at runtime depends on whether the audience data has been successfully reconciled and merged with the **Adobe Experience Platform Profile**.
 
-    ![](../assets/read-audience-4.png)
+    ![Attribute added under Profile attributes in the Read audience pane](../assets/read-audience-4.png)
 
 Once an audience is created, it is available in read-only and can no longer be edited. It can only be used after the creation process is fully completed.
 
@@ -104,6 +104,6 @@ Once an audience is created, it is available in read-only and can no longer be e
 
 In the example below, the **[!UICONTROL Read audience]** activity is used to retrieve a previously created and saved audience of profiles who subscribed to the newsletter. The audience is then enriched with the **Loyalty membership** attribute to enable targeting of users who are registered members of the loyalty program.
 
-![](../assets/read-audience-5.png)
+![Read audience activity enriched with a Loyalty Member attribute, followed by Email](../assets/read-audience-5.png)
 
 {{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-activities-read-audience.md}}

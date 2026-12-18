@@ -43,7 +43,7 @@ To create an Orchestrated campaign, follow these steps:
 
     You will choose whether each message is marketing or transactional when you add a [channel activity](../orchestrated/activities/channels.md).
 
-     ![](assets/create-modal.png)
+     ![Create your campaign dialog with the Orchestration option selected](assets/create-modal.png)
 
 1. Define the campaign properties.
 
@@ -66,7 +66,7 @@ To create an Orchestrated campaign, follow these steps:
 
      You can access the campaign properties at any time using the ![Campaign settings icon](assets/do-not-localize/campaign-settings.svg) button next to the campaign's name.
 
-     ![](assets/inventory-create.png)
+     ![Campaign settings dialog opened from the button next to the campaign name](assets/inventory-create.png)
 
 ## Schedule the campaign {#schedule}
 
@@ -101,7 +101,7 @@ To configure the campaign schedule, follow these steps:
 
 1. Open the campaign and click the **[!UICONTROL As soon as possible]** button.
 
-     ![](assets/create-schedule.png)
+     ![Scheduler dialog opened from the As soon as possible button of the campaign](assets/create-schedule.png)
 
 1. Select an execution frequency for the campaign, then configure the available options. The settings vary depending on the selected frequency:
 

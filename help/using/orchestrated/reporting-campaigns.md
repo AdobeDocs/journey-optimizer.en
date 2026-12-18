@@ -39,7 +39,7 @@ subfeature_v2:
 
 Orchestrated campaign offers you actionable insights through its robust reporting capabilities. These insights help you better understand audience behavior, measure the performance of each step in your customer journey, and make data-driven decisions to optimize future campaigns. With detailed metrics and visualizations, you can track engagement and fine-tune your targeting strategies for maximum impact.
 
-![](assets/report-orchestrated.png)
+![Reports menu in the canvas of a completed Orchestrated campaign](assets/report-orchestrated.png)
 
 ## Types of reports {#reporting-types}
 

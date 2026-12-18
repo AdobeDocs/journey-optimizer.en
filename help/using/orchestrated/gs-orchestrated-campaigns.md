@@ -52,7 +52,7 @@ While cross-channel marketing is essential, Orchestrated campaigns make it seaml
 
 To view campaign schedules, use the unified **[!UICONTROL Calendar]** menu. [Learn how to use the Calendar](../start/calendar.md).
 
-![](assets/canvas-example-diagram.png){zoomable="yes"}
+![Orchestrated campaign canvas with a Fork, audience queries, Union, Exclusion and Email](assets/canvas-example-diagram.png){zoomable="yes"}
 
 ➡️ [Discover Orchestrated campaigns in video](#video-oc) 
 
@@ -92,7 +92,7 @@ Both canvases are optimized for their respective use cases: Journey canvas publi
 
 The Orchestrated campaign canvas is a representation of what is supposed to happen. It describes the various tasks to be performed and how they are linked together. 
 
-![image showing an Orchestrated campaign canvas](assets/canvas-example.png)
+![Orchestrated campaign canvas with a Fork splitting into SMS and Email branches](assets/canvas-example.png)
 
 Each Orchestrated campaign contains:
 
