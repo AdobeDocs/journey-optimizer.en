@@ -92,7 +92,7 @@ Follow these steps to set up the data foundation for Journey Optimizer:
 
 In addition, to be able to send messages in journeys, you must configure **[!UICONTROL Data Sources]**, **[!UICONTROL Events]** and **[!UICONTROL Actions]**. Learn more [in this section](../../configuration/about-data-sources-events-actions.md).
 
-![](../assets/admin-menu.png)
+![Admin Controls dashboard opened from Configurations in the left menu](../assets/admin-menu.png)
 
 * The **Data Source** configuration allows you to define a connection to a system to retrieve additional information that will be used in your journeys. Learn more about Data Sources [in this section](../../datasource/about-data-sources.md).
 

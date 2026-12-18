@@ -91,13 +91,13 @@ CX Enterprise Coworker is the in-product conversational experience. On the Journ
 
 Coworker can also start working for you. The **[!UICONTROL AI Recommendations]** panel, on the right side of the home page, surfaces AI-generated recommendations when specific alerts are triggered. For now, AI recommendations support two alerts: **Journey Anomaly Detected** and **Custom action error rate exceeded**. [Learn more about these alerts](../reports/alerts.md#available-alerts).
 
-![](assets/ai-recommendations-home.png)
+![AI Recommendations panel on the right side of the home page](assets/ai-recommendations-home.png)
 
 By default, AI monitoring is disabled. To enable it, locate the **[!UICONTROL AI Recommendations]** panel on the home page, then select **[!UICONTROL Enable]**.
 
 Once enabled, select a recommendation card to open Coworker and review the analysis and recommended next steps already prepared, without having to request an investigation first. The analysis includes the detected issue, relevant findings, and recommended actions. Continue the conversation to explore the findings and decide how to address the issue.
 
-![](assets/ai-recommendations-coworker.png)
+![Coworker analysis and next steps for a custom action failure alert](assets/ai-recommendations-coworker.png)
 
 >[!AVAILABILITY]
 >
