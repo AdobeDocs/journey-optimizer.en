@@ -79,27 +79,27 @@ To grant selected users access to the **Nationality** field labeled C2, create a
 
 1. From the drop-down, select your **[!UICONTROL Sandbox]**.
 
-    ![](assets/role_2.png)
+    ![Sandboxes drop-down in the Permissions role editor](assets/role_2.png)
 
 1. From the **[!UICONTROL Resources]** menu, click **[!UICONTROL Adobe Experience Platform]** to open the different capabilities. Here, we select **[!UICONTROL Journeys]**.
 
-    ![](assets/role_3.png)
+    ![Journeys resource dragged from the Adobe Experience Platform resources list](assets/role_3.png)
 
 1. From the drop down, select the **[!UICONTROL Permissions]** linked to the selected feature such as **[!UICONTROL View journeys]** or **[!UICONTROL Publish journeys]**.
 
-    ![](assets/role_6.png)
+    ![Permissions drop-down for the Journeys resource in the role editor](assets/role_6.png)
 
 1. After saving your newly created **[!UICONTROL Role]**, click **[!UICONTROL Properties]** to further configure access to your role.
 
-    ![](assets/role_7.png)
+    ![Properties button in the top bar of the role editor](assets/role_7.png)
 
 1. From the **[!UICONTROL Users]** tab, click **[!UICONTROL Add users]**.
 
-    ![](assets/role_8.png)
+    ![Users tab with the Add Users button on the role properties page](assets/role_8.png)
 
 1. From the **[!UICONTROL Labels]** tab, select **[!UICONTROL Add label]**. 
 
-    ![](assets/role_9.png)
+    ![Labels tab with the Add Labels button on the role properties page](assets/role_9.png)
 
 1. Select the **[!UICONTROL Labels]** you want to add to your role and click **[!UICONTROL Save]**. For this example, grant the label C2 for users to access the previously restricted schema's field.
 
@@ -119,11 +119,11 @@ Note that you can also add  **[!UICONTROL Label]** to  **[!UICONTROL Schema]**, 
 
 1. Create your **[!UICONTROL Schema]**. For more information, refer to [this documentation](https://experienceleague.adobe.com/docs/experience-platform/xdm/schema/composition.html){target="_blank"}.
 
-    ![](assets/label_1.png)
+    ![Schemas browse page with the Create schema button](assets/label_1.png)
 
 1. In the newly created **[!UICONTROL Schema]**, we first add the **[!UICONTROL Demographic details]** field group that contains the **Nationality** field.
 
-    ![](assets/label_2.png)
+    ![Add field groups dialog with the Demographic Details field group selected](assets/label_2.png)
 
 1. From the **[!UICONTROL Labels]** tab, check the restricted field name, here **Nationality**. Then, from the right pane menu, select **[!UICONTROL Edit governance labels]**.
 
@@ -131,13 +131,13 @@ Note that you can also add  **[!UICONTROL Label]** to  **[!UICONTROL Schema]**, 
 
 1. Select the corresponding **[!UICONTROL Label]**, in this case, the C2 - Data cannot be exported to a third-party. For the detailed list of available labels, refer to [this page](https://experienceleague.adobe.com/docs/experience-platform/data-governance/labels/reference.html#contract-labels){target="_blank"}.
 
-    ![](assets/label_4.png)
+    ![Edit labels dialog with the C2 label selected for the Nationality field](assets/label_4.png)
 
 1. Further personalize your schema if needed, then enable it. For detailed steps on how to enable your schema, refer to this [page](https://experienceleague.adobe.com/docs/experience-platform/xdm/ui/resources/schemas.html#profile){target="_blank"}.
 
 Your schema's field will now only be visible and usable by users who are part of a role set with the C2 label. By applying a **[!UICONTROL Label]** to your **[!UICONTROL Field name]**, the **[!UICONTROL Label]** will automatically apply to the **Nationality** field in every created schema.
 
-![](assets/label_5.png)
+![Labels tab of a schema with a contract label on the Nationality field](assets/label_5.png)
 
 ## Access labeled objects in Adobe Journey Optimizer {#attribute-access-ajo}
 
@@ -157,23 +157,23 @@ After labeling the **Nationality** field name in a new schema and role, the impa
 
 1. After selecting your previously created **[!UICONTROL Schema]**, click **[!UICONTROL Edit]** from the **[!UICONTROL Fields]** category.
 
-    ![](assets/journey_3.png)
+    ![Edit Data Source pane with the schema selected and the Fields Edit button](assets/journey_3.png)
 
 1. Select the **[!UICONTROL Field name]** you want to target. Here we select the restricted **Nationality** field.
 
-    ![](assets/journey_4.png)
+    ![Fields dialog with the Nationality field selected](assets/journey_4.png)
 
 1. Create a journey that sends an email to users with a specific nationality. Add an **[!UICONTROL Event]** and a **[!UICONTROL Condition]**.
 
-    ![](assets/journey_5.png)
+    ![Journey canvas with an event followed by a Condition activity and its pane](assets/journey_5.png)
 
 1. Select the restricted **Nationality** field to start building your expression.
 
-    ![](assets/journey_6.png)
+    ![Add an expression dialog with the Nationality field selected from the tree](assets/journey_6.png)
 
 1. Edit your **[!UICONTROL Condition]** to target a specific population with the restricted **Nationality** field. 
 
-    ![](assets/journey_7.png)
+    ![Add an expression dialog with a condition on the Nationality field](assets/journey_7.png)
 
 1. Personalize your journey as needed, here we add an **[!UICONTROL Email]** action.
 

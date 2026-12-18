@@ -74,7 +74,7 @@ User management in [!DNL Journey Optimizer] is based on these key concepts:
 
 * **[!UICONTROL Permissions]**: Permissions are unitary rights which allow you to define the authorizations assigned to **[!UICONTROL Roles]**. Each permission is gathered under resources, e.g. Journey or Offers, which represents the different functionalities or objects in [!DNL Journey Optimizer]. Learn more in the [Permission levels](high-low-permissions.md) section.
     
-     ![](assets/do-not-localize/permissions_2.png)
+     ![Journey viewer role with its resources and permissions in a product](assets/do-not-localize/permissions_2.png)
 
 * **[!UICONTROL Sandboxes]**: Virtual sandboxes partition instances into separate, isolated virtual environments. Sandboxes are assigned through roles in Permissions. Learn more about [using sandboxes](sandboxes.md). 
 

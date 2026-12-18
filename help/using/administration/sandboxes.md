@@ -55,7 +55,7 @@ topic_v2:
 
 You can find the sandbox switcher control at the top-right of your screen, next to your organization's name. To switch from one sandbox to another, click the currently active sandbox in the switcher and select another sandbox from the drop-down list.
 
-![](assets/sandbox_5.png)
+![Sandbox switcher drop-down at the top right of the home page](assets/sandbox_5.png)
 
 ➡️ [Learn more about sandboxes in this video](#video)
 
@@ -71,17 +71,17 @@ To assign sandboxes:
 
 1. In [!DNL Permissions], from the **[!UICONTROL Roles]** tab, select a **[!UICONTROL Role]**.
     
-    ![](assets/sandbox_1.png)
+    ![Roles list in Permissions with the Journey Managers role to select](assets/sandbox_1.png)
 
 1. Click **[!UICONTROL Edit]**.
 
 1. From the **[!UICONTROL Sandboxes]** resource drop-down, select the sandbox which will be assigned to your role.
 
-    ![](assets/sandbox_3.png)
+    ![Sandboxes resource drop-down in the Journey Managers role editor](assets/sandbox_3.png)
 
 1. If needed, click the X icon next to it to remove sandbox access from your **[!UICONTROL Role]**.
 
-    ![](assets/sandbox_4.png)
+    ![Remove button next to a selected sandbox in the role editor](assets/sandbox_4.png)
 
 1. Click **[!UICONTROL Save]**.
 
@@ -93,7 +93,7 @@ Each Journey Optimizer API call runs against one sandbox. Send the sandbox name 
 
 To configure content accessibility, assign a content shared folder to each of your sandboxes. You can create and configure shared folders in the **[!UICONTROL Storage]** tab displayed in the [!DNL Admin Console] for administrators. If you have access to the [!DNL Admin Console] as a system administrator, you can create shared folders and add delegates with different access levels to your shared folders.
 
-![](assets/do-not-localize/content_access.png)
+![Shared Folders page in the Storage tab of the Admin Console](assets/do-not-localize/content_access.png)
 
 Note that for your content to sync with the correct sandbox, you must follow the same syntax as the sandbox. For example, if your sandbox is called "development," your shared folder should have the same name.
 
