@@ -55,7 +55,7 @@ After configuring your mobile configuration and implement your Adobe Experience 
     >
     > Note that for **API-triggered Transactional**, **[!UICONTROL High Throughput]** option should not be enabled.
 
-    ![](assets/create-live-1.png)
+    ![Create your campaign dialog with the API triggered campaign types](assets/create-live-1.png)
 
 1. From the **[!UICONTROL Properties]** section, edit your Campaign's **[!UICONTROL Title]** and **[!UICONTROL Description]**.
 
@@ -63,7 +63,7 @@ After configuring your mobile configuration and implement your Adobe Experience 
 
     Learn more about Live activity configuration on [this page](mobile-live-configuration.md).
 
-    ![](assets/create-live-2.png)
+    ![Add action menu with Live activity selected in the campaign Actions tab](assets/create-live-2.png)
 
 1. Click **[!UICONTROL Create experiment]** to start configuring your content experiment and create treatments to measure their performance and identify the best option for your target audience. [Learn more](../content-management/content-experiment.md)
 
@@ -83,7 +83,7 @@ After configuring your mobile configuration and implement your Adobe Experience 
 
     ➡️ Refer to the [API Triggered Campaigns Documentation](https://developer.adobe.com/journey-optimizer-apis/references/messaging) for authentication requirements, including OAuth tokens and API keys.
 
-    ![](assets/create-live-3.png)
+    ![Campaign ID in the Properties section of the Review to activate screen](assets/create-live-3.png)
 
 After designing your Live activity, you can track measuring the impact of your Live activity with [built-in reports](../reports/campaign-global-report-cja-activity.md).
 
