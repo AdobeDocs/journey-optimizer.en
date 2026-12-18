@@ -146,7 +146,7 @@ Once configured, sources run automatically in the background, keeping your custo
 
 ## Learn more {#learn-more}
 
-![](assets/sources-home.png)
+![Sources Catalog tab with the list of source connectors](assets/sources-home.png)
 
 Watch this video to understand source connectors and how to configure them in Journey Optimizer:
 
