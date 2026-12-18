@@ -50,11 +50,11 @@ To create a message inbox through a campaign, follow these steps:
 
 1. From the **[!UICONTROL Action]** tab, select the **[!UICONTROL Inbox]** action.
 
-    ![](assets/inbox-create-1.png)
+    ![Add action menu with Inbox selected in the campaign Actions tab](assets/inbox-create-1.png)
 
 1. Select or create a new [Inbox configuration](inbox-configuration.md).
 
-    ![](assets/inbox-create-2.png)
+    ![Inbox configuration field in the Inbox action of a campaign](assets/inbox-create-2.png)
 
 1. Access the Content tab to design your message using the content designer. [Learn more](inbox-design.md)
 
