@@ -138,7 +138,7 @@ Audience composition allows you to create **composition workflows**, where you c
 
 Once done, the **resulting audiences** are saved back into Adobe Experience Platform along with existing audiences and can be leveraged in Journey Optimizer campaigns and journeys to target customers. [Learn how to target audiences in Journey Optimizer](target-audiences.md).
 
-![](assets/audiences-process.png)
+![Process from creating an audience composition to targeting audiences](assets/audiences-process.png)
 
 >[!IMPORTANT]
 >
@@ -148,7 +148,7 @@ Once done, the **resulting audiences** are saved back into Adobe Experience Plat
 
 Audience composition is accessible from the Adobe Journey Optimizer **[!UICONTROL Audiences]** menu:
 
-![](assets/audiences-browse.png)
+![Audiences menu with the Browse tab listing all audiences](assets/audiences-browse.png)
 
 * The **[!UICONTROL Overview]** tab provides a dedicated dashboard with key metrics related to your organization's audience data. To learn more, refer to [Adobe Experience Platform Dashboards guide](https://experienceleague.adobe.com/docs/experience-platform/dashboards/guides/segments.html).
 
@@ -164,7 +164,7 @@ To create a composition workflow, follow these steps:
 
 1. Select **[!UICONTROL Compose Audience]**.
     
-    ![](assets/audiences-create.png)
+    ![Create audience dialog with the Compose audience creation method selected](assets/audiences-create.png)
 
 1. The composition canvas displays with two default activities:
 
@@ -176,13 +176,13 @@ To create a composition workflow, follow these steps:
 
     If no title is defined in the properties, the composition's label is set to "Composition" followed by its creation date and time.
 
-    ![](assets/audiences-properties.png)
+    ![Composition properties dialog with a title entered](assets/audiences-properties.png)
 
 1. Configure your composition by adding as many activities as needed between the **[!UICONTROL Audience]** and **[!UICONTROL Save]** activities. For more information on how to create a composition, refer to the [Audience composition documentation](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/ui/audience-composition).
 
     With the **[!UICONTROL Enrich]** activity, the enrichment dataset must be 1 GB or smaller, and its schema must define a primary identity. [Learn more](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/ui/audience-composition#enrich-block){target="_blank"}
 
-    ![](assets/audiences-publish.png)
+    ![Composition canvas with the Publish button at the top right](assets/audiences-publish.png)
 
 1. Once your composition is ready, click the **[!UICONTROL Publish]** button to publish the composition and save the resulting audiences into Adobe Experience Platform.
 
@@ -192,7 +192,7 @@ To create a composition workflow, follow these steps:
  
     If any error occurs during publishing, alerts will display with information on how to resolve the issue.
 
-    ![](assets/audiences-alerts.png)
+    ![Alerts on the composition canvas with an error about selecting at least one audience](assets/audiences-alerts.png)
 
 1. The composition is published. The resulting audiences are saved into Adobe Experience Platform and are ready to be targeted in Journey Optimizer. [Learn how to target audiences in Journey Optimizer](../audience/about-audiences.md#about-segments).
 
@@ -209,7 +209,7 @@ Compositions can have multiple statuses:
 * **[!UICONTROL Draft]**: the composition is in progress and has not been published.
 * **[!UICONTROL Published]**: the composition has been published, resulting audiences have been saved and are available for use.
 
-![](assets/audiences-compositions.png)
+![Compositions tab listing compositions with their Draft or Published status](assets/audiences-compositions.png)
 
 >[!NOTE]
 >

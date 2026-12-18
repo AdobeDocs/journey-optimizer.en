@@ -53,7 +53,7 @@ Keep the following in mind:
 >
 >Custom upload audiences (CSV upload) cannot be used to target inbound channel actions, including in-app messages and web or code-based experiences. [Learn more about audience guardrails](target-audiences.md#guardrails)
 
-![](assets/import-audience.png)
+![Import audience button at the top right of the Audiences Browse tab](assets/import-audience.png)
 
 Detailed information on how to import audiences is available in Adobe Experience Platform [Segmentation Service documentation](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/ui/audience-portal#import-audience){target="_blank"}.
 

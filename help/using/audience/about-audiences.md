@@ -76,7 +76,7 @@ The Audience Portal is available from the **[!UICONTROL Customer]** > **[!UICONT
 
 A dashboard visually shows overlaps between important audiences and supports exploring valuable audience trends. For example, audience size changes across a given time period or sudden spikes in audiences can highlight events or actions that caused an audience to shrink or grow, such as a successful offer.
 
-![](assets/audiences-overview.png)
+![Audience Portal Overview tab with the dashboard of an audience](assets/audiences-overview.png)
 
 From the Audience Portal, you can easily manage, find, and explore audiences with standardized labeling, governance controls, searchable folders, and tags.
 

@@ -61,15 +61,15 @@ In this example, you build an audience to target all customers living in Atlanta
 
 1. From the **[!UICONTROL Audiences]** menu, select **[!UICONTROL Create audience]**, then select **[!UICONTROL Build rule]**.
     
-    ![](assets/create-segment.png)
+    ![Create audience dialog with the Build rule creation method selected](assets/create-segment.png)
 
     The segment definition screen allows you to configure all the required fields to define your audience. Learn how to configure audiences in the [Segmentation Service documentation](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/methods/overview){target="_blank"}.
 
-    ![](assets/segment-builder.png)
+    ![Segment definition screen for building an audience](assets/segment-builder.png)
 
 1. In the **[!UICONTROL Audience properties]** pane, provide a name and a description (optional) for the audience.
 
-    ![](assets/segment-properties.png)
+    ![Audience properties pane with the audience name and description filled in](assets/segment-properties.png)
 
 1. Drag and drop the desired fields from the left pane into the center workspace, then configure them according to your needs.
 
@@ -79,13 +79,13 @@ In this example, you build an audience to target all customers living in Atlanta
     >
     >Note that the fields available in the left pane vary depending on how the **XDM Individual Profile** and **XDM ExperienceEvent** schemas have been configured for your organization. Learn more in the [Experience Data Model (XDM) documentation](https://experienceleague.adobe.com/docs/experience-platform/xdm/home.html){target="_blank"}.
 
-    ![](assets/drag-fields.png)
+    ![Fields pane on the left of the segment definition screen](assets/drag-fields.png)
 
     In this example, we need to rely on **Attributes** and **Events** fields to build the audience:
 
     * **Attributes**: profiles living in Atlanta, San Francisco or Seattle born after 1980.
 
-        ![](assets/add-attributes.png)
+        ![Segment definition screen with Birth year and City attribute conditions](assets/add-attributes.png)
 
         >[!NOTE]
         >
@@ -93,7 +93,7 @@ In this example, you build an audience to target all customers living in Atlanta
 
     * **Events**: profiles who made a purchase within the last 7 days.
 
-        ![](assets/add-events.png)
+        ![Segment definition screen with a Purchases event in the last 7 days](assets/add-events.png)
 
         >[!NOTE]
         >
@@ -101,7 +101,7 @@ In this example, you build an audience to target all customers living in Atlanta
 
 1. As you are adding and configuring new fields in the workspace, the **[!UICONTROL Audience Properties]** pane is automatically updated with information on the estimated profiles belonging to the audience. The estimate is based on a sample of your profiles, so it can differ from the actual number of qualified profiles. [Learn more](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/ui/audience-builder#estimates){target="_blank"}
 
-    ![](assets/segment-estimate.png)
+    ![Audience properties pane with the estimated qualified profiles](assets/segment-estimate.png)
 
 1. Once the audience is ready, select **[!UICONTROL Save]**. It displays in the list of Adobe Experience Platform audiences. Note that a search bar is available to help you search a specific audience in the list. 
 
@@ -141,7 +141,7 @@ Edge segmentation is the ability to evaluate segments in Adobe Experience Platfo
 
 Select the evaluation method using the drop-down list. To see which methods the segment definition qualifies for, select the browse icon to open the **[!UICONTROL Evaluation method eligibility]** popover. You can change the evaluation method after you save the segment definition, but you cannot switch back to streaming or edge once you change to batch. For more details, refer to the [Adobe Experience Platform Segmentation Service documentation](https://experienceleague.adobe.com/docs/experience-platform/segmentation/ui/segment-builder.html#segment-properties){target="_blank"}.
 
-![](assets/evaluation-methods.png)
+![Evaluation method drop-down and browse icon in the Audience properties pane](assets/evaluation-methods.png)
 
 After you have first defined an audience, profiles are added to the audience when they qualify. Backfilling the audience from prior data can take up to 24&nbsp;hours. After the audience has been backfilled, the audience is continuously kept up-to-date and is always ready for targeting.
 
