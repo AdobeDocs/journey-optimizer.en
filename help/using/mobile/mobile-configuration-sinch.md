@@ -118,7 +118,7 @@ To configure your Sinch provider to send SMS messages and MMS with Journey Optim
     >
     >The message must be structured to align with the provider's payload format.
 
-    ![](assets/verify-connection.png)
+    ![Verify SMS Connection dialog for an API credential](assets/verify-connection.png)
 
 After creating and configuring your API credential, you now need to create [your Webhook](mobile-webhook.md) and a channel configuration for your RCS messages. [Learn more](mobile-configuration-surface.md)
 
@@ -177,7 +177,7 @@ To configure Sinch RCS to send RCS with Journey Optimizer, follow these steps:
 
     * **[!UICONTROL SMS API Token]**: enter the SMS API token from your Sinch account.
 
-    ![](assets/rcs-config.png)
+    ![Create API credentials page with the Sinch RCS vendor selected](assets/rcs-config.png)
 
 1. Optionally, enable the **[!UICONTROL Use custom dataset for inbound]** option to store inbound RCS messages in a custom dataset. [Learn more](../mobile/custom-dataset-inbound-keywords.md)
 

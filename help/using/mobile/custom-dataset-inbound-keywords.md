@@ -68,13 +68,13 @@ A schema defines the structure and validation rules that apply to ingested data.
 
 1. In Adobe Experience Platform, from **[!UICONTROL Data management]**, access **[!UICONTROL Schemas]** and select **[!UICONTROL Create schema]**.
 
-    ![](assets/schema-sms-1.png)
+    ![Schemas overview in Adobe Experience Platform with the Create schema button](assets/schema-sms-1.png)
 
 1. Choose **[!UICONTROL Standard schema]**.
 
 1. Select **[!UICONTROL Experience Event]**.
 
-    ![](assets/schema-sms-2.png)
+    ![Select a class step of Create schema with Experience Event selected](assets/schema-sms-2.png)
 
 1. Enter a **[!UICONTROL Display name]** for the schema and click **[!UICONTROL Finish]**.
 
@@ -82,7 +82,7 @@ A schema defines the structure and validation rules that apply to ingested data.
 
 1. Open **[!UICONTROL Schema properties]** and enable the schema for **[!UICONTROL Profile]**.
 
-    ![](assets/schema-sms-3.png)
+    ![Schema properties panel with the Profile toggle enabled](assets/schema-sms-3.png)
 
 1. In **[!UICONTROL Field groups]**, add these existing field groups:
 
@@ -98,13 +98,13 @@ A dataset is the storage container for ingested data. Each dataset is associated
 
 1. In Adobe Experience Platform, from **[!UICONTROL Data management]**, access **[!UICONTROL Datasets]** and select **[!UICONTROL Create dataset]**.
 
-    ![](assets/schema-sms-4.png)
+    ![Datasets overview in Adobe Experience Platform with the Create dataset button](assets/schema-sms-4.png)
 
 1. Choose **[!UICONTROL Create dataset from schema]**.
 
 1. Select the schema created in the previous section and click **[!UICONTROL Next]**.
 
-    ![](assets/schema-sms-5.png)
+    ![Select schema step of Create dataset from schema with a schema selected](assets/schema-sms-5.png)
 
 1. Enter a **[!UICONTROL Name]** and click **[!UICONTROL Finish]**.
 
@@ -112,7 +112,7 @@ A dataset is the storage container for ingested data. Each dataset is associated
     
     Select the **[!UICONTROL Data retention]** policy appropriate to organizational governance requirements.
 
-    ![](assets/schema-sms-6.png)
+    ![Dataset details panel with the Profile toggle enabled](assets/schema-sms-6.png)
 
 1. Click **[!UICONTROL Save]**.
 
@@ -128,7 +128,7 @@ Configure credentials according to your SMS provider using [Get started with SMS
 
 1. Select the **[!UICONTROL Dataset]** created in the previous section.
 
-    ![](assets/schema-sms-7.png)
+    ![Custom Dataset field in the SMS API credentials settings](assets/schema-sms-7.png)
 
 1. Complete any remaining required fields and click **[!UICONTROL Save]**.
 

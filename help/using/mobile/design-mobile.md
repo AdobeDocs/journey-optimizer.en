@@ -58,7 +58,7 @@ To define your RCS message content, follow the steps below.
 
     A plain text body with optional interactive buttons. Best for notifications, alerts, reminders, and conversational flows where visuals are not needed.
 
-    ![](assets/rcs_text.png)
+    ![RCS message content with the Text content type selected](assets/rcs_text.png)
 
     +++
 
@@ -68,7 +68,7 @@ To define your RCS message content, follow the steps below.
 
     1. From the Header menu, enter a **[!UICONTROL Media URL]** pointing to the image or video to display.
         
-        ![](assets/rcs_media.png)
+        ![RCS message content with the Media content type selected](assets/rcs_media.png)
 
     1. If the media is a video file, optionally enter a **[!UICONTROL Thumbnail URL]**.
 
@@ -84,7 +84,7 @@ To define your RCS message content, follow the steps below.
 
     1. Enter a **[!UICONTROL Media URL]** pointing to the image or video to display.
 
-        ![](assets/rcs_card.png)
+        ![RCS message content with the Card content type selected](assets/rcs_card.png)
 
     1. If the media is a video file, optionally enter a **[!UICONTROL Thumbnail URL]**.
 
@@ -96,13 +96,13 @@ To define your RCS message content, follow the steps below.
 
     1. Select a **[!UICONTROL Card width]** to control the display width of each card.
 
-        ![](assets/rcs_caroussel.png)
+        ![Card width drop-down in the Carousel settings of an RCS message](assets/rcs_caroussel.png)
    
     1. For each card, enter a **[!UICONTROL Title]** and **[!UICONTROL Description]**.
 
     1. Enter a **[!UICONTROL Media URL]** pointing to the image or video for that card.
 
-        ![](assets/rcs_caroussel_2.png)
+        ![Card 1 section of the Carousel settings in an RCS message](assets/rcs_caroussel_2.png)
 
     1. Optionally, select a **[!UICONTROL Media height]** and add suggested action buttons.
 
@@ -116,7 +116,7 @@ To define your RCS message content, follow the steps below.
 
     1. Enter the decimal **[!UICONTROL Latitude]** and **[!UICONTROL Longitude]** of the location.
 
-        ![](assets/rcs_location.png)
+        ![RCS message content with the Location content type selected](assets/rcs_location.png)
 
     1. Optionally, enter a **[!UICONTROL Location name]** to display as a label on the map pin. 
 
@@ -126,7 +126,7 @@ To define your RCS message content, follow the steps below.
 
 1. Use the **[!UICONTROL Personalization editor]** to define content, add personalization and dynamic content. You can use any attribute, such as the profile name or city for example. You can also define conditional rules.
 
-    ![](assets/rcs_perso.png)
+    ![Open personalization dialog button next to the Description field](assets/rcs_perso.png)
 
 1. Optionally, add **[!UICONTROL Suggested actions]**, interactive buttons that let profiles act with a single tap. 
 
@@ -142,13 +142,13 @@ To define your RCS message content, follow the steps below.
 
     * **[!UICONTROL View location]**: opens the device's default maps application at a specified location. Provide the decimal **[!UICONTROL Latitude]** and **[!UICONTROL Longitude]** of the location to display.
 
-        ![](assets/rcs_actions.png)
+        ![Action type drop-down in the Suggested actions of an RCS message](assets/rcs_actions.png)
 
 1. In the **[!UICONTROL Default fallback text]** field, enter the plain-text SMS version of your message. This is required and is delivered to profiles whose device or carrier does not support RCS.
 
 1. From the **[!UICONTROL Webview]** drop-down, choose the size of your **[!UICONTROL Webview]** when sending an **[!UICONTROL Open URL]** action.
 
-    ![](assets/rcs_webview.png)
+    ![Webview mode drop-down in the RCS message content](assets/rcs_webview.png)
 
 1. Click **[!UICONTROL Save]** and check your message in the preview. You can now test and check your message content as detailed in [this section](send-mobile-message.md).
 
@@ -165,7 +165,7 @@ To configure your message content, follow the steps below. Settings for MMS are 
 
 1. Click the **[!UICONTROL Message]** field to open the personalization editor.
 
-    ![](assets/sms-content.png)
+    ![Message field in the Compose message panel of a Mobile message](assets/sms-content.png)
 
 1. Generate engaging Mobile messages tailored to your audience using [Generate text with AI](../content-management/generative-text.md).
 
@@ -173,11 +173,11 @@ To configure your message content, follow the steps below. Settings for MMS are 
 
 1. After defining your content, you can add tracked URLs to your message. To do this, access the **[!UICONTROL Helper functions]** menu and select **[!UICONTROL Helpers]**.
 
-    ![](assets/sms_tracking_1.png)
+    ![Helper functions menu with the Helpers folder in the personalization editor](assets/sms_tracking_1.png)
 
 1. Select **[!UICONTROL Url]** and click **[!UICONTROL Add URL]**. Learn more about the `Url` helper function in [this section](../personalization/functions/helpers.md#url).
 
-    ![](assets/sms_tracking_2.png)
+    ![Add Url button next to the Url helper in the Helpers list](assets/sms_tracking_2.png)
 
 1. To shorten the URL, paste it in the `originalUrl` field and click **[!UICONTROL Save]**.
 
@@ -221,13 +221,13 @@ To create MMS content, follow these steps:
 
 1. Enable the MMS option to add media to your SMS content.
 
-    ![](assets/sms_create_6.png)
+    ![MMS toggle in the Compose message panel of a Mobile message](assets/sms_create_6.png)
 
 1. Add a **[!UICONTROL Title]** to your media.
 
 1. Enter the URL of your media in the **[!UICONTROL Media]** field.
 
-    ![](assets/sms_create_7.png)
+    ![Media field of the MMS option in the Compose message panel](assets/sms_create_7.png)
 
 1. Click **[!UICONTROL Save]** and check your message in the preview. You can now test and check your message content as detailed below.
 

@@ -77,7 +77,7 @@ Browse the tabs below to learn how to add a Mobile message in a campaign or a jo
 
 1. Select **[!UICONTROL Mobile message]** as the action type and click **[!UICONTROL Add]**.  
 
-    ![](assets/sms_create_1.png)
+    ![Select action type dialog with Mobile message selected](assets/sms_create_1.png)
 
 1. Enter a **[!UICONTROL Label]** to identify your action in the journey canvas.
 
@@ -85,7 +85,7 @@ Browse the tabs below to learn how to add a Mobile message in a campaign or a jo
 
 1. You are directed to the **[!UICONTROL Actions]** tab. From there, select or create the Mobile message configuration to use. [Learn more](mobile-configuration.md)
 
-    ![](assets/sms_create_2.png)
+    ![Mobile message channel configuration field in the Actions tab](assets/sms_create_2.png)
 
 1. Additionally, you can apply capping rules to your Mobile message action by selecting a rule set in the **[!UICONTROL Business rules]** drop-down list. [Learn more](../conflict-prioritization/channel-capping.md)
 
@@ -111,7 +111,7 @@ For more information on how to create, configure and publish a journey, refer to
 
     Learn more about Mobile message configuration on [this page](mobile-configuration.md).
 
-    ![](assets/sms_create_3.png)
+    ![Actions tab of a campaign with a Mobile message action added](assets/sms_create_3.png)
 
 1. Click **[!UICONTROL Create experiment]** to start configuring your content experiment and create treatments to measure their performance and identify the best option for your target audience. [Learn more](../content-management/content-experiment.md)
 
