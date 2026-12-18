@@ -332,6 +332,8 @@ Before applying a ranking formula to your selection strategy, you can test it wi
 
 ### Access the simulation workspace
 
+To open the simulation workspace for your ranking formula, follow these steps:
+
 1. Open an existing formula or [create a new one](#create-ranking-formula) then click the **[!UICONTROL Simulate formula]** button.
 
     ![Simulate formula button on the Edit formula page](../assets/ranking-formula-simulate-button.png)
@@ -345,6 +347,8 @@ Before applying a ranking formula to your selection strategy, you can test it wi
     * **Simulation result**: Shows ranked offers when a variant is selected
 
 ### Add test variants
+
+To define the inputs used to simulate your ranking formula, follow these steps:
 
 1. Add test variants using one of the following methods:
 

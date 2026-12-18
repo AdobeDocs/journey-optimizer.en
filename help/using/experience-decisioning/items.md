@@ -285,6 +285,8 @@ If a marketer wants to determine how many times a specific customer has been sho
 
 ## Review and approved the decision item {#approve}
 
+To review, save, and approve your decision item, follow these steps:
+
 1. Once the decision item's eligibility and capping rules are defined, click **[!UICONTROL Next]** to review and save the item.
 
 1. The decision item now appears in the list, with the **[!UICONTROL Draft]** status. When it is ready to be presented to profiles, click the ellipsis button and select **[!UICONTROL Approve]**. 

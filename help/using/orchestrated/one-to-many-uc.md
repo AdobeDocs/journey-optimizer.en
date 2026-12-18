@@ -54,6 +54,8 @@ The activity chain for this use case is as follows:
 
 ## Build the audience {#audience}
 
+To build the audience for this one-to-many personalization use case, follow these steps:
+
 1. Create an Orchestrated campaign and add a **[!UICONTROL Build audience]** activity.
 
 1. Set a descriptive **[!UICONTROL Label]** and choose **[!UICONTROL Recipients]** (or your custom profile schema) as **[!UICONTROL Targeting dimension]**.
@@ -169,6 +171,8 @@ If your campaign has several branches, for example different segments or differe
 ➡️ [Learn more on the Combine activity](activities/combine.md)
 
 ## Personalize and send the message {#delivery}
+
+To personalize your campaign message with the associated records and send it, follow these steps:
 
 1. Add an email activity (or any other channel activity) and click **[!UICONTROL Edit content]**.
 

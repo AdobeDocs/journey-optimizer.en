@@ -183,6 +183,8 @@ To define specific content that will enable users to select and submit their cho
 
 ## Define landing page form styles {#lp-form-styles}
 
+To customize the appearance of your landing page form, follow these steps:
+
 1. To modify the styles of your form component content, switch at any time to the **[!UICONTROL Style]** tab.
 
     ![Styles tab of the Form component](assets/lp_designer-form-style.png)

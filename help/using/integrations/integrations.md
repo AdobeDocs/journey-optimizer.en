@@ -54,6 +54,8 @@ To start using Integrations, users need to be granted the **[!UICONTROL Manage A
 
 +++ Learn how to assign Integrations related permissions
 
+To grant a role the permissions needed for integrations, follow these steps:
+
 1. In the **[!UICONTROL Permissions]** product, go to the **[!UICONTROL Roles]** tab and select the desired **[!UICONTROL Role]**.
 
 1. Click **[!UICONTROL Edit]** to modify the permissions.

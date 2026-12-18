@@ -211,6 +211,8 @@ Before using a rule in your decisioning strategy or campaign, you can test it wi
 
 ### Access the simulation workspace
 
+To open the simulation workspace for your decision rule, follow these steps:
+
 1. Open an existing rule or [create a new one](#create) then click the **[!UICONTROL Simulate rule]** button.
 
     ![Simulate rule button on the Create rule screen](assets/rule-simulate-button.png)
@@ -224,6 +226,8 @@ Before using a rule in your decisioning strategy or campaign, you can test it wi
     * **Simulation result**: Shows whether the Profile will be eligible by this Rule or not
 
 ### Add test variants
+
+To define the inputs used to simulate your decision rule, follow these steps:
 
 1. Add test variants with the attributes required by your rule using one of the following methods:
     * To create a manual sample, select the **[!UICONTROL Create sample]** button.

@@ -170,6 +170,8 @@ If assets fail to load from an IP-restricted Adobe Experience Manager Assets rep
 
 ## Browse folders and upload assets {#browse-upload-assets}
 
+To browse your asset folders and upload files, follow these steps:
+
 1. Double-click a folder from the central section or from the tree view to open it.
 
     You can also click **[!UICONTROL Create folder]** to create a new folder.

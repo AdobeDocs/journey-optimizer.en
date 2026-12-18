@@ -96,6 +96,8 @@ The steps to enable wave sending depend on your context — read-audience journe
 
 >[!TAB Read audience journeys]
 
+To send messages in waves from a Read Audience journey, follow these steps:
+
 1. Start your journey with a [Read Audience](../building-journeys/read-audience.md) activity.
 
 1. Double-click the **[!UICONTROL Read Audience]** activity to open its properties and select the **[!UICONTROL Deliver journey action in waves]** option.
@@ -113,6 +115,8 @@ The steps to enable wave sending depend on your context — read-audience journe
 1. Choose how to define wave size and timing as detailed in the [Wave size and timing](#wave-options) section below.
 
 >[!TAB Action campaigns]
+
+To send messages in waves from an action campaign, follow these steps:
 
 1. Create or open an [Action campaign](../campaigns/create-campaign.md) that contains an outbound action (Email, Mobile message, or Push).
 
@@ -133,6 +137,8 @@ The steps to enable wave sending depend on your context — read-audience journe
 1. Choose how to define wave size and timing as detailed in the [Wave size and timing](#wave-options) section below.
 
 >[!TAB Orchestrated campaigns]
+
+To send messages in waves from an Orchestrated campaign, follow these steps:
 
 1. Open a channel activity (Email, Mobile message, or Push) in your orchestrated campaign canvas.
 

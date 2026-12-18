@@ -44,6 +44,8 @@ This use case explains how to write custom events into [!DNL Adobe Experience Pl
 
 ## Configure a developer project {#custom-action-aep-IO}
 
+To retrieve the credentials for authenticated custom action calls, follow these steps:
+
 1. From the Adobe Developer Console, click **Project** and open your IO project.
 
 1. In the **Credentials** section, click **OAuth Server-to-Server**.
@@ -65,6 +67,8 @@ curl -X POST 'https://ims-na1.adobelogin.com/ims/token/v3' -H 'Content-Type: app
 >After creating your project on the Adobe Developer Console, be sure to grant developer and API access control with the right permissions. Learn more in the [[!DNL Adobe Experience Platform] documentation](https://experienceleague.adobe.com/en/docs/experience-platform/landing/platform-apis/api-authentication#grant-developer-and-api-access-control){target="_blank"}
 
 ## Configure the source using HTTP API Inlet
+
+To configure an HTTP API source that receives custom journey events, follow these steps:
 
 1. Create an endpoint in [!DNL Adobe Experience Platform] to write the data from journeys.
 
@@ -121,7 +125,7 @@ curl -X POST 'https://ims-na1.adobelogin.com/ims/token/v3' -H 'Content-Type: app
 
 Custom action configuration is detailed on [this page](../action/about-custom-action-configuration.md).
 
-For this example, follow these steps:
+To configure the custom action that sends events to Experience Platform, follow these steps:
 
 1. Open [!DNL Adobe Journey Optimizer], and click **Configurations**, under **Administration** in the left menu. Under **Actions**, click **Manage** and click **Create Action**.
 
@@ -134,6 +138,8 @@ For this example, follow these steps:
     ![Custom action in journey canvas with configuration pane](assets/custom-action-aep-7bis.png)
 
 ### Set up the authentication {#custom-action-aep-authentication}
+
+To authenticate the custom action using your developer project credentials, follow these steps:
 
 1. Select the **Type** as **Custom** with the following Payload.
 
@@ -169,6 +175,8 @@ For this example, follow these steps:
 
 ### Set up the payload {#custom-action-aep-payload}
 
+To define the event payload and make journey-specific fields dynamic, follow these steps:
+
 1. In the **Request** and **Response** fields, paste the payload from the source connection used before.
 
     ```
@@ -199,6 +207,8 @@ For this example, follow these steps:
 1. Save the Custom Action.
 
 ## Journey
+
+To use this custom action in a journey to write events to Experience Platform, follow these steps:
 
 1. Finally, use this custom action in a journey to write the custom journey events.
 

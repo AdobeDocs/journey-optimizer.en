@@ -53,6 +53,8 @@ You can easily manage all the components, adjustments and styles you added to yo
 
 ## Work with the Modifications pane {#use-modifications-pane}
 
+To review and manage your web experience changes in the Modifications pane, follow these steps:
+
 1. Select the **[!UICONTROL Modifications]** icon to display the corresponding pane on the left.
 
     ![Modifications pane listing the changes made to the page](assets/web-designer-modifications-pane.png)

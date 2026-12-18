@@ -106,6 +106,8 @@ Adobe Journey Optimizer includes a streamlined [IP warmup plans](ip-warmup-gs.md
 
 ### How it works
 
+To build sender reputation using IP warmup plans, follow these steps:
+
 1. **Create IP warmup campaigns**: Build one or more campaigns with the **[!UICONTROL IP warmup plan activation]** option enabled. [Learn more](ip-warmup-campaign.md)
 
 1. **Set up your plan**: Access **[!UICONTROL Administration]** > **[!UICONTROL Channels]** > **[!UICONTROL Email settings]** > **[!UICONTROL IP warmup plans]** and upload your phased warmup template prepared with your deliverability consultant. [Learn more](ip-warmup-plan.md)

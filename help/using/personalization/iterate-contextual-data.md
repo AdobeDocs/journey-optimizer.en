@@ -1057,6 +1057,8 @@ Use [journey test mode](../building-journeys/testing-the-journey.md) to verify y
 
 +++ View testing steps
 
+To test personalization that iterates over contextual data, follow these steps:
+
 1. Start your journey in [test mode](../building-journeys/testing-the-journey.md)
 2. Trigger the event or custom action with sample data
 3. Check the [message preview](../content-management/preview.md) to verify the iteration displays correctly

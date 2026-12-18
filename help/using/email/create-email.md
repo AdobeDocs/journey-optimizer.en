@@ -70,6 +70,8 @@ To create an email in [!DNL Journey Optimizer], add an **[!UICONTROL Email]** ac
 
 >[!TAB Add an email to a journey]
 
+To add an email message to a journey, follow these steps:
+
 1. Open your journey, then drag and drop an **[!UICONTROL Action]** activity from the **[!UICONTROL Actions]** section of the palette. Learn more about the [Action activity](../building-journeys/journey-action.md).
 
     >[!IMPORTANT]
@@ -101,6 +103,8 @@ To create an email in [!DNL Journey Optimizer], add an **[!UICONTROL Email]** ac
 For more information on how to create, configure and publish a journey, refer to [this page](../building-journeys/journey-gs.md).
 
 >[!TAB Add an email to a campaign]
+
+To create a campaign that sends an email message, follow these steps:
 
 1. [Create a campaign](../campaigns/create-campaign.md), and select **[!UICONTROL Email]** as your action.
 

@@ -71,6 +71,8 @@ The following configurations generate a warning:
 
 ## Configure the activity {#configure}
 
+To configure a Stop activity in your journey, follow these steps:
+
 1. Start designing your journey. Learn more in [Create your first journey](journey-gs.md).
 
 1. Add an inbound activity to your journey.

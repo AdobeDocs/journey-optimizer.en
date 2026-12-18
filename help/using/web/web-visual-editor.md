@@ -113,6 +113,8 @@ Once you have edited your web content, you can manage your modifications. [Learn
 >title="Add components to your web page"
 >abstract="You can add a number of components to your web page and edit them as you need."
 
+To add components to your web page in the visual editor, follow these steps:
+
 1. From the **[!UICONTROL Components]** pane on the left, select an item. You can add the following components to your web page and edit them as you need:
 
     * [Divider](../email/content-components.md#divider)
@@ -153,6 +155,8 @@ You can also use **Decisioning** to deliver the most relevant offer to each visi
 This section details the different ways you can navigate through the web designer. To view and manage the modifications added to your web experience, see [this section](manage-web-modifications.md).
 
 ### Use breadcrumbs {#breadcrumbs}
+
+To select and navigate between web page elements using breadcrumbs, follow these steps:
 
 1. Select any element from the canvas.
 

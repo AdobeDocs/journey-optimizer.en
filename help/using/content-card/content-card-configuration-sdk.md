@@ -63,7 +63,9 @@ Upon the initial page load, the page displays its default state. However, if you
 >To disqualify a card when the user dismisses it without calling the `evaluateRulesets` command, Web SDK version 2.37.0 or later is required. [Learn more](#dismiss-content-cards)
 
 
-1. Set up local SSL certificates for HTTPS. These samples require locally signed SSL certificates to serve content over HTTPS: 
+To run the content card sample locally over HTTPS, follow these steps:
+
+1. Set up local SSL certificates for HTTPS. These samples require locally signed SSL certificates to serve content over HTTPS:
 
     1. Install `mkcert` on your computer.
 
@@ -80,6 +82,8 @@ Upon the initial page load, the page displays its default state. However, if you
 1. Open your web browser and go to `https://localhost`.
 
 ## How it works {#setup}
+
+To fetch and display content cards in the sample using the Web SDK, follow these steps:
 
 1. Include and configure the [Web SDK](https://experienceleague.adobe.com/en/docs/experience-platform/web-sdk/home) on the page using settings from the `.env` file in the sample folder.
 

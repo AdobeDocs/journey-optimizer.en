@@ -99,6 +99,8 @@ Before starting to create offers, you must define several components that you wi
 
 ## Create and manage offers {#create-and-manage-offers}
 
+To prepare the offers used in your decisions, follow these steps:
+
 1. [Create offers](creating-personalized-offers.md), and configure their content and properties. When you personalize offer content (representations), only certain functions are supported—see [Supported functions in the personalization editor](personalization-editor-supported-functions.md).
 
 1. [Create fallback offers](creating-fallback-offers.md), which are the last resort offers to display if customers are not eligible for any of the selected offers.
@@ -134,6 +136,8 @@ Before starting to create offers, you must define several components that you wi
 -->
 
 ## Create and configure decisions {#create-and-configure-decisions}
+
+To combine your placements and offers into a decision, follow these steps:
 
 1. [Create a decision](../offer-activities/create-offer-activities.md) that will combine placements with the personalized offers and the fallback offers. This combination will be used by the decisioning engine to find the best offer for a specific profile. 
 

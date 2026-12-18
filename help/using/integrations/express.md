@@ -83,6 +83,8 @@ Without an Enterprise license, users have access to the following use cases avai
 
 ### Resize Image {#resize}
 
+To resize an image with Adobe Express, follow these steps:
+
 1. From the Adobe Express menu, select **[!UICONTROL Resize image]**.
 
     ![Resize Image option in the Adobe Express menu for an asset](assets/express-resize-1.png)
@@ -107,6 +109,8 @@ Your image is now ready to be used in your content.
 
 ### Remove Background {#background}
 
+To remove an image's background with Adobe Express, follow these steps:
+
 1. From the Adobe Express menu, select **[!UICONTROL Remove background]**.
 
     ![Remove Background option in the Adobe Express menu for an asset](assets/express-background-1.png)
@@ -127,6 +131,8 @@ Your image is now ready to be used in your content.
 
 ### Crop Image {#crop-image}
 
+To crop an image with Adobe Express, follow these steps:
+
 1. From the Adobe Express menu, select **[!UICONTROL Crop image]**.
 
     ![Crop Image option in the Adobe Express menu for an asset](assets/express-crop-1.png)
@@ -144,6 +150,8 @@ Your image is now ready to be used in your content.
 Your image is now ready to be used in your content.
 
 ### Convert to JPEG or PNG {#convert}
+
+To convert an image to JPEG or PNG with Adobe Express, follow these steps:
 
 1. From the Adobe Express menu, select **[!UICONTROL Convert to JPEG]** or **[!UICONTROL Convert to PNG]** depending on your image's original format.
 

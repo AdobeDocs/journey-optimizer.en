@@ -115,6 +115,8 @@ The table below shows which metrics will be added to the **[!UICONTROL Objective
 >
 >Any newly created datasets will be only available in Customer Journey Analytics reports.
 
+To add datasets to your reporting configuration, follow these steps:
+
 1. From the **[!UICONTROL Administration]** menu, select **[!UICONTROL Configurations]**. In the **[!UICONTROL Reporting]** section, click **[!UICONTROL Manage]**.
 
     ![Configurations page with the Manage button in the Reporting section](assets/reporting-config-menu.png)

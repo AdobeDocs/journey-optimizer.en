@@ -80,6 +80,8 @@ You can easily export your different reports to PDF or CSV formats, which enable
 
 >[!TAB Export your report as a CSV file]
 
+To download your report data as a CSV file, follow these steps:
+
 1. From your report, click **[!UICONTROL Share]** and select **[!UICONTROL Download CSV]** to generate a CSV file at overall report-level. 
 
    ![Download CSV option in the Share menu of a report](assets/export_cja_csv.png)
@@ -89,6 +91,8 @@ You can easily export your different reports to PDF or CSV formats, which enable
     If you generated the file at the report level, it contains detailed information for each widget, including its title and data.
 
 >[!TAB Export your report as a PDF file]
+
+To download your report as a PDF file, follow these steps:
 
 1. From your report, click **[!UICONTROL Share]** and select **[!UICONTROL Download PDF]**.
 

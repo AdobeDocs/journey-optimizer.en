@@ -49,6 +49,8 @@ The first steps depend on whether you work in a journey or in a campaign.
 
 >[!TAB Journeys]
 
+To configure multiple inbound actions in a journey, follow these steps:
+
 1. Start your journey with an [Event](../building-journeys/general-events.md) or a [Read Audience](../building-journeys/read-audience.md) activity.
 
 1. From the **[!UICONTROL Actions]** section of the palette, drag and drop an **[!UICONTROL Action]** activity into the canvas.
@@ -66,6 +68,8 @@ The first steps depend on whether you work in a journey or in a campaign.
    ![Multi-action configuration showing list of actions to execute](assets/journey-multi-action-configuration.png){width="70%"}
 
 >[!TAB Action campaigns]
+
+To configure multiple inbound actions in an action campaign, follow these steps:
 
 1. Create an [action campaign](../campaigns/create-campaign.md) and define its [properties](../campaigns/campaign-properties.md).
 

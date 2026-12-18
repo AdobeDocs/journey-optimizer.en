@@ -51,6 +51,8 @@ Creating a challenge involves the following steps:
 
 ## Create the challenge {#create-the-challenge}
 
+To create a loyalty challenge and define its properties, follow these steps:
+
 1. Navigate to **[!UICONTROL Loyalty Challenges]** in Journey Optimizer.
 
 1. Select the **[!UICONTROL Challenges]** tab and select **[!UICONTROL Create Challenge]**.
@@ -88,6 +90,8 @@ In the **[!UICONTROL Settings]** tab, configure challenge-level properties: who 
 >id="ajo_loyalty_challenge_properties"
 >title="Challenge details"
 >abstract="Set the challenge name and description. The Challenge ID is assigned automatically when the challenge is created and can be copied for API or integration use."
+
+To define the name and description of your loyalty challenge, follow these steps:
 
 1. In the **[!UICONTROL Challenge details]** section, define the following:
 
@@ -373,6 +377,8 @@ You have two options for launching your challenge:
 
 ### Publish the challenge {#publish-challenge}
 
+To publish your configured loyalty challenge, follow these steps:
+
 1. Review your challenge configuration. Your changes are saved automatically.
 
 1. Click the ![More actions](assets/do-not-localize/Smock_More_18_N.svg) icon next to the **[!UICONTROL Generate Journey]** button and select **[!UICONTROL Publish]**.
@@ -388,6 +394,8 @@ You have two options for launching your challenge:
    >If a required field is missing when you publish the challenge or generate the journey, an inline notification lists what is missing. The tabs that contain missing information display a red dot, and the missing fields are highlighted in an error state. Complete these fields, then publish or generate the journey again.
 
 ### Generate the journey {#generate-journey}
+
+To generate a journey from your loyalty challenge, follow these steps:
 
 1. Review your challenge configuration. Your changes are saved automatically.
 

@@ -53,6 +53,8 @@ topic_v2:
 
 ## Step 1: Create credentials {#credentials}
 
+To create the credentials needed for your first Journey Optimizer API call, follow these steps:
+
 1. In Adobe Developer Console, create a project and add the Journey Optimizer API to it with the **OAuth Server-to-Server** method. The JWT method is deprecated.
 1. Ask your administrator to add the permissions that the endpoint needs to the product profile linked to your project. For example, the Journeys API requires **Journey Manage** and **Journey View** on the target sandbox.
 1. From the project, copy the API key (client ID) and note your organization ID.

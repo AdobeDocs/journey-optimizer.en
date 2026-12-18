@@ -50,6 +50,8 @@ To approve and publish journeys and campaigns, users need to be granted the **Ap
 
 +++  Learn how to assign approval-related permissions
 
+To grant a role the permissions needed for approvals, follow these steps:
+
 1. In the **Permissions** product, go to the **Roles** tab and select the desired **Role**.
     
 1. Click **Edit** to modify the permissions.

@@ -242,10 +242,12 @@ Collaborate with [Administrators](administrator.md) on access and configurations
 
 ## Next steps
 
-1. **Start small**: Create a simple welcome journey or single-message campaign to learn the platform
-2. **Leverage AI**: Use AI to ask questions and accelerate content creation
-3. **Join the community**: Connect with other Journey Optimizer users in the [Experience League Community](https://experienceleaguecommunities.adobe.com/t5/journey-optimizer/ct-p/journey-optimizer){target="_blank"}
-4. **Explore tutorials**: Watch step-by-step videos on [Experience League](https://experienceleague.adobe.com/docs/journey-optimizer-learn/tutorials/overview.html){target="_blank"}
+To continue building your Journey Optimizer skills as a marketer, explore these recommended next steps:
+
+* **Start small**: Create a simple welcome journey or single-message campaign to learn the platform
+* **Leverage AI**: Use AI to ask questions and accelerate content creation
+* **Join the community**: Connect with other Journey Optimizer users in the [Experience League Community](https://experienceleaguecommunities.adobe.com/t5/journey-optimizer/ct-p/journey-optimizer){target="_blank"}
+* **Explore tutorials**: Watch step-by-step videos on [Experience League](https://experienceleague.adobe.com/docs/journey-optimizer-learn/tutorials/overview.html){target="_blank"}
 
 ## Other role guides {#other-role-guides}
 

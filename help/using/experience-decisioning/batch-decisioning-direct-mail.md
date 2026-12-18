@@ -52,6 +52,8 @@ Batch decisioning in direct mail supports two main use cases:
 
 ## Workflow overview {#workflow}
 
+To personalize direct mail with batch decisioning, follow this workflow:
+
 1. **Create a direct mail campaign or journey**: create a journey or campaign, select the **[!UICONTROL Direct mail]** action, choose a direct mail configuration and define the audience.
 
     ➡️ [Learn how to create a direct mail message](../direct-mail/create-direct-mail.md)

@@ -187,6 +187,8 @@ The detailed steps to create and configure offers are described in [this section
 
 ## Create a fallback offer {#create-fallback}
 
+To provide an alternative when no personalized offer is eligible, follow these steps:
+
 1. Create a fallback offer.
 
 1. Define the same representations as for the offers, with appropriate assets (they should be different from the ones used in your offers).

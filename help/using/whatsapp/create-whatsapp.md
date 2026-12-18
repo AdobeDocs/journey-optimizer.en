@@ -87,6 +87,8 @@ Browse the tabs below to learn how to add a WhatsApp message in a campaign or a 
 
 >[!TAB Add a WhatsApp message to a Journey]
 
+To add a WhatsApp message to a journey, follow these steps:
+
 1. Open your journey then select the **[!UICONTROL Action]** activity and choose **WhatsApp** channel. Learn more about the [Action activity](../building-journeys/journey-action.md).
 
     ![Select action type dialog in a journey with the WhatsApp channel selected](assets/whatsapp-create-jo.png)
@@ -104,6 +106,8 @@ Browse the tabs below to learn how to add a WhatsApp message in a campaign or a 
 You can now start designing the content of your WhatsApp message from the **[!UICONTROL Edit content]** button, as detailed below.
 
 >[!TAB Add a WhatsApp message to a Campaign]
+
+To create a campaign that sends a WhatsApp message, follow these steps:
 
 1. Access the **[!UICONTROL Campaigns]** menu, then click **[!UICONTROL Create campaign]**.
 

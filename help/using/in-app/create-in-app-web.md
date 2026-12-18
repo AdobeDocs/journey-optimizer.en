@@ -55,6 +55,8 @@ To set up your Web In-app channel, follow the steps below:
 
 ## Create your Web In-app message campaign {#create-inapp-web-campaign}
 
+To create a campaign that delivers an in-app message on your website, follow these steps:
+
 1. Access the **[!UICONTROL Campaigns]** menu, then click **[!UICONTROL Create campaign]**.
 
 1. Select the **Scheduled - Marketing** campaign type. Learn more about campaign types on [this page](../campaigns/get-started-with-campaigns.md#campaign-types).
@@ -66,6 +68,8 @@ To set up your Web In-app channel, follow the steps below:
 1. Choose or create your Web In-app configuration. [Learn more](inapp-configuration.md#channel-prerequisites)
 
 ## Define your Web In-app message campaign {#configure-inapp}
+
+To define the campaign's properties and configure its web in-app message, follow these steps:
 
 1. From the **[!UICONTROL Properties]** section, enter the **[!UICONTROL Title]** and the **[!UICONTROL Description]**.
 

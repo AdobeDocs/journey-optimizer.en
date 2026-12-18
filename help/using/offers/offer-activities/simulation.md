@@ -229,6 +229,8 @@ Once you have added a decision scope and selected a test profile, you can view t
 
 ## View code {#view-code}
 
+To inspect the request and response payloads from your offer simulation, follow these steps:
+
 1. Use the **[!UICONTROL View code]** button to display the request and response payloads.
 
     ![Simulation results with the View code button](../assets/offers_simulation-view-code.png)

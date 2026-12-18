@@ -69,6 +69,8 @@ Refer to the following sections to configure the Web SDK tag extension according
 
 ### Configuration steps for the **[!UICONTROL Sent data to Platform]** trigger {#send-data-platform}
 
+To trigger a web in-app message when the Web SDK sends data to Platform, follow these steps:
+
 1. Select the tag property which contains your Web SDK extension and [create a new rule](https://experienceleague.adobe.com/en/docs/experience-platform/tags/ui/rules){target="_blank"} with the following settings:
 
     * **[!UICONTROL Extension]**: [!UICONTROL Core]
@@ -112,6 +114,8 @@ Refer to the following sections to configure the Web SDK tag extension according
 The configuration process is now completed and your message is ready to be shown to your users.
 
 ### Configuration steps for using manual triggers {#manual-trigger}
+
+To trigger a web in-app message manually through a tag rule, follow these steps:
 
 1. Select the tag property which contains your Web SDK extension, and [create a new rule](https://experienceleague.adobe.com/docs/experience-platform/tags/ui/managing-resources/rules.html#create-a-rule){target="_blank"} with the following settings:
 

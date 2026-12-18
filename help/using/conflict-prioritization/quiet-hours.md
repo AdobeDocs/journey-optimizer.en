@@ -190,6 +190,8 @@ Once your rule is saved and the rule set is activated, you can apply it to actio
 
 >[!TAB Apply Quiet hours to channel actions in journeys]
 
+To apply a Quiet hours rule to a journey's channel action, follow these steps:
+
 1. Open your journey, select a [channel action](../building-journeys/journey-action.md) and edit the content of your message.
 1. Click the **[!UICONTROL Add Business Rule]** button and select the rule set containing the Quiet hours rule.
 
@@ -202,6 +204,8 @@ Once your rule is saved and the rule set is activated, you can apply it to actio
 1. Activate your journey.
 
 >[!TAB Apply Quiet hours to campaign actions]
+
+To apply a Quiet hours rule to a campaign action, follow these steps:
 
 1. Edit your campaign and access the **[!UICONTROL Actions]** tab.
 1. In the **[!UICONTROL Business rules]** section, select the rule set containing the Quiet hours rule.

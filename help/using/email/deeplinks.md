@@ -122,6 +122,8 @@ This section provides common implementation patterns for deep links. Your exact 
  
 ### iOS (Universal Links) {#ios-implementation}
 
+To configure Universal Links for your iOS app, follow these steps:
+
 1. In Xcode, select your target through **[!UICONTROL Signing & Capabilities]** > **[!UICONTROL + Capability]** > **[!UICONTROL Associated Domains]**.
 1. Add entries for your delegated subdomains, for example:
 
@@ -193,6 +195,8 @@ This section provides common implementation patterns for deep links. Your exact 
 >Do not simply open the `mclick` URL in Safari; that defeats the purpose of deep linking.
 
 ### Android (App Links) {#android-implementation}
+
+To configure App Links for your Android app, follow these steps:
 
 1. Add an App Link intent filter in your Android app.
 

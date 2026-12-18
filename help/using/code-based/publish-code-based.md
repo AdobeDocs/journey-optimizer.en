@@ -84,6 +84,8 @@ Your code-based journey takes the **[!UICONTROL Live]** status and is now visibl
 
 ### Activate a code-based campaign {#activate-code-based-campaign}
 
+To review and activate your code-based campaign, follow these steps:
+
 1. From your code-based campaign, select **[!UICONTROL Review to activate]**.
 
     ![Review to activate button in the top bar of a code-based campaign](assets/code-based-campaign-review.png)

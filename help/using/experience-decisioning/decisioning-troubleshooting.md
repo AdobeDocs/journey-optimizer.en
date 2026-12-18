@@ -93,21 +93,21 @@ Fallback items are optional. You select them when you configure the decision pol
 
 If a profile did not receive the item you expected, go through these checks:
 
-1. **Dates and status.** Is the current date within the start and end dates of the decision item? Also check its status: you approve an item when it is ready to be presented to profiles. [Manage decision items](items.md#manage)
+* **Dates and status.** Is the current date within the start and end dates of the decision item? Also check its status: you approve an item when it is ready to be presented to profiles. [Manage decision items](items.md#manage)
 
-1. **Collection.** Does the collection used by the selection strategy contain the item? Select **[!UICONTROL Preview collection]** to list the items that match the collection rules. [Manage item collections](collections.md)
+* **Collection.** Does the collection used by the selection strategy contain the item? Select **[!UICONTROL Preview collection]** to list the items that match the collection rules. [Manage item collections](collections.md)
 
-1. **Eligibility.** Does the profile meet the eligibility constraints of both the item and the selection strategy? Remember that audience membership might not be up to date. To test a decision rule, use **[!UICONTROL Simulate rule]**. [Learn how to simulate a rule](rules.md#simulate-rules)
+* **Eligibility.** Does the profile meet the eligibility constraints of both the item and the selection strategy? Remember that audience membership might not be up to date. To test a decision rule, use **[!UICONTROL Simulate rule]**. [Learn how to simulate a rule](rules.md#simulate-rules)
 
-1. **Capping.** Has a capping rule of the item reached its threshold? [Capping rules](items.md#capping)
+* **Capping.** Has a capping rule of the item reached its threshold? [Capping rules](items.md#capping)
 
-1. **Order and number of items.** Do the strategies earlier in the sequence already provide all the items that the policy requests? Items of a group with a higher priority come before the items of later groups, whatever their score.
+* **Order and number of items.** Do the strategies earlier in the sequence already provide all the items that the policy requests? Items of a group with a higher priority come before the items of later groups, whatever their score.
 
-1. **Fallback.** Does the policy define fallback items? Without them, nothing is displayed when no item qualifies.
+* **Fallback.** Does the policy define fallback items? Without them, nothing is displayed when no item qualifies.
 
-1. **Recent changes.** Did you change the policy or one of its objects in the last 15 minutes (30 minutes for Canada)? See [When do changes take effect?](#timing)
+* **Recent changes.** Did you change the policy or one of its objects in the last 15 minutes (30 minutes for Canada)? See [When do changes take effect?](#timing)
 
-1. **Coworker.** Ask the [Decisioning Explainer](experience-decisioning-coworker-skills.md#decisioning-explainer) why an offer was or was not shown to a profile or segment. It is available to customers who have access to Coworker and Decisioning.
+* **Coworker.** Ask the [Decisioning Explainer](experience-decisioning-coworker-skills.md#decisioning-explainer) why an offer was or was not shown to a profile or segment. It is available to customers who have access to Coworker and Decisioning.
 
 To measure how your items perform, see [Report on Decisioning](cja-reporting.md).
 

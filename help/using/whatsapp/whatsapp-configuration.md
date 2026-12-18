@@ -78,6 +78,8 @@ These steps must be performed by an Adobe Journey Optimizer [System Administrato
 >title="Business Account ID"
 >abstract="Enter your Meta Business portfolio ID, also called the Business Manager ID. Do not enter your WhatsApp Business Account ID in this field."
 
+To create the API credentials used by your WhatsApp configurations, follow these steps:
+
 1. In the left rail, browse to **[!UICONTROL Administration]** `>` **[!UICONTROL Channels]** and select the **[!UICONTROL API Credentials]** menu. Click the **[!UICONTROL Create new API credentials]** button.
 
 1. Configure your API credentials, as detailed below:
@@ -159,6 +161,8 @@ Meta allows only one webhook, callback URL, and Verify Token per **WhatsApp Busi
 
 ### Create the webhook {#create-whatsapp-webhook}
 
+To create a webhook for your WhatsApp channel, follow these steps:
+
 1. In the left rail, navigate to **[!UICONTROL Administration]** `>` **[!UICONTROL Channels]**, select the **[!UICONTROL WhatsApp Webhooks]** menu under **[!UICONTROL WhatsApp settings]**, and click the **[!UICONTROL Create Webhook]** button.
 
     ![Create Webhook button on the WhatsApp webhooks page](assets/webhook-1.png)
@@ -208,6 +212,8 @@ Meta allows only one webhook, callback URL, and Verify Token per **WhatsApp Busi
 Now that your Webhook is configured, you can create your WhatsApp configuration.
 
 ## Create WhatsApp configuration {#whatsapp-configuration}
+
+To create a WhatsApp channel configuration for your messages, follow these steps:
 
 1. In the left rail, browse to **[!UICONTROL Administration]** > **[!UICONTROL Channels]** and select **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]**. Click the **[!UICONTROL Create channel configuration]** button.
 
