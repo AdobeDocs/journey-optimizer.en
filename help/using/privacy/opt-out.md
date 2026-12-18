@@ -113,17 +113,17 @@ When leveraging offers, personalization preferences are not automatically implem
 
 1. Create an [Adobe Experience Platform audience](../audience/about-audiences.md) using the [Segmentation Service](https://experienceleague.adobe.com/docs/experience-platform/segmentation/ui/overview.html){target="_blank"} and use a profile attribute such as **[!UICONTROL Personalize Content = Yes (opt-in)]** to target users who have consented to personalization.
 
-    ![](assets/perso-consent-od-audience.png)
+    ![Audience rule builder with Personalize Content Choice Value equals Yes opt-in](assets/perso-consent-od-audience.png)
 
 1. When creating a [decision](../offers/offer-activities/create-offer-activities.md), add a decision scope and define an eligibility constraint based on this audience for each evaluation criteria collection that contains personalized offers.
 
-    ![](assets/perso-consent-od-audience-decision.png)
+    ![Decision scope eligibility showing the Consent for personalization audience](assets/perso-consent-od-audience-decision.png)
 
 1. Create a [fallback offer](../offers/offer-library/creating-fallback-offers.md) that does not include personalized content.
 
 1. [Assign](../offers/offer-activities/create-offer-activities.md#add-fallback) the non-personalized fallback offer to the decision.
 
-    ![](assets/perso-consent-od-audience-fallback.png)
+    ![Decision summary with the Non-personalized fallback offer assigned](assets/perso-consent-od-audience-fallback.png)
 
 1. [Review and save](../offers/offer-activities/create-offer-activities.md#review) the decision.
 
@@ -165,11 +165,11 @@ You can use the segment rule builder to create an audience containing opt-out pr
 
 1. Create an [Adobe Experience Platform audience](../audience/about-audiences.md) using the [Segmentation Service](https://experienceleague.adobe.com/docs/experience-platform/segmentation/ui/overview.html){target="_blank"}.
 
-    ![](assets/perso-consent-audience-build-rule.png)
+    ![Create audience dialog with the Build rule creation method selected](assets/perso-consent-audience-build-rule.png)
 
 1. Select a profile attribute such as **[!UICONTROL Personalize Content = No (opt-out)]** to exclude users who have not consented to personalization.
 
-    ![](assets/perso-consent-audience-no.png)
+    ![Audience rule builder with Personalize Content Choice Value equals No opt-out](assets/perso-consent-audience-no.png)
 
 1. Click **[!UICONTROL Save]**.
 
@@ -181,23 +181,23 @@ You can also add a personalization consent check to an audience by adding a spli
 
 1. Create an audience using the **[!UICONTROL Compose Audience]** option. [Learn more about creating a composition workflow](../audience/get-started-audience-orchestration.md)
 
-    ![](assets/perso-consent-audience-compose.png)
+    ![Create audience dialog with the Compose audience creation method selected](assets/perso-consent-audience-compose.png)
 
 1. Add your starting audience using the dedicated button on the right.
 
 1. Click the **+** icon and select a **[!UICONTROL Split]** activity to create a split audience.
 
-    ![](assets/perso-consent-audience-split.png)
+    ![Split option in the add activity menu of a composition workflow](assets/perso-consent-audience-split.png)
 
 1. In the right pane, select **[!UICONTROL Attribute split]** as the split type.
 
-    ![](assets/perso-consent-audience-attribute-split.png)
+    ![Split type dropdown in the right pane of the Split activity](assets/perso-consent-audience-attribute-split.png)
 
 1. Click the pencil icon next to the **[!UICONTROL Attribute]** field to bring up the **[!UICONTROL Select a profile attribute]** window.
 
 1. Search for the personalization consent attribute (`profile.consents.personalize.content.val`) and select it.
 
-    ![](assets/perso-consent-audience-consent-attribute.png)
+    ![Select a profile attribute window with the personalization consent attribute selected](assets/perso-consent-audience-consent-attribute.png)
 
 1. **[!UICONTROL Path 1]** will be the non-personalized audience. Choose a relevant label.
 
@@ -205,7 +205,7 @@ You can also add a personalization consent check to an audience by adding a spli
 
     In this case we will use `n` to signify that users do not consent to the use of their data for personalization.
 
-    ![](assets/perso-consent-audience-path-1-n.png)
+    ![Path 1 of the Attribute split with an opt-out label and the value n](assets/perso-consent-audience-path-1-n.png)
 
 1. You can create a separate path for other choice values. You can also choose to delete the remaining paths and turn on **[!UICONTROL Other profiles]** to include all other profiles that did not have a choice value of `n`.
 

@@ -57,7 +57,7 @@ As data is continuously ingested into Adobe Experience Platform, it becomes cruc
 
 These tasks can be accomplished using the **[!UICONTROL Data Lifecycle]** menu, which allows you to configure and schedule data lifecycle operations, ensuring that your records are properly maintained.
 
-![](assets/data-hygiene.png)
+![Data lifecycle requests page opened from the Data Lifecycle menu](assets/data-hygiene.png)
 
 
 ## Recommendations {#data-hygiene-recommendations}
