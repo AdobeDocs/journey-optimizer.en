@@ -56,7 +56,7 @@ Browse the tabs below to learn how to add a LINE message in a campaign or a jour
 
 1. Select **[!UICONTROL LINE]** as the action type.
 
-    ![](assets/jo-line-1.png)
+    ![Select action type dialog with LINE selected](assets/jo-line-1.png)
 
 1. Provide basic information on your message (label, description, category), then choose the message configuration to use.
 
@@ -82,7 +82,7 @@ You can now start designing the content of your LINE message from the **[!UICONT
 
     Learn more about LINE configuration in [this page](line-configuration.md).
 
-    ![](assets/campaign-line-1.png)
+    ![Add action menu with LINE selected in the campaign Actions tab](assets/campaign-line-1.png)
 
 1. Click **[!UICONTROL Create experiment]** to start configuring your content experiment and create treatments to measure their performance and identify the best option for your target audience. [Learn more](../content-management/content-experiment.md).
 
@@ -121,13 +121,13 @@ To configure your LINE content, follow the steps below.
 
 1. Click **[!UICONTROL Edit code]** to edit JSON content.
 
-    ![](assets/campaign-line-2.png)
+    ![Edit code button in the LINE message Content tab](assets/campaign-line-2.png)
 
 1. Use the personalization editor to define content, add personalization and dynamic content. You can use any attribute, such as the profile name or city for example. You can also define conditional rules. Browse to the following pages to learn more about [personalization](../personalization/personalize.md) and [dynamic content](../personalization/get-started-dynamic-content.md) in the personalization editor.
 
 1. Click **[!UICONTROL Save and close]** and check your message in the preview.
 
-    ![](assets/campaign-line-3.png)
+    ![Save and close button in the Edit code screen of a LINE message](assets/campaign-line-3.png)
 
 1. Use **[!UICONTROL Simulate content]** to preview your LINE message content and personalized content. [Learn more](send-line.md)
 
