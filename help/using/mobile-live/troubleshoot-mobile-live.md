@@ -109,6 +109,8 @@ If no events are found, the app is not calling `Messaging.registerLiveActivity` 
 
 +++ 2. Validate token details on profile
 
+To verify the iOS live activity token stored on the profile, follow these steps:
+
 1. From your **Profile**, access the **Attributes** tab.
 1. Locate `liveActivityPushNotificationDetails`.
 1. Verify the token configuration:
@@ -173,6 +175,8 @@ If the registration event or profile token is missing, verify that the app forwa
 
 +++ 2. Validate token details on the profile
 
+To verify the Android push token stored on the profile, follow these steps:
+
 1. From your profile, access the **Attributes** tab.
 1. Locate `pushNotificationDetails`. Android uses this object instead of `liveActivityPushNotificationDetails` and does not require an `attributeType` field.
 1. Verify that the token configuration follows this structure:
@@ -234,6 +238,8 @@ The profile exists and has valid tokens, but the Live activity does not appear. 
 ### Debugging steps
 
 +++ 1. Verify campaign surface configuration
+
+To verify that the campaign configuration matches the iOS app on the profile, follow these steps:
 
 1. In Journey Optimizer, open your **Campaign** and navigate to the **Actions** menu.
 1. Check your **Live activity configuration**. The surface must be configured for the iOS app with a bundle identifier that matches the `appId` in your profile's `liveActivityPushNotificationDetails`. For example, if your profile has `"appId": "com.example.myapp"`, the surface must target that same app.
@@ -399,6 +405,8 @@ Verify API execution and payload delivery using Assurance:
 ### Debugging steps
 
 +++ 1. Verify campaign surface configuration
+
+To verify that the campaign configuration matches the Android app on the profile, follow these steps:
 
 1. In Journey Optimizer, open your **Campaign** and navigate to the **Actions** menu.
 1. Check your **Live activity configuration**. The surface must target the Android app with a package name that matches the `appId` in the profile's `pushNotificationDetails`.
@@ -602,6 +610,8 @@ Skip this step if the [campaign report](#check-campaign-reports) shows no send e
 
 +++ 2. Check message feedback events in profile
 
+To inspect live activity delivery feedback on the affected profile, follow these steps:
+
 1. Navigate to **Customer** > **Profiles** in Journey Optimizer.
 1. Search for and open the profile.
 1. Select the **Events** tab.
@@ -629,6 +639,8 @@ Skip this step if the [campaign report](#check-campaign-reports) shows no send e
 +++
 
 +++ 3. Verify Live activity delivery to APNs in Assurance
+
+To verify delivery of live activity requests to APNs using Assurance, follow these steps:
 
 1. Open your Assurance session and keep it active during the API call.
 1. Execute the API call (start, update, or end).
@@ -712,6 +724,8 @@ Skip this step if the [campaign report](#check-campaign-reports) shows no send e
 +++
 
 +++ 2. Check message feedback events in profile
+
+To inspect live activity delivery feedback on the affected profile, follow these steps:
 
 1. Navigate to **Customer** > **Profiles** in Journey Optimizer.
 1. Search for and open the profile.
@@ -823,6 +837,8 @@ For update and end events to work, the following must occur:
 
 +++ 1. Verify update token sync in Assurance
 
+To check whether the live activity update token was synchronized, follow these steps:
+
 1. Open your Assurance session.
 1. Ensure the session was active when the Live activity started on the device.
 1. Filter or search for events with `eventType = "liveActivity.updateToken"`.
@@ -845,6 +861,8 @@ For update and end events to work, the following must occur:
 
 +++ 2. Verify update token in profile events
 
+To find the live activity update token in profile events, follow these steps:
+
 1. Navigate to **Customer** > **Profiles** in Journey Optimizer.
 1. Search for and open the profile.
 1. Select the **Events** tab.
@@ -866,6 +884,8 @@ For update and end events to work, the following must occur:
 +++
 
 +++ 3. Check Live activity delivery events in Assurance
+
+To inspect delivery events for live activity updates and end requests, follow these steps:
 
 1. In your Assurance session, execute an update or end API call.
 1. In the **Event List**, look for Live activity delivery events (APNs push events).
@@ -951,6 +971,8 @@ This troubleshooting scenario applies to all Live activity events in broadcast c
 ### Debugging steps
 
 +++ 1. Verify campaign audience configuration
+
+To check the audience settings of your API-triggered campaign, follow these steps:
 
 1. Open your **API Triggered Marketing Campaign** in Journey Optimizer.
 1. Navigate to the **Audience** section and verify:
@@ -1145,6 +1167,8 @@ Verify API execution and payload delivery using Assurance:
 
 +++ 1. Verify campaign audience configuration
 
+To check the audience settings of your API-triggered campaign, follow these steps:
+
 1. Open your **API-triggered Marketing campaign** in Journey Optimizer.
 1. Navigate to the **Audience** section and verify:
    * An audience is selected for the campaign.
@@ -1223,6 +1247,8 @@ Refer to the [Adobe Journey Optimizer Messaging API documentation](https://devel
 +++
 
 +++ 3. Verify topic subscription and app rendering
+
+To verify topic subscription and live activity rendering on the test device, follow these steps:
 
 1. Confirm that the test device subscribes to the exact topic specified in `topic_name`, using `FirebaseMessaging.getInstance().subscribeToTopic(topic)`.
 1. Verify that the subscription succeeds and that the app reports it through the topic-subscription tracking API supported by its installed Adobe Live Activities extension.
@@ -1390,6 +1416,8 @@ Follow the appropriate troubleshooting steps based on the evaluation method:
 >[!ENDSHADEBOX]
 
 ### Locating the dataset
+
+To locate the dataset used to troubleshoot live activity events, follow these steps:
 
 1. In Journey Optimizer, navigate to **Data Management** `>` **Datasets**.
 

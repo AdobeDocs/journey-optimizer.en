@@ -110,6 +110,8 @@ You will set: **Audience** (mandatory), **Namespace** (mandatory), **Reading rat
 >title="Namespace"
 >abstract="The identity (e.g. email, ECID) used to identify individuals entering the journey. Only people-based namespaces are available, and profiles without this identity cannot enter. By default, the field is pre-filled with the last used namespace."
 
+To add a Read Audience activity and select the profiles that enter your journey, follow these steps:
+
 1. Unfold the **[!UICONTROL Orchestration]** category and drop a **[!UICONTROL Read Audience]** activity into your canvas.
 
     The activity must be positioned as the first step of a journey.

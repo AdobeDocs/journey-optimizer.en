@@ -91,6 +91,8 @@ The tables below list some surface URI definition examples for various devices.
 
 ## Create a content card configuration {#create-config}
 
+To create a channel configuration for your content cards, follow these steps:
+
 1. Access the **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]** menu, then click **[!UICONTROL Create channel configuration]**.
 
     ![Create channel configuration button on the Channel configurations page](assets/content_card_config_1.png)

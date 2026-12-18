@@ -81,6 +81,8 @@ To add multiple outbound channels with channel optimization to a journey or a ca
 
 >[!TAB In a journey]
 
+To optimize channel selection in a journey, follow these steps:
+
 1. Start your journey with an [Event](general-events.md) or a [Read Audience](read-audience.md) activity.
 
 1. From the **[!UICONTROL Actions]** section of the palette, drag and drop an **[!UICONTROL Action]** activity into the canvas.
@@ -92,6 +94,8 @@ To add multiple outbound channels with channel optimization to a journey or a ca
 1. Enter a label for your action and click **[!UICONTROL Configure action]**.
 
 >[!TAB In a campaign]
+
+To optimize channel selection in a campaign, follow these steps:
 
 1. [Create an Action campaign](../campaigns/create-campaign.md) and navigate to the **[!UICONTROL Actions]** tab.
 

@@ -91,6 +91,8 @@ The Destinations channel can be added to both journeys and campaigns to manage a
 
 >[!TAB Add to a journey]
 
+To add a Destination action to a journey, follow these steps:
+
 1. Start your journey with an [Event](../building-journeys/general-events.md) or a [Read Audience](../building-journeys/read-audience.md) activity.
 
 1. Add an **[!UICONTROL Action]** activity into the canvas and select **[!UICONTROL Destination]** as the action type.
@@ -106,6 +108,8 @@ The Destinations channel can be added to both journeys and campaigns to manage a
 1. Choose to either **[!UICONTROL Activate]** the profile into the destination or **[!UICONTROL Remove]** the profile from the destination.
 
 >[!TAB Add to a campaign]
+
+To add a Destination action to a campaign, follow these steps:
 
 1. Open the campaign's **[!UICONTROL Actions]** tab and add a **[!UICONTROL Destination]** action.
 

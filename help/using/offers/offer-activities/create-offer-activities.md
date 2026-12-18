@@ -67,6 +67,8 @@ Before creating a decision, make sure that the components below have been create
 >title="Offer decision details"
 >abstract="Specify the decision's name and define a start and end date and time if needed. To assign custom or core data usage labels to the decision, select **[!UICONTROL Manage access]**."
 
+To create an offer decision and define its details, follow these steps:
+
 1. Access the decision list, then click **[!UICONTROL Create decision]**.
 
 1. Specify the decision's name.
@@ -93,6 +95,8 @@ Before creating a decision, make sure that the components below have been create
 >id="ajo_decisioning_decision_evaluation"
 >title="Evaluation criteria"
 >abstract="Evaluation criteria consists in an offer collection associated with an eligibility constraint and a ranking method to determine the offers to be shown in the placement. The sequence of evaluation criteria determines which collection would be evaluated first. At least one evaluation criterion is required."
+
+To define where offers are delivered and how they are evaluated, follow these steps:
 
 1. Select a placement from the drop-down list. It will be added to the first decision scope in your decision.
 

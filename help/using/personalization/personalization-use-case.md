@@ -60,6 +60,8 @@ For this use case, the following prerequisites are needed:
 
 ## Step 1 - Create the journey {#create-journey}
 
+To create the journey that delivers your personalized push notification, follow these steps:
+
 1. Click the **[!UICONTROL Journeys]** menu and create a new journey.
 
    ![Create Journey button on the Journeys list](assets/perso-uc4.png)
@@ -72,6 +74,8 @@ For this use case, the following prerequisites are needed:
 
 ## Step 2 - Add personalization on profile {#add-perso}
 
+To personalize your push notification with profile attributes, follow these steps:
+
 1. In the **Push** activity, click **Edit content**.
 
 1. Click the **Title** field.
@@ -83,6 +87,8 @@ For this use case, the following prerequisites are needed:
    ![Title personalization editor with a first name search and the attribute inserted](assets/perso-uc3.png)
 
 ## Step 3 - Add personalization on contextual data {#add-perso-contextual-data}
+
+To personalize your push notification with data from the triggering event, follow these steps:
 
 1. In the **Push** activity, click **Edit content** and click the **Title** field.
 
@@ -116,6 +122,8 @@ For this use case, the following prerequisites are needed:
    ![Validate button and the no errors message in the Body editor](assets/perso-uc15.png)
 
 ## Step 4 - Test and publish the journey {#test-publish}
+
+To test the personalized push notification and publish your journey, follow these steps:
 
 1. Click the **Test** button, then click **Trigger an event**.
 

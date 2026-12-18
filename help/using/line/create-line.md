@@ -52,6 +52,8 @@ Browse the tabs below to learn how to add a LINE message in a campaign or a jour
 
 >[!TAB Add a LINE message to a Journey]
 
+To add a LINE message to a journey, follow these steps:
+
 1. Open your journey, then drag and drop an **[!UICONTROL Action]** activity from the **[!UICONTROL Actions]** section of the palette. Learn more about the [Action activity](../building-journeys/journey-action.md).
 
 1. Select **[!UICONTROL LINE]** as the action type.
@@ -67,6 +69,8 @@ Browse the tabs below to learn how to add a LINE message in a campaign or a jour
 You can now start designing the content of your LINE message from the **[!UICONTROL Edit content]** button, as detailed below.
 
 >[!TAB Add a LINE message to a Campaign]
+
+To create a campaign that sends a LINE message, follow these steps:
 
 1. Access the **[!UICONTROL Campaigns]** menu, then click **[!UICONTROL Create campaign]**.
 

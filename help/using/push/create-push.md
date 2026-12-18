@@ -64,6 +64,8 @@ To create a push notification, follow the steps below:
 
 >[!TAB Add a Push to a Journey]
 
+To add a push notification to a journey, follow these steps:
+
 1. Open your journey then add an **[!UICONTROL Action]** activity. Learn more about the [Action activity](../building-journeys/journey-action.md).
 
     >[!IMPORTANT]
@@ -103,6 +105,8 @@ To create a push notification, follow the steps below:
 For more information on how to create, configure and publish a journey, refer to [this page](../building-journeys/journey-gs.md).
 
 >[!TAB Add a Push to a Campaign]
+
+To create a campaign that sends a push notification, follow these steps:
 
 1. Access the **[!UICONTROL Campaigns]** menu, then click **[!UICONTROL Create campaign]**.
 
@@ -175,6 +179,8 @@ Rapid delivery messaging comes with the following requirements:
 * You can execute up to 5 campaigns simultaneously using the Rapid delivery mode.
 
 ### Activate Rapid delivery mode
+
+To enable Rapid delivery mode for your push notification campaign, follow these steps:
 
 1. Create a push notification campaign and toggle on the **[!UICONTROL Rapid delivery]** option.
 

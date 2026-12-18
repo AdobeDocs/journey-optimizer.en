@@ -61,6 +61,8 @@ Step 1 is optional if your push credentials have already been configured, as the
 
 >[!TAB iOS]
 
+To configure iOS push credentials for live activities, follow these steps:
+
 1. Access the **[!UICONTROL Channels]** > **[!UICONTROL Push settings]** > **[!UICONTROL Push credentials]** menu.
 
 1. Click **[!UICONTROL Create push credential]**.
@@ -87,6 +89,8 @@ Step 1 is optional if your push credentials have already been configured, as the
 
 >[!TAB Android]
 
+To configure Android push credentials for live activities, follow these steps:
+
 1. Access the **[!UICONTROL Channels]** > **[!UICONTROL Push settings]** > **[!UICONTROL Push credentials]** menu.
 
 1. Click **[!UICONTROL Create push credential]**.
@@ -112,6 +116,8 @@ Step 1 is optional if your push credentials have already been configured, as the
 >[!ENDTABS]
 
 ## Step 2: Create your live activity configuration {#config-live-activity}
+
+To create a channel configuration for your live activities, follow these steps:
 
 1. In the left rail, browse to **[!UICONTROL Administration]** > **[!UICONTROL Channels]** and select **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]**. Click the **[!UICONTROL Create channel configuration]** button.
 

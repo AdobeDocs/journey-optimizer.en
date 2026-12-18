@@ -74,6 +74,8 @@ Use these steps to build the weekday-only email flow.
 
 ### Step 1: Create your journey
 
+To create the journey that sends emails on weekdays, follow these steps:
+
 1. Navigate to **[!UICONTROL Journey Management]** > **[!UICONTROL Journeys]** in [!DNL Adobe Journey Optimizer].
 
 1. Click **[!UICONTROL Create Journey]** to [create a new journey](journey-gs.md).

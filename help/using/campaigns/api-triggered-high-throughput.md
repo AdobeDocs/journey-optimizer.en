@@ -168,6 +168,8 @@ The dedicated IP pool is now ready for use with High throughput channel configur
 
 ### Create a High throughput email channel configuration {#configuration-guidelines}
 
+To prepare an email channel configuration for High throughput campaigns, follow these steps:
+
 1. Create an **email** channel configuration. [Learn how](../configuration/channel-surfaces.md)
 
 1. Select the **[!UICONTROL Transactional]** email type in the **[!UICONTROL Email settings]**.

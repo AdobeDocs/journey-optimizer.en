@@ -192,9 +192,9 @@ Collaborate with [Marketers](marketer.md) on permissions and channel setup:
 
 Once the environment is configured:
 
-1. **Verify setup**: Confirm that all team members can access their required features
-2. **Monitor usage**: Use the administration dashboards to track system usage and identify issues
-3. **Maintain permissions**: Regularly review and update permissions as team roles evolve
+* **Verify setup**: Confirm that all team members can access their required features
+* **Monitor usage**: Use the administration dashboards to track system usage and identify issues
+* **Maintain permissions**: Regularly review and update permissions as team roles evolve
 
 ## Other role guides {#other-role-guides}
 

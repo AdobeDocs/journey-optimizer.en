@@ -63,11 +63,11 @@ Adobe Journey Optimizer leverages the Identity Service to merge profiles and per
 
 When building use cases consider the following:
 
-1. The brand wants to re-engage a site visitor 30 minutes after abandonment (e.g., abandoned cart email): 
+* The brand wants to re-engage a site visitor 30 minutes after abandonment (e.g., abandoned cart email):
 
    Use the identity with the data - ECID. If you would like to capture 100% of visitors who gave their email address/app install within the last 30 mins, you should use the cookie-based identity to launch this journey (ECID). This assumes that your email address or push token or other address for the experience is associated to the ECID.
 
-1. Omnichannel engagement on web, email, push, etc.: 
+* Omnichannel engagement on web, email, push, etc.:
 
    * You must have the addresses for communication available on the profile at time of engagement. To ensure this happens consistently and timely, make sure your data is associated to the identity you would like to use.
    * If you need to use information from a newly installed app or browser session combined with known or logged in information, this communication needs to be sent out after the stitching of these identities has occurred. This can vary per customer and we encourage waiting at a minimum 30 minutes to get highest volume of profiles. 
@@ -89,15 +89,19 @@ DOCAC-10977
 
 There are a number of best practices that you can adopt, that will help you stay within the guardrails and use the system efficiently.
 
-* If you are nearing your limit of live journeys, the first step you can take is to go to the **Overview** tab under **Journeys** to see how many journeys were active within the last 24 hours that had active profiles. You can check the number of profiles entering and exiting the journey in this section to determine that.
+To review and reduce the number of live journeys when nearing your limit, follow these steps:
+
+1. Go to the **Overview** tab under **Journeys** to see how many journeys were active within the last 24 hours that had active profiles. You can check the number of profiles entering and exiting the journey in this section to determine that.
 
    ![Journeys Overview tab with metrics and profiles entered in the last 24 hours](assets/journey-guardrails2.png)
 
-* Next, in the Journey inventory section, you can filter all journeys by Status = "Live" and Type = "Read audience". Then sort by Publication date (oldest to newest). Click into the journey and go to the schedule. Stop all live journeys that had a schedule to run **Once** or **As soon as Possible** that are older than a day and only have one action. 
+1. In the Journey inventory section, you can filter all journeys by Status = "Live" and Type = "Read audience". Then sort by Publication date (oldest to newest). Click into the journey and go to the schedule. Stop all live journeys that had a schedule to run **Once** or **As soon as Possible** that are older than a day and only have one action.
 
    ![Journeys Browse tab filtered on Live and Read audience, sorted by Published](assets/journey-guardrails1.png)
 
-* If your **Read audience** journey has just one action, no waits/decisions, or send time optimization, consider moving them to Journey Optimizer Campaigns. Campaigns are better suited for single step engagement. One of the key differences between Campaign and Journeys is whether you feel it is important to actively listen to user engagement to determine the next step and engage with another action. 
+To further optimize your journeys, consider these recommendations:
+
+* If your **Read audience** journey has just one action, no waits/decisions, or send time optimization, consider moving them to Journey Optimizer Campaigns. Campaigns are better suited for single step engagement. One of the key differences between Campaign and Journeys is whether you feel it is important to actively listen to user engagement to determine the next step and engage with another action.
 * To lower the number of activities within a journey, check the condition steps. There will be many instances where you can move the conditions into segment definition or audience composition. 
 * If the same conditions are repeated across multiple journeys (consent checks, suppressions), consider moving them as part of segment definition. For example, if you have a condition to check "email address is not empty" across multiple journeys, have that condition included as part of segment definition.
 * If your journey has several conditions splitting the audience to see the numbers at each step, consider using Customer Journey Analytics or other reporting solutions that are better suited for analysis.

@@ -58,6 +58,8 @@ Once you've added a decision policy to your content, you can use attributes from
 
 >[!TAB Code-based Experience]
 
+To use a decision policy in your code-based experience, follow these steps:
+
 1. Open the **Personalization Editor** and navigate to **[!UICONTROL Decision policy]**.
 
 2. Select **[!UICONTROL Insert policy]** to add the decision policy code.  
@@ -69,6 +71,8 @@ Once you've added a decision policy to your content, you can use attributes from
 >For code-based experiences, if your decision policy contains decision items including fragments, you can leverage these fragments in the decision policy code. [Learn how to leverage fragments](fragments-decision-policies.md)
 
 >[!TAB Email]
+
+To use a decision policy in your email content, follow these steps:
 
 1. Open the **Personalization Editor** and navigate to **[!UICONTROL Decision policies]**.
 
@@ -100,6 +104,8 @@ You can also insert the decision policy code when using the **[!UICONTROL Code y
 
 >[!TAB Mobile message]
 
+To use a decision policy in your mobile message, follow these steps:
+
 1. Open the **Personalization Editor** and navigate to **[!UICONTROL Decision policies]**.
 
 2. Select **[!UICONTROL Insert syntax]** to add the code for your decision policy.
@@ -107,6 +113,8 @@ You can also insert the decision policy code when using the **[!UICONTROL Code y
    ![Insert syntax button in the Message personalization editor](assets/decision-policy-add-sms-insert-syntax.png)
 
 >[!TAB Push]
+
+To use a decision policy in your push notification, follow these steps:
 
 1. Open the **Personalization Editor** and navigate to **[!UICONTROL Decision policies]**.
 
@@ -119,6 +127,8 @@ You can also insert the decision policy code when using the **[!UICONTROL Code y
 >Experience Decisioning with push notifications requires a specific version of the Mobile SDK. Before implementing this feature, check the [release notes](https://developer.adobe.com/client-sdks/home/release-notes){target="_blank"} to identify the required version and ensure you have upgraded accordingly. You can also view all available SDK versions for your platform in [this section](https://developer.adobe.com/client-sdks/home/current-sdk-versions){target="_blank"}.
 
 >[!TAB Web]
+
+To use a decision policy in your web experience, follow these steps:
 
 1. Open your web campaign or journey and navigate to the **web visual editor**.
 
@@ -134,6 +144,8 @@ You can also insert the decision policy code when using the **[!UICONTROL Code y
 
 >[!TAB Custom channel]
 
+To use a decision policy in your custom channel payload, follow these steps:
+
 1. Open the payload editor by clicking **[!UICONTROL Edit code]**, then open the **Personalization Editor** on the field you want to personalize.
 
 2. Navigate to **[!UICONTROL Decision policies]**.
@@ -141,6 +153,8 @@ You can also insert the decision policy code when using the **[!UICONTROL Code y
 3. Select **[!UICONTROL Insert syntax]** to add the code for your decision policy.
 
 >[!TAB Direct Mail]
+
+To use a decision policy in your direct mail extraction file, follow these steps:
 
 1. From the extraction file configuration, open the **Personalization Editor** (for example, in the **[!UICONTROL Data]** field of a column).
 
@@ -214,6 +228,8 @@ When an action or API-triggered [campaign](../campaigns/get-started-with-campaig
 You can also access each decision policy's technical details and copy them to the clipboard, which can be useful to troubleshoot issues with Adobe Support or your engineering team.
 
 +++ To access decision policy details and technical information, follow the steps below.
+
+To inspect the decision policies associated with a campaign, follow these steps:
 
 1. Open the campaign summary by clicking **[!UICONTROL Review to activate]** during [configuration](../campaigns/review-activate-campaign.md#action-campaign-review), or by opening a campaign from the **[!UICONTROL Campaigns]** list.
 

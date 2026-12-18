@@ -319,6 +319,8 @@ You cannot directly edit a deactivated channel configuration. However, you can d
 
 ## Add tags to a channel configuration {#channel-config-tags}
 
+To organize your channel configurations with tags, follow these steps:
+
 1. Access the channel configurations list.
 
 1. For the active configuration of your choice, click the **[!UICONTROL More actions]** button.

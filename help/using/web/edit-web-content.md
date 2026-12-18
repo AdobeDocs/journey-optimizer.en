@@ -117,6 +117,8 @@ To start authoring your web experience, follow the steps below.
 >title="Add components to your web page"
 >abstract="You can add a number of components to your web page and edit them as you need."
 
+To add components to your web content and edit them, follow these steps:
+
 1. From the **[!UICONTROL Components]** pane on the left, select an item. You can add the following components to your web page and edit them as you need:
 
     * [Divider](../email/content-components.md#divider)
@@ -155,6 +157,8 @@ To add personalization, select a container and select the personalization icon f
 This section details the different ways you can navigate through the web designer. To view and manage the modifications added to your web experience, see [this section](manage-web-modifications.md).
 
 ### Use breadcrumbs {#breadcrumbs}
+
+To select and navigate between elements in your web content using breadcrumbs, follow these steps:
 
 1. Select any element from the canvas.
 

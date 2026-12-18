@@ -84,6 +84,8 @@ The cart content is contextual information from the journey. Therefore, you must
 
 ## Step 2: Create the email {#configure-email}
 
+To create the email content that you will personalize with helper functions, follow these steps:
+
 1. In the **Email** activity, click **[!UICONTROL Edit content]**, then click **[!UICONTROL Email Designer]**.
 
    ![Email activity with Edit content and Email Designer options](assets/personalization-uc-helpers-1.png)
@@ -95,6 +97,8 @@ The cart content is contextual information from the journey. Therefore, you must
    ![Email Designer with three structure components and HTML content components in the body](assets/personalization-uc-helpers-2.png)
 
 ## Step 3: Insert the customer's first name in capital letters {#uppercase-function}
+
+To display the customer's first name in capital letters using a helper function, follow these steps:
 
 1. On the Email Designer home page, click on the HTML component where you want to add the customer's first name.
 1. On the contextual toolbar, click **[!UICONTROL Show the source code]**.
@@ -239,6 +243,8 @@ This step demonstrates iterating over event data. For comprehensive examples of 
 
 ## Step 5: Insert a product-specific note {#if-helper}
 
+To display a note based on the customer's product using the conditional helper, follow these steps:
+
 1. On the Email Designer home page, click on the HTML component where you want to insert the note.
 1. On the contextual toolbar, click **[!UICONTROL Show the source code]**.
 
@@ -331,6 +337,8 @@ This step demonstrates iterating over event data. For comprehensive examples of 
 1.  Save the message.
 
 ## Step 6: Test and publish the journey {#test-and-publish}
+
+To verify your personalized email and publish the journey, follow these steps:
 
 1. Turn on the **[!UICONTROL Test]** toggle, then click **[!UICONTROL Trigger an event]**.
 

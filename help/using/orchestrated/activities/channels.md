@@ -118,6 +118,8 @@ See [Guardrails and limitations](../guardrails.md) for all Orchestrated campaign
 >
 >Before adding a channel activity, define the target audience using a [Build audience](build-audience.md) or a [Read audience](read-audience.md) activity.
 
+To add a channel activity to your Orchestrated campaign and configure its properties, follow these steps:
+
 1. Add a channel activity into the canvas. Available channel activities are **[!UICONTROL Email]**, **[!UICONTROL Line]**, **[!UICONTROL Mobile message]**, **[!UICONTROL Push]** and **[!UICONTROL Direct mail]**, along with the custom channels created by your administrators.
 
     ![Channel activities section in the activity list on the canvas](../assets/channel-add.png)

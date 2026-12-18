@@ -69,6 +69,8 @@ Browse the tabs below to learn how to add a Mobile message in a campaign or a jo
 
 >[!TAB Add a Mobile message to a Journey]
 
+To add a mobile message to a journey, follow these steps:
+
 1. Open your journey then drag and drop an **[!UICONTROL Action]** activity from the **[!UICONTROL Actions]** section of the palette. Learn more about the [Action activity](../building-journeys/journey-action.md).
 
     >[!IMPORTANT]
@@ -96,6 +98,8 @@ Browse the tabs below to learn how to add a Mobile message in a campaign or a jo
 For more information on how to create, configure and publish a journey, refer to [this page](../building-journeys/journey-gs.md).
 
 >[!TAB Add a Mobile message to a Campaign]
+
+To create a campaign that sends a mobile message, follow these steps:
 
 1. Access the **[!UICONTROL Campaigns]** menu, then click **[!UICONTROL Create campaign]**.
 

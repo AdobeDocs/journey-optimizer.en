@@ -30,6 +30,8 @@ Personalization in Orchestrated campaigns works similarly to other [!DNL Journey
 
 ## Access the personalization editor {#access}
 
+To open the personalization editor from an Orchestrated campaign, follow these steps:
+
 1. Open your Orchestrated campaign and add a channel activity. [Learn how to add a channel activity](activities/channels.md#add)
 
 1. Configure the channel activity, then open the **[!UICONTROL Content]** tab and edit the message.

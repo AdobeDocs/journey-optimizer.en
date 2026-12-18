@@ -38,6 +38,8 @@ The activity has no independent trigger or condition configuration. Its position
 
 ## Configure the Alert activity {#alert-configuration}
 
+To configure an Alert activity in your Orchestrated campaign, follow these steps:
+
 1. Add an **[!UICONTROL Alert]** activity to your Orchestrated campaign canvas.
 
 1. Connect it to the transition where you want an alert to fire.

@@ -104,6 +104,8 @@ For code-based experiences, you can add a new decision policy using either the *
 >
 >A single email supports a maximum of 10 decision policies.
 
+To add a decision policy to your email, follow these steps:
+
 1. Toggle the **[!UICONTROL Enable decisioning]** option.
 
     ![Email content screen with the Enable decisioning toggle](assets/decision-policy-enable.png)

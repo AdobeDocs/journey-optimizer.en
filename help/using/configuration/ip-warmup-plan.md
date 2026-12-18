@@ -261,6 +261,8 @@ Each domain now displays in a different column on the same row.
 
 ## Access and manage IP warmup plans {#manage-ip-warmup-plans}
 
+To view and manage your existing IP warmup plans, follow these steps:
+
 1. Access the **[!UICONTROL Administration]** > **[!UICONTROL Channels]** > **[!UICONTROL Email settings]** > **[!UICONTROL IP warmup plans]** menu. All the IP warmup plans created so far are displayed.
 
     ![Status filter panel on the IP warmup plans page](assets/ip-warmup-filter-list.png)

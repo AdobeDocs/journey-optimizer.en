@@ -119,11 +119,13 @@ Content is scanned for URLs wherever they appear, not only in clickable links. A
 
 ## Best practices {#best-practices}
 
-1. Use `https://` for all links — HTTP links are not allowed.
-1. Confirm external dependencies — CDN URLs, third-party APIs, and remote images — are healthy before you preview.
-1. Simulate personalized links with a real Adobe Experience Platform profile — manually entered, imported, AI-generated, or simulated-user data can make valid links show as invalid.
-1. Stay under the 50-URL limit — going over it does not trim the extras, it rejects the whole validation request. Consider splitting your content across multiple messages or templates.
-1. Expect namespace or data URIs in your schema to show as invalid — that is expected, since they are not meant to be clicked.
+To avoid URL validation errors in your messages, apply the following recommendations:
+
+* Use `https://` for all links — HTTP links are not allowed.
+* Confirm external dependencies — CDN URLs, third-party APIs, and remote images — are healthy before you preview.
+* Simulate personalized links with a real Adobe Experience Platform profile — manually entered, imported, AI-generated, or simulated-user data can make valid links show as invalid.
+* Stay under the 50-URL limit — going over it does not trim the extras, it rejects the whole validation request. Consider splitting your content across multiple messages or templates.
+* Expect namespace URIs in your schema to show as invalid — that is expected, since they are not meant to be clicked.
 
 ## Troubleshooting {#troubleshooting}
 

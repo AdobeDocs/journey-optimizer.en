@@ -77,6 +77,8 @@ The goal here is to see if recipients will interact with the email depending on 
 
 ## Create your content {#campaign-experiment}
 
+To prepare the message content for your experiment, follow these steps:
+
 1. Begin by creating and configuring your [campaign](../campaigns/create-campaign.md) or [journey](../building-journeys/journey-action.md) according to your requirements.
 
 1. From the **[!UICONTROL Edit content]** window, start personalizing the treatment A.
@@ -116,6 +118,8 @@ For your content experiment, you can choose between three types of experiment:
 >[!BEGINTABS]
 
 >[!TAB A/B experiment]
+
+To configure an A/B experiment for your personalized message, follow these steps:
 
 1. When your message is personalized, from the **[!UICONTROL Actions]** tab, click **[!UICONTROL Create experiment]** to start configuring your content experiment.
 
@@ -244,6 +248,8 @@ Note that Bring your own Multi-armed bandit experiment is only available with th
 >[!ENDTABS]
 
 ## Design your treatments {#treatment-experiment}
+
+To create content variations for your experiment's treatments, follow these steps:
 
 1. From the **[!UICONTROL Content]** tab, select your treatment B to change the content.
 

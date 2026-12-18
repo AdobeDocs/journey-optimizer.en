@@ -111,6 +111,8 @@ The event is now configured and ready to be used in the journey. Using the corre
 
 ## Design the journey
 
+To build the journey flow for this use case, follow these steps:
+
 1. Start the journey with a **Read Audience** activity. Select the audience created previously. All individuals belonging to the audience enter the journey.
 
    ![Read Audience activity on the journey canvas with its configuration pane](assets/jo-uc4.png)
@@ -130,6 +132,8 @@ The event is now configured and ready to be used in the journey. Using the corre
 1. After the event, drop a **Push** action activity and define the content of the "thank you" message. Refer to this [section](../push/create-push.md) to learn how to configure and design a push.
 
 ## Test and publish the journey
+
+To validate the journey and make it available to your audience, follow these steps:
 
 1. Click **[!UICONTROL Validate]** in the journey header. Resolve any errors in the Alerts panel and validate again before testing. [Learn about journey validation](publish-journey.md#validate).
 

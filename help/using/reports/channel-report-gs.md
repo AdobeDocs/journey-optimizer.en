@@ -116,6 +116,8 @@ You can easily export your different reports to PDF or CSV formats, which enable
 
 >[!TAB Export your report as a PDF file]
 
+To export your channel report as a PDF file, follow these steps:
+
 1. From your report, click **[!UICONTROL Export]** and select **[!UICONTROL PDF file]**.
 
 1. From the Print window, configure your document as needed. Note that options may vary depending on your browser.
@@ -127,6 +129,8 @@ You can easily export your different reports to PDF or CSV formats, which enable
 Your report is now available to view or share in a PDF file.
 
 >[!TAB Export your report as a CSV file]
+
+To export your channel report data as a CSV file, follow these steps:
 
 1. From your report, click **[!UICONTROL Export]** and select **[!UICONTROL CSV file]** to generate a CSV file at overall report-level. 
 

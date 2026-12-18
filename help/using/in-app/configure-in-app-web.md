@@ -47,6 +47,8 @@ level_v2:
 
 ## Configure Sent data to Platform rule {#configure-sent-data-trigger}
 
+To configure the rule that triggers web in-app messages when data is sent to Platform, follow these steps:
+
 1. Access your **Adobe Experience Platform Data Collection** instance and navigate to **Tag Properties** configured with the **Adobe Experience Platform Web SDK** tag extension.
 
 1. From the **Authoring** menu, select **Rules** then **Create new rule** or **Add rule**.
@@ -89,6 +91,8 @@ level_v2:
 
 ## Configure Manual rule {#configure-manual-trigger}
 
+To configure a rule for manually triggering web in-app messages, follow these steps:
+
 1. Access your **Adobe Experience Platform Data Collection** instance and navigate to **Tag Properties** configured with the **Adobe Experience Platform Web SDK** tag extension.
 
 1. From the **Authoring** menu, select **Rules** then **Create new rule** or **Add rule**.
@@ -130,6 +134,8 @@ level_v2:
     ![Edit Library with the Manual rule and Save & Build to Development button](assets/configure_web_inapp_14.png)
 
 ## Create an In-app web configuration {#in-app-config}
+
+To create the channel configuration for web in-app messages, follow these steps:
 
 1. Access the **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]** menu, then click **[!UICONTROL Create channel configuration]**.
 

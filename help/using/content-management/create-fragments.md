@@ -66,6 +66,8 @@ To create a fragment, follow the steps below.
 
 ## Define the fragment's properties {#properties}
 
+To create a fragment and define its properties, follow these steps:
+
 1. Access the fragment list through the **[!UICONTROL Content Management]** > **[!UICONTROL Fragments]** left menu.
 
 1. Select **[!UICONTROL Create fragment]** and fill in the fragment name and description (if needed).

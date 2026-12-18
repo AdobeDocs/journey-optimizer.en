@@ -98,6 +98,8 @@ You can easily export your different reports to PDF or CSV formats, which enable
 
 >[!TAB Export your report as a PDF file]
 
+To export your live report as a PDF file, follow these steps:
+
 1. From your report, click **[!UICONTROL Export]** and select **[!UICONTROL PDF file]**.
 
    ![Export menu with PDF file option in a campaign report](assets/export_6.png)
@@ -111,6 +113,8 @@ You can easily export your different reports to PDF or CSV formats, which enable
 Your report is now available to view or share in a PDF file.
 
 >[!TAB Export your report as a CSV file]
+
+To export your live report data as a CSV file, follow these steps:
 
 1. From your report, click **[!UICONTROL Export]** and select **[!UICONTROL CSV file]** to generate a CSV file at overall report-level. 
 

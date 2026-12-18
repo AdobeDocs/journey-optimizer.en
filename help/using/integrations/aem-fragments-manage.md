@@ -33,6 +33,8 @@ When you republish a Fragment already used in a Journey or Campaign, the sync ti
 
 ## Access AEM Content Fragments {#access-aem-fragments}
 
+To find your AEM Content Fragments in Journey Optimizer, follow these steps:
+
 1. From the **[!UICONTROL Content Management]** menu, select **[!UICONTROL Fragments]**.
 
 1. Open the **[!UICONTROL AEM Fragments]** tab to view Content Fragments available from Adobe Experience Manager.

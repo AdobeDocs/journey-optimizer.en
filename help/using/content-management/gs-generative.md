@@ -122,6 +122,8 @@ To access Generate Content in Adobe Journey Optimizer, users need to be granted 
 
 +++  Learn how to assign Content generation related permissions
 
+To grant a role access to content generation features, follow these steps:
+
 1. In the **Permissions** product, go to the **Roles** tab and select the desired **Role**.
 
 1. Click **Edit** to modify the permissions.

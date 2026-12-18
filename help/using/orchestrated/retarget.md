@@ -55,6 +55,8 @@ Using this data, you can define rules to identify recipients who received a prev
 
    +++ Detailed step-by-step
 
+   To select a campaign feedback filter and target a delivery status, follow these steps:
+
    1. In the **[!UICONTROL Rule Builder]**, click **[!UICONTROL Select or save a filter]** and choose **[!UICONTROL Campaign feedback]** from the list.
 
    1. Select the filter rule and choose the **[!UICONTROL Behavior]** you want to target, such as **[!UICONTROL Message sent]**.
@@ -162,6 +164,8 @@ To retarget recipients based on message interactions (e.g., open or click), use 
 1. To quickly get started, you can use a built-in **[!UICONTROL Campaign Feedback]** filter to target recipients based on message delivery events.
 
    +++ Detailed step-by-step
+
+   To select a campaign feedback filter and target message interactions, follow these steps:
 
    1. In the **[!UICONTROL Rule Builder]**, click **[!UICONTROL Select or save a filter]** and choose **[!UICONTROL Campaign feedback]** from the list.
 

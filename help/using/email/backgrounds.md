@@ -64,6 +64,8 @@ The following settings let you apply a background color or image at any level of
 
 ## Set a background color {#background-color}
 
+To apply background colors to your email body and content, follow these steps:
+
 1. **Body background color** - Set a **[!UICONTROL Background color]** for the whole email. Make sure you select **[!UICONTROL Body]** in the **[!UICONTROL Navigation tree]** accessible from the left palette and use the dedicated option from the **[!UICONTROL Styles]** tab on the right.
 
     ![Email Designer with Body selected in the navigation tree and the Background color option highlighted in the Styles panel](assets/background_1.png)
