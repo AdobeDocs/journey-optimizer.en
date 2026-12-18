@@ -75,7 +75,7 @@ To enable the **[!UICONTROL BCC email]** option, enter the email address of your
 >* You can only define one BCC email address. Make sure it has enough reception capacity to store all emails sent using the current channel configuration. More recommendations are listed in [this section](#bcc-recommendations-limitations).
 >* If you have purchased the Healthcare Shield add-on offering, ensure that your BCC address's ISP supports the TLS 1.2 protocol.
 
-![](assets/preset-bcc.png)
+![Bcc email section in the email channel configuration](assets/preset-bcc.png)
 
 Once configuration is done, all email messages based on this configuration are blind-copied to the BCC email address you entered. From there, messages can be processed and archived using an external system.
 
@@ -85,7 +85,7 @@ Once configuration is done, all email messages based on this configuration are b
 
 The BCC email address setting is immediately saved and processed at the configuration level. When you create a new message using this configuration, the BCC email address is automatically displayed.
 
-![](assets/preset-bcc-in-msg.png)
+![BCC address shown in the email preview and the Header of a message](assets/preset-bcc-in-msg.png)
 
 However, the BCC address gets picked up for sending communications following the logic described [here](../email/email-settings.md).
 
@@ -115,7 +115,7 @@ To do this, follow the steps below.
 
 1. Go to **[!UICONTROL Data management]** > **[!UICONTROL Schemas]** > **[!UICONTROL Browse]** and select **[!UICONTROL AJO Secondary Recipient Feedback Event Schema]**.
 
-    ![](assets/preset-bcc-schema.png){width="95%"}
+    ![Schemas Browse tab with the AJO Secondary Recipient Feedback Event Schema](assets/preset-bcc-schema.png){width="95%"}
 
 1. Click to expand **[!UICONTROL _experience]**, **[!UICONTROL customerJourneyManagement]** then **[!UICONTROL secondaryRecipientDetail]**.
 
@@ -127,7 +127,7 @@ To do this, follow the steps below.
 
 1. Select a namespace from the drop-down list.
 
-    ![](assets/preset-bcc-schema-identity.png){width="85%"}
+    ![Schema editor with the identity settings of originalRecipientAddress](assets/preset-bcc-schema-identity.png){width="85%"}
 
 1. Click **[!UICONTROL Apply]**.
 
@@ -141,11 +141,11 @@ Reporting as such on BCC is not available in the journey and message reports. Ho
 
 To access this dataset through the user interface, select **[!UICONTROL Data management]** > **[!UICONTROL Datasets]** > **[!UICONTROL Browse]**. Learn more about how to access datasets in [this section](../data/get-started-datasets.md#access-datasets).
 
-![](assets/preset-bcc-dataset.png){width="85%"}
+![Datasets Browse tab with the AJO Secondary Recipient Feedback Event Dataset](assets/preset-bcc-dataset.png){width="85%"}
 
 To run queries against this dataset, you can use the Query Editor provided by the [Adobe Experience Platform Query Service](https://experienceleague.adobe.com/docs/experience-platform/query/api/getting-started.html){target="_blank"}. To access it, select **[!UICONTROL Data management]** > **[!UICONTROL Queries]** and click **[!UICONTROL Create query]**. [Learn more](../data/get-started-queries.md)
 
-![](assets/preset-bcc-queries.png){width="100%"}
+![Query Editor opened from the Queries entry of the Data management menu](assets/preset-bcc-queries.png){width="100%"}
 
 Depending on what information you are looking for, you can run the following queries.
 
@@ -170,7 +170,7 @@ Depending on what information you are looking for, you can run the following que
     >
     >To get the `<journey version id>` parameter, select the corresponding journey version from the **[!UICONTROL Journey management]** > **[!UICONTROL Journeys]** menu. The journey version ID is displayed at the end of the URL displayed in your web browser. [Learn more about journey versions](../building-journeys/publish-journey.md#journey-versions)
     >
-    >![](assets/preset-bcc-action-id.png){width="85%"}
+    >![Journey version ID at the end of the browser URL of a journey canvas](assets/preset-bcc-action-id.png){width="85%"}
 
 1. Run this query to fetch all message feedback events (especially feedback status) generated for a particular message targeted to a specific user within the last 2 days:
 

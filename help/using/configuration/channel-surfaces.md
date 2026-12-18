@@ -98,11 +98,11 @@ To create a channel configuration, follow these steps:
 
 1. Access the **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]** menu, then click **[!UICONTROL Create channel configuration]**.
 
-    ![](assets/preset-create.png)
+    ![Create channel configuration button on the Channel configurations page](assets/preset-create.png)
 
 1. Enter a name and a description (optional) for the configuration, then select the channel to configure.
 
-    ![](assets/preset-general.png)
+    ![Channel configuration details section of the Create channel configuration page](assets/preset-general.png)
 
     >[!NOTE]
     >
@@ -118,11 +118,11 @@ To create a channel configuration, follow these steps:
     >
     >Consent policies are currently only available for organizations that have purchased the **Healthcare Shield** and **Privacy and Security Shield** add-on offerings.
 
-    ![](assets/surface-marketing-action.png)
+    ![Marketing Action field with marketing actions selected in a channel configuration](assets/surface-marketing-action.png)
 
 1. Once all the parameters have been configured, click **[!UICONTROL Submit]** to confirm. You can also save the channel configuration as draft and resume its configuration later on.
 
-    ![](assets/preset-submit.png)
+    ![Save as draft and Submit buttons at the top of the Create channel configuration page](assets/preset-submit.png)
 
     >[!NOTE]
     >
@@ -158,13 +158,13 @@ To create a channel configuration, follow these steps:
 
 1. Once the checks are successful, the channel configuration gets the **[!UICONTROL Active]** status. It is ready to be used to deliver messages.
 
-    ![](assets/preset-active.png)
+    ![Active status of a channel configuration in the Channel configurations list](assets/preset-active.png)
 
 ## Monitor channel configurations {#monitor-channel-surfaces}
 
 All your channel configurations display in the **[!UICONTROL Channels]** > **[!UICONTROL Channel configurations]** menu. Filters are available to help you browse through the list (channel, user, status).
 
-![](assets/preset-filters.png)
+![Filters pane of the Channel configurations page with the Status drop-down open](assets/preset-filters.png)
 
 Once created, channel configurations can have the following statuses:
 
@@ -214,7 +214,7 @@ To edit a channel configuration, follow the steps below.
 
 1. From the list, click a channel configuration name to open it.
 
-    ![](assets/preset-name.png)
+    ![Channel configuration name link in the Channel configurations list](assets/preset-name.png)
 
 1. Edit its properties as desired.
 
@@ -234,7 +234,7 @@ For channel configurations that have the **[!UICONTROL Active]** status, you can
 
 Click the **[!UICONTROL Recent update]** icon that is displayed next to the active configuration name.
 
-![](assets/preset-recent-update-icon.png)
+![Recent update button next to an active channel configuration name](assets/preset-recent-update-icon.png)
 
 <!--You can also access the update details from an active channel configuration while update is in progress.-->
 
@@ -307,7 +307,7 @@ To deactivate a channel configuration, follow the steps below.
 
 1. Select **[!UICONTROL Deactivate]**.
 
-    ![](assets/preset-deactivate.png)
+    ![Deactivate option in the More actions menu of an active channel configuration](assets/preset-deactivate.png)
 
 >[!NOTE]
 >
@@ -315,7 +315,7 @@ To deactivate a channel configuration, follow the steps below.
 
 You cannot directly edit a deactivated channel configuration. However, you can duplicate it and edit the copy to create a new version that you will use to create new messages. You can also activate it again, and wait until the update is successful to edit it.
 
-![](assets/preset-activate.png)
+![Activate option in the More actions menu of a deactivated channel configuration](assets/preset-activate.png)
 
 ## Add tags to a channel configuration {#channel-config-tags}
 
@@ -327,7 +327,7 @@ You cannot directly edit a deactivated channel configuration. However, you can d
 
 1. Select Adobe Experience Platform tags from the list to categorize your channel configuration for improved search. [Learn how to work with Unified Tags](../start/search-filter-categorize.md#tags)
 
-    ![](assets/config-edit-tags.png)
+    ![Edit Tags option in the More actions menu of an active channel configuration](assets/config-edit-tags.png)
 
 1. Once you have assigned tags to your channel configurations, you can [filter](../start/search-filter-categorize.md#filter-on-tags) them on tags.
 

@@ -78,7 +78,7 @@ In addition, you can leverage the Journey Optimizer **Suppression REST API** to 
 To access the detailed list of excluded email addresses and domains, browse to **[!UICONTROL Administration]** > **[!UICONTROL Channels]** > **[!UICONTROL Email settings]**, and select **[!UICONTROL Suppression list]**.
 
 
-![](assets/suppression-list-access.png)
+![Suppression List page opened from Email settings](assets/suppression-list-access.png)
 
 >[!CAUTION]
 >
@@ -87,11 +87,11 @@ To access the detailed list of excluded email addresses and domains, browse to *
 
 Filters are available to help you browse through the list.
 
-![](assets/suppression-list-filters.png)
+![Filters panel on the Suppression List page](assets/suppression-list-filters.png)
 
 You can filter on the **[!UICONTROL Suppression category]**, **[!UICONTROL Address type]**, or **[!UICONTROL Reason]**. Select one or more options for each criterion. Once selected, you can clear each filter or all filters displayed on top of the list.
 
-![](assets/suppression-list-filtering-example.png)
+![Suppression List filtered by address type, with the Reason drop-down open](assets/suppression-list-filtering-example.png)
 
 For each email address that is listed, you can also check the **[!UICONTROL Type]** (email or domain), **[!UICONTROL Reason]** for excluding it, who added it, and the date/time it was added to the suppression list.
 
@@ -135,11 +135,11 @@ To add an email address or a domain to the suppression list, follow the steps be
 
 1. Select the **[!UICONTROL Add email or domain]** button.
 
-    ![](assets/suppression-list-add-email.png)
+    ![Add email or domain button on the Suppression List page](assets/suppression-list-add-email.png)
 
 1. Choose the **[!UICONTROL One by one]** option.
 
-    ![](assets/suppression-list-add-email-address.png)
+    ![Add email or domain screen with the One by one method selected](assets/suppression-list-add-email-address.png)
 
 1. Select the address type: **[!UICONTROL Email]** or **[!UICONTROL Domain]**.
 
@@ -165,7 +165,7 @@ To add a group of email addresses or domains to the suppression list, follow the
 1. Select the **[!UICONTROL Add email or domain]** button.
 1. Choose the **[!UICONTROL Upload CSV]** option.
 
-    ![](assets/suppression-list-upload-csv.png)
+    ![Add email or domain screen with the Upload CSV method selected](assets/suppression-list-upload-csv.png)
 
 1. Download the CSV template to use, which includes the columns and format below:
 
@@ -186,7 +186,7 @@ To add a group of email addresses or domains to the suppression list, follow the
 
 1. Once completed, drag and drop your CSV file, and use the **[!UICONTROL Submit]** button to confirm.
 
-    ![](assets/suppression-list-upload-csv-submit.png)
+    ![Submit button on the Add email or domain screen with a CSV file added](assets/suppression-list-upload-csv-submit.png)
 
 Once the upload is done, you can check its status from the [Recent uploads](#recent-uploads) button, as detailed below.
 
@@ -194,7 +194,7 @@ Once the upload is done, you can check its status from the [Recent uploads](#rec
 
 Use the **[!UICONTROL Recent uploads]** button to check the status of the latest uploaded CSV files.
 
-![](assets/suppression-list-recent-uploads-button.png)
+![Recent uploads button on the Suppression List page](assets/suppression-list-recent-uploads-button.png)
 
 Possible statuses are:
 
@@ -206,7 +206,7 @@ During the upload, if some addresses are not in the correct format, they are not
 
 In that case, when the upload is complete, it is associated with a report. You can download it to check the errors encountered<!-- and understand why they were not added to the suppression list-->.
 
-![](assets/suppression-list-recent-uploads-report.png)
+![Download Report link in the Recent uploads dialog](assets/suppression-list-recent-uploads-report.png)
 
 Below is an example of the type of entries you can find in the error report:
 
@@ -228,7 +228,7 @@ When deleting an email address or a domain from the suppression list, Adobe Jour
 
 To remove an address from the suppression list, use the **[!UICONTROL Delete]** button.
 
-![](assets/suppression-list-delete.png)
+![Delete button next to an address in the Suppression List](assets/suppression-list-delete.png)
 
 
 >[!NOTE]
@@ -256,7 +256,7 @@ To export the suppression list as a CSV file, follow the steps below:
 
 1. Select the **[!UICONTROL Download CSV]** button.
 
-    ![](assets/suppression-list-download-csv.png)
+    ![Download CSV button on the Suppression List page](assets/suppression-list-download-csv.png)
 
 1. Wait until the file is generated.
 
@@ -270,7 +270,7 @@ To export the suppression list as a CSV file, follow the steps below:
 
 1. Click the notification itself to download the file.
 
-    ![](assets/suppression-list-download-notification.png)
+    ![Notifications panel with the suppression list file ready to download](assets/suppression-list-download-notification.png)
 
     >[!NOTE]
     >
