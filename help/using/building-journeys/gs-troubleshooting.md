@@ -58,27 +58,27 @@ Explore the pages below to dive into specific troubleshooting topics:
 <table style="table-layout:fixed">
   <tr style="border: 0;">
     <td>
-    <a href="../building-journeys/troubleshooting.md"><img src="../assets/do-not-localize/troubleshooting.jpeg"></a>
+    <a href="../building-journeys/troubleshooting.md"><img src="../assets/do-not-localize/troubleshooting.jpeg" alt="Journey error troubleshooting"></a>
     <div><strong>Troubleshoot journey errors</strong><br/> Learn how to identify and resolve activity or journey errors before test or publication, and how to define a fallback action in case of an error in journey activities.</div>
     </td>
     <td>
-    <a href="../building-journeys/troubleshooting-execution.md"><img src="../assets/do-not-localize/ao-audiences.jpeg"></a>
+    <a href="../building-journeys/troubleshooting-execution.md"><img src="../assets/do-not-localize/ao-audiences.jpeg" alt="Journey execution troubleshooting"></a>
     <div><strong>Troubleshoot journey execution</strong><br/> Understand how to troubleshoot journey events, check if profiles entered your journey, how they navigate through it, and if messages are sent.</div>
     </td>
     <td>
-    <a href="../building-journeys/troubleshooting-inbound.md"><img src="../assets/do-not-localize/in-app.jpg"></a>
+    <a href="../building-journeys/troubleshooting-inbound.md"><img src="../assets/do-not-localize/in-app.jpg" alt="Inbound action troubleshooting"></a>
     <div><strong>Troubleshoot inbound actions</strong><br/>Learn how to debug issues related to inbound actions in a journey, in order to help you identify and resolve them on your own.</div>
     </td>
     <td>
-    <a href="../action/troubleshoot-custom-action.md"><img src="../assets/do-not-localize/lp-list.jpg"></a>
+    <a href="../action/troubleshoot-custom-action.md"><img src="../assets/do-not-localize/lp-list.jpg" alt="Custom action troubleshooting"></a>
     <div><strong>Troubleshoot custom actions</strong><br/>Learn how to test your custom actions by sending API calls from the administration section of Journey Optimizer user interface.</div>
     </td>
   </tr>
   <tr style="border: 0;">
-    <td align="center"><a href="../building-journeys/troubleshooting.md"><img src="../assets/do-not-localize/learn-more-button.svg"></a></td>
-    <td align="center"><a href="../building-journeys/troubleshooting-execution.md"><img src="../assets/do-not-localize/learn-more-button.svg"></a></td>
-    <td align="center"><a href="../building-journeys/troubleshooting-inbound.md"><img src="../assets/do-not-localize/learn-more-button.svg"></a></td>
-    <td align="center"><a href="../action/troubleshoot-custom-action.md"><img src="../assets/do-not-localize/learn-more-button.svg"></a></td>
+    <td align="center"><a href="../building-journeys/troubleshooting.md"><img src="../assets/do-not-localize/learn-more-button.svg" alt="Learn more button for Troubleshoot journey errors"></a></td>
+    <td align="center"><a href="../building-journeys/troubleshooting-execution.md"><img src="../assets/do-not-localize/learn-more-button.svg" alt="Learn more button for Troubleshoot journey execution"></a></td>
+    <td align="center"><a href="../building-journeys/troubleshooting-inbound.md"><img src="../assets/do-not-localize/learn-more-button.svg" alt="Learn more button for Troubleshoot inbound actions"></a></td>
+    <td align="center"><a href="../action/troubleshoot-custom-action.md"><img src="../assets/do-not-localize/learn-more-button.svg" alt="Learn more button for Troubleshoot custom actions"></a></td>
     </tr>
 </table>
 

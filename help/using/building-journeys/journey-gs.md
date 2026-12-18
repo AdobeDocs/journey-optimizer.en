@@ -189,27 +189,27 @@ Not sure where to start? Here are three typical scenarios where journeys deliver
   <tr style="border: 0;">
     <td>
       <a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/use-cases/customer-onboarding" target="_blank">
-        <img src="../assets/do-not-localize/icon-quick-start.svg" width="35px">
+        <img src="../assets/do-not-localize/icon-quick-start.svg" alt="Welcome series" width="35px">
       </a>
       <div><strong>Welcome series</strong><br/>Automatically onboard new users with a sequence of messages after sign-up, guiding them through your product or service.</div>
     </td>
     <td>
       <a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/use-cases/abandoned-cart" target="_blank">
-        <img src="../assets/do-not-localize/icon-campaign.svg" width="35px">
+        <img src="../assets/do-not-localize/icon-campaign.svg" alt="Cart abandonment" width="35px">
       </a>
       <div><strong>Cart abandonment</strong><br/>Re-engage customers who left without completing a purchase by sending a timely reminder with personalized content.</div>
     </td>
     <td>
       <a href="jo-use-cases.md">
-        <img src="../assets/do-not-localize/icon-content.svg" width="35px">
+        <img src="../assets/do-not-localize/icon-content.svg" alt="Re-engagement" width="35px">
       </a>
       <div><strong>Re-engagement</strong><br/>Win back inactive users with targeted offers or updates based on their last known behavior.</div>
     </td>
   </tr>
   <tr style="border: 0;">
-    <td align="center"><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/use-cases/customer-onboarding" target="_blank"><img src="../assets/do-not-localize/learn-more-button.svg"></a></td>
-    <td align="center"><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/use-cases/abandoned-cart" target="_blank"><img src="../assets/do-not-localize/learn-more-button.svg"></a></td>
-    <td align="center"><a href="jo-use-cases.md"><img src="../assets/do-not-localize/learn-more-button.svg"></a></td>
+    <td align="center"><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/use-cases/customer-onboarding" target="_blank"><img src="../assets/do-not-localize/learn-more-button.svg" alt="Learn more button for Welcome series"></a></td>
+    <td align="center"><a href="https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/use-cases/abandoned-cart" target="_blank"><img src="../assets/do-not-localize/learn-more-button.svg" alt="Learn more button for Cart abandonment"></a></td>
+    <td align="center"><a href="jo-use-cases.md"><img src="../assets/do-not-localize/learn-more-button.svg" alt="Learn more button for Re-engagement"></a></td>
   </tr>
 </table>
 

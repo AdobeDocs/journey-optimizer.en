@@ -63,7 +63,7 @@ Journey schedules are shown in the unified **[!UICONTROL Calendar]** menu with c
 
 Open the journeys folder view with the **[!UICONTROL Show folders]** icon on the journey list. [Learn how to work with folders](../start/search-filter-categorize.md#organize-folders)
 
-![](assets/folders-view-journeys.png)
+![Folders view of the Journeys list with the folder tree](assets/folders-view-journeys.png)
 
 >[!AVAILABILITY]
 >

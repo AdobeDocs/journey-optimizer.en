@@ -180,18 +180,18 @@ To reuse activities or entire journey sequences:
 1. Select the activities you want to copy.
 1. Select **Copy** or press **Ctrl+C** (or Command+C on Mac) to copy.
 
-      ![](assets/journey-canvas-copy.png)
+      ![Copy button at the bottom of the canvas with two activities selected](assets/journey-canvas-copy.png)
 
 1. Navigate to the destination, either the same journey or a different journey in your sandbox.
 1. Click the plus **(+)** icon and select **[!UICONTROL Paste]** from the dropdown.
 
-    ![](assets/journey-canvas-paste.png)
+    ![Paste 2 activities option in the plus icon dropdown on the journey canvas](assets/journey-canvas-paste.png)
 
 You can paste activities in the same order they were copied, and they will maintain their configuration. For more detailed information on copy/paste constraints and best practices, see [Copy and paste activities](#copy-paste).
 
 To copy a single activity, select it then click the **[!UICONTROL Copy]** icon in the activity configuration pane on the right, or press **Ctrl+C** (or Command+C on Mac) to copy.
 
-![](assets/journey-canvas-copy-single.png)
+![Copy button at the top of the Email activity configuration pane](assets/journey-canvas-copy-single.png)
 
 To paste it, click the plus **(+)** icon and select **[!UICONTROL Paste]** from the dropdown.
 
