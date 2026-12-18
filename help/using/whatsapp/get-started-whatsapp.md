@@ -45,7 +45,7 @@ You can now send WhatsApp messages directly through Journey Optimizer via Meta's
 
 WhatsApp is available in journeys and in action campaigns (Marketing) only. For the full list of channels by journey and campaign type, refer to [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
 
-![](assets/do-not-localize/whatsapp-beta.png){zoomable="yes"}
+![Four-stage WhatsApp process from channel configuration to sending the message](assets/do-not-localize/whatsapp-beta.png){zoomable="yes"}
 
 ## Use cases {#use-cases}
 

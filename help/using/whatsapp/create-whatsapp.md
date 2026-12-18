@@ -89,7 +89,7 @@ Browse the tabs below to learn how to add a WhatsApp message in a campaign or a 
 
 1. Open your journey then select the **[!UICONTROL Action]** activity and choose **WhatsApp** channel. Learn more about the [Action activity](../building-journeys/journey-action.md).
 
-    ![](assets/whatsapp-create-jo.png)
+    ![Select action type dialog in a journey with the WhatsApp channel selected](assets/whatsapp-create-jo.png)
 
 1. Provide basic information on your message (label, description, category), then choose the message configuration to use.
 
@@ -119,7 +119,7 @@ You can now start designing the content of your WhatsApp message from the **[!UI
 
     Learn more about WhatsApp configuration on [this page](whatsapp-configuration.md).
 
-    ![](assets/whatsapp-campaign-1.png)
+    ![WhatsApp channel configuration field in the Actions section of a campaign](assets/whatsapp-campaign-1.png)
 
 1. Click **[!UICONTROL Create experiment]** to start configuring your content experiment and create treatments to measure their performance and identify the best option for your target audience. [Learn more](../content-management/content-experiment.md)
 
@@ -164,13 +164,13 @@ Note that your WhatsApp template must first be approved by Meta before using it 
 
     [Learn more about Template categories](https://developers.facebook.com/docs/whatsapp/updates-to-pricing/new-template-guidelines/#template-category-guidelines)
 
-    ![](assets/whatsapp-design-1.png)
+    ![Select template category drop-down in the WhatsApp Message layout panel](assets/whatsapp-design-1.png)
 
 1. From the **WhatsApp template** drop-down, select your previously created template designed in Meta. 
 
     [Learn more about how to create your Whatsapp templates](https://www.facebook.com/business/help/2055875911147364?id=2129163877102343)
 
-    ![](assets/whatsapp-design-2.png)
+    ![Select WhatsApp template drop-down in the Message layout panel](assets/whatsapp-design-2.png)
 
     >[!NOTE]
     >
@@ -178,13 +178,13 @@ Note that your WhatsApp template must first be approved by Meta before using it 
 
 1. In the **[!UICONTROL Image URL]** field, add media URLs to replace any placeholders in your template. Meta's template media are only placeholders. To display images, audio, or video correctly, you must use external URLs from Adobe Experience Manager or other sources.
 
-    ![](assets/whatsapp-design-3.png)
+    ![Image URL field in the Header section of the WhatsApp template content](assets/whatsapp-design-3.png)
 
 1. Use the personalization editor to add personalization to your template. You can use any attribute, such as the profile name or city for example. 
 
     Browse through the following page to learn more about [personalization](../personalization/personalize.md).
 
-    ![](assets/whatsapp-design-4.png)
+    ![Personalization editor button next to a body text variable field](assets/whatsapp-design-4.png)
 
 1. Use **[!UICONTROL Simulate content]** to preview your WhatsApp message content, shortened URLs, and personalized content. [Learn more](../test-approve/simulate-sample-input.md)
 
