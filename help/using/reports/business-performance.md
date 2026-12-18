@@ -31,14 +31,14 @@ keywords: business performance, global control group, holdout, always-on measure
 >
 >This capability is currently in Private Beta. To gain access, contact your Adobe representative. For full details about the release cycle and availability phases, see [Journey Optimizer release cycle](../rn/releases.md).
 
-**[!UICONTROL Business performance]** helps you answer one question: how much of your results would have happened without your marketing? A **global control group** holds out a random share of the profiles in your sandbox, who receive no communication from the journeys and campaigns where it is applied. By comparing their results with those of the other profiles, you measure the incremental lift that [!DNL Journey Optimizer] drives on the metrics that matter to your business, such as revenue, retention, or engagement.
+**[!UICONTROL Business performance]** helps you answer the question: how much of your results would have happened without your marketing? A **global control group** holds out a random share of the profiles in your sandbox, who receive no communication from the journeys and campaigns where it is applied. By comparing their results with those of the other profiles, you measure the incremental lift that [!DNL Journey Optimizer] drives on the metrics that matter to your business, such as revenue, retention, or engagement.
 
 The global control group is always on: it runs in measurement periods of 30, 90, or 180 days. At the end of each period, a new period starts automatically and the profiles in the control group are reshuffled, so that the same profiles are not held out indefinitely. Each sandbox has one global control group, and you choose the journeys and campaigns to apply it to.
 
 To access **[!UICONTROL Business performance]**, select it in the left navigation, under **[!UICONTROL Journey Management]**. It has two tabs:
 
-* **[!UICONTROL Overview]**: the status of your always-on measurement and the list of its measurement periods. [Learn more](#overview)
-* **[!UICONTROL Performance]**: the results of the global control group for each of your metrics. [Learn more](#overview)
+* **[!UICONTROL Overview]**: the status of your always-on measurement and the list of its measurement periods. [Learn more](#periods)
+* **[!UICONTROL Performance]**: the results of the global control group for each of your metrics. [Learn more](#results)
 
 ![The Overview tab of Business performance, with the Always-on measurement card, the result tiles, and the list of measurement periods](assets/business-performance-overview.png)
 
@@ -92,7 +92,7 @@ To set or change the size, duration, and metrics of the global control group, fo
 
 You set the metrics measured by the global control group in the **[!UICONTROL Reporting]** section of its settings, as described in [this section](#configure):
 
-* **[!UICONTROL Primary metric]** (required): the metric used to measure the lift against the control group. It is shown in the [tiles](#overview) of both tabs.
+* **[!UICONTROL Primary metric]** (required): the metric used to measure the lift against the control group. It is shown in the [tiles](#results) of both tabs.
 * **[!UICONTROL Secondary metrics]**: up to 10 metrics to track alongside the primary metric. Their results are shown in the **[!UICONTROL Performance]** tab.
 
 ![The Reporting section of the Always-on measurement edit screen, with the Primary metric and Secondary metrics fields](assets/business-performance-reporting.png)
@@ -131,10 +131,26 @@ Profiles are held out only from the journeys and campaigns where the global cont
 
 ## Monitor periods and results {#overview}
 
+Use the **[!UICONTROL Overview]** tab to follow the measurement periods, and the **[!UICONTROL Performance]** tab to check the results of the global control group. You can also export the held-out profiles to analyze them in another tool.
+
+### Follow the measurement periods {#periods}
+
 >[!CONTEXTUALHELP]
 >id="ajo_business_performance_measurement_period"
 >title="Measurement period"
 >abstract="How long each period runs before profiles reshuffle into a new control group."
+
+The **[!UICONTROL Overview]** tab shows the **[!UICONTROL Always-on measurement]** card, with the control group size, the measurement period duration, the start date of the next period, and the status of the global control group. Below the card, the tiles show the results of the primary metric, and the list of measurement periods shows the dates, size, and status of each period:
+
+* **[!UICONTROL Live]**: the current period.
+* **[!UICONTROL Expired]**: the period reached its end date.
+* **[!UICONTROL Stopped]**: the period was stopped.
+
+Click **[!UICONTROL View details]** in the **[!UICONTROL Always-on measurement]** card to see the current period, with its progress and the number of days before the control group reshuffles, and the settings of the next period.
+
+![The Always-on measurement details, with the current period and the next period](assets/business-performance-details.png)
+
+### Check the results {#results}
 
 >[!CONTEXTUALHELP]
 >id="ajo_business_performance_total_reach"
@@ -156,16 +172,6 @@ Profiles are held out only from the journeys and campaigns where the global cont
 >title="Conclusive"
 >abstract="How certain the system is that the measured lift reflects a real difference rather than random variation."
 
-The **[!UICONTROL Overview]** tab shows the **[!UICONTROL Always-on measurement]** card, with the control group size, the measurement period duration, the start date of the next period, and the status of the global control group. Below the card, the tiles show the results of the primary metric, and the list of measurement periods shows the dates, size, and status of each period:
-
-* **[!UICONTROL Live]**: the current period.
-* **[!UICONTROL Expired]**: the period reached its end date.
-* **[!UICONTROL Stopped]**: the period was stopped.
-
-Click **[!UICONTROL View details]** in the **[!UICONTROL Always-on measurement]** card to see the current period, with its progress and the number of days before the control group reshuffles, and the settings of the next period.
-
-![The Always-on measurement details, with the current period and the next period](assets/business-performance-details.png)
-
 The **[!UICONTROL Performance]** tab shows the results of the global control group:
 
 * The tiles for the primary metric, described below.
@@ -184,6 +190,34 @@ Both tabs show the following tiles, for the primary metric:
 |**Name of the primary metric**|The selected primary metric total divided by the number of profiles reached during the measurement period.|
 |**[!UICONTROL Lift]**|The percentage difference in the primary metric between the treatment group and the control group. Positive values indicate improvement.|
 |**[!UICONTROL Confidence]**|How certain the system is that the measured lift reflects a real difference rather than random variation.|
+
+### Export the held-out profiles {#export}
+
+To analyze the incremental lift outside of [!DNL Journey Optimizer], for example in another analytics tool, you can retrieve the profiles held out by the global control group with [Query Service](https://experienceleague.adobe.com/en/docs/experience-platform/query/home){target="_blank"}.
+
+The following query returns the profiles held out from your journeys during a given time window, with the first and last time each profile was held out:
+
+```sql
+SELECT
+  _experience.journeyOrchestration.stepEvents.profileNamespace AS profile_namespace,
+  _experience.journeyOrchestration.stepEvents.profileID AS profile_id,
+  MIN(timestamp) AS first_held_out,
+  MAX(timestamp) AS last_held_out
+FROM journey_step_events
+WHERE timestamp >= TIMESTAMP '<START_UTC>'
+  AND timestamp < TIMESTAMP '<END_UTC>'
+  AND _experience.journeyOrchestration.serviceEvents.dispatcher.eventType = 'GLOBAL_CONTROL_EXCLUSION'
+GROUP BY 1, 2
+ORDER BY 1, 2;
+```
+
+Replace `<START_UTC>` and `<END_UTC>` with UTC timestamps in the `YYYY-MM-DD HH:MM:SS` format, for example `2026-11-03 00:00:00`. The start of the window is included and the end is excluded.
+
+When you read the results, keep in mind that:
+
+* The query returns the profiles that were held out from a journey during the time window, not every profile of the control group. If it returns no results, widen the time window, for example to cover several measurement periods.
+* The query covers journeys only. Profiles held out from campaigns are recorded in the message feedback dataset and are not returned.
+* The query has no limit, but the Query Editor only previews large results. To keep the full list, save the results in a new dataset with a [CREATE TABLE AS SELECT](https://experienceleague.adobe.com/en/docs/experience-platform/query/sql/syntax#create-table-as-select){target="_blank"} query.
 
 ## Pause or stop the global control group {#pause-stop}
 
