@@ -70,11 +70,11 @@ Main steps to add field groups to the built-in data source are detailed below:
 
     This opens the data source configuration pane on the right-hand side of the screen.
 
-    ![](assets/journey23.png)
+    ![Edit Data Source pane for the built-in Adobe Experience Platform data source](assets/journey23.png)
 
 1. Select **[!UICONTROL Add a New Field Group]** to define a [new series of fields to retrieve](../datasource/configure-data-sources.md#define-field-groups).
 
-    ![](assets/journey24.png)
+    ![Add a New Field Group button in the Edit Data Source pane](assets/journey24.png)
 
 1. Select a schema from the **[!UICONTROL Schema]** drop-down. Schema creation is performed in Adobe Experience Platform, not performed in Adobe Journey Optimizer.
 

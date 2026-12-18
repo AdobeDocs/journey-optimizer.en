@@ -59,11 +59,11 @@ To configure a data source, follow the steps below:
 
 1. In the ADMINISTRATION menu section, select **[!UICONTROL Configurations]**. In the **[!UICONTROL Data Sources]** section, click **[!UICONTROL Manage]**. The list of data sources is displayed. See [this page](../start/user-interface.md) for more information on the interface. 
 
-    ![](assets/journey18.png)
+    ![Data Sources list with the Create Data Source button](assets/journey18.png)
 
 1. Then you can either add field groups to the built-in data source (see [this page](../datasource/adobe-experience-platform-data-source.md)) or create a new external data source (see [this page](../datasource/external-data-sources.md)) and associated field groups (see [this section](#define-field-groups)).
 
-    ![](assets/journey23.png)
+    ![Edit Data Source pane for the built-in Adobe Experience Platform data source](assets/journey23.png)
 
 1. Click **[!UICONTROL Save]**.
 
@@ -87,7 +87,7 @@ The number of journeys that use a field group is displayed in the **[!UICONTROL 
 >
 >Note that if a field group has no field, it is not displayed in the expression editor.
 
- ![](assets/journey3bis.png)
+ ![View journeys button next to the Used in field of a field group](assets/journey3bis.png)
 
 ## Field group lifecycle {#field-group-lifecycle}
 
