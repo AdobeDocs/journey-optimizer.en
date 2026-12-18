@@ -31,9 +31,9 @@ keywords: business performance, global control group, holdout, always-on measure
 >
 >This capability is currently in Private Beta. To gain access, contact your Adobe representative. For full details about the release cycle and availability phases, see [Journey Optimizer release cycle](../rn/releases.md).
 
-**[!UICONTROL Business performance]** helps you answer one question: how much of your results would have happened without your marketing? A **global control group** holds out a random share of the profiles in your sandbox, who receive no communication from the journeys where it is applied. By comparing their results with those of the other profiles, you measure the incremental lift that [!DNL Journey Optimizer] drives on the metrics that matter to your business, such as revenue, retention, or engagement.
+**[!UICONTROL Business performance]** helps you answer one question: how much of your results would have happened without your marketing? A **global control group** holds out a random share of the profiles in your sandbox, who receive no communication from the journeys and campaigns where it is applied. By comparing their results with those of the other profiles, you measure the incremental lift that [!DNL Journey Optimizer] drives on the metrics that matter to your business, such as revenue, retention, or engagement.
 
-The global control group is always on: it runs in measurement periods of 30, 90, or 180 days. At the end of each period, a new period starts automatically and the profiles in the control group are reshuffled, so that the same profiles are not held out indefinitely. Each sandbox has one global control group, and you choose the journeys to apply it to.
+The global control group is always on: it runs in measurement periods of 30, 90, or 180 days. At the end of each period, a new period starts automatically and the profiles in the control group are reshuffled, so that the same profiles are not held out indefinitely. Each sandbox has one global control group, and you choose the journeys and campaigns to apply it to.
 
 To access **[!UICONTROL Business performance]**, select it in the left navigation, under **[!UICONTROL Journey Management]**. It has two tabs:
 
@@ -44,13 +44,14 @@ To access **[!UICONTROL Business performance]**, select it in the left navigatio
 
 ## Guardrails and limitations {#guardrails}
 
-* **Supported objects** - The global control group is only available for journeys. Campaigns are not supported.
+* **Supported objects** - The global control group is only available for journeys and action campaigns. API-triggered campaigns and orchestrated campaigns are not supported.
+* **Campaign category** - The global control group can only be applied to action campaigns with the Marketing category.
 * **One per sandbox** - Each sandbox has one global control group.
-* **Before publishing** - You apply the global control group to a journey before you publish it. Once it is published, you can no longer change this setting. To change it, create a new version of the journey.
+* **Before publishing** - You apply the global control group to a journey or a campaign before you publish it. Once it is published, you can no longer change this setting. To change it, create a new version of the journey or of the campaign.
 
 ## Set up the global control group {#set-up}
 
-To set up the global control group, configure its size and duration, choose the metrics it measures, and apply it to your journeys.
+To set up the global control group, configure its size and duration, choose the metrics it measures, and apply it to your journeys and campaigns.
 
 ### Configure the global control group {#configure}
 
@@ -102,20 +103,31 @@ The metrics you can select depend on your licenses and on the datasets configure
 
 * **With a [!DNL Customer Journey Analytics] license**, you can also create your own metrics. Learn how to set up [!DNL Customer Journey Analytics] with [!DNL Journey Optimizer] in [this page](cja-ajo.md).
 
-### Apply to journeys {#include}
+### Apply to journeys and campaigns {#include}
 
 >[!CONTEXTUALHELP]
 >id="ajo_journey_properties_global_control_group"
 >title="Global control group"
 >abstract="When this option is on, profiles in the global control group receive no communication from this journey. You cannot change this option once the journey is published."
 
-Profiles are held out only from the journeys where the global control group is applied. To apply it to a journey, turn on **[!UICONTROL Apply the global control group holdout to this journey]** in the **[!UICONTROL Performance measurement]** section of the journey properties before you publish it. [Learn more about journey properties](../building-journeys/journey-properties.md#performance-management)
+>[!CONTEXTUALHELP]
+>id="ajo_campaigns_global_control_group"
+>title="Global control group"
+>abstract="When this option is on, profiles in the global control group receive no communication from this campaign. You cannot change this option once the campaign is published."
 
-![The Apply the global control group holdout to this journey option in the Performance measurement section of the journey properties](assets/business-performance-journey-option.png)
+Profiles are held out only from the journeys and campaigns where the global control group is applied. Turn it on for each of them before you publish it:
+
+* **Journey**: in the journey properties, turn on **[!UICONTROL Apply the global control group holdout to this journey]** in the **[!UICONTROL Performance measurement]** section. [Learn more about journey properties](../building-journeys/journey-properties.md#performance-management)
+
+    ![The Apply the global control group holdout to this journey option in the Performance measurement section of the journey properties](assets/business-performance-journey-option.png)
+
+* **Action campaign**: in the **[!UICONTROL Actions]** tab of the campaign, turn on **[!UICONTROL Apply the global control group holdout to this campaign]** in the **[!UICONTROL Global control group]** section. This option is only available for Marketing action campaigns.
+
+    ![The Apply the global control group holdout to this campaign option in the Global control group section of the campaign Actions tab](assets/business-performance-campaign-option.png)
 
 >[!NOTE]
 >
->The option is available when the global control group of the sandbox is active or paused. Once the journey is published, you can no longer change it.
+>The option is available when the global control group of the sandbox is active or paused. Once the journey or campaign is published, you can no longer change it.
 
 ## Monitor periods and results {#overview}
 
@@ -177,8 +189,8 @@ Both tabs show the following tiles, for the primary metric:
 
 To pause or stop the global control group, click **[!UICONTROL Pause or stop]** in the **[!UICONTROL Always-on measurement]** details, next to **[!UICONTROL Edit]**, then select an option:
 
-* **[!UICONTROL Pause measurement]**: set the duration of the pause. During the pause, no profiles are held out and measurement stops. At the end of the pause, the global control group resumes automatically. You can still apply it to new journeys while it is paused.
-* **[!UICONTROL Stop measurement]**: no profiles are held out until you reactivate the global control group. You can no longer apply it to new journeys.
+* **[!UICONTROL Pause measurement]**: set the duration of the pause. During the pause, no profiles are held out and measurement stops. At the end of the pause, the global control group resumes automatically. You can still apply it to new journeys and campaigns while it is paused.
+* **[!UICONTROL Stop measurement]**: no profiles are held out until you reactivate the global control group. You can no longer apply it to new journeys and campaigns.
 
 ![The Pause or stop menu with the Pause measurement and Stop measurement options](assets/business-performance-pause-stop.png)
 
@@ -186,15 +198,15 @@ To reactivate a paused or stopped global control group, set its control group si
 
 ## Use case: measure the revenue driven by your holiday marketing {#use-case}
 
-Dana is the CMO of Luma, a fictional lifestyle retail brand. Her team runs holiday journeys in [!DNL Journey Optimizer]: abandoned cart, browse recovery, and a seasonal promotion. Dashboards show strong revenue from messaged customers. Her CFO asks: *"How much of this revenue would have happened anyway, even if we'd sent nothing?"* Without a holdout, nobody can answer reliably.
+Dana is the CMO of Luma, a fictional lifestyle retail brand. Her team runs holiday campaigns and journeys in [!DNL Journey Optimizer]: abandoned cart, browse recovery, and a seasonal promotion blast. Dashboards show strong revenue from messaged customers. Her CFO asks: *"How much of this revenue would have happened anyway, even if we'd sent nothing?"* Without a holdout, nobody can answer reliably.
 
 **Setup** (sandbox admin, about one minute):
 
 1. Open **[!UICONTROL Business performance]** and then **[!UICONTROL Always-on measurement]**, and set a global control group with a 5% holdout.
 1. Pick a 30-day measurement period that starts at the next scheduled period, with the **Revenue** metric.
-1. Apply the global control group to the holiday journeys before publishing them.
+1. Apply the global control group to the holiday journeys and campaigns before publishing them.
 
-The 5% is randomly held out from all these journeys. A new period rotates in automatically every 30 days.
+The 5% is randomly held out from all these journeys and campaigns. A new period rotates in automatically every 30 days.
 
 **Result:**
 
