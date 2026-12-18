@@ -80,7 +80,7 @@ Custom actions are additional actions defined by technical users and made availa
 
 To view the action list or configure a new action, select **[!UICONTROL Configurations]** in the ADMINISTRATION menu section. In the  **[!UICONTROL Actions]** section, click **[!UICONTROL Manage]**. The list of actions is displayed. See [this page](../start/user-interface.md) for more information on the interface.
 
-![](assets/custom1.png)
+![Actions list page with the Create Action button](assets/custom1.png)
 
 Learn how to troubleshoot a custom action [on this dedicated page](../action/troubleshoot-custom-action.md).
 

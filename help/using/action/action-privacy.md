@@ -75,7 +75,7 @@ The first step to enforce data governance policy is to create labels and attach 
 
 1. In the left menu, under **Data management**, click **Schemas**, and click the **Apply access and data governance labels** button. Select your schema and field (for example "blood type") and select the label previously created, _ePHI1_ in our example.
 
-    ![](assets/action-privacy3.png)
+    ![Apply access and data governance labels dialog with the ePHI1 label selected](assets/action-privacy3.png)
 
     >[!NOTE]
     >
@@ -83,13 +83,13 @@ The first step to enforce data governance policy is to create labels and attach 
 
 1. Go back to the **Policies** menu, select the **Marketing action** tab and click **Create marketing action**. We recommend that you create one marketing action for each channel and each third-party custom action used in your journeys. For example, let us create a _Slack marketing action_ which will be used for your Slack custom action.
 
-    ![](assets/action-privacy4.png)
+    ![Create marketing action dialog on the Marketing actions tab of Policies](assets/action-privacy4.png)
 
 ## Create a data governance policy {#policy}
 
 Now that labels and marketing actions have been created, you can link them together into data governance policies. To do so, select the **Browse** tab, click **Create policy** and select **Data governance policy**. Select your label (_ePHI1_) and marketing action (_Slack marketing action_).
 
-![](assets/action-privacy5.png)
+![Review step of the Create policy workflow with policy details and summary](assets/action-privacy5.png)
 
 When you will use, in a journey, your Slack custom action configured with the _Slack marketing action_, the associated policy will be leveraged. 
 
@@ -107,7 +107,7 @@ After you have created governance policies, you must apply the relevant marketin
 
 1. In the **[!UICONTROL Marketing action]** field, select the marketing action(s) to associate to the journeys/campaigns using this configuration. All consent and data governance policies associated with the marketing action are leveraged in order to respect the preferences of your customers and the restrictions set up for sensitive fields. [Learn more](../action/consent.md#surface-marketing-actions)
 
-    ![](../privacy/assets/governance-channel-configuration.png)
+    ![Create channel configuration page with the Marketing action field](../privacy/assets/governance-channel-configuration.png)
 
 1. Complete the channel configuration setup then save it. [Learn how to set up channel configuration](../configuration/channel-surfaces.md).
 
@@ -117,7 +117,7 @@ Before activating the journey or campaign, the system verifies if the marketing 
 
 If the system identifies a restricted field, an error is displayed preventing you from publishing the journey or the campaign. [Learn how to detect governance policy violation](#violation) 
 
-![](assets/governance-policy-schema.png){zoomable="yes"}
+![Policy violation check flow that blocks or allows journey or campaign activation](assets/governance-policy-schema.png){zoomable="yes"}
 
 *Policy violation analysis steps for journeys and campaigns*
 
@@ -133,7 +133,7 @@ Let us take the example of the blood type field that you need to restrict from b
 
 1. Open your Slack custom action. When configuring a custom action, two fields can be used for data governance.
 
-    ![](assets/action-privacy6.png)
+    ![Custom action configuration pane with its data governance fields](assets/action-privacy6.png)
 
     * The **Channel** field allows you to select the channel related to this custom action. It prefills the **Required marketing action** field with the default marketing action for the selected channel. If you select **other**, no marketing action will be defined by default. In our example, we select the channel **other**.
 
@@ -145,7 +145,7 @@ Let us take the example of the blood type field that you need to restrict from b
 
 1. Create your journey and add your custom action. When adding the custom action in a journey, several options allow you to manage data governance. Click the **Show read-only fields** to display all parameters.
 
-    ![](assets/action-privacy7.png)
+    ![Custom action pane in a journey with the Access and privacy configuration section](assets/action-privacy7.png)
 
     * The **Channel** and **Required marketing action**, defined when configuring the custom action, are displayed at the top of the screen. You cannot modify these fields.
 
@@ -153,7 +153,7 @@ Let us take the example of the blood type field that you need to restrict from b
 
 If one of the fields labelled _ePHI1_ (the blood type field in our example) is detected in the action parameters, an error is displayed, preventing you from publishing the journey. [Learn how to detect governance policy violation](#violation)
 
-![](assets/governance-policy-custom-action-schema.png){zoomable="yes"}
+![Policy violation check flow that blocks or allows a journey with a custom action](assets/governance-policy-custom-action-schema.png){zoomable="yes"}
 
 *Policy violation analysis steps for journeys custom actions*
 
@@ -163,7 +163,7 @@ If the system identifies a restricted field in a journey/campaign, or a custom a
 
 Errors are visible from the **[!UICONTROL Alerts]** button. Select the error to display detailed information on the data governance policy violation that happened.
 
-![](assets/action-privacy8.png)
+![Data governance policy violation detected dialog with violation summary and lineage](assets/action-privacy8.png)
 
 This dialog indicates that the current journey/campaign configuration violates an existing data governance policy. Use the data lineage diagram to understand what other configuration changes need to be made before you can activate your journey or campaign.
 

@@ -125,7 +125,7 @@ Let us say you want to target your customers through journeys and campaigns base
 
     For example, a user <!--whose email address is john.black@lumamail.com--> agreed to receive push offers but does not want to receive email newsletters. The corresponding profile is updated as follows:
 
-    ![](assets/profile-preference-attributes.png){width=80%}
+    ![Profile Attributes tab with the updated preference attributes](assets/profile-preference-attributes.png){width=80%}
 
     <!--
     The corresponding profile dataset is updated as follows: Attribute Email id = john.black@lumamail.com, Attribute Offers_Push = Y, Attribute Newsletters_Email = N.
@@ -147,7 +147,7 @@ Let us say you want to target your customers through journeys and campaigns base
 
     * Then **[!UICONTROL Newsletter_Email]** does not exist **[!UICONTROL false]** Or **[!UICONTROL Newsletter_Email]** not equals **[!UICONTROL false]**
 
-    ![](assets/consent-policy-email-newsletter.png){width=80%}
+    ![Consent policy with If and Then conditions based on Newsletter_Email](assets/consent-policy-email-newsletter.png){width=80%}
 
     >[!TIP]
     >

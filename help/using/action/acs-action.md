@@ -77,7 +77,7 @@ To configure a Campaign Standard action, follow these steps:
 
 1. Select the built-in **[!UICONTROL AdobeCampaignStandard]** action. The action configuration pane opens on the right side of the screen.
 
-    ![](assets/actioncampaign.png)
+    ![AdobeCampaignStandard action configuration pane with the URL field](assets/actioncampaign.png)
 
 1. Copy your Adobe Campaign Standard instance URL and paste it in the **[!UICONTROL URL]** field.
 
@@ -95,7 +95,7 @@ To configure a Campaign Standard action, follow these steps:
 
 Once this configuration is done, three actions are available in the **[!UICONTROL Action]** category when designing a journey: **[!UICONTROL Email]**, **[!UICONTROL Push]**, **[!UICONTROL Mobile message]**. [Learn how to use them](../building-journeys/using-adobe-campaign-standard.md). 
 
-![](assets/journey58.png)
+![Journey canvas with the ACS actions category open in the left palette](assets/journey58.png)
 
 Use a **Reactions** event to react to tracking data related to a Campaign Standard message sent within the same journey:
 
