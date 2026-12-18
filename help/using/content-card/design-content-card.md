@@ -44,7 +44,7 @@ Once your content is defined and personalized, you can review and activate it. Y
 
 ## Content card layout 
 
-![](assets/content-card-image.png)
+![Content card layout section with the three layout options](assets/content-card-image.png)
 
 From the **[!UICONTROL Content card layout]** section, choose one of the three image layout options based on your messaging requirements.
 
@@ -66,7 +66,7 @@ From the **[!UICONTROL Content]** tab, you can customize your content cards by d
 
 ### Text content {#title-body}
 
-![](assets/content-card-design-2.png)
+![Text Content section of the Content tab for a content card](assets/content-card-design-2.png)
 
 To compose your message, enter your text in the **[!UICONTROL Title]** and **[!UICONTROL Body]** fields.
 
@@ -79,15 +79,15 @@ When designing a content card for a [loyalty challenge](../loyalty-challenges/cr
 1. Open the personalization editor using the **[!UICONTROL Personalization]** icon.
 1. Select **[!UICONTROL Challenge Data]**, then click **[!UICONTROL Add loyalty challenge data]** to make the challenge fields available.
 
-   ![](assets/loyalty-personalization.png)
+   ![Add loyalty challenge data button in the Challenge Data panel](assets/loyalty-personalization.png)
 
 1. Add the desired challenge fields to personalize your content.
 
-    ![](assets/loyalty-fields.png)
+    ![Challenge Data field list in the personalization editor](assets/loyalty-fields.png)
 
 ### Media {#add-media}
 
-![](assets/content-card-design-3.png)
+![Media section of the Content tab for a content card](assets/content-card-design-3.png)
 
 The **[!UICONTROL Media]** field lets you enhance your content cards by adding media, which can make your presentation more engaging for end users.
 
@@ -101,7 +101,7 @@ If the **[!UICONTROL Advanced formatting mode]** is switched on, you can add an 
 
 ### Buttons {#add-buttons}
 
-![](assets/content-card-design-4.png)
+![Buttons section of the Content tab with one button configured](assets/content-card-design-4.png)
 
 Add buttons for users to interact with your content cards.
 
@@ -128,7 +128,7 @@ If the **[!UICONTROL Advanced formatting mode]** is switched on, you can choose 
 
 ### Dismiss button {#close-button}
 
-![](assets/content-card-design-1.png)
+![Style field in the Dismiss button section of the Content tab](assets/content-card-design-1.png)
 
 Choose the **[!UICONTROL Style]** for your **[!UICONTROL Dismiss button]** to customize its appearance.
 
@@ -156,7 +156,7 @@ If the **[!UICONTROL Advanced formatting mode]** is switched on, you can choose 
 
 ### On Click behavior
 
-![](assets/content-card-design-5.png)
+![Target URL field in the Card click section of the Content tab](assets/content-card-design-5.png)
 
 In the **[!UICONTROL Target URL]** field, enter the web URL or deep link that will direct users to the desired destination after they interact with your content card. This could be an external website, a specific page within your app, or any other location you want users to be taken to based on their interaction.
 
@@ -164,7 +164,7 @@ In the **[!UICONTROL Target URL]** field, enter the web URL or deep link that wi
 
 ## Custom data {#custom-data}
 
-![](assets/content-card-design-6.png)
+![Add key/value pair button in the Custom data section of the Data tab](assets/content-card-design-6.png)
 
 In the **[!UICONTROL Custom data]** section, click **[!UICONTROL Add Key/Value pair]** to include custom variables in the payload. These key/value pairs allow you to pass additional data, depending on your specific configuration. This allows you to add personalized or dynamic content, tracking information, or any other data relevant to your setup.
 
