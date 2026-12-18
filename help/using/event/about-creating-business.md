@@ -98,15 +98,15 @@ Here are the first steps to configure a business event:
 
 1. In the ADMINISTRATION menu section, select **[!UICONTROL Configurations]**. In the  **[!UICONTROL Events]** section, click **[!UICONTROL Manage]**. The list of events is displayed. 
 
-   ![](assets/jo-event1.png)
+   ![Manage button on the Events card of the Admin Controls dashboard](assets/jo-event1.png)
 
 1. Click **[!UICONTROL Create Event]** to create a new event. The event configuration pane opens on the right side of the screen.
 
-   ![](assets/jo-event2.png)
+   ![Create Event button at the top right of the Events list](assets/jo-event2.png)
 
 1. Enter the name of your event. You can also add a description.
 
-   ![](assets/jo-event3-business.png)
+   ![Event configuration pane with the name and description of a business event](assets/jo-event3-business.png)
 
     >[!NOTE]
     >
@@ -114,17 +114,17 @@ Here are the first steps to configure a business event:
 
 1. In the **[!UICONTROL Type]** field, choose **Business**.
 
-   ![](assets/jo-event3bis-business.png)
+   ![Type field set to Business in the event configuration pane](assets/jo-event3bis-business.png)
 
 1. The number of journeys that use this event is displayed in the **[!UICONTROL Used in]** field. You can click the **[!UICONTROL View journeys]** icon to display the list of journeys using this event.
 
 1. Define the schema and payload fields: this is where you select the event information (or payload) journeys expects to receive. You will use this information later in your journey. See [Define the payload fields](#define-the-payload-fields).
 
-   ![](assets/jo-event5-business.png)
+   ![Parameters section of the business event configuration pane](assets/jo-event5-business.png)
 
    Only time series schemas are available. `Experience Events`, `Decision Events` and `Journey Step Events` schemas are not available. The event schema must contain a non-people based primary identity. The following fields must be selected when defining the event: `_id` and `timestamp`
 
-    ![](assets/test-profiles-4.png)
+    ![Field properties pane in the schema editor with Primary identity checked](assets/test-profiles-4.png)
 
 1. Click inside the **[!UICONTROL Event ID condition]** field. Use the simple expression editor to define the condition which is used by the system to identify the events that trigger your journey.
 
@@ -136,7 +136,7 @@ Here are the first steps to configure a business event:
 
 1. Click **[!UICONTROL Save]**.
 
-    ![](assets/journey7-business.png)
+    ![Save button in the business event configuration pane](assets/journey7-business.png)
 
     The event is now configured and ready to be dropped into a journey. Additional configuration steps are required to receive events. Learn more on [this page](../event/additional-steps-to-send-events-to-journey.md).
 
@@ -146,11 +146,11 @@ The payload definition allows you to choose the information the system expects t
 
 1. Select an XDM schema from the list and click on the **[!UICONTROL Fields]** field or on the **[!UICONTROL Edit]** icon.
 
-    ![](assets/journey8-business.png)
+    ![Edit icon on the Fields row in the event configuration pane](assets/journey8-business.png)
 
     All the fields defined in the schema are displayed. The list of fields varies from one schema to another. You can search for a specific field or use the filters to display all nodes and fields or only the selected fields. According to the schema definition, some fields may be mandatory and pre-selected. You cannot unselect them. All fields that are mandatory for the event to be received properly by journeys are selected by default.
 
-    ![](assets/journey9-business.png)
+    ![Fields dialog for selecting the payload fields of the event](assets/journey9-business.png)
 
     >[!NOTE]
     >
@@ -162,7 +162,7 @@ The payload definition allows you to choose the information the system expects t
 
     The number of selected fields appears in **[!UICONTROL Fields]**.
 
-    ![](assets/journey12-business.png)
+    ![Fields row showing 5 fields selected in the event configuration pane](assets/journey12-business.png)
 
 ## Preview the payload {#preview-the-payload}
 
@@ -170,11 +170,11 @@ Use the payload preview to validate the payload definition.
 
 1. Click the **[!UICONTROL View Payload]** icon to preview the payload expected by the system.
 
-    ![](assets/journey13-business.png)
+    ![View payload icon on the Fields row in the event configuration pane](assets/journey13-business.png)
 
     You can notice that the fields selected are displayed.
 
-    ![](assets/journey14-business.png)
+    ![Payload dialog previewing the payload expected by the system](assets/journey14-business.png)
 
 1. Check the preview to validate the payload definition.
 

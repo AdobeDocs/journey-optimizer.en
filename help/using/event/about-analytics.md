@@ -84,11 +84,11 @@ To do this, follow the steps below:
 
 1. In the Adobe Analytics section, select **[!UICONTROL Add data]**.
 
-    ![](assets/ajo-aa_1.png)
+    ![Add data button on the Adobe Analytics card in the Sources catalog](assets/ajo-aa_1.png)
 
 1. From the list of available Adobe Analytics report suites, select the **[!UICONTROL Report suite]** to enable. Then, click **[!UICONTROL Next]**.
 
-    ![](assets/ajo-aa_2.png)
+    ![Report suite selection in the Analytics source add data workflow](assets/ajo-aa_2.png)
 
 1. Choose if you want to use a Default or Custom schema.
 
@@ -96,11 +96,11 @@ To do this, follow the steps below:
 
 1. Once your configuration is complete, click **[!UICONTROL Finish]**. 
 
-    ![](assets/ajo-aa_3.png)
+    ![Review step of the Analytics source add data workflow with the Finish button](assets/ajo-aa_3.png)
 
 This enables the Analytics source connector for that report suite. Whenever the data comes in, it is transformed into an Experience event and sent into Adobe Experience Platform. 
 
-![](assets/ajo-aa_4.png)
+![Sources Dataflows tab listing an enabled Adobe Analytics dataflow](assets/ajo-aa_4.png)
 
 Learn more about Adobe Analytics source connector in  [Adobe Experience Platform documentation](https://experienceleague.adobe.com/docs/experience-platform/sources/connectors/adobe-applications/analytics.html){target="_blank"} and [tutorial](https://experienceleague.adobe.com/docs/experience-platform/sources/ui-tutorials/create/adobe-applications/analytics.html){target="_blank"}.
 
@@ -134,7 +134,7 @@ In the example below, learn how to target users who added a product to their car
 
 1. Then, select **[!UICONTROL Manage]** from the **[!UICONTROL Events]** card.
 
-    ![](assets/ajo-aa_5.png)
+    ![Manage button on the Events card of the Admin Controls dashboard](assets/ajo-aa_5.png)
 
 1. Click **[!UICONTROL Create event]**. The event configuration pane opens on the right side of the screen.
 
@@ -150,7 +150,7 @@ In the example below, learn how to target users who added a product to their car
         In this example, the event is triggered when customers add an item to their carts. Use the condition that matches your own use case.
     * **[!UICONTROL Profile Identifier]**: Choose a field from your payload fields, or define a formula, to identify the person associated to the event.
 
-    ![](assets/ajo-aa_6.png)
+    ![Filled-in event configuration pane next to the Events list](assets/ajo-aa_6.png)
 
 1. When configured, select **[!UICONTROL Save]**.
 
@@ -160,24 +160,24 @@ Now that the event is ready, create a journey to use it.
 
 1. Add your previously configured Analytics event to your journey.
 
-    ![](assets/ajo-aa_8.png)
+    ![Journey canvas with the Analytics event added after Start](assets/ajo-aa_8.png)
 
 1. Add an event which will be triggered if an order is completed.
 
 1. From your **[!UICONTROL Event menu]**, select the **[!UICONTROL Define the event timeout]** and **[!UICONTROL Set a timeout path]** options. Then, set the timeout duration: it is the time the journey waits for the order-completed event. If the event is not received within this duration, customers follow the timeout path.
 
-    ![](assets/ajo-aa_9.png)
+    ![Timeout section in the Event menu on the journey canvas](assets/ajo-aa_9.png)
 
 1. From the timeout path, add an **[!UICONTROL Email]** action. This path is used to send an email to customers who did not complete an order to remind them that their carts are still available.
 
 1. On the main path, which is followed when the order is completed, add a **[!UICONTROL Wait]** activity and set it to the needed duration. In this example, the wait is two days.
 
-    ![](assets/ajo-aa_10.png)
+    ![Wait activity configuration pane on the main path of the journey](assets/ajo-aa_10.png)
 
 1. Then, add an **[!UICONTROL Email]** action. In this email, the customers are prompted to give feedback on the placed order.
 
 You can now test and publish your journey. [Learn more](../building-journeys/publish-journey.md)
 
-![](assets/ajo-aa_7.png)
+![Journey flow with order follow-up and cart abandonment emails](assets/ajo-aa_7.png)
 
 {{$include /help/_includes/do-not-localize/event/ai-augmented-about-analytics.md}}
