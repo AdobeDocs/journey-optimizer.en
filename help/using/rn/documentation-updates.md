@@ -37,6 +37,8 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## December 2026 {#december-2026}
 
+* The **Landing page use cases** page now shows the subscription flow in a redesigned diagram, and its steps now include publishing the journey or activating the campaign, and using a campaign instead of a journey to send the registration email. The five-step diagram of the **Create a landing page** page has also been redrawn. [Read more](../landing-pages/lp-use-cases.md#subscription-to-a-service)
+
 * The **Use audience enrichment attributes** page now explains how to use the enrichment attributes of an audience created with audience composition in the targeting rules of the **Optimize** activity in your journeys and in Decisioning decision rules (Limited Availability). It also states that this capability supports batch and unitary journeys for outbound channels only. [Read more](../audience/enrichment-attributes.md#rules)
 
 * The **Channels in journeys & campaigns** table now lists LINE as available in Orchestrated campaigns, and the Get started page of each channel that is not available in every journey and campaign type now links to it. The Orchestrated campaigns pages, the **Packages and capabilities** page, and the **Journeys vs campaigns** page now show the same channel availability. The in-app, web, content card, LINE, and WhatsApp pages no longer suggest that these channels can be used in API-triggered campaigns. [Read more](../channels/gs-channels.md#channels)

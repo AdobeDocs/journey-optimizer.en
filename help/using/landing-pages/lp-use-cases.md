@@ -83,7 +83,7 @@ To set up a landing page for event registration, you will create a subscription 
 
 1. [Publish](create-lp.md#publish-landing-page) the landing page.
 
-1. In a [journey](../building-journeys/journey.md), add an **Email** activity to drive traffic to the registration landing page.
+1. In a [journey](../building-journeys/journey.md), add an **[!UICONTROL Email]** activity to drive traffic to the registration landing page. To use a campaign instead, [create a campaign](../campaigns/create-campaign.md) and select **[!UICONTROL Email]** as your action.
 
     ![Journey canvas with an Email activity after Read audience](assets/lp_subscription-uc-journey.png)
 
@@ -96,6 +96,8 @@ To set up a landing page for event registration, you will create a subscription 
     >[!NOTE]
     >
     >To be able to send your message, make sure the landing page you select is not expired yet. Learn how to update the expiry date [in this section](create-lp.md#configure-primary-page).
+
+1. [Publish the journey](../building-journeys/publish-journey.md) or [activate the campaign](../campaigns/review-activate-campaign.md).
 
     Once they receive the email, if your recipients click the link to the landing page, they will be directed to the 'thank you' page and they will be added to the subscription list.
 

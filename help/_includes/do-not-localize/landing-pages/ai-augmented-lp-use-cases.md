@@ -15,6 +15,7 @@ For complete understanding, this information should be combined with the documen
 
 * Set up an event registration landing page whose form updates a subscription list with the profiles who select the registration checkbox.
 * Insert a link with the Landing page link type into an email sent in a journey, to drive traffic to a registration landing page or an opt-out landing page.
+* Send the registration email from a journey or from a campaign, then publish the journey or activate the campaign.
 * Send a confirmation email to registered recipients through a journey that uses an Audience Qualification activity with the subscription list selected in the Audience field.
 * Configure an opt-out landing page that uses the Form component with an Opt-out checkbox set to update Channel (email).
 * Check in Experience Platform that a profile's opt-out choice has been updated.
@@ -46,6 +47,7 @@ For complete understanding, this information should be combined with the documen
 **FAQ:**
 
 * **How are registered recipients added to the subscription list?** When designing the landing page content, you select the subscription list that you created to update it with the profiles who select the registration checkbox.
+* **Can I send the registration email from a campaign instead of a journey?** Yes. Create a campaign and select Email as your action, then design the email and insert the landing page link. Activate the campaign instead of publishing the journey.
 * **Can I create the confirmation journey directly from the landing page?** Yes. You can create the journey directly from the landing page by selecting the Create journey button.
 * **Does selecting the unsubscribe link opt the recipient out?** No. It only opens the landing page; the recipient must submit the form by selecting the opt-out button.
 * **What happens when a recipient checks the opt-out box and submits the form?** The recipient is redirected to the confirmation message screen, and the profile data is updated and will not receive communications from your brand unless subscribed again.
@@ -65,8 +67,11 @@ For complete understanding, this information should be combined with the documen
 * To design the landing page content: [landing page content](/help/using/landing-pages/design-lp.md)
 * For the rule on using each subscription list once on a primary page: [Define landing page-specific content](/help/using/landing-pages/lp-content.md)
 * To build the journey: [journey](/help/using/building-journeys/journey.md)
+* To use a campaign instead of a journey: [create a campaign](/help/using/campaigns/create-campaign.md)
 * To design the email: [Design the email](/help/using/email/get-started-email-design.md)
 * To insert a landing page link into the message: [Insert a link](/help/using/email/message-tracking.md)
+* To publish the journey: [Publish the journey](/help/using/building-journeys/publish-journey.md)
+* To activate the campaign: [activate the campaign](/help/using/campaigns/review-activate-campaign.md)
 * To use the Audience Qualification activity: [Audience Qualification events](/help/using/building-journeys/audience-qualification-events.md)
 * To learn about managing recipients' consent and why it is important: [Manage opt-out](/help/using/privacy/opt-out.md)
 * For datasets: [Learn more about datasets](/help/using/data/get-started-datasets.md)
@@ -86,4 +91,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 4d740072 -->
+<!-- ai-section-version: 1 | source-hash: eac20146 -->
