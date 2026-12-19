@@ -37,6 +37,8 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## December 2026 {#december-2026}
 
+* The **Email opt-out management** page now includes a diagram of the two-step opt-out flow. It shows that clicking the unsubscribe link only opens the landing page, and that submitting the form completes the unsubscription. The **Landing page use cases** page also includes a diagram of the opt-out landing page, from the unsubscribe link in the email to the confirmation subpage and the profile update, and the **Create a landing page** page a diagram of where recipients go after the primary page. [Read more](../email/email-opt-out.md#send-message-unsubscribe-link)
+
 * The **Landing page use cases** page now shows the subscription flow in a redesigned diagram, and its steps now include publishing the journey or activating the campaign, and using a campaign instead of a journey to send the registration email. The five-step diagram of the **Create a landing page** page has also been redrawn. [Read more](../landing-pages/lp-use-cases.md#subscription-to-a-service)
 
 * The **Use audience enrichment attributes** page now explains how to use the enrichment attributes of an audience created with audience composition in the targeting rules of the **Optimize** activity in your journeys and in Decisioning decision rules (Limited Availability). It also states that this capability supports batch and unitary journeys for outbound channels only. [Read more](../audience/enrichment-attributes.md#rules)

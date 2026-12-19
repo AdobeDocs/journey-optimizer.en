@@ -140,6 +140,8 @@ Therefore, you must always include an **unsubscribe link** in every email sent o
 * Upon clicking this link, the recipients will be directed to a landing page including a button to confirm opting out.
 * Upon clicking the opt-out button, the profile data will be updated with this information.
 
+![Opt-out flow from the unsubscribe link to the confirmation subpage and the profile update](assets/lp_opt-out-unsubscribe.png)
+
 ### Configure email opt-out {#configure-opt-out}
 
 To enable the recipients of an email to unsubscribe from your communications through a landing page, follow the steps below:

@@ -205,6 +205,10 @@ To define the primary page settings, follow the steps below. The primary page ne
 
 You can add up to 2 subpages. For example, you can create a 'thank you' page that will display once the users submit the form, and you can define an error page that will be called if a problem occurs with the landing page.
 
+After the primary page, recipients can see a text, be redirected to another URL, or be sent to a subpage when the form is submitted, when an error occurs, or when the page expires. You define the first two in the **[!UICONTROL Call to action]** section of the [Form component](lp-content.md#use-form-component), and the last one in the [primary page settings](#configure-primary-page).
+
+![Where recipients go after the primary page: a text, a redirect or a subpage](assets/lp-page-outcomes.png)
+
 To define the subpage settings, follow the steps below. Each subpage needs a name, a URL, and content.
 
 1. You can change the page name, which is **[!UICONTROL Subpage 1]** by default.

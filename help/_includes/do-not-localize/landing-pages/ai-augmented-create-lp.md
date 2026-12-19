@@ -16,6 +16,7 @@ For complete understanding, this information should be combined with the documen
 * Create a landing page from Content Management > Landing pages with a title, a preset and a landing page type (Subscription/Unsubscription or Data Capture).
 * Configure the primary page: its name, its content in the content designer, its URL, the Pre-fill form fields with profile information option and an optional expiry date.
 * Add subpages, such as a 'thank you' page or an error page, and define their name, content and URL.
+* Define what recipients see or where they go after the primary page, when the form is submitted, when an error occurs or when the page expires: a text, a redirect URL or a subpage.
 * Preview the landing page with one or more test profiles from Simulate content, then Open preview.
 * Check the warnings and errors displayed while you create the landing page, then publish it.
 * Create, from the landing page, a journey that will send a confirmation message to users when they submit the form.
@@ -67,6 +68,7 @@ For complete understanding, this information should be combined with the documen
 * **How many subpages can I add to a landing page?** You can add up to 2 subpages, for example a 'thank you' page and an error page.
 * **Which permission do I need to test or publish a landing page?** You must have the Publish Messages permission.
 * **What can happen when the primary page expires?** You select an action upon page expiry: Redirect URL, Custom page or Browser error.
+* **Where can recipients go after the primary page?** Depending on the situation, recipients can see a text, be redirected to another URL or be sent to a subpage: when the form is submitted, when an error occurs or when the page expires. You define the first two in the Call to action section of the Form component, and the last one in the primary page settings.
 * **Can I link to the primary page from a subpage?** Yes. You can insert a link to the primary page from any subpage of the same landing page.
 * **What happens once my landing page is published?** It is added to the landing page list with the Published status, and it is ready to be used in a Journey Optimizer message that will be sent through a journey.
 
@@ -84,6 +86,7 @@ For complete understanding, this information should be combined with the documen
 * For subscription or unsubscription use cases, and to build a journey that sends a confirmation message: [Landing page use cases](/help/using/landing-pages/lp-use-cases.md)
 * For data capture use cases: [Get started with landing pages](/help/using/landing-pages/get-started-lp.md)
 * To define landing page content: [Design a landing page](/help/using/landing-pages/design-lp.md)
+* To define what happens when the form is submitted or when an error occurs: [Define landing page-specific content](/help/using/landing-pages/lp-content.md)
 * For the landing page subdomain used in the URL: [Configure landing page subdomains](/help/using/landing-pages/lp-subdomains.md)
 * To insert links in a subpage: [Track your messages](/help/using/email/message-tracking.md)
 * To create a journey from the landing page: [create a journey](/help/using/building-journeys/journey-gs.md)
@@ -106,4 +109,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 2bee8039 -->
+<!-- ai-section-version: 1 | source-hash: f5d050cf -->
