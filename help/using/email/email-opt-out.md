@@ -77,6 +77,14 @@ To check that the corresponding profile's choice has been updated, go to Experie
 >
 >Occasionally, unsubscribe events may take longer to reflect at the profile level due to downstream data processing. Allow some time for the system to update.
 
+## Compare opt-out methods {#compare-opt-out-methods}
+
+| Method | How it works | Where you set it |
+|---|---|---|
+| [One-click unsubscribe URL in the email header](#unsubscribe-header) | Recipients opt out with a single click from a link or button displayed next to the sender information. | **[!UICONTROL Enable List-Unsubscribe]** option in the channel configuration |
+| [One-click opt-out link in the email content](#one-click-opt-out) | Recipients opt out with one click from a link in the email body, then land on a confirmation page of your choice. | **[!UICONTROL One click Opt-out]** link type in the Email Designer |
+| [Two-step opt-out through a landing page](#opt-out-external-lp) | Recipients click the opt-out link, then confirm their unsubscription on a landing page that you create and publish. | Unsubscription link in your message that points to your landing page |
+
 ## One-step opt-out {#opt-out-one-step}
 
 With [!DNL Adobe Journey Optimizer], you can configure your [email configuration settings](email-settings.md#list-unsubscribe) with an auto-generated one-click unsubscribe URL and mailto address in the email header, or include a one-click opt-out URL in your email body.

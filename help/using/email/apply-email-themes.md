@@ -63,6 +63,8 @@ With themes, non-technical users have the ability to create reusable content tha
 
 This feature empowers marketers to leverage visually appealing, brand-consistent emails faster and with less effort, while providing advanced customization options for unique design needs.
 
+To compare fragments, templates, and themes, see [Choose between fragments, templates, and themes](fragments-templates-themes.md).
+
 ## Guardrails and limitations {#themes-guardrails}
 
 * When creating an email from scratch, you can choose to start building your content using a theme to quickly apply a specific styling that fits your brand and design.

@@ -48,6 +48,8 @@ topic_v2:
 
 A fragment is a reusable component that can be referenced in one or more emails across Journey Optimizer campaigns, journeys or content templates. This functionality allows you to prebuild multiple custom content blocks that can be used by marketing users to quickly assemble email contents in an improved design process. [Learn how to create and manage fragments](../content-management/fragments.md).
 
+To compare fragments, templates, and themes, see [Choose between fragments, templates, and themes](fragments-templates-themes.md).
+
 ➡️ [Learn how to manage, author and use fragments in this video](../content-management/fragments.md#video-fragments)
 
 ## Use a fragment {#use-fragment}

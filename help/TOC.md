@@ -340,6 +340,7 @@ nudge: yes
         + [Code your own content](using/email/code-content.md)
         + [Use email templates](using/email/use-email-templates.md)
         + [Leverage email themes](using/email/apply-email-themes.md)
+        + [Choose between fragments, templates, and themes](using/email/fragments-templates-themes.md)
         + [Attach PDF files to your emails](using/email/pdf-attachments.md)
       + Build and enhance your content {#add-content}
         + {hide-from-toc} [Design your content](/help/rp_landing_pages/add-content-landing-page.md)
