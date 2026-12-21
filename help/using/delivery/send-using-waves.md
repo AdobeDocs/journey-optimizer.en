@@ -219,7 +219,7 @@ Wave sending helps you control when and how many messages go out, which improves
 +++ What happens if the sum of my wave sizes does not equal the total audience?
 
 * If the sum **exceeds** the audience (for example, you schedule 100,000 in the first wave for an audience of 80,000), the first wave sends to the full audience and the remaining waves have no profiles left—they do not execute.
-* If the sum **is less** than the audience (for example, you define four waves totaling 40,000 profiles for an audience of 100,000), the system automatically adds a final wave named **default**. This wave sends the message to the remaining profiles (60,000 in this example), 1 minute after the last configured wave.
+* If the sum **is less** than the audience (for example, you define four waves of 20,000 profiles each for an audience of 100,000), the system automatically adds a final wave named **default**. This wave sends the message to the remaining profiles (20,000 in this example), 1 minute after the last configured wave.
 
 +++
 
