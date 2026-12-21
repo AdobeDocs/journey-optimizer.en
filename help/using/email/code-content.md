@@ -53,8 +53,6 @@ You must have HTML skills, and once you choose this mode, you stay in the code e
 
 With **[!UICONTROL Code your own]**, the plain text version of your email is not generated automatically. You must manage it manually. [Learn more about the text version of an email](text-version-email.md)
 
-➡️ [Discover this feature in video](#video)
-
 >[!NOTE]
 >
 >**[!UICONTROL Code your own]** is not the same as the advanced HTML editor in the Email Designer. The advanced HTML editor lets you toggle between HTML view and the visual (Desktop) view at any time—not the code editor. [Learn more about the advanced HTML editor](email-expert-mode.md).
