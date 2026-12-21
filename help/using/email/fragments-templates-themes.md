@@ -8,7 +8,6 @@ topic: Content Management
 role: User
 level: Beginner
 keywords: email, fragments, templates, themes, reuse
-exl-id: bf95a079-e0ef-4a0f-aba5-8032b968559e
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
