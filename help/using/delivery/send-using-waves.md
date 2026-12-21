@@ -190,7 +190,7 @@ Select **[!UICONTROL Numbers]** to define the size of each wave as an absolute n
 >
 >* When using percentages, all waves must total 100%. A warning is displayed if this is not the case.
 >
->* When using numbers, the system does not validate total coverage — ensure your wave sizes cover the intended audience. [Learn more](#faq)
+>* When using numbers, the system does not validate total coverage. Profiles that your waves do not cover are sent in an extra **default** wave. [Learn more](#faq)
 
 ### Custom schedule {#custom-schedule}
 
@@ -212,14 +212,14 @@ Wave sending helps you control when and how many messages go out, which improves
 
 * **High volume and deliverability:** Avoid sending a very large audience in one shot. Spreading delivery over time helps maintain sender reputation and reduces the risk of being flagged as spam. For example, split an audience of 2,000,000 profiles into four equal waves of 500,000 profiles, started two hours apart.
 
-* **IP warm-up:** When using a new platform or IP address, progressively increase volume (for example, 10% in the first wave, then 15%, 20%, and so on) to build sending reputation gradually.
+* **IP warm-up:** When using a new platform or IP address, progressively increase volume (for example, 10% in the first wave, then 15%, 20%, and so on) to build sending reputation gradually. If you define wave sizes as numbers, make sure they cover the whole audience: the remaining profiles are sent in a final **default** wave, which can exceed the volume you planned.
 
 ## Frequently asked questions {#faq}
 
 +++ What happens if the sum of my wave sizes does not equal the total audience?
 
 * If the sum **exceeds** the audience (for example, you schedule 100,000 in the first wave for an audience of 80,000), the first wave sends to the full audience and the remaining waves have no profiles left—they do not execute.
-* If the sum **is less** than the audience (for example, you define four waves totaling 40,000 profiles for an audience of 100,000), only the profiles included in those waves receive the message. The remaining profiles do not receive the communication and are not retried in later waves.
+* If the sum **is less** than the audience (for example, you define four waves totaling 40,000 profiles for an audience of 100,000), the system automatically adds a final wave named **default**. This wave sends the message to the remaining profiles (60,000 in this example), 1 minute after the last configured wave.
 
 +++
 

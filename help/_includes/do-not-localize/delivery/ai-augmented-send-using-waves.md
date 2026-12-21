@@ -37,7 +37,7 @@ For complete understanding, this information should be combined with the documen
 * Within a single read audience journey version, two waves never run at the same time: the next wave starts only after the previous wave has finished, even when this is later than its scheduled time.
 * In read audience journeys, wave starts can be delayed when the platform applies quota limits or when system capacity is under heavy load.
 * When wave sizes are percentages, all waves must total 100%. A warning is displayed if this is not the case.
-* When wave sizes are numbers, the system does not validate total coverage. Make sure your wave sizes cover the intended audience.
+* When wave sizes are numbers, the system does not validate total coverage. Profiles that the waves do not cover are sent in an extra default wave.
 
 **Applicability:**
 
@@ -60,7 +60,7 @@ For complete understanding, this information should be combined with the documen
 **FAQ:**
 
 * **What happens if the sum of my wave sizes exceeds the total audience?** The first wave sends to the full audience, and the remaining waves have no profiles left and do not execute. For example, 100,000 profiles in the first wave for an audience of 80,000.
-* **What happens if the sum of my wave sizes is less than the total audience?** Only the profiles included in the waves receive the message. The remaining profiles do not receive the communication and are not retried in later waves.
+* **What happens if the sum of my wave sizes is less than the total audience?** The system automatically adds a final wave named default for the remaining profiles, and schedules it 1 minute after the last configured wave. Its profiles receive the message.
 * **Can I assign different content or audience segments to individual waves?** No. You can only define the size and timing of each wave. The same audience and message content applies to all waves.
 * **Is the audience re-evaluated before each wave, or is it fixed at activation?** The audience is evaluated once at activation, when the journey is triggered or the campaign or activity is started. A snapshot of qualifying profiles is used across all waves. However, profile attributes are read at the time each wave processes, so personalization attributes reflect the state of the profile when that wave runs.
 * **Is consent checked again for each wave?** Yes. Consent and suppression checks are re-applied at send time for each wave. If a profile opts out between two waves, the profile does not receive messages in subsequent waves.
@@ -73,7 +73,7 @@ For complete understanding, this information should be combined with the documen
 * Custom schedule: waves at 9:00 AM, 11:00 AM, 5:00 PM and 8:30 PM.
 * Call center or response management: if your call center handles 200 inbound calls per hour, send five waves of 1,000 mobile messages, one hour apart.
 * High volume and deliverability: split an audience of 2,000,000 profiles into four equal waves of 500,000 profiles, started two hours apart.
-* IP warm-up: when using a new platform or IP address, progressively increase volume (for example, 10% in the first wave, then 15%, 20%, and so on) to build sending reputation gradually.
+* IP warm-up: when using a new platform or IP address, progressively increase volume (for example, 10% in the first wave, then 15%, 20%, and so on) to build sending reputation gradually. If wave sizes are numbers, make sure they cover the whole audience, because the remaining profiles are sent in a final default wave.
 
 **Related pages:**
 

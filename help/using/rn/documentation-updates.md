@@ -37,6 +37,8 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## December 2026 {#december-2026}
 
+* The **Send using waves** page now explains that profiles not covered by numeric wave sizes are sent in an extra **default** wave, 1 minute after the last configured wave. [Read more](../delivery/send-using-waves.md#faq)
+
 * The **Get started with the Optimize activity** page now explains how optimizing the path of a journey differs from optimizing the content of a message, and shows how each method of the **Optimize** activity routes a profile, in two new diagrams. [Read more](../building-journeys/optimize.md#journey-path)
 
 * The diagram of the **Get started with content optimization** page has been redrawn. It now shows how targeting, experimentation, and the combination of both assign content to each profile. [Read more](../content-management/gs-message-optimization.md#targeting-vs-experimentation)
