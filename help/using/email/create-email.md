@@ -242,7 +242,7 @@ Two types of alerts can happen:
 
         >[!NOTE]
         >
-        >Marketing-type email messages must include an opt-out link, which is not required for transactional messages. The message category (**[!UICONTROL Marketing]** or **[!UICONTROL Transactional]**) is defined at the [channel configuration](email-settings.md#email-type) level and when [creating the message](#create-email-journey-campaign) from a journey or a campaign.
+        >Marketing-type email messages must include an opt-out link, which is not required for transactional messages. The message category (**[!UICONTROL Marketing]** or **[!UICONTROL Transactional]**) is defined at the [channel configuration](email-settings.md#email-type) level and when [creating the message](#email-action) from a journey or a campaign.
 
     * **[!UICONTROL Text version of HTML is empty]**: do not forget to define a text version of your email body, as it will be used when HTML content cannot be displayed. Learn how to create the text version in [this section](text-version-email.md).
 

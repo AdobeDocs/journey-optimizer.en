@@ -136,7 +136,7 @@ Optionally, when the transmitting party should differ from the **From** author, 
 
 You can send an identical copy (or blind carbon copy) of emails sent by [!DNL Journey Optimizer] to a BCC inbox where they will be stored for compliance or archival purposes.
 
-To do this, enable the **[!UICONTROL BCC email]** optional feature at the channel configuration level. [Learn more](../configuration/archiving-support.md#bcc-email)
+To do this, enable the **[!UICONTROL BCC email]** optional feature at the channel configuration level. [Learn more](../configuration/archiving-support.md#enable-bcc)
 
 ![Bcc email field in the email channel configuration](assets/preset-bcc.png)
 <!--replace screenshot-->
