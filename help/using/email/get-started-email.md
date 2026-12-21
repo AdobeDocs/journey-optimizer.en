@@ -54,6 +54,8 @@ topic_v2:
 
 Use [!DNL Journey Optimizer] to send email messages to your customers. You can create, personalize, and preview messages in the Email Designer.
 
+For an overview of the parts of an email, see [Email content model](get-started-email-design.md#email-content-model).
+
 Email deliveries can be created:
 
 * In a **Journey**: once you added an **[!UICONTROL Action]** activity with the **[!UICONTROL Email]** channel selected to your journey, and defined basic settings, use the **[!UICONTROL Actions: Email]** right pane to create the content for the message. [Learn how to create a journey](../building-journeys/journey-gs.md)

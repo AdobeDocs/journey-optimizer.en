@@ -63,6 +63,16 @@ The Email Designer also enables you to:
 
 ➡️ [Discover this feature in video](#video)
 
+## Email content model {#email-content-model}
+
+An email in Adobe Journey Optimizer has a subject line, sender information, and body content. You can personalize supported content and use templates or fragments to help build and reuse it.
+
+* **Subject line** — The text displayed as the email’s subject. A subject line is required and cannot contain line breaks.
+* **Sender information** — The sender name and email address shown to recipients. These values come from the email configuration you select. You can override the sender name and the email prefix at the email action level. [Learn more](create-email.md#override-email-channel-configuration)
+* **Body content** — The message recipients receive, including text, images, links, and other content you add in the Email Designer.
+* **Personalization** — Dynamic values or content that adapt supported parts of the email for each recipient.
+* **Templates and fragments** — Reusable starting designs and content blocks that help you create and maintain email content. They are optional authoring tools, not required elements of every email.
+
 ## Key steps to create email content {#key-steps}
 
 Once you have created an email, you can start designing your email content.
