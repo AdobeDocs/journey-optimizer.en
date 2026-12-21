@@ -15,6 +15,10 @@ Designing your content in Adobe Journey Optimizer is all about creating personal
 
 ## Design your content
 
+### Build content {#build-content}
+
+Add content components and reusable visual fragments to build your email.
+
 :::: landing-cards-container
 :::
 ![icon](https://cdn.experienceleague.adobe.com/icons/puzzle-piece.svg)
@@ -36,6 +40,13 @@ Discover how to create reusable fragments to streamline your email design and im
 [Learn about visual fragments](../using/email/use-visual-fragments.md)
 :::
 
+::::
+
+### Enhance content {#enhance-content}
+
+Add links and tracking, personalized offers, a text version, and metadata to your email.
+
+:::: landing-cards-container
 :::
 ![icon](https://cdn.experienceleague.adobe.com/icons/chart-line.svg)
 

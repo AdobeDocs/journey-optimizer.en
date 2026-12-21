@@ -333,7 +333,7 @@ nudge: yes
       + {hide-from-toc} [Design your email content](/help/rp_landing_pages/design-email-landing-page.md)
       + {hide-from-toc} [Design message content](using/start/message-content-design.md)
       + [Get started with email design](using/email/get-started-email-design.md)
-      + Start creating content {#start-creating-content}
+      + Choose a creation method {#start-creating-content}
         + {hide-from-toc} [Start creating content](/help/rp_landing_pages/start-creating-content-landing-page.md)
         + [Design content from scratch](using/email/content-from-scratch.md)
         + [Import your content](using/email/existing-content.md)
@@ -341,7 +341,7 @@ nudge: yes
         + [Use email templates](using/email/use-email-templates.md)
         + [Leverage email themes](using/email/apply-email-themes.md)
         + [Attach PDF files to your emails](using/email/pdf-attachments.md)
-      + Author your content {#add-content}
+      + Build and enhance your content {#add-content}
         + {hide-from-toc} [Design your content](/help/rp_landing_pages/add-content-landing-page.md)
         + [Use content components](using/email/content-components.md)
         + [Use modules](using/email/email-modules.md)
@@ -353,7 +353,7 @@ nudge: yes
         + [Manage the text version](using/email/text-version-email.md)
         + [Add metadata](using/email/email-metadata.md)
         + [Edit with the advanced HTML editor](using/email/email-expert-mode.md)
-      + Edit style {#edit-style}
+      + Edit style (advanced) {#edit-style}
         + {hide-from-toc} [Edit style](/help/rp_landing_pages/edit-style-landing-page.md)
         + [Get started with email style](using/email/get-started-email-style.md)
         + [Edit background settings](using/email/backgrounds.md)
