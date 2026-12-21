@@ -37,6 +37,8 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## December 2026 {#december-2026}
 
+* The **Channel optimization** page now shows how a channel is selected for each customer, in two new diagrams: an example of three customers who each receive the message on the first channel available to them, and the steps Journey Optimizer follows to rank the channels, check the top-ranked one, and fall back to the next one. [Read more](../building-journeys/channel-optimization.md)
+
 * The **Send using waves** page now explains that profiles not covered by numeric wave sizes are sent in an extra **default** wave, 1 minute after the last configured wave. [Read more](../delivery/send-using-waves.md#faq)
 
 * The **Get started with the Optimize activity** page now explains how optimizing the path of a journey differs from optimizing the content of a message, and shows how each method of the **Optimize** activity routes a profile, in two new diagrams. [Read more](../building-journeys/optimize.md#journey-path)

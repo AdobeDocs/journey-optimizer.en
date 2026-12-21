@@ -49,6 +49,10 @@ Channel optimization lets you add multiple outbound channels (Email, Push, Mobil
 
 Instead of choosing one channel upfront or messaging customers across all channels at once, the system picks the highest-ranked channel each customer is opted into and falls back gracefully when that channel is unavailable.
 
+For example, an action that uses the **[!UICONTROL Manual priority]** method to try Email, then Push, then Mobile message sends each customer the message on the first channel that is available to them:
+
+![Example of three customers each receiving the message on the first channel available to them](assets/journey-channel-optimization-one-per-customer.png)
+
 ➡️ [Learn more about channel optimization in this video](#video)
 
 ## Guardrails and limitations {#limitations}
@@ -133,6 +137,10 @@ Once an outbound action is selected in the **[!UICONTROL Actions]** tab, continu
 >abstract="Choose how the best channel is selected for each customer: **Manual priority** — channels are tried in the order you define, based on consent, subscription preferences, and business rules. **Customer profile attribute** — the channel declared in the customer's profile is tried first, then manual priority applies. **AI optimized** — a machine learning model scores channels on past engagement and selects the highest-scoring available one."
 
 Channel optimization supports three modes, each using a different method to select the best channel for each customer at send time.
+
+Whichever method you choose, Journey Optimizer ranks the channels for each customer, checks the top-ranked channel, and falls back to the next one if it is not available:
+
+![How Journey Optimizer ranks the channels, checks the top one and falls back to the next](assets/journey-channel-optimization-selection-logic.png)
 
 ### Manual ranking {#manual-ranking}
 
