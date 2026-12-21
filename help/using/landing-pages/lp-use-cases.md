@@ -51,7 +51,7 @@ Below are some examples of how you can use [!DNL Journey Optimizer] landing page
 
 One of the most common use cases consists in inviting your customers to [subscribe to a service](subscription-list.md) (such as a newsletter or an event) through a landing page. The main steps are presented on the graph below:
 
-![Subscription flow from list creation to report generation](assets/lp_subscription-uc.png)
+![Subscription flow from list creation to report generation](assets/lp_subscription-uc.png){width="70%" zoomable="yes"}
 
 For example, let us say you organize an event next month and you want to launch an event registration campaign<!--to keep your customers that are interested updated on that event-->. To do this, you are going to send an email including a link to a landing page that will enable your recipients to register for this event. The users who register will be added to the subscription list that you created for this purpose.
 
@@ -140,7 +140,7 @@ Therefore, you must always include an **unsubscribe link** in every email sent o
 * Upon clicking this link, the recipients will be directed to a landing page including a button to confirm opting out.
 * Upon clicking the opt-out button, the profile data will be updated with this information.
 
-![Opt-out flow from the unsubscribe link to the confirmation subpage and the profile update](assets/lp_opt-out-unsubscribe.png)
+![Opt-out flow from the unsubscribe link to the confirmation subpage and the profile update](assets/lp_opt-out-unsubscribe.png){width="70%" zoomable="yes"}
 
 ### Configure email opt-out {#configure-opt-out}
 

@@ -201,7 +201,7 @@ You first need to add an unsubscribe link into a message. To do this, follow the
 
 Once you configured the unsubscribe link to your landing page, you can complete and send your message to your subscribers.
 
-![Two-step opt-out flow from the email click to the consent update](assets/opt-out-two-step-flow.png)
+![Two-step opt-out flow from the email click to the consent update](assets/opt-out-two-step-flow.png){width="70%" zoomable="yes"}
 
 For the entire landing page opt-out flow to complete successfully, the following events are expected to occur in order:
 

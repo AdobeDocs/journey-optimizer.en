@@ -51,7 +51,7 @@ To direct your customers to a defined web page that you want to display when the
 
 The main steps to create landing pages are as follows:
 
-![Five steps to create and publish a landing page](assets/lp-creation-process.png)
+![Five steps to create and publish a landing page](assets/lp-creation-process.png){width="70%" zoomable="yes"}
 
 >[!NOTE]
 >
@@ -207,7 +207,7 @@ You can add up to 2 subpages. For example, you can create a 'thank you' page tha
 
 After the primary page, recipients can see a text, be redirected to another URL, or be sent to a subpage when the form is submitted, when an error occurs, or when the page expires. You define the first two in the **[!UICONTROL Call to action]** section of the [Form component](lp-content.md#use-form-component), and the last one in the [primary page settings](#configure-primary-page).
 
-![Where recipients go after the primary page: a text, a redirect or a subpage](assets/lp-page-outcomes.png)
+![Where recipients go after the primary page: a text, a redirect or a subpage](assets/lp-page-outcomes.png){width="70%" zoomable="yes"}
 
 To define the subpage settings, follow the steps below. Each subpage needs a name, a URL, and content.
 

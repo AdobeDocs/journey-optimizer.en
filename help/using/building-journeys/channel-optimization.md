@@ -51,7 +51,7 @@ Instead of choosing one channel upfront or messaging customers across all channe
 
 For example, an action that uses the **[!UICONTROL Manual priority]** method to try Email, then Push, then Mobile message sends each customer the message on the first channel that is available to them:
 
-![Example of three customers each receiving the message on the first channel available to them](assets/journey-channel-optimization-one-per-customer.png)
+![Example of three customers each receiving the message on the first channel available to them](assets/journey-channel-optimization-one-per-customer.png){width="70%" zoomable="yes"}
 
 ➡️ [Learn more about channel optimization in this video](#video)
 
@@ -140,7 +140,7 @@ Channel optimization supports three modes, each using a different method to sele
 
 Whichever method you choose, Journey Optimizer ranks the channels for each customer, checks the top-ranked channel, and falls back to the next one if it is not available:
 
-![How Journey Optimizer ranks the channels, checks the top one and falls back to the next](assets/journey-channel-optimization-selection-logic.png)
+![How Journey Optimizer ranks the channels, checks the top one and falls back to the next](assets/journey-channel-optimization-selection-logic.png){width="70%" zoomable="yes"}
 
 ### Manual ranking {#manual-ranking}
 

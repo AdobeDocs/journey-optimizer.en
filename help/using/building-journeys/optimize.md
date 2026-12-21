@@ -73,7 +73,7 @@ For example, one path could contain one email, another could contain two Mobile 
 
 The **[!UICONTROL Optimize]** activity optimizes the path that profiles follow in a journey. To optimize the content of a message instead, such as its subject line or offer, use the **[!UICONTROL Optimization]** section of a campaign or of a journey action. Learn more in [Get started with content optimization](../content-management/gs-message-optimization.md).
 
-![Where to optimize: the path of a journey or the content of a message](assets/journey-optimize-path-or-content.png)
+![Where to optimize: the path of a journey or the content of a message](assets/journey-optimize-path-or-content.png){width="70%" zoomable="yes"}
 
 ## Three ways to optimize your journeys {#optimization-methods}
 
@@ -91,7 +91,7 @@ Once the journey is live, profiles are evaluated against the defined criteria, a
 
 How a profile is routed depends on the method:
 
-![How the Experiment, Targeting rule and Condition methods route profiles](assets/journey-optimize-routing.png)
+![How the Experiment, Targeting rule and Condition methods route profiles](assets/journey-optimize-routing.png){width="70%" zoomable="yes"}
 
 ## Next steps {#next-steps}
 

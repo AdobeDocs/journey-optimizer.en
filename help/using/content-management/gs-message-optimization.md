@@ -92,7 +92,7 @@ The table below summarizes the key differences:
 | **Example** | Show different promotions by location | Test 2 subject lines to see which gets more opens |
 | **Best for** | Personalization at scale | Optimization & learning |
 
-![Targeting, experiment and combination approaches to content optimization](../campaigns/assets/msg-optimization-experiment-vs-targeting.png){zoomable="yes"}
+![Targeting, experiment and combination approaches to content optimization](../campaigns/assets/msg-optimization-experiment-vs-targeting.png){width="70%" zoomable="yes"}
 
 ## Common use cases {#use-cases}
 
