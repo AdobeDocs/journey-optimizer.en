@@ -204,7 +204,7 @@ To set capping rules for the decision item, follow the steps detailed below.
 
     >[!IMPORTANT]
     >
-    >If you use the Adobe Experience Platform Web SDK to render offers on your web pages, impression and click events are not collected automatically. Your implementation must send `decisioning.propositionDisplay` and `decisioning.propositionInteract` events and include the tracking token in each event payload. [Learn how to configure data collection](data-collection/schema-requirement.md)
+    >If you use the Adobe Experience Platform Web SDK to render offers on your web pages, impression and click events are not collected automatically. Your implementation must send `decisioning.propositionDisplay` and `decisioning.propositionInteract` events. Include the tracking token in interaction events, and in display events if you display only some of the items. [Learn how to configure data collection](data-collection/schema-requirement.md)
 
 1. Use the **[!UICONTROL Capping scope]** section to define how the capping rule applies across placements. [Learn more about placements](placements.md#about)
 

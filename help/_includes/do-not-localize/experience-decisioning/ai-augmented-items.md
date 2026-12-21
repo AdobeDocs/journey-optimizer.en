@@ -56,7 +56,7 @@ For complete understanding, this information should be combined with the documen
 **Prerequisites and permissions:**
 
 * Make sure you have created a decision rule before creating a decision item if you want to set conditions to determine to whom the decision item can be shown.
-* If you use the Adobe Experience Platform Web SDK to render offers on your web pages, impression and click events are not collected automatically: your implementation must send `decisioning.propositionDisplay` and `decisioning.propositionInteract` events and include the tracking token in each event payload.
+* If you use the Adobe Experience Platform Web SDK to render offers on your web pages, impression and click events are not collected automatically: your implementation must send `decisioning.propositionDisplay` and `decisioning.propositionInteract` events, with the tracking token in interaction events and, when only some of the items are displayed, in display events.
 
 **Applicability:**
 
@@ -141,4 +141,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 7b6c87dd -->
+<!-- ai-section-version: 1 | source-hash: 76274fd0 -->

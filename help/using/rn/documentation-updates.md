@@ -37,6 +37,8 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## December 2026 {#december-2026}
 
+* The **Code-based implementation methods samples** page now explains that display events require both `eventType` and `propositionEventType`, and that tokens are optional in display events. Both display examples now include `propositionEventType`. [Read more](../code-based/code-based-implementation-samples.md#client-side-how)
+
 * The **Decisioning guardrails & limitations** page now explains that the limit of 100 custom attributes applies per sandbox, includes deprecated fields, and is enforced when the decision policy is built. [Read more](../experience-decisioning/decisioning-guardrails.md#others)
 
 * The **Channel optimization** page now shows how a channel is selected for each customer, in two new diagrams: an example of three customers who each receive the message on the first channel available to them, and the steps Journey Optimizer follows to rank the channels, check the top-ranked one, and fall back to the next one. [Read more](../building-journeys/channel-optimization.md)

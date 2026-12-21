@@ -31,6 +31,8 @@ For complete understanding, this information should be combined with the documen
 
 * In a client-side Web SDK implementation, code-based experience items should be manually applied by the implementation code (using the `applyPersonalization` method) to update the DOM based on the decision.
 * For code-based experience journeys and campaigns, display events must manually be sent to indicate when the content has been displayed.
+* Display events require both `eventType` and `propositionEventType` (`display: 1`). If either is missing, the display counter does not increment.
+* Tokens are optional in display events. Without `propositionAction.tokens`, the display is recorded for all the items of the decision. To record only some of the items, pass the `tokens` of the displayed items.
 * For code-based experience journeys and campaigns, interaction events must manually be sent to indicate when a user has interacted with the content.
 * The `tokens` field in `propositionAction` should always be included when tracking user interactions with decision content.
 * In a server-side implementation, the application server must handle the storing and sending of the identity and cluster cookies during the request lifecycle.
@@ -57,7 +59,7 @@ For complete understanding, this information should be combined with the documen
 
 * Client-side fetch with the Web SDK: `alloy("sendEvent", { renderDecisions: true, personalization: { surfaces: ["#sample-json-content"] } })`, followed by `applyPersonalization("#sample-json-content")`.
 * Server-side fetch: a `POST` request to `https://edge.adobedc.net/ee/v2/interact?dataStreamId=abc&requestId=123` with the event type `decisioning.propositionFetch` and the surfaces `web://localhost/` and `web://localhost/#sample-json-content`. The sample app uses helper methods (aepEdgeClient.js) to simplify building and sending requests to the API.
-* Server-side display event: in the sample, the notification is sent server-side during the request lifecycle, with `aepEdgeClient.interact` and the event type `decisioning.propositionDisplay`.
+* Server-side display event: in the sample, the notification is sent server-side during the request lifecycle, with `aepEdgeClient.interact`, the event type `decisioning.propositionDisplay`, and `propositionEventType` set to `display: 1`.
 * Assurance debugging: a `curl` request to `https://edge.adobedc.net/ee/v1/interact?configId={DATASTREAM_ID}&requestId={REQUEST_ID}` with the header `x-adobe-aep-validation-token: {ASSURANCE_SESSION_ID}`.
 
 **Related pages:**
@@ -77,4 +79,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 8f442e23 -->
+<!-- ai-section-version: 1 | source-hash: 64dc4a47 -->

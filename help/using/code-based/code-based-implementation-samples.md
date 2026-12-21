@@ -108,12 +108,17 @@ To fetch, display, and track code-based experiences with the Web SDK, follow the
                   scopeDetails: scopeDetails,
                 },
               ],
+              propositionEventType: {
+                display: 1
+              },
             },
           },
         },
       });
     }
     ```
+
+    Display events require both `eventType` and `propositionEventType`. If either is missing, the display counter does not increment. Tokens are optional in display events. If you omit `propositionAction.tokens`, the display is recorded for all the items of the decision. If you display only some of the items, add `propositionAction` with the `tokens` of the displayed items, as in the interaction example in the next step.
 
 1. For code-based experience journeys and campaigns, interaction events must manually be sent to indicate when a user has interacted with the content. This is done via the `sendEvent` command.
 
@@ -303,6 +308,9 @@ The server-side sample fetches and displays personalized content through the fol
                       scopeDetails,
                     };
                   }),
+                  propositionEventType: {
+                    display: 1,
+                  },
                 },
               },
             },
