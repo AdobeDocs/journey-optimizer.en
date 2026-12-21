@@ -51,6 +51,8 @@ topic_v2:
 
 To access the Email Designer and start designing your email content, you must first [create an email](create-email.md) in a journey or a campaign.
 
+Designing your content is the second step of the email workflow: you [create the email](create-email.md) in a journey or a campaign, design its content in the Email Designer, then [check and send it](create-email.md#check-and-send-your-email).
+
 You can then use [!DNL Journey Optimizer] **email design capabilities** to import existing content or start building responsive emails from scratch. [Learn more](content-from-scratch.md)
 
 The Email Designer also enables you to:
@@ -114,6 +116,8 @@ Once you have created an email, you can start designing your email content.
 1. Finally, you can export your content for validation or for later use. Click **[!UICONTROL Export HTML]** to save on your computer a zip file which will include your HTML and assets.
 
    ![Export HTML option in the More menu of the Email Designer](assets/email_designer_export.png)
+
+Once your content is ready, [check and send your email](create-email.md#check-and-send-your-email).
 
 ## Email design best practices {#best-practices}
 
