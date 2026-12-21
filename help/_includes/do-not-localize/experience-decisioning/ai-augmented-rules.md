@@ -85,7 +85,7 @@ For complete understanding, this information should be combined with the documen
 **Related pages:**
 
 * To create, explain, simulate, and optimize rules conversationally with the Decisioning Rule Workflow skill: [Coworker for Decisioning](/help/using/experience-decisioning/experience-decisioning-coworker-skills.md)
-* To use targeting rules in content optimization or journey path optimization: [content optimization targeting](/help/using/building-journeys/path-targeting.md)
+* To use targeting rules in content optimization or journey path optimization: [content optimization targeting](/help/using/content-management/optimization-targeting.md), [journey path optimization](/help/using/building-journeys/path-targeting.md)
 * To export a Decision item rule to another sandbox: [export objects to another sandbox](/help/using/configuration/copy-objects-to-sandbox.md)
 * To use Adobe Experience Platform data with Enable dataset lookup: [Learn how to use Adobe Experience Platform data for decisioning](/help/using/experience-decisioning/aep-data-exd.md)
 * To use context data in a rule: [Learn how to leverage context data](/help/using/experience-decisioning/context-data.md)
@@ -103,7 +103,7 @@ For complete understanding, this information should be combined with the documen
 * **Level:** Intermediate
 * **First minimal step:** Navigate to Decisioning > Strategy setup > Rules, then select the Create rule button.
 * **Success check:** The created rule appears in the list and, according to the entity you created, is available for use.
-* **Next:** To use a targeting rule when creating content optimization targeting in journeys or campaigns: [content optimization targeting](/help/using/building-journeys/path-targeting.md)
+* **Next:** To use a targeting rule when creating content optimization targeting in journeys or campaigns: [content optimization targeting](/help/using/content-management/optimization-targeting.md)
 
 +++
 
