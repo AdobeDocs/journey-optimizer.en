@@ -55,14 +55,24 @@ Visual fragments, content templates, and email themes each help you reuse someth
 
 ### Visual fragments {#key-points-fragments}
 
+You insert a fragment from the **[!UICONTROL Fragments]** pane in the left rail of the Email Designer.
+
+![Fragments pane opened from the left rail of the Email Designer](assets/fragments-in-designer.png)
+
 * A fragment is synchronized with the original by default. Changes to the original are propagated to all draft or live journeys, campaigns, and content templates that contain it.
 * You can break inheritance. The content of the fragment is then copied into the current design, and later changes to the original are no longer synchronized. You cannot break inheritance on a fragment that its author locked. [Learn more](use-visual-fragments.md#break-inheritance)
+
+    ![Unlock icon used to break fragment inheritance](assets/fragment-break-inheritance.png)
+
 * You can add up to 60 unique fragments per variant, and up to 120 distinct fragments across all variants of a multilingual message. Fragments can only be nested up to 1 level.
 * You cannot activate a journey or campaign that uses a fragment with the Draft status.
 
 ### Content templates {#key-points-templates}
 
 * From the **[!UICONTROL Create your email]** screen, the **[!UICONTROL Sample templates]** tab is selected by default, and your own templates are in the **[!UICONTROL Saved templates]** tab.
+
+    ![Select design template section with the Sample templates tab](assets/email_designer-templates.png)
+
 * When you save a message as a content template, its PDF attachment is not retained. Attach the file again when you create an email from the template. [Learn more](pdf-attachments.md)
 
 ### Email themes {#key-points-themes}
@@ -71,10 +81,17 @@ Visual fragments, content templates, and email themes each help you reuse someth
 * If you choose the Manual Styling mode, you cannot apply a theme unless you reset your email.
 * Content created in HTML opens in Compatibility mode, and you cannot apply a theme to it directly. [Learn more](apply-email-themes.md#themes-guardrails)
 
+To create a theme, create a content template and select the **[!UICONTROL Create or edit themes]** option.
+
+![Create or edit themes option in template creation](assets/theme-create.png)
+
 ## Use them together {#use-together}
 
 * A theme styles both your email content and your fragments.
 * To use a fragment in a template or an email with a theme applied, create the fragment itself with themes. If the theme does not match, the fragment insertion is blocked. [Learn how to create a fragment with themes](apply-email-themes.md#leverage-themes-fragment)
+
+    ![Use Themes option when creating a visual fragment](assets/fragment-use-themes.png)
+
 * Fragments are not cross-compatible between the Use Themes and Manual Styling modes.
 * To use a theme with a template created with manual styling, convert the template to be theme-compatible. Only email templates can be converted. To convert an email, save it as a template first. [Learn how to make a template compatible with themes](apply-email-themes.md#theme-convertor)
 
