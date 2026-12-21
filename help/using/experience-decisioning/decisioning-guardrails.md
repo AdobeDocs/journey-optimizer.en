@@ -106,6 +106,8 @@ When multiple decision requests arrive at the **exact same millisecond** with th
 | AI Ranking Model | 5 |
 | Web channel response payload size | 64 KiB |
 
+The limit of 100 custom attributes per items catalog schema applies per sandbox, because all catalogs share the same offer item schema. The count includes deprecated fields and fields with empty or null values. The limit is currently enforced when the decision policy is built, not when you save a decision item. If you exceed it, the build fails.
+
 ## Configurations {#configurations}
 
 The total number of configurations that Decisioning supports cannot exceed 20,000.

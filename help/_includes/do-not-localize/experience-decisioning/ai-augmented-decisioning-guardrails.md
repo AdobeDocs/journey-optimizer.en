@@ -46,7 +46,7 @@ For complete understanding, this information should be combined with the documen
 * Ranking formulas: Max number of profile attributes: 25.
 * Ranking formulas: Max number of context data attributes: 30.
 * Ranking formulas: Max number of nesting levels: 30.
-* Others: Number of custom attributes per items catalog schema: 100.
+* Others: Number of custom attributes per items catalog schema: 100. The limit applies per sandbox, because all catalogs share the same offer item schema. The count includes deprecated fields and fields with empty or null values. It is currently enforced when the decision policy is built, not when you save a decision item, and the build fails when the limit is exceeded.
 * Others: Total Placements: 1K.
 * Others: AI Ranking Model: 5.
 * Others: Web channel response payload size: 64 KiB.
@@ -84,4 +84,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: c4ddf12e -->
+<!-- ai-section-version: 1 | source-hash: ebec0c03 -->
