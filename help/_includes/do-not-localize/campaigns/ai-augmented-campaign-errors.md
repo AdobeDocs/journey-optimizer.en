@@ -9,7 +9,7 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page gives the cause and the fix for the errors and warnings that Adobe Journey Optimizer returns when you configure, schedule, or activate a campaign, grouped by feature (Audience, Action and channel configuration, Schedule and approval, Rapid delivery, Content experiments).
+* **TL;DR:** This page gives fixes for the errors and warnings that Adobe Journey Optimizer returns when you configure, schedule, or activate a campaign, grouped by feature, including campaign versions and folders, channel optimization, business rules, and wave sending.
 
 **Intents:**
 
@@ -19,6 +19,8 @@ For complete understanding, this information should be combined with the documen
 * Fix the errors that occur when you schedule or activate a campaign, such as an invalid schedule or a campaign that is not approved.
 * Fix the errors that occur when you turn on rapid delivery mode for a push campaign or configure a content experiment on a campaign.
 * Know which details to note before you contact your administrator or Adobe Support when an error persists.
+* Fix channel optimization errors by selecting a method and configuring supported outbound actions.
+* Fix wave sending errors by checking wave sizes, distribution, and timing.
 
 **Glossary:**
 
@@ -37,6 +39,10 @@ For complete understanding, this information should be combined with the documen
 * For rapid delivery, the audience segment cannot be larger than 30M (hard limit) (CJMCMP-2030-400).
 * The audience composition is not available for the campaign publication in rapid delivery mode (CJMCMP-2041-400).
 * Only one holdout is allowed in a content experiment (CJMCMP-2038-400).
+* All actions in a campaign must use the same target identity namespace (CJMCMP-2086-400).
+* Channel optimization requires at least two enabled outbound actions, with only one enabled action per outbound channel (CJMCMP-2130-400, CJMCMP-2131-400).
+* Wave sending uses between 2 and 10 waves, with at least 30 minutes between wave starts.
+* Wave sizes must be positive, and percentage sizes must total 100% (CJMCMP-2519-400).
 
 **Terminology:**
 
@@ -71,7 +77,7 @@ For complete understanding, this information should be combined with the documen
 * **CJMCMP-2309-400** "The inbound schedule does not match with the campaign schedule": align the schedule of the action with the schedule of the campaign.
 * **CJMCMP-2121-400** "The campaign is not approved": request approval, wait for it, then activate the campaign.
 * **CJMCMP-2052-400** "The draft version has already been created": open the draft version from the campaign list with Open draft version.
-* **CJMCMP-2030-400** "The audience segment cannot be larger than 30M for rapid delivery": select an audience of up to 30M profiles, or turn off rapid delivery.
+* **CJMCMP-2030-400** "The audience segment cannot be larger than 30M for rapid delivery": select an audience of fewer than 30M profiles, or turn off rapid delivery.
 * **CJMCMP-2041-400** "The audience composition is not available for the campaign publication in rapid delivery mode": select an audience that does not come from audience composition, or turn off rapid delivery.
 * **CJMCMP-2019-400** "The experiment treatment is required" and **CJMCMP-2036-400** "At least one experiment treatment is required": select Add treatment to define at least one treatment for the experiment.
 * **CJMCMP-2037-400** "The success metric is required": select a Success metric for the experiment.
@@ -82,6 +88,26 @@ For complete understanding, this information should be combined with the documen
 * **CJMCMP-2012-400** "The campaign already has an experiment": edit the existing experiment instead of creating another one.
 * **CJMCMP-2009-400** "The campaign status doesn't allow to create an experiment": create the experiment while the campaign is in draft.
 * **CJMCMP-2059-400** "The experiment is not allowed": edit the existing experiment, or create the experiment while the campaign is in draft.
+* **CJMCMP-2027-404**: use Select audience in the Audience tab to choose an available audience, then review the campaign again.
+* **CJMCMP-2060-400**: wait for audience evaluation to finish before activation, or select an audience that has already been evaluated.
+* **CJMCMP-2061-403**: ask the administrator to check role permissions and campaign access labels, and grant the missing access.
+* **CJMCMP-2086-400**: select the Identity type in the Audience tab to use across the campaign, then review the actions against that selection.
+* **CJMCMP-2085-400**: open Show folders and select an existing folder.
+* **CJMCMP-2087-400**: for a recurring Action campaign, use Modify campaign to create a new version; for another campaign, duplicate it before editing.
+* **CJMCMP-2127-400**: keep the channel configuration wanted for the action and remove the other configurations.
+* **CJMCMP-2129-400**: choose Manual priority, Customer profile attribute, or AI optimized in Channel optimization.
+* **CJMCMP-2130-400**: use Add action to add another outbound channel, select its configuration, and check that the actions are enabled.
+* **CJMCMP-2131-400**: keep one action per channel, and remove or disable the other actions for that channel.
+* **CJMCMP-2132-400**: replace the unsupported action with native Email, Push, or Mobile message and select its configuration.
+* **CJMCMP-2515-400**: select an active channel rule set in Business rules.
+* **CJMCMP-2517-400**: set at least 30 minutes between wave starts.
+* **CJMCMP-2518-400**: with Schedule each wave, enter a start date and time for every wave in chronological order, after the action starts.
+* **CJMCMP-2519-400**: with Custom distribution, enter a positive size for each wave and make percentage sizes total 100%.
+* **CJMCMP-2520-400**: select Deliver campaign actions in waves, set at least 2 waves, and configure their size and timing.
+* **CJMCMP-2521-400**: choose equal waves, Custom distribution, or Schedule each wave, and complete the settings for that option.
+* **CJMCMP-2522-400**: review each wave size; make percentage sizes total 100%, or check that Numbers sizes cover the intended audience.
+* **CJMCMP-2523-400**: keep between 2 and 10 waves and redistribute the audience.
+* **CJMCMP-2524-400**: review the action schedule alongside the wave start times, then adjust the delivery window so every wave can finish before the action stops.
 
 **Related pages:**
 
@@ -94,6 +120,10 @@ For complete understanding, this information should be combined with the documen
 * For content experiment errors: [Create a content experiment](/help/using/content-management/content-experiment.md)
 * To access and manage campaigns: [Access and manage campaigns](/help/using/campaigns/manage-campaigns.md)
 * For API-triggered campaigns: [Work with API-triggered campaigns](/help/using/campaigns/api-triggered-campaigns.md)
+* For channel optimization: [Channel optimization](/help/using/building-journeys/channel-optimization.md)
+* For wave sizes and timing: [Send using waves](/help/using/delivery/send-using-waves.md)
+* For business rule sets: [Work with rule sets](/help/using/conflict-prioritization/rule-sets.md)
+* For the rapid delivery audience limit: [Create a push notification](/help/using/push/create-push.md)
 
 **Personas:**
 
@@ -107,4 +137,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 8d59c979 -->
+<!-- ai-section-version: 1 | source-hash: 6875c668 -->

@@ -37,6 +37,8 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## December 2026 {#december-2026}
 
+* The **Campaign errors** page now covers campaign versions and folders, channel optimization, business rules, and wave sending, with steps to fix the new error codes. [Read more](../campaigns/campaign-errors.md)
+
 * The **Get started with email**, **Create an email**, and **Get started with email design** pages now describe the email workflow in three steps, the prerequisites, how an email is created in a journey or a campaign, its constraints and limitations, and the parts of an email in a new **Email content model** section. The **Email opt-out management** page now includes a table that compares the three opt-out methods. [Read more](../email/get-started-email.md#email-workflow)
 
 * The **Wait** activity page of Orchestrated campaigns now documents the **Query** type (Limited Availability), which pauses the campaign until data in a table meets a condition, within a timeout. [Read more](../orchestrated/activities/wait.md#query)
