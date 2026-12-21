@@ -41,3 +41,5 @@ Visual fragments, content templates, and email themes each help you reuse someth
 | [Visual fragment](use-visual-fragments.md) | A reusable content block that you can reference in one or more emails, campaigns, journeys, or content templates. | Reuse a prebuilt content block. Fragments are synchronized with the original by default, unless you [break inheritance](use-visual-fragments.md#break-inheritance). |
 | [Content template](use-email-templates.md) | A sample or saved design that you select from the **[!UICONTROL Create your email]** screen. | Start building a new email from an existing design. |
 | [Email theme](apply-email-themes.md) | Reusable styling that you add on top of your email content and fragments. | Apply brand-consistent styling to your emails. This capability is in Limited Availability. |
+
+{{$include /help/_includes/do-not-localize/email/ai-augmented-fragments-templates-themes.md}}

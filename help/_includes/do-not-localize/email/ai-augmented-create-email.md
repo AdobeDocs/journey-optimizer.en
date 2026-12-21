@@ -45,7 +45,9 @@ For complete understanding, this information should be combined with the documen
 
 **Guardrails:**
 
-* The subject line must not include line breaks.
+* The subject line is mandatory and must not include line breaks.
+* The email uses a channel configuration. If that configuration is deleted after you create the message, select another one in the message properties.
+* For optimal delivery, the size of your email should not exceed 100KB (recommended).
 * Errors prevent you from testing or activating the journey/campaign as long as they are not resolved. To be able to test or activate the journey/campaign using the email, you must resolve all error alerts.
 * Marketing-type email messages must include an opt-out link, which is not required for transactional messages.
 * For API-triggered campaigns, the context is generated from the API payload at runtime, so contextual attributes are not available in the personalization editor when defining the email action, and they must be entered manually. The expression path must match the API payload structure exactly, as no check is performed by Journey Optimizer.
@@ -91,6 +93,7 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
+* For an overview of the parts of an email: [Email content model](/help/using/email/get-started-email-design.md)
 * To learn more about the Action activity: [Action activity](/help/using/building-journeys/journey-action.md)
 * To create, configure and publish a journey, or to complete the configuration of your journey and activate it: [Create your first journey](/help/using/building-journeys/journey-gs.md)
 * To complete your journey flow by adding actions or events: [Get started with journey activities](/help/using/building-journeys/about-journey-activities.md)
@@ -132,4 +135,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 37f691d8 -->
+<!-- ai-section-version: 2 | source-hash: 4374887c -->

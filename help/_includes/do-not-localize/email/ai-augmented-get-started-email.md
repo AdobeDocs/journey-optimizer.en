@@ -9,22 +9,32 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to get started with the email channel in Journey Optimizer, where email deliveries can be created in a journey or in a campaign, and links to the pages to create, design, configure, and personalize emails.
+* **TL;DR:** This page explains how to get started with the email channel in Journey Optimizer, where email deliveries can be created in a journey or in a campaign, follows a three-step email workflow (create the email, design the content, check and send), lists what to do before you begin, and links to the pages to create, design, configure, and personalize emails.
 
 **Intents:**
 
 * Send email messages to your customers with Journey Optimizer.
 * Create email deliveries in a journey or in a campaign.
+* Follow the three steps of the email workflow: create the email, design the content, then check and send.
+* Know what to set up before you begin: configure the email channel and choose the email type of the configuration.
 * Find the page to read next to create, design, configure, personalize, or track emails.
 
 **Glossary:**
 
 * **Email Designer** *(product-specific)*: The designer in which you can create, personalize, and preview email messages.
 * **Actions: Email** *(product-specific)*: The right pane used in a journey to create the content for the message, once an Action activity with the Email channel selected is added to the journey and basic settings are defined.
+* **Email workflow** *(product-specific)*: The three steps to send an email. Create the email: add an email action to a journey or campaign, then define its subject line and sender information. Design the content: build the email body in the Email Designer. Check and send: preview your content, then activate the journey or campaign to send the message.
+* **Marketing** and **Transactional** *(product-specific)*: The email types of the configuration. Transactional messages are for non-commercial emails such as order confirmations.
+
+**Guardrails:**
+
+* Marketing messages require user consent and must include an opt-out link.
 
 **Prerequisites and permissions:**
 
 * If this is your first time creating an email, make sure the email channel has been configured.
+* Configure the email channel: delegate your subdomains, create IP pools, and create an email channel configuration.
+* Choose the email type of the configuration: Marketing or Transactional.
 
 **Terminology:**
 
@@ -33,6 +43,8 @@ For complete understanding, this information should be combined with the documen
 
 **FAQ:**
 
+* **What are the steps to send an email?** Create the email, design the content in the Email Designer, then check and send: preview your content and activate the journey or campaign.
+* **What should I do before I begin?** Configure the email channel (delegate your subdomains, create IP pools, and create an email channel configuration), and choose the email type of the configuration: Marketing or Transactional.
 * **Where can email deliveries be created?** In a journey or in a campaign.
 * **How do I create the content of an email in a journey?** Once you added an Action activity with the Email channel selected to your journey, and defined basic settings, use the Actions: Email right pane to create the content for the message.
 * **How do I create an email in a campaign?** Once you created a campaign, select Email as your action and define basic settings.
@@ -42,6 +54,9 @@ For complete understanding, this information should be combined with the documen
 
 **Related pages:**
 
+* For an overview of the parts of an email: [Email content model](/help/using/email/get-started-email-design.md)
+* To check and send your email: [Create an email](/help/using/email/create-email.md)
+* To learn more about email types: [email types](/help/using/email/email-settings.md)
 * To create a journey: [Learn how to create a journey](/help/using/building-journeys/journey-gs.md)
 * To create an action campaign: [an action campaign](/help/using/campaigns/campaign-action.md)
 * To create an API-triggered campaign: [an API-triggered campaign](/help/using/campaigns/api-triggered-campaigns.md)
@@ -71,4 +86,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 11c6cf28 -->
+<!-- ai-section-version: 2 | source-hash: 747718c6 -->

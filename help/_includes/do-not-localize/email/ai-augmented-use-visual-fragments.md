@@ -71,15 +71,16 @@ For complete understanding, this information should be combined with the documen
 * To edit a fragment opened in a new tab: [Manage fragments](/help/using/content-management/manage-fragments.md)
 * For dynamic content: [Learn more about dynamic content](/help/using/personalization/dynamic-content.md)
 * To preview the actual content of a fragment that uses dynamic content: [simulate your email](/help/using/content-management/preview-test.md)
-* To use implicit variables: [Leverage expression fragments](/help/using/personalization/use-expression-fragments.md)
+* To use implicit variables: [Use expression fragments](/help/using/personalization/use-expression-fragments.md)
 * To make a fragment customizable: [Learn how to make a fragment customizable](/help/using/content-management/customizable-fragments.md)
 * For tracking: [Learn more about tracking](/help/using/email/message-tracking.md)
-* To edit a fragment with broken inheritance as any other content component: [Use the Email Designer content components](/help/using/email/content-components.md)
+* To edit a fragment with broken inheritance as any other content component: [Use Email Designer content components](/help/using/email/content-components.md)
 * To lock a fragment: [Create a fragment](/help/using/content-management/create-fragments.md)
+* To compare fragments, templates, and themes: [Choose between fragments, templates, and themes](/help/using/email/fragments-templates-themes.md)
 
 **Personas:**
 
-* **marketer:** Can insert a visual fragment into email or template content by selecting the Fragments icon from the left rail and dragging it into the content. Can override the default value of the editable fields of a customizable fragment inline on the central Email Designer canvas. Can break the inheritance with the original fragment using the unlock icon of the contextual toolbar. The page states that a journey or campaign cannot be activated if a fragment with the Draft status is being used in it. Where: "Use a fragment".
+* **marketer:** Can insert a visual fragment into email or template content by selecting the Fragments icon from the left rail and dragging it into the content. Can override the default value of the editable fields of a customizable fragment inline on the central Email Designer canvas. Can break the inheritance with the original fragment using the unlock icon of the contextual toolbar. The page states that a journey or campaign cannot be activated if a fragment with the Draft status is being used in it. Where: "Add visual fragments to your emails".
 
 **Onboarding:**
 
@@ -88,4 +89,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: a2025ee6 -->
+<!-- ai-section-version: 2 | source-hash: be7ede04 -->

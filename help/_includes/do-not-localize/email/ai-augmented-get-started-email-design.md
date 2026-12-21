@@ -9,15 +9,18 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to access the Email Designer, the key steps to design email content, and the email design best practices and known rendering limitations to keep in mind.
+* **TL;DR:** This page explains how to access the Email Designer, the email content model, the key steps to design email content, and the email design best practices and known rendering limitations to keep in mind.
 
 **Intents:**
 
+* Know where designing content fits in the email workflow: it is the second step, after you create the email in a journey or a campaign and before you check and send it.
+* Understand the email content model: subject line, sender information, body content, personalization, and templates and fragments.
 * Access the Email Designer by going through the Edit content screen from the journey or campaign configuration screen.
 * Design an email from scratch, by coding or pasting raw HTML, by importing existing HTML content from a file or a .zip folder, by converting image designs to HTML templates, or by selecting an existing content from a list of built-in or custom templates.
 * Enrich emails with Adobe Experience Manager Assets Essentials and Adobe Stock photos, and create personalized and dynamic messages based on profile attributes.
 * Verify email content with automated content checks before sending, and validate content quality to identify potential issues with readability, content cohesiveness, and effectiveness.
 * Export email content to save on your computer a zip file that includes your HTML and assets.
+* Check and send your email once your content is ready.
 * Design emails that render consistently, including when recipients forward them or open them in Gmail Web, Outlook Web or Outlook.
 
 **Glossary:**
@@ -27,9 +30,17 @@ For complete understanding, this information should be combined with the documen
 * **Email alerts** *(product-specific)*: Alerts that the system displays as it checks key settings while you design: warnings (recommendations and best practices) and errors (blocking issues that prevent testing or activation).
 * **Content quality validation** *(product-specific)*: Validation of the content quality that identifies potential issues with readability, content cohesiveness, and effectiveness.
 * **Image to HTML converter** *(product-specific)*: The AI-powered converter that transforms static images into editable email templates.
+* **Email content model** *(product-specific)*: The parts of an email in Adobe Journey Optimizer: a subject line, sender information, and body content, plus personalization and templates and fragments.
+* **Subject line**: The text displayed as the subject of the email.
+* **Sender information**: The sender name and email address shown to recipients. These values come from the email configuration you select.
+* **Body content**: The message recipients receive, including text, images, links, and other content you add in the Email Designer.
+* **Personalization**: Dynamic values or content that adapt supported parts of the email for each recipient.
+* **Templates and fragments**: Reusable starting designs and content blocks that help you create and maintain email content.
 
 **Guardrails:**
 
+* A subject line is required and cannot contain line breaks.
+* Templates and fragments are optional authoring tools, not required elements of every email.
 * Recipients may forward emails, which can sometimes cause issues with the email's rendering, particularly when using CSS classes that may not be supported by the email provider used for forwarding (for example, the "is-desktop-hidden" CSS class used to hide an image on mobile devices).
 * Email rendering may differ when recipients open Gmail or Outlook via a mobile web browser (for example, Chrome on a phone): the browser renders the full desktop webmail UI first, placing the email two layers deep, beyond the reach of any responsive CSS or media queries. This is a known limitation of mobile webmail environments and is not specific to Journey Optimizer.
 * When Gmail is opened via a mobile web browser, Gmail Web additionally strips CSS `<style>` blocks and wraps email content in its own `<div>`, which can override your styles and create alignment conflicts.
@@ -46,6 +57,9 @@ For complete understanding, this information should be combined with the documen
 
 **FAQ:**
 
+* **What are the parts of an email?** A subject line, sender information, and body content. You can also personalize supported content and use templates or fragments.
+* **Can I change the sender information for an email?** The sender information comes from the email configuration you select. You can override the sender name and the email prefix at the email action level.
+* **What comes after designing the content?** Check and send your email.
 * **What must I do before I can access the Email Designer?** You must first create an email in a journey or a campaign.
 * **How can I design my email in the Email Designer?** You can design it from scratch, code or paste raw HTML, import existing HTML content from a file or a .zip folder, convert image designs to HTML templates, or select an existing content from a list of built-in or custom templates.
 * **How can I code my own email content?** You can code or paste raw HTML directly in the Email Designer. In a campaign, you can also select the Code Editor button from the Edit content screen.
@@ -77,23 +91,25 @@ For complete understanding, this information should be combined with the documen
 **Related pages:**
 
 * To create an email in a journey or a campaign and define its content from the Edit content screen: [create an email](/help/using/email/create-email.md)
-* To design your email content from scratch: [Design content from scratch with the Email Designer](/help/using/email/content-from-scratch.md)
-* To enrich emails with assets and build and manage your own assets database: [Adobe Experience Manager Assets](/help/using/integrations/assets.md)
+* To override the sender name and the email prefix at the email action level: [create an email](/help/using/email/create-email.md)
+* To check and send your email: [create an email](/help/using/email/create-email.md)
+* To design your email content from scratch: [Design content from scratch in Journey Optimizer](/help/using/email/content-from-scratch.md)
+* To enrich emails with assets and build and manage your own assets database: [Use Assets in Journey Optimizer](/help/using/integrations/assets.md)
 * To find Adobe Stock photos for your email content: [Work with Adobe Stock images](/help/using/integrations/stock.md)
 * To create personalized messages based on profile attributes: [personalization](/help/using/personalization/personalize.md)
 * To create dynamic messages: [dynamic content](/help/using/personalization/get-started-dynamic-content.md)
-* To code your own content: [Code your own content](/help/using/email/code-content.md)
+* To code your own content: [Code your own email content](/help/using/email/code-content.md)
 * To import an email content from a file or a .zip folder: [Import your email content](/help/using/email/existing-content.md)
 * To transform static images into editable email templates: [Convert images to email content templates](/help/using/content-management/image-to-html.md)
-* To work with email templates: [Use email templates](/help/using/email/use-email-templates.md)
-* To verify your email content with automated content checks: [Content check in the Email Designer](/help/using/email/content-check.md)
+* To work with email templates: [Work with email templates](/help/using/email/use-email-templates.md)
+* To verify your email content with automated content checks: [Content checks in the Email Designer](/help/using/email/content-check.md)
 * To validate content quality: [Learn more about content quality validation](/help/using/content-management/brands-score.md)
 * To follow the guidelines for building accessible content with the Email Designer: [Design accessible content](/help/using/email/accessible-content.md)
 * For guardrails specific to the Advanced HTML editor: [Advanced HTML editor](/help/using/email/email-expert-mode.md)
 * For dark mode guardrails and design considerations, including media queries and Outlook.com-specific image swap techniques: [Dark mode](/help/using/email/dark-mode.md)
 * For guardrails specific to the Enhanced email authoring experience: [Enhanced email authoring experience](/help/using/email/apply-email-themes.md)
 * For guardrails specific to custom CSS with imported content: [Custom CSS with imported content](/help/using/email/custom-css.md)
-* To save an image with personalized URLs and its width for reuse: [visual fragment](/help/using/email/use-visual-fragments.md)
+* To avoid repeating the step of setting the width of images with personalized URLs: [visual fragment](/help/using/email/use-visual-fragments.md)
 
 **Personas:**
 
@@ -103,8 +119,9 @@ For complete understanding, this information should be combined with the documen
 
 * **Level:** Beginner, Intermediate
 * **First minimal step:** From the journey or campaign configuration screen, go through the Edit content screen to access the Email Designer.
+* **Next:** Once your content is ready, to check and send your email: [create an email](/help/using/email/create-email.md)
 * **Previous:** To access the Email Designer, an email must first be created in a journey or a campaign: [create an email](/help/using/email/create-email.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 66756ae0 -->
+<!-- ai-section-version: 2 | source-hash: 33c6959d -->

@@ -19,6 +19,7 @@ For complete understanding, this information should be combined with the documen
 * Implement the Subscription API call so that recipients who submit their choice from an external landing page are opted out.
 * Check in Experience Platform, in the Attributes tab of a profile, that the value for choice has changed to no.
 * Understand the sequence of events of the landing page opt-out flow.
+* Compare the three opt-out methods (one-click unsubscribe URL in the email header, one-click opt-out link in the email content, two-step opt-out through a landing page) and where each one is set.
 
 **Glossary:**
 
@@ -27,6 +28,7 @@ For complete understanding, this information should be combined with the documen
 * **One click Opt-out** *(product-specific)*: The type of link to select to insert a one-click opt-out link into the email content. You enter the URL of the landing page where the user is redirected once unsubscribed, which confirms that opting out was successful.
 * **Channel (opt-out level)** *(product-specific)*: The opt-out applies to future messages sent to the profile's target (email address) for the current channel. If several targets are associated with a profile, the opt-out applies to all targets (email addresses) in the profile for that channel.
 * **Identity (opt-out level)** *(product-specific)*: The opt-out applies to future messages sent to the specific target (email address) being used for the current message.
+* **Compare opt-out methods** *(product-specific)*: A table on the page that compares the three methods. One-click unsubscribe URL in the email header: recipients opt out with a single click from a link or button displayed next to the sender information; set with the Enable List-Unsubscribe option in the channel configuration. One-click opt-out link in the email content: recipients opt out with one click from a link in the email body, then land on a confirmation page of your choice; set with the One click Opt-out link type in the Email Designer. Two-step opt-out through a landing page: recipients click the opt-out link, then confirm their unsubscription on a landing page that you create and publish; set with an unsubscription link in your message that points to your landing page.
 * **Two-step opt-out**: The standard opt-out mechanism. The subscriber clicks the opt-out link in an email, then is redirected to an opt-out landing page to confirm their unsubscription.
 * **Subscription API call** *(product-specific)*: A POST call implemented through Adobe Developer to update the corresponding profiles' preferences when recipients submit their choice from an external landing page. Endpoint: `https://platform.adobe.io/journey/imp/consent/preferences`.
 * **params**: Query parameter of the Subscription API call that contains the encrypted payload. It is included into the third-party landing page URL sent to the recipient.
@@ -42,7 +44,7 @@ For complete understanding, this information should be combined with the documen
 
 **Prerequisites and permissions:**
 
-* To set up a two-step opt-out mechanism, you must create your own unsubscription landing pages, and you must create and publish an opt-out landing page.
+* To set up a two-step opt-out mechanism, you must create your own unsubscription landing pages: you must create and publish an opt-out landing page, and add an unsubscription link in your email messages with a link to the landing page.
 * The first landing page is linked from your message and must contain a call-to-action button. A confirmation message should display when the user clicks the button.
 * With an external landing page, you must implement the Subscription API call so that the information is sent to Adobe Journey Optimizer when a recipient has unsubscribed.
 * Header requirements of the Subscription API call: x-api-key, x-gw-ims-org-id, x-sandbox-name, and authorization (user token from your technical account).
@@ -50,9 +52,9 @@ For complete understanding, this information should be combined with the documen
 **Terminology:**
 
 * Canonical name: Adobe Journey Optimizer — Acronym: AJO — variants: Journey Optimizer
-* Canonical name: Adobe Experience Platform — Acronym: AEP — variants: Experience Platform, Platform
+* Canonical name: Adobe Experience Platform — Acronym: AEP — variants: Experience Platform
 * Canonical name: Opt-out link — variants: unsubscribe link, unsubscription link
-* Canonical name: List-Unsubscribe — variants: List unsubscribe, Enable List-Unsubscribe
+* Canonical name: List-Unsubscribe — variants: List unsubscribe
 
 **FAQ:**
 
@@ -83,7 +85,7 @@ For complete understanding, this information should be combined with the documen
 
 **Personas:**
 
-* **marketer:** Can insert a link of type One click Opt-out into the email content and select the Channel or Identity opt-out level. Can add a link of type Landing page and select an opt-out landing page, or select External Opt-out/Unsubscription for an external landing page. The page states that all marketing messages must include an opt-out link. Where: "Intents".
+* **marketer:** Can insert a link of type One click Opt-out into the email content and select the Channel or Identity opt-out level. Can add a link of type Landing page and select an opt-out landing page, or select External Opt-out/Unsubscription for an external landing page. The page states that all marketing messages must include an opt-out link. Where: "Email opt-out management".
 
 **Onboarding:**
 
@@ -93,4 +95,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 100a889a -->
+<!-- ai-section-version: 2 | source-hash: 8d1f0d83 -->
