@@ -37,6 +37,8 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## December 2026 {#december-2026}
 
+* The **Get started with the Optimize activity** page now explains how optimizing the path of a journey differs from optimizing the content of a message, and shows how each method of the **Optimize** activity routes a profile, in two new diagrams. [Read more](../building-journeys/optimize.md#journey-path)
+
 * The diagram of the **Get started with content optimization** page has been redrawn. It now shows how targeting, experimentation, and the combination of both assign content to each profile. [Read more](../content-management/gs-message-optimization.md#targeting-vs-experimentation)
 
 * The **Email opt-out management** page now includes a diagram of the two-step opt-out flow. It shows that clicking the unsubscribe link only opens the landing page, and that submitting the form completes the unsubscription. The **Landing page use cases** page also includes a diagram of the opt-out landing page, from the unsubscribe link in the email to the confirmation subpage and the profile update, and the **Create a landing page** page a diagram of where recipients go after the primary page. [Read more](../email/email-opt-out.md#send-message-unsubscribe-link)

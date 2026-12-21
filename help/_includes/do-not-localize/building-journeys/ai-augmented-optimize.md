@@ -18,6 +18,7 @@ For complete understanding, this information should be combined with the documen
 * Define targeting rules to route specific audience segments or profile attributes down separate paths
 * Apply conditional logic (if/then) using the Conditions method within the Optimize activity
 * Migrate existing journeys that used the Condition activity to the new Optimize activity
+* Choose between optimizing the path of a journey with the Optimize activity and optimizing the content of a message with content optimization
 
 **Glossary:**
 
@@ -44,6 +45,8 @@ For complete understanding, this information should be combined with the documen
 * **Q: What are the three methods available in the Optimize activity?** — Path experimentation (random A/B splits to find the best-performing path), Path targeting (rule-based routing by audience or profile attributes), and Conditions (if/then conditional logic equivalent to the former Condition activity).
 * **Q: How does path experimentation differ from path targeting?** — Path experimentation randomly splits profiles to test and compare path performance against success metrics; path targeting routes specific audiences or profile types down designated paths based on defined criteria.
 * **Q: What is a journey path?** — A path is a sequence within a journey that can include a combination of communications, wait periods, and message counts; profiles are evaluated and routed to the appropriate path by the Optimize activity criteria.
+* **Q: What is the difference between the Optimize activity and content optimization?** — The Optimize activity optimizes the path that profiles follow in a journey: the sequence of communications, the time between them and their number. Content optimization optimizes the content of a message, such as its subject line or offer, using targeting, experimentation, or both, in the Optimization section of a campaign or of a journey action.
+* **Q: How does each Optimize method route a profile?** — With an experiment, a profile is assigned to a path at random, following the split, and an optional holdout enters no path. With a targeting rule, it takes the path of the first rule it qualifies for, in the order of the rules; if no rule qualifies, it takes the fallback path when enabled, otherwise it exits the journey. With conditions, it takes the first eligible path, from top to bottom, when several conditions are added.
 
 **Personas:**
 

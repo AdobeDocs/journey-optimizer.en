@@ -71,6 +71,10 @@ A journey **path** can consist of any of the following: sequencing of communicat
 
 For example, one path could contain one email, another could contain two Mobile messages, and a third could contain an email, a Wait node of two hours, and then a Mobile message.
 
+The **[!UICONTROL Optimize]** activity optimizes the path that profiles follow in a journey. To optimize the content of a message instead, such as its subject line or offer, use the **[!UICONTROL Optimization]** section of a campaign or of a journey action. Learn more in [Get started with content optimization](../content-management/gs-message-optimization.md).
+
+![Where to optimize: the path of a journey or the content of a message](assets/journey-optimize-path-or-content.png)
+
 ## Three ways to optimize your journeys {#optimization-methods}
 
 Through the **Optimize** activity, you can perform the following actions on your journey paths:
@@ -84,6 +88,10 @@ Through the **Optimize** activity, you can perform the following actions on your
 ## How it works {#how-it-works}
 
 Once the journey is live, profiles are evaluated against the defined criteria, and based on matching criteria, they are sent down the appropriate path from the journey.
+
+How a profile is routed depends on the method:
+
+![How the Experiment, Targeting rule and Condition methods route profiles](assets/journey-optimize-routing.png)
 
 ## Next steps {#next-steps}
 
