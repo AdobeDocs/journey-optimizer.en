@@ -296,6 +296,8 @@ To configure the journey:
 
 ### Deduplication behavior {#external-dedup}
 
+An audience activated with Express Activation does not need a matching profile record in Profile Service for its records to enter the journey.
+
 When an audience has Express Activation enabled (set automatically for Federated Audience Composition; must be set explicitly in the API payload for other external audiences, such as CSV), Journey Optimizer handles deduplication based on how the journey is configured:
 
 | Scenario | Example audience rows | Behavior |
