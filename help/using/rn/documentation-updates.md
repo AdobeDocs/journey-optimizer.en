@@ -37,6 +37,20 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## December 2026 {#december-2026}
 
+* The **Get started with email**, **Create an email**, and **Get started with email design** pages now describe the email workflow in three steps, the prerequisites, how an email is created in a journey or a campaign, its constraints and limitations, and the parts of an email in a new **Email content model** section. The **Email opt-out management** page now includes a table that compares the three opt-out methods. [Read more](../email/get-started-email.md#email-workflow)
+
+* The **Wait** activity page of Orchestrated campaigns now documents the **Query** type (Limited Availability), which pauses the campaign until data in a table meets a condition, within a timeout. [Read more](../orchestrated/activities/wait.md#query)
+
+* The **Build audience** page of Orchestrated campaigns now documents extended data enrichment (Limited Availability). You can add enrichment data to the audience, group the results with aggregate functions, and use a **Build audience** activity after another activity to filter its inbound population. [Read more](../orchestrated/activities/build-audience.md#extended-data-enrichment)
+
+* The **Work with Adobe Experience Manager Content Fragments** and **Considerations and troubleshooting** pages now list more prerequisites and troubleshooting cases: an uppercase organization ID in the tag name, published Content Fragment models, access to every repository that your content uses, the same Healthcare Shield setup on both sides, and Dispatcher rewrite rules that must not rewrite Content Fragment API requests. [Read more](../integrations/aem-fragments-limitations.md)
+
+* The **Use supplemental identifiers in journeys** page now explains Express Activation, which activates every record of an external audience independently, without a matching profile record in Profile Service. [Read more](../building-journeys/supplemental-identifier.md)
+
+* The **Configure and track your journey metrics** page now includes the **Indirect clicks** metric, which counts clicks on journey messages or other downstream actions after a profile is exposed to a path experiment, and lists it among the metrics available when your dataset is not configured. [Read more](../building-journeys/success-metrics.md)
+
+* The **Simulate your journey** page now states that **Simulation** is available in production sandboxes only, and that you use **Test mode** in non-production sandboxes. [Read more](../building-journeys/simulate-journey.md)
+
 * The **Code-based implementation methods samples** page now explains that display events require both `eventType` and `propositionEventType`, and that tokens are optional in display events. Both display examples now include `propositionEventType`. [Read more](../code-based/code-based-implementation-samples.md#client-side-how)
 
 * The **Decisioning guardrails & limitations** page now explains that the limit of 100 custom attributes applies per sandbox, includes deprecated fields, and is enforced when the decision policy is built. [Read more](../experience-decisioning/decisioning-guardrails.md#others)
