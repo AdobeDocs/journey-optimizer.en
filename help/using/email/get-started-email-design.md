@@ -51,6 +51,8 @@ topic_v2:
 
 To access the Email Designer and start designing your email content, you must first [create an email](create-email.md) in a journey or a campaign.
 
+Designing your content is the second step of the email workflow: you [create the email](create-email.md) in a journey or a campaign, design its content in the Email Designer, then [check and send it](create-email.md#check-and-send-your-email).
+
 You can then use [!DNL Journey Optimizer] **email design capabilities** to import existing content or start building responsive emails from scratch. [Learn more](content-from-scratch.md)
 
 The Email Designer also enables you to:
@@ -62,6 +64,16 @@ The Email Designer also enables you to:
 * Enhance customers' experience by creating personalized and dynamic messages based on their profile attributes. Learn more about [personalization](../personalization/personalize.md) and [dynamic content](../personalization/get-started-dynamic-content.md).
 
 ➡️ [Discover this feature in video](#video)
+
+## Email content model {#email-content-model}
+
+An email in Adobe Journey Optimizer has a subject line, sender information, and body content. You can personalize supported content and use templates or fragments to help build and reuse it.
+
+* **Subject line** — The text displayed as the email’s subject. A subject line is required and cannot contain line breaks.
+* **Sender information** — The sender name and email address shown to recipients. These values come from the email configuration you select. You can override the sender name and the email prefix at the email action level. [Learn more](create-email.md#override-email-channel-configuration)
+* **Body content** — The message recipients receive, including text, images, links, and other content you add in the Email Designer.
+* **Personalization** — Dynamic values or content that adapt supported parts of the email for each recipient.
+* **Templates and fragments** — Reusable starting designs and content blocks that help you create and maintain email content. They are optional authoring tools, not required elements of every email.
 
 ## Key steps to create email content {#key-steps}
 
@@ -104,6 +116,8 @@ Once you have created an email, you can start designing your email content.
 1. Finally, you can export your content for validation or for later use. Click **[!UICONTROL Export HTML]** to save on your computer a zip file which will include your HTML and assets.
 
    ![Export HTML option in the More menu of the Email Designer](assets/email_designer_export.png)
+
+Once your content is ready, [check and send your email](create-email.md#check-and-send-your-email).
 
 ## Email design best practices {#best-practices}
 

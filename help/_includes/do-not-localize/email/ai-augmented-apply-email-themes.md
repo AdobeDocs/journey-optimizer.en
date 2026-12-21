@@ -88,10 +88,11 @@ For complete understanding, this information should be combined with the documen
 * To edit the email body: [edit the email body](/help/using/email/get-started-email-design.md)
 * To start from a built-in template, which applies its own default theme: [email template](/help/using/email/use-email-templates.md)
 * To design a new content from scratch with Use Themes: [new content from scratch](/help/using/email/content-from-scratch.md)
+* To compare fragments, templates, and themes: [Choose between fragments, templates, and themes](/help/using/email/fragments-templates-themes.md)
 
 **Personas:**
 
-* **marketer:** Can create a theme from a content template, with color variants, dark mode, text settings and spacing, and save it in the My themes tab. Can apply an Adobe theme or a custom theme to an email or a content template, and switch between its color variants. Can unlock a component style, create a fragment compatible with themes, and generate a theme from the content of a template. The page states that you can select up to five compatible themes for a fragment. Where: "Apply themes to an email content".
+* **marketer:** Can create a theme from a content template, with color variants, dark mode, text settings and spacing, and save it in the My themes tab. Can apply an Adobe theme or a custom theme to an email or a content template, and switch between its color variants. Can unlock a component style, create a fragment compatible with themes, and generate a theme from the content of a template. The page states that you can select up to five compatible themes for a fragment. Where: "Apply themes to your email content".
 
 **Onboarding:**
 
@@ -102,4 +103,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: 195e9844 -->
+<!-- ai-section-version: 2 | source-hash: a207e382 -->

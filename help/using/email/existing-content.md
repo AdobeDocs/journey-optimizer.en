@@ -54,6 +54,8 @@ level_v2:
 >
 >If you have image designs (JPEG or PNG) instead of HTML files, you can use the [image to HTML converter](../content-management/image-to-html.md) to automatically convert them into editable HTML email templates using AI.
 
+Imported content opens in **[!UICONTROL Compatibility mode]**, in which you can only personalize your text, add links, or include assets. To use the Email Designer content components, convert your content with the **[!UICONTROL HTML converter]**.
+
 To import a file containing HTML content, follow the steps below:
 
 1. From the Email Designer home page, select **[!UICONTROL Import HTML]**.

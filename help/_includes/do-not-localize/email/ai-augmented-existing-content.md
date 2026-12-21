@@ -21,7 +21,8 @@ For complete understanding, this information should be combined with the documen
 
 **Glossary:**
 
-* **Compatibility mode** *(product-specific)*: The mode your content is in once the HTML content is uploaded. In this mode, you can only personalize your text, add links, or include assets to your content.
+* **Compatibility mode** *(product-specific)*: The mode in which imported content opens, once the HTML content is uploaded. In this mode, you can only personalize your text, add links, or include assets to your content.
+* **HTML converter** *(product-specific)*: The tab of the Email Designer where you select Convert on imported content. To use the Email Designer content components, you convert your content with the HTML converter.
 
 **Guardrails:**
 
@@ -57,4 +58,4 @@ For complete understanding, this information should be combined with the documen
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: fb2f4d23 -->
+<!-- ai-section-version: 2 | source-hash: f9ff60dc -->

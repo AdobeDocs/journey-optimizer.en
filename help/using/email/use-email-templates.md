@@ -47,7 +47,7 @@ level_v2:
 >title="Build content from a template"
 >abstract="To start creating your email content, select either an out-of-the-box template or a custom existing template - created from scratch or saved as template from a previous email."
 
-From the **[!UICONTROL Create your email]** screen, use the **[!UICONTROL Select design template]** section to start building your content from a template.
+From the **[!UICONTROL Create your email]** screen, use the **[!UICONTROL Select design template]** section to start building your content from a template. To compare fragments, templates, and themes, see [Choose between fragments, templates, and themes](fragments-templates-themes.md).
 
 ![Select design template section with the Sample templates tab](assets/email_designer-templates.png)
 

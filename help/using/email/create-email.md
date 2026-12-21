@@ -56,6 +56,18 @@ topic_v2:
 >additional-url="https://experienceleague.adobe.com/en/courses/ajo-ai-powered-on-brand-content-creation-for-marketers" text="Take the AI content course"
 
 
+## How it works {#how-it-works}
+
+You create an email by adding an **[!UICONTROL Email]** action to a [journey](../building-journeys/journey-gs.md) or a [campaign](../campaigns/create-campaign.md). You then define the email content, which includes the subject line, the sender information, and the email body. While you work, alerts tell you which settings are missing. Once all error alerts are resolved, you can test the email and activate the journey or campaign to send the message.
+
+## Constraints and limitations {#constraints}
+
+* The subject line is mandatory and must not include line breaks.
+* You must resolve all error alerts to test or activate the journey or campaign. [Learn more about alerts](#check-email-alerts)
+* The email uses a channel configuration. If that configuration is deleted after you create the message, select another one in the message properties.
+* For optimal delivery, the size of your email should not exceed 100KB. [Learn how to optimize the HTML size](#optimize-html-size)
+* Marketing emails must include an opt-out link, which is not required for transactional messages. [Learn more about opt-out](email-opt-out.md)
+
 ## Add an email action {#email-action}
 
 >[!CONTEXTUALHELP]
@@ -174,7 +186,7 @@ The configured value displays under each override field. To keep the configured 
 >title="Configure email content"
 >abstract="Create the content of your email. Define its subject, then leverage the Email Designer to build and personalize the body of the email."
 
-After adding the email action to your journey or campaign, you need to define the email content including the subject line, sender information, and email body using the Email Designer. Follow these steps:
+After adding the email action to your journey or campaign, you need to define the email content including the subject line, sender information, and email body using the Email Designer. For an overview of the parts of an email, see [Email content model](get-started-email-design.md#email-content-model). Follow these steps:
 
 1. From the journey or campaign configuration screen, click the **[!UICONTROL Edit content]** button to configure the email content. [Learn more](get-started-email-design.md)
 
