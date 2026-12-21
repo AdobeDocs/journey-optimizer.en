@@ -67,6 +67,19 @@ Email deliveries can be created:
 >
 >If this is your first time creating an email, make sure the email channel has been configured. [Learn more](email-settings.md)
 
+## Email workflow {#email-workflow}
+
+Sending an email follows three steps:
+
+1. [Create the email](create-email.md): add an email action to a journey or campaign, then define its subject line and sender information.
+1. [Design the content](get-started-email-design.md): build the email body in the Email Designer.
+1. [Check and send](create-email.md#check-and-send-your-email): preview your content, then activate the journey or campaign to send the message.
+
+## Before you begin {#before-you-begin}
+
+* Configure the email channel: delegate your subdomains, create IP pools, and create an email channel configuration. [Learn more](get-started-email-config.md)
+* Choose the email type of the configuration: **Marketing** messages require user consent and must include an opt-out link, while **Transactional** messages are for non-commercial emails such as order confirmations. [Learn more about email types](email-settings.md#email-type) | [Learn more about opt-out](email-opt-out.md)
+
 <table style="table-layout:fixed"><tr style="border: 0;">
 <td>
 <a href="create-email.md">
