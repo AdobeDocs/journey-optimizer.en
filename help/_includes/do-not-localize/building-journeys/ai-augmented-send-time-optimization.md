@@ -34,6 +34,7 @@ For complete understanding, this information should be combined with the documen
 * Send-Time Optimization is available for the Email and Push channels (selected in an Action activity) within journeys, and for the Wait activity; it is not currently available for messages sent through campaigns or for other action types.
 * The organization should use the Email channel for a minimum of 30 days before using Send-Time Optimization within Email, and the Push channel for a minimum of 30 days before using it within Push; an organization that has already used the Email and/or Push channels for at least 30 days does not need to wait longer once the feature is enabled by Adobe.
 * Do not use Send-Time Optimization for urgent or time-sensitive operational messages (e.g., order confirmations, password resets, flight gate changes).
+* Send-Time Optimization has no visibility into quiet hours rules: a Send-Time Optimization Wait activity can select an optimal time that falls inside a quiet-hours window for a downstream channel action, and the conflict only surfaces when the message is sent.
 * Maximum wait time range is 2–100 hours; recommended range is 6–24 hours for best results.
 * Model scores are stored in profile attributes at `_experience.intelligentServices.journeyAI.sendTimeOptimization` and are not human-readable.
 * Models are trained weekly initially, then retrained and rescored monthly after 16 weeks.
