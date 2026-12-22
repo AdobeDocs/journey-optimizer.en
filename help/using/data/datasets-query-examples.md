@@ -83,7 +83,7 @@ This message does not necessarily mean the dataset failed to provision. Before c
 
 >[!NOTE]
 >
->The **CJM Consent Service Dataset** and **CJM Push Profile Dataset** are system datasets used by Journey Optimizer for consent and push profile data. They are not available as queryable tables in Query Service, so a query for either dataset can return **Table not provisioned for dataset**. This is expected and does not indicate a provisioning failure.
+>The **CJM Consent Service Dataset** and **CJM Push Profile Dataset** are system datasets used by Journey Optimizer for consent and push profile data. They are not available as queryable tables in Query Service, so a query for either dataset can return **Table not provisioned for dataset**. This is expected and does not indicate a provisioning failure. To analyze push delivery and interactions, use the [Message Feedback Event Dataset](#message-feedback-event-dataset) and the [Push Tracking Experience Event Dataset](#push-tracking-experience-event-dataset).
 
 If the dataset should contain data and the table remains unavailable, collect the sandbox name, dataset name, query ID, and timestamp before contacting Adobe Support.
 
