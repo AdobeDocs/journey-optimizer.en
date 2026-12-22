@@ -242,7 +242,7 @@ For the full payload structure, field descriptions, and configuration guardrails
 
 You can define the payload parameter as detailed below:
 
-1. In the **[!UICONTROL Request]** section, paste an example of the JSON payload to send to the external service. This field is optional and only available for POST and PUT calling methods. 
+1. In the **[!UICONTROL Request]** section, paste an example of the JSON payload to send to the external service. This field is optional and only available for POST and PUT calling methods. For an example showing how the sample becomes Constant and Variable fields, see [Configure a request payload: example](#json-examples).
 
     Enable the **[!UICONTROL Allow NULL values]** option to keep Null values in the external call. Note that sending arrays of int, string, etc. with Null values within is not fully supported. For example, the following array of integers `[1, null, 2, 3]` is sent as `[1, 2, 3]` even if this option is checked. In addition to that, if such an array is null, it is sent as an empty array.
 
