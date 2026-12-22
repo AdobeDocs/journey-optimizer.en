@@ -94,6 +94,8 @@ You can configure three types of events: **Unitary events**, **Business events**
 
 **Example:** A customer adds items to their cart and closes the browser. A cart-abandoned event fires, the profile enters the journey in real time, and receives a recovery email one hour later.
 
+Conditions in the journey can use the context of the event that triggered it. To base a condition on earlier behavior, for example a customer who viewed onboarding but has not registered, build an audience or a computed attribute upstream. [Learn more about experience events in journeys](../building-journeys/exp-event-lookup.md)
+
 >[!NOTE]
 >
 >Unitary journeys include a reentrance guardrail: by default, a profile cannot reenter the same journey for 5 minutes after it entered it. This default is the **[!UICONTROL Reentrance wait period]** of the journey, which you can change. For example, if an event triggers a journey at 12:01 for a profile and another arrives at 12:03, the journey does not restart for that profile. [Learn more about reentrance](../building-journeys/entry-management.md)
