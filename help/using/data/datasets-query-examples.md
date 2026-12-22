@@ -538,15 +538,15 @@ The related schema is the AJO Entity Record Schema. For field names and paths, s
 
 This dataset gives you access to marketer defined metadata which allows you to get better reporting insights when Journey Optimizer datasets are exported out for reporting visualization in external tools. This is achieved using the messageID attribute which helps stitch various datasets such as Message Feedback Dataset and Experience Event Tracking Datasets to get details of a message delivery from sending to tracking at a profile level.
 
-The Entity Dataset is a metadata dataset, not a send or delivery log. It does not record delivery status or interaction timestamps. Use the Message Feedback Event Dataset or the Tracking Experience Event Datasets for delivery and interaction analysis.
+The Entity Dataset is a metadata dataset, not a send or delivery log. It does not record per-send delivery or interaction events. Use the Message Feedback Event Dataset or the Tracking Experience Event Datasets for delivery and interaction analysis.
 
 **Important notes**
 
-* An entry for a message is created only after the journey or campaign is published, and only if the journey contains an action activity that sends a message.
+* An entry for a message is created after the journey or campaign is published. For journeys, message-related metadata requires an action activity that sends a message.
 
 * You may see the entry 30 minutes after the publication of the campaign/journey.
 
-* If a journey is renamed, entries created before the rename keep the original journey name. This is expected and is not a duplicate-record issue. To reconcile records, use `journeyVersionID` or `journeyActionID` instead of the journey name.
+* Records from earlier publications can retain the previous journey name after a rename. The Entity Dataset can contain multiple rows for a message publication, so do not use the journey name as a unique identifier. Use the relevant technical identifiers and deduplicate records according to your reporting grain.
 
 * `lastModifiedAt` is the time the message metadata was last modified. It is not the send or delivery time.
 
