@@ -54,6 +54,7 @@ For complete understanding, this information should be combined with the documen
 
 * To set up and publish your brand before assessing the brand alignment score: [your brand is set up and published](/help/using/content-management/brands.md)
 * To create the email campaign whose content you evaluate: [email campaign](/help/using/campaigns/create-campaign.md)
+* To check content for brand voice, editorial quality, accessibility, and compliance with the Check Content Readiness skill: [Coworker for content management](/help/using/content-management/content-management-coworker-skills.md)
 
 **Personas:**
 

@@ -82,6 +82,7 @@ For complete understanding, this information should be combined with the documen
 * To prepare an email or push campaign: [Review and activate an Action campaign](/help/using/campaigns/review-activate-campaign.md)
 * To configure a push notification campaign: [Configure a push notification](/help/using/push/create-push.md)
 * To personalize a push notification: [Design a push notification](/help/using/push/design-push.md)
+* To plan, generate, review, and save on-brand content across channels with the Orchestrate Content Authoring skill: [Coworker for content management](/help/using/content-management/content-management-coworker-skills.md)
 
 **Personas:**
 

@@ -113,6 +113,7 @@ For complete understanding, this information should be combined with the documen
 * To design campaign content: [Campaign content](/help/using/campaigns/campaign-content.md)
 * To select the campaign audience: [Campaign audience](/help/using/campaigns/campaign-audience.md)
 * To schedule a campaign: [Campaign schedule](/help/using/campaigns/campaign-schedule.md)
+* To list, search, filter, and count your Orchestrated campaigns with the Orchestrated Campaign Workflow skill: [Coworker for campaigns](/help/using/campaigns/campaigns-coworker-skills.md#orchestrated-campaign-workflow)
 
 **Personas:**
 

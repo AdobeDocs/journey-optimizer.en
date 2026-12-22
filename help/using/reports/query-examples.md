@@ -939,6 +939,16 @@ It returns the overall metrics for a given journey version, regardless of the jo
 
 +++
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also get the end-to-end timeline of a Read Audience journey batch with the **Journey Execution Timeline** skill.
+
+Try this prompt: *Show me the audience export, journey execution, and delivery timelines for [Journey Name] by batch.*
+
+[Explore Coworker skills for journeys](../building-journeys/journeys-coworker-skills.md#journey-execution-timeline)
+
+>[!ENDSHADEBOX]
+
 ## Queries related to Audience Qualification {#segment-qualification-queries}
 
 +++Profile discarded because of a different audience realization than the one configured

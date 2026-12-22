@@ -106,7 +106,7 @@ For complete understanding, this information should be combined with the documen
 * **First minimal step:** Select Validate in the journey header and resolve any errors in the Alerts panel before entering Simulation.
 * **Success check:** The confirmation message "Simulated users have entered the journey successfully." appears when the simulated users successfully enter the journey.
 * **Previous:** Before entering Simulation, to validate the journey and resolve configuration errors: [Learn about journey validation](/help/using/building-journeys/publish-journey.md)
-* **Next:** When testing is complete and validation is current and passed: [publish your journey](/help/using/building-journeys/publish-journey.md)
+* **Next:** When testing is complete and validation is current and passed: [publish your journey](/help/using/building-journeys/publish-journey.md); To run a quick simulation and review its results with the Journey Simulation skill: [Coworker for journeys](/help/using/building-journeys/journeys-coworker-skills.md)
 
 +++
 

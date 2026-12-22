@@ -76,6 +76,7 @@ For complete understanding, this information should be combined with the documen
 * For more about tags: [Learn more about tags](/help/using/start/search-filter-categorize.md)
 * To create a content template that is saved into the current folder: [Create content templates](/help/using/content-management/create-content-templates.md)
 * For details on how to export objects and import them into a target sandbox: [Copy objects to another sandbox](/help/using/configuration/copy-objects-to-sandbox.md)
+* To list, inspect, and update content templates with the Content Management skill: [Coworker for content management](/help/using/content-management/content-management-coworker-skills.md)
 
 **Personas:**
 

@@ -77,6 +77,16 @@ For each activity within every journey in Live or [Dry run mode](journey-dry-run
 >
 >The counts displayed on each activity of the canvas cover only the last 24 hours. The **[!UICONTROL Entered]** count of a message activity is not the number of messages delivered. **[!UICONTROL Entered]** counts the individuals who reach the activity, while the **[!UICONTROL Delivered]** metric of the [journey live report](../reports/journey-live-report.md) counts the messages successfully sent, so the two numbers can differ.
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also see how many profiles entered each node, and how they split across branches, with the **Trace Journey Profile** skill.
+
+Try this prompt: *How many profiles entered the 'Loyalty Tier Check' node in [Journey Name] and how did they split?*
+
+[Explore Coworker skills for journeys](journeys-coworker-skills.md#trace-journey-profile)
+
+>[!ENDSHADEBOX]
+
 ## Troubleshooting missing reporting data {#troubleshooting-missing-data}
 
 If you do not see expected data in your journey reports, consider the following:

@@ -427,6 +427,16 @@ To generate a journey from your loyalty challenge, follow these steps:
 
 1. Once your challenge is live, monitor program KPIs, challenge results, and task-level metrics in [Loyalty performance](loyalty-performance.md). You can also monitor message delivery in the [journey report](../reports/journey-global-report-cja.md).
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also create loyalty challenges with the **Loyalty Challenge Management** skill.
+
+Try this prompt: *Create a challenge encouraging members to try a new seasonal beverage*
+
+[Explore Coworker skills for Loyalty](loyalty-coworker-skills.md#loyalty-challenge-management)
+
+>[!ENDSHADEBOX]
+
 ## How-to videos {#video}
 
 Learn how to create and configure loyalty challenges with these step-by-step video tutorials:

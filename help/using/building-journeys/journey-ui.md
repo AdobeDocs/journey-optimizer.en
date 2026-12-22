@@ -89,6 +89,16 @@ Additionally, in the Event, Data source and Action configuration panes, the **[!
 
 ![Used in field showing number of journeys using an event or action](assets/journey3bis.png)
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also list your journeys by status.
+
+Try this prompt: *How many live journeys do I have?*
+
+[Explore Coworker skills for journeys](journeys-coworker-skills.md#journey-analyze)
+
+>[!ENDSHADEBOX]
+
 ## Journey types {#journey-types}
 
 The type of a journey depends on the activities used in that journey. It can be: 

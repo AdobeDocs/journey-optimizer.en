@@ -57,6 +57,8 @@ For complete understanding, this information should be combined with the documen
 **Related pages:**
 
 * To create or edit a challenge based on the selected opportunity with Coworker: [Coworker's Loyalty Challenge Management skill](/help/using/loyalty-challenges/loyalty-coworker-skills.md)
+* To analyze loyalty points, tiers, revenue, and discounts with the Loyalty Insights skill: [Coworker for Loyalty](/help/using/loyalty-challenges/loyalty-coworker-skills.md)
+* To ask for challenge opportunities with the Loyalty Opportunities skill: [Coworker for Loyalty](/help/using/loyalty-challenges/loyalty-coworker-skills.md)
 
 **Personas:**
 

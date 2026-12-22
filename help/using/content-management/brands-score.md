@@ -157,6 +157,16 @@ To evaluate your content quality:
 
 1. Click **[!UICONTROL Re-evaluate score]** after making changes to refresh your quality score.
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also check content for brand voice, editorial quality, accessibility, and compliance with the **Check Content Readiness** skill.
+
+Try this prompt: *Is this email copy ready to send? Check brand voice, clarity, accessibility, and compliance.*
+
+[Explore Coworker skills for content management](content-management-coworker-skills.md#ce-channel-content)
+
+>[!ENDSHADEBOX]
+
 ## How-to video {#video}
 
 The video below shows how to create and customize your own brands to clearly define your visual and verbal identity across communications.

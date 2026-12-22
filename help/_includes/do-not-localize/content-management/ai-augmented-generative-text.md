@@ -72,6 +72,7 @@ For complete understanding, this information should be combined with the documen
 * To personalize a push notification: [Design a push notification](/help/using/push/design-push.md)
 * To create, configure and personalize a mobile message: [Create a Mobile message](/help/using/mobile/create-mobile-message.md)
 * For prompt best practices: [Learn more on prompt best practices](/help/using/content-management/ai-assistant-prompting-guide.md)
+* To generate and revise marketing copy with the Generate Content and Revise and Regenerate Content skills: [Coworker for content management](/help/using/content-management/content-management-coworker-skills.md)
 
 **Personas:**
 

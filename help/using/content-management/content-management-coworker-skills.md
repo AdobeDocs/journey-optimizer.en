@@ -73,6 +73,7 @@ Find and manage your content templates, fragments, landing pages, and the inline
 * Update operations replace the content in full, so include the complete HTML body or variant content in your prompt.
 * Review a fragment's content after you create or update it, before you ask Coworker to publish it.
 * Content Management is powered by 15 read and write-capable MCP tools for Journey Optimizer content.
+* For the manual steps, see [Access content templates](access-content-templates.md#access), [Create template from scratch](create-content-templates.md#create-template-from-scratch), [Edit and delete content templates](access-content-templates.md#edit), [Access fragments](manage-fragments.md#access-fragments), [Create a fragment](create-fragments.md), [Edit a fragment](manage-fragments.md#edit-fragments), [Access landing pages](../landing-pages/manage-lp.md#access-landing-pages), [Edit the Action campaign content](../campaigns/campaign-content.md), and [Add a built-in channel action to a journey](../building-journeys/journey-action.md#add-action).
 
 >[!ENDSHADEBOX]
 
@@ -107,6 +108,7 @@ Give Coworker a brief, a journey, a campaign, or a prompt: it turns it into plan
 * Generate Image confirms the plan before applying it. Build Email from Figma is for frames whose copy, layout, and imagery should ship unchanged.
 * **Tips**: start with the campaign objective, audience, and channels, and name the touchpoints, locales, audiences, and variants you want in the content plan. Reference your brand kit or voice guidelines, and give the channel character limits.
 * Ask for brand, compliance, design, and accessibility reviews before treating content as send-ready, and review generated content before you ask Coworker to save it.
+* For the manual steps, see [Generate full content with AI](generative-full-content.md), [Generate text with AI](generative-text.md), [Refine and finalize](generative-text.md#refine-finalize), [Generate images with AI](generative-image.md), [Brand alignment](brands-score.md), [Design accessible content](../email/accessible-content.md#test), [Save content as content template](create-content-templates.md#save-as-template), and [Create & manage your brands](brands.md).
 
 >[!ENDSHADEBOX]
 

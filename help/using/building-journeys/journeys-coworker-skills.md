@@ -57,6 +57,7 @@ Describe your journey in a prompt, or upload a flowchart image, and Coworker bui
 * **Permissions**: to use every Journey Create feature, you need **Manage Journeys** to create journeys, **View Journey Events, Data Sources and Actions** so that Coworker can search journey events and custom actions, **View Segments** so that Coworker can search audiences, and **Manage Segments** to create audiences.
 * **Tips**: give the channels, the conditions of each branch, the wait times, and the start date. To use a custom action, give its exact name, for example: *When a user enters my store location send a welcome message using custom action ExternalPush. Wait 2 days and then send a follow up message using custom action ExternalEmail with a survey on their visit.* Then check the expressions that Coworker creates, to make sure that the right fields and values are used.
 * **Currently not supported**: advanced journey analytics, cross-journey orchestration, A/B testing configuration, InAudience expression generation, dataset lookup nodes, wave sending settings, schedule recurrence options, namespace selection for audiences, custom action field mapping, and complex data transformations.
+* For the manual steps, see [Unitary events](../event/about-events.md#unitary-events), [Read Audience activity](read-audience.md#about-segment-trigger-activity), [Business events](../event/about-events.md#business-events), [Audience qualification events](audience-qualification-events.md#about-segment-qualification), and [Conditions](conditions.md).
 
 >[!ENDSHADEBOX]
 
@@ -91,6 +92,7 @@ Ask Coworker to write the messages of your journey, for one channel or several a
 
 * Say which channel the content is for (email, push, or mobile message), and give the tone you want (friendly, formal, casual, or urgent), the target audience, and the key messages.
 * Use the **Regenerate** action to refine the content until it meets your requirements.
+* For the manual steps, see [Get started with Generate Content](../content-management/gs-generative.md), [Use content templates](../content-management/use-content-templates.md), [Get started with email design](../email/get-started-email-design.md), and [Refine and finalize](../content-management/generative-full-content.md#refine-finalize).
 
 >[!ENDSHADEBOX]
 
@@ -110,6 +112,7 @@ Check a journey's logic before it goes live. Coworker generates the simulated pr
 
 * This skill runs a Quick Simulation: a fast, automated check of a journey's logic. It does not fully replace the manual simulation experience. For granular control over simulated users and scenarios, use the [manual simulation experience in Journey Optimizer](simulate-journey-gs.md).
 * In this Quick Simulation experience, you cannot choose an existing saved simulated user for a run, edit a simulated user before rerunning a simulation, create, browse, update, or delete persistent simulated users through chat, or target a specific path or custom test case.
+* For the manual steps, see [Quick simulation](simulate-journey.md#quick-simulation) and [View results](simulate-journey.md#viewing-results).
 
 >[!ENDSHADEBOX]
 
@@ -157,6 +160,7 @@ Ask how your journeys are doing. Coworker finds where profiles drop off, which a
 * **Anomalies**: Coworker compares a journey's entry, exit, and message-send counts with historical baselines, confirms a flagged change with a deterministic statistical check, and runs bounded, read-only diagnostics on journey execution data to find the likely root cause. It shows what each check looked for and found, with its recommendation.
 * **Journey hygiene**: Coworker looks for journeys with missing or generic names, draft journeys more than 30 days old that were never published or modified, live journeys more than 90 days old, journeys with 50 or more nodes, closed journeys more than 90 days old, and similar action and event names.
 * **Tips**: be specific. Instead of *What are my journeys?*, ask *List all journeys created in the last month.* Combine these insights with the Audience and Data Insights capabilities for a complete view of journey performance.
+* To check this yourself in Journey Optimizer, see [Journey report](../reports/journey-global-report-cja.md#journey-canvas), [View identified conflicts](../conflict-prioritization/conflicts.md#view), [Filter your journeys](journey-ui.md#journey-filter), [Monitor your custom actions](../action/reporting.md), and [Available alerts](../reports/alerts.md#available-alerts).
 
 >[!ENDSHADEBOX]
 
@@ -187,6 +191,7 @@ See how profiles moved through a published journey: how many reached each node a
 * The errored-profile lookup and the single-profile trace return profile-level data.
 * It works on published journeys only. It does not support journeys that were never published (draft-only) or B2B journeys.
 * For fallout analysis, volume anomalies, or custom action error trends, use [Journey Analyze](#journey-analyze).
+* To check this yourself in Journey Optimizer, see [Live report in the journey canvas](report-journey.md) and [Check how people navigate through the journey](troubleshooting-execution.md#checking-how-people-navigate-through-the-journey).
 
 >[!ENDSHADEBOX]
 
@@ -210,6 +215,7 @@ Find out how long a batch of a Read Audience journey took, end to end: when the 
 * The time at which a notification is received or displayed on the recipient's device is not reliably available from standard Journey Optimizer datasets, so the skill reports this metric as unavailable instead of estimating it.
 * The skill is read-only and cannot change journey configuration.
 * For per-node timing and drop-offs, volume anomalies, custom action errors and latency, or audience and schedule conflicts, use [Journey Analyze](#journey-analyze).
+* To check this yourself in Journey Optimizer, see [Queries related to the Read Audience](../reports/query-examples.md#read-segment-queries) and [Timing and data propagation](read-audience.md#timing-and-data-propagation).
 
 >[!ENDSHADEBOX]
 

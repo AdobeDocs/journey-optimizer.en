@@ -91,6 +91,7 @@ For complete understanding, this information should be combined with the documen
 * To validate content quality: [Brand alignment](/help/using/content-management/brands-score.md)
 * To switch to the Dark mode view and for detailed dark mode best practices: [Manage dark mode content](/help/using/email/dark-mode.md)
 * To add a link to your content: [add a link](/help/using/email/message-tracking.md)
+* To check the accessibility of your content with the Check Content Readiness skill: [Coworker for content management](/help/using/content-management/content-management-coworker-skills.md)
 
 **Personas:**
 

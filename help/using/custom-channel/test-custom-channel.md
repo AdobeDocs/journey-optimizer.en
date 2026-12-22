@@ -38,7 +38,7 @@ Before activating a journey or campaign that uses a custom channel, validate tha
 
 ## Test the connection from the Channel Builder {#test-connection}
 
-While a custom channel is in **[!UICONTROL Draft]** status, use the **[!UICONTROL Test]** button in the Channel Builder to send a test request to your endpoint and validate the end-to-end connection before activating. [Learn more](create-custom-channel.md#test-connection)
+While a custom channel is in **[!UICONTROL Draft]** status, use the **[!UICONTROL Test]** button in the Channel Builder to send a test request to your endpoint and validate the end-to-end connection before activating. [Learn more](create-custom-channel.md#test-activate)
 
 ![Test connection button](assets/custom_channel_test_connection.png){width="70%"}
 
@@ -49,6 +49,16 @@ This test confirms:
 * That the endpoint returns an HTTP 2xx response.
 
 Check your external system's logs to confirm that the test request was received with the expected headers and payload structure.
+
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also test a custom channel with the **Channel Builder** skill.
+
+Try this prompt: *Test my new custom channel.*
+
+[Explore Coworker skills for channels](../channels/channels-coworker-skills.md#channel-builder)
+
+>[!ENDSHADEBOX]
 
 ## Preview and test your custom channel experience {#preview-test}
 

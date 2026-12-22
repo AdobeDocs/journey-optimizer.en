@@ -127,6 +127,8 @@ For complete understanding, this information should be combined with the documen
 * To track capping events: [Decision management data collection](/help/using/experience-decisioning/data-collection/data-collection.md)
 * To configure the schema and the Web SDK events for capping: [Configure data collection](/help/using/experience-decisioning/data-collection/schema-requirement.md)
 * To understand placements for the capping scope: [Learn more about placements](/help/using/experience-decisioning/placements.md)
+* To create, update, approve, archive, and delete decision items with the Decisioning Offer Item Workflow skill: [Coworker for Decisioning](/help/using/experience-decisioning/experience-decisioning-coworker-skills.md)
+* To create frequency capping expressions with the Decisioning Rule Workflow skill: [Coworker for Decisioning](/help/using/experience-decisioning/experience-decisioning-coworker-skills.md)
 
 **Personas:**
 

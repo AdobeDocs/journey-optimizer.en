@@ -97,7 +97,7 @@ To pause your journey, follow these steps:
 
 1. Click the **Pause** button to confirm.
 
-The maximum number of profiles that can be held in paused journeys for your Organization is visible in the journey inventory. It is only visible when at least one journey is paused. This indicator also shows the total number of paused journeys. It is refreshed every 30 minutes. Learn more in the [Guardrails and Limitations](#guardrails-and-limitations).
+The maximum number of profiles that can be held in paused journeys for your Organization is visible in the journey inventory. It is only visible when at least one journey is paused. This indicator also shows the total number of paused journeys. It is refreshed every 30 minutes. Learn more in the [Guardrails and Limitations](#journey-pause-guardrails).
 
 ![Number of paused journeys and profiles currently paused](assets/profiles-in-paused-journeys.png){width="50%"}
 
@@ -234,7 +234,7 @@ Be aware that profile exclusions for profiles currently in the journey and for n
 * Profiles that have already passed through an **Optimize** activity before the journey was paused keep the path assignment made at that time. This assignment is not re-evaluated retroactively, even if the underlying audience or criteria definition changes during the pause. Only profiles that reach the activity after the journey resumes are evaluated against the latest definition.
 * For incremental audience based **Read audience** journeys, paused duration is taken into consideration. This is not the case for audience qualification or event-based journeys (if an audience qualification or an event is received during a pause, and they are the first activity in the journey, those events are discarded)
 * If profiles are held in a journey and this journey automatically resumes after a few days, profiles continue the journey and are not dropped. If you want to drop them, you must stop the journey
-* In paused journeys, alerts do not fire for [batch segment alerting](../reports/alerts.md#alert-read-audiences)
+* In paused journeys, alerts do not fire for [batch segment alerting](../reports/alerts.md#available-alerts)
 * There are no audit logs in the system when after 14 days pause state of the journey is terminated
 * Some discarded profiles can be visible in the Journey Step Event but not visible in the reporting. For example: 
     * Discard business events for **Read Audience**

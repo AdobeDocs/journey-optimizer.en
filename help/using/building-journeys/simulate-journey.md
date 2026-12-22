@@ -77,6 +77,16 @@ On any journey in **[!UICONTROL Simulation]**, **[!UICONTROL Quick simulation]**
 
 Quick simulation also supports event-triggered journeys and journeys that include event activities. Event values are set and fired automatically for every generated simulated user. Once a user enters the journey, each event is triggered as soon as they reach the corresponding Wait.
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also run a quick simulation and review its results with the **Journey Simulation** skill.
+
+Try this prompt: *Simulate my onboarding journey*
+
+[Explore Coworker skills for journeys](journeys-coworker-skills.md#journey-simulation)
+
+>[!ENDSHADEBOX]
+
 ### Manual simulation {#manual-simulation}
 
 Choose **[!UICONTROL Manual simulation]** when you need to pick each simulated user, control send order, configure event payloads, and override **[!UICONTROL Wait]** durations for the run.

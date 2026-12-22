@@ -131,6 +131,16 @@ The following rules apply when using **[!UICONTROL Node Type]** Filtering:
 
 * You cannot create segments formed from an arrow if nodes in earlier stages of the journey have been excluded via the **[!UICONTROL Node type]** filter. In this case, the right-click functionality will be disabled on those arrows.
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also analyze where profiles drop off in a journey, and get recommendations to improve its performance, with the **Journey Analyze** skill.
+
+Try this prompt: *Show where users are dropping off in journey Fourth of July Campaign.*
+
+[Explore Coworker skills for journeys](../building-journeys/journeys-coworker-skills.md#journey-analyze)
+
+>[!ENDSHADEBOX]
+
 ## Action performance {#action-performance}
 
 ### Performance over time {#action-overtime}

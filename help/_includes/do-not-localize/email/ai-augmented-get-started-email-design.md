@@ -110,6 +110,7 @@ For complete understanding, this information should be combined with the documen
 * For guardrails specific to the Enhanced email authoring experience: [Enhanced email authoring experience](/help/using/email/apply-email-themes.md)
 * For guardrails specific to custom CSS with imported content: [Custom CSS with imported content](/help/using/email/custom-css.md)
 * To avoid repeating the step of setting the width of images with personalized URLs: [visual fragment](/help/using/email/use-visual-fragments.md)
+* To generate email content for your journeys, then edit it in the Email Designer, with the Channel Content Create skill: [Coworker for journeys](/help/using/building-journeys/journeys-coworker-skills.md)
 
 **Personas:**
 

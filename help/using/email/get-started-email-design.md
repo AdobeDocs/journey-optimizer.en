@@ -119,6 +119,16 @@ Once you have created an email, you can start designing your email content.
 
 Once your content is ready, [check and send your email](create-email.md#check-and-send-your-email).
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also generate email content for your journeys, then edit it in the Email Designer, with the **Channel Content Create** skill.
+
+Try this prompt: *Generate email content for my welcome journey. Create a welcome email for new customers with a friendly tone and include a 10% discount offer.*
+
+[Explore Coworker skills for journeys](../building-journeys/journeys-coworker-skills.md#channel-content-create)
+
+>[!ENDSHADEBOX]
+
 ## Email design best practices {#best-practices}
 
 When sending emails, it is important to consider that recipients may forward them, which can sometimes cause issues with the email's rendering. This is particularly true when using CSS classes that may not be supported by the email provider used for forwarding, for example, if you are using the "is-desktop-hidden" CSS class to hide an image on mobile devices.

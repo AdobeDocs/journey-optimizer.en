@@ -171,6 +171,7 @@ For complete understanding, this information should be combined with the documen
 * For the custom subdomain delegation type: [custom subdomain](/help/using/configuration/delegate-custom-subdomain.md)
 * For the impacted email channel configuration of an AJO channel configuration failure alert: [email channel configuration](/help/using/email/get-started-email-config.md)
 * To monitor and resolve channel configuration issues: [Learn how to monitor and resolve channel configuration issues](/help/using/configuration/channel-surfaces.md)
+* To get the analysis of journey alerts prepared in Coworker with the Journey Analyze skill: [Coworker for journeys](/help/using/building-journeys/journeys-coworker-skills.md)
 
 **Personas:**
 

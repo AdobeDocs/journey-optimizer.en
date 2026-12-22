@@ -90,6 +90,7 @@ For complete understanding, this information should be combined with the documen
 * About the retry time period: [retry time period](/help/using/configuration/retries.md)
 * To set URL tracking parameters: [Configure URL tracking](/help/using/email/url-tracking.md)
 * To change the execution address: [Change the execution addresses](/help/using/configuration/primary-email-addresses.md)
+* To inspect the settings of your email configurations with the Channel Operation skill: [Coworker for channels](/help/using/channels/channels-coworker-skills.md)
 
 **Personas:**
 

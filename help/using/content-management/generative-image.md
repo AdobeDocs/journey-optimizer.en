@@ -205,4 +205,14 @@ After generating image variations for your push notifications, you can fine-tune
 
 When you have defined your content, audience and schedule, you are ready to prepare your push campaign. [Learn more](../campaigns/review-activate-campaign.md)
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also generate and adjust images with the **Generate Image** skill.
+
+Try this prompt: *Generate a premium hero image for this spring-sale email using the approved brand direction.*
+
+[Explore Coworker skills for content management](content-management-coworker-skills.md#ce-channel-content)
+
+>[!ENDSHADEBOX]
+
 {{$include /help/_includes/do-not-localize/content-management/ai-augmented-generative-image.md}}

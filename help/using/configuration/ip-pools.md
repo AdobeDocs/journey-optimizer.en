@@ -113,6 +113,16 @@ The IP pool is now created and displays in the list. You can select it to acces
 
 To learn how to associate a channel configuration with an IP pool, refer to [this section](channel-surfaces.md).
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also list your IP pools and the channel configurations that use them with the **Channel Operation** skill.
+
+Try this prompt: *Which IP pools are used by my email channel configurations?*
+
+[Explore Coworker skills for channels](../channels/channels-coworker-skills.md#channel-operation)
+
+>[!ENDSHADEBOX]
+
 ## Edit an IP pool {#edit-ip-pool}
 
 To edit an IP pool, follow the steps below.

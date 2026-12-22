@@ -94,6 +94,7 @@ For complete understanding, this information should be combined with the documen
 * For disabling sending confirmation before publishing: Confirm message sending (orchestrated/activities/channels.md)
 * For common questions from practitioners: Orchestrated campaigns FAQ (orchestrated/orchestrated-campaigns-faq.md)
 * For duplicating a recurring campaign that can no longer be reverted to draft: duplicate the campaign (campaigns/manage-campaigns.md)
+* To check the status, lifecycle, and execution history of a campaign with the Orchestrated Campaign Workflow skill: Coworker for campaigns (campaigns/campaigns-coworker-skills.md#orchestrated-campaign-workflow)
 
 **Personas:**
 

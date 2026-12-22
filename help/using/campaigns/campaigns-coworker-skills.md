@@ -90,6 +90,7 @@ List, filter by tag name, search, or count your Orchestrated campaigns: Coworker
 * The skill only covers Orchestrated campaigns, not journeys. For Action and API-triggered campaigns, use [Campaign Manage](#campaign-manage).
 * This skill replaces the Orchestrated Campaign List, Orchestrated Campaign Get, and Orchestrated Campaign Workflow Renderer skills.
 * **Currently not supported**: creating, editing, publishing, or deleting Orchestrated campaigns, and Orchestrated campaign analytics and performance reporting.
+* For the manual steps, see [Access and browse campaigns](manage-campaigns.md#access), [Search and filter campaigns](manage-campaigns.md#search-filter), [Campaign lifecycle at a glance](../orchestrated/start-monitor-campaigns.md#lifecycle), [Logs and tasks](../orchestrated/start-monitor-campaigns.md#logs-tasks), and [Orchestrate campaign activities](../orchestrated/orchestrate-activities.md).
 
 >[!ENDSHADEBOX]
 

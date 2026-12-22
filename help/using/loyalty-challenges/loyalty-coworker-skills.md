@@ -69,6 +69,7 @@ Describe your challenge in a prompt, and Coworker creates it for you: who qualif
 
 * **Tips**: give the challenge a clear name in quotes, and say who qualifies (all members, a tier, a segment, new enrollees, cardholders, or subscribers), what members must do and the frequency, threshold, or sequence that counts as completion, the start date (and the end date for a fixed duration) with the timezone, and the reward (points, miles, statement credits, status extensions, vouchers, or perks). Name the SKU, product, account action, or engagement event that the challenge tracks.
 * **Currently not supported**: challenge deletion, and full content authoring automation for challenge messaging in all cases.
+* For the manual steps, see [Create the challenge](create-challenges.md#create-the-challenge), [Add tasks](create-challenges.md#add-tasks), [Define the task attributes](create-tasks.md#define-attributes), and [Choose customer activity](create-tasks.md#choose-activity).
 
 >[!ENDSHADEBOX]
 
@@ -91,6 +92,8 @@ Ask about your loyalty program in plain language. Coworker answers with figures 
 | Analyze discounts | *Show the total loyalty discounts broken down by product category during August 2026.* |
 | Get a performance report | *Show me the loyalty program performance report for Q3 2026.* |
 
+To check this yourself in Journey Optimizer, see [Reports view](loyalty-performance.md#reports-view).
+
 ## Loyalty Opportunities {#loyalty-opportunities}
 
 Ask Coworker what to do next. It surfaces specific challenge opportunities based on your loyalty program's trends and performance data, for example to increase member spend, win back inactive members, improve underperforming challenges, promote products or categories, or address points expiry. You can then pass an opportunity to [Loyalty Challenge Management](#loyalty-challenge-management) to create or edit the challenge, without leaving the conversation.
@@ -111,6 +114,7 @@ Ask Coworker what to do next. It surfaces specific challenge opportunities based
 * Select **Create with AI** to pass an opportunity to Loyalty Challenge Management, then continue the conversation to give any missing details.
 * You can ask about product or category promotion without naming a specific product.
 * After the challenge is created or edited, review the challenge details and journey in challenge authoring before publishing.
+* For the manual steps, see [Opportunities tab](loyalty-performance.md#opportunities-view).
 
 >[!ENDSHADEBOX]
 

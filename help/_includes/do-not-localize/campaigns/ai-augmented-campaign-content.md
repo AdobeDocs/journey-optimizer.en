@@ -51,6 +51,7 @@ For complete understanding, this information should be combined with the documen
 * WhatsApp content: [WhatsApp](/help/using/whatsapp/get-started-whatsapp.md)
 * Previewing and testing content: [Learn how to preview and test content](/help/using/content-management/preview-test.md)
 * Next step, audience: [Define the Action campaign audience](/help/using/campaigns/campaign-audience.md)
+* To update the content of an Action campaign with the Content Management skill: [Coworker for content management](/help/using/content-management/content-management-coworker-skills.md)
 
 **Personas:**
 

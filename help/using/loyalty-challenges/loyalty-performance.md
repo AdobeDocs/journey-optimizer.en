@@ -74,6 +74,16 @@ Below the key metrics, the **Challenges** section gives you two views of challen
 
     +++
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also analyze loyalty points, tiers, revenue, and discounts with the **Loyalty Insights** skill.
+
+Try this prompt: *What was the total order revenue for each loyalty tier during August 2026?*
+
+[Explore Coworker skills for Loyalty](loyalty-coworker-skills.md#loyalty-data-insight)
+
+>[!ENDSHADEBOX]
+
 ## Opportunities tab {#opportunities-view}
 
 The **[!UICONTROL Opportunities]** tab surfaces grounded, specific challenge opportunities based on loyalty program trends and performance data. Opportunities can focus on increasing member spend, winning back inactive members, improving underperforming challenges, focusing on products or categories, or addressing points expiry.
@@ -99,11 +109,21 @@ From the **Opportunities** tab, you can take the following actions on each card:
 
   ![Opportunity details dialog previewing the AI-drafted challenge](assets/reporting-opportunity-details.png)
 
-* **Create or edit a challenge with Coworker** - Select **[!UICONTROL Create with AI]** to open Coworker in the right rail. Use the [Coworker's Loyalty Challenge Management skill](loyalty-coworker-skills.md) to create or edit a challenge based on the selected opportunity, provide any missing details, and continue without leaving the reporting page.
+* **Create or edit a challenge with Coworker** - Select **[!UICONTROL Create with AI]** to open Coworker in the right rail. Use the [Coworker's Loyalty Challenge Management skill](loyalty-coworker-skills.md#loyalty-challenge-management) to create or edit a challenge based on the selected opportunity, provide any missing details, and continue without leaving the reporting page.
 
   Once the challenge is created, select the **Open in Loyalty Challenges** link in the chat to open the draft challenge and verify the challenge dates, tasks, and other fields before publishing.
 
   ![Coworker in the right rail with the Open in Loyalty Challenges link](assets/reporting-opportunity-create.png)
+
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also ask for challenge opportunities with the **Loyalty Opportunities** skill.
+
+Try this prompt: *Show me opportunities to increase member spend.*
+
+[Explore Coworker skills for Loyalty](loyalty-coworker-skills.md#loyalty-opportunities)
+
+>[!ENDSHADEBOX]
 
 ## Trends tab {#trends-view}
 

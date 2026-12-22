@@ -283,7 +283,17 @@ To follow an end-to-end example of impression-based capping on a web page, see t
 If a marketer wants to determine how many times a specific customer has been shown an offer, they can do that. Go to Profiles menu, Attributes tab. You'll see all counter values. The alphanumeric string is associated to the offer. To make the map, go to an item, in the URL check the last alphanumeric strings. D stands for day, w stands for week, m for month. "Ce" custom event
 -->
 
-## Review and approved the decision item {#approve}
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also create frequency capping expressions with the **Decisioning Rule Workflow** skill.
+
+Try this prompt: *Create a capping rule that counts click events.*
+
+[Explore Coworker skills for Decisioning](experience-decisioning-coworker-skills.md#rules-ranking)
+
+>[!ENDSHADEBOX]
+
+## Review and approve the decision item {#approve}
 
 To review, save, and approve your decision item, follow these steps:
 
@@ -315,5 +325,15 @@ Selecting a decision item or clicking the ellipsis button enables the actions de
     ![Decision item ellipsis menu showing the Undo approve option](assets/item-undo.png)
 
 * **[!UICONTROL Archive]**: Sets the decision item status to **[!UICONTROL Archived]**. The decision item is still available from the list, but you cannot set its status back to **[!UICONTROL Draft]** or **[!UICONTROL Approved]**. You can only duplicate or delete it.
+
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also create, update, approve, archive, and delete decision items with the **Decisioning Offer Item Workflow** skill.
+
+Try this prompt: *Create a decision item for a 20% off summer sale offer.*
+
+[Explore Coworker skills for Decisioning](experience-decisioning-coworker-skills.md#decisioning-offer-item-workflow)
+
+>[!ENDSHADEBOX]
 
 {{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-items.md}}

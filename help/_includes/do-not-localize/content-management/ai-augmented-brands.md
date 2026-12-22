@@ -49,6 +49,7 @@ For complete understanding, this information should be combined with the documen
 
 * For the permissions needed to access the Brands menu: [Manage users & roles](/help/using/administration/permissions.md)
 * To learn about the Generate Content menu where published brands are used: [Learn more about Generate Content](/help/using/content-management/gs-generative.md)
+* To find and apply your brand guidelines with the Brand Lookup skill: [Coworker for content management](/help/using/content-management/content-management-coworker-skills.md)
 
 **Personas:**
 

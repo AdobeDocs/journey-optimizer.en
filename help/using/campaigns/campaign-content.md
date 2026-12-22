@@ -88,6 +88,16 @@ To browse back to the campaign creation screen, click the left arrow.
 
 ![Left arrow at the top left of the Edit content screen of a campaign](assets/create-campaign-design.png)
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also update the content of an Action campaign with the **Content Management** skill.
+
+Try this prompt: *Update the email variant of the action node in campaign camp-789 with this new content.*
+
+[Explore Coworker skills for content management](../content-management/content-management-coworker-skills.md#content-management)
+
+>[!ENDSHADEBOX]
+
 ## Next steps {#next}
 
 Once the content of your Action campaign is ready, you can define the campaign audience. [Learn more](campaign-audience.md)

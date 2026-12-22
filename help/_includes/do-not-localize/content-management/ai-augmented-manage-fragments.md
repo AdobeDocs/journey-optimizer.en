@@ -75,6 +75,7 @@ For complete understanding, this information should be combined with the documen
 * For labels that prevent access to a journey, campaign or template: [Learn more about Object Level Access Control (OLAC)](/help/using/administration/object-based-access.md)
 * To export a fragment and import it into a target sandbox: [Copy objects to another sandbox](/help/using/configuration/copy-objects-to-sandbox.md)
 * If a fragment returns an error code: [Fragments and AEM content errors](/help/using/content-management/fragments-errors.md)
+* To list, update, and clone fragments with the Content Management skill: [Coworker for content management](/help/using/content-management/content-management-coworker-skills.md)
 
 **Personas:**
 

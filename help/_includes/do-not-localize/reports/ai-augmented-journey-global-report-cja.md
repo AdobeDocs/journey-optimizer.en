@@ -71,6 +71,7 @@ For complete understanding, this information should be combined with the documen
 
 * To investigate business-rule exclusions at the Data Lake level: [Examples of queries](/help/using/reports/query-examples.md)
 * To learn more about Targeting rules: [Learn more on Targeting rules](/help/using/content-management/optimization-targeting.md)
+* To analyze where profiles drop off in a journey, and get recommendations to improve its performance, with the Journey Analyze skill: [Coworker for journeys](/help/using/building-journeys/journeys-coworker-skills.md)
 
 **Personas:**
 

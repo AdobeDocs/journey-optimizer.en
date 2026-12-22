@@ -111,6 +111,7 @@ For complete understanding, this information should be combined with the documen
 * To publish the generated journey: [Learn how to publish a journey](/help/using/building-journeys/publish-journey.md)
 * To monitor program KPIs, challenge results, and task-level metrics: [Loyalty performance](/help/using/loyalty-challenges/loyalty-performance.md)
 * To monitor message delivery: [journey report](/help/using/reports/journey-global-report-cja.md)
+* To create loyalty challenges with the Loyalty Challenge Management skill: [Coworker for Loyalty](/help/using/loyalty-challenges/loyalty-coworker-skills.md)
 
 **Personas:**
 

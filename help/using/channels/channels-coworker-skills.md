@@ -56,6 +56,7 @@ Look up your Journey Optimizer channel configurations (presets) and credentials 
 * Channel Operation is intended for standard channel configurations (presets). To manage custom outbound channels, use [Channel Builder](#channel-builder).
 * You can filter channel configurations by name, status (draft, active, archived, deactivated), or channel type.
 * Channel Operation is available to all customers who have access to Coworker. The same read-only channel configuration tools are also available through the [Journey Optimizer MCP server](../integrations/ajo-mcp.md).
+* For the manual steps, see [Monitor channel configurations](../configuration/channel-surfaces.md#monitor-channel-surfaces), [Configure email settings](../email/email-settings.md), and [Get started with channels configuration](../configuration/get-started-configuration.md).
 
 >[!ENDSHADEBOX]
 
@@ -81,7 +82,7 @@ Chat with Coworker to create, test, update, list, fetch, and delete custom outbo
 * Channel Builder is intended for custom outbound channels only. To inspect standard channel configurations such as email, mobile message, push, or web, use [Channel Operation](#channel-operation).
 * Channel Builder is designed for the administrator persona.
 * When you test the connection, Coworker asks which payload scenario to run before it executes the test.
-* For the manual steps, see [Create a custom channel](../custom-channel/create-custom-channel.md), [Configure OAuth 2.0 authentication](../custom-channel/custom-channel-oauth2.md), and [Test your custom channel experience](../custom-channel/test-custom-channel.md).
+* For the manual steps, see [Create a custom channel](../custom-channel/create-custom-channel.md), [Access and manage custom channels](../custom-channel/create-custom-channel.md#access-channel-builder), [Configure OAuth 2.0 authentication](../custom-channel/custom-channel-oauth2.md), and [Test your custom channel experience](../custom-channel/test-custom-channel.md).
 
 >[!ENDSHADEBOX]
 

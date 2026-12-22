@@ -260,6 +260,16 @@ After reviewing your generated push notification variations, you can polish the 
 
 When you have defined your content, audience and schedule, you are ready to prepare your push campaign. [Learn more](../campaigns/review-activate-campaign.md)
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also plan, generate, review, and save on-brand content across channels with the **Orchestrate Content Authoring** skill.
+
+Try this prompt: *Run full content authoring for our Fall Sale email campaign from this brief, then review and save the final HTML.*
+
+[Explore Coworker skills for content management](content-management-coworker-skills.md#ce-channel-content)
+
+>[!ENDSHADEBOX]
+
 ## How-to video {#video}
 
 Learn how to use Generate Content in Journey Optimizer to generate full content experiences.

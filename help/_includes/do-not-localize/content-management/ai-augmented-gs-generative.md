@@ -67,6 +67,7 @@ For complete understanding, this information should be combined with the documen
 * To generate text: [Generate text](/help/using/content-management/generative-text.md)
 * To generate images: [Generate images](/help/using/content-management/generative-image.md)
 * To learn through use cases how to use Generate Content: [Generate content use cases](/help/using/content-management/generative-uc.md)
+* To generate content for your journey messages with the Channel Content Create skill: [Coworker for journeys](/help/using/building-journeys/journeys-coworker-skills.md)
 
 **Personas:**
 

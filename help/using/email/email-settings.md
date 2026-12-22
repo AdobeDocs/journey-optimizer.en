@@ -250,4 +250,14 @@ To do this, edit the **[!UICONTROL Delivery address]** field and select an item 
 
 ![Delivery address dialog opened from the Execution Address section](assets/email-config-delivery-address.png)
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also inspect the settings of your email configurations with the **Channel Operation** skill.
+
+Try this prompt: *What sender address and reply-to are configured for my marketing email configuration?*
+
+[Explore Coworker skills for channels](../channels/channels-coworker-skills.md#channel-operation)
+
+>[!ENDSHADEBOX]
+
 {{$include /help/_includes/do-not-localize/email/ai-augmented-email-settings.md}}

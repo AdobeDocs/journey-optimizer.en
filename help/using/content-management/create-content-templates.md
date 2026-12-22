@@ -50,7 +50,7 @@ There are two ways to create content templates:
 
 * When designing your content within a campaign or a journey, save it as a template. [Learn how](#save-as-template)
 
-Once saved, your content template is available for use in a campaign or a journey. Whether created from scratch or from previous content, you can use this template when building any content within [!DNL Journey Optimizer]. [Learn how](#use-content-templates)
+Once saved, your content template is available for use in a campaign or a journey. Whether created from scratch or from previous content, you can use this template when building any content within [!DNL Journey Optimizer]. [Learn how](use-content-templates.md)
 
 >[!NOTE]
 >
@@ -89,7 +89,7 @@ To create a content template from scratch, follow the steps below.
     Learn how to create content for the different channels in the following sections:
     * [Define email content](../email/get-started-email-design.md)
     * [Define push content](../push/design-push.md)
-    * [Define mobile content](../mobile/create-mobile-message.md#sms-content)
+    * [Define mobile content](../mobile/design-mobile.md#sms-content)
     * [Define direct mail content](../direct-mail/create-direct-mail.md)
     * [Define In-app content](../in-app/design-in-app.md)
     * [Define web content](../web/create-web.md#edit-web-content)   
@@ -99,7 +99,7 @@ To create a content template from scratch, follow the steps below.
         >
         >You can add decision policies to code-based experience content templates. [Learn more](../experience-decisioning/create-decision.md#create-decision)
 
-1. You can test your content. [Learn how](#test-template)
+1. You can test your content. [Learn how](test-content-templates.md)
 
 1. Once your template is ready, click **[!UICONTROL Save]**.
 
@@ -107,7 +107,7 @@ To create a content template from scratch, follow the steps below.
 
     ![Back arrow next to the template name in the SMS content template editor](assets/content-template-back.png)
 
-This template is now ready to be used when building any content within [!DNL Journey Optimizer]. [Learn how](#use-content-templates)
+This template is now ready to be used when building any content within [!DNL Journey Optimizer]. [Learn how](use-content-templates.md)
 
 >[!NOTE]
 >
@@ -141,12 +141,22 @@ When designing any content in a campaign or a journey, you can save it for futur
 
 1. Click **[!UICONTROL Save]**.
 
-1. The template is saved into the **[!UICONTROL Content Templates]** list, accessible from the [!DNL Journey Optimizer] dedicated menu. It becomes a standalone content template that can be accessed, edited and deleted as any other item on that list. [Learn more](#access-manage-templates)
+1. The template is saved into the **[!UICONTROL Content Templates]** list, accessible from the [!DNL Journey Optimizer] dedicated menu. It becomes a standalone content template that can be accessed, edited and deleted as any other item on that list. [Learn more](access-content-templates.md)
 
-You can now use this template when building any content within [!DNL Journey Optimizer]. [Learn how](#use-content-templates)
+You can now use this template when building any content within [!DNL Journey Optimizer]. [Learn how](use-content-templates.md)
 
 >[!NOTE]
 >
 >Any change to the new template is not propagated to the content it originates from. Similarly, when the original content is edited, the new template is not modified.
+
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also create content templates with the **Content Management** skill.
+
+Try this prompt: *Create an email template named Summer Sale with this HTML content.*
+
+[Explore Coworker skills for content management](content-management-coworker-skills.md#content-management)
+
+>[!ENDSHADEBOX]
 
 {{$include /help/_includes/do-not-localize/content-management/ai-augmented-create-content-templates.md}}

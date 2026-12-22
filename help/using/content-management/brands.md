@@ -162,4 +162,14 @@ To set a default brand, go to your **[!UICONTROL Brands]** dashboard. Open the a
 
 ![Mark as default brand option in the advanced menu of a brand](assets/brands-9.png)
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also find and apply your brand guidelines with the **Brand Lookup** skill.
+
+Try this prompt: *Pull the writing and visual guidelines for our Acme brand.*
+
+[Explore Coworker skills for content management](content-management-coworker-skills.md#ce-channel-content)
+
+>[!ENDSHADEBOX]
+
 {{$include /help/_includes/do-not-localize/content-management/ai-augmented-brands.md}}

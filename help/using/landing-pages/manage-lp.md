@@ -77,6 +77,16 @@ From this list, you can click the three dots next to a landing page and select t
 
 ![Three dots menu on a published landing page in the Landing pages list](assets/lp_access-list-actions.png)
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also list and inspect landing pages with the **Content Management** skill.
+
+Try this prompt: *Get the details of landing page page-123.*
+
+[Explore Coworker skills for content management](../content-management/content-management-coworker-skills.md#content-management)
+
+>[!ENDSHADEBOX]
+
 ## Use folders to manage landing pages {#folders}
 
 >[!CONTEXTUALHELP]

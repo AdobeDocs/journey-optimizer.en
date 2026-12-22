@@ -112,6 +112,7 @@ For complete understanding, this information should be combined with the documen
 * To stop active campaigns associated with a subdomain: [Access & manage campaigns](/help/using/campaigns/manage-campaigns.md)
 * To stop active journeys associated with a subdomain: [Journey ending](/help/using/building-journeys/end-journey.md)
 * If subdomain delegation returns an error code: [Subdomain delegation and DNS errors](/help/using/configuration/subdomain-delegation-errors.md)
+* To list and inspect your delegated subdomains with the Channel Operation skill: [Coworker for channels](/help/using/channels/channels-coworker-skills.md)
 
 **Personas:**
 

@@ -117,6 +117,16 @@ You can:
 >
 >Subdomain configuration is **common to all environments**. Therefore any modification to a subdomain will also impact the production sandboxes.
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also list and inspect your delegated subdomains with the **Channel Operation** skill.
+
+Try this prompt: *Which subdomains are used by my email channel configurations?*
+
+[Explore Coworker skills for channels](../channels/channels-coworker-skills.md#channel-operation)
+
+>[!ENDSHADEBOX]
+
 ## Set up a subdomain in Journey Optimizer {#set-up-subdomain}
 
 >[!CONTEXTUALHELP]

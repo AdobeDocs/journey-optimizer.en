@@ -215,6 +215,16 @@ The following guardrails apply to [Generate content for personalization expressi
 <p></td>
 </tr></table>
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also generate content for your journey messages with the **Channel Content Create** skill.
+
+Try this prompt: *Generate coordinated email, push, and mobile content for my event-triggered journey.*
+
+[Explore Coworker skills for journeys](../building-journeys/journeys-coworker-skills.md#channel-content-create)
+
+>[!ENDSHADEBOX]
+
 ## Additional resources
 
 * **[Generate content use cases](generative-uc.md)** - Learn through use cases how to use Generate Content

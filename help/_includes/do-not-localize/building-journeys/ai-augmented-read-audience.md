@@ -135,6 +135,8 @@ For complete understanding, this information should be combined with the documen
 * To add a Wait activity that allows time for data propagation: [Learn more about the Wait activity](/help/using/building-journeys/wait-activity.md)
 * For the propagation timing of `inAudience()`: [inAudience function documentation](/help/using/building-journeys/functions/functioninaudience.md)
 * For an end-to-end use case that targets a subscription list with a Read Audience journey: [Send a message to subscribers](/help/using/building-journeys/message-to-subscribers-uc.md)
+* To create audience-targeted journeys with the Journey Create skill: [Coworker for journeys](/help/using/building-journeys/journeys-coworker-skills.md)
+* To check how long a Read Audience batch took, and which stage caused a delay, with the Journey Execution Timeline skill: [Coworker for journeys](/help/using/building-journeys/journeys-coworker-skills.md)
 
 **Personas:**
 

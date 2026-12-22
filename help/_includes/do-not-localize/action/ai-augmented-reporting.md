@@ -61,6 +61,7 @@ For complete understanding, this information should be combined with the documen
 * For details on dashboard functionalities: [Manage your reports](/help/using/reports/report-cja-manage.md)
 * For custom actions configuration: [Learn more about Custom actions configuration](/help/using/action/about-custom-action-configuration.md)
 * For query examples on custom action performance metrics: [Examples of queries](/help/using/reports/query-examples.md)
+* To find out why custom actions fail in a journey with the Journey Analyze skill: [Coworker for journeys](/help/using/building-journeys/journeys-coworker-skills.md)
 
 **Personas:**
 

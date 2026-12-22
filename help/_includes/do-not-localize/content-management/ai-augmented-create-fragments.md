@@ -73,6 +73,7 @@ For complete understanding, this information should be combined with the documen
 * To apply a theme to a visual fragment and use themes with fragments: [Apply themes to your email content](/help/using/email/apply-email-themes.md)
 * For the permission required to publish a fragment: [Publish Fragment](/help/using/administration/ootb-product-profiles.md)
 * To edit a fragment or duplicate it to add personalization attributes: [Manage fragments](/help/using/content-management/manage-fragments.md)
+* To create and publish fragments with the Content Management skill: [Coworker for content management](/help/using/content-management/content-management-coworker-skills.md)
 
 **Personas:**
 

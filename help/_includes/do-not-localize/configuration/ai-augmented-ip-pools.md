@@ -66,6 +66,7 @@ For complete understanding, this information should be combined with the documen
 * To learn about PTR records: [Learn more about PTR records](/help/using/configuration/ptr-records.md)
 * For the add-on required by the Enable high-throughput option: [High throughput transactional messaging](/help/using/campaigns/api-triggered-high-throughput.md)
 * To associate a channel configuration with an IP pool: [Set up channel configurations](/help/using/configuration/channel-surfaces.md)
+* To list your IP pools and the channel configurations that use them with the Channel Operation skill: [Coworker for channels](/help/using/channels/channels-coworker-skills.md)
 
 **Personas:**
 

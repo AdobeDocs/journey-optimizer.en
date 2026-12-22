@@ -256,6 +256,16 @@ You can also create your own alert by adding an **[!UICONTROL Alert]** activity 
 
 If an Orchestrated campaign returns an error code, see [Orchestrated campaign errors](orchestrated-campaign-errors.md).
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also check the status, lifecycle, and execution history of a campaign with the **Orchestrated Campaign Workflow** skill.
+
+Try this prompt: *Show me the details of the Summer Re-engagement OC.*
+
+[Explore Coworker skills for campaigns](../campaigns/campaigns-coworker-skills.md#orchestrated-campaign-workflow)
+
+>[!ENDSHADEBOX]
+
 ## Next steps {#next}
 
 After starting the Orchestrated campaign canvas, you can use Journey Optimizer reporting capabilities to get insights such as understanding audience behavior, and measuring the performance of each step in your customer journey. [Learn more on Orchestrated campaigns reporting](../orchestrated/reporting-campaigns.md)

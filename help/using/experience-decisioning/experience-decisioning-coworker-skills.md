@@ -65,6 +65,7 @@ Describe what you need, and Coworker builds the [decision item](items.md) with y
 * **Tips**: include the item name and the purpose of the offer in your first message, and mention the audience, dates, or frequency limits you want, so Coworker can create the item with fewer follow-up questions.
 * Check the attributes and constraints of the item Coworker created before you approve it. [Learn more about approving decision items](items.md#approve)
 * Permanent deletion can't be undone. Name the item you want to delete, and consider archiving it instead.
+* For the manual steps, see [Define the decision item's attributes](items.md#attributes), [Configure the decision item's eligibility](items.md#eligibility), [Set capping rules](items.md#capping), and [Manage decision items](items.md#manage).
 
 >[!ENDSHADEBOX]
 
@@ -93,6 +94,7 @@ Describe the logic you need in plain language: Coworker writes the PQL for your 
 * Optimization rewrites a rule or formula with more concise syntax to meet the PQL size limits, without changing its logic or outcome.
 * **Tips**: state the exact audience, attribute, or exclusion condition you want, and make sure the rule or formula you mean is open or clearly identified. When you simulate, ask Coworker to generate edge-case profiles to stress-test a condition, not just typical ones.
 * Check a generated or optimized rule's logic and simulation results before publishing it. Before deleting a rule or formula, name it and check where it is used.
+* For the manual steps, see [Build a rule with AI](rules.md#build-rule-with-ai), [Simulate your rule](rules.md#simulate-rules), [AI-powered rule optimization](rules.md#optimize), [Access rules](rules.md#access), [Create ranking formulas](ranking/ranking-formulas.md), [Simulate your ranking formula](ranking/ranking-formulas.md#simulate-ranking-formula), and [AI-powered formula optimization](ranking/ranking-formulas.md#optimize).
 
 >[!ENDSHADEBOX]
 
@@ -116,6 +118,7 @@ Ask why an offer was or wasn't shown to a profile, or why a segment isn't seeing
 
 * Decisioning Explainer is read-only: it explains decisions but does not modify rules, ranking formulas, or selection strategies.
 * **Tips**: give the profile ID, offer name, or segment name to get a precise trace, and a date or date range when you ask why an offer's visibility changed. For scoring details, ask explicitly for the ranking score or the factors that influenced the outcome. To find out why a group of profiles isn't seeing an offer, ask about the segment rather than a single profile.
+* To check this yourself in Journey Optimizer, see [Troubleshooting checklist](decisioning-troubleshooting.md#troubleshooting), [Capping](decisioning-troubleshooting.md#capping), and [Rank the qualifying items](decisioning-troubleshooting.md#ranking).
 
 >[!ENDSHADEBOX]
 

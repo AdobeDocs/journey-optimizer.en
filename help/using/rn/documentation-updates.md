@@ -37,6 +37,8 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 ## December 2026 {#december-2026}
 
+* Each skill on the Coworker pages for journeys, campaigns, channels, content management, Decisioning, and Loyalty now links to the documentation of the same tasks in Journey Optimizer. The feature pages also mention when you can do the same task with Coworker, with a sample prompt. [Read more](../start/coworker.md#cx-coworker-skills)
+
 * The **Send-Time Optimization** page now groups its limits in a **Guardrails and limitations** section: supported actions, the 30-day minimum usage, urgent messages, and quiet hours. [Read more](../building-journeys/send-time-optimization.md#guardrails-limitations)
 
 * The **Campaign errors** page now covers campaign versions and folders, channel optimization, business rules, and wave sending, with steps to fix the new error codes. [Read more](../campaigns/campaign-errors.md)

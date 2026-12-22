@@ -236,4 +236,14 @@ After generating text variations for your mobile messages, you can fine-tune the
 
 When you have defined your content, audience and schedule, you are ready to prepare your mobile campaign. [Learn more](../campaigns/review-activate-campaign.md)
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also generate and revise marketing copy with the **Generate Content** and **Revise and Regenerate Content** skill.
+
+Try this prompt: *Write three subject-line options and preview text for our spring promotion email.*
+
+[Explore Coworker skills for content management](content-management-coworker-skills.md#ce-channel-content)
+
+>[!ENDSHADEBOX]
+
 {{$include /help/_includes/do-not-localize/content-management/ai-augmented-generative-text.md}}

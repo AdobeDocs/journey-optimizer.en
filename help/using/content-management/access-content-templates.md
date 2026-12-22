@@ -50,7 +50,7 @@ To access the content template list, select **[!UICONTROL Content Management]** 
 
 ![Content Templates entry in the Content Management left menu and the template list](assets/content-template-list.png)
 
-All the templates created on the current sandbox—either from a journey or a campaign using the **[!UICONTROL Save as template]** option, or from the **[!UICONTROL Content Templates]** menu—are displayed. [Learn how to create templates](#create-content-templates)
+All the templates created on the current sandbox—either from a journey or a campaign using the **[!UICONTROL Save as template]** option, or from the **[!UICONTROL Content Templates]** menu—are displayed. [Learn how to create templates](create-content-templates.md)
 
 The pane on the left allows you to organize content templates into folders. By default, all templates are displayed. When selecting a folder, only the templates and folders included in the selected folder are displayed. [Learn more](#folders)
 
@@ -139,11 +139,21 @@ Additional shortcuts are available depending on the channel. Access the drop-dow
 
 To edit a template's full content, click the desired item from the list and make the desired changes. You can also edit the content template properties by clicking the edit button next to the template's name.
 
-    ![SMS content template editor with the edit button next to the template name](assets/content-template-edit.png)
+![SMS content template editor with the edit button next to the template name](assets/content-template-edit.png)
 
 >[!NOTE]
 >
 >When a template is edited or deleted, campaigns or journeys including content created using this template are not impacted.
+
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also list, inspect, and update content templates with the **Content Management** skill.
+
+Try this prompt: *List my email content templates.*
+
+[Explore Coworker skills for content management](content-management-coworker-skills.md#content-management)
+
+>[!ENDSHADEBOX]
 
 ## Bulk actions {#bulk-actions-templates}
 

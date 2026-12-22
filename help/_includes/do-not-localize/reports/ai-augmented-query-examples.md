@@ -108,6 +108,7 @@ For complete understanding, this information should be combined with the documen
 * Learning more about journey properties attributes: [Journey properties attributes](/help/using/building-journeys/expression/journey-properties.md)
 * Learning more about Engageable Profiles and license usage: [Engageable Profiles and license usage](/help/using/audience/get-started-profiles.md)
 * Engageable Profiles count shown in the License Usage Dashboard: [License Usage Dashboard](/help/using/audience/license-usage.md)
+* To get the end-to-end timeline of a Read Audience journey batch with the Journey Execution Timeline skill: [Coworker for journeys](/help/using/building-journeys/journeys-coworker-skills.md)
 
 **Personas:**
 

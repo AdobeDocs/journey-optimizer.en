@@ -117,6 +117,16 @@ The **[!UICONTROL Latency breakdown]** table provides a detailed breakdown of la
 
 ➡️[See the KPIs section for a description of the Latency metrics](#kpis)
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also find out why custom actions fail in a journey with the **Journey Analyze** skill.
+
+Try this prompt: *Why are custom actions failing in journey [Journey Name]?*
+
+[Explore Coworker skills for journeys](../building-journeys/journeys-coworker-skills.md#journey-analyze)
+
+>[!ENDSHADEBOX]
+
 ## How-to video {#video}
 
 The video below shows how to monitor the reliability and performance of API calls made from your journeys to third-party systems.

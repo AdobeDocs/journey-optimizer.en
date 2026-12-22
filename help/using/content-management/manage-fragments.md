@@ -231,6 +231,16 @@ To incorporate additional attributes to a live fragment, follow the steps below.
     * [Learn how to use visual fragments](../email/use-visual-fragments.md)
     * [Learn how to use expression fragments](../personalization/use-expression-fragments.md)
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also list, update, and clone fragments with the **Content Management** skill.
+
+Try this prompt: *Clone fragment abc-123 as Promo Banner - Summer (Variant B).*
+
+[Explore Coworker skills for content management](content-management-coworker-skills.md#content-management)
+
+>[!ENDSHADEBOX]
+
 ## Explore references {#explore-references}
 
 You can display the list of the journeys, campaigns and content templates that are currently using a fragment. To do so, select **[!UICONTROL Explore references]** from the **[!UICONTROL More actions]** menu either in the fragment list or in the fragment properties screen.

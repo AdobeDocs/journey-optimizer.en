@@ -51,6 +51,7 @@ For complete understanding, this information should be combined with the documen
 * To view the report of a published landing page: [landing page report](/help/using/reports/lp-report-global-cja.md)
 * To view the live report of a published landing page: [last 24 hours live report](/help/using/reports/lp-report-live.md)
 * To edit the tags associated with a landing page: [tags](/help/using/start/search-filter-categorize.md)
+* To list and inspect landing pages with the Content Management skill: [Coworker for content management](/help/using/content-management/content-management-coworker-skills.md)
 
 **Personas:**
 

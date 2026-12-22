@@ -104,6 +104,16 @@ Each Orchestrated campaign in the list displays information such as the campaign
 
 In addition, a search bar and filters are available to facilitate easy searching within the list. For example, you can filter campaigns to display only those associated to a given channel or tag, or those created during a specific date range.
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also list, search, filter, and count your Orchestrated campaigns with the **Orchestrated Campaign Workflow** skill.
+
+Try this prompt: *List all my orchestrated campaigns.*
+
+[Explore Coworker skills for campaigns](campaigns-coworker-skills.md#orchestrated-campaign-workflow)
+
+>[!ENDSHADEBOX]
+
 ### Organize campaigns with folders {#folders}
 
 In the Campaigns inventory, click the **[!UICONTROL Show folders]** icon to open the folder view and organize your campaigns. [Learn how to work with folders](../start/search-filter-categorize.md#organize-folders) in *Search, filter, organize*.

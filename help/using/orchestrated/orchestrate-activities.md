@@ -122,6 +122,16 @@ To achieve this, activities below have been added:
 
 When you reach the end of a branch, you can add an **[!UICONTROL End]** activity to mark completion on the canvas. You can also configure that **[!UICONTROL End]** activity to send a signal to another Orchestrated campaign that is set to **[!UICONTROL Triggered by a signal]**, and pass parameters in the payload. [Learn more](trigger-orchestrated-campaign.md#signal-end).
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also view the activity graph of a campaign with the **Orchestrated Campaign Workflow** skill.
+
+Try this prompt: *Draw the graph for the Onboarding orchestrated campaign.*
+
+[Explore Coworker skills for campaigns](../campaigns/campaigns-coworker-skills.md#orchestrated-campaign-workflow)
+
+>[!ENDSHADEBOX]
+
 ## Next steps {#next}
 
 After you add channel activities to the canvas, [learn how to add personalization](add-personalization.md) in email, mobile, and other messages.

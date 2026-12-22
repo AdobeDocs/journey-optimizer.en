@@ -65,6 +65,7 @@ For complete understanding, this information should be combined with the documen
 * For adding personalization to channel activities after building the canvas: learn how to add personalization (orchestrated/add-personalization.md)
 * For reviewing transported data at a breaking point during execution: Visual flow monitoring (orchestrated/start-monitor-campaigns.md)
 * For starting and monitoring the Orchestrated campaign after the canvas is ready: Learn how to start an Orchestrated campaign and monitor its execution (orchestrated/start-monitor-campaigns.md)
+* To view the activity graph of a campaign with the Orchestrated Campaign Workflow skill: Coworker for campaigns (campaigns/campaigns-coworker-skills.md#orchestrated-campaign-workflow)
 
 **Personas:**
 

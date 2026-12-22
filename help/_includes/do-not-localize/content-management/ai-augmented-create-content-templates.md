@@ -61,6 +61,7 @@ For complete understanding, this information should be combined with the documen
 * To create code-based experience content: [Define code-based experience content](/help/using/code-based/create-code-based.md)
 * To add decision policies to code-based experience content templates: [Get started with decision policies](/help/using/experience-decisioning/create-decision.md)
 * To apply a theme to an email content template: [Apply themes to your email content](/help/using/email/apply-email-themes.md)
+* To create content templates with the Content Management skill: [Coworker for content management](/help/using/content-management/content-management-coworker-skills.md)
 
 **Personas:**
 

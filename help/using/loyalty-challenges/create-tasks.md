@@ -181,6 +181,16 @@ In the task **[!UICONTROL Properties]** pane, configure the basic task informati
 
 After configuring all attributes and properties, select **[!UICONTROL Create]** to save the task. The task is saved to your Tasks inventory and, if created from within a challenge, is automatically added to that challenge.
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also define a challenge's tasks when you create it with the **Loyalty Challenge Management** skill.
+
+Try this prompt: *Set up a challenge named "Go Paperless" that rewards postpaid subscribers with 500 bonus points after they enroll in autopay and switch to paperless billing within 30 days. Begin on the first of next month, Central timezone.*
+
+[Explore Coworker skills for Loyalty](loyalty-coworker-skills.md#loyalty-challenge-management)
+
+>[!ENDSHADEBOX]
+
 ## How-to video {#video}
 
 Learn how to create and configure tasks with this step-by-step tutorial:

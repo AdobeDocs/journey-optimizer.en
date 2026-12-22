@@ -169,6 +169,16 @@ To check in a more consistent way if your content is reliably accessible, go for
 
 * Assistive technologies like screen readers (for example: [NVDA](https://www.nvaccess.org/download/){target="_blank"}, or [VoiceOver](https://support.apple.com/en-ie/guide/iphone/iph3e2e415f/ios){target="_blank"} on iPhone) to experience emails from the perspective of visually impaired users.
  
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also check the accessibility of your content with the **Check Content Readiness** skill.
+
+Try this prompt: *Is this email copy ready to send? Check brand voice, clarity, accessibility, and compliance.*
+
+[Explore Coworker skills for content management](../content-management/content-management-coworker-skills.md#ce-channel-content)
+
+>[!ENDSHADEBOX]
+
 ## Use dark mode {#dark-mode}
 
 Dark mode enhances visual accessibility for users with light sensitivity or visual impairments, for an improved viewing experience.

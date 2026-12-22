@@ -69,6 +69,7 @@ For complete understanding, this information should be combined with the documen
 **Related pages:**
 
 * To configure the Custom event event mappings referenced by this page: [Learn how to configure event mappings](/help/using/loyalty-challenges/loyalty-admin.md)
+* To define a challenge's tasks when you create it with the Loyalty Challenge Management skill: [Coworker for Loyalty](/help/using/loyalty-challenges/loyalty-coworker-skills.md)
 
 **Personas:**
 
