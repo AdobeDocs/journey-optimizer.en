@@ -198,7 +198,7 @@ Use this summary to plan your implementation before configuring events.
 
 ## How events reach Journey Optimizer {#data-cycle}
 
-Events must be sent to [!DNL Journey Optimizer] as POST calls through [Adobe Experience Platform Streaming Ingestion APIs](https://experienceleague.adobe.com/docs/experience-platform/xdm/api/getting-started.html){target="_blank"}. The payload must follow XDM formatting.
+Events must be sent to [!DNL Journey Optimizer] as POST calls through [Adobe Experience Platform Streaming Ingestion APIs](https://experienceleague.adobe.com/docs/experience-platform/xdm/api/getting-started.html){target="_blank"}. The payload must follow XDM formatting. For request limits, see the [Streaming ingestion overview](https://experienceleague.adobe.com/en/docs/experience-platform/ingestion/streaming/overview){target="_blank"}.
 
 Both authenticated and unauthenticated streaming modes are supported. Batch-ingested events and events from internal [!DNL Journey Optimizer] datasets (message feedback, email tracking, and similar) cannot be used to trigger journeys — use a **Read Audience** activity instead for those use cases.
 

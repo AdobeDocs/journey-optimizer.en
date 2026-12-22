@@ -189,7 +189,7 @@ Requests to Adobe Experience Platform API are required to get propositions and s
 
 ## Server-side implementation {#server-side-implementation}
 
-If you have a server-side implementation, you can use the AEP Edge Network API.
+If you have a server-side implementation, you can use the AEP Edge Network API. For identity handling on server-to-server calls, see [Server-to-server collection](https://experienceleague.adobe.com/en/docs/experience-platform/collection/identity/overview#server-to-server){target="_blank"}.
 
 The steps below describe the process of fetching the content published on the edge by the code-based experience journeys and campaigns in a sample Edge Network API implementation for a webpage and displaying the personalized content.
 
