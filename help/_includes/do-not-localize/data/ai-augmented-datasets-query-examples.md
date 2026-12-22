@@ -35,8 +35,10 @@ For complete understanding, this information should be combined with the documen
 
 **Guardrails:**
 
+* Do not ingest customer data into Journey Optimizer system datasets.
 * Channel-specific context fields of the Message Feedback Event Dataset are not guaranteed to be populated on every event. Use message execution identifiers, feedback status, failure details, timestamps, and identity information as the primary correlation fields.
 * In some journeys, `messageID` may not be unique for each individual delivery: if a journey re-sends the same action to the same profile, the same `messageID` can be reused. To track or attribute events at the individual send level, combine the `journeyVersionID`, `journeyActionID`, and `batchInstanceID` (for batch journeys) or `identityMap` fields.
+* Join the AJO Message Feedback Event Dataset with the AJO Email Tracking Experience Event Dataset on `messageID`, the correlation ID shared by feedback and tracking events. Use this join to measure opens and clicks for successfully sent messages only, to check whether a message without engagement failed to be sent, or to align both datasets in an external reporting tool.
 * The `identityMap` in the Message Feedback Event Dataset reflects only the identity used at runtime. For push notifications, a `sent` event relies only on the ECID linked to the push token used to send the notification, while an `exclusion` event could rely on a custom identity. For additional namespaces (for example custom IDs), join the feedback records with a profile-related dataset.
 * A successful custom action HTTP call confirms only that the call completed. It does not confirm that the external system delivered a message.
 * In the Entity Dataset, an entry for a message is created only after the journey or campaign is published, and you may see the entry 30 minutes after the publication of the campaign or journey.
