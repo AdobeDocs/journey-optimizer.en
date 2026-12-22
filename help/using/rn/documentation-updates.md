@@ -353,7 +353,7 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 * A new **Use Image settings mode** section has been added to the generative content documentation. It explains the **Balanced**, **DAM**, and **Creative** modes available under **[!UICONTROL Image settings]**, which control whether AI-generated content sources images from your Digital Asset Management library, generates them with AI, or blends both. [Read more](../content-management/generative-uc.md#image-mode)
 
-* The **Get started with datasets** and **Query examples** pages have been updated to clarify that dataset status events (such as `sent`, `delivered`, and `bounce`) are recorded as separate, append-only records rather than updates to an existing record. [Read more](../data/get-started-datasets.md#system-datasets)
+* The **Get started with datasets** and **Query examples** pages have been updated to clarify that dataset status events (such as `sent` and `bounce`) are recorded as separate, append-only records rather than updates to an existing record. [Read more](../data/get-started-datasets.md#system-datasets)
 
 * The **AJO Entity Dataset** has been added to the system datasets list. Its reference in **Query examples** now explains write timing and why metadata records created before a journey rename can retain the earlier journey name. [Read more](../data/datasets-query-examples.md#entity-dataset)
 
