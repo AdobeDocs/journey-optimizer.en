@@ -162,7 +162,7 @@ Join this dataset with the AJO Email Tracking Experience Event Dataset on `messa
 >
 >* Channel-specific context fields are not guaranteed to be populated on every event. Use message execution identifiers, feedback status, failure details, timestamps, and identity information as the primary correlation fields.
 >
->* AJO can append multiple records as delivery events are received for a message. A later event does not update or replace an earlier one in place. The raw status values available depend on the channel and provider, so a message can have multiple records, but not every message produces every status. [Learn more](get-started-datasets.md#system-datasets)
+>* [!DNL Journey Optimizer] can append multiple records as delivery events are received for a message. A later event does not update or replace an earlier one in place. The raw status values available depend on the channel and provider, so a message can have multiple records, but not every message produces every status. [Learn more](get-started-datasets.md#system-datasets)
 
 For the complete list of fields, field paths, data types, and descriptions, see the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}.
 
