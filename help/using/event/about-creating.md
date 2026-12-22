@@ -91,7 +91,7 @@ Below are the first steps to configure a new event:
 
 1. The number of journeys that use this event is displayed in the **[!UICONTROL Used in]** field. You can click the **[!UICONTROL View journeys]** icon to display the list of journeys using this event.
 
-1. Define the schema and payload fields: this is where you select the event information (usually called a payload) journeys expects to receive. Events are streamed to the **Event Dataset** selected in the datastream. [Learn more about datastreams](https://experienceleague.adobe.com/en/docs/experience-platform/datastreams/configure){target="_blank"}. You will then be able to use this information in your journey. See [this section](../event/about-creating.md#define-the-payload-fields).
+1. Define the schema and payload fields: this is where you select the event information (usually called a payload) journeys expects to receive. Events are streamed to the **Event Dataset** selected in the datastream. To send events to a different dataset, see [Datastream configuration](https://experienceleague.adobe.com/en/docs/experience-platform/datastreams/configure){target="_blank"} and [Datastream overrides](https://experienceleague.adobe.com/en/docs/experience-platform/datastreams/overrides){target="_blank"}. You will then be able to use this information in your journey. See [this section](../event/about-creating.md#define-the-payload-fields).
 
    ![Parameters section of the event configuration pane with a schema selected](assets/jo-event5.png)
 
