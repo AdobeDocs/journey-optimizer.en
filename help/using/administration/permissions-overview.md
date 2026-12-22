@@ -55,6 +55,14 @@ In order to configure access control for Journey Optimizer, you must have system
 >
 >Coworker administrators decide which users and user groups can use Coworker. Coworker then applies each user's [!DNL Journey Optimizer] permissions. Learn more about [access control for Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/administration/access-control){target="_blank"}.
 
+## Give users access {#grant-access}
+
+To give a user access to [!DNL Journey Optimizer]:
+
+1. In the [!DNL Admin Console], add the user to an [!DNL Adobe Experience Platform] product profile. [Learn more about product profiles](https://experienceleague.adobe.com/en/docs/experience-platform/access-control/ui/browse){target="_blank"}
+
+1. In **[!UICONTROL Permissions]**, assign the user to a role that grants the [!DNL Journey Optimizer] permissions they need. [Learn how to assign a role](permissions.md#assigning-role)
+
 <!--
  A high-level workflow for gaining and assigning access permissions can be summarized as follows:
 

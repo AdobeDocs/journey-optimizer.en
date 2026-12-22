@@ -29,7 +29,7 @@ For complete understanding, this information should be combined with the documen
 
 **Guardrails:**
 
-* In a client-side Web SDK implementation, code-based experience items should be manually applied by the implementation code (using the `applyPersonalization` method) to update the DOM based on the decision.
+* In a client-side Web SDK implementation, code-based experience items should be manually applied by the implementation code to update the DOM based on the decision. The sample uses `applyPersonalization`, a helper function defined in the sample application, not a Web SDK command.
 * For code-based experience journeys and campaigns, display events must manually be sent to indicate when the content has been displayed.
 * Display events require both `eventType` and `propositionEventType` (`display: 1`). If either is missing, the display counter does not increment.
 * Tokens are optional in display events. Without `propositionAction.tokens`, the display is recorded for all the items of the decision. To record only some of the items, pass the `tokens` of the displayed items.
