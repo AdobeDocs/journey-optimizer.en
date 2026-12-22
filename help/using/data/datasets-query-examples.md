@@ -143,6 +143,27 @@ order by
 limit 100;
 ```
 
+### Landing page events {#landing-page-events}
+
+Landing page events can be recorded in this dataset with the root-level `eventType` value `message.tracked`. This field is separate from `_experience.customerJourneyManagement.messageInteraction.interactionType`. Use `interactionType` to tell the events apart, for example a visit from a submission. Do not use `eventType` alone to decide which interaction an event represents.
+
+This query returns the events recorded with the `message.tracked` event type:
+
+```sql
+select
+    timestamp,
+    eventType,
+    _experience.customerJourneyManagement.messageInteraction.interactionType AS interactionType
+from ajo_email_tracking_experience_event_dataset
+where
+    eventType = 'message.tracked'
+order by
+    timestamp
+limit 100;
+```
+
+This is not a list of every `eventType` value. For the current field names and paths, see the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}.
+
 ## Message feedback event dataset{#message-feedback-event-dataset}
 
 _Name in the interface: AJO Message Feedback Event Dataset_
