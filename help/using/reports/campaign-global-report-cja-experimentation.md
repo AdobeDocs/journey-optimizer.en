@@ -57,6 +57,8 @@ The **[!UICONTROL Experimentation]** tab provides key insights into the performa
 
 Note that defining the best performer might take some time. If your experiment is not successful, it will be set to **Inconclusive**.
 
+Content experiment metrics are not populated for messages sent in test mode.
+
 ![Experimentation Summary panel with an Inconclusive experiment result](assets/cja-experimentation-1.png)
 
 ### Experimentation KPIs {#experimentation-kpis}

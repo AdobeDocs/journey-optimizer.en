@@ -31,6 +31,7 @@ For complete understanding, this information should be combined with the documen
 * Reporting data is only available for published journeys or journeys in Dry run mode; draft journeys generate no data.
 * For Action activities, the Entered metric shows profiles passing through (not executed) in Dry run mode.
 * The Exited (forced exit) metric is always zero in Dry run mode.
+* The Entered count of an activity and the Delivered count of a message are different metrics and can differ.
 
 **Terminology:**
 * Canonical name: Live report (journey canvas) — Acronym: none — variants: journey live report, in-canvas reporting
