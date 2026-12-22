@@ -56,7 +56,7 @@ Feedback webhooks allow you to receive real-time status updates for messages sen
 
 You can manage webhook configurations from the **[!UICONTROL Administration]** / **[!UICONTROL Channels]** / **[!UICONTROL Feedback webhook settings]** menu. 
 
-![](assets/webhook-list.png)  
+![Feedback Webhooks page in the Feedback webhook settings menu](assets/webhook-list.png)  
 
 >[!NOTE]
 >Only one webhook configuration per **Organization + sandbox** combination is allowed.  
@@ -86,7 +86,7 @@ To create a webhook, follow these steps:
 
 1. In the **[!UICONTROL Basic Configuration]** section, provide the following details:
 
-    ![](assets/webhook-config.png)
+    ![Basic Configuration section of the Create feedback webhook page](assets/webhook-config.png)
 
     * **Webhook Name** - Enter a descriptive name to identify the webhook.  
     * **Channels** - Select the channel(s) for which this webhook should receive feedback (Email and/or Mobile).  
@@ -94,20 +94,20 @@ To create a webhook, follow these steps:
 
 1. In the **[!UICONTROL Authentication]** section, select the authentication method:  
 
-    ![](assets/webhook-authentication.png)  
+    ![Authentication section with JWT Authentication selected for a feedback webhook](assets/webhook-authentication.png)  
 
     * **No Authentication** – No authentication headers are added.  
     * **JWT Authentication** – Provide the required details if your endpoint requires JWT authentication.  
 
 1. In the **[!UICONTROL Header Parameters]** section, configure additional custom headers to be sent with each webhook request.
 
-    ![](assets/webhook-header.png)  
+    ![Header Parameters section of the Create feedback webhook page](assets/webhook-header.png)  
 
 1. Click **[!UICONTROL Submit]** to save the configuration.
 
 >[!NOTE]
 >
->ou can edit a webhook at any time. To do so, open it from the inventory then click the **[!UICONTROL Edit]** button.
+>You can edit a webhook at any time. To do so, open it from the inventory then click the **[!UICONTROL Edit]** button.
 
 ## Webhook payload structure
 
@@ -237,3 +237,5 @@ Every incoming request also includes a unique `requestId` that is sent back to t
 ## Next steps {#next}
 
 Once a feedback webhook has been created, you can enable it when configuring a **transactional API triggered campaign** audience. Learn more in this section: [Enable webhooks](../campaigns/api-triggered-campaign-audience.md#webhook)
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-feedback-webhooks.md}}

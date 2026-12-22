@@ -76,7 +76,7 @@ How profiles enter journeys and their expected rate depends on the first activit
 
 * **Audience qualification** journeys (unitary scenario, where you want to trigger a journey when a profile qualifies or disqualifies for a streaming audience): the maximum is 5,000 TPS. Note that this is a shared limit with journeys starting with events and is also shared across journeys at an **organization level**.
 
-* **Unitary event** journeys (unitary scenario, where you want to trigger a journey when an event is emitted from a profile): same as above, both sharing the same 5,000 TPS limit. More information regarding journey event throughput is available in [this section](../event/about-events.md#event-thoughput).
+* **Unitary event** journeys (unitary scenario, where you want to trigger a journey when an event is emitted from a profile): same as above, both sharing the same 5,000 TPS limit. More information regarding journey event throughput is available in [this section](../event/about-events.md#event-throughput).
 
 * **Business event** journeys (a unitary-to-batch scenario because a business event is always followed by a Read audience): business events count toward the 5,000 TPS quota. The Read audience activity that follows has the same limit as journeys starting with a Read audience (20,000 TPS).
 
@@ -123,6 +123,8 @@ A profile cannot be active in the same journey more than once at the same time, 
 Re-entrance settings are configured on the current journey version, but [!DNL Journey Optimizer] also checks whether the profile is already active in another active version of the same journey. If the profile is still progressing through an earlier version, a new entry is blocked until that active instance ends or the profile is removed.
 
 Publishing a new journey version does not move in-flight profiles to the new version. Profiles who already entered a previous version stay in that version until they exit the journey. If they become eligible again later, they enter the latest live version.
+
+When re-entrance is disabled, the 91-day restriction is tracked across all versions that share the same journey ID. Publishing a new version does not reset it: a profile cannot re-enter another version of that journey within 91 days of entering an earlier version. After the restriction expires, an eligible profile can enter the latest live version.
 
 **Example**
 

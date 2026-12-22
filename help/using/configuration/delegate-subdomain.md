@@ -105,7 +105,7 @@ The **[!UICONTROL Status]** column provides information on the subdomain delegat
 
 To access detailed information about a subdomain with the **[!UICONTROL Success]** status, open it from the list.
 
-![](assets/subdomain-delegated.png)
+![Details page of a delegated subdomain with Subdomain Verified status](assets/subdomain-delegated.png)
 
 You can:
     
@@ -154,17 +154,17 @@ To set up a new subdomain in [!DNL Journey Optimizer], follow the steps below.
     >
     >After creating a new subdomain with your DNS provider, allow 24-48 hours for DNS propagation before attempting delegation to Adobe.
 
-    ![](assets/subdomain-name.png)
+    ![Subdomain field in the Subdomain details section of Set up subdomain](assets/subdomain-name.png)
 
 1. Set up **[!UICONTROL DMARC record]** in the dedicated section. If the subdomain has an existing [DMARC record](dmarc-record.md), and if it is fetched by [!DNL Journey Optimizer], you can use the same values or change them as needed. If you do not add any values, the default values will be used. [Learn how to manage DMARC record](dmarc-record.md#set-up-dmarc)
 
-    ![](assets/dmarc-record-found.png)
+    ![DMARC record section with a record found on the parent domain](assets/dmarc-record-found.png)
 
 1. In the **[!UICONTROL DNS record]** section, the list of records to be placed in your DNS servers is displayed. Copy these records, either one by one, or by downloading a CSV file, then navigate to your domain hosting solution to generate the matching DNS records.
 
 1. Make sure that all the DNS records have been generated into your domain hosting solution. If everything is configured properly, check the box "I confirm...".
 
-    ![](assets/subdomain-submit.png)
+    ![DNS records and confirmation checkbox in the Set up subdomain page](assets/subdomain-submit.png)
 
 1. If you are setting up a subdomain with **CNAMEs**, go to [this section](#cname-subdomain-setup).
 
@@ -194,7 +194,7 @@ To set up a subdomain using CNAMEs, follow the steps below.
 
 1. Perform all the steps described in [this section](#set-up-subdomain).
 
-1. Before submitting your subdomain setup, you have one more step to complete - click  **[!UICONTROL Continue]**. Wait until Adobe verifies that the records are generated without errors on your hosting solution. This process can take up to 2 minutes.
+1. Before submitting your subdomain setup, you have one more step to complete - click **[!UICONTROL Continue]**. Wait until Adobe verifies that the records are generated without errors on your hosting solution. This process can take up to 2 minutes.
 
     >[!NOTE]
     >
@@ -206,7 +206,7 @@ To set up a subdomain using CNAMEs, follow the steps below.
 
 ➡️ [Learn how to create a subdomain using CNAME to point to Adobe-specific records in this video](#video)
 
-## Submit your subdomain set up {#submit-subdomain}
+## Submit your subdomain setup {#submit-subdomain}
 
 To complete your subdomain delegation, follow the steps below.
 
@@ -248,7 +248,7 @@ These steps are performed by Adobe and can take **up to 3 hours**.
 
 1. **Create tracking and mirror URLs**: if the domain is email.example.com, the tracking/mirror domain will be data.email.example.com. It is secured by installing the SSL certificate.
 
-1. **Provision CDN CloudFront**: if CDN is not setup already, Adobe provisions it for the your organization's ID.
+1. **Provision CDN CloudFront**: if CDN is not set up already, Adobe provisions it for your organization's ID.
 
 1. **Create CDN domain**: if the domain is email.example.com, the CDN domain will be cdn.email.example.com.
     
@@ -262,7 +262,7 @@ These steps are performed by Adobe and can take **up to 3 hours**.
 
 1. **Create forward DNS**: if this is the first subdomain that you are delegating, Adobe will create the forward DNS which is required to create PTR records - one for each of your IPs.
 
-1. **Create PTR record**: PTR record, also known as reverse DNS record, is required by the ISPs so that they do not mark the emails as spam. Gmail also recommends having PTR records for each IP. Adobe creates PTR records only when you delegate a subdomain for the first time, one for each IP, all IPs pointing that subdomain. For example, if the IP is *192.1.2.1* and the subdomain is *email.example.com*, the PTR record will be: *192.1.2.1  PTR r1.email.example.com*. You can update the PTR record afterwards to point to the new delegated domain. [Learn more about PTR records](ptr-records.md)
+1. **Create PTR record**: PTR record, also known as reverse DNS record, is required by the ISPs so that they do not mark the emails as spam. Gmail also recommends having PTR records for each IP. Adobe creates PTR records only when you delegate a subdomain for the first time, one for each IP, all IPs pointing to that subdomain. For example, if the IP is *192.1.2.1* and the subdomain is *email.example.com*, the PTR record will be: *192.1.2.1  PTR r1.email.example.com*. You can update the PTR record afterwards to point to the new delegated domain. [Learn more about PTR records](ptr-records.md)
 
 Once the checks are successful, the subdomain gets the **[!UICONTROL Success]** status. It is ready to be used to deliver messages.
 
@@ -298,7 +298,7 @@ First, perform the following steps in [!DNL Journey Optimizer]:
 
 Once done, reach out to your Adobe representative with the subdomain you want to undelegate.
 
-After you request is handled by Adobe, the undelegated domain is no longer displayed on the subdomain inventory page.
+After your request is handled by Adobe, the undelegated domain is no longer displayed on the subdomain inventory page.
 
 >[!CAUTION]
 >
@@ -309,8 +309,10 @@ After you request is handled by Adobe, the undelegated domain is no longer displ
 
 If subdomain delegation returns an error code, see [Subdomain delegation and DNS errors](subdomain-delegation-errors.md).
 
-## How-to video{#video}
+## How-to video {#video}
 
 Learn how to create a subdomain using CNAME to point to Adobe-specific records.
 
 >[!VIDEO](https://video.tv.adobe.com/v/339484?quality=12)
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-delegate-subdomain.md}}

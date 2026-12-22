@@ -43,7 +43,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-Once your campaign has been activated, you need to retrieve the generated sample cURL request and use it into the API to build your payload and trigger the campaign.
+Once your campaign has been activated, you need to retrieve the generated sample cURL request and use it in the API to build your payload and trigger the campaign.
 
 ## Must-read {#must-read}
 
@@ -51,17 +51,25 @@ Once your campaign has been activated, you need to retrieve the generated sample
 
 * **Call timeout** - The call to the Interactive Message Execution REST API has a timeout of 60 sec. However internal retries are in place in case of unexpected timeouts to guarantee the delivery.
 
+* **One audience execution at a time** - Only one batch execution can run at a time for a campaign. If you trigger the campaign while a previous execution is still running, the API returns a 422 error. Check the status of the previous execution before you trigger the campaign again.
+
+* **Unique x-request-id** - As a best practice, generate a new `x-request-id` header value for every API call, for example a UUID. If you reuse a value, the system can treat the call as a duplicate of an earlier one and skip it, even when the calls target different campaigns.
+
+For other guardrails and limitations, see [API triggered campaign guardrails](api-triggered-campaigns.md#guardrails).
+
 ## Trigger the campaign {#trigger}
+
+To trigger your live campaign with an API request, follow these steps:
 
 1. Open the campaign, then copy-paste the payload request from the **[!UICONTROL cURL request]** section. This payload includes all personalization (profile and context) variables used in the message. It is available once the campaign is live.
 
-    ![](assets/api-triggered-curl.png)
+    ![Copy button in the cURL request section of an API triggered campaign](assets/api-triggered-curl.png)
 
     >[!IMPORTANT]
     >
-    >The endpoints in the cURL section differ between standard and [High throughput campigns](../campaigns/api-triggered-high-throughput.md).
+    >The endpoints in the cURL section differ between standard and [High throughput campaigns](../campaigns/api-triggered-high-throughput.md).
 
-1. Use this cURL request into the APIs to build your payload and trigger the campaign. For more information, refer to the [Interactive Message Execution API documentation](https://developer.adobe.com/journey-optimizer-apis/references/messaging#tag/execution), where all endpoints for standard and High throughput campaigns are listed.
+1. Use this cURL request in the APIs to build your payload and trigger the campaign. For more information, refer to the [Interactive Message Execution API documentation](https://developer.adobe.com/journey-optimizer-apis/references/messaging#tag/execution), where all endpoints for standard and High throughput campaigns are listed.
 
     API call examples are also available on [this page](https://developer.adobe.com/journey-optimizer-apis/references/messaging-samples).
 

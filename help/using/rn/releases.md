@@ -51,7 +51,7 @@ As part of this model:
 
 ## Release timing and cadence {#release-timing}
 
-[!DNL Adobe Journey Optimizer] typically follows a monthly release cadence, with deployments usually taking place during the last week of each month. Monthly release notes and related documentation are published on Tuesdays of the release week. Pre-release notes are published on Fridays before the release week.
+[!DNL Adobe Journey Optimizer] typically follows a monthly release cadence, with deployments usually taking place during the last week of each month. Monthly release notes and related documentation are published on Tuesdays of the release week. Pre-release notes are available one week before the release.
 
 >[!TIP]
 >
@@ -109,7 +109,7 @@ You can subscribe to **email and in-product alerts** for [!DNL Journey Optimizer
 1. Under **Notifications**, find **Journey Optimizer**
 1. Enable **New releases** In-app and email notifications
 
-![Adobe Experience Cloud notification preferences panel for Journey Optimizer, with In-app and Email notifications enabled for Alerts, Approvals, and New releases categories](assets/do-not-localize/pulse-notif.png){width="70%"}
+![Journey Optimizer notification preferences with New releases enabled](assets/do-not-localize/pulse-notif.png){width="70%"}
 
 ## Frequently Asked Questions {#faq}
 

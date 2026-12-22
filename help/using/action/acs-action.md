@@ -51,7 +51,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-If you have Adobe Campaign Standard, a built-in action is available to allow the connection to Adobe Campaign Standard. You can send emails, push notifications and mobile messages using the Adobe Campaign Standard's Transactional Messaging capabilities.
+If you have Adobe Campaign Standard, a built-in action is available to allow the connection to Adobe Campaign Standard. You can send emails, push notifications and mobile messages using Adobe Campaign Standard's Transactional Messaging capabilities.
 
 The Campaign Standard transactional message and its associated event must be published in order to be used in Journey Optimizer. If the event is published but the message is not, it will not be visible in the Journey Optimizer interface. If the message is published but its associated event is not, it will be visible in the Journey Optimizer interface but it will not be usable.
 
@@ -73,11 +73,11 @@ To configure a Campaign Standard action, follow these steps:
 
 1. Select **[!UICONTROL Configurations]** in the ADMINISTRATION menu section. 
 
-1. In the  **[!UICONTROL Actions]** section, click **[!UICONTROL Manage]**. The list of actions is displayed.
+1. In the **[!UICONTROL Actions]** section, click **[!UICONTROL Manage]**. The list of actions is displayed.
 
 1. Select the built-in **[!UICONTROL AdobeCampaignStandard]** action. The action configuration pane opens on the right side of the screen.
 
-    ![](assets/actioncampaign.png)
+    ![AdobeCampaignStandard action configuration pane with the URL field](assets/actioncampaign.png)
 
 1. Copy your Adobe Campaign Standard instance URL and paste it in the **[!UICONTROL URL]** field.
 
@@ -95,7 +95,7 @@ To configure a Campaign Standard action, follow these steps:
 
 Once this configuration is done, three actions are available in the **[!UICONTROL Action]** category when designing a journey: **[!UICONTROL Email]**, **[!UICONTROL Push]**, **[!UICONTROL Mobile message]**. [Learn how to use them](../building-journeys/using-adobe-campaign-standard.md). 
 
-![](assets/journey58.png)
+![Journey canvas with the ACS actions category open in the left palette](assets/journey58.png)
 
 Use a **Reactions** event to react to tracking data related to a Campaign Standard message sent within the same journey:
 

@@ -77,3 +77,5 @@ Set up dynamic subdomains, personalized headers, and URL tracking to deliver tai
 :::
 
 ::::
+
+To give recipients an opt-out link in the email body as well as in the header, see [Manage email opt-out](../using/email/email-opt-out.md).

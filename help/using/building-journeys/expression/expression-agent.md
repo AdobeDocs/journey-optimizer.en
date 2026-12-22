@@ -34,7 +34,7 @@ To generate an expression using the Expression Assistant:
 
 1. Open the **[!UICONTROL Advanced expression editor]** in your journey, nfor example from a branching condition, an **[!UICONTROL Optimize]** activity, or a **[!UICONTROL Wait]** activity with a custom date.
 
-   ![](../assets/expression-assistant-pane.png)
+   ![AI Assistant pane with a text field in the Advanced expression editor](../assets/expression-assistant-pane.png)
 
 1. In the text field, describe the expression you want to generate in plain language. For example:
 
@@ -53,7 +53,7 @@ To generate an expression using the Expression Assistant:
 
 1. Once the expression is ready, review the result in the panel.
 
-   ![](../assets/expression-assistant-result.png)
+   ![Generated expression with Apply button in the AI Assistant pane](../assets/expression-assistant-result.png)
 
    * Click the ![Preview icon](../assets/do-not-localize/generation-preview.svg) icon before applying to review the assistant's output for the scenario you requested.
 

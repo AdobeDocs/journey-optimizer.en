@@ -77,21 +77,21 @@ Once [your brand is set up and published](brands.md), assess your brand alignmen
 
 1. Open the **[!UICONTROL Brand Alignment]** menu in the Email Designer.
     
-    Your content automatically evaluates against your default brand. [Learn how to assign a default brand](brands.md).
+    Your content is automatically evaluated against your default brand. [Learn how to assign a default brand](brands.md).
 
-    ![](assets/brand-score-1.png)
+    ![Brand alignment button in the Email Designer right-hand menu](assets/brand-score-1.png)
 
 1. To evaluate using a different brand, select it from the **[!UICONTROL Brand]** drop-down menu and click **[!UICONTROL Evaluate score]**.
 
-    ![](assets/brand-score-2.png)
+    ![Content review pane with the Brand drop-down and Evaluate scores button](assets/brand-score-2.png)
 
 1. Browse through the **[!UICONTROL Writing style]** or **[!UICONTROL Visual content]** to see more insights into your score.
 
-    ![](assets/brand-score-3.png)
+    ![Brand alignment and Content quality scores in the Content review pane](assets/brand-score-3.png)
 
 1. Click the ![Full screen icon for detailed insights](assets/do-not-localize/Smock_FullScreen_18_N.svg "Full screen") icon to see more insights into your score.
 
-    ![](assets/brand-score-5.png)
+    ![Fullscreen button in the Writing style alignment score pane](assets/brand-score-5.png)
 
 1. Select any flagged guideline to view specific feedback and suggestions. Brand alignment evaluates the following categories:
 
@@ -108,7 +108,7 @@ Once [your brand is set up and published](brands.md), assess your brand alignmen
 
 
 
-    ![](assets/brand-score-4.png)
+    ![Brands dialog with specific feedback on a selected guideline and the email preview](assets/brand-score-4.png)
 
 1. Edit your content based on the recommendations to improve brand alignment.
 
@@ -120,7 +120,7 @@ Once [your brand is set up and published](brands.md), assess your brand alignmen
 >
 >Content quality evaluation is independent of brand guidelines. Even if a brand is selected in the drop-down menu, its guidelines are not applied to the quality check. The brand selection is only relevant for brand alignment scoring.
 
-In addition to brand alignment, you can assess general content quality to identify potential issues with readability, content cohesiveness, and effectivenes, independent of your brand guidelines.
+In addition to brand alignment, you can assess general content quality to identify potential issues with readability, content cohesiveness, and effectiveness, independent of your brand guidelines.
 
 To evaluate your content quality:
 
@@ -128,19 +128,19 @@ To evaluate your content quality:
 
 1. Open the **[!UICONTROL Brand Alignment]** menu in the Email Designer.
 
-    ![](assets/brand-score-1.png)
+    ![Brand alignment button in the Email Designer right-hand menu](assets/brand-score-1.png)
 
 1. Click **[!UICONTROL Evaluate score]** to generate both brand alignment and content quality scores.
 
-    ![](assets/brand-score-2.png)
+    ![Content review pane with the Brand drop-down and Evaluate scores button](assets/brand-score-2.png)
 
 1. Navigate to the **[!UICONTROL Overall quality]** tab to review your content quality insights and recommendations.
 
-    ![](assets/brand-score-6.png)
+    ![Overall quality entry in the Content quality section of the Content review pane](assets/brand-score-6.png)
 
 1. Click the ![Full screen icon for detailed insights](assets/do-not-localize/Smock_FullScreen_18_N.svg "Full screen") icon for a detailed view of your quality score.
 
-    ![](assets/brand-score-7.png)
+    ![Fullscreen button in the Content quality alignment score pane](assets/brand-score-7.png)
 
 1. Select any flagged item to view specific feedback and actionable suggestions for improvement. Scores are based on the following categories:
 
@@ -151,7 +151,7 @@ To evaluate your content quality:
     * **[!UICONTROL Content Cohesiveness]**: Ensures your content flows smoothly and stays on topic.
     * **[!UICONTROL Proofreading]**: Checks for spelling, grammar, and clarity issues.
 
-    ![](assets/brand-score-8.png)
+    ![Brands dialog with Content quality categories and feedback on a flagged text](assets/brand-score-8.png)
 
 1. Edit your content based on the recommendations to enhance readability, content cohesiveness, and overall quality.
 
@@ -159,10 +159,12 @@ To evaluate your content quality:
 
 ## How-to video {#video}
 
-The video below shows how how to create and customize your own brands to clearly define your visual and verbal identity across communications.
+The video below shows how to create and customize your own brands to clearly define your visual and verbal identity across communications.
 
 +++ See video
 
 >[!VIDEO](https://video.tv.adobe.com/v/3470544/?learn=on)
 
 +++
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-brands-score.md}}

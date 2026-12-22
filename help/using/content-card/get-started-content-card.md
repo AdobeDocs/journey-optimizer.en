@@ -45,18 +45,20 @@ Content cards are a new digital messaging feature in Adobe Journey Optimizer tha
 
 This feature enables marketers to present relevant, rich media content to users, driving higher engagement and ensuring important messages are seen without disrupting the user journey.
 
+Content cards are available in journeys and in action campaigns (Marketing) only. For the full list of channels by journey and campaign type, refer to [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
+
 <table style="table-layout:fixed"><tr style="border: 0;">
 <td>
 <a href="content-card-configuration.md">
-<img alt="Lead" src="../assets/do-not-localize/sms-config.jpg">
+<img alt="Configure content cards channel" src="../assets/do-not-localize/sms-config.jpg">
 </a>
-<div><a href="content-card-configuration.md"><strong>Configure content cards channel</strong>
+<div><a href="content-card-configuration.md"><strong>Configure content cards channel</strong></a>
 </div>
 <p>
 </td>
 <td>
 <a href="create-content-card.md">
-<img alt="Infrequent" src="../assets/do-not-localize/sms-create.jpeg">
+<img alt="Create a content card" src="../assets/do-not-localize/sms-create.jpeg">
 </a>
 <div>
 <a href="create-content-card.md"><strong>Create a content card</strong></a>
@@ -64,7 +66,7 @@ This feature enables marketers to present relevant, rich media content to users,
 <p></td>
 <td>
 <a href="design-content-card.md">
-<img alt="Validation" src="../assets/do-not-localize/web-design.jpg">
+<img alt="Design a content card" src="../assets/do-not-localize/web-design.jpg">
 </a>
 <div>
 <a href="design-content-card.md"><strong>Design a content card</strong></a>

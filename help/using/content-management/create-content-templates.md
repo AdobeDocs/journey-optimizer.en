@@ -72,7 +72,7 @@ To create a content template from scratch, follow the steps below.
 
 1. Fill in the template details and select the desired channel.
 
-    ![](assets/content-template-channels.png)
+    ![Create template screen with the Channel drop-down list open](assets/content-template-channels.png)
 
     >[!NOTE]
     >
@@ -84,7 +84,7 @@ To create a content template from scratch, follow the steps below.
 
 1. Click **[!UICONTROL Create]** and design your content as needed, the same way you would for any content inside a journey or a campaign, according to the channel you selected.
 
-    ![](assets/content-template-edition.png)
+    ![SMS content template editor with the Compose message section](assets/content-template-edition.png)
 
     Learn how to create content for the different channels in the following sections:
     * [Define email content](../email/get-started-email-design.md)
@@ -105,7 +105,7 @@ To create a content template from scratch, follow the steps below.
 
 1. Click the arrow next to the template name to return to the **[!UICONTROL Details]** screen.
 
-    ![](assets/content-template-back.png)
+    ![Back arrow next to the template name in the SMS content template editor](assets/content-template-back.png)
 
 This template is now ready to be used when building any content within [!DNL Journey Optimizer]. [Learn how](#use-content-templates)
 
@@ -121,15 +121,15 @@ When designing any content in a campaign or a journey, you can save it for futur
 
 1. Select **[!UICONTROL Save as content template]** from the drop-down menu.
 
-    ![](assets/content-template-button-save.png)
+    ![Save as content template option in the Content template drop-down menu](assets/content-template-button-save.png)
 
     If you are in the [Email Designer](../email/get-started-email-design.md), you can also select this option from the **[!UICONTROL More]** drop-down list in the top-right corner of the screen.
 
-    ![](assets/content-template-more-button-save.png)
+    ![Save as content template option in the More drop-down list of the Email Designer](assets/content-template-more-button-save.png)
 
 1. Add a name and description for this template.
 
-    ![](assets/content-template-name.png)
+    ![Save as content template screen to name and describe the new template](assets/content-template-name.png)
 
     >[!NOTE]
     >
@@ -149,3 +149,4 @@ You can now use this template when building any content within [!DNL Journey Opt
 >
 >Any change to the new template is not propagated to the content it originates from. Similarly, when the original content is edited, the new template is not modified.
 
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-create-content-templates.md}}

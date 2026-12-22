@@ -57,7 +57,7 @@ Usage reports require an API credential with **[!UICONTROL SMS vendor]** set to 
 
 1. In the left rail, go to **[!UICONTROL Administration]** > **[!UICONTROL Channels]** > **[!UICONTROL SMS Settings]**, then select **[!UICONTROL API Credentials]**. Click **[!UICONTROL Create new API credentials]**.
 
-    ![](assets/sms-report-api-1.png)
+    ![Create API credential button on the API Credentials page](assets/sms-report-api-1.png)
 
 1. Configure the credential as follows:
 
@@ -71,7 +71,7 @@ Usage reports require an API credential with **[!UICONTROL SMS vendor]** set to 
     
     * **[!UICONTROL API Token]**: enter the API token used to authenticate requests to Sinch.
 
-    ![](assets/sms-report-api-2.png)
+    ![Create API credentials form with Sinch MMS selected as SMS Vendor](assets/sms-report-api-2.png)
 
 1. Click **[!UICONTROL Submit]** when you finish configuring the credential.
 
@@ -103,9 +103,9 @@ The SMS usage reports present mobile-originated (MO) and mobile-terminated (MT) 
 
 1. In the left rail, browse to **[!UICONTROL Administration]** > **[!UICONTROL Channels]** > **[!UICONTROL SMS Settings]**. 
 
-1. Access the **[!UICONTROL View SMS usage metrics]** menu, then, click **[!UICONTROL Configure new report]**.
+1. Access the **[!UICONTROL View SMS usage metrics]** menu, then click **[!UICONTROL Configure new report]**.
 
-    ![](assets/usage_report_1.png)
+    ![Configure new report button on the SMS usage metrics page](assets/usage_report_1.png)
   
 1. Configure the report:
 
@@ -113,7 +113,7 @@ The SMS usage reports present mobile-originated (MO) and mobile-terminated (MT) 
     * **[!UICONTROL SMS credentials]**: select the **Sinch MMS** API credential you previously created for your SMS usage reporting.
     * **[!UICONTROL Start date]** and **[!UICONTROL End date]**: set the date range for the report. Usage data is available only for the last 90 days.
 
-      ![](assets/usage_report_2.png)
+      ![Configure a usage report dialog with the Configure report button](assets/usage_report_2.png)
 
 1. Click **[!UICONTROL Configure report]** to submit the request. 
 
@@ -127,7 +127,7 @@ The SMS usage reports present mobile-originated (MO) and mobile-terminated (MT) 
 
     * **Daily SMS volume**: SMS volume by day, broken down by short code.
 
-      ![](assets/usage_report_3.png)
+      ![SMS usage report with usage summary table and daily SMS volume chart](assets/usage_report_3.png)
 
 1. To export the report, click **[!UICONTROL Download CSV]**. Journey Optimizer downloads a CSV file for the report you are viewing.
 

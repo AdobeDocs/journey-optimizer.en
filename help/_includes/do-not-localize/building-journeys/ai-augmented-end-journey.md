@@ -50,4 +50,16 @@ For complete understanding, this information should be combined with the documen
 * **Q: What happens to profiles still in a journey when the 91-day timeout hits?** — They are automatically exited from the journey at that point.
 * **Q: Do I need special permissions to stop a journey?** — Yes, the Manage journeys permission is required, plus Campaigns > Publish Campaigns if the journey contains inline campaigns or messaging nodes.
 
+**Personas:**
+
+* **marketer:** Can close a live journey with Close to new entrances, so profiles already in it can finish but new users cannot enter. Can stop a Live or Paused journey with Stop, only in case of an emergency and if all journey processing must be ended immediately. Can select either option from the Ellipsis button in the list of journeys, or from the down arrow at the top-right of the journey. Can change the End tag label on each path of a journey with several paths, to make reports easier to read. The page states that a closed or stopped journey cannot be restarted or deleted, and that only finished journeys can be deleted. Where: "How a live journey ends".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** In the Journeys list, select the Ellipsis button to the right of the journey name, then select Close to new entrances.
+* **Success check:** The journey has the status Closed and stops letting new individuals enter it.
+* **Previous:** For practical guidance on when and how profiles should exit journeys, with real-world exit scenarios and best practices: [Journey entry and exit criteria guide](/help/using/building-journeys/entry-exit-criteria-guide.md); To stop a Paused journey directly, without resuming it to Live first: [Learn more about stopping a paused journey](/help/using/building-journeys/journey-pause.md)
+* **Next:** To create a new version of a closed or stopped journey, which cannot be restarted or deleted: [create a new version](/help/using/building-journeys/publish-journey.md); To learn about journey reports, which are easier to read when each end of a journey with several paths has a label: [journey reports](/help/using/reports/live-report.md)
+
 +++

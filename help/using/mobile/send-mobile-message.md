@@ -57,7 +57,7 @@ Once your message content has been defined, you can preview its content using ei
 * Click **[!UICONTROL Simulate content]** to test content variations with sample input data or AI auto-generation. [Learn how to simulate content variations](../test-approve/simulate-sample-input.md)
 * Click **[!UICONTROL Simulate content]**, then select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown to preview with test profiles.
 
-![](assets/sms_preview_2.png)
+![SMS message preview in the Simulate screen](assets/sms_preview_2.png)
 
 Detailed information on how to preview & test content is available in the [Content Management](../content-management/preview-test.md) section.
 
@@ -65,7 +65,7 @@ Detailed information on how to preview & test content is available in the [Conte
 
 A character count is displayed when accessing either simulation method from **[!UICONTROL Simulate content]** to assist in planning and managing your Mobile messages.
 
-![](assets/sms_preview_3.png)
+![Character count of an SMS message in the Simulate screen](assets/sms_preview_3.png)
 
 Journey Optimizer uses UTF-8 encoding in its SMS editor, allowing you to type or paste double-byte or Unicode characters. These characters are then transmitted to the service provider for delivery. Most SMS providers use GSM 7-bit encoding for standard messages with a 160-character limit and switch to UTF-16 (UCS-2) when non-GSM characters are detected with a 70-character limit.
 
@@ -84,8 +84,6 @@ Note that the character count does not reflect variations introduced by dynamic 
 > To improve your deliverability, use the phone numbers in the formats supported by the provider. For example, Twilio and Sinch only support phone numbers in E.164 format.
 
 You must check alerts in the upper section of the editor. Some of them are simple warnings, but others can prevent you from sending the message. Two types of alerts can happen: warnings and errors.
-
-![](assets/sms-alert-button.png)
 
 * **Warnings** refer to recommendations and best practices. For example, a warning message is displayed if your Mobile message is empty or if character limits may be exceeded with dynamic content.
 

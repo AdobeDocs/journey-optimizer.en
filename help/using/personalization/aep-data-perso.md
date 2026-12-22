@@ -47,8 +47,6 @@ topic_v2:
 >[!AVAILABILITY]
 >
 >This feature is currently available to all customers as a limited availability release.
->
->For now, the "datasetLookup" helper function can be used within expression fragments for a limited set of customers. To gain access, contact your Adobe representative.
 
 Journey Optimizer allows you to leverage data from Adobe Experience Platform record datasets in the personalization editor to [personalize your content](../personalization/personalize.md). Before starting, datasets needed for lookup personalization must first be enabled for lookup. Detailed information is available in this section: [Use Adobe Experience Platform data](../data/lookup-aep-data.md).
 
@@ -58,7 +56,7 @@ Once a dataset has been enabled for lookup personalization, you can use its data
 
 1. Navigate to the helper functions list and add the **datasetLookup** helper function to the code pane.
 
-    ![](assets/aep-data-helper.png)
+    ![datasetLookup helper function added to the code pane of the personalization editor](assets/aep-data-helper.png)
 
 1. This function provides a predefined syntax to allow you to call fields from your Adobe Experience Platform datasets. The syntax is as follows:
 
@@ -69,7 +67,7 @@ Once a dataset has been enabled for lookup personalization, you can use its data
     ```
 
     * **datasetId** is the ID of the dataset you are working with.
-    * **id** is the ID of the source column that should be joined with the primary identity of the look up dataset. 
+    * **id** is the ID of the source column that should be joined with the primary identity of the lookup dataset. 
 
         >[!NOTE]
         >
@@ -85,7 +83,7 @@ Once a dataset has been enabled for lookup personalization, you can use its data
 
     Dataset IDs can be retrieved in Adobe Experience Platform user interface. Learn how to work with datasets in the [Adobe Experience Platform documentation](https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/user-guide#view-datasets){target="_blank"}.
 
-    ![](assets/aep-data-dataset.png)
+    ![Dataset ID in the details pane of a dataset in Adobe Experience Platform](assets/aep-data-dataset.png)
 
     +++
 
@@ -98,10 +96,10 @@ Once a dataset has been enabled for lookup personalization, you can use its data
     ```
     
     * We are working in the dataset whose ID is "1234567890abcdtId",
-    * The field we want to use to make a join with the look up dataset is *profile.upcomingFlightId*,
+    * The field we want to use to make a join with the lookup dataset is *profile.upcomingFlightId*,
     * We want to include all the field values under the "flight" reference.
 
-1. Once that the syntax to call in the Adobe Experience Platform dataset has been configured, you can specify which fields you want to retrieve. The syntax is as follows:
+1. Once the syntax to call in the Adobe Experience Platform dataset has been configured, you can specify which fields you want to retrieve. The syntax is as follows:
 
     ```
 
@@ -120,9 +118,9 @@ Once a dataset has been enabled for lookup personalization, you can use its data
 
         +++Where to retrieve a field ID?
 
-        Fields IDs can be retrieved when previewing a dataset in Adobe Experience Platform user interface. Learn how to preview datasets in the [Adobe Experience Platform documentation](https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/user-guide#preview){target="_blank"}.
+        Field IDs can be retrieved when previewing a dataset in Adobe Experience Platform user interface. Learn how to preview datasets in the [Adobe Experience Platform documentation](https://experienceleague.adobe.com/en/docs/experience-platform/catalog/datasets/user-guide#preview){target="_blank"}.
 
-        ![](assets/aep-data-field.png)
+        ![Schema field Path in the Field properties pane of Adobe Experience Platform](assets/aep-data-field.png)
 
         +++
 
@@ -134,6 +132,6 @@ Once a dataset has been enabled for lookup personalization, you can use its data
 1. Now that your code is ready, you can complete your content as usual, and test it using either simulation method: click **[!UICONTROL Simulate content]** to test content variations with sample input data or AI auto-generation, or click **[!UICONTROL Simulate content]**, then select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown to preview with test profiles. [Learn how to preview and test content](../content-management/preview-test.md)
 
 
-    ![](assets/aep-data-sample.png)
+    ![Personalization editor with a datasetLookup example for boarding time and gate](assets/aep-data-sample.png)
 
 {{$include /help/_includes/do-not-localize/personalization/ai-augmented-aep-data-perso.md}}

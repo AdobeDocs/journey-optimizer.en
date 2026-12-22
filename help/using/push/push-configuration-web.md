@@ -82,13 +82,13 @@ To assign **Property** and **Company** rights, follow the steps below:
 
 1. From the **[!UICONTROL Products]** tab, select the **[!UICONTROL Adobe Experience Platform Data Collection]** card.
 
-    ![](assets/push_product_1.png)
+    ![Adobe Experience Platform Data Collection card in the Admin Console Products tab](assets/push_product_1.png)
 
 1. Select an existing **[!UICONTROL Product Profile]** or create a new one with the **[!UICONTROL New profile]** button. Learn how to create a new **[!UICONTROL New profile]** in the [Admin console documentation](https://experienceleague.adobe.com/docs/experience-platform/access-control/ui/create-profile.html#ui){target="_blank"}.
 
 1. From the **[!UICONTROL Permissions]** tab, select **[!UICONTROL Property rights]**.
 
-    ![](assets/push_product_2.png)
+    ![Property Rights in the Permissions tab of a product profile](assets/push_product_2.png)
 
 1. Click **[!UICONTROL Add all]**. This will add the following right to your product profile:
     * **[!UICONTROL Approve]**
@@ -101,7 +101,7 @@ To assign **Property** and **Company** rights, follow the steps below:
 
 1. Then, select **[!UICONTROL Company rights]** in the left-hand menu.
 
-    ![](assets/push_product_4.png)
+    ![Company Rights in the left-hand menu of the Edit Permissions dialog](assets/push_product_4.png)
 
 1. Add the following rights:
 
@@ -110,7 +110,7 @@ To assign **Property** and **Company** rights, follow the steps below:
 
     These permissions are required for the mobile app developer to set up push credentials in **Adobe Experience Platform Data Collection** and define Push Notification channel configurations (i.e. message presets) in **Adobe Journey Optimizer**.
 
-    ![](assets/push_product_5.png)
+    ![Company Rights permission items in the Edit Permissions dialog](assets/push_product_5.png)
 
 1. Click **[!UICONTROL Save]**.
 
@@ -124,7 +124,7 @@ To assign this **[!UICONTROL Product profile]** to users, follow the steps below
 
 1. From the **[!UICONTROL Users]** tab, click **[!UICONTROL Add user]**.
 
-    ![](assets/push_product_6.png)
+    ![Add User button in the Users tab of a product profile](assets/push_product_6.png)
 
 1. Type in your user's name or email address and select the user. Then, click **[!UICONTROL Save]**.
 
@@ -132,7 +132,7 @@ To assign this **[!UICONTROL Product profile]** to users, follow the steps below
    >
    >If the user was not previously created in the Admin console, refer to the [Add users documentation](https://helpx.adobe.com/enterprise/admin-guide.html/enterprise/using/manage-users-individually.ug.html#add-users).
 
-    ![](assets/push_product_7.png)
+    ![Add User dialog with the user search field and a matching result](assets/push_product_7.png)
 
 
 ### Check your datasets {#push-datasets}
@@ -169,7 +169,7 @@ The mobile app push credential registration is required to authorize Adobe to se
 
 1. From the **[!UICONTROL Platform]** drop-don, select **[!UICONTROL Web]**.
 
-    ![](assets/add-app-config-web.png)
+    ![Create push credential page with Web selected as the platform](assets/add-app-config-web.png)
 
 1. Provide the **[!UICONTROL App ID]**.
 
@@ -183,7 +183,7 @@ Once creating your push credentials, you need to create a configuration to be ab
 
 1. Access the **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]** menu, then click **[!UICONTROL Create channel configuration]**.
 
-    ![](assets/push-config-9.png)
+    ![Channel configurations page with the Create channel configuration button](assets/push-config-9.png)
 
 1. Enter a name and a description (optional) for the configuration.
 
@@ -196,7 +196,7 @@ Once creating your push credentials, you need to create a configuration to be ab
 
 1. Select **Push** channel.
 
-    ![](assets/push-config-10.png)
+    ![Create channel configuration page with Push selected as the channel](assets/push-config-10.png)
 
 1. Select **[!UICONTROL Marketing action]**(s) to associate consent policies to the messages using this configuration. All consent policies associated with the marketing action are leveraged in order to respect the preferences of your customers. [Learn more](../action/consent.md#surface-marketing-actions)
 

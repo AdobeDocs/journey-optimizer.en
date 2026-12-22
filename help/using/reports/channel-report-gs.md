@@ -68,13 +68,13 @@ To assign the corresponding permission to your **[!UICONTROL Role]**:
 
 1. From your **[!UICONTROL Role]** dashboard, click **[!UICONTROL Edit]**.
         
-    ![](assets/channel_permission_1.png)
+    ![Edit button on a Role dashboard in the Permissions product](assets/channel_permission_1.png)
 
 1. Drag and drop the **[!UICONTROL Reports]** resource to assign permission.
 
     From the **[!UICONTROL Report]** resource drop-down, select the **[!UICONTROL View Channel Reports]** permission.
 
-    ![](assets/channel_permission_2.png)
+    ![View Channel Reports permission in the Reports resource drop-down](assets/channel_permission_2.png)
 
 1. Click **[!UICONTROL Save]**.
 
@@ -88,17 +88,17 @@ To access and manage your channel reports, follow these steps:
 
 1. Navigate to the **[!UICONTROL Reports]** menu within the **[!UICONTROL Journey Management]** section.
 
-    ![](assets/channel_report_1.png)
+    ![Reports menu in the Journey Management section](assets/channel_report_1.png)
 
 1. From your dashboard, choose a **Start** and **[!UICONTROL End time]** to target specific data.
 
 1. From the **[!UICONTROL Action from]** drop-down, select if you want to target Campaigns, Journeys or both.
 
-    ![](assets/channel_report_2.png)
+    ![Action from drop-down in the Reports dashboard](assets/channel_report_2.png)
 
 1. Click **[!UICONTROL Modify]** to resize or remove widgets to create a dashboard that meets your specific needs.
 
-    ![](assets/channel_report_3.png)
+    ![Reports dashboard with widgets being resized after clicking Modify](assets/channel_report_3.png)
 
 1. Once you are satisfied with the display order and the size of your widgets, click **[!UICONTROL Save]**.
 
@@ -106,7 +106,7 @@ To access and manage your channel reports, follow these steps:
 
 1. Click the percentage icon to display your data as rates.
 
-    ![](assets/channel_report_4.png)
+    ![Percentage icon in the Email - Total sending statistics widget](assets/channel_report_4.png)
 
 ## Export your reports {#export-reports}
 
@@ -116,6 +116,8 @@ You can easily export your different reports to PDF or CSV formats, which enable
 
 >[!TAB Export your report as a PDF file]
 
+To export your channel report as a PDF file, follow these steps:
+
 1. From your report, click **[!UICONTROL Export]** and select **[!UICONTROL PDF file]**.
 
 1. From the Print window, configure your document as needed. Note that options may vary depending on your browser.
@@ -124,9 +126,11 @@ You can easily export your different reports to PDF or CSV formats, which enable
 
 1. Locate the folder where you want to save your file, rename it if needed and click Save.
 
-Your report is now available to view or share in a pdf file.
+Your report is now available to view or share in a PDF file.
 
 >[!TAB Export your report as a CSV file]
+
+To export your channel report data as a CSV file, follow these steps:
 
 1. From your report, click **[!UICONTROL Export]** and select **[!UICONTROL CSV file]** to generate a CSV file at overall report-level. 
 
@@ -139,3 +143,5 @@ Your report is now available to view or share in a pdf file.
     If you generated the file at the widget level, it specifically provides data for the selected widget.
 
 >[!ENDTABS]
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-channel-report-gs.md}}

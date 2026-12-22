@@ -75,7 +75,7 @@ To create an IP pool, follow these steps:
 
 1. Access the **[!UICONTROL Administration]** > **[!UICONTROL Channels]** > **[!UICONTROL Email settings]** > **[!UICONTROL IP pools]** menu, then click **[!UICONTROL Create IP Pool]**.
 
-    ![](assets/ip-pool-create.png)
+    ![IP pools list with the Create IP pool button](assets/ip-pool-create.png)
 
 1. Provide a name and a description (optional) for the IP pool.
 
@@ -85,21 +85,33 @@ To create an IP pool, follow these steps:
 
 1. Select the IP addresses to include in the pool from the drop-down list, then click **[!UICONTROL Submit]**. All IP addresses provisioned with your instance are available in the list.
 
-    ![](assets/ip-pool-config.png)
+    ![IP pool details form with selected IPs and the Submit button](assets/ip-pool-config.png)
 
-When selecting IPs, you can see from the list the PTR records associated with the IPs. This allows you to verify the branding information for each IP when creating an IP pool, and to select IPs with the same branding information for example. [Learn more about PTR records](ptr-records.md)
+    When selecting IPs, you can see from the list the PTR records associated with the IPs. This allows you to verify the branding information for each IP when creating an IP pool, and to select IPs with the same branding information for example. [Learn more about PTR records](ptr-records.md)
 
-![](assets/ip-pool-ptr-record.png)
+    ![IPs drop-down list showing PTR records associated with each IP address](assets/ip-pool-ptr-record.png)
 
->[!NOTE]
->
->If no PTR record is configured for an IP, you cannot select that IP. Reach out to your Adobe representative for configuring the PTR record of that IP.<!--Now this only happens when first subdomain delegated to Adobe is with CNAME method.-->
+    >[!NOTE]
+    >
+    >If no PTR record is configured for an IP, you cannot select that IP. Reach out to your Adobe representative for configuring the PTR record of that IP.<!--Now this only happens when first subdomain delegated to Adobe is with CNAME method.-->
+
+1. If your organization has purchased the [High throughput transactional messaging](../campaigns/api-triggered-high-throughput.md) add-on, select the **[!UICONTROL Enable high-throughput]** option.
+
+    ![High-Throughput section with Enable high-throughput option in IP pool details](assets/ip-pool-high-throughput.png)
+
+    This creates a dedicated high throughput IP pool which can only be used with [High throughput channel configurations](../campaigns/api-triggered-high-throughput.md#setup-guidelines).
+    
+    >[!IMPORTANT]
+    >
+    >The type of an IP pool cannot be changed after creation: a standard IP pool cannot be converted to High throughput, and a High throughput IP pool cannot be converted back to standard.
 
 After an IP pool has been created, PTR information is visible when hovering over the IP addresses displayed below the IP pool drop-down list.
 
-![](assets/ip-pool-ptr-record-tooltip.png)
-  
-The IP pool is now created and displays in the list. You can select it to access its properties and display the associated channel configuration (i.e. message preset). For more on how to associate a channel configuration with an IP pool, refer to [this section](channel-surfaces.md).
+![PTR record tooltip on an IP address in the IP pool details](assets/ip-pool-ptr-record-tooltip.png)
+
+The IP pool is now created and displays in the list. You can select it to access its properties and display the associated channel configuration (i.e. message preset).
+
+To learn how to associate a channel configuration with an IP pool, refer to [this section](channel-surfaces.md).
 
 ## Edit an IP pool {#edit-ip-pool}
 
@@ -109,7 +121,7 @@ To edit an IP pool, follow the steps below.
 
 1. Edit its properties as desired. You can modify the description and add or remove IP addresses. Note that the IP pool name is not editable — to rename it, delete the pool and create a new one.
 
-    ![](assets/ip-pool-edit.png)
+    ![IP pool details page in edit mode with the Update button](assets/ip-pool-edit.png)
 
     >[!CAUTION]
     >
@@ -117,7 +129,7 @@ To edit an IP pool, follow the steps below.
 
 1. Save your changes.
 
-The update is effective immediately or asynchronously, depending on the IP pool being associated to a [channel configuration](channel-surfaces.md) or not:
+The update is effective immediately or asynchronously, depending on the IP pool being associated with a [channel configuration](channel-surfaces.md) or not:
 
 * If the IP pool is **not** associated with any channel configuration, the update is instantaneous (**[!UICONTROL Success]** status).
 * If the IP pool **is** associated with a channel configuration, the update can take up to 3 hours (**[!UICONTROL Processing]** status).
@@ -129,7 +141,8 @@ The update is effective immediately or asynchronously, depending on the IP pool 
 
 To check the IP pool update status, click the **[!UICONTROL More actions]** button and select **[!UICONTROL Recent updates]**.
 
-![](assets/ip-pool-recent-update.png)
+![Recent update option in the More actions menu with the resulting update details](assets/ip-pool-recent-update.png)
 
-You can also use the **[!UICONTROL Delete]** button to delete an IP pool. Note that you cannot delete an IP pool that has been associated to a channel configuration.
+You can also use the **[!UICONTROL Delete]** button to delete an IP pool. Note that you cannot delete an IP pool that has been associated with a channel configuration.
 
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-ip-pools.md}}

@@ -61,7 +61,7 @@ Key Benefits:
 
 * **Real-Time personalization**: Tailor customer experiences using enriched data.
 * **Dynamic decision-making**: Use external data to drive journey logic and actions.
-* **Enhanced data Access**: Retrieve product metadata, pricing tables, or relational data tied to specific keys.
+* **Enhanced data access**: Retrieve product metadata, pricing tables, or relational data tied to specific keys.
 
 ## Must-read {#must-read}
 
@@ -153,13 +153,13 @@ The data retrieved by the **[!UICONTROL Dataset lookup]** activity is stored in 
 
 >[!NOTE]
 >
->Enriched data is transient and available only during the runtime of the journey, and in the personalization of outbound activities (Email, Push, Mobile message, etc.)
+>Enriched data is transient and available only during the runtime of the journey, and in the personalization of outbound activities (Email, Push, Mobile message, etc.).
 
 ## Examples of use cases
 
 +++Product Category-Based Filtering
 
-**Scenario**:Send a coupon to users who spend more than $40 on household products.
+**Scenario**: Send a coupon to users who spend more than $40 on household products.
 
 **Journey flow**:
 
@@ -204,7 +204,7 @@ The data retrieved by the **[!UICONTROL Dataset lookup]** activity is stored in 
 
 +++Personalization using external loyalty data
 
-**Scenario**: Identify which email account for a profile has a Loyalty Status of Platinum. In this scenario, loyalty account is associated to an email ID and loyalty data is not available in the standard profile lookup store.  
+**Scenario**: Identify which email account for a profile has a Loyalty Status of Platinum. In this scenario, the loyalty account is associated to an email ID and loyalty data is not available in the standard profile lookup store.  
 
 **Journey flow**:
 

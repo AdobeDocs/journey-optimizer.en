@@ -47,7 +47,7 @@ You can test the rendering of some of your email templates, whether created from
 
 1. Click **[!UICONTROL Simulate content]** to preview and test your content. [Learn how to preview and test content](../content-management/preview-test.md)
 
-    ![](assets/content-template-stimulate.png)
+    ![Simulate screen with a preview of an email template](assets/content-template-stimulate.png)
 
 1. You can send a proof to test your content and have it approved by some internal users before using it in a journey or a campaign.
 
@@ -55,7 +55,7 @@ You can test the rendering of some of your email templates, whether created from
     
     * Before sending the proof, you must select the [email configuration](../configuration/channel-surfaces.md) that will be used to test your content.
 
-        ![](assets/content-template-stimulate-proof-surface.png)
+        ![Email surface drop-down list in the Send proof dialog](assets/content-template-stimulate-proof-surface.png)
 
 >[!CAUTION]
 >

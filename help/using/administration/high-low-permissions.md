@@ -55,7 +55,7 @@ They can be divided into two types:
 
 For example, the **[!DNL Journey administrator]** role is assigned the **[!DNL Manage journeys]** permission. From this permission results the low-level permissions which will allow the Journey administrator to write, read and delete journeys.
 
-![](assets/do-not-localize/permissions.png){width="70%"}
+![Journey viewer role mapped to its high-level and low-level permissions](assets/do-not-localize/permissions.png){width="70%"}
 
 
 ## Journey resource {#journey-capability}
@@ -452,7 +452,7 @@ For example, the **[!DNL Journey administrator]** role is assigned the **[!DNL M
 
   +++
 
-* **[!DNL Manage subdomains delegations]** high-level permission allows users to create, edit and delete subdomain delegations (including IP pool).
+* **[!DNL Manage subdomains delegation]** high-level permission allows users to create, edit and delete subdomain delegations (including IP pool).
 
   +++ This permission includes the following low-level permissions:  
   * Journey Optimizer specific: 
@@ -573,6 +573,10 @@ The **[!DNL Manage web subdomain]** high-level permission allows users to read, 
     * ai-assistant-generated-content.generate
 
   +++
+
+>[!NOTE]
+>
+>Coworker administrators decide who can use Coworker, and Coworker respects the permissions listed on this page. Learn more about [access control for Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/administration/access-control){target="_blank"}.
 
 ## Orchestrated campaign resource {#ai-orchestrated-campaign} 
 

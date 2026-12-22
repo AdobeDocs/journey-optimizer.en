@@ -50,4 +50,14 @@ For complete understanding, this information should be combined with the documen
 * **Q: How do I extract the major version number from a version string like "20.45.2.3434"?** — Use `getListItem(split(@event{event.appVersion}, "\\."), 0)` to split by dot and retrieve the first element.
 * **Q: How do I generate a unique identifier in a journey expression?** — Use `uuid()`, which returns a randomly generated UUID string with no parameters required.
 
+**Personas:**
+
+* **developer:** Can build journey expressions that concatenate strings with `concat` and search for text patterns or substrings with `contain`, `containIgnoreCase`, `indexOf`, `lastIndexOf` or `matchRegExp`. Can compare strings ignoring case with `equalIgnoreCase` or `notEqualIgnoreCase`, and check prefixes and suffixes with `startWith`, `startWithIgnoreCase`, `endWith` or `endWithIgnoreCase`. Can extract a sub-string between a begin index and an end index with `substr`, and transform text with `upper`, `lower` or `trim`. Can replace the first occurrence or all occurrences of a target string with `replace` or `replaceAll`. Can split a string by a separator, which can be a regular expression, into a listString with `split`. Can get the number of characters with `length`, check whether a string is empty with `isEmpty` or `isNotEmpty`, and generate a random UUID with `uuid()`. Can use event fields such as `@event{event.appVersion}` and profile attributes such as `#{ExperiencePlatform.myFieldGroup.profile.myOffers}` in these expressions. The page states that the target parameter of `replace` and `replaceAll` is a RegExp, so some characters may need escaping, such as adding `\\` before `|`. Where: "String functions".
+
+**Onboarding:**
+
+* **Level:** Experienced
+* **First minimal step:** Concatenate two strings in a journey expression with `concat("Hello","World")`.
+* **Success check:** The expression `concat("Hello","World")` returns "HelloWorld".
+
 +++

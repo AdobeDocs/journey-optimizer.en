@@ -47,4 +47,16 @@ For complete understanding, this information should be combined with the documen
 * **Q: Can the Expression Assistant generate `dateTimeOnly` expressions for Wait activities?** — Yes; for example prompting "30 days from now at 10 PM as date time only" generates the appropriate `dateTimeOnly` expression.
 * **Q: Is the Expression Assistant generally available?** — No, it is currently in public beta. Check the Journey Optimizer release cycle page for availability updates.
 
+**Personas:**
+
+* **marketer:** Can use the Expression Assistant wherever the Journey Advanced expression editor opens, such as an Optimize activity or a Wait activity with a custom date. Can describe the expression in plain language in the text field, then select Generate. Can review the result in the panel, select the Preview icon before applying, then select Apply to insert the expression into the advanced expression editor. Can use the copy control to grab the suggested expression text and paste it elsewhere. Can revise the prompt when an error message appears, using field names and data sources available in the journey configuration, then generate again. The page states that this feature is currently in public beta. Where: "Generate an expression".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Open the Advanced expression editor in your journey, for example from a branching condition, an Optimize activity, or a Wait activity with a custom date.
+* **Success check:** The result is ready to review in the panel, and selecting Apply inserts the generated expression into the advanced expression editor.
+* **Previous:** Before using the Expression Assistant, for the guardrails and limitations that apply to generative AI features in Journey Optimizer: [Guardrails and Limitations](/help/using/content-management/gs-generative.md)
+* **Next:** For an overview of the expression editor interface and supported syntax: [Work with the advanced expression editor](/help/using/building-journeys/expression/expressionadvanced.md); For how to configure custom waits and applicable limits: [Custom wait](/help/using/building-journeys/wait-activity.md)
+
 +++

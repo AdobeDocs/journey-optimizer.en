@@ -77,7 +77,7 @@ Follow these steps to configure access management:
     
 1. **Understand roles**. Roles are a set of unitary rights which allows users access to certain functionalities or objects in the interface. Learn more in the [out-of-the-box roles](../../administration/ootb-product-profiles.md) section.
 
-1. **Set permissions** for roles, including **Sandboxes**, and give access to your team members by assigning them to different roles. Permissions are unitary rights that allow you to define the authorizations assigned to **[!UICONTROL Role]**. Each permission is gathered under capabilities, e.g. Journey or Offers, which represents the different functionalities or objects in [!DNL Journey Optimizer]. Learn more in the [Permission levels](../../administration/high-low-permissions.md) section.
+1. **Set permissions** for roles, including **Sandboxes**, and give access to your team members by assigning them to different roles. Permissions are unitary rights that allow you to define the authorizations assigned to **[!UICONTROL Role]**. Each permission is gathered under capabilities, e.g. Journey or Offers, which represent the different functionalities or objects in [!DNL Journey Optimizer]. Learn more in the [Permission levels](../../administration/high-low-permissions.md) section.
 
 1. **Use object-level access control** (optional). Apply access labels to objects like journeys, campaigns, and channel configurations to control which users can access specific resources. Learn more about [Object-level access control (OLAC)](../../administration/object-based-access.md).
 
@@ -110,17 +110,17 @@ Follow these steps:
 
 1. **Delegate subdomains**: for any new subdomain to be used in Journey Optimizer, the first step will be to delegate it. [Learn more](../../configuration/about-subdomain-delegation.md). You can migrate subdomains from CNAME to custom delegation when needed. [Learn more](../../configuration/custom-subdomain-migration.md)
 
-    ![](../assets/subdomain.png)
+    ![Subdomains page in the Email settings of Channels](../assets/subdomain.png)
 
 1. **Create IP pools**: improve your email deliverability and reputation by grouping together IP addresses provisioned with your instance. [Learn more](../../configuration/ip-pools.md)
 
-    ![](../assets/ip-pool.png)
+    ![IP pools page in the Email settings of Channels](../assets/ip-pool.png)
 
 1. **Manage the suppression and allowed lists**: improve your deliverability with suppression and allowed lists
     
     * A [suppression list](../../reports/suppression-list.md) consists of email addresses that you want to exclude from your deliveries, because sending to these contacts could hurt your sending reputation and delivery rates. You can monitor all the email addresses that are automatically excluded from sending in a journey, such as invalid addresses, addresses that consistently soft-bounce, and could adversely affect your email reputation, and recipients who issue a spam complaint of some kind against one of your email messages. Learn how to manage the [suppression list](../../configuration/manage-suppression-list.md) and [retries](../../configuration/retries.md).
 
-    ![](../assets/suppression-list-filtering-example.png)
+    ![Suppression list page with category and reason filters applied](../assets/suppression-list-filtering-example.png)
 
     * The [allowed list](../../configuration/allow-list.md) enables you to specify individual email addresses or domains that will be the only recipients or domains authorized to receive the emails you are sending from a specific sandbox. This can prevent you from sending emails accidentally to real customer addresses when you are in a testing environment. Learn how to [enable the allowed list](../../configuration/allow-list.md).
 
@@ -181,7 +181,7 @@ Collaborate with [Developers](developer.md) on API access and testing:
 Collaborate with [Marketers](marketer.md) on permissions and channel setup:
 
 * Assign appropriate permissions to create journeys and campaigns
-* Configure channels they'll use (email, push, mobile, etc.)
+* Configure channels they will use (email, push, mobile, etc.)
 * Support testing environments and approval workflows
 * Enable access to new features and capabilities
 * Share decision guides to help your team choose the right approach: [Journeys vs Campaigns](../journeys-vs-campaigns.md) and [Journey types: choose the right one](../../building-journeys/journey-types-selection.md)
@@ -192,9 +192,9 @@ Collaborate with [Marketers](marketer.md) on permissions and channel setup:
 
 Once the environment is configured:
 
-1. **Verify setup**: Confirm that all team members can access their required features
-2. **Monitor usage**: Use the administration dashboards to track system usage and identify issues
-3. **Maintain permissions**: Regularly review and update permissions as team roles evolve
+* **Verify setup**: Confirm that all team members can access their required features
+* **Monitor usage**: Use the administration dashboards to track system usage and identify issues
+* **Maintain permissions**: Regularly review and update permissions as team roles evolve
 
 ## Other role guides {#other-role-guides}
 

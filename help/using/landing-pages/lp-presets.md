@@ -67,11 +67,11 @@ To access landing page presets, follow the steps below:
 
 1. Select **[!UICONTROL Landing page settings]** > **[!UICONTROL Landing page presets]**.
 
-    ![](assets/lp_presets-access.png)
+    ![Landing page presets in the Landing page settings section of the Channels menu](assets/lp_presets-access.png)
 
 1. Click any preset label to access the landing page preset details.
 
-    ![](assets/lp_preset-details.png)
+    ![Landing page preset details screen](assets/lp_preset-details.png)
 
 ## Create a landing page preset {#lp-create-preset}
 
@@ -81,15 +81,15 @@ To create a landing page preset, follow the steps below:
 
 1. Select **[!UICONTROL Create landing page preset]**.
 
-    ![](assets/lp_create-preset-temp.png)
+    ![Empty Landing page presets list with the Create landing page preset button](assets/lp_create-preset-temp.png)
 
 1. Enter a name and a description for the preset.
     
-    Names must begin with a letter (A-Z), and only contain alpha-numeric characters, underscore `_`, dot`.` and hyphen `-` characters.
+    Names must begin with a letter (A-Z), and only contain alpha-numeric characters, underscore `_`, dot `.` and hyphen `-` characters.
 
 1. Select a landing page subdomain from the drop-down list.
 
-    ![](assets/lp_preset-subdomain.png)
+    ![Create landing page preset screen with the Subdomain drop-down list](assets/lp_preset-subdomain.png)
 
     >[!NOTE]
     >
@@ -99,7 +99,7 @@ To create a landing page preset, follow the steps below:
 
 1. You can select the landing page subdomain for the **[!UICONTROL Tracking URL]** by checking the **[!UICONTROL Same as landing page subdomain]** option. [Learn more about tracking](../email/message-tracking.md)
 
-    ![](assets/lp_preset-subdomain-settings-same.png)
+    ![Create landing page preset screen with Same as landing page subdomain checked](assets/lp_preset-subdomain-settings-same.png)
 
     For example, if the landing page URL is 'pages.mail.luma.com', and the tracking URL is 'data.mail.luma.com', you can choose 'pages.mail.luma.com' to be used as the tracking subdomain.
 
@@ -111,7 +111,7 @@ To create a landing page preset, follow the steps below:
 
 1. Click **[!UICONTROL Submit]** to confirm the landing page preset creation. <!--You can also save the preset as draft and resume its configuration later on.-->
 
-   <!--![](assets/lp_preset-subdomain-settings-submit.png)-->
+   <!--![Create landing page preset screen with the Submit button](assets/lp_preset-subdomain-settings-submit.png)-->
 
 1. Once the landing page preset has been created, it displays in the list with the **[!UICONTROL Active]** status. It is ready to be used for your landing pages.
 
@@ -126,3 +126,5 @@ You are now ready to [create landing pages](../landing-pages/create-lp.md) in [!
 
 * [Get started with landing pages](../landing-pages/get-started-lp.md)
 * [Create a landing page](../landing-pages/create-lp.md#create-lp)
+
+{{$include /help/_includes/do-not-localize/landing-pages/ai-augmented-lp-presets.md}}

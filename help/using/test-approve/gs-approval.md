@@ -50,6 +50,8 @@ To approve and publish journeys and campaigns, users need to be granted the **Ap
 
 +++  Learn how to assign approval-related permissions
 
+To grant a role the permissions needed for approvals, follow these steps:
+
 1. In the **Permissions** product, go to the **Roles** tab and select the desired **Role**.
     
 1. Click **Edit** to modify the permissions.
@@ -124,7 +126,7 @@ No. A campaign or journey is locked while it is In review; for a journey, this i
 
 +++
 
-+++I don't see the Approve & publish permission in the drop-down — what should I check?
++++I do not see the Approve & publish permission in the drop-down — what should I check?
 
 Ensure you are adding the correct resource first. The **Approve & publish Campaigns** permission requires the **Campaigns** resource to be added to the role, and **Approve & publish Journeys** requires the **Journeys** resource. Both must be added separately. [Learn how to assign approval-related permissions](#prerequisites)
 

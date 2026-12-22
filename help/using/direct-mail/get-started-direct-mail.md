@@ -60,7 +60,7 @@ The main steps to send direct mail messages are as follows:
 
 >[!AVAILABILITY]
 >
->Direct mail messages can be created in the context of journeys and campaigns. They are not available for use in API-triggered campaigns.
+>Direct mail messages can be created in the context of journeys and campaigns. They are not available for use in API-triggered campaigns. For the full list of channels by journey and campaign type, refer to [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
 
 ![Animated overview of the direct mail channel in Journey Optimizer](../rn/assets/do-not-localize/gif-dm.gif)
 

@@ -48,4 +48,13 @@ For complete understanding, this information should be combined with the documen
 * **Q: How do I create a `dateTime` from an epoch timestamp in milliseconds?** — Use `toDateTime(<epoch in milliseconds>)`, for example `toDateTime(1560762190189)`.
 * **Q: Is `true` or `True` the correct boolean literal?** — Use lowercase `true` or `false`; uppercase variants are not valid.
 
+**Personas:**
+
+* **developer:** Can write the literal representation of the `string`, `integer`, `decimal`, `boolean`, `dateOnly`, `dateTimeOnly`, `dateTime`, `duration` and `list` data types in advanced expressions. Can create a `dateTime` with `toDateTime("<dateTime in ISO-8601 format>")` or from an epoch in milliseconds, for example `toDateTime(1560762190189)`. Can represent a `duration` in the ISO-8601 duration format `PnDTnHnMn.nS` or in milliseconds, for example `toDuration("PT5S")` or `toDuration(500)`. The page states that a `duration` must be encapsulated in a `toDuration` function, and all expressions in a `list` should have the same type. Where: "Data types".
+
+**Onboarding:**
+
+* **Level:** Experienced
+* **First minimal step:** Write each constant with the literal representation of its data type, for example `toDateTime("2023-12-03T15:15:30Z")` for a `dateTime`.
+
 +++

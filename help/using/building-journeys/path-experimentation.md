@@ -34,7 +34,7 @@ Experimentation allows you to test different paths based on a random split to de
 
 To set up path experimentation in a journey, follow the steps below.
 
-Let's say you want to compare three paths:
+Let us say you want to compare three paths:
 
 * one path with one email;
 * a second path with a **[!UICONTROL Wait]** node of two days and an email;
@@ -181,7 +181,7 @@ To enable auto-scale in your experiments:
 
 1. Choose the fallback behavior if no winner is found by scale time:
 
-    * Continue experiment till its ends as scheduled.
+    * Continue experiment till it ends as scheduled.
     * Scale the alternative treatment after a specified time.
 
 Once all parameters are met, your winning or alternative treatment is sent to your audience.

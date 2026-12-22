@@ -1018,3 +1018,5 @@ The `Count only null` function is used to url encode a string.
 ```sql
 {%= urlEncode(string) %}: string
 ```
+
+{{$include /help/_includes/do-not-localize/personalization/ai-augmented-functions-string.md}}

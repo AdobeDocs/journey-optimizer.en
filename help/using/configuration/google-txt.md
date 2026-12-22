@@ -66,7 +66,7 @@ To add a Google TXT record to your subdomain, follow these steps:
 
 1. In the **[!UICONTROL Google txt record]** section, enter the verification code generated from [Google Workspace](https://support.google.com/a/answer/183895){target="_blank"}<!--G Suite Admin tools-->, then click **[!UICONTROL Save]**.
 
-    ![](assets/subdomain-google-txt.png)
+    ![Google txt record section with the verification code field on the subdomain page](assets/subdomain-google-txt.png)
     
 1. Once the TXT record is added, you need to have it verified by Google. To do this, navigate to [Google Workspace](https://support.google.com/a/answer/183895){target="_blank"}<!--G Suite Admin tools-->, then launch the verification step.
 
@@ -83,3 +83,5 @@ To update an existing Google TXT record, follow these steps:
 1. Click **[!UICONTROL Save]** again.
 
 1. Verify the updated record through [Google Workspace](https://support.google.com/a/answer/183895){target="_blank"}.
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-google-txt.md}}

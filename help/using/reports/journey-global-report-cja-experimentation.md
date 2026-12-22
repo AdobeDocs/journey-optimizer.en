@@ -60,7 +60,7 @@ In Journey Optimizer, journey experimentation is divided into two types:
 
 ### Experimentation KPIs {#experimentation-kpis}
 
-![](assets/journey-report-experiment-1.png)
+![Experimentation summary cards for an inconclusive experiment](assets/journey-report-experiment-1.png)
 
 The **Experimentation summary** provides key insights into the performance of your experiment, and identifies the most successful one. Note that defining the best performer might take some time. If your experiment is not successful, it will be set to **Inconclusive**.
 
@@ -78,7 +78,7 @@ The **Experimentation Key Performance Indicators (KPIs)** function as an all-enc
 
 ### Variant by Success metrics {#variant-inbound}
 
-![](assets/cja-experimentation-variants.png)
+![Variants by Inbound Clicks table comparing each variant with the baseline](assets/cja-experimentation-variants.png)
 
 The **Variant by success metrics** table shows how each variant performs based on the success metric selected when setting up the experiment.
 For a deep-dive in these results and how to interpret them, refer to [this page](../content-management/get-started-experiment.md#interpret-results).
@@ -103,6 +103,8 @@ For a deep-dive in these results and how to interpret them, refer to [this page]
 
 ### Conversion rate for Success metric {#conversion-rate}
 
-![](assets/cja-experimentation-conversion.png)
+![Conversion rate chart for the success metric, comparing a variant with the baseline](assets/cja-experimentation-conversion.png)
 
 The **[!UICONTROL Confidence interval]** graph shows the range of possible improvement, comparing the baseline with the best-performing treatment for the chosen success metric. [Learn more](../content-management/experiment-calculations.md#adobes-statistical-methodology-any-time-valid-confidence-sequences).
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-journey-global-report-cja-experimentation.md}}

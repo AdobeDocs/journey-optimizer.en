@@ -42,9 +42,9 @@ Use this page as a quick router — scan for your goal and jump straight to the 
 >
 >For step-by-step implementation samples, see the [Journey use cases library](../building-journeys/jo-use-cases.md).
 
-Where an end-to-end tutorial isn't available for a specific scenario, the link takes you to the best current starting point to learn the capability and begin.
+Where an end-to-end tutorial is not available for a specific scenario, the link takes you to the best current starting point to learn the capability and begin.
 
-AI is built into many of these capabilities — look for the **(AI)** tag in the tables below. The conversational [AI Assistant](ai-features.md#ai-assistant) can also answer product questions and surface operational insights about your journeys at any time. For the full set of intelligent features, see [Work with AI](ai-features.md).
+AI is built into many of these capabilities — look for the **(AI)** tag in the tables below. [Coworker](coworker.md) is available from the right rail at any time to help you build, analyze, and troubleshoot.
 
 >[!TIP]
 >
@@ -94,7 +94,7 @@ For scenarios where you react to a customer action or event as it happens.
 
 >[!BEGINSHADEBOX]
 
-**Before you build:** you need (1) an [audience defined in Adobe Experience Platform](../audience/about-audiences.md) that identifies inactive profiles (e.g. no purchase or login in 60 days), (2) a decision on re-engagement channel (email, push, or mobile), and (3) a suppression rule or [frequency cap](../conflict-prioritization/channel-capping.md) to avoid contacting recently messaged profiles. Use a **Read Audience** journey entry — not an event — for this scenario.
+**Before you build:** you need (1) an [audience defined in Adobe Experience Platform](../audience/about-audiences.md) that identifies inactive profiles (e.g. no purchase or login in 60 days), (2) a decision on re-engagement channel (email, push, or mobile), and (3) a suppression rule or [frequency cap](../conflict-prioritization/channel-capping.md) to avoid contacting recently messaged profiles. Use a **Read Audience** journey entry — not an event — for this scenario. If you create the journey with [Coworker](../building-journeys/journeys-coworker-skills.md#journey-create), set the recurring schedule in Journey Optimizer afterward, as Coworker does not support schedule recurrence.
 
 >[!ENDSHADEBOX]
 
@@ -102,7 +102,7 @@ For scenarios where you react to a customer action or event as it happens.
 | --- | --- | --- |
 | Test a journey with real data before activating it | Journey dry run | [Test your journey with dry run](../building-journeys/journey-dry-run.md) |
 | Pause a live journey to make edits without stopping in-flight profiles | Journey pause & resume | [Pause and resume a journey](../building-journeys/journey-pause.md) |
-| Build or optimize a journey from a natural-language prompt | Journey Agent **(AI)** | [AI agents](ai-features.md#ai-agents) · [Journey Agent tutorial](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/journeys/journey-agent-overview){target="_blank"} |
+| Build or optimize a journey from a natural-language prompt | Coworker **(AI)** | [Coworker for journeys](../building-journeys/journeys-coworker-skills.md) · [Coworker skills for Journey Optimizer](coworker.md#cx-coworker-skills) |
 
 ## Reach audiences at scale {#reach-at-scale}
 
@@ -150,7 +150,7 @@ For tailoring offers and content to each individual.
 | Generate copy, images, and message variations | AI content generation **(AI)** | [AI content generation](../content-management/gs-generative.md) · [Tutorial](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/content-management/ai-assistant/ai-assistant-for-content-generation-overview){target="_blank"} |
 | Convert a design image into an editable email template | Image to HTML converter **(AI)** | [Convert an image to an email template](../content-management/image-to-html.md) |
 | Automatically rank and personalize offers | AI ranking models **(AI)** | [AI models for decisioning](../experience-decisioning/ranking/ai-models.md) |
-| Deliver always-on contextual content (no campaign) | Content cards | [Get started with content cards](../content-card/get-started-content-card.md) · [Create content cards](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/channels/content-cards/create-content-cards){target="_blank"} |
+| Deliver always-on contextual content (no campaign) | Content cards | [Get started with content cards](../../rp_landing_pages/content-card-landing-page.md) · [Create content cards](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/channels/content-cards/create-content-cards){target="_blank"} |
 | Deliver personalized content via API to any app or surface | Code-based experience | [Get started with code-based experience](../code-based/get-started-code-based.md) |
 | Control which parts of an email template my team can edit | Content locking | [Lock content in email templates](../content-management/content-locking.md) |
 
@@ -188,7 +188,7 @@ For tracking performance, diagnosing issues, and improving results over time.
 | --- | --- | --- |
 | See performance metrics for a live journey or campaign | Live reports | [Live reports](../reports/live-report.md) · [Monitor & analyze your journey with live reports](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/report-and-monitor/monitor-and-analyze-your-journey-with-live-reports){target="_blank"} |
 | Report on full campaign or journey performance after it ends | Global reports | [Get started with reporting](../reports/gs-reports.md) |
-| Analyze an experiment and get next-step recommendations | Experimentation Agent **(AI)** | [Experimentation Agent](ai-features.md#experimentation-agent) · [Tutorial](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/experimentation/experimentation-agent-overview){target="_blank"} |
+| Analyze an experiment and get next-step recommendations | Experimentation Agent **(AI)** | [Experimentation Agent tutorial](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/experimentation/experimentation-agent-overview){target="_blank"} |
 | Monitor the health and latency of custom actions in my journeys | Custom action monitoring | [Use custom actions](../building-journeys/using-custom-actions.md) <!-- TODO: verify target — no dedicated "custom-action-monitoring.md" page found; using-custom-actions.md is the closest existing page --> |
 | Get alerted when journey error or discard rates exceed thresholds | Journey alerts | [Set up journey alerts](../reports/alerts.md) |
 
@@ -206,6 +206,8 @@ Each starter flow below is a short, outcome-oriented set of steps: what you will
 1. Add a welcome [email](../email/get-started-email.md), then a wait step and a follow-up [push notification](../push/get-started-push.md) for profiles that have not engaged.
 1. [Personalize the content](../personalization/personalize.md) with profile attributes such as first name and stated interests.
 
+You can also build this journey with [Coworker](../building-journeys/journeys-coworker-skills.md#journey-create) by describing it in natural language.
+
 ➡️ [Start with journeys](../building-journeys/journey-gs.md)
 
 ### Recover abandoned carts {#flow-cart}
@@ -217,6 +219,8 @@ Each starter flow below is a short, outcome-oriented set of steps: what you will
 1. [Build a journey](../building-journeys/journey-gs.md) triggered by the abandonment event.
 1. Send a personalized reminder email; if there is no click within 24 hours, branch to a [push](../push/get-started-push.md) follow-up.
 1. [Personalize](../personalization/personalize.md) with the abandoned items and loyalty status.
+
+You can also build this journey with [Coworker](../building-journeys/journeys-coworker-skills.md#journey-create) by describing it in natural language.
 
 ➡️ [Start with journeys](../building-journeys/journey-gs.md)
 
@@ -249,7 +253,7 @@ Each starter flow below is a short, outcome-oriented set of steps: what you will
 
 1. [Get started with offer decisioning](../offers/get-started/starting-offer-decisioning.md) and create your offers and eligibility rules.
 1. Add the decision to a [journey](../building-journeys/journey-gs.md) or campaign message.
-1. Layer in [intelligent features](ai-features.md) to rank and optimize offers automatically.
+1. Layer in [AI models for decisioning](../experience-decisioning/ranking/ai-models.md) to rank and optimize offers automatically.
 
 ➡️ [Get started with offer decisioning](../offers/get-started/starting-offer-decisioning.md)
 
@@ -344,11 +348,11 @@ When a service disruption occurs, Journey Optimizer automatically identifies the
 
 ### Intelligent promotional campaign {#scenario-ai-campaign}
 
-**Role:** Marketer | **Core capability:** [Content generation + experimentation](ai-features.md)
+**Role:** Marketer | **Core capability:** [Content generation + experimentation](../content-management/gs-generative.md)
 
 A retail brand planning a product launch uses Journey Optimizer's Generate Content to generate multiple subject line and body copy variations in minutes — guided by a natural language prompt and their uploaded brand guidelines. Built-in content experimentation automatically identifies the best-performing variant among an initial audience sample. The winning message is then deployed to the remaining recipients, maximizing engagement without additional copywriting effort.
 
-[Explore intelligent features](ai-features.md) | [Learn about content experimentation](../content-management/experiment-accelerator-gs.md)
+[Explore Generate content](../content-management/gs-generative.md) | [Learn about content experimentation](../content-management/experiment-accelerator-gs.md)
 
 ### Maintenance alerts via mobile app {#scenario-maintenance}
 
@@ -372,7 +376,6 @@ Browse curated video content by topic. Each tab links to the relevant tutorials 
 >[!TAB Journeys & campaigns]
 
 * [Introduction to building a journey](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/journeys/introduction-to-building-a-journey){target="_blank"} — Build your first event-triggered journey.
-* [Build journeys with Journey Agent](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/journeys/journey-agent-overview){target="_blank"} — Create journeys from a natural-language prompt.
 
 >[!TAB Personalization & intelligence]
 
@@ -401,3 +404,5 @@ For a detailed comparison with a decision tree and feature tables, see [Journeys
 If your goal maps to a term you are unfamiliar with, or you are unsure which capability the table points to, start with the [Journey Optimizer key terminology](terminology.md) page to clarify the concepts behind each capability.
 
 You can also build hands-on confidence with the end-to-end exercises in the [Journey Optimizer tutorials](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/overview){target="_blank"}.
+
+{{$include /help/_includes/do-not-localize/start/ai-augmented-ajo-use-case-guide.md}}

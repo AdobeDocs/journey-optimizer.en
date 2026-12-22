@@ -249,18 +249,19 @@ Note that segmentation in Orchestrated campaigns is performed on Recipients (rel
 
 +++ Which channels are supported?
 
-You can create Orchestrated campaigns to send **emails**, **mobile messages**, **push notifications** and **direct mails**.  
+You can create Orchestrated campaigns to send **emails**, **mobile messages**, **push notifications**, **direct mails**, **LINE messages**, and messages through **custom channels**.  
 
 **Learn more**
 
 * [Add a channel activity in an Orchestrated campaign](activities/channels.md)
 * [Work with campaign activities](activities/about-activities.md)
+* [Channels in journeys & campaigns](../channels/gs-channels.md#channels)
 
 +++
 
 +++ Can multiple communications and different channels be launched within the same Orchestrated campaign?
 
-Yes, Orchestrated campaigns supports cross-channel orchestration. You can combine email, mobile message, push notification, and direct mail activities into a multi-step campaign canvas to create comprehensive customer experiences.
+Yes, Orchestrated campaigns supports cross-channel orchestration. You can combine email, mobile message, push notification, direct mail, LINE, and custom channel activities into a multi-step campaign canvas to create comprehensive customer experiences.
 
 **Learn more**
 
@@ -293,7 +294,7 @@ No, the content designer, including the Email Designer, is common across all Jou
 
 +++ How are the different channels connected in Orchestrated campaigns?
 
-The channel component & runtime are common to all Journey Optimizer campaigns, however, supported channels differ. Orchestrated campaigns support email, mobile message, push notifications, and direct mail.
+The channel component & runtime are common to all Journey Optimizer campaigns, however, supported channels differ. Orchestrated campaigns support email, mobile message, push notifications, direct mail, LINE, and custom channels.
 
 **Learn more**
 
@@ -305,7 +306,7 @@ The channel component & runtime are common to all Journey Optimizer campaigns, h
 
 +++ Can Orchestrated campaigns connect with outbound channels (web, inApp)?
 
-No, inbound channels like web and in-app are not supported in Orchestrated campaigns. Only outbound channels (email, mobile message, push notifications, and direct mail) are supported.
+No, inbound channels like web and in-app are not supported in Orchestrated campaigns. Only outbound channels (email, mobile message, push notifications, direct mail, LINE, and custom channels) are supported.
 
 **Learn more**
 
@@ -353,7 +354,7 @@ In Campaign Orchestration, we refer to ad-hoc segmentation as 'Live segmentation
 
 +++ Does Campaign Orchestration only access data loaded via batch, or can it also query real-time updated tables (such as Analytics data)?
 
-Journey Optimizer Campaign Orchestration can build ad-hoc queries on top of relational Schemas. Relational Schemas support Batch Sources only for now. In addition, it supports Read audience activities from any type of Adobe Experience Platform Audience.
+Journey Optimizer Campaign Orchestration can build ad-hoc queries on top of relational Schemas. Relational Schemas support Batch Sources only for now. In addition, the Read audience activity supports audiences created with Orchestrated campaigns, Custom upload, Federated Audience Composition, or Segmentation Service.
 
 **Learn more**
 
@@ -411,7 +412,7 @@ Yes, follow the best practices below:
 
 Segmentation is performed on Recipients while sending against the Adobe Experience Platform Profile. The Recipient target dimension extends the unified Profile with additional data that is used for segmentation within Orchestrated campaigns, while Recipient is reconciled with Profile at runtime for sending messages and check the consent policy and business rules. This reconciliation is useful for unifying business rules and consent application at profile level.
 
-![](assets/recipients-and-profiles.png)
+![Profile target dimension reconciled with the Real-Time Customer Profile for personalization](assets/recipients-and-profiles.png)
 
 **Learn more**
 

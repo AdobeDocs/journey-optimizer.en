@@ -80,7 +80,7 @@ To build the first selection strategy with priority as the ranking method, follo
 
 1. Set the **[!UICONTROL Priority]** of the decision item compared to others. If a profile qualifies for multiple items, a higher priority grants the item precedence over others.
 
-    ![](assets/exd-uc-item-priority.png){width="90%"}
+    ![Create offer item screen with the Priority field](assets/exd-uc-item-priority.png){width="90%"}
 
     >[!NOTE]
     >
@@ -100,11 +100,11 @@ To build the first selection strategy with priority as the ranking method, follo
 
 1. [Choose the ranking method](#select-ranking-method) to use to select the best offer for each profile. In this case, select **[!UICONTROL Offer priority]**: if multiple offers are eligible for this strategy, the Decisioning engine uses the value set as **[!UICONTROL Priority]** in the offer(s). [Learn more](selection-strategies.md#offer-priority)
 
-    ![](assets/exd-uc-strategy-priority.png){width="90%"}
+    ![Create selection strategy screen with Offer priority as ranking method](assets/exd-uc-strategy-priority.png){width="90%"}
 
 ### Create another strategy using a formula
 
-To build the second selection strategy with select a formula as the ranking method, follow the steps below.
+To build the second selection strategy with a formula as the ranking method, follow the steps below.
 
 1. Create a decision item. [Learn how](items.md)
 
@@ -124,7 +124,7 @@ To build the second selection strategy with select a formula as the ranking meth
 
 1. [Choose the ranking method](#select-ranking-method) you want to use to select the best offer for each profile. In this case, select **[!UICONTROL Formula]** to use a specific calculated score to determine which eligible offer to deliver. [Learn more](selection-strategies.md#ranking-formula)
 
-    ![](assets/exd-uc-strategy-formula.png){width="90%"}
+    ![Create selection strategy screen with Formula as ranking method](assets/exd-uc-strategy-formula.png){width="90%"}
 
 ## Build a code-based experience campaign
 
@@ -134,23 +134,23 @@ Once you have configured the two selection strategies, create a code-based exper
 
 1. From the campaign summary page, click **[!UICONTROL Create experiment]** to configure your content experiment. [Learn how](../content-management/content-experiment.md)
 
-    ![](assets/exd-uc-create-experiment.png){width="90%"}
+    ![Code-based experience campaign screen with Create experiment button](assets/exd-uc-create-experiment.png){width="90%"}
 
 1. From the campaign summary page, select a code-based configuration, and click **[!UICONTROL Edit content]**.
 
-    ![](assets/exd-uc-edit-cbe-content.png){width="90%"}
+    ![Campaign Action section with the Edit content button](assets/exd-uc-edit-cbe-content.png){width="90%"}
 
 1. From the content edition window, to start personalizing **Treatment A**, click **[!UICONTROL Edit code]**.
 
-    ![](assets/exd-uc-experiment-treatment-a.png){width="90%"}
+    ![Content editing window with Treatment A and the Edit code button](assets/exd-uc-experiment-treatment-a.png){width="90%"}
 
 1. From the [code editor](../code-based/create-code-based.md#edit-code), select **[!UICONTROL Decision policy]**, click **[!UICONTROL Add decision policy]** and fill in the decision details. [Learn more](create-decision.md#add)
 
-   ![](assets/decision-code-based-create.png){width="90%"}
+   ![Code editor with the Decision policy menu and Add decision policy button](assets/decision-code-based-create.png){width="90%"}
 
 1. In the **[!UICONTROL Strategy sequence]** section, click the **[!UICONTROL Add]** button, and choose **[!UICONTROL Selection strategy]**. [Learn more](create-decision.md#select)
 
-    ![](assets/decision-code-based-strategy-sequence.png){width="80%"}
+    ![Create decision policy dialog with the Add menu open on Strategies step](assets/decision-code-based-strategy-sequence.png){width="80%"}
 
     >[!NOTE]
     >
@@ -158,23 +158,23 @@ Once you have configured the two selection strategies, create a code-based exper
 
 1. Select the first strategy that you created - the one with priority as the ranking method.
 
-    ![](assets/exd-uc-experiment-strategy-priority.png){width="90%"}
+    ![Add a selection strategy dialog with the Offer priority strategy checked](assets/exd-uc-experiment-strategy-priority.png){width="90%"}
 
 1. Save your changes and click **[!UICONTROL Create]**. The new decision is added under **[!UICONTROL Decision policy]**.
 
 1. Click the **[!UICONTROL Insert policy]** button. The code corresponding to the decision policy is added. Then add all the attributes you want to the code, including profile attributes. [Learn more](create-decision.md#create-decision)
 
-    ![](assets/exd-uc-experiment-insert-policy.png){width="90%"}
+    ![Code editor with the Insert policy button and the inserted policy code](assets/exd-uc-experiment-insert-policy.png){width="90%"}
 
 1. Save your changes.
 
 1. Go back to the content edition window, select the + button to add **Treatment B**, select it and click **[!UICONTROL Edit code]**.
 
-    ![](assets/exd-uc-experiment-treatment-b.png){width="90%"}
+    ![Content editing window with Treatment A and Treatment B added](assets/exd-uc-experiment-treatment-b.png){width="90%"}
 
 1. Repeat steps 5 and 6 above to create another decision policy and select the second selection strategy that you created - the one with the formula as the ranking method. <!--Do you need to create exactly the same content to compare only the ranking method?-->
 
-    ![](assets/exd-uc-experiment-strategy-formula.png){width="90%"}
+    ![Add a selection strategy dialog with the Formula strategy checked](assets/exd-uc-experiment-strategy-formula.png){width="90%"}
 
 1. Edit your decision policy as wanted (see steps 8 and 9 above).
 
@@ -192,3 +192,5 @@ If the result is conclusive:
 Discover an end-to-end walkthrough showing how to use Decisioning in a code-based experience.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3451100/?learn=on&enablevpops)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-experience-decisioning-uc.md}}

@@ -9,58 +9,57 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page explains how to schedule an API triggered campaign with start and end dates in the **Schedule** tab, and how to set rate control with the **Throttle delivery** option.
+* **TL;DR:** Use the Schedule tab of an API triggered campaign to set the Campaign start and Campaign end dates, and know which rate control settings do not apply to these campaigns.
 
 **Intents:**
 
-* Understand when an API triggered campaign starts and ends by default
-* Set a start date and time with **Campaign start**
-* Set an end date and time with **Campaign end**
-* Set a delivery rate per second with **Throttle delivery**
-* Understand which profiles are excluded when the delivery rate is too low
+* Define the schedule of an API triggered campaign in the Schedule tab.
+* Send the message at a specific date and time instead of right after the campaign is triggered.
+* Specify when an API triggered campaign should stop being executed.
+* Know which rate control settings are not supported or not applied for API triggered campaigns.
 
 **Glossary:**
 
-* **Campaign start**: Option to specify a date and time at which the message is sent
-* **Campaign end**: Option to specify when a campaign stops being executed
-* **Rate control**: Feature that limits the delivery rate of outbound actions, to prevent overload on downstream systems such as landing pages or customer care platforms
-* **Throttle delivery**: Option in the **Delivery settings** section that enables rate control
-* **Delivery rate**: The number of messages per second specified when **Throttle delivery** is enabled
+* **Schedule tab** *(product-specific)*: The tab used to define the schedule of an API triggered campaign.
+* **Campaign start** *(product-specific)*: The option to specify a date and time at which the message should be sent, when you do not want to execute the campaign right after it is triggered.
+* **Campaign end** *(product-specific)*: The option to specify when a campaign should stop being executed. Outside of the specified dates, the campaign is not executed.
 
 **Guardrails:**
 
-* By default, API triggered campaigns start once they are triggered, and end as soon as the message has been sent once.
-* Outside of the specified dates, the campaign is not executed.
-* Minimum delivery rate supported: 1 per second (hard limit).
-* Maximum delivery rate supported: 2000 per second when the **Throttle delivery** option is enabled (hard limit).
-* When a delivery rate is set, the maximum timeframe for which the campaign audience can execute is 12 hours (hard limit).
-* If the delivery rate does not allow all the audience to be sent the message in the 12 hour timeframe, the remaining profiles are excluded from the campaign. The count of these excluded profiles is visible in the campaign report.
-
-**Applicability:**
-
-* Rate control: outbound actions (Email, Mobile messages, Push notifications)
+* The Throttle delivery option is not supported for API triggered campaigns, in standard or High throughput mode.
+* A Delivery rate entered in the Delivery settings section is not applied to API triggered campaigns.
 
 **Terminology:**
 
-* Canonical name: API triggered campaign schedule
-* Do not confuse: **Campaign start** (when the message is sent) ≠ **Campaign end** (when the campaign stops being executed)
+* Canonical name: API triggered campaign.
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO.
 
 **FAQ:**
 
-* **Q: When does an API triggered campaign start by default?** — Once it is triggered. It ends as soon as the message has been sent once.
-* **Q: How do I send the message at a specific time?** — Use the **Campaign start** option to specify a date and time.
-* **Q: How do I limit the delivery rate?** — Enable **Throttle delivery** in the **Delivery settings** section and specify the **Delivery rate** per second.
-* **Q: What is the supported range for the delivery rate?** — From 1 per second to 2000 per second.
-* **Q: What happens to profiles that cannot be reached in 12 hours?** — They are excluded from the campaign, and their count appears in the campaign report.
+* **What happens if I do not set a schedule?** By default, API triggered campaigns start once they are triggered, and end as soon as the message has been sent once.
+* **How do I send the message later than the trigger?** Use the Campaign start option to specify a date and time at which the message should be sent.
+* **Is the campaign executed outside of the Campaign start and Campaign end dates?** No. Outside of the specified dates, the campaign is not executed.
+* **Can I use Throttle delivery or a Delivery rate to limit the sending rate of an API triggered campaign?** No. Throttle delivery is not supported, in standard or High throughput mode, and a Delivery rate entered in the Delivery settings section is not applied. Pace your API calls upstream instead.
 
-**Examples:**
+**Best practices:**
 
-* A rate limit of 165 messages per second ensures steady delivery without overwhelming downstream systems.
+* When scheduling campaigns in Adobe Journey Optimizer, ensure your start date and time aligns with the desired first delivery.
+* To limit the sending rate of an API triggered campaign, pace your API calls upstream.
 
 **Related pages:**
 
-* Next step, review and activation: Learn more (campaigns/review-activate-api-triggered-campaign.md)
+* For other guardrails and limitations of API triggered campaigns: [API triggered campaign guardrails](/help/using/campaigns/api-triggered-campaigns.md)
+
+**Personas:**
+
+* **developer:** Can limit the sending rate of an API triggered campaign by pacing API calls upstream. The page states that Throttle delivery is not supported and a Delivery rate entered in the Delivery settings section is not applied. Where: "Set rate control".
+
+**Onboarding:**
+
+* **Level:** Experienced
+* **First minimal step:** Use the Campaign start option in the Schedule tab to specify a date and time at which the message should be sent.
+* **Next:** Once your campaign configuration and content are ready, you can review and activate it: [Review & activate the API triggered campaign](/help/using/campaigns/review-activate-api-triggered-campaign.md)
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: d0f88a1a -->
+<!-- ai-section-version: 1 | source-hash: 074d98f2 -->

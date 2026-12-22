@@ -51,7 +51,7 @@ Once the Action has been defined, it can be used both:
 
 Please refer to Custom Actions in [!DNL Journey Optimizer] Inbound Channels Campaigns and Journeys#GuardrailsandGuidelines as well.
 
-* **Maximum number of lookups** - An inbound message request supports a maximum of 10 lookups of any kind, including external data lookups. Exceeding this limit fails the entire request. [Learn more](../start/guardrails.md#inbound-guardrails)
+* **Maximum number of lookups** - An inbound message request supports a maximum of 10 lookups of any kind, including external data lookups. Each call to the helper counts, including repeated calls to the same endpoint and calls inside an `#each` loop (once per iteration). Exceeding this limit can fail the entire request. To reduce lookups, call the endpoint once, outside any loop, and reuse the result. [Learn more](../start/guardrails.md#inbound-guardrails)
 * **Default timeout** - By default, [!DNL Journey Optimizer] uses a timeout of 300ms when calling an external endpoint. Contact your Adobe representative to increase this timeout for an endpoint.
 * **Response schema browsing & expression validation** - In the personalization editor, you cannot browse the schema of the endpoint response when inserting expressions. [!DNL Journey Optimizer] does not validate references to JSON attributes from the response used in expressions.
 * **Supported data types for parameters** - The supported datatypes for payload variable parameters to be substituted via externalDataLookup helper are `String`, `Integer`, `Decimal`, `Boolean`, `listString`, `listInt`, `listInteger`, `listDecimal`.
@@ -69,7 +69,7 @@ To define an action and use the helper for personalization, follow these steps:
 
     Note the Action ID and copy it.
 
-    ![](assets/external-data-action.png)
+    ![Action ID with copy button in the Edit Action pane of the Actions list](assets/external-data-action.png)
 
 1. Create an inbound campaign or journey action. For this example, we are showing how to use the externalDataLookup helper in a Code-based Experience JSON action, but it can be used in a personalization field in any inbound channel.
 
@@ -77,20 +77,20 @@ To define an action and use the helper for personalization, follow these steps:
 
 1. Click the `+` button to insert the externalDataLookup helper. The helper expression is inserted in the editor, with placeholder values for the `actionId` and `result`.
 
-    ![](assets/external-data-personalization.png)
+    ![externalDataLookup helper inserted with placeholder values in the editor](assets/external-data-personalization.png)
 
     Replace the placeholder values as follows:
     
     * `actionId`: Paste the Action ID copied earlier.
-    * `result`: Set the name of your choice. You'll use this result variable to access the fetched content.
+    * `result`: Set the name of your choice. You will use this result variable to access the fetched content.
 
 1. Add any variable parameter values to be passed as part of the endpoint call. For example, here is how you might pass a language parameter and a max items parameter.
 
-    ![](assets/external-data-personalization-example.png)
+    ![externalDataLookup helper with language and max items query parameters](assets/external-data-personalization-example.png)
 
 1. Use the result variable to access the fetched data and insert it into the content for the inbound action. For example, here is how you might return a JSON array of items fetched from the endpoint.
 
-    ![](assets/external-data-personalization-result.png)
+    ![JSON array of fetched items built from the result variable with the each helper](assets/external-data-personalization-result.png)
 
 ## How it works
 
@@ -227,9 +227,9 @@ To help with debugging, timeout and error details for external data lookups are 
 
 For example:
 
-Under the Edge Delivery Section of assurance trace as part of execution details a new customActions block has been added with request and response details similar to the one below. The errors section should help with debugging if there were any issues while executing custom action
+Under the Edge Delivery Section of assurance trace as part of execution details a new customActions block has been added with request and response details similar to the one below. The errors section should help with debugging if there were any issues while executing custom action.
 
-![](assets/external-data-troubleshoot.png "width=50%")
+![customActions block in the execution details of the Edge Delivery trace](assets/external-data-troubleshoot.png "width=50%")
 
 ## Frequently asked questions {#faq-external-data}
 
@@ -239,7 +239,7 @@ Need more details? Use the feedback options at the bottom of this page to raise 
 
 +++ How to pass a contextual attribute from the request as parameter to an external data lookup?
 
-Use the Contextual Attributes > Datastream > Event menu to browse the Experience Event schema you're using and insert the relevant attribute as a parameter value like this: 
+Use the Contextual Attributes > Datastream > Event menu to browse the Experience Event schema you are using and insert the relevant attribute as a parameter value like this: 
 
 ```
 {{externalDataLookup actionId="..." result="result" query.myQueryParameter=context.datastream.event.<schemaId>.my.xdm.attribute}}

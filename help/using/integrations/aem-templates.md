@@ -56,7 +56,7 @@ With Adobe Journey Optimizer, you can create custom-tailored messages through Ad
 
 ### Prerequisites {#prerequisites}
 
-Before starting using this capability, make sure you are aligned with the following requirements:
+Before you start using this capability, make sure you are aligned with the following requirements:
 
 * **Experience Manager settings**
 
@@ -70,11 +70,11 @@ Before starting using this capability, make sure you are aligned with the follow
 
 ### Guardrails and limitations{#aem-templates-limitations}
 
-To further optimize your use of Adobe Experience Manager with Adobe Journey Optimizer, it's important to be aware of the following additional guardrails and limitations:
+To further optimize your use of Adobe Experience Manager with Adobe Journey Optimizer, it is important to be aware of the following additional guardrails and limitations:
 
 * Proper Journey Optimizer syntax is required for personalization in the Experience Manager template to be effective. [Learn more](../personalization/personalization-syntax.md)
 
-* Bulk template export is not currently supported, templates must be exported individually.
+* Bulk template export is not currently supported; templates must be exported individually.
 
 * Syncing between Experience Manager and Journey Optimizer is currently not available. If changes are made to an Experience Manager template after it has been sent to Journey Optimizer, the user will need to re-export the template and re-send it to Journey Optimizer.
 
@@ -84,21 +84,21 @@ To export an Adobe Experience Manager template to Adobe Journey Optimizer, follo
 
 1. From your Adobe Experience Manager homepage, select **[!UICONTROL Outbound Marketing]**.
 
-    ![](assets/aem-outbound-menu.png)
+    ![Outbound Marketing tile on the Adobe Experience Manager Navigation page](assets/aem-outbound-menu.png)
 
 1. From your content library, you can use previously configured templates or create one from scratch. [Learn more](https://experienceleague.adobe.com/docs/experience-manager-65/authoring/authoring/managing-pages.html#creating-a-new-page)
 
 1. By incorporating Journey Optimizer personalization syntax into your template, you can enhance its customization capabilities. [Learn more](../personalization/personalization-syntax.md)
 
-    ![](assets/aem_ajo_4.png)
+    ![Journey Optimizer personalization syntax in an Experience Manager email template](assets/aem_ajo_4.png)
 
 1. Select the template you want to export to Journey Optimizer and click **[!UICONTROL Send to]** from the advanced menu. 
 
-    ![](assets/aem-advanced-menu.png)
+    ![Send to button in the action bar of the All Outbound Marketing Objects list](assets/aem-advanced-menu.png)
 
 1. Enter the **[!UICONTROL Name]** of the Content template and select the target **[!UICONTROL Sandbox]**.
 
-    ![](assets/aem-send-template-settings.png)
+    ![Send template dialog with the template name and target sandbox](assets/aem-send-template-settings.png)
     
 1. After you have clicked the **[!UICONTROL Send]** button, the export process will begin. Once the export is complete, you will see the following message in the user interface: "Template "XX" sent successfully to AJO".
 
@@ -110,11 +110,11 @@ Once the Experience Manager template is available in Journey Optimizer as a cont
 
 1. In Journey Optimizer, from the **[!UICONTROL Content template]** menu, access your imported template.
 
-    ![](assets/aem_ajo_1.png)
+    ![Content templates list with the imported AEM template](assets/aem_ajo_1.png)
 
 1. By clicking the **[!UICONTROL Alert]** button, you can quickly check if any important settings are missing. This will help ensure that your messages are properly configured and prevent any potential errors or issues.
 
-    ![](assets/aem_ajo_2.png)
+    ![Alert button on the Template properties page with an opt-out link warning](assets/aem_ajo_2.png)
 
 1. In the **[!UICONTROL Template properties]** window, click the **[!UICONTROL Manage access]** button to assign custom or core data usage labels to your template. [Learn more about Object Level Access Control (OLAC)](../administration/object-based-access.md)
 
@@ -126,25 +126,25 @@ Once the Experience Manager template is available in Journey Optimizer as a cont
 
 1. When your content template is ready, [test and validate it](../content-management/content-templates.md#content-templates).
 
-1. Once your content has been defined, you can use it when creating new email by browsing the **[!UICONTROL Saved templates]** collection. Then, select **[!UICONTROL Use this template]**.
+1. Once your content has been defined, you can use it when creating a new email by browsing the **[!UICONTROL Saved templates]** collection. Then, select **[!UICONTROL Use this template]**.
 
-    ![](assets/aem_ajo_3.png)
+    ![Saved templates collection on the Create your email screen](assets/aem_ajo_3.png)
 
 1. You can now edit and personalize your content. For more information on how to build your email content, refer to this [page](../email/content-from-scratch.md).
 
-    ![](assets/aem_ajo_5.png)
+    ![Email Designer in compatibility mode with the imported AEM template](assets/aem_ajo_5.png)
 
 1. If you added personalized content to your Experience Manager template, use either simulation method to preview how it will appear in the message: click **[!UICONTROL Simulate content]** to test content variations with sample input data or AI auto-generation, or click **[!UICONTROL Simulate content]**, then select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown to preview with test profiles.
 
     [Learn more about preview and test profiles](../content-management/preview-test.md)
 
-    ![](assets/aem_ajo_6.png)
+    ![Simulate Content button in the top bar of the Email Designer](assets/aem_ajo_6.png)
 
 1. When viewing the message preview, any personalized elements are automatically replaced with the corresponding data from the selected test profile. 
 
     If needed, additional test profiles can be added through the **[!UICONTROL Manage test profiles]** button.
 
-    ![](assets/aem_ajo_7.png)
+    ![Simulate screen with a test profile and the personalized email preview](assets/aem_ajo_7.png)
 
 When your email is ready, complete the configuration of your [journey](../building-journeys/journey-gs.md) or [campaign](../campaigns/create-campaign.md), and activate it to send the message.
 

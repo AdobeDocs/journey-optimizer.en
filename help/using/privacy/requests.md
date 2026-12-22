@@ -45,7 +45,7 @@ Adobe Experience Platform **Privacy Service** provides a RESTful API and user in
 
 Privacy requests can be created and managed from the **[!UICONTROL Requests]** menu.
 
-![](assets/requests.png)
+![Privacy Service dashboard opened from the Requests menu](assets/requests.png)
 
 For more information on Privacy Service and how to create and manage privacy requests, refer to the [Adobe Experience Platform documentation](https://experienceleague.adobe.com/docs/experience-platform/privacy/home.html){target="_blank"}.
 
@@ -128,7 +128,7 @@ To make requests to Access and Delete data for Adobe Journey Optimizer, you must
 
 From the UI:
 
-![](assets/accessrequest.png){width="60%" align="center"}
+![Create Request for GDPR dialog for an Access job on Adobe Journey Optimizer](assets/accessrequest.png){width="60%" align="center"}
 
 Through the API:
 
@@ -208,7 +208,7 @@ Through the API:
 
 From the UI:
 
-![](assets/deleterequest.png){width="60%" align="center"}
+![Create Request for GDPR dialog for a Delete job with several products selected](assets/deleterequest.png){width="60%" align="center"}
 
 Through the API:
 

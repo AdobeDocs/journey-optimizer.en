@@ -63,7 +63,7 @@ There is one limitation to the new journey model; it will **not be possible to c
 
 In the screenshot below, you can see the redesigned UI for the journey canvas (only available with the new model):
 
-![Redesigned journey canvas showing square activity boxes (Loyalty members read audience, Condition) branching into Welcome email and Slack message activities](assets/new-canvas2.png)
+![Redesigned journey canvas with square activity boxes branching from a Condition](assets/new-canvas2.png)
 
 **Any new feature added to the journey designer (including live reporting) will only be available for journeys on the new model from this point forward.**
 
@@ -71,14 +71,14 @@ In the screenshot below, you can see the redesigned UI for the journey canvas (o
 
 With the new journey model, we're introducing a new-and-improved **journey canvas UI**, which fits seamlessly within the [!DNL Adobe CX Enterprise] solutions and app ecosystem, making for an intuitive and efficient user experience. Any journey in the new model will be on that new design.
 
-![Animated demonstration of the new journey canvas design, showing a journey with Start, a Loyalty members read-audience activity, and End nodes](assets/new-canvas3.gif)
+![Building a journey on the redesigned canvas, from Read audience to Email](assets/new-canvas3.gif)
 
 Activities will now be represented by square boxes with the following capabilities:
 
 * The first line represents the activity type which will often be overwritten by more contextual information (on Read Audiences, it will contain the name of the selected audience), or by a custom label if you define one. 
 * The second line always represents the activity type.
 
-![Activity box showing the activity label "Loyalty members" on the first line and the activity type "Read audience" on the second line](assets/new-canvas4.png)
+![Activity box with the Loyalty members label above the Read audience type](assets/new-canvas4.png)
 
 This new UI improves the readability of the journey canvas by providing **clearer activity labels and types**.
 
@@ -96,7 +96,7 @@ For each activity within every live journey using the new model, you have access
 * The count of profiles entering this activity.
 * The count of profiles exiting this activity due to an error.
 
-![Live journey canvas showing entered and error counts for each activity, including Test profiles, Condition, and multiple Slack custom actions across different paths](assets/new-canvas6bis.png)
+![Live journey canvas with Entered and Error counts on each activity](assets/new-canvas6bis.png)
 
 <!--
 `

@@ -68,9 +68,9 @@ External data sources allow you to define a connection to third-party systems, f
 >
 >* As the responses are now supported, you should use custom actions instead of data sources for external data sources use-cases. For more information on responses, see [custom action responses](../action/action-response.md). Custom Actions without Data Lake persistence are the right choice when the data is only useful inside the journey and the external system is accessible via an API endpoint. For a comparison of all data access options, see [Choose your data access strategy](../datasource/about-data-sources.md#data-access-strategy).
 
-REST APIs using POST or GET and returning JSON are supported. API Key, basic and custom authentication modes are supported.
+REST APIs using POST or GET and returning JSON are supported. The supported authentication modes are no authentication, API key, basic, and custom.
 
-Let's take the example of a weather API service that I want to use to customize my journey's behaviors according to real-time weather data.
+Let us take the example of a weather API service that I want to use to customize my journey's behaviors according to real-time weather data.
 
 Here are two examples of the API call:
 
@@ -181,7 +181,7 @@ With this authentication mode, the action execution is a two-step process:
 
 ### Definition of the endpoint to be called to generate the access token{#custom-authentication-endpoint}
 
-* `endpoint`: URL to use to generate the endpoint
+* `endpoint`: URL of the authentication endpoint that generates the access token
 * method of the HTTP request on the endpoint (`GET` or `POST`)
 * `headers`: key-value pairs to be injected as headers in this call if required
 * `body`: describes the body of the call if the method is POST. We support a limited body structure, defined in the bodyParams (key-value pairs). The bodyType describes the format and encoding of the body in the call: 
@@ -198,7 +198,7 @@ With this authentication mode, the action execution is a two-step process:
 
 * **tokenInResponse**: indicates how to extract the access token from the authentication call. This property can be:
     * `response`: indicates that the HTTP response is the access token
-    * a selector in a json (assuming that the response is a json, we do not support other formats such as XML). The format of this selector is _json://&lt;path to the access token property>_. For instance, if the response of the call is: _{ "access_token": "theToken", "timestamp": 12323445656 }_, the tokenInResponse will be: _json: //access_token_
+    * a selector in a json (assuming that the response is a json, we do not support other formats such as XML). The format of this selector is _json://&lt;path to the access token property>_. For instance, if the response of the call is: _{ "access_token": "theToken", "timestamp": 12323445656 }_, the tokenInResponse will be: _json://access_token_
 
 The format of this authentication is:
 
@@ -212,7 +212,7 @@ The format of this authentication is:
         ...
     },
     (optional, mandatory if method is 'POST') "body": {
-        "bodyType": "<'form'or 'json'>,
+        "bodyType": "<'form' or 'json'>",
         "bodyParams": {
             "param1": value1,
             ...
@@ -225,7 +225,7 @@ The format of this authentication is:
         "timeUnit": "<unit in 'milliseconds', 'seconds', 'minutes', 'hours', 'days', 'months', 'years'>"
     },
     "authorizationType": "<value in 'bearer', 'header' or 'queryParam'>",
-    (optional, mandatory if authorizationType is 'header' or 'queryParam') "tokenTarget": "<name of the header or queryParam if the authorizationType is 'header' or 'queryParam'>",
+    (optional, mandatory if authorizationType is 'header' or 'queryParam') "tokenTarget": "<name of the header or queryParam if the authorizationType is 'header' or 'queryParam'>"
 }
 ```
 
@@ -259,7 +259,8 @@ Here is an example for the bearer authentication type:
       "duration": 5,
       "timeUnit": "minutes"
     },
-  },
+    "authorizationType": "bearer"
+}
 ```
 
 >[!NOTE]
@@ -316,7 +317,7 @@ Adobe automatically rotates the certificate 60 days before expiry. The previous 
 
 Keep the following guardrails in mind when configuring certificate-based custom authentication:
 
-* **Token endpoint URL**: Must be HTTPS. Avoid URLs containing `?`, this is a sign the authorization endpoint was pasted instead of the token endpoint.
+* **Token endpoint URL**: Must be HTTPS. Avoid URLs containing `?`; this is a sign the authorization endpoint was pasted instead of the token endpoint.
 * **`method`**: Must be `POST`. OAuth token endpoints only accept POST requests.
 * **`client_id`**: Must not be blank and must have no leading or trailing whitespace. A blank value produces a valid-looking JWT that the Identity Provider will reject with an opaque error.
 * **`scope`**: Expressed as a single space-separated string in `bodyParams`. Maximum 1000 characters total.
@@ -324,7 +325,7 @@ Keep the following guardrails in mind when configuring certificate-based custom 
 
 >[!ENDSHADEBOX]
 
-You do not author the JWT client assertion, Journey Optimizer generates and signs it for you. The expected structure is provided here so your Identity Provider team can validate the claims.
+You do not author the JWT client assertion; Journey Optimizer generates and signs it for you. The expected structure is provided here so your Identity Provider team can validate the claims.
 
 The following header and payload apply to the default RS256 option. For HMAC differences, see [HMAC-signed JWT client assertions](#hmac-credential).
 
@@ -363,7 +364,7 @@ Here is an example for the certificate credential authentication type, for Micro
   "type": "customAuthorization",
   "subType": "certificateCredential",
   "aud": "https://login.microsoftonline.com/{tenantId}/oauth2/v2.0/token",
-  "authorizationType": "Bearer",
+  "authorizationType": "bearer",
   "endpoint": "https://login.microsoftonline.com/{tenantId}/oauth2/v2.0/token",
   "method": "POST",
   "body": {

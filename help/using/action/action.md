@@ -66,7 +66,7 @@ Actions are connections through which you deliver personalized, real-time experi
 
 * If you are using Adobe Campaign v7 or v8, an integration is available upon request. Refer to [this page](../action/acc-action.md).
 
-* If you are using a third-party system to send messages such as Epsilon, Facebook, Adobe Developer, Firebase, etc, you need to create and configure a custom action. Refer to [this page](../action/about-custom-action-configuration.md).
+* If you are using a third-party system to send messages such as Epsilon, Facebook, Adobe Developer, Firebase, etc., you need to create and configure a custom action. Refer to [this page](../action/about-custom-action-configuration.md).
 
 >[!NOTE]
 >
@@ -80,7 +80,7 @@ Custom actions are additional actions defined by technical users and made availa
 
 To view the action list or configure a new action, select **[!UICONTROL Configurations]** in the ADMINISTRATION menu section. In the  **[!UICONTROL Actions]** section, click **[!UICONTROL Manage]**. The list of actions is displayed. See [this page](../start/user-interface.md) for more information on the interface.
 
-![](assets/custom1.png)
+![Actions list page with the Create Action button](assets/custom1.png)
 
 Learn how to troubleshoot a custom action [on this dedicated page](../action/troubleshoot-custom-action.md).
 

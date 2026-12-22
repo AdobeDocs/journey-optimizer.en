@@ -69,7 +69,7 @@ Variants can be created in different ways: manually one by one or by importing a
 
 To add a blank variant manually, click **[!UICONTROL Add]** in the bottom action bar. A new blank variant is added and you can enter the attribute values directly.
 
-![](assets/simulate-variations-create.png)
+![Add button in the bottom action bar of the Simulate screen](assets/simulate-variations-create.png)
 
 To import variants, click **[!UICONTROL Upload]** in the bottom action bar. You can upload a CSV, JSON, or JSONL (JSON Lines) file where each row or entry becomes a variant. Download the file template from the upload dialog to use the correct format. Variant names can be included in the uploaded file.
 
@@ -77,7 +77,7 @@ To import variants, click **[!UICONTROL Upload]** in the bottom action bar. You 
 
 To auto-generate variants using AI, click the **[!UICONTROL Generate]** button in the bottom action bar. The system analyzes your content, identifies personalization fields and conditional branches, and generates as many variants as needed to cover them with realistic values. AI-generated variants can be identified by the sparkle icon displayed on their card.
 
-![](assets/simulate-variations-ai.png)
+![Generate button in the bottom action bar of the Simulate screen](assets/simulate-variations-ai.png)
 
 >[!CAUTION]
 >
@@ -94,7 +94,7 @@ To use simulated users as variants:
 1. Click the **[!UICONTROL Simulated Users]** button in the bottom action bar.
 1. Select the checkboxes for the simulated users you want to use from the list.
 
-    ![](assets/simulate-variations-select.png)
+    ![Simulated Users dialog with three users selected as variants](assets/simulate-variations-select.png)
 
 1. Click **[!UICONTROL Select]** to add the selected users as variants.
 
@@ -104,7 +104,7 @@ The selected simulated users are added as variants. You can edit a variant's att
 
 Each variant card provides controls to manage the variant without opening the bottom action bar's overflow menu.
 
-![](assets/simulate-variant-controls.png)
+![Controls in the header of a variant card on the Simulate screen](assets/simulate-variant-controls.png)
 
 * **Name the variant** to distinguish it from other variants at a glance. Names are also displayed for variants created from simulated users or generated with AI.
 * **URL check** to validate the links in the variant's content.
@@ -112,26 +112,26 @@ Each variant card provides controls to manage the variant without opening the bo
 * **Copy attributes** directly from the card.
 * **Duplicate the variant** to create a copy of an existing variant, then edit its attribute values for another test scenario.
 * **Show variant details** to view and edit the attribute values for that variant.
-* **Remove a variant** using control on its card.
+* **Remove a variant** using the control on its card.
 
 ### Export variants {#export-variants}
 
 You can export all current variants, whether added manually, generated with AI, or selected from simulated users, to a CSV file. Click **[!UICONTROL ...]** in the bottom action bar, then select **[!UICONTROL Export variants]**.
 
-![](assets/simulate-variations-upload.png)
+![Export variants option in the overflow menu of the bottom action bar](assets/simulate-variations-upload.png)
 
 ## Preview variants {#preview-grid}
 
 ### Select variants to render {#select-variants-to-render}
 
-You can render all variants or select only the variants you want to preview from the full list. Unselected variants remain hidden until you show them again, they are not removed.
+You can render all variants or select only the variants you want to preview from the full list. Unselected variants remain hidden until you show them again; they are not removed.
 
 1. Click the variant list icon from the bottom action bar.
 1. Select the checkboxes for the variants you want to render. Use **[!UICONTROL Select all]** to select or clear the full list.
 
     To find a specific variant, use the **[!UICONTROL Search variants]** field.
 
-    ![](assets/simulate-select.png)
+    ![Choose variants to preview panel opened from the bottom action bar](assets/simulate-select.png)
 
 1. Click the blue button showing the number of selected variants, for example **[!UICONTROL Show 3 selected]**, to apply your selection.
 
@@ -141,23 +141,23 @@ To display every variant again, open the panel and click **[!UICONTROL Show all]
 
 When in preview mode, all variants render side by side with a numbered indicator at the top. To switch between variants, click the number or use the **< >** navigation buttons in the bottom action bar.
 
-![](assets/simulate-variations-switch.png)
+![Variant numbers and navigation buttons in the bottom action bar](assets/simulate-variations-switch.png)
 
 ### Display variants in preview or editing mode {#edit-variants}
 
 You can display variants either as content previews or as variant details, where you can edit their attribute values. Click the eye icon to show previews or the pencil icon to show variant details in the bottom action bar to switch all variants at once between the two modes.
 
-![](assets/simulate-variations-mode.png)
+![Preview and editing mode toggle in the bottom action bar](assets/simulate-variations-mode.png)
 
 To toggle a single variant individually, click the eye icon to show its preview or the pencil icon to show its details at the top of its card. You can also long-press its number in the bottom action bar (or use Alt + Up/Down).
 
-![](assets/simulate-variations-unitary-switch.png)
+![Mode toggle on a variant card and variant numbers in the bottom action bar](assets/simulate-variations-unitary-switch.png)
 
 ### Show full attribute paths {#attribute-paths}
 
 Use the attribute-path toggle in the bottom action bar to show or hide full attribute paths in variant details. Show the full paths when you need to identify an attribute's location in the profile data.
 
- ![](assets/simulate-full-path.png)
+ ![Attribute path toggle in the bottom action bar](assets/simulate-full-path.png)
 
 ### Change the layout {#change-layout}
 
@@ -165,13 +165,13 @@ To change the way variants are displayed, click the layout selector in the botto
 
 In the **[!UICONTROL Vertically stacked]** layout, each variant's details and content preview are displayed side by side so you can compare attribute values with the rendered content.
 
-![](assets/simulate-variations-layout.png)
+![Layout selector menu in the bottom action bar](assets/simulate-variations-layout.png)
 
 ### Switch between desktop and mobile views {#switch-views}
 
 When device-view controls are available for your content, click the desktop or mobile icon in the bottom action bar to switch between the two views. The preview grid updates to show how the variants will look on the selected device.
 
-![](assets/simulate-variations-device.png)
+![Desktop and mobile view switch in the bottom action bar](assets/simulate-variations-device.png)
 
 ### Validate links {#validate-links}
 
@@ -179,7 +179,7 @@ URLs are automatically validated for each rendered variant. When invalid links a
 
 Click the count to open the **[!UICONTROL URL validation failed]** dialog that lists each invalid **[!UICONTROL URL]** and its **[!UICONTROL Reason]**, such as **[!UICONTROL Malformed URL]**. Review the reason for each link to identify what needs to be corrected in your content.
 
-![](assets/simulate-url.png)
+![URL validation failed dialog listing an invalid URL and its reason](assets/simulate-url.png)
 
 Click **[!UICONTROL Copy]** to copy the validation details, or **[!UICONTROL Close]** to return to the simulation screen.
 
@@ -187,7 +187,7 @@ Click **[!UICONTROL Copy]** to copy the validation details, or **[!UICONTROL Clo
 
 When simulating email content, a top bar provides additional email-specific tools.
 
-![](assets/simulate-variations-top-bar.png)
+![Email-specific tools in the top bar of the Simulate screen](assets/simulate-variations-top-bar.png)
 
 * **[!UICONTROL Spam report]** — Analyze your email content against spam filters and get a deliverability score. [Learn more](../content-management/spam-report.md)
 * **[!UICONTROL Render email]** — Preview how your email renders across popular email clients and devices. [Learn more](../content-management/rendering.md)

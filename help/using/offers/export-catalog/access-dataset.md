@@ -45,18 +45,20 @@ level_v2:
 ---
 # Access the exported offer catalog {#access-exported-catalog}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers the exported offer catalog for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Item catalog](../../experience-decisioning/catalogs.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
 The exported offer catalog is accessible in Adobe Experience Platform **[!UICONTROL Datasets]** menu. One dataset is created for each object of your Offer Library.
 
-![](../assets/datasets-list.png)
+![Datasets browse screen with the Decision Object Repository datasets](../assets/datasets-list.png)
 
 Click a dataset to access its details.
 
 The **[!UICONTROL Preview dataset]** button allows you to display the most recent successful batch in the dataset.
 
-![](../assets/dataset-activity.png)
+![Dataset activity tab of the Personalized Offers dataset](../assets/dataset-activity.png)
 
 For more information on how to browse and use datasets, refer to [this page](../../data/get-started-datasets.md).

@@ -38,7 +38,7 @@ level_v2:
 
 To configure the message content, navigate to the **[!UICONTROL Content]** tab or click the **[!UICONTROL Edit content]** button.
 
-![](assets/campaign-content.png)
+![Content tab of a campaign for configuring an email message](assets/campaign-content.png)
 
 ## Design the content {#action-campaign-channels}
 
@@ -86,7 +86,7 @@ Once your content is defined, use the **[!UICONTROL Simulate content]** button t
 
 To browse back to the campaign creation screen, click the left arrow.
 
-![](assets/create-campaign-design.png)
+![Left arrow at the top left of the Edit content screen of a campaign](assets/create-campaign-design.png)
 
 ## Next steps {#next}
 

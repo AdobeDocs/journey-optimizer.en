@@ -75,15 +75,15 @@ To create a subscription list, follow the steps below.
 
 1. To access the subscription lists, select **[!UICONTROL Customer]** > **[!UICONTROL Subscription list]**.
 
-    ![](assets/lp_subscription-lists.png)
+    ![Subscription lists page in the Customer menu](assets/lp_subscription-lists.png)
 
 1. Select the **[!UICONTROL Create subscription list]** button.
 
-    ![](assets/lp_create-subscription-list.png)
+    ![Subscription lists page with the Create subscription list button](assets/lp_create-subscription-list.png)
 
 1. Add a title and a description. These fields are mandatory.
 
-    ![](assets/lp_subscription-list-name.png)
+    ![Create subscription list screen with Title and Description filled in](assets/lp_subscription-list-name.png)
 
     >[!CAUTION]
     >
@@ -91,7 +91,7 @@ To create a subscription list, follow the steps below.
 
 1. You can define a start date and end date.
 
-    ![](assets/lp_subscription-list-dates.png)
+    ![Create subscription list screen with the Date range calendar open](assets/lp_subscription-list-dates.png)
 
 1. Select or create Adobe Experience Platform tags from the **[!UICONTROL Tags]** field to categorize your landing page for improved search. [Learn more](../start/search-filter-categorize.md#tags)
 
@@ -105,7 +105,7 @@ To create a subscription list, follow the steps below.
 
    You can invite persons to **join the list**, by subscribing to a newsletter, or registering to an event. You can also **send personalized messages** to the subscribers.
 
-    For example, to invite an audience to register to an event or subscribe to a newsletter, you can send them a message with a link to a landing page for them to join the event or subscribe. Profiles who opt-in through the landing page form are added to the subscription list that you created for this purpose. 
+    For example, to invite an audience to register to an event or subscribe to a newsletter, you can send them a message with a link to a landing page for them to join the event or subscribe. Profiles who opt in through the landing page form are added to the subscription list that you created for this purpose. 
 
 * Send messages to subscribers
 
@@ -115,18 +115,21 @@ To create a subscription list, follow the steps below.
 
 Learn how to use your subscription list in [this use case](lp-use-cases.md#subscription-to-a-service).
 
+>[!NOTE]
+>
+>Each subscription list can be used only once on the primary page of a landing page. [Learn more](lp-content.md#use-form-component)
 
 ## Browse your subscription lists {#browse-subscription-lists}
 
 The list displays all the subscription lists created. You can filter them based on the creation date or modification date, and their status.
 
-![](assets/lp_subscription-filters.png)
+![Subscription lists page with the filters panel](assets/lp_subscription-filters.png)
 
 The possible statuses are as follows:
 
-* **[!UICONTROL Not started]**: You defined a start date that is later than the current day. The subscribed profiles will not receive yet communications relating to this subscription list.
-* **[!UICONTROL Live]**: The current day is comprised between the subscription list start date and end date, or you did not defined end/start dates, which means the subscription list is always live.
-* **[!UICONTROL Expired]**: The end date is passed, thus the subscription list is not valid anymore. Any subscribed profile will not receive any more communications relating to this subscription list.
+* **[!UICONTROL Not started]**: You defined a start date that is later than the current day. The subscribed profiles will not receive communications yet relating to this subscription list.
+* **[!UICONTROL Live]**: The current day is comprised between the subscription list start date and end date, or you did not define end/start dates, which means the subscription list is always live.
+* **[!UICONTROL Expired]**: The end date has passed, thus the subscription list is not valid anymore. Any subscribed profile will not receive any more communications relating to this subscription list.
 
 
 ## Monitor your subscription lists {#monitor-subscription-lists}
@@ -140,3 +143,5 @@ You can monitor your subscription list impacts through dedicated reports. You ca
 * Subscription list All time reports, with Customer Journey Analytics
 
     These reports focus on events that occurred at least two hours ago and cover events over a selected time period. The **Subscription report** offers essential insights into profiles' subscriptions and unsubscriptions associated with particular lists, helping you understand the effectiveness of different subscription campaigns and initiatives in driving engagement and conversions. [Learn more](../reports/subscription-report-global-cja.md)
+
+{{$include /help/_includes/do-not-localize/landing-pages/ai-augmented-subscription-list.md}}

@@ -55,11 +55,13 @@ Use the **[!UICONTROL Actions]** tab to select a channel configuration for your 
 
     Navigate to the **[!UICONTROL Actions]** tab, click the **[!UICONTROL Add action]** button and select the communication channel. 
 
-    ![](assets/api-triggered-channel.png)
+    ![Add action menu for choosing a channel in the Actions tab of the campaign](assets/api-triggered-channel.png)
 
     >[!NOTE]
     >
     >For more information on the supported channels, refer to the table in this section: [Channels in journeys & campaigns](../channels/gs-channels.md#channels). Available channels vary based on your licensing model and add-ons.
+    >
+    >Direct mail is not available for API-triggered campaigns, and custom channels are available for Marketing API-triggered campaigns only. For other guardrails and limitations, see [API triggered campaign guardrails](api-triggered-campaigns.md#guardrails).
     >
     >High Throughput API triggered campaigns currently support the email channel only.
 
@@ -67,7 +69,7 @@ Use the **[!UICONTROL Actions]** tab to select a channel configuration for your 
 
     A configuration is defined by a [System Administrator](../start/path/administrator.md). It contains all the technical parameters for sending the message, such as header parameters, subdomain, mobile apps, etc. [Learn how to set up channel configurations](../configuration/channel-surfaces.md)
     
-    ![](assets/api-triggered-create-campaign-action.png)
+    ![Email action in the Actions tab with a channel configuration selected](assets/api-triggered-create-campaign-action.png)
 
 1. **Leverage Optimization**
 
@@ -80,13 +82,26 @@ Use the **[!UICONTROL Actions]** tab to select a channel configuration for your 
 
 1. **Add multilingual content**
 
-    Use the **[!UICONTROL Languages]** section to create content in multiple languages within your campaign. To do so, click the **[!UICONTROL Add languages]** button and select the desired **[!UICONTROL Language settings]**. Detailed information on how to set up and use multilingual capabilities are available in this section: [Get started with multilingual content](../content-management/multilingual-gs.md)
+    Use the **[!UICONTROL Languages]** section to create content in multiple languages within your campaign. To do so, click the **[!UICONTROL Add languages]** button and select the desired **[!UICONTROL Language settings]**. Detailed information on how to set up and use multilingual capabilities is available in this section: [Get started with multilingual content](../content-management/multilingual-gs.md)
 
 Additional settings are available depending on the selected communication channel. Expand the sections below for more information.
 
 +++**Apply capping rules** (Email, Push, Mobile)
 
 In the **[!UICONTROL Business rules]** drop-down list, select a rule set to apply capping rules to your campaign. Leveraging channel rule sets allows you to set frequency capping by communication type to prevent overloading customers with similar messages. [Learn how to work with rule sets](../conflict-prioritization/rule-sets.md)
+
++++
+
++++**Override email channel configuration** (Email)
+
+Use this option when an API-triggered campaign needs email values that differ from the selected channel configuration, without creating another configuration. You can override only the fields needed for that action while keeping the rest of the configuration unchanged. [Learn how to override email channel configuration](../email/create-email.md#override-email-channel-configuration)
+
+For API-triggered campaigns, as the context is generated from the API payload at runtime, contextual attributes are not available in the personalization editor when defining the email action, so they must be entered manually. [Learn more on contextual data syntax](../campaigns/api-triggered-campaign-content.md#contextual). For other guardrails and limitations, see [API triggered campaign guardrails](api-triggered-campaigns.md#guardrails).
+
+>[!IMPORTANT]
+>
+>The expression path must match the API payload structure exactly as no check is performed by [!DNL Journey Optimizer]. For example, if the payload contains `context.RM.name` and `context.RM.emailPrefix`, use the same dot notation in your expression.
+
 
 +++
 
@@ -98,7 +113,7 @@ Use the **[!UICONTROL Action tracking]** section to track how your recipients re
 
 +++**Enable Rapid delivery mode** (Push).
 
-Rapid delivery mode is a [!DNL Journey Optimizer] add-on that allows very fast push message sending in large volumes though campaigns. Rapid delivery is used when delay in message delivery is business-critical, when you want to send an urgent push alert on mobile phones, for example a breaking news to users who have installed your news channel app. Learn how to enable Rapid delivery mode for Push notifications [on this page](../push/create-push.md#rapid-delivery).
+Rapid delivery mode is a [!DNL Journey Optimizer] add-on that allows very fast push message sending in large volumes through campaigns. Rapid delivery is used when delay in message delivery is business-critical, when you want to send an urgent push alert on mobile phones, for example a breaking news to users who have installed your news channel app. Learn how to enable Rapid delivery mode for Push notifications [on this page](../push/create-push.md#rapid-delivery).
 
 For more information on performances when using Rapid delivery mode, refer to [Adobe Journey Optimizer product description](https://helpx.adobe.com/legal/product-descriptions/adobe-journey-optimizer.html){target="_blank"}.
 

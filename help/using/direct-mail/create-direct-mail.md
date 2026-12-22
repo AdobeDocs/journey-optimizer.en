@@ -74,6 +74,8 @@ Browse the tabs below to learn how to add a Direct mail message in a campaign or
 
 >[!TAB Add a Direct mail message to a Journey]
 
+To add a direct mail message to a journey, follow these steps:
+
 1. Open your journey then drag and drop a **[!UICONTROL Direct mail]** activity from the **Actions** section of the palette.
 
 1. Provide basic information on your message (label, description, category), then choose the message configuration to use. The **[!UICONTROL configuration]** field is pre-filled, by default, with the last configuration used for that channel by the user. For more information on how to configure a journey, refer to [this page](../building-journeys/journey-gs.md).
@@ -97,6 +99,8 @@ When your extraction file is ready, complete the configuration of your [journey]
 >Journey direct mail extraction files are generated according to the file routing frequency. Profiles are included in the next export after they reach the **[!UICONTROL Direct mail]** activity. With a frequency shorter than 24 hours, profiles can arrive in different export windows and produce multiple files during a day. To ensure one file per day, use a 24-hour routing frequency. For more information, see [Understand export timing and file generation](direct-mail-configuration.md#dm-export-timing).
 
 >[!TAB Add a Direct mail message to a Campaign]
+
+To create a direct mail campaign, follow these steps:
 
 1. Access the **[!UICONTROL Campaigns]** menu, then click **[!UICONTROL Create campaign]**.
 
@@ -148,11 +152,7 @@ The extraction file is required by direct mail providers to send mail to your cu
 
 1. From the campaign or journey configuration screen, click the **[!UICONTROL Edit content]** button to configure the extraction file content.
 
-1. To add decision policies to your direct mail message, select a column in the **[!UICONTROL Data Fields]** section and open the personalization editor using the ![](../experience-decisioning/assets/do-not-localize/editor-icon.svg) icon. Navigate to the **[!UICONTROL Decision policies]** menu to create and insert a decision policy. You can then use decision item attributes as column data in the extraction file.
-
-   >[!AVAILABILITY]
-   >
-   >Experience Decisioning in direct mail is a new capability. Previously, direct mail extraction files could not use the Decisioning engine; you can now add decision policies and include decision item attributes as column data in the export.
+1. To add decision policies to your direct mail message, select a column in the **[!UICONTROL Data Fields]** section and open the personalization editor using the ![Personalization editor](../experience-decisioning/assets/do-not-localize/editor-icon.svg) icon. Navigate to the **[!UICONTROL Decision policies]** menu to create and insert a decision policy. You can then use decision item attributes as column data in the extraction file.
 
    [Learn how to add a decision policy in direct mail](../experience-decisioning/create-decision-policy.md#add). For batch decisioning workflows and examples (personalized direct mail or export to downstream systems), see [Batch decisioning in direct mail](../experience-decisioning/batch-decisioning-direct-mail.md).
 

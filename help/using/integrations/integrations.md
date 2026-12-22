@@ -54,13 +54,15 @@ To start using Integrations, users need to be granted the **[!UICONTROL Manage A
 
 +++ Learn how to assign Integrations related permissions
 
+To grant a role the permissions needed for integrations, follow these steps:
+
 1. In the **[!UICONTROL Permissions]** product, go to the **[!UICONTROL Roles]** tab and select the desired **[!UICONTROL Role]**.
 
 1. Click **[!UICONTROL Edit]** to modify the permissions.
 
 1. Add the **[!UICONTROL AJO Integration Configuration]** resource, then select the appropriate Integrations permissions from the drop-down menu.
 
-    ![](assets/external-integration-config-9.png)
+    ![AJO Integration Configuration resource with the permissions drop-down menu](assets/external-integration-config-9.png)
 
 1. Click **[!UICONTROL Save]** to apply changes.
 
@@ -100,6 +102,6 @@ Setting up an integration involves administrators and marketers, each playing a 
 
 1. As a marketer, apply your configured integrations to personalize Email, Mobile message, and Push content.
 
-    See [Use External integrations for personalization](integrations-personalization.md)
+    See [Use External integrations for personalization](integrations-personalization.md).
 
 {{$include /help/_includes/do-not-localize/integrations/ai-augmented-integrations.md}}

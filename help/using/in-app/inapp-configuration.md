@@ -73,7 +73,7 @@ Once done, you can create, configure and send your first In-app message. Learn h
 
 For the In-app messages to be delivered correctly, the following settings must be defined:
 
-* In the [Adobe Experience Platform Data Collection](https://experienceleague.adobe.com/docs/experience-platform/edge/datastreams/overview.html){target="_blank"}, make sure you have a datastream defined such as under the **[!UICONTROL Adobe Experience Platform]** service you have the Adobe Experience Platform Edge and **[!UICONTROL Adobe Journey Optimizer]** option enabled.
+* In the [Adobe Experience Platform Data Collection](https://experienceleague.adobe.com/docs/experience-platform/edge/datastreams/overview.html){target="_blank"}, make sure you have a datastream defined such that under the **[!UICONTROL Adobe Experience Platform]** service you have the Adobe Experience Platform Edge and **[!UICONTROL Adobe Journey Optimizer]** option enabled.
 
     This ensures that the Journey Optimizer inbound events are correctly handled by the Adobe Experience Platform Edge. [Learn more](https://experienceleague.adobe.com/docs/experience-platform/edge/datastreams/configure.html){target="_blank"}
     
@@ -81,7 +81,7 @@ For the In-app messages to be delivered correctly, the following settings must b
     >
     >The use of `context.datastream` attributes is currently supported only for Web channel campaigns in Journey Optimizer. Attempting to use `context.datastream` in In-App messages will result in validation errors such as `Invalid syntax Missing schema field: 'datastream`.
 
-    ![](assets/inapp_config_6.png)
+    ![Datastream Add Service screen with the Adobe Journey Optimizer option enabled](assets/inapp_config_6.png)
 
 * In [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/profile/home.html){target="_blank"}, make sure you have the default merge policy with the **[!UICONTROL Active-On-Edge Merge Policy]** option enabled. To do this, select a policy under the **[!UICONTROL Customer]** > **[!UICONTROL Profiles]** > **[!UICONTROL Merge Policies]** Experience Platform menu. [Learn more](https://experienceleague.adobe.com/docs/experience-platform/profile/merge-policies/ui-guide.html#configure){target="_blank"}
 
@@ -91,7 +91,7 @@ For the In-app messages to be delivered correctly, the following settings must b
     >
     >When using a custom **[!UICONTROL Dataset preference]** merge policy, make sure to add the **[!UICONTROL Journey Inbound]** dataset within the specified merge policy.
 
-    ![](assets/inapp_config_8.png)
+    ![Edit merge policy screen with Active-On-Edge Merge Policy enabled](assets/inapp_config_8.png)
 
 * To troubleshoot the delivery of Journey Optimizer mobile experiences, you can use the **Edge Delivery** view within **Adobe Experience Platform Assurance**. This view enables you to inspect request calls in detail, verify whether the expected edge calls occur as anticipated, and examine profile data, including identity maps, segment memberships, and consent settings. Additionally, you can review the activities the request qualified for and identify those it did not.
 
@@ -105,13 +105,13 @@ To create an In-app configuration in Journey Optimizer, follow these steps:
 
 1. Access the **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]** menu, then click **[!UICONTROL Create channel configuration]**.
 
-    ![](assets/inapp_config_1.png)
+    ![Channel configurations list with the Create channel configuration button](assets/inapp_config_1.png)
 
 1. Enter a name and a description (optional) for the configuration.
 
     >[!NOTE]
     >
-    > Names must begin with a letter (A-Z). Names can only contain alpha-numeric characters. You can also use underscore `_`, dot `.` and hyphen `-` characters.
+    > Names must begin with a letter (A-Z). Names can only contain alphanumeric characters. You can also use underscore `_`, dot `.` and hyphen `-` characters.
 
 1. To assign custom or core data usage labels to the configuration, you can select **[!UICONTROL Manage access]**. [Learn more about Object Level Access Control (OLAC)](../administration/object-based-access.md).
 
@@ -119,7 +119,7 @@ To create an In-app configuration in Journey Optimizer, follow these steps:
 
 1. From the **[!UICONTROL Select channel]** drop-down, select **[!UICONTROL In-app messaging]**.
 
-    ![](assets/inapp_config_9.png)
+    ![Create channel configuration screen with In-app messaging selected](assets/inapp_config_9.png)
 
 1. Select the platform for which you want to define the settings. This allows you to specify the target app for each platform and ensures consistent content delivery across multiple platforms.
 
@@ -128,7 +128,7 @@ To create an In-app configuration in Journey Optimizer, follow these steps:
     >For iOS and Android platforms, delivery is based solely on the app ID. If both apps share the same app ID, content will be delivered to both, regardless of the platform selected in the **[!UICONTROL Channel configuration]**.
     >To restrict In-app messages delivery to a specific platform, you must implement device-specific rules within your journey or campaign logic.
 
-    ![](assets/inapp_config_10.png)
+    ![Platform selection in the In-app messaging settings of the configuration](assets/inapp_config_10.png)
 
 1. For Web: 
 
@@ -145,7 +145,7 @@ To create an In-app configuration in Journey Optimizer, follow these steps:
 
             Here, for example, to edit elements that are displayed on all the sales product pages of your Luma website, select Domain > Starts with > luma and Page > Contains > sales.
 
-            ![](assets/in_app_web_surface_4.png)
+            ![Pages matching rule with Domain and Path conditions in the In-app configuration](assets/in_app_web_surface_4.png)
 
         1. Click **[!UICONTROL Add another page rule]** to create another rule if needed.
 
@@ -165,7 +165,7 @@ You can now select your configuration when creating your In-app message.
 
 ## Reporting prerequisites {#experiment-prerequisites}
 
-To enable reporting for In-app channel, you need to make sure the [dataset](../data/get-started-datasets.md) used in your In-app implementation [datastream](https://experienceleague.adobe.com/docs/experience-platform/datastreams/overview.html){target="_blank"} is also included in your reporting configuration. In other words, when configuring reporting, if you add a dataset that is not present in your app datastream, app data will not display in your reports. Learn how to add datasets for reporting in [this section](../reports/reporting-configuration.md#add-datasets).
+To enable reporting for the In-app channel, you need to make sure the [dataset](../data/get-started-datasets.md) used in your In-app implementation [datastream](https://experienceleague.adobe.com/docs/experience-platform/datastreams/overview.html){target="_blank"} is also included in your reporting configuration. In other words, when configuring reporting, if you add a dataset that is not present in your app datastream, app data will not display in your reports. Learn how to add datasets for reporting in [this section](../reports/reporting-configuration.md#add-datasets).
 
 If you are **not** using the following pre-defined [field groups](https://experienceleague.adobe.com/docs/experience-platform/xdm/tutorials/create-schema-ui.html#field-group){target="_blank"} for your dataset schema: `AEP Web SDK ExperienceEvent` and `Consumer Experience Event` (as defined on [this page](https://experienceleague.adobe.com/docs/platform-learn/implement-web-sdk/initial-configuration/configure-schemas.html#add-field-groups){target="_blank"}), make sure to add the following field groups: `Experience Event - Proposition Interactions`, `Application Details`, `Commerce Details`, and `Web Details`. These are needed by [!DNL Journey Optimizer] reporting as they are tracking which campaigns and journeys each profile is participating in.
 

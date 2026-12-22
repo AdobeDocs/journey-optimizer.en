@@ -49,7 +49,7 @@ To set up the **[!UICONTROL Test]** activity:
 
 1. By default, the activity provides a single boolean test: when the "True" condition is met, that transition is activated; otherwise the "False" (default) transition is activated.
 
-   ![](../assets/test-1.png)
+   ![Test activity with a True condition and a default False transition](../assets/test-1.png)
 
 1. Define the condition for a transition by completing these fields:
 
@@ -61,7 +61,7 @@ To set up the **[!UICONTROL Test]** activity:
 
    * **Value**: The value to compare the condition type against.
 
-    ![](../assets/test-2.png)
+    ![Expanded True condition settings in the Test activity pane](../assets/test-2.png)
 
 1. To branch on more than two outcomes, click **[!UICONTROL Add condition]** and define a label and condition for each additional transition.
 
@@ -74,4 +74,6 @@ In this example, different transitions are activated based on the number of prof
 * If more than 10,000 profiles are targeted, an email message is sent.
 * Default (no condition matched): when the count is 10,000 or fewer, the population is directed to a "do not contact" transition.
 
-![](../assets/workflow-test-example.png)
+![Test activity with email, sms and do not contact transitions after Build audience](../assets/workflow-test-example.png)
+
+{{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-activities-test.md}}

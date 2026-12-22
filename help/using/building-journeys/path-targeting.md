@@ -63,6 +63,8 @@ To set up targeting in a journey, follow the steps below.
 
     ![Loyalty status targeting rule for Gold and non-Gold members](assets/journey-targeting-rule.png)
 
+    Your rule can also use the enrichment attributes of an audience created with audience composition (Limited Availability). This is supported in batch and unitary journeys, for outbound channels only. [Learn how to use enrichment attributes in targeting rules](../audience/enrichment-attributes.md#rules)
+
 1. You can also click **[!UICONTROL Create rule]** > **[!UICONTROL Select rule]** to select an existing targeting rule created from the **[!UICONTROL Rules]** menu. [Learn more](../experience-decisioning/rules.md)
 
     ![Select existing targeting rule from Rules menu](assets/journey-targeting-select-rule.png){width=70%}
@@ -75,7 +77,7 @@ To set up targeting in a journey, follow the steps below.
     >
     >This capacity will be progressively rolled out to all customers. In the meantime, contact your Adobe representative to gain access.
 
-1. After you added a rule, you can still modify it. Choose **[!UICONTROL Edit inline]** to update it on the go using the rule builder, or **[!UICONTROL Select rule]** to pick up another existing rule.
+1. After you have added a rule, you can still modify it. Choose **[!UICONTROL Edit inline]** to update it on the go using the rule builder, or **[!UICONTROL Select rule]** to pick up another existing rule.
 
     ![Edit inline or Select rule options for modifying targeting rules](assets/journey-targeting-modify-rule.png){width=100%}
 

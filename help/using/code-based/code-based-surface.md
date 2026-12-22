@@ -52,7 +52,7 @@ topic_v2:
 >abstract="If your implementation is not for Web, iOS, or Android, or if you need to target specific URIs, enter a surface URI, which is a unique identifier directing to the entity where you want to deliver your experience. Make sure you enter a surface URI that matches the one used in your own implementation."
 >additional-url="https://experienceleague.adobe.com/en/docs/journey-optimizer/using/channels/code-based-experience/configure-code-based-channel/code-based-configuration#other" text="Create a code-based experience configuration for Other platforms"
 
-A code-based experience **surface** is any entity designed for user or system interaction, uniquely identified by an [URI](#surface-uri). The surface is specified in the [application implementation](code-based-prerequisites.md#implementation-prerequisites) and must match the surface referenced in your [code-based experience channel configuration](code-based-configuration.md).
+A code-based experience **surface** is any entity designed for user or system interaction, uniquely identified by a [URI](#surface-uri). The surface is specified in the [application implementation](code-based-prerequisites.md#implementation-prerequisites) and must match the surface referenced in your [code-based experience channel configuration](code-based-configuration.md).
 
 A surface can be seen as a container at any level of hierarchy with an entity (touchpoint) that exists.
 
@@ -105,7 +105,7 @@ The tables below list some surface URI definition examples for various devices.
 
 In [!DNL Journey Optimizer], the code-based experience channel supports two types of customer implementations:
 
-* Based on the [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/platform-learn/implement-web-sdk/overview.html){target="_blank"} for your websites, or on the [Adobe Experience Platform Mobile SDK](https://developer.adobe.com/client-sdks/documentation){target="_blank"} for you mobile apps;
+* Based on the [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/platform-learn/implement-web-sdk/overview.html){target="_blank"} for your websites, or on the [Adobe Experience Platform Mobile SDK](https://developer.adobe.com/client-sdks/documentation){target="_blank"} for your mobile apps;
 * Server-side or hybrid using [AEP Edge Network Server APIs](https://experienceleague.adobe.com/docs/experience-platform/edge-network-server-api/data-collection/interactive-data-collection.html){target="_blank"}.
 
 >[!NOTE]
@@ -116,12 +116,14 @@ Using code-based experiences, you can modify content on granular locations <!--(
 
 These surface URIs are composed and handled depending on the implementation method:
 
-* **Web/Mobile SDK**: Your web/mobile developer needs to define these granular locations as simple strings, because the Web/Mobile SDK is capable of automatically compose the surface URI based on the current URL/app ID and the location string.
+* **Web/Mobile SDK**: Your web/mobile developer needs to define these granular locations as simple strings, because the Web/Mobile SDK is capable of automatically composing the surface URI based on the current URL/app ID and the location string.
 
 * **Edge Network APIs**: The app/page developer must define full surface URIs that include the full path and location where the content will be consumed, because the full URIs are required in this type of implementation.
 
 This is why, when creating a [code-based experience channel configuration](code-based-configuration.md), you have two ways to specify the surface according to the selected platform:
 
-* For **[!UICONTROL Web]**, **[!UICONTROL iOS]** and **[!UICONTROL Android]** platforms, you need to the enter the **URL/app ID** and a **location or path** to compose the surface. Learn more about configuring code-based experiences for [web](code-based-configuration.md#web) and [mobile](code-based-configuration.md#mobile) platforms
+* For **[!UICONTROL Web]**, **[!UICONTROL iOS]** and **[!UICONTROL Android]** platforms, you need to enter the **URL/app ID** and a **location or path** to compose the surface. Learn more about configuring code-based experiences for [web](code-based-configuration.md#web) and [mobile](code-based-configuration.md#mobile) platforms
 
 * If the platform is **[!UICONTROL Other]**, you need to enter the full **surface URI**, like in the examples [above](#surface-uri). Learn more about configuring code-based experiences for [other](code-based-configuration.md#other) platforms
+
+{{$include /help/_includes/do-not-localize/code-based/ai-augmented-code-based-surface.md}}

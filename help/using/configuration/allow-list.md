@@ -253,3 +253,5 @@ _experience.customerJourneyManagement.messageExecution.messageExecutionID IS NOT
 _experience.customerJourneyManagement.messageDeliveryfeedback.feedbackStatus = 'exclude' AND
 _experience.customerJourneyManagement.messageDeliveryfeedback.messageExclusion.reason = 'EmailNotAllowed'
 ```
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-allow-list.md}}

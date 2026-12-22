@@ -156,3 +156,5 @@ You can display resolved comments at any time by clearing the filter. Click the 
 The resolved comments include an **[!UICONTROL Unresolve]** icon. If you determine that a comment/thread is not resolved and further changes are needed, click the icon to remove the **[!UICONTROL Resolved]** designation.
 
 ![Unresolve icon on a resolved comment](assets/email_designer_collaboration_unresolve.png){width="60%"}
+
+{{$include /help/_includes/do-not-localize/email/ai-augmented-email-collaboration.md}}

@@ -1,8 +1,8 @@
 ---
 solution: Journey Optimizer
 product: journey optimizer
-title: Use and configure deep links in email and SMS messages
-description: Learn how to add deep links to email and SMS content and how to implement deep link handling in iOS and Android apps.
+title: Use and configure deep links in email and mobile messages
+description: Learn how to add deep links to email and mobile message content and how to implement deep link handling in iOS and Android apps.
 feature: Email, SMS
 topic: Content Management
 role: User, Developer
@@ -105,7 +105,7 @@ To be able to use deep links in emails and mobile for your mobile apps, complete
 
 >[!IMPORTANT]
 >
->Deep linking through Adobe infrastructure applies when link tracking is enabled for your message — in the[ email tracking settings](message-tracking.md#enable-tracking) or in the **[!UICONTROL Actions tracking]** section for Mobile campaigns. Tracked deep link clicks use URLs under `/ee/v1/mclick/*`, which Adobe hosts and resolves.
+>Deep linking through Adobe infrastructure applies when link tracking is enabled for your message — in the [email tracking settings](message-tracking.md#enable-tracking) or in the **[!UICONTROL Actions tracking]** section for Mobile campaigns. Tracked deep link clicks use URLs under `/ee/v1/mclick/*`, which Adobe hosts and resolves.
 >
 >For **non-tracked** links, the URL is not rewritten through Adobe systems. You must configure universal links or app links on your own domains and hosting so those links open your app as intended.
 
@@ -121,6 +121,8 @@ When link tracking is enabled for your message, [!DNL Journey Optimizer] continu
 This section provides common implementation patterns for deep links. Your exact setup depends on your app architecture and routing framework.
  
 ### iOS (Universal Links) {#ios-implementation}
+
+To configure Universal Links for your iOS app, follow these steps:
 
 1. In Xcode, select your target through **[!UICONTROL Signing & Capabilities]** > **[!UICONTROL + Capability]** > **[!UICONTROL Associated Domains]**.
 1. Add entries for your delegated subdomains, for example:
@@ -194,7 +196,9 @@ This section provides common implementation patterns for deep links. Your exact 
 
 ### Android (App Links) {#android-implementation}
 
-1. Add App Link intent filter in your Android app.
+To configure App Links for your Android app, follow these steps:
+
+1. Add an App Link intent filter in your Android app.
 
     ```xml
     <activity
@@ -298,7 +302,7 @@ This section provides common implementation patterns for deep links. Your exact 
  
 ## Troubleshooting and FAQ {#troubleshooting-faq}
  
-+++ The app doesn't open when I tap the deep link.
++++ The app does not open when I tap the deep link.
  
 * Verify the URL matches the host and path patterns your app is registered to handle, including tracked click paths when link tracking is enabled (for example paths under `/ee/v1/mclick/`).
 * For iOS universal links and Android app links, confirm domain association (AASA / `assetlinks.json`) is correctly configured and reachable.
@@ -306,7 +310,7 @@ This section provides common implementation patterns for deep links. Your exact 
  
 +++
  
-+++ The app opens but doesn't navigate to the expected screen.
++++ The app opens but does not navigate to the expected screen.
  
 * Confirm the app-side router correctly parses the URL path/query.
 * Check URL encoding: reserved characters should be URL-encoded.

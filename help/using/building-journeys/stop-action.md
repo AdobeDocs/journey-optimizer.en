@@ -71,6 +71,8 @@ The following configurations generate a warning:
 
 ## Configure the activity {#configure}
 
+To configure a Stop activity in your journey, follow these steps:
+
 1. Start designing your journey. Learn more in [Create your first journey](journey-gs.md).
 
 1. Add an inbound activity to your journey.
@@ -79,7 +81,7 @@ The following configurations generate a warning:
 
 1. Add a **[!UICONTROL Label]** to the activity and, in the **[!UICONTROL Action]** field, select the upstream inbound activity that you want to remove the profile from.
 
-    ![](assets/stop-action.png)
+    ![Stop action configuration pane with In-app message selected in the Action field](assets/stop-action.png)
 
     >[!TIP]
     >

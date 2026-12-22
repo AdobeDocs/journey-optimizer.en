@@ -54,13 +54,13 @@ topic_v2:
 
 You can access your Web journey report by clicking the **[!UICONTROL View report]** button within your journey. [Learn more](report-gs-cja.md)
 
-![](assets/report-access-jo.png)
+![View report button in the top bar of the journey](assets/report-access-jo.png)
 
 >[!ENDSHADEBOX]
 
 ## Impression & click trend {#impressions-web}
 
-![](assets/cja-web-impression.png)
+![Impression & Click Trend line chart of Web page displays and clicks](assets/cja-web-impression.png)
 
 The **[!UICONTROL Impression & Click trend]** graph presents a detailed analysis of your profiles' engagement with your Web pages, offering valuable insights into how profiles interact with your content.
 
@@ -74,7 +74,7 @@ The **[!UICONTROL Impression & Click trend]** graph presents a detailed analysis
 
 ## Clicks {#clicks-web}
 
-![](assets/cja-web-clicks.png)
+![Clicks bar chart of total and unique clicks on Web pages](assets/cja-web-clicks.png)
 
 The **[!UICONTROL Clicks]** graph displays Web page click metrics, illustrating both the total number of content clicks and the number of unique profiles who clicked on the content. 
 
@@ -88,7 +88,7 @@ The **[!UICONTROL Clicks]** graph displays Web page click metrics, illustrating 
 
 ## Displays {#displays-web}
 
-![](assets/cja-web-displays.png)
+![Bar chart of displays and unique displays in the Displays panel of the Web journey report](assets/cja-web-displays.png)
 
 The **[!UICONTROL Displays]** graph helps you understand both the overall reach of the code-based experience was opened and the number of unique profiles engaging with it.
 
@@ -102,7 +102,7 @@ The **[!UICONTROL Displays]** graph helps you understand both the overall reach 
 
 ## Tracking data {#track-data-web}
 
-![](assets/cja-web-tracking-data.png)
+![Tracking Data table for Web pages in the journey report](assets/cja-web-tracking-data.png)
 
 The **[!UICONTROL Tracking data]** table offers a detailed snapshot of profile activity tied to your Web pages, providing essential insights into engagement and Web pages effectiveness.
 
@@ -124,7 +124,7 @@ The **[!UICONTROL Tracking data]** table offers a detailed snapshot of profile a
 
 ## Tracked link labels {#track-link-web}
 
-![](assets/cja-web-tracked-link-labels.png)
+![Tracked Link Labels table of clicked link labels in Web pages](assets/cja-web-tracked-link-labels.png)
 
 The **[!UICONTROL Tracked link labels]** table offers a comprehensive overview of the link labels within your Web pages, highlighting those that generate the highest visitor traffic. This feature empowers you to identify and prioritize the most popular links.
 
@@ -142,9 +142,9 @@ The **[!UICONTROL Tracked link labels]** table offers a comprehensive overview o
 
 ## Tracked link URLs {#track-url-web}
 
-![](assets/cja-web-tracked-link-urls.png)
+![Tracked Link Urls table of clicked URLs in Web pages](assets/cja-web-tracked-link-urls.png)
 
-The **[!UICONTROL Tracked link URLs]** table provide a comprehensive overview of the URLs within your Web pages that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your Web pages.
+The **[!UICONTROL Tracked link URLs]** table provides a comprehensive overview of the URLs within your Web pages that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your Web pages.
 
 +++ Learn more about Tracked link URLs metrics
 
@@ -157,3 +157,5 @@ The **[!UICONTROL Tracked link URLs]** table provide a comprehensive overview of
 * **[!UICONTROL Unique displays]**: Number of times the message was opened, multiple interactions of one profile are not taken into account.
 
 +++
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-journey-global-report-cja-web.md}}

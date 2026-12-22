@@ -50,7 +50,7 @@ This sample showcases how to retrieve Content Cards from Adobe Journey Optimizer
 
 Upon the initial page load, the page displays its default state. However, if you interact with the **Deposit Funds** or **Share on social media** buttons, additional content cards will appear. These cards are triggered by client-side conditions, ensuring they are displayed only when specific actions are taken.
 
-![](assets/content-card-web-1.png)
+![Sample web page in its default state with two content cards](assets/content-card-web-1.png)
 
 ## Running the sample {#run-sample}
 
@@ -59,9 +59,13 @@ Upon the initial page load, the page displays its default state. However, if you
 >You need to install node and npm. [Refer to this documentation](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm)
 >
 >To use disqualification rules with content cards, Web SDK version 2.28.0 or later is required.
+>
+>To disqualify a card when the user dismisses it without calling the `evaluateRulesets` command, Web SDK version 2.37.0 or later is required. [Learn more](#dismiss-content-cards)
 
 
-1. Set up local SSL certificates for HTTPS. These samples require locally signed SSL certificates to serve content over HTTPS: 
+To run the content card sample locally over HTTPS, follow these steps:
+
+1. Set up local SSL certificates for HTTPS. These samples require locally signed SSL certificates to serve content over HTTPS:
 
     1. Install `mkcert` on your computer.
 
@@ -78,6 +82,8 @@ Upon the initial page load, the page displays its default state. However, if you
 1. Open your web browser and go to `https://localhost`.
 
 ## How it works {#setup}
+
+To fetch and display content cards in the sample using the Web SDK, follow these steps:
 
 1. Include and configure the [Web SDK](https://experienceleague.adobe.com/en/docs/experience-platform/web-sdk/home) on the page using settings from the `.env` file in the sample folder.
 
@@ -197,7 +203,7 @@ Upon the initial page load, the page displays its default state. However, if you
     };
     ```
 
-1. When the `subscribeRulesetItems` callback is invoked, a convenience function called `collectEvent` is also provided. This function is used to send Experience Edge events to track interactions, displays, and other user actions. In this sample, collectEvent tracks when a content card is clicked. Additionally, if the button on the content card is clicked, the browser is directed to the `actionUrl` specified by the campaign.
+1. When the `subscribeRulesetItems` callback is invoked, a convenience function called `collectEvent` is also provided. This function is used to send Experience Edge events to track interactions, displays, and other user actions. In this sample, `collectEvent` tracks when a content card is clicked. Additionally, if the button on the content card is clicked, the browser is directed to the `actionUrl` specified by the campaign.
 
     ```
     const handleContentCardClick = (evt) => {
@@ -245,23 +251,23 @@ Content cards support custom triggers evaluated on the client side. When a trigg
     </tr>
     <tr>
         <td>None</td>
-        <td><img src="assets/content-card-web-2.png"></td>
+        <td><img src="assets/content-card-web-2.png" alt="Content card titled New Episode! with a Listen now button"></td>
         <td>sendEvent command. No client side rule to satisfy.</td>
     </tr>
     <tr>
         <td>None</td>
-        <td><img src="assets/content-card-web-3.png"></td>
+        <td><img src="assets/content-card-web-3.png" alt="Content card titled Did you know? with a Learn more button"></td>
         <td>sendEvent command. No client side rule to satisfy.</td>
     </tr>
     <tr>
-        <td><img src="assets/content-card-web-4.png"></td>
-        <td><img src="assets/content-card-web-5.png"></td>
-        <td><img src="assets/content-card-web-6.png"></td>
+        <td><img src="assets/content-card-web-4.png" alt="Trigger rule with Manual trigger and Custom trait action equals deposit-funds"></td>
+        <td><img src="assets/content-card-web-5.png" alt="Content card titled Start investing with a Download free e-book button"></td>
+        <td><img src="assets/content-card-web-6.png" alt="evaluateRulesets command with decisionContext action set to deposit-funds"></td>
     </tr>
     <tr>
-        <td><img src="assets/content-card-web-7.png"></td>
-        <td><img src="assets/content-card-web-8.png"></td>
-        <td><img src="assets/content-card-web-9.png"></td>
+        <td><img src="assets/content-card-web-7.png" alt="Trigger rule with Manual trigger and Custom trait action equals social-media"></td>
+        <td><img src="assets/content-card-web-8.png" alt="Content card titled Ka-ching! with a Tell another friend button"></td>
+        <td><img src="assets/content-card-web-9.png" alt="evaluateRulesets command with decisionContext action set to social-media"></td>
     </tr>
 </table>
 
@@ -292,5 +298,19 @@ document.getElementById("action-button-2").addEventListener("click", () => {
 });
 
 ```
+
+### Dismiss content cards {#dismiss-content-cards}
+
+When a user dismisses a content card, send a `dismiss` event for the card's proposition with the `collectEvent` function, in the same way the sample sends the `display` and `interact` events. If the delivery rules of the card disqualify it on dismiss, the card does not come back after the page reloads.
+
+```
+const handleContentCardDismiss = (card) => {
+    collectEvent("dismiss", [card.getProposition()]);
+};
+```
+
+This requires Web SDK version 2.37.0 or later. No other call is needed.
+
+With an earlier version, sending the `dismiss` event alone does not disqualify the card. You must also call the `evaluateRulesets` command after sending the event.
 
 {{$include /help/_includes/do-not-localize/content-card/ai-augmented-content-card-configuration-sdk.md}}

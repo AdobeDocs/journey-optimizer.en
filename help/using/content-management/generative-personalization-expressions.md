@@ -66,13 +66,13 @@ These steps cover generating personalization expressions from scratch. To work w
 
 1. Place your cursor in the editor where you want generated personalization code to be inserted, then click the **[!UICONTROL Generate Content]** button.
 
-    ![](assets/ai-perso-access.png)
+    ![Generate expression button at the bottom of the Personalization Editor](assets/ai-perso-access.png)
 
 1. In the text field, describe the personalization expression you want in plain language — for example which profile attributes, segments, or logic you need, then click **[!UICONTROL Generate]**.
 
     You can also use ready-to-use prompts from the **[!UICONTROL Quick Prompts]** section, such as personalized greeting, promo code generation, and more.
 
-    ![](assets/ai-perso-generate.png)
+    ![Generate expression panel with a typed prompt and the Generate button](assets/ai-perso-generate.png)
 
     >[!NOTE]
     >
@@ -80,15 +80,15 @@ These steps cover generating personalization expressions from scratch. To work w
 
 1. You can keep discussing with [!UICONTROL Generate Content] in a multi-turn conversation: it keeps context from your prompts so you can refine the same expression step by step. To start over, click the **[!UICONTROL New session]** button.
 
-    ![](assets/ai-perso-question.png)
+    ![New session button in the Generate expression panel](assets/ai-perso-question.png)
 
 1. Use the **[!UICONTROL Add explanation]** button to add inline documentation explaining what the expression does.
 
-    ![](assets/ai-perso-explain.png)
+    ![Generated expression with an explanation added in the Generate expression panel](assets/ai-perso-explain.png)
 
 1. Click the **[!UICONTROL Preview]** button to see how the expression evaluates against a sample profile and to view the associated payload as JSON.
 
-    ![](assets/ai-perso-preview-button.png)
+    ![Preview of the expression output and JSON payload for a sample profile](assets/ai-perso-preview-button.png)
     
     This control is for a quick check of your personalization code in the editor — not a full message preview of your content. For complete validation of the experience, use your usual simulation flow. [Learn how to preview & test your content](../content-management/preview-test.md)
 
@@ -110,15 +110,15 @@ You can select an existing personalization expression and use Generate Content t
 
 1. Right-click the selection and choose **[!UICONTROL Edit with Generate Content]** so [!UICONTROL Generate Content] uses your selection as context.
 
-    ![](assets/ai-perso-right-click.png)
+    ![Edit with AI Assistant option in the editor right-click menu](assets/ai-perso-right-click.png)
 
 1. **[!UICONTROL Generate Content]** opens. Select the **[!UICONTROL Explain]** or **[!UICONTROL Fix]** button, or use the text field to ask for other changes and start a conversation.
 
-    ![](assets/ai-perso-edit.png)
+    ![Generate expression panel with selected code and the Explain and Fix buttons](assets/ai-perso-edit.png)
 
 1. When you select **[!UICONTROL Fix]**, click **[!UICONTROL Show fix details]** in the discussion to show an explanation of the fix and a line-by-line before and after preview.
 
-    ![](assets/ai-perso-fix.png)
+    ![Code Fix Details with original and fixed code in the Generate expression panel](assets/ai-perso-fix.png)
 
 1. As when you generate a personalization expression, click **[!UICONTROL Apply]** to implement the generated output. It replaces the code you had selected in the personalization editor. For example, if you asked for an explanation of the code, applying will add comments in the expression that describe what it does.
 
@@ -134,13 +134,13 @@ In the Email Designer, you can use [!UICONTROL Generate content for personalizat
 
 1. In the contextual toolbar, click **[!UICONTROL Add expression]**.
 
-    ![](assets/ai-perso-add-expression.png)
+    ![Add expression button in the contextual toolbar of the Email Designer](assets/ai-perso-add-expression.png)
 
 1. A toolbox opens where you can prompt Generate Content for personalization. Type what you need in plain language, and [!UICONTROL Generate Content] suggests profile fields and other attributes that match your prompt so you can build the expression faster.
 
 1. [!UICONTROL Generate Content] generates the expression.
 
-    ![](assets/ai-perso-add-expression-insert.png)
+    ![Use AI to generate popover with a generated expression in the Email Designer](assets/ai-perso-add-expression-insert.png)
 
     You can:
 
@@ -184,3 +184,5 @@ To get the most relevant results:
 * your request relates to template personalization rather than another task.
 
 When the setup is correct, refine the prompt by clarifying the data source, condition, output, and fallback, then generate again.
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-generative-personalization-expressions.md}}

@@ -61,7 +61,7 @@ Formulas give you more flexibility than static priority. For example, you can bo
 
 To create a ranking formula for your journeys, follow the steps below.
 
-1. Access the **[!UICONTROL Orchestration ranking]** section, then select the **[!UICONTROL Ranking formulas]** tab. The list of previously created formulas is displayed.
+1. Go to **[!UICONTROL Decisioning]** > **[!UICONTROL Orchestration ranking]**, then select the **[!UICONTROL Ranking formulas]** tab. The list of previously created formulas is displayed.
 
 1. Click **[!UICONTROL Create formula]**.
 

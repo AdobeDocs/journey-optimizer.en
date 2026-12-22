@@ -62,7 +62,9 @@ The Object level access control (OLAC) capability allows you to define authoriza
 
 To be able to [create labels](#create-labels), you must belong to a role with the **[!UICONTROL Manage usage labels]** permission.
 
-To be able to [assign labels](#assign-labels), you must belong to a role with a **Manage** permission i.e., [!DNL Manage journeys], [!DNL Manage Campaigns], or [!DNL Manage decisions]. Without this permission, the **[!UICONTROL Manage access]** button is greyed out.
+To be able to [assign labels](#assign-labels), you must belong to a role with a **Manage** permission i.e., [!DNL Manage journeys], [!DNL Manage campaigns], or [!DNL Manage decisions]. Without this permission, the **[!UICONTROL Manage access]** button is greyed out.
+
+In addition, to assign labels to journeys, your role must include either the **[!DNL Manage segments]** or the **[!DNL Manage schemas]** permission. 
 
 Learn more about permissions in [this section](../administration/permissions.md).
 
@@ -82,7 +84,7 @@ You can also create **[!UICONTROL Labels]** directly in Journey Optimizer. To cr
 
 1. From the **[!UICONTROL Manage access]** window, click **[!UICONTROL Create label]**.
 
-    ![](assets/olac_2.png)
+    ![Manage access dialog with the Create label button](assets/olac_2.png)
 
 1. Configure your label. You must specify:
 
@@ -108,7 +110,7 @@ To assign custom or core data usage labels to your Journey Optimizer objects:
 
     For more information on core data usage labels, refer to [this page](https://experienceleague.adobe.com/docs/experience-platform/data-governance/labels/reference.html){target="_blank"}.
 
-    ![](assets/olac_4.png)
+    ![Manage access dialog with a custom label selected](assets/olac_4.png)
 
 1. Click **[!UICONTROL Save]** to apply this label restriction. 
 

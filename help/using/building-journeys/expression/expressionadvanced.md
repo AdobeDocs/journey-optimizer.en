@@ -45,7 +45,7 @@ Use the Journey advanced expression editor to build advanced expressions in vari
 
 It is also available every time you need to define action parameters that require specific data manipulations. You can leverage data coming from the events or additional information retrieved from the data source. In a journey, the displayed list of event fields is contextual and varies according to the event(s) added in the journey.
 
-![](../assets/journey65.png)
+![Advanced expression editor with a sample condition](../assets/journey65.png)
 
 
 The advanced expression editor offers a set of built-in functions and operators to let you manipulate values and define an expression that fits specifically your needs. The advanced expression editor also allows you to define the values of the external data source parameter, manipulate map fields and collections.
@@ -74,7 +74,7 @@ You can access the advanced expression editor in different ways:
 
 * When you create a data source condition, you can access the advanced editor by clicking on **[!UICONTROL Advanced mode]**.
 
-    ![](../assets/journeyuc2_33.png)
+    ![Advanced mode button at the bottom of the simple expression editor](../assets/journeyuc2_33.png)
 
 * When you create a custom timer, the advanced editor will be directly displayed.
 * When you map action parameter, click on **[!UICONTROL Advanced mode]**.
@@ -87,7 +87,7 @@ You can access the advanced expression editor in different ways:
 
 This screen allows you to manually write your expression.
 
-![](../assets/journey70.png)
+![Advanced expression editor for writing an expression manually](../assets/journey70.png)
 
 On the left part of the screen are displayed available fields and functions:
 
@@ -102,15 +102,15 @@ On the left part of the screen are displayed available fields and functions:
 * **[!UICONTROL Journey properties]**: this section regroups the technical fields related to the journey for a given profile. [Read more](journey-properties.md)
 * **[!UICONTROL Functions]**: choose from the a list of built-in functions that allow to carry out complex filtering. Functions are organized by categories. [Read more](functions.md)
 
-![](../assets/journey65.png)
+![Advanced expression editor with a sample condition](../assets/journey65.png)
 
 An autocompletion mechanism displays contextual suggestions.
 
-![](../assets/journey68.png)
+![Autocompletion suggestions in the advanced expression editor](../assets/journey68.png)
 
 A syntax validation mechanism checks the integrity of your code. Errors are displayed on top of the editor.
 
-![](../assets/journey69.png)
+![Syntax error message at the top of the advanced expression editor](../assets/journey69.png)
 
 
 >[!TIP]
@@ -122,7 +122,7 @@ A syntax validation mechanism checks the integrity of your code. Errors are disp
 
 If you select a field from an external data source requiring a parameter to be called (see [this page](../../datasource/external-data-sources.md)), a new tab appears on the right to let you specify this parameter. The parameter value can come from the events positioned in the journey or the Experience Platform data source (and not from other external data sources). For example, in a weather-related data source, a frequently used parameter will be "city". As a result, you must select where you want to get this city parameter. Functions can also be applied to parameters to perform format changes or concatenations.
 
-![](../assets/journeyuc2_19.png)
+![Parameter tab on the right side of the advanced expression editor](../assets/journeyuc2_19.png)
 
 For more complex use cases, if you want to include the parameters of the data source in the main expression, you can define their values using the "params" keyword. See [this page](../expression/field-references.md).
 

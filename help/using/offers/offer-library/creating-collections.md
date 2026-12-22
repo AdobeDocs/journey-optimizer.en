@@ -41,9 +41,11 @@ level_v2:
 ---
 # Create collections {#create-collections}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers collections for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Collections](../../experience-decisioning/collections.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
 >[!CONTEXTUALHELP]
 >id="ajo_decisioning_decision_collection"
@@ -68,15 +70,15 @@ level_v2:
 >[!CONTEXTUALHELP]
 >id="ajo_decisioning_collection_dynamic_select"
 >title="Dynamic collection preview"
->abstract="Dynamic collections collect offers based on collection qualifiers. These collections are updated automatically. For example, if a new offer is created with the "sports" collection qualifier, it will automatically be added to the corresponding collection."
+>abstract="Dynamic collections collect offers based on collection qualifiers. These collections are updated automatically. For example, if a new offer is created with the **sports** collection qualifier, it will automatically be added to the corresponding collection."
 
-Collections allows you to organize your offers by regrouping them into categories of your choice. You can, for example, create a "sport" collection that will contain sport-related offers only. 
+Collections allow you to organize your offers by regrouping them into categories of your choice. You can, for example, create a "sport" collection that will contain sport-related offers only. 
 
 ➡️ [Discover this feature in video](#video)
 
 The list of offer collections is accessible in the **[!UICONTROL Offers]** menu.   
 
-![](../assets/collections_list.png)
+![Collections tab of the Offers page with the list of collections](../assets/collections_list.png)
 
 You can create two types of collections: 
 
@@ -90,17 +92,17 @@ To create a collection, follow these steps:
 
 1. Specify the name and type of collection to create.
 
-    ![](../assets/collection_create.png)
+    ![New collection dialog with name and collection type](../assets/collection_create.png)
 
 1. To create a dynamic collection, use the left pane to select the collection qualifier of the offers to add to the collection, then click **[!UICONTROL Save]**. All the offers with the selected collection qualifier will be saved in the collection.
 
     For more on collection qualifiers creation, see [Create collection qualifiers](../offer-library/creating-tags.md).
 
-    ![](../assets/dynamic_collection.png)
+    ![Dynamic collection pane with Collection qualifiers filter](../assets/dynamic_collection.png)
 
 1. To create a static collection, use the left pane to filter the list of offers (status, collection qualifier, date, channel, content type), then select the offers to add to the collection.
 
-    ![](../assets/static_collection.png)
+    ![Static collection editor with filters and selected offers](../assets/static_collection.png)
 
     >[!NOTE]
     >
@@ -114,10 +116,11 @@ To create a collection, follow these steps:
     
 1. Once the collection is created, it displays in the list. You can select it to edit or delete it.
 
-    ![](../assets/collection_created.png)
+    ![Collections tab with the new collection selected](../assets/collection_created.png)
 
 ## How-to video {#video}
 
 >[!VIDEO](https://video.tv.adobe.com/v/329376?quality=12)
 
 
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-library-creating-collections.md}}

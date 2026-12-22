@@ -56,7 +56,7 @@ With Loyalty Challenges, you can:
 * **Track automatically**: Monitor customer progress through auto-generated journeys without custom development
 * **Measure performance**: Use built-in reporting dashboards to track program KPIs, challenge results, and task-level metrics
 
-![](assets/challenges-gs.png)
+![Create a challenge dialog showing the available challenge types](assets/challenges-gs.png)
 
 You can create these types of challenge experiences:
 
@@ -70,9 +70,6 @@ You can create these types of challenge experiences:
   *Example: "New Member Journey" - Sign up for emails → Make your first purchase → Write a product review → Refer a friend (complete in this exact order)*
 
 * **Bring your own data challenges** (restricted availability): The challenge framework (tasks and rewards) is assembled from your Loyalty Challenges data integration. You configure Settings, Content, and Messaging as you would for any other challenge type.
-
->[!TIP]
->You can also create and manage loyalty challenges using **Loyalty Challenge Management** in [Coworker skills for loyalty](loyalty-coworker-skills.md#loyalty-challenge-management) with natural language prompts for faster challenge creation.
 
 ➡️ [Watch an overview of the feature](#video)
 
@@ -117,6 +114,10 @@ Contact your administrator if the **[!UICONTROL Loyalty configurations]** menu i
 Ensure the target audience you need exists in Adobe Experience Platform before creating your challenge. During challenge configuration, you will select the audience that defines which customers are eligible to participate. [Learn how to work with audiences](../audience/about-audiences.md).
 
 +++
+
+## Ask Coworker {#coworker}
+
+If you have access to Coworker, you can use it directly within [!DNL Journey Optimizer] to create and manage loyalty challenges, analyze your program's performance, and find new challenge opportunities. Learn more about [Coworker in Journey Optimizer](../start/coworker.md) and its [skills for Loyalty Challenges](loyalty-coworker-skills.md).
 
 ## Let's dive deeper {#lets-dive-deeper}
 
@@ -168,14 +169,11 @@ Now that you know what Loyalty Challenges are and how they work, it's time to di
     <em>Track program KPIs, challenge results, and task metrics with built-in dashboards</em>
     </p>
   </td>
-  <!--
-    <a href="loyalty-admin.md"><strong>Configure the loyalty program</strong></a>
   <td>
     <a href="loyalty-admin.md">
-    <em>Set up reward providers, event mappings, and org settings for fulfillment</em>
+      <img alt="Configure" src="assets/do-not-localize/icon-admin.png" width="200"/>
     </a>
     <div>
--->
     <a href="loyalty-admin.md"><strong>Configure loyalty challenges</strong></a>
     </div>
     <p>
@@ -194,13 +192,20 @@ Loyalty Challenges exposes REST APIs that let you programmatically manage challe
 
 For authentication and required headers, see the [authentication tutorial](https://developer.adobe.com/journey-optimizer-apis/references/authentication){target="_blank"}.
 
-## How-to video {#video}
+## Additional resources {#additional-resources}
+
+### How-to video {#video}
 
 **New to Loyalty Challenges?** Watch this overview to understand the capabilities and benefits:
 
 >[!VIDEO](https://video.tv.adobe.com/v/3496441?quality=12)
 
-## Interactive demo {#demo}
+### Interactive demo {#demo}
 
 Want to see Loyalty Challenges in action first? Check out the [interactive demo](loyalty-challenges-demo.md).
 
+### Course {#course}
+
+Want to learn more? Take the [Get started with Adobe Journey Optimizer Loyalty for marketers](https://experienceleague.adobe.com/en/courses/ajo-get-started-with-adobe-journey-optimizer-loyalty-for-marketers){target="_blank"} course.
+
+{{$include /help/_includes/do-not-localize/loyalty-challenges/ai-augmented-get-started.md}}

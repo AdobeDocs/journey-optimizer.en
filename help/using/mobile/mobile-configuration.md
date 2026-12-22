@@ -96,7 +96,7 @@ Adobe Journey Optimizer currently integrates with third-party providers who offe
 
 Prior to Mobile channel configuration, you must create an account with one of these providers to get your **API Token** and **Service ID**, which you need to configure the connection between Adobe Journey Optimizer and the applicable provider. 
 
-Your use of Mobile messaging and MMS services is subject to additional terms and conditions from the applicable provider. As third-party solutions, Sinch, Twilio and Infobip are available to Adobe Journey Optimizer users via an integration. Adobe does not control, and is not responsible for third-party products. For any issues or requests for assistance related to the mobile messaging services, contact your provider.
+Your use of Mobile messaging and MMS services is subject to additional terms and conditions from the applicable provider. As third-party solutions, Sinch, Twilio and Infobip are available to Adobe Journey Optimizer users via an integration. Adobe does not control, and is not responsible for, third-party products. For any issues or requests for assistance related to the mobile messaging services, contact your provider.
 
 >[!CAUTION]
 >

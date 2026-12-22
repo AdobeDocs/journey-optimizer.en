@@ -127,7 +127,7 @@ To make sure that you have DMARC record set up for all the subdomains that you h
 
 1. For each delegated subdomain, check the **[!UICONTROL DMARC Record]** column. If no record was found for a given subdomain, an alert is displayed.
     
-    ![](assets/dmarc-record-alert.png)
+    ![Subdomains list with a DMARC records not found alert in the DMARC Record column](assets/dmarc-record-alert.png)
 
     >[!CAUTION]
     >
@@ -147,7 +147,7 @@ To make sure that you have DMARC record set up for all the subdomains that you h
 
     * Set up with [CNAME](delegate-subdomain.md#cname-subdomain-setup), you must copy the DNS record for DMARC into your hosting solution to generate the matching DNS records.
 
-        ![](assets/dmarc-record-edit-cname.png)
+        ![DMARC record settings with the CNAME DNS record to copy to the hosting solution](assets/dmarc-record-edit-cname.png)
 
         Make sure that the DNS record has been generated into your domain hosting solution and check the box "I confirm...".
 
@@ -169,17 +169,17 @@ When delegating new subdomains to Adobe in [!DNL Journey Optimizer], a DMARC rec
 
 1. If a DMARC record is available on the parent domain associated with your subdomain, two options display:
 
-    ![](assets/dmarc-record-found.png)
+    ![DMARC record section with a record found on the parent domain](assets/dmarc-record-found.png)
 
     * **[!UICONTROL Manage with Adobe]**: You can have Adobe manage the DMARC record for your subdomain. Follow the steps detailed in [this section](#manage-dmarc-with-adobe).
 
     * **[!UICONTROL Manage on your own]**: <!--This option is selected by default.-->This option enables you to manage the DMARC record outside of [!DNL Journey Optimizer], using the values from your parent domain. These values display in the interface, but you cannot edit them.
 
-        ![](assets/dmarc-record-found-own.png){width="80%"}
+        ![DMARC record section with Manage on your own selected](assets/dmarc-record-found-own.png){width="80%"}
 
 1. If no DMARC record is found on the parent domain, only the **[!UICONTROL Manage with Adobe]** option is available. Follow the steps [below](#manage-dmarc-with-adobe) to set up DMARC record for your subdomain.
 
-    ![](assets/dmarc-record-not-found.png){width="80%"}
+    ![DMARC record section when no record is found on the parent domain](assets/dmarc-record-not-found.png){width="80%"}
 
 ### Manage DMARC record with Adobe {#manage-dmarc-with-adobe}
 
@@ -190,7 +190,7 @@ To let Adobe manage the DMARC record for you, select the **[!UICONTROL Manage wi
 >* If fetched by [!DNL Journey Optimizer], you can use the same values as highlighted in the interface, or change them as needed.
 >* If you do not add any values, the pre-filled default values will be used.
 
-![](assets/dmarc-record-with-adobe-ex.png){width="80%"}
+![DMARC record settings with Manage with Adobe selected and pre-filled values](assets/dmarc-record-with-adobe-ex.png){width="80%"}
 
 1. Define the action that the recipient server will perform if DMARC fails. Depending on the [DMARC policy](#dmarc-policies) you want to apply, select one of the three options:
 
@@ -232,7 +232,7 @@ When setting up a DMARC record, a DNS TXT record is added to your domain's DNS s
 
 **DNS propagation timing**
 
-DNS changes take time to propagate across the internet, typically between a few minutes to 48 hours. If you have just made a DMARC configuration change and try to immediately verify the update, you may see errors or the changes may not be detected yet.
+DNS changes take time to propagate across the internet, typically between a few minutes and 48 hours. If you have just made a DMARC configuration change and try to immediately verify the update, you may see errors or the changes may not be detected yet.
 
 Allow sufficient time for the DNS records to propagate before attempting to verify your DMARC setup. If you continue to experience issues after 48 hours, verify that the DNS records were correctly added to your hosting solution.
 
@@ -263,3 +263,5 @@ The key benefits or DMARC are as folllows:
 
 * This increased visibility allows for steps to be taken to mitigate further errors. It gives senders a degree of control over what happens with mail that does not pass either of these authentication methods.
 -->
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-dmarc-record.md}}

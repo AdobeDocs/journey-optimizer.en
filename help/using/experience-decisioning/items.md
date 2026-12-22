@@ -38,7 +38,7 @@ level_v2:
 >[!CONTEXTUALHELP]
 >id="ajo_exd_items"
 >title="Manage decision items"
->abstract="Journey Optimizer allows you to create marketing offers, known as decision items, that you can create and organize into a centralized catalog and collections. Currently, all created decision items are consolidated within a single "Offers" catalog. From this screen, you can also access the catalog's schema using the **Edit schema** button and create custom attributes for your decision items."
+>abstract="Journey Optimizer allows you to create marketing offers, known as decision items, that you can create and organize into a centralized catalog and collections. Currently, all created decision items are consolidated within a single **Offers** catalog. From this screen, you can also access the catalog's schema using the **Edit schema** button and create custom attributes for your decision items."
 
 Journey Optimizer allows you to create marketing offers, known as decision items, that you can create and organize into a centralized catalog and collections. They are made up of standard and custom attributes designed to align precisely with your needs. Additionally, they incorporate profile constraints that allow you to define to whom a decision item can be shown.
 
@@ -196,7 +196,15 @@ To set capping rules for the decision item, follow the steps detailed below.
     * [Decision management data collection](data-collection/data-collection.md)
     * [Configure data collection](data-collection/schema-requirement.md)
 
+    Capping counters are keyed by the primary identity (namespace and value) that the Edge receives. Use the same primary identity for the experience events you send and for the decision requests, for example ECID for both. If they differ, separate counters are created and the capping rule is not enforced.
+
+    For a custom event capping rule, the event path must match the experience event as it is collected. If it does not match, the event is not counted, so the capping counter is not incremented and the decision item is not suppressed.
+
     +++
+
+    >[!IMPORTANT]
+    >
+    >If you use the Adobe Experience Platform Web SDK to render offers on your web pages, impression and click events are not collected automatically. Your implementation must send `decisioning.propositionDisplay` and `decisioning.propositionInteract` events. Include the tracking token in interaction events, and in display events if you display only some of the items. [Learn how to configure data collection](data-collection/schema-requirement.md)
 
 1. Use the **[!UICONTROL Capping scope]** section to define how the capping rule applies across placements. [Learn more about placements](placements.md#about)
 
@@ -258,11 +266,17 @@ To set capping rules for the decision item, follow the steps detailed below.
 
     * There may be a buffer time of up to 15 minutes before events are counted toward frequency capping constraints, either when the decision item is approved, or when the capping is created - whichever occurs last.
 
+    * Capping is enforced only when the decision item is approved. A decision item in **[!UICONTROL Draft]** status is not capped.
+
+    * Daily capping works only when the journey or campaign uses the highest priority identity namespace defined in the sandbox. With another namespace, profiles can receive the offer more often than the daily cap allows.
+
 1. Click **[!UICONTROL Create]** to confirm the capping rule creation.
 
 1. You can create up to 10 rules for a single decision item. To do so, click the **[!UICONTROL Create capping]** button and repeat the steps above.
 
     ![Decision item showing multiple capping rules listed with a Create capping button to add more](assets/item-capping-rules.png)
+
+To follow an end-to-end example of impression-based capping on a web page, see the [frequency capping tutorial](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/frequency-capping-in-ajod/introduction){target="_blank"}.
 
 <!--
 * Identifying how many times a given customer has been shown a decision item. 
@@ -270,6 +284,8 @@ If a marketer wants to determine how many times a specific customer has been sho
 -->
 
 ## Review and approved the decision item {#approve}
+
+To review, save, and approve your decision item, follow these steps:
 
 1. Once the decision item's eligibility and capping rules are defined, click **[!UICONTROL Next]** to review and save the item.
 
@@ -299,3 +315,5 @@ Selecting a decision item or clicking the ellipsis button enables the actions de
     ![Decision item ellipsis menu showing the Undo approve option](assets/item-undo.png)
 
 * **[!UICONTROL Archive]**: Sets the decision item status to **[!UICONTROL Archived]**. The decision item is still available from the list, but you cannot set its status back to **[!UICONTROL Draft]** or **[!UICONTROL Approved]**. You can only duplicate or delete it.
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-items.md}}

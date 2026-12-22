@@ -38,6 +38,12 @@ level_v2:
 ---
 # Supported functions in the personalization editor {#personalization-editor-supported-functions}
 
+>[!IMPORTANT]
+>
+>This page covers the supported personalization editor functions for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Get started with Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
+>
+>Not sure which capability you are using? [Compare Decision management and Decisioning](../../experience-decisioning/gs-decision.md).
+
 In Decision management, you use the **personalization editor** when you [add representations](add-representations.md) and personalize **offer content** (images, text, links in your offers).
 
 The Offer Decisioning backend supports only a **subset** of the functions available in the personalization editor when personalizing that content. This page lists every function you can safely use in the editor for offer content. Expand each section to see the supported operators, helpers, and functions.
@@ -243,3 +249,5 @@ The Offer Decisioning backend supports only a **subset** of the functions availa
 >[!NOTE]
 >
 >If you use a function that is not in the list above when personalizing offer content, the expression may fail at runtime or produce unexpected results. For the full set of functions available in [!DNL Journey Optimizer] personalization, see [Helper functions list](../../personalization/functions/functions.md). Only the subset documented on this page is supported for personalizing content in Offer Decisioning.
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-library-personalization-editor-supported-functions.md}}

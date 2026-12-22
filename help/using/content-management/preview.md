@@ -37,7 +37,7 @@ Once [test profiles](test-profiles.md) have been selected, you can preview your 
 
 1. Select a test profile. You can check the values available in the columns. Use the right/left arrows to browse data.
 
-    ![](../email/assets/preview-select-profile.png)
+    ![Test profiles list in the Simulate screen with an email preview](../email/assets/preview-select-profile.png)
 
     >[!NOTE]
     >
@@ -47,11 +47,11 @@ Once [test profiles](test-profiles.md) have been selected, you can preview your 
     
     You can see personalization fields specific to the current message at the end of the list. In this example, the profile city, first name and last name. Select those fields and make sure these values are populated in your test profiles.
 
-    ![](../email/assets/preview-select-data.png)
+    ![Select data menu above the list of test profiles in the Simulate screen](../email/assets/preview-select-data.png)
 
 1. In the message preview, personalized elements are replaced by the selected test profile data. For example, for this message, both email content and email subject are personalized:
 
-    ![](../email/assets/preview-test-profile.png)
+    ![Preview tab with email subject and content personalized for a test profile](../email/assets/preview-test-profile.png)
 
     >[!NOTE]
     >
@@ -64,3 +64,5 @@ Once [test profiles](test-profiles.md) have been selected, you can preview your 
     >If an error is found in the configuration details, click the **[!UICONTROL View configuration details]** button. [Learn more](../email/surface-personalization.md#check-configuration)
 
 When creating code-based experiences, you can preview your personalized content right on your browser or on your mobile devices for a real-life simulation. [Learn more](../code-based/test-code-based.md#preview-on-device)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-preview.md}}

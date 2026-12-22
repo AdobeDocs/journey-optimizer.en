@@ -96,6 +96,8 @@ The steps to enable wave sending depend on your context — read-audience journe
 
 >[!TAB Read audience journeys]
 
+To send messages in waves from a Read Audience journey, follow these steps:
+
 1. Start your journey with a [Read Audience](../building-journeys/read-audience.md) activity.
 
 1. Double-click the **[!UICONTROL Read Audience]** activity to open its properties and select the **[!UICONTROL Deliver journey action in waves]** option.
@@ -113,6 +115,8 @@ The steps to enable wave sending depend on your context — read-audience journe
 1. Choose how to define wave size and timing as detailed in the [Wave size and timing](#wave-options) section below.
 
 >[!TAB Action campaigns]
+
+To send messages in waves from an action campaign, follow these steps:
 
 1. Create or open an [Action campaign](../campaigns/create-campaign.md) that contains an outbound action (Email, Mobile message, or Push).
 
@@ -133,6 +137,8 @@ The steps to enable wave sending depend on your context — read-audience journe
 1. Choose how to define wave size and timing as detailed in the [Wave size and timing](#wave-options) section below.
 
 >[!TAB Orchestrated campaigns]
+
+To send messages in waves from an Orchestrated campaign, follow these steps:
 
 1. Open a channel activity (Email, Mobile message, or Push) in your orchestrated campaign canvas.
 
@@ -184,7 +190,7 @@ Select **[!UICONTROL Numbers]** to define the size of each wave as an absolute n
 >
 >* When using percentages, all waves must total 100%. A warning is displayed if this is not the case.
 >
->* When using numbers, the system does not validate total coverage — ensure your wave sizes cover the intended audience. [Learn more](#faq)
+>* When using numbers, the system does not validate total coverage. Profiles that your waves do not cover are sent in an extra **default** wave. [Learn more](#faq)
 
 ### Custom schedule {#custom-schedule}
 
@@ -200,24 +206,20 @@ Select **[!UICONTROL Schedule each wave]** to define a specific start date and t
 
 Wave sending helps you control when and how many messages go out, which improves deliverability, protects sender reputation, and aligns sends with your operational capacity. Consider using waves in these scenarios:
 
-* **Call center or response management:** Limit how many messages go out per day or per hour so that downstream teams (for example, customer care) can handle responses at a manageable rate.
+* **Call center or response management:** Limit how many messages go out per day or per hour so that downstream teams (for example, customer care) can handle responses at a manageable rate. For example, if your call center handles 200 inbound calls per hour, send five waves of 1,000 mobile messages, one hour apart.
 
    ![Wave sending example: 20 messages per day configured to match call center response capacity](assets/journey-waves-ex-call-center.png){width="30%"}
 
-* **High volume and deliverability:** Avoid sending a very large audience in one shot. Spreading delivery over time helps maintain sender reputation and reduces the risk of being flagged as spam.
+* **High volume and deliverability:** Avoid sending a very large audience in one shot. Spreading delivery over time helps maintain sender reputation and reduces the risk of being flagged as spam. For example, split an audience of 2,000,000 profiles into four equal waves of 500,000 profiles, started two hours apart.
 
-   ![Wave sending example: delivery spread across multiple days to support sender reputation for a high-volume send](assets/journey-waves-ex-high-volume.png){width="30%"}
-
-* **IP warm-up:** When using a new platform or IP address, progressively increase volume (for example, 10% in the first wave, then 15%, 20%, and so on) to build sending reputation gradually.
-
-   ![Wave sending example: progressive volume increase across waves for IP warm-up, starting at 10% and growing each wave](assets/journey-waves-ex-ramp-up.png){width="30%"}
+* **IP warm-up:** When using a new platform or IP address, progressively increase volume (for example, 10% in the first wave, then 15%, 20%, and so on) to build sending reputation gradually. If you define wave sizes as numbers, make sure they cover the whole audience: the remaining profiles are sent in a final **default** wave, which can exceed the volume you planned.
 
 ## Frequently asked questions {#faq}
 
 +++ What happens if the sum of my wave sizes does not equal the total audience?
 
 * If the sum **exceeds** the audience (for example, you schedule 100,000 in the first wave for an audience of 80,000), the first wave sends to the full audience and the remaining waves have no profiles left—they do not execute.
-* If the sum **is less** than the audience (for example, you define four waves totaling 40,000 profiles for an audience of 100,000), only the profiles included in those waves receive the message. The remaining profiles do not receive the communication and are not retried in later waves.
+* If the sum **is less** than the audience (for example, you define four waves of 20,000 profiles each for an audience of 90,000), the system automatically adds a final wave named **default**. This wave sends the message to the remaining profiles (10,000 in this example), 1 minute after the last configured wave.
 
 +++
 

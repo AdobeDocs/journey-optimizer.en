@@ -51,13 +51,13 @@ Once your API triggered campaign has been configured, you need to review its par
 
 1. In the campaign configuration screen, click **[!UICONTROL Review to activate]** to display a summary of the campaign.
 
-    ![](assets/campaign-review.png)
+    ![Review to activate button in the campaign configuration screen](assets/campaign-review.png)
 
 1. A summary of the campaign configuration displays, allowing you to check if any parameter is incorrect or missing and to modify your campaign if necessary.
 
     In case of errors, you cannot activate the campaign. Resolve the errors before proceeding.
 
-    ![](assets/create-campaign-alerts.png)
+    ![Alerts list on the Review to activate screen of a campaign](assets/create-campaign-alerts.png)
 
 1. When a campaign uses [decision policies](../experience-decisioning/create-decision.md) in its content, you can review each policy's structure and copy technical details directly from the campaign summary. [Learn how](../experience-decisioning/use-decision-policy.md#decision-policy-summary)
     
@@ -73,7 +73,7 @@ Once your API triggered campaign has been configured, you need to review its par
 
     You can also get additional statistics in dedicated reports by clicking the **[!UICONTROL Reports]** button. [Learn more](../reports/campaign-global-report-cja.md)
 
-    ![](assets/create-campaign-summary.png)
+    ![Campaign statistics section on the summary of a live campaign](assets/create-campaign-summary.png)
 
 ## Next steps {#next}
 

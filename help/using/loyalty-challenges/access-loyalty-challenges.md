@@ -47,7 +47,7 @@ The interface provides access to two main inventories:
 
 The **[!UICONTROL Challenges]** tab displays all challenges sorted by last modified date, with the most recently modified challenges appearing first.
 
-![](assets/challenges-inventory.png)
+![Challenges inventory on the Challenges tab of the Loyalty page](assets/challenges-inventory.png)
 
 Key information displayed:
 
@@ -60,8 +60,8 @@ Key information displayed:
 From the Challenges tab, you can perform actions on challenges:
 
 * **View challenge**: Select the challenge name to open its [details page](#challenge-details).
-* **Duplicate a challenge**: Select the ![](assets/do-not-localize/Smock_More_18_N.svg) icon and choose **[!UICONTROL Duplicate]**. A copy is created with all tasks, content, and messaging intact.
-* **Delete a challenge**: Select the ![](assets/do-not-localize/Smock_More_18_N.svg) icon and choose **[!UICONTROL Delete]**.
+* **Duplicate a challenge**: Select the ![More actions](assets/do-not-localize/Smock_More_18_N.svg) icon and choose **[!UICONTROL Duplicate]**. A copy is created with all tasks, content, and messaging intact.
+* **Delete a challenge**: Select the ![More actions](assets/do-not-localize/Smock_More_18_N.svg) icon and choose **[!UICONTROL Delete]**.
 
   >[!IMPORTANT]
   >
@@ -79,7 +79,7 @@ From the Challenges tab, you can perform actions on challenges:
 
 Select a challenge name in the **[!UICONTROL Challenges]** inventory to open its details page. This page brings together the challenge configuration and performance so you can review a specific challenge without opening its editor.
 
-![](assets/challenge-details.png)
+![Challenge details page with the challenge configuration and key metrics](assets/challenge-details.png)
 
 The header displays the challenge name, type, ID, and status. Select **[!UICONTROL Edit challenge]** to modify the challenge.
 
@@ -87,7 +87,7 @@ The **[!UICONTROL Details]** area contains the following sections:
 
 * **[!UICONTROL Challenge summary]**: Review the challenge description, type, start and end dates, targeted audience, and connected journey, including the journey's status.
 * **[!UICONTROL Tasks]**: Review the task completion requirements and the name and description of each task. Select the details icon next to a task to review that individual task.
-* **[!UICONTROL Rewards]**: Review details about the reward associated to the challenge.
+* **[!UICONTROL Rewards]**: Review details about the reward associated with the challenge.
 
 The **[!UICONTROL Key metrics]** area displays total revenue, enrollment, completion rate, and total completions, with trend sparklines and percentage changes. Select **[!UICONTROL View report]** to explore challenge performance in more detail. [Learn more about loyalty performance reports](loyalty-performance.md#reports-view).
 
@@ -99,7 +99,7 @@ The **[!UICONTROL Key metrics]** area displays total revenue, enrollment, comple
 
 The **[!UICONTROL Tasks]** tab displays all reusable tasks that can be used across multiple challenges. Tasks created here become available for selection when creating or editing any challenge.
 
-![](assets/tasks-inventory.png)
+![Tasks inventory on the Tasks tab of the Loyalty page](assets/tasks-inventory.png)
 
 Key information displayed:
 
@@ -111,8 +111,8 @@ Key information displayed:
 From the Tasks tab, you can perform actions on tasks:
 
 * **View/Edit a task**: Select the task name to view the full configuration and edit the task
-* **Duplicate a task**: Select the ![](assets/do-not-localize/Smock_More_18_N.svg) icon and choose **[!UICONTROL Duplicate]**
-* **Delete a task**: Select the ![](assets/do-not-localize/Smock_More_18_N.svg) icon and choose **[!UICONTROL Delete]**.
+* **Duplicate a task**: Select the ![More actions](assets/do-not-localize/Smock_More_18_N.svg) icon and choose **[!UICONTROL Duplicate]**
+* **Delete a task**: Select the ![More actions](assets/do-not-localize/Smock_More_18_N.svg) icon and choose **[!UICONTROL Delete]**.
 
   >[!IMPORTANT]
   >

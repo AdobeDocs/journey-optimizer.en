@@ -34,7 +34,7 @@ For complete understanding, this information should be combined with the documen
 
 * Capacity is the maximum number of content cards the inbox is configured to hold.
 * For dark mode, add a dark-mode URL for the unread icon image, set background colors for dark mode if needed, and optionally provide a Dark image URL for the empty state.
-* When you are ready, review your settings and activate the inbox; after activation, you can use it with Content cards.
+* When you are ready, review your settings and activate the campaign; after activation, you can use it with Content cards.
 
 **Terminology:**
 
@@ -50,6 +50,18 @@ For complete understanding, this information should be combined with the documen
 * **Q: What does the empty state configure?** — What profiles see when there are no messages to display: message text, an optional light-mode image URL, and an optional dark-mode image URL.
 * **Q: How do I add custom data to the payload?** — In the Data section, click Add meta to add custom key/value pairs.
 * **Q: How do I check the dark theme?** — Open the dark mode preview to confirm your dark theme colors and images.
+
+**Personas:**
+
+* **marketer:** Can set the container title and select a List or Carousel inbox layout, then specify the inbox capacity. Can configure unread settings with an icon image URL, background colors, and placement. Can configure the empty state with message text and light or dark image URLs, and add custom key/value pairs with Add meta. The page states that capacity is the maximum number of content cards the inbox is configured to hold. Where: "Guardrails".
+
+**Onboarding:**
+
+* **Level:** Beginner
+* **First minimal step:** Open the Content tab of the Inbox campaign you created.
+* **Success check:** After activation, you can use the inbox with Content cards.
+* **Previous:** Creating the inbox campaign before configuring its design: [Create Inbox](/help/using/inbox/inbox-create.md)
+* **Next:** Using the activated inbox with content cards: [Create content cards](/help/using/content-card/create-content-card.md)
 
 +++
 

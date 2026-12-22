@@ -44,19 +44,21 @@ level_v2:
 ---
 # Access events XDM fields {#decisioningevents-xdm-schema}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers Decision Management event XDM fields for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Report on Decisioning](../../experience-decisioning/cja-reporting.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
 You can access the DecisioningEvents XDM schema directly from a dataset containing Decision Management events.
 
-![](../assets/access-schema.png)
+![Dataset activity page of a decision events dataset with the Schema link](../assets/access-schema.png)
 
 The schema contains all the fields that are required to send information from Decision Management to Adobe Experience Platform.
 
 To get more information on a specific field, select it to display an information pane with the field's properties.
 
-![](../assets/schema-fields.png)
+![Schema editor with the Field properties pane of a selected field](../assets/schema-fields.png)
 
 Detailed information on how to work with XDM schemas and fields is available in the Experience Data Model documentation:
 

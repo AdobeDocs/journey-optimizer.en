@@ -59,7 +59,7 @@ In that case, [!DNL Journey Optimizer] uses **[!UICONTROL Execution fields]** to
 
 To check the fields that are currently used by default, access the **[!UICONTROL Administration]** > **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Executions fields]** menu.
 
-![](assets/primary-address-execution-fields.png){width=90%}
+![Execution fields page with the current execution address of each channel](assets/primary-address-execution-fields.png){width=90%}
 
 >[!NOTE]
 >
@@ -73,19 +73,19 @@ In most cases, you will change an execution field globally and define a value th
 
 To change the execution fields globally at the sandbox level, follow the steps below.
 
-1. Access the  **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Executions fields]** menu.
+1. Access the **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Executions fields]** menu.
 
 1. Click **[!UICONTROL Edit]** to change the default values.
 
-    ![](assets/primary-address-edit.png){width=70%}
+    ![Edit button on the Execution fields page](assets/primary-address-edit.png){width=70%}
 
 1. Click the current field of your choice or the edit icon to select a new field.
 
-    ![](assets/primary-address-edit-field.png){width=70%}
+    ![Edit button next to the Execution address field for Email](assets/primary-address-edit-field.png){width=70%}
 
 1. The list of available email-type XDM fields displays. Select the field to use.
 
-    ![](assets/primary-address-select-field.png){width=90%}
+    ![Select Email Execution Field dialog with Work Email selected](assets/primary-address-select-field.png){width=90%}
 
 1. Click **[!UICONTROL Save]** to confirm your choice.
 
@@ -111,7 +111,7 @@ When adding an **[!UICONTROL Email]**, **[!UICONTROL Mobile message]** or **[!UI
 
 Override this value using the **[!UICONTROL Enable parameter override]** icon to the right of the field.
 
-![](assets/journey-enable-parameter-override.png){width=85%}
+![Enable parameter override button in the SMS parameters of the journey action](assets/journey-enable-parameter-override.png){width=85%}
 
 >[!CAUTION]
 >
@@ -132,12 +132,14 @@ To do this, go to the **[!UICONTROL Execution dimension]** section, and edit the
 >
 >For the [WhatsApp channel](../whatsapp/whatsapp-configuration.md#whatsapp-configuration), the **[!UICONTROL WhatsApp Execution Field]** is under the **[!UICONTROL WhatsApp Settings]** section.
 
-![](assets/sms-config-execution-address.png){width=85%}
+![SMS Execution Field under Execution Address in the SMS channel configuration](assets/sms-config-execution-address.png){width=85%}
 
 Then select an item from the list of available email-type XDM fields.
 
-![](assets/sms-config-execution-field.png)
+![Select SMS Execution Field dialog with the list of profile fields](assets/sms-config-execution-field.png)
 
 The execution field is updated and is then used as the primary address for the campaigns or journeys using this channel configuration. It overrides the [general setting](#admin-settings) defined at the sandbox level. 
 
 <!--[Learn more on the execution address in the email configuration ](../email/email-settings.md#execution-address)-->
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-primary-email-addresses.md}}

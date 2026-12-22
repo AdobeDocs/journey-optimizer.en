@@ -70,11 +70,11 @@ To start authoring your web experience using the visual web designer, follow the
 
 >[!CAUTION]
 >
->The [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/platform-learn/implement-web-sdk/overview.html){target="_blank"} must be included into your web page. [Learn more](web-prerequisites.md#implementation-prerequisites)
+>The [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/platform-learn/implement-web-sdk/overview.html){target="_blank"} must be included in your web page. [Learn more](web-prerequisites.md#implementation-prerequisites)
     
 1. From the **[!UICONTROL Edit content]** screen, click **[!UICONTROL Edit web page]** to open the web designer.
 
-    ![](assets/web-campaign-edit-web-page.png)
+    ![Edit web page button on the Edit content screen of a web campaign](assets/web-campaign-edit-web-page.png)
 
     <!--![](assets/web-designer.png)-->
 
@@ -84,27 +84,27 @@ To start authoring your web experience using the visual web designer, follow the
     >
     >You can also edit your web content without loading the visual editor. To do so, unselect the **[!UICONTROL Visual editor]** option to use the non-visual edition mode instead. [Learn more](web-non-visual-editor.md)
 
-1. Once in the web designer, select any element from the canvas, such as image, button, paragraph, text, container, heading, link etc. [Learn more](#content-components)
+1. Once in the web designer, select any element from the canvas, such as image, button, paragraph, text, container, heading, link, etc. [Learn more](#content-components)
 
 1. To edit an element, you can use:
 
     * The contextual menu to edit its content, layout, insert links or personalization, etc.
 
-        ![](assets/web-designer-contextual-bar.png)
+        ![Contextual menu bar above a selected element in the web designer](assets/web-designer-contextual-bar.png)
 
     * The icons on top of the right panel to edit, duplicate, delete or hide each element.
 
-        ![](assets/web-designer-right-panel-icons.png)
+        ![Element action icons on top of the right panel of the web designer](assets/web-designer-right-panel-icons.png)
 
     * The right panel that changes dynamically according to the selected element. For example, you can edit the background, typography, border, size, position, spacing, effects or inline styles of an element.
 
-        ![](assets/web-designer-right-panel.png)
+        ![Right panel of the web designer showing Container properties](assets/web-designer-right-panel.png)
 
 >[!NOTE]
 >
 >The web content designer is mostly similar to the Email Designer. Learn more about [designing content with [!DNL Journey Optimizer]](../email/get-started-email-design.md).
 
-Once you edited your web content, you can manage your modifications. [Learn more](manage-web-modifications.md)
+Once you have edited your web content, you can manage your modifications. [Learn more](manage-web-modifications.md)
 
 ## Use components {#content-components}
 
@@ -112,6 +112,8 @@ Once you edited your web content, you can manage your modifications. [Learn more
 >id="ajo_web_designer_components"
 >title="Add components to your web page"
 >abstract="You can add a number of components to your web page and edit them as you need."
+
+To add components to your web page in the visual editor, follow these steps:
 
 1. From the **[!UICONTROL Components]** pane on the left, select an item. You can add the following components to your web page and edit them as you need:
 
@@ -122,11 +124,11 @@ Once you edited your web content, you can manage your modifications. [Learn more
     * Paragraph - Using this component is similar to using the **[!UICONTROL Text]** component in the Email Designer. [Learn more](../email/content-components.md#text)
     * Link
 
-    ![](assets/web-designer-components.png)
+    ![Components pane on the left of the web designer](assets/web-designer-components.png)
 
 1. Hover in the page and click the **[!UICONTROL Insert before]** or **[!UICONTROL Insert after]** button to append the component to an existing element on the page.
 
-    ![](assets/web-designer-insert-components.png)
+    ![Insert before and Insert after buttons on a page element in the web designer](assets/web-designer-insert-components.png)
 
     >[!NOTE]
     >
@@ -134,11 +136,11 @@ Once you edited your web content, you can manage your modifications. [Learn more
 
 1. Edit the component as needed directly in the content of your page.
 
-    ![](assets/web-designer-edit-header.png)
+    ![Heading 2 component ready to edit directly in the page content](assets/web-designer-edit-header.png)
 
 1. Adjust the styles that display from the contextual pane on the right, such as background, text color, border, size, position, etc. - depending on the selected component.
 
-    ![](assets/web-designer-header-style.png)
+    ![Right panel with the style settings of the Heading 2 component](assets/web-designer-header-style.png)
 
 ## Add personalization 
 
@@ -146,7 +148,7 @@ To add personalization, select a container and select the personalization icon f
 
 You can also use **Decisioning** to deliver the most relevant offer to each visitor. From the personalization editor, navigate to **[!UICONTROL Decision policies]** and select **[!UICONTROL Insert syntax]** to add a decision policy to your web component. [Learn more](../experience-decisioning/use-decision-policy.md)
 
-![](assets/web-designer-personalization.png)
+![Add Personalization button in the contextual menu bar of a selected element](assets/web-designer-personalization.png)
 
 ## Navigate through the web designer {#navigate-web-designer}
 
@@ -154,11 +156,13 @@ This section details the different ways you can navigate through the web designe
 
 ### Use breadcrumbs {#breadcrumbs}
 
+To select and navigate between web page elements using breadcrumbs, follow these steps:
+
 1. Select any element from the canvas.
 
 1. Click the **[!UICONTROL Expand/Collapse Breadcrumbs]** button on the lower left side of the screen to quickly display information about the selected element.
 
-    ![](assets/web-designer-breadcrumbs.png)
+    ![Expand/Collapse Breadcrumbs button and breadcrumbs in the web designer](assets/web-designer-breadcrumbs.png)
 
 1. When you hover over the breadcrumbs, the corresponding element is highlighted in the editor.
 
@@ -173,7 +177,7 @@ This section details the different ways you can navigate through the web designe
 
 You can swap from the default **[!UICONTROL Design]** mode to the **[!UICONTROL Browse]** mode using the dedicated button.
 
-![](assets/web-designer-browse-mode.png)
+![Web designer in Browse mode with the page navigation bar](assets/web-designer-browse-mode.png)
 
 From the **[!UICONTROL Browse]** mode, you can navigate to the exact page from the selected configuration you want to personalize.
 
@@ -187,7 +191,7 @@ You can change the device size of the web designer display to a predefined size 
 
 You can also change the zoom focus - from 25% to 400%.
 
-![](assets/web-designer-device.png)
+![Device size drop-down and zoom controls in the web designer toolbar](assets/web-designer-device.png)
 
 The ability to change the device size is designed for responsive sites that render well on various devices, windows, and screen sizes. Responsive sites automatically adjust and adapt to any screen size, including desktops, laptops, tablets, or mobile phones.
 
@@ -197,7 +201,7 @@ The ability to change the device size is designed for responsive sites that rend
 >
 >Currently, [!DNL Journey Optimizer] does not support device size-specific page changes. This means that for example if you have a separate mobile website with a separate site structure, you should make the changes specific to your mobile site in a different campaign.
 
-## How-to video{#video}
+## How-to video {#video}
 
 The video below shows how to author a web experience using the web designer in [!DNL Journey Optimizer] campaigns.
 

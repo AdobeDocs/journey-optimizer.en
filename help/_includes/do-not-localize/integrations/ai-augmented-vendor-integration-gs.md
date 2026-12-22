@@ -9,45 +9,52 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page describes how to use Adobe Journey Optimizer Integrations to call external systems over HTTP, with operational guardrails and limitations for designing vendor integrations.
+* **TL;DR:** This page explains when Integrations in Adobe Journey Optimizer can call an external system over HTTP, lists operational guardrails and limitations, and links to sample, Adobe-tested configurations for third-party vendors.
 
 **Intents:**
 
-* Determine when an external system's API endpoint is compatible with Integrations
-* Apply operational guardrails for response format, payload, endpoint shape, volume, and security
-* Understand which response formats and call types are supported or excluded
-* Navigate to the relevant vendor pattern by category
+* Check whether an external system can be used with Integrations in Adobe Journey Optimizer.
+* Apply the operational guardrails when you configure an integration with a vendor from this guide or a similar vendor.
+* Review the limitations and exclusions of Integrations before you design a vendor integration.
+* Find the vendor pattern for a content management system, a loyalty and rewards platform, a templates, personalization and recommendations platform, a data, weather, and operations platform, or a reviews, consent, and social platform.
 
 **Glossary:**
 
-* **Operational guardrails**: Practices to apply when configuring any integration in this guide or a similar vendor, covering response format, payload and fields, endpoint shape, volume and reliability, and security *(product-specific)*
-* **Single-resource retrieval**: Stable retrieval of one entry, product, or member, preferred over broad list or pagination endpoints when the product expects targeted lookups *(product-specific)*
-* **Write-back**: Writing data back to the external system, which is not supported by Integrations *(product-specific)*
+* **Integrations** *(product-specific)*: The Adobe Journey Optimizer feature used to call external systems over HTTP when each system exposes an API endpoint that suits your use case and is compatible with how Integrations issues requests and consumes responses.
 
 **Guardrails:**
 
-* Integrations map fields from JSON or HTML responses only; write-back, batch exports, and responses in any other format are not supported.
-* Patterns assume read-oriented calls suitable for personalization.
-* Request and map only the attributes you need; smaller responses reduce latency and limit exposure of sensitive data.
-* Prefer stable, single-resource retrieval over broad list or pagination endpoints when the product expects targeted lookups.
-* Respect the vendor's rate limits, and configure timeout, retry, and cache policy for your channel, then validate under load.
-* Store and rotate tokens, API keys, and OAuth credentials per your organization's policies; do not embed secrets in message content.
-* The list of third-party solutions is illustrative, not exhaustive; other platforms may be used where they satisfy product requirements.
+* Integrations supports mapping from JSON and HTML responses only. Responses in any other format are not supported. Design calls so the API returns JSON or HTML suitable for mapping at authoring time.
+* Write-back and batch exports are not supported.
+* The vendor patterns of this guide assume read-oriented calls suitable for personalization.
+* Request and map only the attributes you need. Smaller responses reduce latency and limit exposure of sensitive data.
+* Prefer stable, single-resource retrieval (for example one entry, product, or member) over broad list or pagination endpoints when the product expects targeted lookups.
+* Respect the vendor's rate limits. Configure timeout, retry, and cache policy for your channel (for example batch email vs transactional sends) and validate under load.
+* Store and rotate tokens, API keys, and OAuth credentials according to your organization's policies. Do not embed secrets in message content.
+* Vendor APIs, hosts, rate limits, and JSON or HTML response shapes can change. Confirm endpoints, authentication, and field mapping with the vendor's current documentation and your subscription.
 
 **Terminology:**
 
-* Canonical name: Vendors integration — Acronym: n/a — variants: vendor integration, third-party integration
-* Synonyms: "single-resource" retrieval = "targeted" lookup
-* Do not confuse: "single-resource retrieval" (preferred) ≠ "broad list or pagination endpoints"
-* Do not confuse: "read-oriented" calls (supported for personalization) ≠ "write-back" (not supported)
+* Canonical name: Adobe Journey Optimizer — Acronym: AJO
 
 **FAQ:**
 
-* **Q: Which response formats can Integrations map?** — JSON and HTML responses only.
-* **Q: Is write-back or batch export supported?** — No; write-back, batch exports, and responses in any other format are not supported.
-* **Q: What endpoint shape should I prefer?** — Stable, single-resource retrieval over broad list or pagination endpoints.
-* **Q: Is the list of vendors exhaustive?** — No; it is illustrative, and other platforms may be used where they satisfy product requirements.
+* **Can Integrations be used with a third-party platform that is not listed on the page?** The list of third-party solutions is illustrative, not exhaustive. Other platforms may be used where they satisfy product requirements.
+
+**Related pages:**
+
+* For the complete workflow of Integrations: [Work with Integrations](/help/using/integrations/integrations.md)
+* For content management system vendor patterns: [Contentful, Sitecore, Salsify, Contentstack, Akeneo, Magnolia](/help/using/integrations/vendor-integration.md)
+
+**Personas:**
+
+* **marketer:** Can use the grouped links to jump to the vendor pattern for a content management system, a loyalty and rewards platform, or a templates, personalization and recommendations platform. Can use the grouped links to jump to the vendor pattern for a data, weather, and operations platform, or a reviews, consent, and social platform. The page states that the third-party solutions list is illustrative, not exhaustive. Where: "Quick navigation".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Use the grouped links to jump to the relevant vendor pattern.
 
 +++
 
-<!-- ai-section-version: 1 | source-hash: d3c58ff0 -->
+<!-- ai-section-version: 1 | source-hash: 008a4d12 -->

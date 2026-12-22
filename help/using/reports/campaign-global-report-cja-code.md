@@ -52,7 +52,7 @@ topic_v2:
 
 You can access your Code-based campaign report by clicking the **[!UICONTROL Reports]** button from your campaign, then selecting **[!UICONTROL View all time report]**. [Learn more](report-gs-cja.md)
 
-![](assets/report-access.png)
+![Reports button menu with View all time report in the campaign top bar](assets/report-access.png)
 
 >[!ENDSHADEBOX]
 
@@ -62,7 +62,7 @@ You can access your Code-based campaign report by clicking the **[!UICONTROL Rep
 
 ## Display & click {#impressions-code}
 
-![](assets/code-based-display-campaign.png)
+![Display & Click graphs of the Code-based campaign report](assets/code-based-display-campaign.png)
 
 The **[!UICONTROL Display & Click]** graphs present a detailed analysis of your profiles' engagement with your code-based experiences, offering valuable insights into how profiles interact with your content.
 
@@ -80,9 +80,9 @@ The **[!UICONTROL Display & Click]** graphs present a detailed analysis of your 
 
 ## Tracking data {#track-data-code}
 
-![](assets/code-based-tracking-data-campaign.png)
+![Tracking data table of the Code-based campaign report](assets/code-based-tracking-data-campaign.png)
 
-The **[!UICONTROL Tracking data]** table offers a detailed snapshot of profile activity tied to your Code-based experiences, providing essential insights into engagement and experiences effectiveness.
+The **[!UICONTROL Tracking data]** table offers a detailed snapshot of profile activity tied to your Code-based experiences, providing essential insights into engagement and experience effectiveness.
 
 +++ Learn more about Tracking data metrics
 
@@ -120,7 +120,7 @@ The **[!UICONTROL Tracked link labels]** table offers a comprehensive overview o
 
 ### Decisioning KPIs {#decisioning-kpis}
 
-![](assets/cja-decisioning-kpis.png)
+![Decisioning KPI tiles with delivery and engagement totals plus fallback rate](assets/cja-decisioning-kpis.png)
 
 The **Decisioning KPIs** provide key insights into your visitors' engagement with your experiences, including metrics such as:
 
@@ -134,7 +134,7 @@ The **Decisioning KPIs** provide key insights into your visitors' engagement wit
 
 ### Engagement funnel {#engagement-funnel}
 
-![](assets/cja-engagement-funnel.png)
+![Engagement Funnel bar chart comparing displays and clicks](assets/cja-engagement-funnel.png)
 
 The **[!UICONTROL Engagement Funnel]** table monitors the performance of personalized experiences by assessing how effectively each stage of the funnel drives user interactions.
 
@@ -144,7 +144,7 @@ The **[!UICONTROL Engagement Funnel]** table monitors the performance of persona
 
 ### Top decision items by Clickthrough rate {#top-decision}
 
-![](assets/cja-top-decisions-ctr.png)
+![Top decision items by Clickthrough rate bar chart](assets/cja-top-decisions-ctr.png)
 
 The **[!UICONTROL Top decision items by CTR]** table highlights the performance of individual items based on their Click-through Rate. This metric helps assess which items are most effective at engaging users and driving interactions.
 
@@ -152,7 +152,7 @@ The **[!UICONTROL Top decision items by CTR]** table highlights the performance 
 
 ### Engagement funnel by selection strategy {#engagement-funnel-selection}
 
-![](assets/cja-engagement-funnel-selection.png)
+![Engagement Funnel by Selection Strategy bar chart of displays and clicks](assets/cja-engagement-funnel-selection.png)
 
 The **[!UICONTROL Engagement Funnel by Selection Strategy]** table helps you monitor and analyze how effectively different selection strategies are engaging users with personalized experiences.
 
@@ -162,7 +162,7 @@ The **[!UICONTROL Engagement Funnel by Selection Strategy]** table helps you mon
 
 ### Decision items performance {#decision-items-performance}
 
-![](assets/cja-decisioning-item-performance.png)
+![Decision Item Performance table with displays and clicks for each item](assets/cja-decisioning-item-performance.png)
 
 The **[!UICONTROL Decision Items Performance]** table evaluates how well each item performs in engaging users and driving desired actions, such as purchases, clicks, or other responses.
 
@@ -176,7 +176,7 @@ The **[!UICONTROL Decision Items Performance]** table evaluates how well each it
 >
 >The **[!UICONTROL Ranking Strategy]** table becomes available only when an [AI model](../experience-decisioning/ranking/ai-models.md) is incorporated into the campaign. <!--[Learn more](../experience-decisioning/ranking/ranking-formulas.md)-->
 
-![](assets/cja-decision-ranking-strategy.png)
+![Ranking Strategy table comparing Model Driven and Holdout traffic](assets/cja-decision-ranking-strategy.png)
 
 The **[!UICONTROL Ranking Strategy]** table provides insights into the performance of AI-driven ranking models within personalized experiences comparing two traffic types: 
     
@@ -194,7 +194,7 @@ Key metrics displayed include:
 
 >[!NOTE]
 >
->Currently the [Lift Measurement](../experience-decisioning/ranking/auto-optimization-model.md#lift) report is only available for the [Personalized optimization](../experience-decisioning/ranking/personalized-optimization-model.md) AI model. If you require lift measurement reporting, use the Personalized optimization model instead.
+>Currently the [Lift Measurement](../experience-decisioning/ranking/ai-model-observability.md#access-ai-model-details) report is only available for the [Personalized optimization](../experience-decisioning/ranking/personalized-optimization-model.md) AI model. If you require lift measurement reporting, use the Personalized optimization model instead.
 
 ### Conversion rate for holdout and model driven traffic {#conversion-rate}
 
@@ -202,7 +202,7 @@ Key metrics displayed include:
 >
 >The **[!UICONTROL Conversion rate for Holdout and Model Driven traffic]** graph becomes available only when an [AI model](../experience-decisioning/ranking/ai-models.md) is incorporated into the campaign. <!--[Learn more](../experience-decisioning/ranking/ranking-formulas.md)-->
 
-![](assets/cja-decisioning-conversion.png)
+![Line chart of conversion rate over time for Holdout and Model Driven traffic](assets/cja-decisioning-conversion.png)
 
 The **[!UICONTROL Conversion rate for Holdout and Model Driven traffic]** graph shows the conversion rate over time for two types of traffic: 
 
@@ -213,3 +213,5 @@ The **[!UICONTROL Conversion rate for Holdout and Model Driven traffic]** graph 
 >[!CAUTION]
 >
 >When using an AI model incorporated into a [ranking formula](../experience-decisioning/ranking/ranking-formulas.md), data are not reflected in the Conversion rate report.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-campaign-global-report-cja-code.md}}

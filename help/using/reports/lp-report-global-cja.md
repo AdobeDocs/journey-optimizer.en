@@ -52,13 +52,13 @@ The **Landing Page** report offers valuable insights into user behavior, engagem
 
 To access your reports, select **[!UICONTROL Report]** from the advanced menu of your selected landing page.
 
-![](assets/cja-lp.png)
+![Report option in the advanced menu of a landing page](assets/cja-lp.png)
 
 To learn more about Customer Journey Analytics workspace and how to filter and analyze data, refer to [this page](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/home).
 
 ## Landing page Conversion rate {#lp-conversion}
 
-![](assets/cja-lp-conversion-rate.png)
+![Landing Page Conversion Rate KPI in the Landing page report](assets/cja-lp-conversion-rate.png)
 
 The **[!UICONTROL Landing page Conversion rate]** KPI enables you to assess the effectiveness of your landing page based on the number of visits and interactions.
 
@@ -66,7 +66,7 @@ The **[!UICONTROL Landing page Conversion rate]** KPI enables you to assess the 
 
 ## Landing page Bounce rate {#lp-bounce-rate}
 
-![](assets/cja-lp-bounce-rate.png)
+![Landing Page Bounce Rate KPI in the Landing page report](assets/cja-lp-bounce-rate.png)
 
 The **[!UICONTROL Landing page Bounce rate]** KPI provides information on profiles that viewed your landing page without interacting or clicking on any elements.
 
@@ -74,7 +74,7 @@ The **[!UICONTROL Landing page Bounce rate]** KPI provides information on profil
 
 ## Landing page Views {#lp-views}
 
-![](assets/cja-lp-views.png)
+![Landing Page Views KPI in the Landing page report](assets/cja-lp-views.png)
 
 The **[!UICONTROL Landing page Views]** KPI allows you to see the impact of your landing page.
 
@@ -82,7 +82,7 @@ The **[!UICONTROL Landing page Views]** KPI allows you to see the impact of your
 
 ## Unique landing page views {#lp-unique-views}
 
-![](assets/cja-lp-unique-views.png)
+![Unique Landing Page Views KPI in the Landing page report](assets/cja-lp-unique-views.png)
 
 The **[!UICONTROL Unique Landing page Views]** KPI allows you to measure the impact of your landing page by excluding multiple views from the same profile.
 
@@ -90,9 +90,9 @@ The **[!UICONTROL Unique Landing page Views]** KPI allows you to measure the imp
 
 ## Landing page performance over time {#lp-performance-overtime}
 
-![](assets/cja-lp-performance-overtime.png)
+![Landing Page Performance Over Time line chart of views and conversions](assets/cja-lp-performance-overtime.png)
 
-The **[!UICONTROL Landing page performance over time]** graph measures your landing pages success and impact on your targeted audience.
+The **[!UICONTROL Landing page performance over time]** graph measures your landing pages' success and impact on your targeted audience.
 
 * **[!UICONTROL Landing page Views]**: Total number of visits to your landing page coming from journeys and external sources, including multiple visits of one profile.
 
@@ -100,9 +100,9 @@ The **[!UICONTROL Landing page performance over time]** graph measures your land
 
 ## Landing page performance {#lp-performance}
 
-![](assets/cja-lp-performance.png)
+![Landing Page Performance table with key metrics per landing page](assets/cja-lp-performance.png)
 
-The **[!UICONTROL Landing page performance]** table serve as a comprehensive dashboard, offering a detailed breakdown of key metrics related to your landing page.
+The **[!UICONTROL Landing page performance]** table serves as a comprehensive dashboard, offering a detailed breakdown of key metrics related to your landing page.
 
 * **[!UICONTROL Landing page Conversion rate]**: Number of persons who interacted with the landing page, e.g. subscribed to a form, in relation to the total number of visits.
 
@@ -144,4 +144,6 @@ The **[!UICONTROL Channel]** table displays the number of visits to your landing
 
 The **[!UICONTROL Top Clicked Links]** table provides insights into how visitors interact with the delivery, highlighting which links receive the most engagement and attention from your audience.
 
-* **[!UICONTROL Landing page Clicks]**: Number of times a content was clicked on in the landing page.
+* **[!UICONTROL Landing page Clicks]**: Number of times content was clicked on in the landing page.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-lp-report-global-cja.md}}

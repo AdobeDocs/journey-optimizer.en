@@ -59,7 +59,7 @@ Like [BCC](archiving-support.md#bcc-email), the CC field is meant to send a copy
 
 To enable the **[!UICONTROL CC email]** option, configure the CC field in the [email channel configuration](../email/email-settings.md).
 
-![](assets/email-config-cc.png)
+![Cc email section in the email channel configuration](assets/email-config-cc.png)
 
 You can specify any external address in correct format, except an email address defined on a subdomain delegated to Adobe. For example, if you delegated the *marketing.luma.com* subdomain to Adobe, any address like *abc@marketing.luma.com* is prohibited.
 
@@ -118,4 +118,6 @@ If you [edit an email configuration](channel-surfaces.md#edit-channel-surface) a
 
 >[!CAUTION]
 >
->Do not click the unsubscribe link in the emails sent to the CC address as you will immediately unsubscribe the **To** recipient of email.
+>Do not click the unsubscribe link in the emails sent to the CC address as you will immediately unsubscribe the **To** recipient of the email.
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-cc-email-field.md}}

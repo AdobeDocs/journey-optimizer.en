@@ -53,7 +53,7 @@ You can either apply your changes to the email body, to a structure component or
 
 Select any element in your email and click the **[!UICONTROL Styles]** tab. All the styling options for the selected element are displayed in the right pane.
 
-![](assets/email_designer_styles.png)
+![Styles tab for a Text component in the Email Designer](assets/email_designer_styles.png)
 
 For example, if you select a text component:
 
@@ -63,7 +63,7 @@ For example, if you select a text component:
 
 If you are using a default [content template](use-email-templates.md) or if you applied a theme to your email, you can only adjust a few style settings to match the selected theme. [Learn more on themes](apply-email-themes.md)
 
-![](assets/email_designer_styles_theme.png)
+![Styles tab of a Text component with theme text styles](assets/email_designer_styles_theme.png)
 
 Follow the links below to discover how to adjust some of the specific style settings in your email.
 

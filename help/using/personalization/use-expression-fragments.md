@@ -49,7 +49,7 @@ topic_v2:
 
 When using the **personalization editor**, you can leverage all the expression fragments that have been created or saved to the current sandbox.
 
-A fragment is a reusable component that can be referenced across [!DNL Journey Optimizer] campaigns and journeys. This functionality allows to prebuild multiple custom content blocks that can be used by marketing users to quickly assemble contents in an improved design process. [Learn more on fragments](../content-management/fragments.md)
+A fragment is a reusable component that can be referenced across [!DNL Journey Optimizer] campaigns and journeys. This functionality allows you to prebuild multiple custom content blocks that can be used by marketing users to quickly assemble contents in an improved design process. [Learn more on fragments](../content-management/fragments.md)
 
 ➡️ [Learn how to manage, author and use fragments in this video](../content-management/fragments.md#video-fragments)
 
@@ -66,7 +66,7 @@ To add expression fragments to your content, follow the steps below.
     The list displays all the expression fragments that have been created or saved as fragments on the current sandbox. [Learn how to create fragments](../content-management/create-fragments.md)
     They are sorted by creation date: recently added expression fragments are shown first in the list.
 
-    ![](assets/expression-fragments-pane.png)
+    ![Fragments pane of the personalization editor listing expression fragments](assets/expression-fragments-pane.png)
 
     You can also refresh this list. 
     
@@ -80,21 +80,21 @@ To add expression fragments to your content, follow the steps below.
     >
     >You can also add expression fragments to the `<head>` section of an email or content template.
 
-    ![](assets/expression-fragment-add.png)
+    ![Add button next to an expression fragment and its inserted fragment ID](assets/expression-fragment-add.png)
 
     >[!CAUTION]
     >
-    >You can add any **Draft** or **Live** fragment to your content. However, you won't be able to activate your journey or campaign if a fragment with the **Draft** status is being used in it. At journey or campaign publication, draft fragments will show an error and you'll need to approve them to be able to publish.
+    >You can add any **Draft** or **Live** fragment to your content. However, you will not be able to activate your journey or campaign if a fragment with the **Draft** status is being used in it. At journey or campaign publication, draft fragments will show an error and you will need to approve them to be able to publish.
 
 1. Once the fragment ID has been added, if you open the corresponding expression fragment and [edit it](../content-management/manage-fragments.md#edit-fragments) from the interface, the changes are synchronized. They are automatically propagated to all draft or live journeys/campaigns containing that fragment ID.
 
 1. Click the **[!UICONTROL More actions]** button next to a fragment. From the contextual menu that opens, select **[!UICONTROL View fragment]** to get more information about that fragment. The **[!UICONTROL Fragment ID]** is also displayed and can be copied from here.
 
-    ![](assets/expression-fragment-view.png)
+    ![Fragment info pane opened with View fragment from the More actions menu](assets/expression-fragment-view.png)
 
 1. You can open the expression fragment in another window to edit its content and properties - either using the **[!UICONTROL Open fragment]** option in the contextual menu or from the **[!UICONTROL Fragment info]** pane. [Learn how to edit a fragment](../content-management/manage-fragments.md#edit-fragments)
 
-    ![](assets/expression-fragment-open.png)
+    ![Open draft version menu option and open control in the Fragment info pane](assets/expression-fragment-open.png)
 
 1. You can then customize and validate your content as usual using all the personalization and authoring capabilities of the [personalization editor](personalization-build-expressions.md).
 
@@ -116,25 +116,25 @@ This capability can for example be used to initialize tracking parameters of you
 
 The following use cases are possible:
 
-1. **Use an input variables in a fragment.**
+1. **Use input variables in a fragment.**
 
-    When a fragment is used in a campaign/journey action  content, it has the ability to leverage variables that were declared outside of the fragment. Below is an example: 
+    When a fragment is used in a campaign/journey action content, it has the ability to leverage variables that were declared outside of the fragment. Below is an example: 
 
-    ![](../personalization/assets/variable-in-a-fragment.png)
+    ![Variables declared in the content and the Hero block fragment that uses them](../personalization/assets/variable-in-a-fragment.png)
 
     We can see above the `utm_content` variable is declared in the campaign content. When the fragment **Hero block** is used, it will show a link to which the `utm_content` parameter value will be appended. The final result is: `https://luma.enablementadobe.com?utm_campaign= Product_launch&utm_content= start_shopping`.
     
-1. **Use an output variables from a fragment.**
+1. **Use output variables from a fragment.**
 
     Variables calculated or defined inside a fragment are available for use in your contents. In the following example, a fragment **F1** declares a set of variables:
 
-    ![](../personalization/assets/personalize-with-variables.png)
+    ![Fragment editor declaring the utm_campaign and utm_content variables](../personalization/assets/personalize-with-variables.png)
 
     In an email content, you can have the following personalization:
 
-    ![](../personalization/assets/use-fragment-variable.png)
+    ![Link using the utm_campaign and utm_content variables from the inserted fragment](../personalization/assets/use-fragment-variable.png)
 
-    The fragment F1 initializes the following variables: `utm_campaign`and `utm_content`. Then the link in the message content will have these parameters appended. The final result is: `https://luma.enablementadobe.com?utm_campaign= Product_launch&utm_content= start_shopping`.
+    The fragment F1 initializes the following variables: `utm_campaign` and `utm_content`. Then the link in the message content will have these parameters appended. The final result is: `https://luma.enablementadobe.com?utm_campaign= Product_launch&utm_content= start_shopping`.
 
 >[!NOTE]
 >
@@ -142,7 +142,7 @@ The following use cases are possible:
 
 ## Use expression fragments inside loops {#fragments-in-loops}
 
-When using expression fragments within `{{#each}}` loops, it's important to understand how variable scoping works. Expression fragments can access global variables defined in your message content, but they cannot receive loop-specific variables as parameters.
+When using expression fragments within `{{#each}}` loops, it is important to understand how variable scoping works. Expression fragments can access global variables defined in your message content, but they cannot receive loop-specific variables as parameters.
 
 ### Supported pattern: Use global variables {#global-variables-in-loops}
 
@@ -236,9 +236,9 @@ To customize the fields, follow these steps:
 
     In the example below, we are overriding the value of a variable whose ID is "sports" with the "yoga" value. This will display "yoga" in your fragment content everywhere the "sport" variable is referenced.
 
-    ![](../content-management/assets/fragment-expression-use.png)
+    ![Fragment syntax in the Subject line editor with the sport field set to yoga](../content-management/assets/fragment-expression-use.png)
 
-An example showing how to add editable fields into an expression fragments and override their values when creating an email is available in [this section](../content-management/customizable-fragments.md#example).
+An example showing how to add editable fields into an expression fragment and override their values when creating an email is available in [this section](../content-management/customizable-fragments.md#example).
 
 ## Use dynamic fragment resolution {#dynamic-resolution}
 
@@ -252,7 +252,7 @@ When adding a fragment ID to the personalization editor, the changes made to the
 
 However, you can also paste the content of an expression fragment into the editor. From the contextual menu, select **[!UICONTROL Paste fragment]** to insert that content.
 
-![](assets/expression-fragment-paste.png)
+![Paste fragment option in the fragment menu with the pasted content in the editor](assets/expression-fragment-paste.png)
 
 In that case, the inheritance from the original fragment is broken. The content of the fragment is copied into the editor, and the changes are not synchronized anymore.
 

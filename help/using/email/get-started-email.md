@@ -54,9 +54,11 @@ topic_v2:
 
 Use [!DNL Journey Optimizer] to send email messages to your customers. You can create, personalize, and preview messages in the Email Designer.
 
+For an overview of the parts of an email, see [Email content model](get-started-email-design.md#email-content-model).
+
 Email deliveries can be created:
 
-* In a **Journey**: once you added an **[!UICONTROL Email]** activity to your journey, and defined basic settings, use the **[!UICONTROL Actions: Email]** right pane to create the content for the message. [Learn how to create a journey](../building-journeys/journey-gs.md)
+* In a **Journey**: once you added an **[!UICONTROL Action]** activity with the **[!UICONTROL Email]** channel selected to your journey, and defined basic settings, use the **[!UICONTROL Actions: Email]** right pane to create the content for the message. [Learn how to create a journey](../building-journeys/journey-gs.md)
 
 * In a **Campaign**: once you created a campaign, select **[!UICONTROL Email]** as your action and define basic settings. Learn how to create [an action campaign](../campaigns/campaign-action.md#action-campaign-action) | [an API-triggered campaign](../campaigns/api-triggered-campaigns.md) | [an orchestrated campaign](../orchestrated/create-orchestrated-campaign.md#create)
 
@@ -65,12 +67,25 @@ Email deliveries can be created:
 >
 >If this is your first time creating an email, make sure the email channel has been configured. [Learn more](email-settings.md)
 
+## Email workflow {#email-workflow}
+
+Sending an email follows three steps:
+
+1. [Create the email](create-email.md): add an email action to a journey or campaign, then define its subject line and sender information.
+1. [Design the content](get-started-email-design.md): build the email body in the Email Designer.
+1. [Check and send](create-email.md#check-and-send-your-email): preview your content, then activate the journey or campaign to send the message.
+
+## Before you begin {#before-you-begin}
+
+* Configure the email channel: delegate your subdomains, create IP pools, and create an email channel configuration. [Learn more](get-started-email-config.md)
+* Choose the email type of the configuration: **Marketing** messages require user consent and must include an opt-out link, while **Transactional** messages are for non-commercial emails such as order confirmations. [Learn more about email types](email-settings.md#email-type) | [Learn more about opt-out](email-opt-out.md)
+
 <table style="table-layout:fixed"><tr style="border: 0;">
 <td>
 <a href="create-email.md">
 <img alt="Create" src="../assets/do-not-localize/email-create.jpeg">
 </a>
-<div><a href="create-email.md"><strong>Create an email</strong>
+<div><a href="create-email.md"><strong>Create an email</strong></a>
 </div>
 <p>
 </td>
@@ -107,7 +122,7 @@ Email deliveries can be created:
 <a href="../content-management/generative-full-content.md">
 <img alt="Generate Content" src="../assets/do-not-localize/email-generate.jpg">
 </a>
-<div><a href="../content-management/generative-full-content.md"><strong>Generate Content</strong>
+<div><a href="../content-management/generative-full-content.md"><strong>Generate Content</strong></a>
 </div>
 <p>
 </td>
@@ -147,3 +162,5 @@ Email deliveries can be created:
 * **[Email personalization and styling](get-started-email-style.md)** - Master styling techniques including custom CSS, alignment, padding, and dark mode support.
 * **[Track and monitor emails](message-tracking.md)** - Learn how to track message opens, clicks, and manage URL tracking for performance analysis.
 * **[Email channel tutorials](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/channels/email-channel){target="_blank"}** - Explore step-by-step video tutorials on email features and best practices.
+
+{{$include /help/_includes/do-not-localize/email/ai-augmented-get-started-email.md}}

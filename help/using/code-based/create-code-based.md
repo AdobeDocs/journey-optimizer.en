@@ -68,11 +68,11 @@ To add a **code-based experience** activity to a journey, follow these steps:
 
 1. Select **[!UICONTROL Code-based experience]** as the action type.
 
-   ![](assets/code-based-activity-journey.png)
+   ![Code-based experience action on the journey canvas with its configuration pane](assets/code-based-activity-journey.png)
 
     >[!NOTE]
     >
-    >As **Code-based experience** is an inbound experience activity, it comes with a 3-days **Wait** activity. [Learn more](../building-journeys/wait-activity.md#auto-wait-node)
+    >As **Code-based experience** is an inbound experience activity, it comes with a 3-day **Wait** activity. [Learn more](../building-journeys/wait-activity.md#auto-wait-node)
 
 1. Enter a **[!UICONTROL Label]** to identify your action in the journey canvas.
 
@@ -80,7 +80,7 @@ To add a **code-based experience** activity to a journey, follow these steps:
 
 1. You are directed to the **[!UICONTROL Actions]** tab. From there, select or create the code-based experience configuration to use. [Learn more](code-based-configuration.md)
 
-    ![](assets/code-based-activity-config.png)
+    ![Actions tab with the Code-based experience configuration field](assets/code-based-activity-config.png)
 
     >[!NOTE]
     >
@@ -90,7 +90,7 @@ To add a **code-based experience** activity to a journey, follow these steps:
 
     You can also use an existing content template as a basis for your code content. Note that the templates available to choose are scoped to either HTML or JSON based on the channel configuration that has been chosen beforehand. [Learn how to use content templates](../content-management/use-content-templates.md)
 
-1. You can add one or more inbound actions to your code-based experience by clicking the **[!UICONTROL Add action]** button. [Learn more](../building-journeys/journey-action.md#multi-action)
+1. You can add one or more inbound actions to your code-based experience by clicking the **[!UICONTROL Add action]** button. [Learn more](../delivery/multiple-inbound-actions.md)
 
 1. Go back to the journey canvas. If necessary, complete your journey flow by dragging and dropping additional actions or events. [Learn more](../building-journeys/about-journey-activities.md)
 
@@ -114,7 +114,7 @@ To start building your **code-based experience** through a campaign, follow the 
 
 1. Select or create the code-based experience configuration to use. [Learn more](code-based-configuration.md)
 
-    ![](assets/code-based-campaign-surface.png)
+    ![Action section of a campaign with the Code-based experience configuration field](assets/code-based-campaign-surface.png)
 
     >[!NOTE]
     >
@@ -144,7 +144,7 @@ To edit the content of your code-based experience, follow the steps below.
 
 1. From the journey activity or the campaign edition screen, select **[!UICONTROL Edit code]**.
 
-    ![](assets/code-based-campaign-edit-code.png)
+    ![Edit code button in the Code-based experience pane of a campaign](assets/code-based-campaign-edit-code.png)
 
     >[!NOTE]
     >
@@ -154,7 +154,7 @@ To edit the content of your code-based experience, follow the steps below.
 
 1. You can switch the authoring mode from HTML to JSON, and vice versa.
 
-    ![](assets/code-based-campaign-code-editor.png)
+    ![Mode drop-down in the personalization editor for switching between HTML and JSON](assets/code-based-campaign-code-editor.png)
 
     >[!CAUTION]
     >
@@ -164,17 +164,19 @@ To edit the content of your code-based experience, follow the steps below.
 
 1. You can add HTML or JSON expression fragments if needed. [Learn how](../personalization/use-expression-fragments.md)
 
-    You can also save part of your code content as fragment. [Learn how](../content-management/fragments.md#visual-expression)
+    You can also save part of your code content as a fragment. [Learn how](../content-management/fragments.md#visual-expression)
 
 1. With code-based experiences, you can use the Decisioning feature. Select the **[!UICONTROL Decision policy]** icon from the left bar and click **[!UICONTROL Add decision policy]**. [Learn more](../experience-decisioning/create-decision.md#create-decision)
 
-    ![](assets/code-based-campaign-create-decision.png)
+    ![Decision policy section of the code editor with the Add decision policy button](assets/code-based-campaign-create-decision.png)
 
     <!--![](../experience-decisioning/assets/decision-code-based-create.png)-->
 
     From the journey or campaign edition screen, you can also directly add a decision policy without opening the personalization editor. Use the dedicated icon on the right rail to display the **[!UICONTROL Decisioning]** section.
 
-    <!--![](assets/code-based-campaign-show-decisioning.png)-->
+    ![Decisioning section displayed in the right rail of a code-based experience campaign.](assets/code-based-campaign-show-decisioning.png)
+
+    If a decision policy is already associated with your code-based experience, for example through a content template, the **[!UICONTROL Decisioning]** section displays it. You can then change or edit it from there, without opening the code editor. [Learn more](code-based-form-fields.md#edit-form-fields)
 
     The detailed steps to create a decision policy are presented in [this section](../experience-decisioning/create-decision.md#create-decision).
 
@@ -187,3 +189,5 @@ Now as soon as your developer makes an API or SDK call to fetch content for the 
 The video below shows how to create a code-based experience campaign, configure its properties, test, and publish it.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3428868/?quality=12&learn=on)
+
+{{$include /help/_includes/do-not-localize/code-based/ai-augmented-create-code-based.md}}

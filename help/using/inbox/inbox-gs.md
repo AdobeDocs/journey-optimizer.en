@@ -38,14 +38,14 @@ level_v2:
 
 >[!ENDSHADEBOX]
 
-Inbox delivers persistent, low-friction messages in one place inside your mobile app or website. In-app and push can disappear after a swipe or tap; Inbox keeps messages available so people can open, read, and act on them when it suits them.
+Inbox delivers persistent, low-friction messages in one place inside your mobile app or website. In-app and push can disappear after a swipe or tap; Inbox keeps messages available so people can open, read, and act on them when it suits them. Inbox is available on the web and in iOS and Android apps.
 
 Inbox builds on the Content Cards channel and adds:
 
 * **Persistent messaging**: Content stays in the inbox until you remove it or it expires, so users can return to it after closing a notification or leaving the app.
-* **Centralized location**: A single mailbox in your app or site for relevant marketing messages.
+* **Centralized location**: A single inbox in your app or site for relevant marketing messages.
 * **Flexible implementation**: Use the ready-made inbox container or tailor the experience in your own UI.
-* **Read-Status**: Messages can be marked as read or unread on the device where they're opened.
+* **Read status**: Messages can be marked as read or unread on the device where they're opened.
 
 ## Quick start guide
 
@@ -57,11 +57,11 @@ Follow these steps to configure and use Inbox:
 
 1. [Create your Inbox in Journey Optimizer](inbox-create.md)
 
-   Create a campaign that uses the **Content card** action and choose **Inbox** as the delivery location—scheduled from the UI or triggered by API.
+   Create a campaign and choose **Inbox**.
 
 1. [Design your Inbox](inbox-design.md)
 
-   Pick inbox templates and list or expanded layouts so messages match your brand and UX. 
+   Choose a list or carousel layout, and configure the unread and empty states, so messages match your brand and UX. 
 
 1. [Create your Content card and link it to your Inbox](../content-card/create-content-card.md)
 

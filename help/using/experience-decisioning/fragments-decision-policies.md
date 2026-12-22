@@ -66,6 +66,8 @@ Simply copy-paste the code block below into the decision policy code. Replace `v
 
 >[!TAB Follow the detailed steps]
 
+To reference and render a fragment in your decision policy content, follow these steps:
+
 1. Navigate to the **[!UICONTROL Helper functions]** and add the **Let** function `{% let variable = expression %} {{variable}}` to the code pane, where you can declare the variable for your fragment.
 
     ![Decision policy code editor showing the Let helper function added to the code pane.](assets/decision-let-function.png)
@@ -264,6 +266,8 @@ AEM Content Fragments may include image fields that reference assets stored in A
 
 >[!TAB Prepend the AEM publish domain]
 
+To build an asset URL by prepending your AEM publish domain, follow these steps:
+
 1. From your AEM instance URL, identify the author domain — for example, `author-p12345-e67890.adobeaemcloud.com`.
 
     ![AEM instance URL showing the author domain used to derive the publish domain.](assets/aem-fragment-author-domain.png)
@@ -277,6 +281,8 @@ AEM Content Fragments may include image fields that reference assets stored in A
 The image will now resolve to its full publish URL at delivery time.
 
 >[!TAB Store the publish URL in a text field]
+
+To store a published asset's URL in a Content Fragment text field, follow these steps:
 
 1. Open your Content Fragment in AEM.
 1. Go to the JSON preview and check the **References** section to locate the published asset URL.
@@ -300,3 +306,5 @@ This approach avoids manual URL construction and keeps the publish URL within th
 Learn how to use Adobe Experience Manager Content Fragments with Journey Optimizer Decisioning to personalize and optimize content.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3492215/?learn=on&enablevpops)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-fragments-decision-policies.md}}

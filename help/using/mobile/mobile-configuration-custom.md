@@ -92,11 +92,11 @@ To configure your custom provider, follow the steps below:
 >title="Authentication"
 >abstract="When enabled, only requests authenticated via Adobe IMS are accepted. Callers must include a valid OAuth token when sending data to this endpoint."
 
-To send Mobile message in Journey Optimizer using a custom provider not available out of the box by Adobe (e.g., Sinch, Infobip, Twilio), follow these steps:
+To send Mobile messages in Journey Optimizer using a custom provider not available out of the box by Adobe (e.g., Sinch, Infobip, Twilio), follow these steps:
 
 1. In the left rail, navigate to **[!UICONTROL Administration]** `>` **[!UICONTROL Channels]**, select the **[!UICONTROL API Credentials]** menu under **[!UICONTROL SMS settings]**, and click the **[!UICONTROL Create new API credentials]** button.
 
-    ![](assets/sms_byo_1.png)
+    ![API Credentials page with the Create API credential button](assets/sms_byo_1.png)
 
 1. Configure your SMS API credentials, as detailed below: 
 
@@ -112,9 +112,9 @@ To send Mobile message in Journey Optimizer using a custom provider not availabl
 
     * **[!UICONTROL Channel Type]**: Optional. Indicate which mobile channel this credential represents, i.e. SMS, RCS, or MMS.
 
-    * **[!UICONTROL Auth Type​]**: Select your authorization type and [complete the corresponding fields](#auth-options) based on the chosen authentication method.
+    * **[!UICONTROL Auth Type]**: Select your authorization type and [complete the corresponding fields](#auth-options) based on the chosen authentication method.
 
-        ![](assets/sms-byop.png)
+        ![API credential details for a custom SMS provider](assets/sms-byop.png)
 
 1. Enable the **[!UICONTROL mTLS support]** option, which ensures that both the client and server authenticate each other before establishing a secure connection.
 
@@ -130,7 +130,7 @@ To send Mobile message in Journey Optimizer using a custom provider not availabl
 
     The **Content-Type** and **Charset** header fields are set by default and cannot be deleted, though you can edit the default **Content-Type** value. You can add up to 10 custom header parameters.
 
-    ![](assets/sms_byo_2.png)
+    ![Header parameters section with the Add new parameter button](assets/sms_byo_2.png)
 
 1. Add your **[!UICONTROL Provider Payload]** to validate and customize your request payloads. 
    
@@ -139,8 +139,6 @@ To send Mobile message in Journey Optimizer using a custom provider not availabl
     >[!NOTE]
     >
     >When configuring a custom SMS provider with Basic or Bearer authentication, you must include the `authOption` parameter in the JSON payload. In addition, the **Provider Payload** must reference the template variables `{{fromNumber}}`, `{{toNumber}}`, and `{{message}}`.
-    >
-    >The **Provider Payload** also supports Adobe Journey Optimizer [personalization helper functions](../personalization/functions/string.md), including [`encode64`](../personalization/functions/string.md#encode64).
 
 1. Select **[!UICONTROL Use custom dataset for inbound]** to route this credential's inbound SMS to a pre-created dataset you choose from the dropdown. [Learn more about using a custom dataset for inbound keywords](custom-dataset-inbound-keywords.md)
 
@@ -153,15 +151,15 @@ To send Mobile message in Journey Optimizer using a custom provider not availabl
     >
     >The schema and dataset must be enabled for Profile.
 
-1. Click **[!UICONTROL Submit]** when you finished the configuration of your API credentials.
+1. Click **[!UICONTROL Submit]** when you have finished the configuration of your API credentials.
 
-1. In the **[!UICONTROL API Credentials]** menu,  click the ![bin icon](assets/do-not-localize/Smock_Delete_18_N.svg) to delete your API credentials.
+1. In the **[!UICONTROL API Credentials]** menu, click the ![bin icon](assets/do-not-localize/Smock_Delete_18_N.svg) to delete your API credentials.
 
-    ![](assets/sms_byo_3.png)
+    ![Delete button next to a credential in the API Credentials list](assets/sms_byo_3.png)
 
 1. To modify existing credentials, locate the desired API credentials and click the **[!UICONTROL Edit]** option to make the necessary changes.
 
-    ![](assets/sms_byo_4.png)
+    ![Edit button on the API credential details page](assets/sms_byo_4.png)
 
 1. Click **[!UICONTROL Verify SMS connection]**, from your existing API credentials, to test and verify your SMS API credentials by sending a sample message to a designated device.
 
@@ -171,7 +169,7 @@ To send Mobile message in Journey Optimizer using a custom provider not availabl
     >
     >The message must be structured to align with the provider's payload format.
 
-    ![](assets/verify-connection.png)
+    ![Verify SMS Connection dialog for an API credential](assets/verify-connection.png)
 
 After creating and configuring your API credential, you now need to set up [the inbound settings for the Webhook](#webhook) for SMS messages. 
 
@@ -192,49 +190,53 @@ After creating and configuring your API credential, you now need to set up [the 
 
 Once your API credential is created, complete the fields required for API key authentication:
 
-* **[!UICONTROL Name]**​: Enter a name for your API key configuration.
+* **[!UICONTROL Name]**: Enter a name for your API key configuration.
 * **[!UICONTROL API Token]**​: Enter the API Token provided by your SMS provider.
 
-![](assets/sms-byop-api-key.png)
+![API credential details with Auth Type set to API Key](assets/sms-byop-api-key.png)
 
 >[!TAB MAC authentication]
 
 Once your API credential is created, complete the fields required for MAC authentication:
 
-* **[!UICONTROL Name]**​: Enter a name for your MAC authentication configuration.
+* **[!UICONTROL Name]**: Enter a name for your MAC authentication configuration.
 * **[!UICONTROL API Token]**​: Enter the API Token provided by your SMS provider.
 * **[!UICONTROL API Secret Key]**: Enter the API Secret Key provided by your SMS provider. This key is used to generate the MAC (Message Authentication Code) for secure communication.
 * **[!UICONTROL Mac Authorization Hash Format]**: Choose the hash format for the MAC authentication.
 
-![](assets/sms-byop-mac.png)
+![API credential details with Auth Type set to MAC Authentication](assets/sms-byop-mac.png)
 
 >[!TAB OAuth authentication]
 
 Once your API credential is created, complete the fields required for OAuth authentication:
 
-* **[!UICONTROL Name]**​: Enter a name for your OAuth authentication configuration.
+* **[!UICONTROL Name]**: Enter a name for your OAuth authentication configuration.
 
 * **[!UICONTROL API Token]**​: Enter the API Token provided by your SMS provider.
 
-* **[!UICONTROL OAuth URL]**​: Enter the URL for obtaining the OAuth token.
+* **[!UICONTROL OAuth URL]**: Enter the URL for obtaining the OAuth token.
 
-* **[!UICONTROL OAuth Body]**​: Provide the OAuth request body in JSON format, including parameters such as `grant_type`, `client_id`, and `client_secret`.
+* **[!UICONTROL OAuth Body]**: Provide the OAuth request body in JSON format, including parameters such as `grant_type`, `client_id`, and `client_secret`.
 
 Journey Optimizer refreshes OAuth tokens dynamically upon expiry for the custom SMS connector.
 
-![](assets/sms-byop-oauth.png)
+![API credential details with Auth Type set to OAuth Authentication](assets/sms-byop-oauth.png)
 
 >[!TAB JWT authentication]
 
 Once your API credential is created, complete the fields required for JWT authentication:
 
-* **[!UICONTROL Name]**​: Enter a name for your JWT authentication configuration.
+* **[!UICONTROL Name]**: Enter a name for your JWT authentication configuration.
 
-* **[!UICONTROL API Token]**​: Enter the API Token provided by your SMS provider.
+* **[!UICONTROL API Token]**: Enter the secret key used to sign the JWT. Journey Optimizer uses it as an HS256 (HMAC-SHA256) shared secret, so it must be at least 32 bytes.
 
-* **[!UICONTROL JWT Payload]**​: Enter the JSON payload containing the claims required for JWT, such as the issuer, subject, audience, and expiration.
+* **[!UICONTROL JWT Payload]**: Enter the JSON payload containing the claims required for JWT, such as the issuer, subject, audience, and expiration.
 
-![](assets/sms-byop-jwt.png)
+>[!NOTE]
+>
+>JWT authentication supports only the HS256 signing algorithm. RS256 and PEM private keys are not supported for signing. The PEM format applies only to mTLS client certificates.
+
+![API credential details with Auth Type set to JWT Authentication](assets/sms-byop-jwt.png)
 
 >[!ENDTABS]
 

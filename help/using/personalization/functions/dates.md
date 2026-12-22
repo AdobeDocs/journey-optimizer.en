@@ -893,3 +893,5 @@ The `diffInYears` function is used to return the difference between two dates in
 * Output: `5`
 
 +++
+
+{{$include /help/_includes/do-not-localize/personalization/ai-augmented-functions-dates.md}}

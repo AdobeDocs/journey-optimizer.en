@@ -51,7 +51,7 @@ topic_v2:
 >
 >RCS is not a HIPAA-Ready Service and must not be used to collect, store, or process any sensitive personal data, including permitted health data, e.g. personal health information, that your organization may otherwise be permitted to process in Journey Optimizer.
 
-You can design and send text (SMS), rich communication (RCS) and multimedia (MMS) messages with Adobe Journey Optimizer. You first need to add an Mobile message action in a journey or a campaign, and then define the content of the Mobile message, as detailed below. Adobe Journey Optimizer also offers capabilities to test your Mobile messages before sending, so that you can check the rendering, personalization attributes, and all other settings. 
+You can design and send text (SMS), rich communication (RCS) and multimedia (MMS) messages with Adobe Journey Optimizer. You first need to add a Mobile message action in a journey or a campaign, and then define the content of the Mobile message, as detailed below. Adobe Journey Optimizer also offers capabilities to test your Mobile messages before sending, so that you can check the rendering, personalization attributes, and all other settings. 
 
 In accordance with the industry standards and regulations, all SMS/RCS/MMS marketing messages must contain a way for the recipients to easily unsubscribe. To do this, SMS recipients can reply with opt-in and opt-out keywords. [Learn how to manage opt-out](../privacy/opt-out.md#opt-out-decision-management)
 
@@ -69,6 +69,8 @@ Browse the tabs below to learn how to add a Mobile message in a campaign or a jo
 
 >[!TAB Add a Mobile message to a Journey]
 
+To add a mobile message to a journey, follow these steps:
+
 1. Open your journey then drag and drop an **[!UICONTROL Action]** activity from the **[!UICONTROL Actions]** section of the palette. Learn more about the [Action activity](../building-journeys/journey-action.md).
 
     >[!IMPORTANT]
@@ -77,7 +79,7 @@ Browse the tabs below to learn how to add a Mobile message in a campaign or a jo
 
 1. Select **[!UICONTROL Mobile message]** as the action type and click **[!UICONTROL Add]**.  
 
-    ![](assets/sms_create_1.png)
+    ![Select action type dialog with Mobile message selected](assets/sms_create_1.png)
 
 1. Enter a **[!UICONTROL Label]** to identify your action in the journey canvas.
 
@@ -85,7 +87,7 @@ Browse the tabs below to learn how to add a Mobile message in a campaign or a jo
 
 1. You are directed to the **[!UICONTROL Actions]** tab. From there, select or create the Mobile message configuration to use. [Learn more](mobile-configuration.md)
 
-    ![](assets/sms_create_2.png)
+    ![Mobile message channel configuration field in the Actions tab](assets/sms_create_2.png)
 
 1. Additionally, you can apply capping rules to your Mobile message action by selecting a rule set in the **[!UICONTROL Business rules]** drop-down list. [Learn more](../conflict-prioritization/channel-capping.md)
 
@@ -97,9 +99,11 @@ For more information on how to create, configure and publish a journey, refer to
 
 >[!TAB Add a Mobile message to a Campaign]
 
+To create a campaign that sends a mobile message, follow these steps:
+
 1. Access the **[!UICONTROL Campaigns]** menu, then click **[!UICONTROL Create campaign]**.
 
-1. Select the type of campaign that you want to execute
+1. Select the type of campaign that you want to execute.
 
     * **Scheduled - Marketing**: execute the campaign immediately or on a specified date. Scheduled campaigns are aimed at sending marketing messages. They are configured and executed from the user interface.
 
@@ -111,7 +115,7 @@ For more information on how to create, configure and publish a journey, refer to
 
     Learn more about Mobile message configuration on [this page](mobile-configuration.md).
 
-    ![](assets/sms_create_3.png)
+    ![Actions tab of a campaign with a Mobile message action added](assets/sms_create_3.png)
 
 1. Click **[!UICONTROL Create experiment]** to start configuring your content experiment and create treatments to measure their performance and identify the best option for your target audience. [Learn more](../content-management/content-experiment.md)
 
@@ -130,7 +134,7 @@ For more information on how to create, configure and publish a journey, refer to
     * Weekly
     * Month
     
-You can now start designing the content of your Mobile message from the **[!UICONTROL Edit content]** button, as detailed below. [Learn more](design-mobile.md)
+You can now access the **[!UICONTROL Content]** tab to start designing your Mobile message. [Learn more](design-mobile.md)
 
 For more information on how to create, configure and activate a campaign, refer to [this page](../campaigns/get-started-with-campaigns.md).
 

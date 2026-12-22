@@ -36,7 +36,7 @@ level_v2:
 
 [!DNL Journey Optimizer] includes automated technical validation directly in the Email Designer, helping you catch HTML and CSS issues before sending.
 
-Results are surfaced as errors, warnings, or informational notices in the authoring panel, with contextual details and one-click fixes where available, so issues can be resolved without leaving the Email Designer.
+Results are surfaced as errors, warnings, or informational notices in the Content check pane, with contextual details and one-click fixes where available, so issues can be resolved without leaving the Email Designer.
 
 ## Access content checks {#access-content-checks}
 
@@ -46,7 +46,7 @@ Content checks are always available in the Email Designer. To view them, click t
 
 >[!NOTE]
 >
->Checks are automatically run against the current state of your email and after each edit. [Learn more](#recalculation)
+>Most checks are recalculated automatically each time you edit your email. Some, such as CSS size, need a save to refresh. [Learn more](#recalculation)
 
 Checks are surfaced with three severity levels:
 
@@ -62,9 +62,9 @@ When no issues are detected, the pane displays **No issues detected** and the co
 
 Depending on the issue, you can view more context, apply a one-click fix, or save your email to refresh a check result.
 
-* For some detected issue, you can click the **[!UICONTROL Show details]** button to see more context. Click **[!UICONTROL Hide details]** to collapse.
+* For some detected issues, you can click the **[!UICONTROL Show details]** button to see more context. Click **[!UICONTROL Hide details]** to collapse.
     ![Content check pane in the Email Designer with details](assets/content-check-details.png){width="80%"}
-* Similary, you can click the **[!UICONTROL Show fix]** button and apply a one-click fix where available. If the fix cannot be applied automatically, a messsage is displayed and you must manually solve the issue.
+* Similarly, you can click the **[!UICONTROL Show fix]** button and apply a one-click fix where available. If the fix cannot be applied automatically, a message is displayed and you must manually solve the issue.
     ![Content check pane in the Email Designer with Apply fix button](assets/content-check-fix.png){width="80%"}
 
 ### Recalculation of checks {#recalculation}

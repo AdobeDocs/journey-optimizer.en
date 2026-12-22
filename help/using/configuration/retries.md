@@ -65,7 +65,7 @@ For example:
 
 * You send an email on Monday with a retry time period set to 24 hours. The `emma.jones@mail.com` address fails to be delivered. The email is retried up to three times, and stops retrying upon reaching the 24-hour retry period.
 
-* You send another email on Wednesday. The `emma.jones@mail.com`, that already has a three-error count, is also targeted, and again fails to be delivered - twice. Two more errors are accounted for.
+* You send another email on Wednesday. The `emma.jones@mail.com` address, which already has a three-error count, is also targeted, and again fails to be delivered - twice. Two more errors are accounted for.
 
 Provided no other delivery was attempted and successful between those two emails, the `emma.jones@mail.com` address is added to the suppression list given the cumulative impact of 3 + 2 errors.
 
@@ -85,11 +85,11 @@ In case the default value of 5 does not suit your needs, you can modify the erro
 
 1. Select the **[!UICONTROL Edit suppression rules]** button.
 
-    ![](assets/suppression-list-edit-retries.png)
+    ![Edit suppression rules button on the Suppression List page](assets/suppression-list-edit-retries.png)
 
 1. Edit the allowed number of consecutive soft bounces according to your needs.
 
-    ![](assets/suppression-list-edit-soft-bounces.png)
+    ![Number of soft bounces field in the Edit suppression rules page](assets/suppression-list-edit-soft-bounces.png)
 
     You must enter an integer value between 1 and 20, meaning that the minimum number of retries is 1 and the maximum number is 20.
 
@@ -113,3 +113,4 @@ For example, you may set the retry period to 24 hours for a transactional email 
 
 Learn how to adjust the email retry parameters when creating a channel configuration in [this section](../email/email-settings.md#email-retry).
 
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-retries.md}}

@@ -13,6 +13,12 @@ product_v2:
 
 Adobe Journey Optimizer’s Email Designer includes powerful styling tools to help you create visually engaging and responsive emails. You can customize layouts, adjust alignment and spacing, personalize backgrounds, and fine-tune the appearance of individual content blocks. These capabilities give you precise control over design, allowing you to craft polished emails that reflect your brand and resonate with your audience.
 
+>[!NOTE]
+>
+>This section covers advanced style customization. If you are new to email design, start with [Start creating content](start-creating-content-landing-page.md) and [Design your content](add-content-landing-page.md).
+
+You can apply style changes to the email body, to a structure component or to a content component. [Learn more](../using/email/get-started-email-style.md)
+
 ## Edit style features
 
 :::: landing-cards-container

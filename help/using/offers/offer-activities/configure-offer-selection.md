@@ -39,9 +39,11 @@ level_v2:
 ---
 # Configure offers selection in decisions {#offers-selection-in-decisions}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers offer selection in decisions for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Create selection strategies](../../experience-decisioning/selection-strategies.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
 If several offers are eligible for a given placement, you can choose the method that will select the best offer for each profile when configuring a decision. You can rank offers by:
 
@@ -49,13 +51,13 @@ If several offers are eligible for a given placement, you can choose the method 
 * Ranking formula
 * [AI ranking](#use-ranking-strategy)
 
-![](../assets/offer-rank-by.png)
+![Edit offer decision screen with the Ranking method drop-down open](../assets/offer-rank-by.png)
 
 ## Offer priority {#offer-priority}
 
 By default, when several offers are eligible for a given placement in a decision, the offers with the highest **priority** will be delivered to the customers first.
 
-![](../assets/offer-priority.png)
+![Add constraints step of a new personalized offer with the Priority field](../assets/offer-priority.png)
 
 Offers' priority scores are assigned when creating an offer. Learn how to create a personalized offer in [this section](../offer-library/creating-personalized-offers.md).
 
@@ -77,13 +79,13 @@ Once a formula has been created, you can assign it to a placement in a decision.
 
 1. Select **[!UICONTROL Formula]** as the ranking method, then click **[!UICONTROL Add ranking]**.
 
-    ![](../assets/offer-activity-ranking.png)
+    ![Evaluation criteria of a decision scope with Formula as the Ranking method](../assets/offer-activity-ranking.png)
 
 1. Select the desired formula, then click **[!UICONTROL Select]**.
 
-    ![](../assets/ranking-selection.png)
+    ![Select ranking formula dialog with a formula selected](../assets/ranking-selection.png)
 
-The ranking formula is now associated to the placement.
+The ranking formula is now associated with the placement.
 
 If multiple offers are eligible to be presented in this placement, the decision will use the selected formula to calculate which offer to deliver first.
 
@@ -93,7 +95,7 @@ If multiple offers are eligible to be presented in this placement, the decision 
 
 You can also use a trained model system that automatically ranks offers to display for a given profile by selecting an AI model. Learn how to create an AI model in [this section](../ranking/create-ranking-strategies.md).
 
-Once an AI model has been created, you can assign it to a placement in a decision. To do this this, follow the steps below:
+Once an AI model has been created, you can assign it to a placement in a decision. To do this, follow the steps below:
 
 1. Create a decision or edit an existing one. See [Create decisions](../offer-activities/create-offer-activities.md).
 
@@ -103,13 +105,14 @@ Once an AI model has been created, you can assign it to a placement in a decisio
 
 1. Choose to rank offers by **[!UICONTROL AI ranking]** from the drop-down list, and click **[!UICONTROL Add ranking]**.
 
-    ![](../assets/ranking-selection-ai-ranking.png)
+    ![Evaluation criteria of a decision scope with AI ranking as the Ranking method](../assets/ranking-selection-ai-ranking.png)
 
 1. Select the AI model that you created. All the details of the model are displayed.
 
-    ![](../assets/ranking-selection-ai-ranking-selected.png)
+    ![Select ranking strategy dialog with a strategy selected](../assets/ranking-selection-ai-ranking-selected.png)
 
 1. Click **[!UICONTROL Select]**. The AI model is now associated with the placement.
 
 If multiple offers are eligible, the trained model system will determine which offer should be presented first for a given placement.
 
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-activities-configure-offer-selection.md}}

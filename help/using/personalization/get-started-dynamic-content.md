@@ -48,7 +48,7 @@ Dynamic content allows you to adapt the content of your messages based on **cond
 
 Conditional rules can be leveraged into the Email Designer and the personalization editor to **create dynamic content** which will adapt to the profiles targeted in your messages. 
 
-![](assets/conditions-overview.png)
+![From building conditional rules to creating dynamic content in the Email Designer](assets/conditions-overview.png)
 
 * [Learn how to work with conditional rules](create-conditions.md)
 * [Learn how to create dynamic content](dynamic-content.md)

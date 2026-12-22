@@ -54,7 +54,7 @@ topic_v2:
 
 You can access your Code-based journey report by clicking the **[!UICONTROL View report]** button within your journey. [Learn more](report-gs-cja.md)
 
-![](assets/report-access-jo.png)
+![View report button in the journey top bar](assets/report-access-jo.png)
 
 >[!ENDSHADEBOX]
 
@@ -64,7 +64,7 @@ You can access your Code-based journey report by clicking the **[!UICONTROL View
 
 ## Display & click {#impressions-code}
 
-![](assets/code-based-display.png)
+![Display & Click graphs in the Code-based journey report](assets/code-based-display.png)
 
 The **[!UICONTROL Display & Click]** graphs present a detailed analysis of your profiles' engagement with your code-based experiences, offering valuable insights into how profiles interact with your content.
 
@@ -82,9 +82,9 @@ The **[!UICONTROL Display & Click]** graphs present a detailed analysis of your 
 
 ## Tracking data {#track-data-code}
 
-![](assets/code-based-tracking-data.png)
+![Tracking data table in the journey report](assets/code-based-tracking-data.png)
 
-The **[!UICONTROL Tracking data]** table offers a detailed snapshot of profile activity tied to your Code-based experiences, providing essential insights into engagement and experiences effectiveness.
+The **[!UICONTROL Tracking data]** table offers a detailed snapshot of profile activity tied to your Code-based experiences, providing essential insights into engagement and experience effectiveness.
 
 +++ Learn more about Tracking data metrics
 
@@ -117,3 +117,5 @@ The **[!UICONTROL Tracked link labels]** table offers a comprehensive overview o
 * **[!UICONTROL Unique displays]**: Number of times the experience was opened, multiple interactions of one profile are not taken into account.
 
 +++
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-journey-global-report-cja-code.md}}

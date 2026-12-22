@@ -80,11 +80,13 @@ In this scenario, a profile has entered the inbound action in the journey, but e
 
 ### Pre-checks {#pre-checks}
 
-1. **Journey Inbound dataset is enabled for profile ingestion**
+Before debugging missing inbound content, verify the following dataset and identity prerequisites:
+
+* **Journey Inbound dataset is enabled for profile ingestion**
 
     The inbound action uses the **Journey Inbound** dataset for the profile updates during execution. Ensure that the dataset is enabled for Profiles in the current sandbox. [Learn more on datasets](../data/get-started-datasets.md)
 
-2. **'joai' identity defined in platform identities**
+* **'joai' identity defined in platform identities**
 
     The inbound action uses the **joai** namespace in the profile `segmentMembership` for activating the profile for the inbound step. Ensure it has been defined in Platform Identities for the sandbox. Learn more on [Experience Platform Identity Service](https://experienceleague.adobe.com/en/docs/experience-platform/identity/home){target="_blank"}
 
@@ -101,6 +103,8 @@ Start by checking if the device/client is getting the expected content.
 >[!BEGINTABS]
 
 >[!TAB In-app channel]
+
+To check whether the device received the in-app content, follow these steps:
 
 1. Go to the [Assurance](https://experienceleague.adobe.com/en/docs/experience-platform/assurance/tutorials/using-assurance){target="_blank"} session and select the **[!UICONTROL In-App Messaging]** section from the left panel.
 

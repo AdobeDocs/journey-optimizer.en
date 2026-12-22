@@ -142,6 +142,8 @@ Build each phase as a separate journey in Journey Optimizer, then use **[!UICONT
 
 ## Configuring the Jump activity {#jump-configure}
 
+To send profiles from an origin journey to a destination journey, follow these steps:
+
 1. Design your **origin journey**.
 
    ![Jump activity in journey palette for transitioning between journeys](assets/jump1.png)

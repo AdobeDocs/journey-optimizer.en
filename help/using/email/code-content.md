@@ -45,11 +45,13 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
+<!-- **When to use this approach:** When you need full control over markup and have HTML skills. You stay in the code editor and cannot switch to the visual editor. Compare all methods on the [Start creating content](../../rp_landing_pages/start-creating-content-landing-page.md#choose-method) page. -->
+
 **[!UICONTROL Code your own]** lets you write or paste raw HTML to build email content directly in the [!DNL Journey Optimizer] Email Designer. Use this mode when you need full control over markup or when importing existing HTML.
 
 You must have HTML skills, and once you choose this mode, you stay in the code editor—you cannot switch to the visual editor.
 
-➡️ [Discover this feature in video](#video)
+With **[!UICONTROL Code your own]**, the plain text version of your email is not generated automatically. You must manage it manually. [Learn more about the text version of an email](text-version-email.md)
 
 >[!NOTE]
 >
@@ -61,13 +63,17 @@ To create or edit email content using the code editor, follow these steps.
 
 1. From the [Email Designer](get-started-email-design.md) home page, select **[!UICONTROL Code your own]**.
 
-    ![](assets/code-your-own.png)
+    ![Create your email screen with the Code your own option](assets/code-your-own.png)
 
 1. Enter or paste your raw HTML code. 
 
+    >[!NOTE]
+    >
+    >Unlike when you design your email from scratch, the code editor does not offer a **[!UICONTROL Preheader]** field. To define a preheader, add the preheader text directly in your HTML code. [Learn more about email metadata](email-metadata.md)
+
 1. Use the left pane to leverage [!DNL Journey Optimizer] personalization capabilities. [Learn more](../personalization/personalize.md)
 
-    ![](assets/code-editor.png)
+    ![Code editor with the personalization pane on the left](assets/code-editor.png)
 
     >[!NOTE]
     >
@@ -75,7 +81,7 @@ To create or edit email content using the code editor, follow these steps.
 
 1. If you want to clear your email content and start your email from a new design, select **[!UICONTROL Change your design]** from the options menu.
     
-    ![](assets/code-editor-change-design.png)
+    ![Change your design option in the code editor options menu](assets/code-editor-change-design.png)
 
     >[!NOTE]
     >
@@ -83,11 +89,11 @@ To create or edit email content using the code editor, follow these steps.
 
 1. Click the **[!UICONTROL Preview]** button to check the message design and personalization using test profiles. [Learn more](../content-management/preview-test.md)
 
-    ![](assets/code-editor-preview.png)
+    ![Preview button in the code editor toolbar](assets/code-editor-preview.png)
 
 1. Once your code is ready, click **[!UICONTROL Save]** then go back to the message creation screen to finalize your message.
 
-    ![](assets/code-editor-save.png)
+    ![Back arrow at the top left of the code editor](assets/code-editor-save.png)
 
 >[!CAUTION]
 >

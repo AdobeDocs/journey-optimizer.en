@@ -50,7 +50,7 @@ This capability provides a simplified experience for marketing users while allow
 
 ## Understand the form field syntax {#form-field-syntax}
 
-To make portions of an HTML or an JSON code payload editable, you must use a specific syntax in the expression editor. This involves declaring a **variable** with a default value that users can override after applying the content template to their code-based experience.
+To make portions of an HTML or a JSON code payload editable, you must use a specific syntax in the expression editor. This involves declaring a **variable** with a default value that users can override after applying the content template to their code-based experience.
 
 For example, suppose you want to create a content template to apply it to your code-based experiences, and allow users to customize a specific color used in different locations, such as frames or buttons' background colors.
 
@@ -85,7 +85,7 @@ To make some of your JSON or HTML code editable, start by creating a code-based 
 
 1. To define an editable form field<!--To declare the variable you want users to edit-->, navigate to the **[!UICONTROL Helper functions]** menu in the left navigation pane and add the **inline** attribute. The syntax to declare and call the variable is automatically added in your content.
     
-    ![](assets/cbe-template-helper-inline.png){width="85%"}
+    ![Inline helper function in the Helper functions pane of the code editor](assets/cbe-template-helper-inline.png){width="85%"}
 
 1. Replace `"name"` with a unique ID to identify the editable field. For example, enter "imgURL".
 
@@ -97,7 +97,7 @@ To make some of your JSON or HTML code editable, start by creating a code-based 
 
     | Action | Parameter| Example |
     | ------- | ------- | ------- |
-    |Declare an editable field with a **default value**. When adding the template to your content, this default value will be used if you don't customize it.|Add the default value between the inline tags.|`{{#inline "editableFieldID"}}default_value{{/inline}}`|
+    |Declare an editable field with a **default value**. When adding the template to your content, this default value will be used if you do not customize it.|Add the default value between the inline tags.|`{{#inline "editableFieldID"}}default_value{{/inline}}`|
     |Define a **label** for the editable field. This label will display in the code editor when editing the template's fields.|`name="title"`|`{{#inline "editableFieldID" name="title"}}default_value{{/inline}}`|
 
     <!--
@@ -109,17 +109,17 @@ To make some of your JSON or HTML code editable, start by creating a code-based 
 
 1. Click **[!UICONTROL Preview form fields]** to check how the editable form fields will display in the code-based experiences applying this template.
 
-    ![](assets/cbe-template-form-field-preview.png){width="85%"}
+    ![Preview form fields dialog for the editable fields of a template](assets/cbe-template-form-field-preview.png){width="85%"}
 
 1. Use the `{{{name}}}` syntax in your code at every place where you want to display the value of the editable field. Replace `name` with the unique ID of the field defined earlier.
 
-    ![](assets/cbe-template-call-variable.png){width="85%"}
+    ![Code editor with an editable field declared and called by its unique ID](assets/cbe-template-call-variable.png){width="85%"}
 
 1. Proceed similarly to add other editable fields, wrapping each of them with the `{{#inline}}` and `{{/inline}}` tags.
 
 1. Edit the rest of your code as needed, including the IDs corresponding to the editable fields you defined. [Learn how](create-code-based.md#edit-code)
 
-    ![](assets/cbe-template-form-field-inline.png)
+    ![Code editor of a template with several editable fields declared and called](assets/cbe-template-form-field-inline.png)
 
 1. Save your template.
 
@@ -135,19 +135,19 @@ When creating a code-based experience content template, you can use a decision p
 
 1. Click the **[!UICONTROL Insert policy]** button. The code corresponding to the decision policy is added.
 
-    ![](assets/cbe-template-insert-policy.png)
+    ![Insert policy button in the Decision policy pane of the code editor](assets/cbe-template-insert-policy.png)
 
 1. After the `{{#each}}` tag, insert the code corresponding to the editable form field(s) that you want to add, using the **inline** syntax described [above](#add-editable-fields). Replace `"name"` with a unique ID to identify your editable field. In this example, use "title".
 
-    ![](assets/cbe-template-policy-inline.png){width="90%"}
+    ![Code editor with an inline editable field inside the decision policy code](assets/cbe-template-policy-inline.png){width="90%"}
 
 1. Click **[!UICONTROL Preview form fields]** to check how the editable form fields will display in the code-based experiences applying this template.
 
-    ![](assets/cbe-template-policy-preview.png){width="70%"}
+    ![Preview form fields dialog for a template using a decision policy](assets/cbe-template-policy-preview.png){width="70%"}
 
 1. Insert the rest of your code above the `{{/each}}` tag. Use the `{{{name}}}` syntax in your code at every place where you want to display the value of your editable field. In this example, replace `name` with "title".
 
-    ![](assets/cbe-template-policy-variable.png){width="85%"}
+    ![Code editor with the editable field called inside the decision policy code](assets/cbe-template-policy-variable.png){width="85%"}
 
 1. Save your template.
 
@@ -204,7 +204,7 @@ Below are a few examples of JSON and HTML templates, some of them including deci
 
 >[!NOTE]
 >
->Inline fields for which you want to use decisioning items need to be placed inside the decision policy block - between the `{{#each}}` and `{{/each}}`tags.
+>Inline fields for which you want to use decisioning items need to be placed inside the decision policy block - between the `{{#each}}` and `{{/each}}` tags.
 
 **HTML template:**
 
@@ -245,7 +245,7 @@ You will be able to easily edit the form fields from a code-based experience jou
 
 1. From the journey activity or the campaign edition screen, select the content template containing editable form fields. [Learn how to use content templates](../content-management/use-content-templates.md)
 
-    ![](assets/cbe-campaign-apply-template.png){width="60%"}
+    ![Content template menu with the Apply content template option](assets/cbe-campaign-apply-template.png){width="60%"}
 
     >[!CAUTION]
     >
@@ -253,23 +253,23 @@ You will be able to easily edit the form fields from a code-based experience jou
 
 1. The fields that were predefined in the selected content template are available on the right pane. <!--The code preview is displayed with the rest of the code.-->
 
-    ![](assets/cbe-campaign-form-fields.png)
+    ![Editable form fields section in the right pane of the campaign content screen](assets/cbe-campaign-form-fields.png)
 
 1. From the **[!UICONTROL Editable form fields]** section, you can:
 
     * Edit each value directly inside the editable fields, without opening the code editor.
 
-    ![](assets/cbe-campaign-form-fields-edit.png){width="60%"}
+    ![Editable form fields section with values edited directly in the fields](assets/cbe-campaign-form-fields-edit.png){width="60%"}
 
     * Click the personalization icon to edit each field using the [code editor](../personalization/personalization-build-expressions.md).
 
-    ![](assets/cbe-campaign-form-fields-edit-perso.png){width="70%"}
+    ![Edit personalization dialog opened from a form field personalization icon](assets/cbe-campaign-form-fields-edit-perso.png){width="70%"}
     
     >[!NOTE]
     >
     >In both cases, you can only edit one field at a time, and you cannot edit the rest of the code-based experience content.
 
-1. If a [decision policy was added](#decision-policy-in-form-fields) to the content template, it comes with all the attributes available in the [offers catalog schema](../experience-decisioning/catalogs.md). You can edit the decision item inline or using the expression editor.
+1. If a [decision policy was added](#decision-policy-in-form-fields) to the content template, it comes with all the attributes available in the [offers catalog schema](../experience-decisioning/catalogs.md). You can edit the decision item inline or using the expression editor. You can also change or edit the decision policy from the **[!UICONTROL Decisioning]** section in the right rail, without opening the code editor. [Learn more](create-code-based.md#edit-code)
 
 1. To edit the rest of the code, click the **[!UICONTROL Edit code]** button and update your full code-based experience content, including the editable form fields. [Learn more](create-code-based.md#edit-code)
 
@@ -278,3 +278,5 @@ You will be able to easily edit the form fields from a code-based experience jou
 Learn how to add editable fields to code-based experience channel content templates.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3463990/?learn=on&#x26;enablevpops)
+
+{{$include /help/_includes/do-not-localize/code-based/ai-augmented-code-based-form-fields.md}}

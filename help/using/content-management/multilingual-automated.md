@@ -75,7 +75,7 @@ Follow these steps to create multilingual content using automated translation:
 
 1. [Create language settings](#create-language-settings)
 
-1. [Create a multilingual content](#create-a-multilingual-campaign)
+1. [Create multilingual content](#create-a-multilingual-campaign)
 
 1. [Review your translation task (optional)](#review-translation-project)
 
@@ -95,13 +95,13 @@ Start your translation project by specifying the Target Locale, indicating the s
 
 1. From the **[!UICONTROL Translation]** menu under **[!UICONTROL Content management]**, click **[!UICONTROL Create project]** in the **[!UICONTROL Projects]** tab.
 
-    ![](assets/translation_project_1.png)
+    ![Create Project button in the Projects tab of the Translations page](assets/translation_project_1.png)
 
-1. Type-in a **[!UICONTROL Name]** and **[!UICONTROL Description]**.
+1. Type in a **[!UICONTROL Name]** and **[!UICONTROL Description]**.
 
 1. Select the **[!UICONTROL Source locale]**.
 
-    ![](assets/translation_project_2.png)
+    ![Source Locale field on the New Translation Project page](assets/translation_project_2.png)
 
 1. Choose if you want to enable the following options:
 
@@ -112,7 +112,7 @@ Start your translation project by specifying the Target Locale, indicating the s
 
     If a **[!UICONTROL Locale]** is missing, you can manually create it beforehand from the **[!UICONTROL Translation]** menu or by API. Refer to [Create a new Locale](#create-locale).
 
-    ![](assets/translation_project_3.png)
+    ![Add a locale button in the Target Locales section of a new translation project](assets/translation_project_3.png)
 
 1. Select from the list your **[!UICONTROL Target locale(s)]** and choose which **[!UICONTROL Translation provider]** you want to use for each locale.
 
@@ -124,11 +124,11 @@ Start your translation project by specifying the Target Locale, indicating the s
     >
     ></br>The Translation Provider holds ownership of the translated content's quality.
 
-1. Click **[!UICONTROL Add a locale]** when you finished linking your Target locale with the correct Translation provider. Then, click **[!UICONTROL Save]**. 
+1. Click **[!UICONTROL Add a locale]** when you have finished linking your Target locale with the correct Translation provider. Then, click **[!UICONTROL Save]**. 
 
     Note that if a provider is greyed out for a target locale, it indicates that the provider does not support that particular locale. 
 
-    ![](assets/translation_project_4.png)
+    ![Add a locale dialog with a target locale and a translation provider selected](assets/translation_project_4.png)
 
 1. Click **[!UICONTROL Save]** when your translation project is configured.
 
@@ -152,9 +152,9 @@ In this section, you can set your different locales for managing your multilingu
 
 1. In the **[!UICONTROL Language settings]** menu, click **[!UICONTROL Create language settings]**.
 
-    ![](assets/language_settings_1.png)
+    ![Create language setting button on the Language settings page](assets/language_settings_1.png)
 
-1. Type-in the name of your **[!UICONTROL Language settings]** and choose **[!UICONTROL Translation project]**.
+1. Type in the name of your **[!UICONTROL Language settings]** and choose **[!UICONTROL Translation project]**.
 
 1. From the **[!UICONTROL Translation project]** field, click **[!UICONTROL Edit]** and choose your previously created **[!UICONTROL Translation project]**. 
     
@@ -164,7 +164,7 @@ In this section, you can set your different locales for managing your multilingu
 
     Note that if no fallback option is selected, the campaign or journey will not be sent.
 
-    ![](assets/language_settings_2.png)
+    ![Fallback preferences section with the locale drop-down open](assets/language_settings_2.png)
 
 1. Choose your sending preference from the following options:
 
@@ -173,11 +173,11 @@ In this section, you can set your different locales for managing your multilingu
 
 1. If you select **[!UICONTROL Select profile language preference attributes]**, choose the relevant attribute from the **[!UICONTROL Profile language preference attributes]** menu to look up profile language information.
 
-    ![](assets/multilingual-settings-3.png)
+    ![Profile language preference attribute dialog with Preferred language selected](assets/multilingual-settings-3.png)
 
 1. If you select **[!UICONTROL Create custom conditional rules]**, select the locale for which you want to create conditions. Then, build rules based on factors like user location, language preferences, or other contextual elements.
 
-    ![](assets/language_settings_3.png)
+    ![Add conditions button for a locale in the Custom conditional settings](assets/language_settings_3.png)
 
 1. Start creating conditions by adding an attribute, event, or audience to define your target group.
 
@@ -185,7 +185,7 @@ In this section, you can set your different locales for managing your multilingu
     >
     >Contextual data is available exclusively for Web, In-App, Code-based Experience and Content cards channels. If used for Email, Mobile message, Push notification or Direct mail channels, without additional attributes, the campaign or journey will be sent in the language of the first option on the list.
 
-    ![](assets/multilingual-settings-6.png)
+    ![Add conditions dialog with a Preferred language condition](assets/multilingual-settings-6.png)
 
     +++Prerequisites to use contextual events in your conditions
 
@@ -201,7 +201,7 @@ In this section, you can set your different locales for managing your multilingu
 
     1. In the rule's **[!UICONTROL IF]** section, add an event configured as below:
 
-        ![](assets/multilingual-experience-events-rule-if.png)
+        ![Event Configuration for the AEP Request Event in the IF section of a rule](assets/multilingual-experience-events-rule-if.png)
 
         * Choose the **[!UICONTROL Extension]** you are working with.
         * In the **[!UICONTROL Event type]** field, select "AEP Request Event".
@@ -210,7 +210,7 @@ In this section, you can set your different locales for managing your multilingu
 
     1. In the rule's **[!UICONTROL THEN]** section, add an action configured as below:
 
-        ![](assets/multilingual-experience-events-rule-then.png)
+        ![Action Configuration with the Attach Data action in the THEN section of a rule](assets/multilingual-experience-events-rule-then.png)
 
         * Choose the **[!UICONTROL Extension]** you are working with.
         * In the **[!UICONTROL Action Type]** field, select "Attach Data".
@@ -249,7 +249,7 @@ Note that after setting up your language preferences, you will no longer have th
 1. Select your **[!UICONTROL Locales dictionary]** and add as many as needed.
 -->
 
-## Create a multilingual content {#create-multilingual-campaign}
+## Create multilingual content {#create-multilingual-campaign}
 
 >[!AVAILABILITY]
 >
@@ -263,25 +263,25 @@ Once you have set up your Translation project and Language settings, you are rea
 
 1. Click **[!UICONTROL Add languages]**.  [Learn more](#create-language-settings)
 
-    ![](assets/multilingual-campaign-automated-1.png)
+    ![Add languages button in the campaign email configuration screen](assets/multilingual-campaign-automated-1.png)
 
 1. Select your previously created **[!UICONTROL Language settings]**.
 
-    ![](assets/multilingual-campaign-automated-2.png)
+    ![Language settings dialog with a Translation project setting selected](assets/multilingual-campaign-automated-2.png)
 
 1. Now that your Locales are imported, click **[!UICONTROL Send to translate]** to forward your content to the previously selected Translation provider.
 
-    ![](assets/multilingual-campaign-automated-3.png)
+    ![Send to translation button in the Languages panel of the campaign](assets/multilingual-campaign-automated-3.png)
 
 1. After your content is sent for translation, it is no longer editable. To make changes to the original content, click the lock icon.
 
     Note that if you wish to make any alterations to this content, you will need to create a new translation project and resend it for translation.
 
-    ![](assets/multilingual-campaign-automated-4.png)
+    ![Lock icon next to the Translation in progress status in the Languages panel](assets/multilingual-campaign-automated-4.png)
 
 1. Click **[!UICONTROL Open translation]** to access your Translation project and review it.
 
-    ![](assets/multilingual-campaign-automated-5.png)
+    ![Open translation button next to the Translation in progress status](assets/multilingual-campaign-automated-5.png)
     
 1. In this page, follow the status of your translation project:
 
@@ -293,17 +293,17 @@ Once you have set up your Translation project and Language settings, you are rea
 
         If you selected the **[!UICONTROL Enable review worflow]** in your **[!UICONTROL Translation project]**, you can review the translation directly in Journey Optimizer after completion by your selected Translation provider. [Learn more](#review-translation-project)
 
-    * **[!UICONTROL Reviewed]**: Translation has been approved and ready to be pusblished and sent to the campaign.
+    * **[!UICONTROL Reviewed]**: Translation has been approved and ready to be published and sent to the campaign.
 
     * **[!UICONTROL Ready to publish]**: Machine translation has been completed and can now be sent to your campaign.
 
     * **[!UICONTROL Completed]**: Translation is now available in your campaign.
 
-    ![](assets/multilingual-campaign-automated-6.png)
+    ![Translation project task list with the status of each translation task](assets/multilingual-campaign-automated-6.png)
 
 1. Once your translation is completed, your multilingual content is ready to be sent.
 
-    ![](assets/translation_review_9.png)
+    ![Translation complete status in the Languages panel of the campaign](assets/translation_review_9.png)
 
 1. Click **[!UICONTROL Review to activate]** to display a summary of the campaign.
 
@@ -311,7 +311,7 @@ Once you have set up your Translation project and Language settings, you are rea
 
 1. Browse through your multilingual content to see the rendering in each language.
 
-    ![](assets/multilingual-campaign-automated-7.png)
+    ![Review to activate page with arrows to browse the content of each language](assets/multilingual-campaign-automated-7.png)
 
 1. Check that your campaign is correctly configured, then click **[!UICONTROL Activate]**.
 
@@ -332,15 +332,15 @@ If you selected Insourcing when configuring your Language settings, you can tran
 
 1. From your **[!UICONTROL Translation project]**, access the **[!UICONTROL More actions]** menu and select **[!UICONTROL Insourcing]**.
 
-    ![](assets/inhouse-translation-1.png)
+    ![More actions menu with the Insourcing option for a translation task](assets/inhouse-translation-1.png)
 
 1. You can export your CSV file for translation using external translation software. Alternatively, you can import the CSV file back into your translation project by clicking the **[!UICONTROL Import CSV]** button.
 
-    ![](assets/inhouse-translation-3.png)
+    ![Export csv and Import CSV buttons in the top bar of a translation task](assets/inhouse-translation-3.png)
 
 1. Click **[!UICONTROL Edit]** to add your translation content.
 
-    ![](assets/inhouse-translation-2.png)
+    ![Edit button for a translation string in the translation task](assets/inhouse-translation-2.png)
 
 1. If you are ready to publish the translated text, click **[!UICONTROL Finalize]**. 
 
@@ -364,19 +364,19 @@ Note that if this option is disabled, once the translation is finished by your p
 
     From the **[!UICONTROL More actions]** menu, click **[!UICONTROL Review]**.
 
-    ![](assets/translation_review_1.png)
+    ![More actions menu with the Review option for a translation task](assets/translation_review_1.png)
 
-1. From the Review window, browse through your translated content and accept or reject each translation strings. 
+1. From the Review window, browse through your translated content and accept or reject each translation string. 
 
-    ![](assets/translation_review_3.png)
+    ![Review window listing each translation string with accept and reject buttons](assets/translation_review_3.png)
 
 1. Click **[!UICONTROL Edit]** to change content of your translation string.
 
-    ![](assets/translation_review_2.png)
+    ![Edit button for a translation string in the Review window](assets/translation_review_2.png)
 
 1. Enter your updated translation and click **[!UICONTROL Confirm]** when finished.
 
-    ![](assets/translation_review_4.png)
+    ![Modify translation dialog for entering an updated translation](assets/translation_review_4.png)
 
 1. You can also choose to **[!UICONTROL Reject all]** or **[!UICONTROL Approve all]** directly. 
 
@@ -386,21 +386,21 @@ Note that if this option is disabled, once the translation is finished by your p
 
 1. If you are ready to publish the translated text, click **[!UICONTROL Finalize]**. 
 
-    ![](assets/translation_review_5.png)
+    ![Finalize button in the Review window of a translation task](assets/translation_review_5.png)
 
-1. From your **[!UICONTROL Translation project]**, select one of your project to access more details. If you rejected the translation, you can choose to send it back to translation.
+1. From your **[!UICONTROL Translation project]**, select one of your projects to access more details. If you rejected the translation, you can choose to send it back to translation.
 
-    ![](assets/translation_review_6.png)
+    ![Task summary panel with the Re-translation section for rejected locales](assets/translation_review_6.png)
 
 1. Once your **[!UICONTROL Translation project]** status is set to Reviewed, you can send it to your Campaign. 
 
     From the **[!UICONTROL More actions]** menu, click **[!UICONTROL Publish]**.
 
-    ![](assets/translation_review_7.png)
+    ![More actions menu with the Publish option for a reviewed translation task](assets/translation_review_7.png)
 
 1. In your Campaign, check that your translation status has changed to **[!UICONTROL Translation complete]**. You can now send your multilingual content, refer to step 10 in [this section](#create-multilingual-campaign).
 
-    ![](assets/translation_review_9.png)
+    ![Translation complete status in the Languages panel of the campaign](assets/translation_review_9.png)
 
 If multilingual content returns an error code, see [Multilingual content errors](multilingual-errors.md).
 
@@ -411,3 +411,5 @@ If multilingual content returns an error code, see [Multilingual content errors]
 1. From your delivery action, click Edit content.
 1. Click Add languages.
 -->
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-multilingual-automated.md}}

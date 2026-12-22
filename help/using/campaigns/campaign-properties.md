@@ -43,11 +43,11 @@ To create an Action campaign and define its properties, follow these steps:
 
 1. Click the **[!UICONTROL Create campaign]** button and select the **[!UICONTROL Scheduled - Marketing]** campaign type.
 
-    ![](assets/create-campaign-modal.png)
+    ![Create your campaign dialog with Scheduled - Marketing selected](assets/create-campaign-modal.png)
  
 1. In the **[!UICONTROL Properties]** tab, enter a name and a description for your campaign.
 
-    ![](assets/create-campaign-properties.png)
+    ![Properties tab for entering the name and description of a campaign](assets/create-campaign-properties.png)
 
 1. Use the **Tags** field to assign Adobe Experience Platform Unified Tags to your campaign. This allows you to easily classify them and improve search from the campaigns list. [Learn how to work with tags](../start/search-filter-categorize.md#tags).
 

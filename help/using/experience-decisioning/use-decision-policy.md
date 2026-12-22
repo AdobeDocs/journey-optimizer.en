@@ -58,11 +58,13 @@ Once you've added a decision policy to your content, you can use attributes from
 
 >[!TAB Code-based Experience]
 
+To use a decision policy in your code-based experience, follow these steps:
+
 1. Open the **Personalization Editor** and navigate to **[!UICONTROL Decision policy]**.
 
 2. Select **[!UICONTROL Insert policy]** to add the decision policy code.  
 
-   ![](assets/decision-code-based-add-decision.png)
+   ![Insert policy button in the Decision policy panel of the code-based experience editor](assets/decision-code-based-add-decision.png)
 
 >[!NOTE]
 >
@@ -70,11 +72,13 @@ Once you've added a decision policy to your content, you can use attributes from
 
 >[!TAB Email]
 
+To use a decision policy in your email content, follow these steps:
+
 1. Open the **Personalization Editor** and navigate to **[!UICONTROL Decision policies]**.
 
 2. Select **[!UICONTROL Insert syntax]** to add the code for your decision policy.
 
-   ![](assets/decision-policy-add.png)
+   ![Insert syntax button in the Edit Personalization dialog of the Email Designer](assets/decision-policy-add.png)
 
    >[!NOTE]
    >
@@ -82,7 +86,7 @@ Once you've added a decision policy to your content, you can use attributes from
 
 3. If no placement has been assigned yet to the component, select one from the list and click **[!UICONTROL Assign]**.
 
-   ![](assets/decision-policy-placement.png)
+   ![Select a placement to build syntax dialog](assets/decision-policy-placement.png)
 
    >[!NOTE]
    >
@@ -100,25 +104,31 @@ You can also insert the decision policy code when using the **[!UICONTROL Code y
 
 >[!TAB Mobile message]
 
+To use a decision policy in your mobile message, follow these steps:
+
 1. Open the **Personalization Editor** and navigate to **[!UICONTROL Decision policies]**.
 
 2. Select **[!UICONTROL Insert syntax]** to add the code for your decision policy.
 
-   ![](assets/decision-policy-add-sms-insert-syntax.png)
+   ![Insert syntax button in the Message personalization editor](assets/decision-policy-add-sms-insert-syntax.png)
 
 >[!TAB Push]
 
+To use a decision policy in your push notification, follow these steps:
+
 1. Open the **Personalization Editor** and navigate to **[!UICONTROL Decision policies]**.
 
 2. Select **[!UICONTROL Insert syntax]** to add the code for your decision policy.
 
-   ![](assets/decision-policy-add-push-insert-syntax.png)
+   ![Insert syntax button in the Body personalization editor](assets/decision-policy-add-push-insert-syntax.png)
 
 >[!IMPORTANT]
 >
 >Experience Decisioning with push notifications requires a specific version of the Mobile SDK. Before implementing this feature, check the [release notes](https://developer.adobe.com/client-sdks/home/release-notes){target="_blank"} to identify the required version and ensure you have upgraded accordingly. You can also view all available SDK versions for your platform in [this section](https://developer.adobe.com/client-sdks/home/current-sdk-versions){target="_blank"}.
 
 >[!TAB Web]
+
+To use a decision policy in your web experience, follow these steps:
 
 1. Open your web campaign or journey and navigate to the **web visual editor**.
 
@@ -134,6 +144,8 @@ You can also insert the decision policy code when using the **[!UICONTROL Code y
 
 >[!TAB Custom channel]
 
+To use a decision policy in your custom channel payload, follow these steps:
+
 1. Open the payload editor by clicking **[!UICONTROL Edit code]**, then open the **Personalization Editor** on the field you want to personalize.
 
 2. Navigate to **[!UICONTROL Decision policies]**.
@@ -142,11 +154,13 @@ You can also insert the decision policy code when using the **[!UICONTROL Code y
 
 >[!TAB Direct Mail]
 
+To use a decision policy in your direct mail extraction file, follow these steps:
+
 1. From the extraction file configuration, open the **Personalization Editor** (for example, in the **[!UICONTROL Data]** field of a column).
 
 2. Navigate to **[!UICONTROL Decision policies]** and select **[!UICONTROL Insert policy]** to add the code for your decision policy.
 
-   ![](assets/decision-policy-add-dm-syntax.png)
+   ![Insert policy button in the Data personalization editor](assets/decision-policy-add-dm-syntax.png)
 
 3. Use the returned decision item attributes as column data so that the selected offer information is included in the extraction file for each profile. 
 
@@ -169,7 +183,7 @@ Attributes are stored in the "Offers" [catalog schema](catalogs.md). They displa
 
 Decision item attributes and contextual attributes are not supported by default in [!DNL Journey Optimizer] fragments. However, you can use global variables instead, such as described below.
 
-![](assets/decision-code-based-decision-attributes.png)
+![Attribute folders in the Decision policy panel of the Edit code screen](assets/decision-code-based-decision-attributes.png)
 
 To add an attribute, click the **`+`** icon next to the attribute. You can add as many attributes as needed. You can also include other personalization attributes, such as profile data.
 
@@ -177,7 +191,7 @@ To add an attribute, click the **`+`** icon next to the attribute. You can add a
 
    +++See example
 
-   ![](assets/decision-code-based-wrap-code.png)
+   ![Edit code screen with decision item attributes in an each loop and square brackets](assets/decision-code-based-wrap-code.png)
 
    +++
 
@@ -185,7 +199,7 @@ To add an attribute, click the **`+`** icon next to the attribute. You can add a
 
    +++See example
 
-   ![](assets/decision-added-sms.png)
+   ![Message editor for an SMS offer with the decision policy syntax and a text line](assets/decision-added-sms.png)
 
    +++
 
@@ -215,34 +229,36 @@ You can also access each decision policy's technical details and copy them to th
 
 +++ To access decision policy details and technical information, follow the steps below.
 
+To inspect the decision policies associated with a campaign, follow these steps:
+
 1. Open the campaign summary by clicking **[!UICONTROL Review to activate]** during [configuration](../campaigns/review-activate-campaign.md#action-campaign-review), or by opening a campaign from the **[!UICONTROL Campaigns]** list.
 
 1. In the **[!UICONTROL Decision policies]** section, all the policies used in the campaign are listed.
 
-    ![](assets/campaign-summary-decision-policies.png)
+    ![Decision policies section of the campaign summary page](assets/campaign-summary-decision-policies.png)
 
 1. Select a decision policy or click **[!UICONTROL View all]**. You can review the details for each policy, including:
 
     * The strategies used in the decision policy
     * The number of items to return
-    * The collection, ranking method et eligibility rules used for each selection strategy
+    * The collection, ranking method and eligibility rules used for each selection strategy
     * The fallback offer used if no decision item is eligible
 
-    ![](assets/campaign-decision-policy-details.png)
+    ![Decision policy details page with selection strategies and fallback items](assets/campaign-decision-policy-details.png)
 
 1. Click a collection to display all the decision items that it contains.
     
 1. Click a decision item to access its details and edit it if needed - it opens in a new browser tab. Alternatively, click **[!UICONTROL View item]** to display decision items that are not in a collection.
 
-    ![](assets/campaign-decision-policy-collection.png)
+    ![Side panel listing the approved decision items of a collection](assets/campaign-decision-policy-collection.png)
 
 1. You can also view information about the ranking methods and eligibility rules used for each selection strategy.
 
-    ![](assets/campaign-decision-policy-eligibility.png){width="80%"}
+    ![Side panel showing the PQL expression of an eligibility rule](assets/campaign-decision-policy-eligibility.png){width="80%"}
 
 1. Back in the campaign summary, you can also select a decision policy from the **[!UICONTROL Actions]** section and click the **Information** icon to access the decision policy's technical details.
 
-    ![](assets/campaign-decision-policy-information.png)
+    ![Decision policy details pop-up with the JSON representation of the policy](assets/campaign-decision-policy-information.png)
 
 1. Click the **Copy to clipboard** icon to copy a JSON representation of the decision policy to the clipboard.
 
@@ -254,4 +270,12 @@ You can also access each decision policy's technical details and copy them to th
 
 To see how your decisions are performing, you can view out-of-the-box decisioning metrics in the campaign or journey report, or build custom Customer Journey Analytics dashboards to measure performance and gain insights into how your decision policies and offers are delivered and engaged with. [Learn more about Decisioning reporting](cja-reporting.md).
 
-![](../reports/assets/cja-decisioning-item-performance.png)
+![Decision Item Performance table in Customer Journey Analytics](../reports/assets/cja-decisioning-item-performance.png)
+
+## How-to video {#video}
+
+Learn how to use Decisioning to personalize your web page within the web visual editor.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3496300/?learn=on&enablevpops)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-use-decision-policy.md}}

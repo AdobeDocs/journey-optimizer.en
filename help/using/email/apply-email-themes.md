@@ -48,6 +48,8 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
+<!-- **When to use this approach:** To apply reusable, brand-consistent styling to your emails and fragments. Compare all methods on the [Start creating content](../../rp_landing_pages/start-creating-content-landing-page.md#choose-method) page. -->
+
 >[!CONTEXTUALHELP]
 >id="ajo_use_theme"
 >title="Apply a theme to your email"
@@ -61,11 +63,13 @@ With themes, non-technical users have the ability to create reusable content tha
 
 This feature empowers marketers to leverage visually appealing, brand-consistent emails faster and with less effort, while providing advanced customization options for unique design needs.
 
+To compare fragments, templates, and themes, see [Choose between fragments, templates, and themes](fragments-templates-themes.md).
+
 ## Guardrails and limitations {#themes-guardrails}
 
 * When creating an email from scratch, you can choose to start building your content using a theme to quickly apply a specific styling that fits your brand and design.
 
-   If you choose the Manual Styling mode, you won't be able to apply any themes unless you reset your email.
+   If you choose the Manual Styling mode, you will not be able to apply any themes unless you reset your email.
 
 * [Fragments](../content-management/fragments.md) are not cross-compatible between the Use Themes and Manual Styling modes.
 
@@ -73,7 +77,7 @@ This feature empowers marketers to leverage visually appealing, brand-consistent
 
    * To leverage a [fragment](../content-management/fragments.md) in a themed content, this fragment must have been created itself using themes. [Learn more](#leverage-themes-fragment)
 
-   * When using a fragment in email content, make sure you are applying a theme that you have defined for this fragment. Failing to do so may cause display issues, especially in Outlook 2021 and previous versions. [Learn more](#leverage-themes-fragment)
+   * When using a fragment in email content, make sure you are applying a theme that you have defined for this fragment. If the theme does not match, the fragment insertion is blocked. [Learn more](#leverage-themes-fragment)
 
 * If using a content created in HTML, you will be in [compatibility mode](existing-content.md) and you cannot directly apply themes to this content.
 
@@ -189,7 +193,7 @@ To apply default or custom styling themes to a content template or an email, fol
 
       >[!CAUTION]
       >
-      >If you choose the Manual Styling mode, you won't be able to apply any themes unless you reset your design.
+      >If you choose the Manual Styling mode, you will not be able to apply any themes unless you reset your design.
       >
       >To leverage a [fragment](../content-management/fragments.md) in a themed content, this fragment must have been created itself using themes. [Learn more](#leverage-themes-fragment)
 
@@ -243,17 +247,17 @@ You can switch themes at any time. The email content remains unchanged, but the 
 
 When a component is selected, you can unlock its style using the dedicated icon in the **[!UICONTROL Styles]** tab.
 
-![](assets/theme-unlock-style.png){width="90%"}
+![Unlock style icon in the Styles tab of a selected Text component](assets/theme-unlock-style.png){width="90%"}
 
 The selected theme is still applied to that component, but you can override its styling elements. If you change themes, the new theme is only applied to the styling elements that were not overridden.
 
 For example, if you unlock a text component, you can change the font color from black to red:
 
-![](assets/theme-unlock-style-ex-white.png){width="80%" align="center" zoomable="yes"}
+![Email with the Text component title in red under the Luma Fall theme](assets/theme-unlock-style-ex-white.png){width="80%" align="center" zoomable="yes"}
 
 If you change themes, the font color is still red for that component, but the background color for this component will change with the new theme:
 
-![](assets/theme-unlock-style-ex-colored.png){width="80%"}
+![Email with the Luma November Theme applied and the title still in red](assets/theme-unlock-style-ex-colored.png){width="80%"}
 
 ## Leverage themes in a fragment {#leverage-themes-fragment}
 
@@ -269,7 +273,7 @@ To create a fragment compatible with themes, follow the steps below.
 
       >[!CAUTION]
       >
-      >If you choose the Manual Styling mode, you won't be able to apply any themes unless you reset your fragment design.
+      >If you choose the Manual Styling mode, you will not be able to apply any themes unless you reset your fragment design.
 
 1. Once in the Email Designer, you can start building your fragment.
 

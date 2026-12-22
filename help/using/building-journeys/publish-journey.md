@@ -54,7 +54,7 @@ When you have finished configuring your journey, follow these steps before going
 
 The **[!UICONTROL Validate]** button in the journey header runs configuration checks across your journey, including every message. Run it when you are ready to publish, test, simulate, run a dry run, or request approval. Any errors and warnings appear in the Alerts panel. Basic checks related to journey activities run automatically while you build. Validation does not simulate the journey or replace testing.
 
-![](assets/validate-journey.png)
+![Validate button in the journey header](assets/validate-journey.png)
 
 Validation is available for journeys in **[!UICONTROL Draft]** status. It is not available in test, dry-run, or simulation mode, or while the journey is locked for approval.
 
@@ -75,7 +75,7 @@ To validate your journey, follow these steps:
 1. Wait for validation to finish. The journey is temporarily locked during the checks. You can resume editing when they finish.
 1. Review the errors and warnings in the Alerts panel.
 
-  ![](assets/validate-journey-alerts.png)
+  ![Error and warning details in the Alerts panel of the journey](assets/validate-journey-alerts.png)
 
   * **Errors** must be fixed before you publish or test the journey.
   * **Warnings** provide information about potential issues and do not prevent
@@ -195,7 +195,7 @@ The most common reason is that the journey contains validation errors — you ca
 
 **Can I edit a journey after it is published?**
 
-A published journey is in read-only mode. You can only change activity labels and descriptions, the journey's name, and the journey's description. For any other change, [create a new version](#journey-create-new-version) of the journey.
+A published journey is in read-only mode. You can only change activity labels and descriptions, the journey's name, and the journey's description. Renamed activities appear under the new name only in events recorded after the change. Events already recorded keep the previous name. For any other change, [create a new version](#journey-create-new-version) of the journey.
 
 **What happens to profiles already in the journey when I publish a new version?**
 

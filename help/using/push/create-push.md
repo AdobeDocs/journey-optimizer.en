@@ -64,7 +64,9 @@ To create a push notification, follow the steps below:
 
 >[!TAB Add a Push to a Journey]
 
-1. Open your journey then drag and drop an **[!UICONTROL Action]** activity from the **[!UICONTROL Actions]** section of the palette. Learn more about the [Action activity](../building-journeys/journey-action.md).
+To add a push notification to a journey, follow these steps:
+
+1. Open your journey then add an **[!UICONTROL Action]** activity. Learn more about the [Action activity](../building-journeys/journey-action.md).
 
     >[!IMPORTANT]
     >
@@ -72,7 +74,7 @@ To create a push notification, follow the steps below:
 
 1. Select **[!UICONTROL Push]** as the action type.
 
-    ![](assets/push_create_1.png)
+    ![Select action type dialog with Push selected](assets/push_create_1.png)
 
 1. Enter a **[!UICONTROL Label]** to identify your action in the journey canvas.
 
@@ -80,7 +82,7 @@ To create a push notification, follow the steps below:
 
 1. You are directed to the **[!UICONTROL Actions]** tab. From there, select or create the push configuration to use. [Learn more](push-configuration.md)
 
-    ![](assets/push_create_2.png)
+    ![Push notification channel configuration field in the journey action Actions tab](assets/push_create_2.png)
 
 1. Additionally:
 
@@ -104,9 +106,11 @@ For more information on how to create, configure and publish a journey, refer to
 
 >[!TAB Add a Push to a Campaign]
 
+To create a campaign that sends a push notification, follow these steps:
+
 1. Access the **[!UICONTROL Campaigns]** menu, then click **[!UICONTROL Create campaign]**.
 
-1. Select the type of campaign that you want to execute
+1. Select the type of campaign that you want to execute:
 
     * **Scheduled - Marketing**: execute the campaign immediately or on a specified date. Scheduled campaigns are aimed at sending marketing messages. They are configured and executed from the user interface.
 
@@ -122,11 +126,11 @@ For more information on how to create, configure and publish a journey, refer to
 
     Learn more about Push configuration for mobile on [this page](push-configuration.md) and for web on [this page](push-configuration-web.md).
 
-    ![](assets/push_create_3.png)
+    ![Push notification channel configuration field in the campaign Actions tab](assets/push_create_3.png)
 
 1. Click **[!UICONTROL Create experiment]** to start configuring your content experiment and create treatments to measure their performance and identify the best option for your target audience. [Learn more](../content-management/content-experiment.md)
 
-1. Campaigns are designed to be executed on a specific date or on a recurring frequency. Learn how to configure the **[!UICONTROL Schedule]** of your campaign in [this section](../campaigns/create-campaign.md#schedule). 
+1. From the **[!UICONTROL Schedule]** tab, Campaigns are designed to be executed on a specific date or on a recurring frequency. Learn how to configure the **[!UICONTROL Schedule]** of your campaign in [this section](../campaigns/create-campaign.md#schedule). 
 
 1. From the **[!UICONTROL Action triggers]** menu, choose the **[!UICONTROL Frequency]** of your push notification:
 
@@ -135,7 +139,7 @@ For more information on how to create, configure and publish a journey, refer to
     * Weekly
     * Monthly
 
-1. From the campaign configuration screen, click the **[!UICONTROL Edit content]** button to configure the push content. [Design a push notification](design-push.md)
+1. Access the **[!UICONTROL Content]** tab to start designing your push content. [Design a push notification](design-push.md)
 
 1. Once your message content has been defined, you can use test profiles or sample input data uploaded from a CSV / JSON file, or added manually to preview its content. [Learn how](send-push.md)
 
@@ -159,9 +163,9 @@ For more information on how to create, configure and activate a campaign, refer 
 >title="Rapid delivery mode"
 >abstract="Rapid delivery mode lets you perform high speed message sending on Push channel to an audience size of under 30M."
 
-Rapid delivery mode is a [!DNL Journey Optimizer] add-on that allows very fast push message sending in large volumes though campaigns.
+Rapid delivery mode is a [!DNL Journey Optimizer] add-on that allows very fast push message sending in large volumes through campaigns.
 
-Rapid delivery is used when delay in message delivery is business-critical, when you want to send an urgent push alert on mobile phones, for example a breaking news to users who have installed your news channel app.
+Rapid delivery is used when delay in message delivery is business-critical, when you want to send an urgent push alert on mobile phones, for example breaking news to users who have installed your news channel app.
 
 For more information on performances when using Rapid delivery mode, refer to [Adobe Journey Optimizer product description](https://helpx.adobe.com/legal/product-descriptions/adobe-journey-optimizer.html){target="_blank"}.
 
@@ -176,9 +180,11 @@ Rapid delivery messaging comes with the following requirements:
 
 ### Activate Rapid delivery mode
 
+To enable Rapid delivery mode for your push notification campaign, follow these steps:
+
 1. Create a push notification campaign and toggle on the **[!UICONTROL Rapid delivery]** option.
 
-    ![](assets/create-campaign-burst.png)
+    ![Rapid delivery mode toggle turned on in the campaign Actions tab](assets/create-campaign-burst.png)
 
 1. Configure the message content and select the audience to target. [Learn how to create a campaign](#create)
     

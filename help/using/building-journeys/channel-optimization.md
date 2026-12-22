@@ -49,6 +49,10 @@ Channel optimization lets you add multiple outbound channels (Email, Push, Mobil
 
 Instead of choosing one channel upfront or messaging customers across all channels at once, the system picks the highest-ranked channel each customer is opted into and falls back gracefully when that channel is unavailable.
 
+For example, an action that uses the **[!UICONTROL Manual priority]** method to try Email, then Push, then Mobile message sends each customer the message on the first channel that is available to them:
+
+![Example of three customers each receiving the message on the first channel available to them](assets/journey-channel-optimization-one-per-customer.png){width="70%" zoomable="yes"}
+
 ➡️ [Learn more about channel optimization in this video](#video)
 
 ## Guardrails and limitations {#limitations}
@@ -81,6 +85,8 @@ To add multiple outbound channels with channel optimization to a journey or a ca
 
 >[!TAB In a journey]
 
+To optimize channel selection in a journey, follow these steps:
+
 1. Start your journey with an [Event](general-events.md) or a [Read Audience](read-audience.md) activity.
 
 1. From the **[!UICONTROL Actions]** section of the palette, drag and drop an **[!UICONTROL Action]** activity into the canvas.
@@ -93,6 +99,8 @@ To add multiple outbound channels with channel optimization to a journey or a ca
 
 >[!TAB In a campaign]
 
+To optimize channel selection in a campaign, follow these steps:
+
 1. [Create an Action campaign](../campaigns/create-campaign.md) and navigate to the **[!UICONTROL Actions]** tab.
 
 1. Click the **[!UICONTROL Add action]** button and select an outbound channel (Email, Push, or Mobile message).
@@ -103,7 +111,7 @@ Once an outbound action is selected in the **[!UICONTROL Actions]** tab, continu
 
 1. Select a channel configuration and click **[!UICONTROL Add action]** to select another outbound channel.
 
-    ![Add another outbound channel to a journey action](assets/journey-channel-optimization-add-outbound-action.png){width="1000%"}
+    ![Add another outbound channel to a journey action](assets/journey-channel-optimization-add-outbound-action.png){width="100%"}
 
     >[!NOTE]
     >
@@ -126,15 +134,13 @@ Once an outbound action is selected in the **[!UICONTROL Actions]** tab, continu
 >[!CONTEXTUALHELP]
 >id="ajo_channel_optimization_method"
 >title="Define how channel selection works"
->abstract="Choose how Journey Optimizer selects the best channel for each customer: **Manual priority** — channels are tried in the order you define; Availability is determined by applying subscription preferences and marketing consent rules associated with the selected channel configurations, and all business rules (e.g. channel frequency capping) associated with the campaign or journey. **Customer profile attribute** — the channel matching the customer's declared preference in their profile is selected first. If no preference is found, manual priority is applied. **AI optimized** — a machine learning model scores each channel based on the customer's historical engagement, and the highest-scoring available channel is selected."
-
-<!--
-Previous content for contextual help: "The customer's first available channel, based on the selected prioritization method, is used for this action. Availability is determined by the customer's subscription preferences and marketing consent rules for the selected channel configurations, as well as any business rules — such as frequency capping — configured for the campaign or journey." TBC which to keep.
-
-Additional content for contextual help: For **Manual priority** and **Customer profile attribute** modes, Journey Optimizer falls back through your configured channel order when the top-ranked channel cannot be used. For **AI optimized**, it falls back to a random available channel."
--->
+>abstract="Choose how the best channel is selected for each customer: **Manual priority** — channels are tried in the order you define, based on consent, subscription preferences, and business rules. **Customer profile attribute** — the channel declared in the customer's profile is tried first, then manual priority applies. **AI optimized** — a machine learning model scores channels on past engagement and selects the highest-scoring available one."
 
 Channel optimization supports three modes, each using a different method to select the best channel for each customer at send time.
+
+Whichever method you choose, Journey Optimizer ranks the channels for each customer, checks the top-ranked channel, and falls back to the next one if it is not available:
+
+![How Journey Optimizer ranks the channels, checks the top one and falls back to the next](assets/journey-channel-optimization-selection-logic.png){width="70%" zoomable="yes"}
 
 ### Manual ranking {#manual-ranking}
 

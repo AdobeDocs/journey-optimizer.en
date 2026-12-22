@@ -56,7 +56,7 @@ By periodically exporting your data, you can ensure that you have a complete and
 
 You can export datasets to 6 cloud storage destinations which are accessible from the **[!UICONTROL Destinations]** menu, in the **[!UICONTROL Catalog]** tab.
 
-![](assets/dataset-export-setup.png)
+![Cloud storage destinations in the Destinations Catalog tab](assets/dataset-export-setup.png)
 
 Detailed information on each destination is available in Adobe Experience Platform documentation:
 
@@ -82,7 +82,7 @@ To export datasets, you need the [access control permissions](https://experience
 
 The main steps to export a dataset to a cloud storage location are as follows:
 
-![](assets/dataset-export-process.png)
+![Five-step process for exporting datasets to a cloud storage destination](assets/dataset-export-process.png)
 
 Detailed information on each step is available in [Adobe Experience Platform documentation](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/export-datasets.html){target="_blank"}.
 

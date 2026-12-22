@@ -55,11 +55,11 @@ Before configuring the Destinations channel in [!DNL Journey Optimizer], create 
 
     Only destinations available with the **[!UICONTROL People lists]** data type in Experience Platform can be used in Journey Optimizer. Currently, only the **Facebook Custom Audiences** destination is available.
 
-    ![](assets/destination-facebook.png)
+    ![Destinations catalog with the Facebook Custom Audiences destination card](assets/destination-facebook.png)
 
 1. Select the **[!UICONTROL People lists]** option from the filters pane to display the destinations available for use in Journey Optimizer and select **[!UICONTROL Configure new destination]** to begin creating the destination flow.
 
-    ![](assets/destination-activate.png)
+    ![Configure new destination button on the Activate destination screen](assets/destination-activate.png)
 
 1. The destination setup follows the same flow as the standard Facebook destination, but it does not include an **[!UICONTROL Audience]** step because the audience is supplied later by the Journey Optimizer journey or campaign.
 
@@ -75,7 +75,7 @@ Each Destinations channel configuration creates and uses a Facebook audience. If
 
 1. Enter a **[!UICONTROL Name]** for the configuration and select **[!UICONTROL Destinations]** from the **[!UICONTROL Select channel]** dropdown.
 
-    ![](assets/destination-configuration.png)
+    ![Create channel configuration screen with the Destinations channel selected](assets/destination-configuration.png)
 
 1. Select the **[!UICONTROL Marketing action]**(s) to associate consent policies with audience activation using this configuration. All consent policies associated with the selected marketing actions are leveraged to respect your customers' preferences and data usage restrictions. [Learn more](../action/consent.md#surface-marketing-actions)
 
@@ -91,21 +91,25 @@ The Destinations channel can be added to both journeys and campaigns to manage a
 
 >[!TAB Add to a journey]
 
+To add a Destination action to a journey, follow these steps:
+
 1. Start your journey with an [Event](../building-journeys/general-events.md) or a [Read Audience](../building-journeys/read-audience.md) activity.
 
 1. Add an **[!UICONTROL Action]** activity into the canvas and select **[!UICONTROL Destination]** as the action type.
 
 1. Add a label to the action and select **[!UICONTROL Configure action]**.
 
-    ![](assets/destination-journey.png)
+    ![Configure action button in the Actions: Destination pane](assets/destination-journey.png)
 
 1. In the **[!UICONTROL Actions]** tab, select the destination channel configuration to use.
 
-    ![](assets/destinations-action-tab.png)
+    ![Actions tab for the Destination action with the channel configuration selected](assets/destinations-action-tab.png)
 
 1. Choose to either **[!UICONTROL Activate]** the profile into the destination or **[!UICONTROL Remove]** the profile from the destination.
 
 >[!TAB Add to a campaign]
+
+To add a Destination action to a campaign, follow these steps:
 
 1. Open the campaign's **[!UICONTROL Actions]** tab and add a **[!UICONTROL Destination]** action.
 
@@ -113,7 +117,7 @@ The Destinations channel can be added to both journeys and campaigns to manage a
 
 1. In **[!UICONTROL Destination channel configuration]**, select the channel configuration to use.
 
-    ![](assets/destination-campaign.png)
+    ![Destination action in the Actions tab of a campaign](assets/destination-campaign.png)
 
 1. Choose to either **[!UICONTROL Activate]** the profile into the destination or **[!UICONTROL Remove]** the profile from the destination.
 
@@ -124,3 +128,5 @@ After configuring the Destinations action, complete the remaining configuration 
 ## Monitor Destinations reporting {#reporting}
 
 Journey Optimizer reports show the number of profiles processed by the Destination action. Facebook-specific reporting, such as delivery or audience performance in Facebook, is not available in Journey Optimizer reports. To view Facebook-specific metrics, use Facebook reporting.
+
+{{$include /help/_includes/do-not-localize/destinations/ai-augmented-destinations.md}}

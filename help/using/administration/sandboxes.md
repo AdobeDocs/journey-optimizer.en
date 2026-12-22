@@ -45,7 +45,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-**Sandboxes** are virtual environments that partition your Adobe Journey Optimizer instance into separate, isolated workspaces—for development, testing, or production. You'll find sandbox management under **Administration** > **Channels** > **Connect your systems and environments** (or via the sandbox switcher in the top-right of the interface). Sandboxes help you experiment safely, assign different access per role, and keep content organized. This page covers how to use and assign sandboxes, configure content access, and—in the [Export objects to another sandbox](../configuration/copy-objects-to-sandbox.md) article—how to copy journeys and templates between sandboxes.
+**Sandboxes** are virtual environments that partition your Adobe Journey Optimizer instance into separate, isolated workspaces—for development, testing, or production. You can switch sandboxes with the sandbox switcher in the top-right of the interface, and assign them to roles in **Permissions**. Sandboxes help you experiment safely, assign different access per role, and keep content organized. This page covers how to use and assign sandboxes, configure content access, and—in the [Export objects to another sandbox](../configuration/copy-objects-to-sandbox.md) article—how to copy journeys and templates between sandboxes.
 
 ## Use sandboxes {#using-sandbox}
 
@@ -55,7 +55,7 @@ topic_v2:
 
 You can find the sandbox switcher control at the top-right of your screen, next to your organization's name. To switch from one sandbox to another, click the currently active sandbox in the switcher and select another sandbox from the drop-down list.
 
-![](assets/sandbox_5.png)
+![Sandbox switcher drop-down at the top right of the home page](assets/sandbox_5.png)
 
 ➡️ [Learn more about sandboxes in this video](#video)
 
@@ -71,31 +71,35 @@ To assign sandboxes:
 
 1. In [!DNL Permissions], from the **[!UICONTROL Roles]** tab, select a **[!UICONTROL Role]**.
     
-    ![](assets/sandbox_1.png)
+    ![Roles list in Permissions with the Journey Managers role to select](assets/sandbox_1.png)
 
 1. Click **[!UICONTROL Edit]**.
 
 1. From the **[!UICONTROL Sandboxes]** resource drop-down, select the sandbox which will be assigned to your role.
 
-    ![](assets/sandbox_3.png)
+    ![Sandboxes resource drop-down in the Journey Managers role editor](assets/sandbox_3.png)
 
 1. If needed, click the X icon next to it to remove sandbox access from your **[!UICONTROL Role]**.
 
-    ![](assets/sandbox_4.png)
+    ![Remove button next to a selected sandbox in the role editor](assets/sandbox_4.png)
 
 1. Click **[!UICONTROL Save]**.
+
+## Sandboxes and API calls {#sandboxes-api}
+
+Each Journey Optimizer API call runs against one sandbox. Send the sandbox name in the `x-sandbox-name` header, and make sure the product profile linked to your integration has the required permissions on that sandbox. Use a development sandbox while you test, and then move your objects to production with [sandbox tooling](../configuration/copy-objects-to-sandbox.md). For a complete request, see [Make your first API call](../configuration/first-api-call.md).
 
 ## Access to Content {#content-access}
 
 To configure content accessibility, assign a content shared folder to each of your sandboxes. You can create and configure shared folders in the **[!UICONTROL Storage]** tab displayed in the [!DNL Admin Console] for administrators. If you have access to the [!DNL Admin Console] as a system administrator, you can create shared folders and add delegates with different access levels to your shared folders.
 
-![](assets/do-not-localize/content_access.png)
+![Shared Folders page in the Storage tab of the Admin Console](assets/do-not-localize/content_access.png)
 
 Note that for your content to sync with the correct sandbox, you must follow the same syntax as the sandbox. For example, if your sandbox is called "development," your shared folder should have the same name.
 
 [Learn how to manage shared folders](https://helpx.adobe.com/enterprise/admin-guide.html/enterprise/using/manage-adobe-storage.ug.html){target="_blank"}.
 
-## How-to video{#video}
+## How-to video {#video}
 
 Understand what sandboxes are and how to distinguish between development and production sandboxes. Learn how to create, reset, and delete sandboxes.
 

@@ -55,7 +55,7 @@ Once your message content has been defined, you can preview its content using ei
 * Click **[!UICONTROL Simulate content]** to test content variations with sample input data or AI auto-generation. [Learn how to simulate content variations](../test-approve/simulate-sample-input.md)
 * Click **[!UICONTROL Simulate content]**, then select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown to preview with test profiles. You can then select the type of device to preview content: **[!UICONTROL iOS]**, **[!UICONTROL Android]**, or **[!UICONTROL Web]**.
 
-![](assets/push_preview_3.png)
+![Preview and test screen of a push notification with iOS and Android options](assets/push_preview_3.png)
 
 Detailed information on how to preview & test content is available in the [Content Management](../content-management/preview-test.md) section.
 
@@ -73,18 +73,18 @@ You must check alerts in the upper section of the editor. Some of them are simpl
 
     * **[!UICONTROL Push iOS/Android payload has exceeded limit of 4KB]**: the push notification size cannot exceed 4KB. To respect this limit, try to reduce the use of images or emojis. Learn how to manage your push notification content in [this section](../push/create-push.md).
 
-    ![](assets/push_alert.png)
+    ![Alerts menu on the Review to activate screen with an empty push message error](assets/push_alert.png)
 
 
 >[!NOTE]
 >
 > For better deliverability, you should always use the phone numbers in the formats supported by the provider. For example, Twilio and Sinch only support phone numbers in E.164 format.
 
-## Send your push notification{#push-send}
+## Send your push notification {#push-send}
 
 >[!IMPORTANT]
 >
-> If your campaign is subject to an approval policy, you will need to request approval in order to be able to send your Push notification. [Learn more](../test-approve/gs-approval.md)
+> If your campaign is subject to an approval policy, you will need to request approval in order to be able to send your push notification. [Learn more](../test-approve/gs-approval.md)
 
 When your push message is ready, complete the configuration of your [journey](../building-journeys/journey-gs.md) or [campaign](../campaigns/create-campaign.md) to send it.
 

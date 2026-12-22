@@ -50,7 +50,9 @@ Campaign Orchestration in [!DNL Adobe Journey Optimizer] powers sophisticated, b
 
 While cross-channel marketing is essential, Orchestrated campaigns make it seamless. With a visual, drag-and-drop interface, you can design and automate complex marketing workflows, from segmentation to message delivery, across multiple channels. Everything happens in one intuitive environment, built for speed, control, and efficiency.
 
-![](assets/canvas-example-diagram.png){zoomable="yes"}
+To view campaign schedules, use the unified **[!UICONTROL Calendar]** menu. [Learn how to use the Calendar](../start/calendar.md).
+
+![Orchestrated campaign canvas with a Fork, audience queries, Union, Exclusion and Email](assets/canvas-example-diagram.png){zoomable="yes"}
 
 ➡️ [Discover Orchestrated campaigns in video](#video-oc) 
 
@@ -90,7 +92,7 @@ Both canvases are optimized for their respective use cases: Journey canvas publi
 
 The Orchestrated campaign canvas is a representation of what is supposed to happen. It describes the various tasks to be performed and how they are linked together. 
 
-![image showing an Orchestrated campaign canvas](assets/canvas-example.png)
+![Orchestrated campaign canvas with a Fork splitting into SMS and Email branches](assets/canvas-example.png)
 
 Each Orchestrated campaign contains:
 
@@ -109,6 +111,10 @@ This approach lets you target the same audience with two parallel branches in a 
 ➡️ [Learn how to use the Fork activity](activities/fork.md)
 
 ➡️ [Understand Marketing vs Transactional messages](activities/channels.md#marketing-vs-transactional)
+
+## Ask Coworker {#coworker}
+
+If you have access to Coworker, you can use it directly within [!DNL Journey Optimizer] to find your Orchestrated campaigns and see their details, history, and activities. Learn more about [Coworker in Journey Optimizer](../start/coworker.md) and its [skill for Orchestrated campaigns](../campaigns/campaigns-coworker-skills.md#orchestrated-campaign-workflow).
 
 ## Introduction video {#video-oc}
 
@@ -134,7 +140,7 @@ Now that you have an understanding of what orchestrated campaigns are, it's time
 </td>
 <td>
 <a href="create-orchestrated-campaign.md">
-<img alt="Lead" src="assets/do-not-localize/workflow-create.jpeg">
+<img alt="Create an Orchestrated campaign" src="assets/do-not-localize/workflow-create.jpeg">
 </a>
 <div><a href="create-orchestrated-campaign.md"><strong>Create an Orchestrated campaign</strong>
 </div>
@@ -142,7 +148,7 @@ Now that you have an understanding of what orchestrated campaigns are, it's time
 </td>
 <td>
 <a href="activities/about-activities.md">
-<img alt="Infrequent" src="assets/do-not-localize/workflow-activities.jpeg">
+<img alt="Work with activities" src="assets/do-not-localize/workflow-activities.jpeg">
 </a>
 <div>
 <a href="activities/about-activities.md"><strong>Work with activities</strong></a>
@@ -162,3 +168,5 @@ Now that you have an understanding of what orchestrated campaigns are, it's time
 * **[Engage customers by browsing activity](engage-customers-uc.md)** - Re-engage profiles who browsed but did not purchase, using a multi-step orchestrated campaign.
 * **[Notify users about product availability](product-availability-uc.md)** - Alert customers when a product they showed interest in is back in stock.
 * **[Send wishlist item updates](wishlist-uc.md)** - Trigger personalized messages when wishlist items go on sale or become available.
+
+{{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-gs-orchestrated-campaigns.md}}

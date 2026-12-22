@@ -52,13 +52,13 @@ topic_v2:
 
 The Adobe Express integration in Adobe Journey Optimizer allows you to easily access Adobe Express's powerful editing tools while creating content. This integration enables you to resize images, remove backgrounds, crop visuals, and convert assets to JPEG or PNG without needing to switch between solutions. 
 
-<img src="../rn/assets/do-not-localize/express_resize.gif">
+<img src="../rn/assets/do-not-localize/express_resize.gif" alt="Adobe Express menu with editing options for an asset in Journey Optimizer">
 
 To learn more about Adobe Express, refer to [this documentation](https://helpx.adobe.com/express/user-guide.html).
 
 To access the **[!DNL Adobe Express]** menu, access your **Image settings** from the Email Designer and click **[!UICONTROL Edit in Adobe Express]**.
 
-![](assets/express_1.png)
+![Edit in Adobe Express button in the Image settings of the Email Designer](assets/express_1.png)
 
 ➡️ [Discover this feature in video](#video) 
 
@@ -68,7 +68,7 @@ The features detailed in the sections below are accessible to users without an A
 
 With an Enterprise license, users have full access to the Adobe Express Web editor, enabling them to adjust asset settings, generate content with Firefly, add text, and apply additional customizations.
 
-![](assets/express-licence.png)
+![Adobe Express web editor with an image selected, opened from the Email Designer](assets/express-licence.png)
 
 For more information on available use cases for users with an Enterprise license for Adobe Express, refer to [Adobe Express Web documentation](https://helpx.adobe.com/express/web.html).
 
@@ -83,17 +83,19 @@ Without an Enterprise license, users have access to the following use cases avai
 
 ### Resize Image {#resize}
 
+To resize an image with Adobe Express, follow these steps:
+
 1. From the Adobe Express menu, select **[!UICONTROL Resize image]**.
 
-    ![](assets/express-resize-1.png)
+    ![Resize Image option in the Adobe Express menu for an asset](assets/express-resize-1.png)
 
 1. Select the **[!UICONTROL Aspect ratio]** that best fits your asset's proportions.
 
-    ![](assets/express-resize-2.png)
+    ![Aspect ratio dropdown in the Resize image dialog of Adobe Express](assets/express-resize-2.png)
 
 1. Use the slider to zoom and crop your asset, and drag to pan and adjust the visible area.
 
-    ![](assets/express-resize-3.png)
+    ![Zoom and Crop slider in the Resize image dialog of Adobe Express](assets/express-resize-3.png)
 
 1. Click **[!UICONTROL Reset]** to restore your asset to its original state.
 
@@ -107,15 +109,17 @@ Your image is now ready to be used in your content.
 
 ### Remove Background {#background}
 
+To remove an image's background with Adobe Express, follow these steps:
+
 1. From the Adobe Express menu, select **[!UICONTROL Remove background]**.
 
-    ![](assets/express-background-1.png)
+    ![Remove Background option in the Adobe Express menu for an asset](assets/express-background-1.png)
 
-1. You asset is automatically displayed without its background. 
+1. Your asset is automatically displayed without its background. 
 
     Click **[!UICONTROL Apply]** to use this in your content.
 
-    ![](assets/express-background-2.png)
+    ![Remove background dialog with the asset on a transparent background](assets/express-background-2.png)
 
 1. Click **[!UICONTROL Save]**. 
 
@@ -127,13 +131,15 @@ Your image is now ready to be used in your content.
 
 ### Crop Image {#crop-image}
 
+To crop an image with Adobe Express, follow these steps:
+
 1. From the Adobe Express menu, select **[!UICONTROL Crop image]**.
 
-    ![](assets/express-crop-1.png)
+    ![Crop Image option in the Adobe Express menu for an asset](assets/express-crop-1.png)
 
 1. Drag the corner handles to adjust and crop the image as needed.
 
-    ![](assets/express-crop-2.png)
+    ![Crop image dialog with corner handles to adjust the crop area](assets/express-crop-2.png)
 
 1. Click **[!UICONTROL Apply]** to use this in your content. Then, **[!UICONTROL Save]** your modified asset. 
 
@@ -145,19 +151,21 @@ Your image is now ready to be used in your content.
 
 ### Convert to JPEG or PNG {#convert}
 
-1. From the Adobe Express menu, select **[!UICONTROL Convert to JPEG]** or **[!UICONTROL Convert to PNG]** depending on your image original format.
+To convert an image to JPEG or PNG with Adobe Express, follow these steps:
 
-    ![](assets/express-convert-1.png)
+1. From the Adobe Express menu, select **[!UICONTROL Convert to JPEG]** or **[!UICONTROL Convert to PNG]** depending on your image's original format.
+
+    ![Convert to JPEG option in the Adobe Express menu for an asset](assets/express-convert-1.png)
 
 1. Click **[!UICONTROL Apply]** to start the conversion.
 
-    ![](assets/express-convert-2.png)
+    ![Convert to JPG dialog with the Apply button in Adobe Express](assets/express-convert-2.png)
 
 1. Click **[!UICONTROL Save]**. 
 
 1. With the format change, you can save it as a new image with a different name. Update the **[!UICONTROL Name]** and click **[!UICONTROL Save]**.
 
-    ![](assets/express-convert-3.png)
+    ![Save as new asset dialog with a name for the converted image](assets/express-convert-3.png)
 
 1. In the **[!UICONTROL Upload Image]** window, click **[!UICONTROL Next]** and select a folder to store your modified asset. 
     

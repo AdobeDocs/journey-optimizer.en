@@ -44,7 +44,7 @@ These functions leverage the [!DNL Journey Optimizer] templating language. Learn
 
 Helper functions are available from the personalization editor's function menu:
 
-![](../assets/access-helper-functions.png)
+![Helper functions pane of the personalization editor with three categories](../assets/access-helper-functions.png)
 
 Functions are organized into three categories for easy navigation:
 
@@ -600,3 +600,5 @@ Template Migration Functions are available to assist with migrating existing tem
 Learn how to transform personalization values using personalization helper functions and understand different use cases for helper functions.
 
 >[!VIDEO](https://video.tv.adobe.com/v/334244?quality=12)
+
+{{$include /help/_includes/do-not-localize/personalization/ai-augmented-functions-functions.md}}

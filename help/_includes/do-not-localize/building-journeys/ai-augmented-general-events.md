@@ -42,4 +42,14 @@ For complete understanding, this information should be combined with the documen
 * **Q: When should I enable the timeout path option?** — Always enable it if you want profiles to exit that branch after the timeout; without a timeout path, profiles remain in the journey waiting for the event.
 * **Q: How does a business event differ from a unitary event in the journey canvas?** — Dropping a business event automatically adds a Read Audience activity, because business events target multiple profiles simultaneously rather than a single individual.
 
+**Personas:**
+
+* **marketer:** Can use events to trigger journeys unitarily and send messages, in real-time, to the individual flowing into the journey. Can only add a label and a description to a general event in a journey. Can drop a business event in a journey, which automatically adds a Read Audience activity. Can activate the Define the event timeout option from the event properties and specify how long the journey waits, up to 90 days. Can enable the Set a timeout path option to send individuals into a timeout path when no event is received within the timeout. Can configure a timeout on multiple events positioned after a Wait activity by configuring it on one of these events only. The page states that if no timeout path is defined, the timeout setting acts as a wait activity and the profile continues the journey. Where: "General events".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Activate the Define the event timeout option from the event properties.
+* **Success check:** If the event is received within the timeout, the person flows in the event path. If not, the person flows into the timeout path if it is defined, or continues the journey.
+
 +++

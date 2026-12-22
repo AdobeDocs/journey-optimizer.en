@@ -43,15 +43,17 @@ level_v2:
     
      This configuration is essential for storing event histories on the client, a prerequisite for implementing Frequency Rules in the Rules builder. [Learn more](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/web-sdk/web-sdk-extension-configuration.html){target="_blank"}
 
-    ![](assets/configure_web_inapp_1.png)
+    ![Enable personalization storage option in the Web SDK tag extension](assets/configure_web_inapp_1.png)
 
 ## Configure Sent data to Platform rule {#configure-sent-data-trigger}
+
+To configure the rule that triggers web in-app messages when data is sent to Platform, follow these steps:
 
 1. Access your **Adobe Experience Platform Data Collection** instance and navigate to **Tag Properties** configured with the **Adobe Experience Platform Web SDK** tag extension.
 
 1. From the **Authoring** menu, select **Rules** then **Create new rule** or **Add rule**.
 
-    ![](assets/configure_web_inapp_2.png)
+    ![Rules page in Data Collection with the Create New Rule button](assets/configure_web_inapp_2.png)
 
 1. In the **Events** section, click **Add** and configure it as follows:
 
@@ -59,7 +61,7 @@ level_v2:
 
     * **Event Type**: Library Loaded (Page Top).
 
-    ![](assets/configure_web_inapp_3.png)
+    ![Event Configuration of the Sent data to Platform rule with Library Loaded event type](assets/configure_web_inapp_3.png)
 
 1. Click **Keep changes** to save the Event configuration.
 
@@ -69,15 +71,15 @@ level_v2:
 
     * **Action Type**: Send event
 
-    ![](assets/configure_web_inapp_4.png)
+    ![Action Configuration of the Sent data to Platform rule with Send event action type](assets/configure_web_inapp_4.png)
 
 1. In the **Personalization** section of your **Action** type, enable the **Render visual personalization decisions** option.
 
-    ![](assets/configure_web_inapp_5.png)
+    ![Render visual personalization decisions option in the Personalization section](assets/configure_web_inapp_5.png)
 
 1. In the **Decision Context** section, define the **Key** and **Value** pairs that determine which experience to deliver.
 
-    ![](assets/configure_web_inapp_6.png)
+    ![Decision context section with a Key and Value pair for the Send event action](assets/configure_web_inapp_6.png)
 
 1. Save your **Action** configuration by clicking **Keep changes**.
 
@@ -85,15 +87,17 @@ level_v2:
 
 1. From your **Library**, select **Save & Build to development**.
 
-    ![](assets/configure_web_inapp_7.png)
+    ![Edit Library with the Sent data to Platform rule and Save & Build to Development button](assets/configure_web_inapp_7.png)
 
 ## Configure Manual rule {#configure-manual-trigger}
+
+To configure a rule for manually triggering web in-app messages, follow these steps:
 
 1. Access your **Adobe Experience Platform Data Collection** instance and navigate to **Tag Properties** configured with the **Adobe Experience Platform Web SDK** tag extension.
 
 1. From the **Authoring** menu, select **Rules** then **Create new rule** or **Add rule**.
 
-    ![](assets/configure_web_inapp_8.png)
+    ![Add Rule button on the Rules page of Data Collection](assets/configure_web_inapp_8.png)
 
 1. In the **Events** section, click **Add** and configure it as follows:
 
@@ -101,11 +105,11 @@ level_v2:
 
     * **Event Type**: Click
 
-    ![](assets/configure_web_inapp_9.png)
+    ![Event Configuration of the Manual rule with Click event type](assets/configure_web_inapp_9.png)
 
 1. In the **Click configuration**, define the **Selector** that will be evaluated.
 
-    ![](assets/configure_web_inapp_10.png)
+    ![Selector field of the Click event configuration in the Manual rule](assets/configure_web_inapp_10.png)
 
 1. Click **Keep changes** to save the **Event** configuration.
 
@@ -115,11 +119,11 @@ level_v2:
 
     * **Action Type**: Evaluate rulesets
 
-    ![](assets/configure_web_inapp_11.png)
+    ![Action Configuration of the Manual rule with Evaluate rulesets action type](assets/configure_web_inapp_11.png)
 
 1. In the **Evaluate rulesets action** section of your **Action** type, enable the **Render visual personalization decisions** option.
 
-    ![](assets/configure_web_inapp_13.png)
+    ![Evaluate rulesets action with Render visual personalization decisions and Decision context set](assets/configure_web_inapp_13.png)
 
 1. In the **Decision Context** section, define the **Key** and **Value** pairs that determine which experience to deliver.
 
@@ -127,13 +131,15 @@ level_v2:
 
 1. From your **Library**, select **Save & Build to development**.
 
-    ![](assets/configure_web_inapp_14.png)
+    ![Edit Library with the Manual rule and Save & Build to Development button](assets/configure_web_inapp_14.png)
 
 ## Create an In-app web configuration {#in-app-config}
 
+To create the channel configuration for web in-app messages, follow these steps:
+
 1. Access the **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]** menu, then click **[!UICONTROL Create channel configuration]**.
 
-    ![](assets/in-app-web-config-1.png)
+    ![Create channel configuration button on the Channel configurations page](assets/in-app-web-config-1.png)
 
 1. Enter a name and a description (optional) for the configuration.
 
@@ -162,7 +168,7 @@ level_v2:
 
             Here, for example, to edit elements that are displayed on all the sales product pages of your Luma website, select Domain > Starts with > luma and Page > Contains > sales.
 
-            ![](assets/in_app_web_surface_4.png)
+            ![Pages matching rule in the In-app messaging settings of a channel configuration](assets/in_app_web_surface_4.png)
 
         1. Click **[!UICONTROL Add another page rule]** to create another rule if needed.
 

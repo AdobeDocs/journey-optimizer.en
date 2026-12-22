@@ -50,25 +50,25 @@ The **Subscription report** offers essential insights into profiles' subscriptio
 
 To access your reports, click the **[!UICONTROL Report]** icon of your selected subscription list from the advanced menu.
 
-![](assets/cja-sub-access.png)
+![Report option in the advanced menu of a subscription list](assets/cja-sub-access.png)
 
 To learn more about Customer Journey Analytics workspace and how to filter and analyze data, refer to [this page](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/home).
 
 ## Subscription list adds
 
-![](assets/cja-sub-add.png)
+![Subscription List Adds KPI showing the total number of subscriptions](assets/cja-sub-add.png)
 
 The **[!UICONTROL Subscription list adds]** KPI provides a comprehensive overview of the total number of subscriptions acquired during the specified period. This metric highlights the growth and acquisition of new subscribers, offering valuable insights into the effectiveness of your subscription campaigns or initiatives.
 
 ## Subscription list removes
 
-![](assets/cja-sub-add-remove.png)
+![Subscription List Removes KPI showing the total number of unsubscriptions](assets/cja-sub-add-remove.png)
 
 The **[!UICONTROL Subscription list removes]** KPI provides a breakdown of the total number of unsubscriptions that occurred during the specified period. This metric offers valuable insights into subscriber disengagement.
 
 ## Subscription growth over time
 
-![](assets/cja-sub-growth.png)
+![Subscriptions Growth Over Time line chart of list adds, removes and growth](assets/cja-sub-growth.png)
 
 The **[!UICONTROL Subscription growth over time]** graph visually depicts the progression of subscriptions over the specified period, providing a clear understanding of how your subscriber base has evolved.
 
@@ -80,7 +80,7 @@ The **[!UICONTROL Subscription growth over time]** graph visually depicts the pr
 
 ## Subscription lists
 
-![](assets/cja-sub-lists.png)
+![Subscription Lists table with adds and removes per list](assets/cja-sub-lists.png)
 
 The **[!UICONTROL Subscription lists]** table provides essential insights into your profiles' subscriptions and unsubscriptions that are associated with particular subscription lists. This information helps you understand the effectiveness of different subscription lists in driving engagement and conversions.
 
@@ -90,7 +90,7 @@ The **[!UICONTROL Subscription lists]** table provides essential insights into y
 
 ## Journeys
 
-![](assets/cja-sub-journeys.png)
+![Journeys table with subscription list adds and removes per journey](assets/cja-sub-journeys.png)
 
 The **[!UICONTROL Journey]** table offers an extensive view, presenting intricate details of your visitors' subscriptions as part of their user journey.
 
@@ -100,7 +100,7 @@ The **[!UICONTROL Journey]** table offers an extensive view, presenting intricat
 
 ## Campaigns 
 
-![](assets/cja-sub-campaigns.png)
+![Campaigns table with subscription list adds and removes per campaign](assets/cja-sub-campaigns.png)
 
 The **[!UICONTROL Campaigns]** table offers valuable insights into your profiles' subscriptions and unsubscriptions triggered by specific campaigns. This comprehensive view enables you to gauge the effectiveness of your campaigns and track engagement with your landing page content effectively.
 
@@ -110,10 +110,12 @@ The **[!UICONTROL Campaigns]** table offers valuable insights into your profiles
 
 ## Channel
 
-![](assets/cja-sub-channels.png)
+![Channels table with subscription list adds and removes per channel](assets/cja-sub-channels.png)
 
-The **[!UICONTROL Channel]** table displays the number of profiles subscriptions and unsubscriptions categorized by each channel.
+The **[!UICONTROL Channel]** table displays the number of profiles' subscriptions and unsubscriptions categorized by each channel.
 
 * **[!UICONTROL Subscription list adds]**: Total number of subscriptions for the concerned period.
 
 * **[!UICONTROL Subscription list removes]**: Total number of unsubscriptions for the concerned period.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-subscription-report-global-cja.md}}

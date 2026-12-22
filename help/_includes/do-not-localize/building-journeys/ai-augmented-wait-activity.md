@@ -55,4 +55,15 @@ For complete understanding, this information should be combined with the documen
 * **Q: What is the automatic wait node?** — A 3-day Wait activity automatically inserted after inbound experience activities (In-app, Code-based, Card) to ensure profiles remain in the journey long enough to see the message; it can be removed or reconfigured as needed.
 * **Q: Does the Send-Time Optimization Wait activity know about quiet hours?** — No. Quiet hours are only evaluated at the message action, so the Wait activity can pick a time inside a quiet-hours window. Depending on the quiet hours rule, the message is then queued until quiet hours end, or discarded, which also exits the profile from the journey.
 
+**Personas:**
+
+* **marketer:** Can select the Duration type of a Wait activity to set the relative duration of the wait before the execution of the next activity. Can select the Custom type to define a custom date, using an advanced expression based on a field from an event or custom action response. Can select the Send-Time Optimization type to let Adobe's AI determine the optimal time to continue to the next activity in the path. Can use the Wait time in test parameter in test mode to define the time that each Wait activity will last, 10 seconds by default. Can remove the 3-days Wait activity that comes with each Action activity with an inbound channel selected (In-app message, Code-based experience, or Card), or change its configuration if needed. The page states that the maximum wait duration is 90 days and the global timeout for journeys is 91 days. Where: "Wait activity".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** Select the Duration type to set the relative duration of the wait before the execution of the next activity.
+* **Success check:** Step events can be used to validate that the wait activity works as expected.
+* **Next:** For the global timeout for journeys when using multiple Wait activities: [global timeout](/help/using/building-journeys/journey-properties.md); To learn how Send-Time Optimization works and how to enable it for your organization: [Send-Time Optimization](/help/using/building-journeys/send-time-optimization.md)
+
 +++

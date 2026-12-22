@@ -41,7 +41,7 @@ topic_v2:
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
 ---
-# Live activity integration with Adobe Experience Platform Mobile SDK {#mobile-live-config-sdk}
+# Live activity integration with Adobe Experience Platform Mobile SDK for iOS {#mobile-live-config-sdk}
 
 >[!BEGINSHADEBOX]
 
@@ -63,7 +63,7 @@ The Adobe Experience Platform Mobile SDK provides built-in support for Apple's L
 
     Use `Messaging.registerLiveActivity()` after SDK initialization.
 
-1. [Create widget configuration](#widget)
+1. [Create widget configuration](#widgets)
 
     Implement `ActivityConfiguration` for both Lock Screen and Dynamic Island interface.
 

@@ -57,11 +57,13 @@ The **[!UICONTROL Experimentation]** tab provides key insights into the performa
 
 Note that defining the best performer might take some time. If your experiment is not successful, it will be set to **Inconclusive**.
 
-![](assets/cja-experimentation-1.png)
+Content experiment metrics are not populated for messages sent in test mode.
+
+![Experimentation Summary panel with an Inconclusive experiment result](assets/cja-experimentation-1.png)
 
 ### Experimentation KPIs {#experimentation-kpis}
 
-![](assets/cja-experimentation-kpis.png)
+![KPIs section of the Experimentation campaign report](assets/cja-experimentation-kpis.png)
 
 The **[!UICONTROL Experimentation]** Key Performance Indicators (KPIs) function as an all-encompassing dashboard, delivering an analysis of essential metrics associated with your experimentation. 
 
@@ -75,7 +77,7 @@ The **[!UICONTROL Experimentation]** Key Performance Indicators (KPIs) function 
 
 ### Variant by Success metric {#variant-inbound}
 
-![](assets/cja-experimentation-variants.png)
+![Variant by Success metric table for two experiment variants](assets/cja-experimentation-variants.png)
 
 The **Variant by success metrics** table shows how each variant performs based on the success metric selected when setting up the experiment.
 For a deep-dive in these results and how to interpret them, refer to [this page](../content-management/get-started-experiment.md#interpret-results).
@@ -100,7 +102,9 @@ For a deep-dive in these results and how to interpret them, refer to [this page]
 
 ### Conversion rate for Success metric {#conversion-rate}
 
-![](assets/cja-experimentation-conversion.png)
+![Conversion rate for Success metric graph comparing two variants over time](assets/cja-experimentation-conversion.png)
 
 
 The **[!UICONTROL Confidence interval]** graph shows the range of possible improvement, comparing the baseline with the best-performing treatment for the chosen success metric. [Learn more](../content-management/experiment-calculations.md#adobes-statistical-methodology-any-time-valid-confidence-sequences).
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-campaign-global-report-cja-experimentation.md}}

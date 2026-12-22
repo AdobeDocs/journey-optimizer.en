@@ -51,11 +51,13 @@ Creating a challenge involves the following steps:
 
 ## Create the challenge {#create-the-challenge}
 
+To create a loyalty challenge and define its properties, follow these steps:
+
 1. Navigate to **[!UICONTROL Loyalty Challenges]** in Journey Optimizer.
 
 1. Select the **[!UICONTROL Challenges]** tab and select **[!UICONTROL Create Challenge]**.
 
-   ![](assets/challenge-create.png)
+   ![Create Challenge button on the Challenges tab of the Loyalty page](assets/challenge-create.png)
 
 1. Choose the challenge type:
 
@@ -89,13 +91,15 @@ In the **[!UICONTROL Settings]** tab, configure challenge-level properties: who 
 >title="Challenge details"
 >abstract="Set the challenge name and description. The Challenge ID is assigned automatically when the challenge is created and can be copied for API or integration use."
 
+To define the name and description of your loyalty challenge, follow these steps:
+
 1. In the **[!UICONTROL Challenge details]** section, define the following:
 
    * **[!UICONTROL Name]**: Enter a descriptive name for your challenge. This name appears in the challenges inventory.
    * **[!UICONTROL Challenge ID]**: A unique identifier assigned when the challenge is created. Use the copy control to reference this ID in APIs or external systems.
    * **[!UICONTROL Description]**: Enter a description that explains the challenge's purpose and goals.
 
-   ![](assets/challenge-create-details.png)
+   ![Challenge details section on the Settings tab of the challenge editor](assets/challenge-create-details.png)
 
 ### Audience {#audience}
 
@@ -108,7 +112,7 @@ Define who can participate in your loyalty challenge.
 
 1. In the **[!UICONTROL Audience]** section, select **[!UICONTROL Add audience]** to limit the challenge to a specific Adobe Experience Platform audience. [Learn how to work with audiences](../audience/about-audiences.md).
 
-   ![](assets/challenge-create-audience.png)
+   ![Audience section of the challenge settings with Add audience button](assets/challenge-create-audience.png)
 
 1. Under **[!UICONTROL Challenge prerequisites]**, select **[!UICONTROL Require challenge completion]** to restrict eligibility to members who have already completed one or more selected challenges.
 
@@ -172,7 +176,7 @@ Enable **[!UICONTROL Advanced scheduling]** to configure enrollment, progress tr
 
 Configure how members opt in and how many times the challenge can be completed.
 
-![](assets/challenge-create-rules.png)
+![Rules section on the Settings tab of the challenge editor](assets/challenge-create-rules.png)
 
 * **[!UICONTROL Opt-in trigger]**:
 
@@ -193,7 +197,7 @@ Configure how members opt in and how many times the challenge can be completed.
 
 In the **[!UICONTROL Custom metadata]** section, select **[!UICONTROL Add key/value pair]** to add custom metadata. Use metadata for tracking or integration with external systems.
 
-![](assets/challenge-create-metadata.png)
+![Custom metadata section with the Add key/value pair button](assets/challenge-create-metadata.png)
 
 ## Configure the challenge structure {#structure}
 
@@ -212,7 +216,7 @@ To add tasks to your challenge, follow these steps:
 
 1. In the **[!UICONTROL Tasks]** section, select **[!UICONTROL Add task]**.
 
-   ![](assets/challenge-create-add-task.png)
+   ![Tasks section on the Structure tab of the challenge editor with Add task button](assets/challenge-create-add-task.png)
 
 1. The **[!UICONTROL Tasks Inventory]** opens. Select one or more tasks from the list and select **[!UICONTROL Add]**. To create a new task, select **[!UICONTROL New]**. [Learn how to create and configure tasks](create-tasks.md).
 
@@ -270,7 +274,7 @@ To configure when and how rewards are delivered:
 
 1. Select your reward provider. This is your loyalty solution that manages customer points and rewards. Reward providers are created in the **[!UICONTROL Loyalty configurations]** menu before you author challenges. [Learn how to configure reward providers](loyalty-admin.md#reward-providers)
 
-   ![](assets/challenge-create-reward-type.png)
+   ![Reward provider selection in the Rewards section of the Structure tab](assets/challenge-create-reward-type.png)
 
 1. Configure the reward amounts based on your selected delivery method:
 
@@ -280,7 +284,7 @@ To configure when and how rewards are delivered:
 
    *In the example below, customers are awarded 100 points when completing the challenge.*
 
-   ![](assets/challenge-create-reward-total.png)
+   ![Completion reward of 100 points in the Rewards section of the challenge](assets/challenge-create-reward-total.png)
 
    +++
 
@@ -292,7 +296,7 @@ To configure when and how rewards are delivered:
 
    *In the example below, customers are awarded 10 points when completing the first task, then 50 additional points after completing the second task.*
 
-   ![](assets/challenge-create-reward-milestones.png)
+   ![Task completion milestone rewards of 10 and 50 points in the Rewards section](assets/challenge-create-reward-milestones.png)
 
    +++
 
@@ -319,7 +323,7 @@ To configure challenge content:
 
    * **[!UICONTROL Code-based experience]**: Delivers challenge content through your own custom implementation using Journey Optimizer's code-based channel. Select a **[!UICONTROL Channel configuration]** and click **[!UICONTROL Edit content]** to define the content. [Learn more about code-based experiences](../code-based/create-code-based.md).
 
-   ![](assets/challenge-create-content.png)
+   ![Content tab of the challenge editor with content card and code-based actions](assets/challenge-create-content.png)
 
    You can add multiple actions to represent the challenge across different surfaces.
 
@@ -346,14 +350,14 @@ For each stage, click the add message button (**[!UICONTROL Add launch message]*
 
 Select the associated **[!UICONTROL Channel configuration]** and click **[!UICONTROL Edit]** to design your message content.
 
-![](assets/challenge-create-messaging.png)
+![Messaging tab of the challenge editor with the Edit option of an in-app message](assets/challenge-create-messaging.png)
 
 | Channel | Description |
 |---|---|
 | **[!UICONTROL In-app]** | Display a message inside your mobile or web app. [About in-app messages](../in-app/get-started-in-app.md) · [Design an in-app message](../in-app/design-in-app.md) |
 | **[!UICONTROL Email]** | Send an email notification. [About email](../email/get-started-email.md) · [Design email content](../email/get-started-email-design.md) |
 | **[!UICONTROL Push notification]** | Send a push notification to mobile devices. [About push notifications](../push/get-started-push.md) · [Design a push notification](../push/design-push.md) |
-| **[!UICONTROL Content card]** | Deliver a persistent card-style message in your app or web surface. [About content cards](../content-card/get-started-content-card.md) · [Design a content card](../content-card/design-content-card.md) |
+| **[!UICONTROL Content card]** | Deliver a persistent card-style message in your app or web surface. [About content cards](../../rp_landing_pages/content-card-landing-page.md) · [Design a content card](../content-card/design-content-card.md) |
 | **[!UICONTROL Code-based experience]** | Deliver content through a custom implementation using AJO's code-based channel. [About code-based experiences](../code-based/get-started-code-based.md) · [Create a code-based experience](../code-based/create-code-based.md) |
 | **[!UICONTROL Custom action]** | Trigger an external system or custom endpoint. [About custom actions](../action/about-custom-action-configuration.md) |
 
@@ -373,11 +377,13 @@ You have two options for launching your challenge:
 
 ### Publish the challenge {#publish-challenge}
 
+To publish your configured loyalty challenge, follow these steps:
+
 1. Review your challenge configuration. Your changes are saved automatically.
 
-1. Click the ![](assets/do-not-localize/Smock_More_18_N.svg) icon next to the **[!UICONTROL Generate Journey]** button and select **[!UICONTROL Publish]**.
+1. Click the ![More actions](assets/do-not-localize/Smock_More_18_N.svg) icon next to the **[!UICONTROL Generate Journey]** button and select **[!UICONTROL Publish]**.
 
-   ![](assets/challenge-create-publish.png)
+   ![Publish challenge button in the top bar of the challenge editor](assets/challenge-create-publish.png)
 
    You are redirected to the challenges inventory. The challenge now appears with a **[!UICONTROL Published]** status.
 
@@ -389,11 +395,13 @@ You have two options for launching your challenge:
 
 ### Generate the journey {#generate-journey}
 
+To generate a journey from your loyalty challenge, follow these steps:
+
 1. Review your challenge configuration. Your changes are saved automatically.
 
 1. Select **[!UICONTROL Generate Journey]** to automatically publish the challenge and create the journey that will orchestrate your challenge delivery.
 
-   ![](assets/challenge-create-generate-journey.png)
+   ![Generate journey button in the top bar of the challenge editor](assets/challenge-create-generate-journey.png)
 
    A confirmation message appears. Click **[!UICONTROL Open Journey]** to navigate directly to the generated journey, or **[!UICONTROL Acknowledge]** to dismiss it and access the journey later.
 
@@ -409,9 +417,13 @@ You have two options for launching your challenge:
    * The **challenges inventory** — use the **[!UICONTROL Journey]** column link next to the challenge.
    * The **journeys inventory** — find the journey by name.
 
+   >[!NOTE]
+   >
+   >If the generated journey starts with a **Read Audience** activity, add a 60-minute [Wait](../building-journeys/wait-activity.md) activity between it and the content card before you publish the journey. Otherwise, some members may not receive the card.
+
    Once published, the journey starts automatically on your specified challenge start date. [Learn how to publish a journey](../building-journeys/publish-journey.md).
 
-   ![](assets/challenge-create-journey.png)
+   ![Journeys inventory listing the generated challenge journeys in Draft status](assets/challenge-create-journey.png)
 
 1. Once your challenge is live, monitor program KPIs, challenge results, and task-level metrics in [Loyalty performance](loyalty-performance.md). You can also monitor message delivery in the [journey report](../reports/journey-global-report-cja.md).
 

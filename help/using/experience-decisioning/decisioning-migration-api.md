@@ -70,7 +70,7 @@ Typical permissions include:
 
 >[!NOTE]
 >
->Learn how to assign Decisioning permissions in [this section](gs-experience-decisioning.md#steps). For the full list of permissions, refer to the [Built-in permissions](../administration/ootb-permissions.md#ootb-permissions) page.
+>Learn how to assign Decisioning permissions in [this section](gs-experience-decisioning.md#prerequisites). For the full list of permissions, refer to the [Built-in permissions](../administration/ootb-permissions.md#ootb-permissions) page.
 
 ### Prepare your target sandbox {#target-sandbox-preparation}
 
@@ -301,15 +301,17 @@ After the migration completes successfully, verify that all objects were migrate
 
 ### Validation checklist {#validation-checklist}
 
-1. **Segments** - Verify that all referenced segments resolve correctly in the target sandbox according to your mappings.
-2. **Attributes** - Confirm that all profile attributes and context attributes exist in the target sandbox and are mapped correctly.
-3. **Decisioning objects** - Review migrated objects in the Journey Optimizer user interface:
+After migrating your offers and decisions, verify the following dependencies and mappings in the target sandbox:
+
+* **Segments** - Verify that all referenced segments resolve correctly in the target sandbox according to your mappings.
+* **Attributes** - Confirm that all profile attributes and context attributes exist in the target sandbox and are mapped correctly.
+* **Decisioning objects** - Review migrated objects in the Journey Optimizer user interface:
    * Offers (decision items)
    * Eligibility rules
    * Ranking formulas
    * Selection strategies
    * Decision policies
-4. **Datastream testing** - If a datastream was created, test runtime delivery using the Edge Interact API.
+* **Datastream testing** - If a datastream was created, test runtime delivery using the Edge Interact API.
 
 ### Example {#test-runtime-delivery}
 
@@ -868,6 +870,8 @@ These events enable frequency capping, out-of-the-box reporting, and AI-driven r
 
 ## End-to-end Migration Process {#migration-process}
 
+To migrate your offers and decisions to Decisioning using the API, follow these steps:
+
 1. Validate prerequisites — Ensure your target sandbox is prepared and all prerequisite dependencies are identified and ready before starting the migration (profile attributes, segment IDs, ID mapping).
 
 1. Call the Migration API — Execute the Migration API to migrate Decision management objects to Decisioning using your prepared prerequisites and mappings.
@@ -884,3 +888,5 @@ These events enable frequency capping, out-of-the-box reporting, and AI-driven r
 * [Get started with Decisioning](gs-experience-decisioning.md)
 * [Decisioning guardrails and limitations](decisioning-guardrails.md)
 * [Get started with Decisioning APIs](api-reference/getting-started.md)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-decisioning-migration-api.md}}

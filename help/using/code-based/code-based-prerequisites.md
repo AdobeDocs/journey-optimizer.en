@@ -72,23 +72,23 @@ Code-based experience supports any type of customer implementation as shown in t
 
 * Server-side - You can use the [AEP Edge Network Server API](https://experienceleague.adobe.com/docs/experience-platform/edge-network-server-api/data-collection/interactive-data-collection.html){target="_blank"} to request for personalization server-side. Your development team must handle the response and render the modifications client-side in your app implementation.
 
-You can find samples for each of the implementation method above in [this section](code-based-implementation-samples.md).
+You can find samples for each of the implementation methods above in [this section](code-based-implementation-samples.md).
 
 ## Delivery prerequisites {#delivery-prerequisites}
 
 For the code-based experiences to be delivered correctly, the following settings must be defined:
 
-* In the [Adobe Experience Platform Data Collection](https://experienceleague.adobe.com/docs/experience-platform/edge/datastreams/overview.html){target="_blank"}, make sure you have a datastream defined such as under the **[!UICONTROL Adobe Experience Platform]** service you have the **[!UICONTROL Adobe Journey Optimizer]** option enabled.
+* In the [Adobe Experience Platform Data Collection](https://experienceleague.adobe.com/docs/experience-platform/edge/datastreams/overview.html){target="_blank"}, make sure you have a datastream defined such that under the **[!UICONTROL Adobe Experience Platform]** service you have the **[!UICONTROL Adobe Journey Optimizer]** option enabled.
 
     This ensures that the Journey Optimizer inbound events are correctly handled by the Adobe Experience Platform Edge. [Learn more](https://experienceleague.adobe.com/docs/experience-platform/edge/datastreams/configure.html){target="_blank"}
 
-    ![](../web/assets/web-aep-datastream-ajo.png)
+    ![Datastream Add Service screen with the Adobe Journey Optimizer option enabled](../web/assets/web-aep-datastream-ajo.png)
 
 * In [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/profile/home.html){target="_blank"}, make sure you have one merge policy with the **[!UICONTROL Active-On-Edge Merge Policy]** option enabled. To do this, select a policy under the **[!UICONTROL Customer]** > **[!UICONTROL Profiles]** > **[!UICONTROL Merge Policies]** Experience Platform menu. [Learn more](https://experienceleague.adobe.com/docs/experience-platform/profile/merge-policies/ui-guide.html#configure){target="_blank"}
 
     This merge policy is used by [!DNL Journey Optimizer] inbound channels to correctly activate and publish inbound campaigns on the edge. [Learn more](https://experienceleague.adobe.com/docs/experience-platform/profile/merge-policies/ui-guide.html){target="_blank"}
 
-    ![](../web/assets/web-aep-merge-policy.png)
+    ![Edit merge policy screen with the Active-On-Edge Merge Policy option enabled](../web/assets/web-aep-merge-policy.png)
 
 * To troubleshoot the delivery of Journey Optimizer web experiences, you can use the **Edge Delivery** view within **Adobe Experience Platform Assurance**. This plugin enables you to inspect request calls in detail, verify whether the expected edge calls occur as anticipated, and examine profile data, including identity maps, segment memberships, and consent settings. Additionally, you can review the activities the request qualified for and identify those it did not.
 
@@ -106,5 +106,6 @@ Learn how to add datasets for reporting in [this section](../reports/reporting-c
 
 >[!NOTE]
 >
->The dataset is used read-only by the [!DNL Journey Optimizer] reporting system and doesn't affect data collection or data ingestion.
+>The dataset is used read-only by the [!DNL Journey Optimizer] reporting system and does not affect data collection or data ingestion.
 
+{{$include /help/_includes/do-not-localize/code-based/ai-augmented-code-based-prerequisites.md}}

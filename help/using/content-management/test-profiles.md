@@ -48,11 +48,11 @@ Before using test profiles to test your content, you first need to select them. 
     
     In the example below, we use the **Email** namespace.
 
-    ![](../email/assets/previewselect-namespace.png)
+    ![Identity namespace field in the Manage test profiles screen](../email/assets/previewselect-namespace.png)
 
-1. Use the search field to find the namespace, select it and click **[!UICONTROL Select]** 
+1. Use the search field to find the namespace, select it and click **[!UICONTROL Select]**. 
 
-    ![](../email/assets/preview-email-namespace.png)
+    ![Select identity namespace dialog with the Email namespace selected](../email/assets/preview-email-namespace.png)
 
 1. In the **[!UICONTROL Identity value]** field, enter the value (here the email address) to identify the test profile and click **[!UICONTROL Add profile]**.
 
@@ -60,10 +60,12 @@ Before using test profiles to test your content, you first need to select them. 
 
 1. If you added personalization to your message, add other profiles so that you can test different variants of the message depending on profile data. Once added, profiles are listed under the selected fields.
 
-    ![](../email/assets/preview-profile-list.png)
+    ![Manage test profiles screen with the list of added test profiles](../email/assets/preview-profile-list.png)
 
     Based on the message personalization elements, this list displays data for each test profile in the related columns.
 
 >[!NOTE]
 >
->In addition to test profiles, [!DNL Journey optimizer] also allows you to test different variants of your content by previewing it and sending proofs using sample input data uploaded from a CSV / JSON file, or added manually. [Learn how to simulate content variations](../test-approve/simulate-sample-input.md)
+>In addition to test profiles, [!DNL Journey Optimizer] also allows you to test different variants of your content by previewing it and sending proofs using sample input data uploaded from a CSV / JSON file, or added manually. [Learn how to simulate content variations](../test-approve/simulate-sample-input.md)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-test-profiles.md}}

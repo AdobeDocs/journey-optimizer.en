@@ -50,7 +50,7 @@ topic_v2:
 >title="Your delegated subdomains display here."
 >abstract="Delegate your first subdomain. After delegation is complete, PTR records are created and email channels wil be enabled."
 
-Creating a subdomain for your email journeys andcampaigns allows brands to isolate varying types of traffic (marketing vs. corporate for example) into specific IP pools and with specific domains, which will speed up the IP warming process and improve deliverability overall.
+Creating a subdomain for your email journeys and campaigns allows brands to isolate varying types of traffic (marketing vs. corporate for example) into specific IP pools and with specific domains, which will speed up the IP warming process and improve deliverability overall.
 
 If you share a domain and it gets blocked or added to the deny list, it could impact your corporate mail delivery. However, reputation issues or blocks on a domain specific to your email marketing communications will impact just that flow of email. Using your main domain as the sender or 'From' address for multiple mail streams could also break email authentication, causing your messages to be blocked or placed in the spam folder.
 
@@ -58,16 +58,16 @@ If you share a domain and it gets blocked or added to the deny list, it could im
 >
 >You cannot use the same sending domain to send out messages from [!DNL Adobe Journey Optimizer] and from another product, such as [!DNL Adobe Campaign] or [!DNL Adobe Marketo Engage].
 
-## Why setting up subdomains? {#why-set-up-subdomains}
+## Why set up subdomains? {#why-set-up-subdomains}
 
 A subdomain is a division of your domain that can be used to isolate your brands, or various types of traffic - for example transactional messages and marketing communications.
 
-Let's take the example of the "mybrand.com" domain, that is used to send both transactional and marketing communications. In this situation, you can decide to set up two subdomains:
+Let us take the example of the "mybrand.com" domain, that is used to send both transactional and marketing communications. In this situation, you can decide to set up two subdomains:
 
-* "info.mybrand.com" subdomain for your transactional communications (purchases confirmation, password reset, etc.),
+* "info.mybrand.com" subdomain for your transactional communications (purchase confirmation, password reset, etc.),
 * "marketing.mybrand.com" subdomain for your prospecting emailings.
 
-By doing so, you will help preserve the reputation of your domain and other subdomains. For example, if the "marketing.mybrand.com" subdomains ended up being added to the block list by Internet Service Providers due to bad deliverability, this would prevent the whole "mybrand.com" domain and the "info.mybrand.com" subdomain from being added to the block list.
+By doing so, you will help preserve the reputation of your domain and other subdomains. For example, if the "marketing.mybrand.com" subdomain ended up being added to the block list by Internet Service Providers due to bad deliverability, this would prevent the whole "mybrand.com" domain and the "info.mybrand.com" subdomain from being added to the block list.
 
 When implementing a solution, there are requirements for externally-facing components: these include setting up links and web pages to be tracked, displaying mirror pages, etc.
 
@@ -97,7 +97,7 @@ Learn how to fully delegate a subdomain to Adobe in [this section](delegate-subd
 
 If you have domain-specific restriction policies and you want Adobe to have only partial control over DNS, you can choose to carry out all DNS-related activities on your side.
 
-CNAME subdomain set up enables you to create a subdomain and use CNAMEs to point to Adobe-specific records. Using this configuration, both you and Adobe share responsibility for maintaining DNS in order to setup environment for sending, rendering and tracking emails.
+CNAME subdomain setup enables you to create a subdomain and use CNAMEs to point to Adobe-specific records. Using this configuration, both you and Adobe share responsibility for maintaining DNS in order to set up the environment for sending, rendering and tracking emails.
 
 >[!CAUTION]
 >
@@ -111,7 +111,7 @@ Learn how to create a subdomain using CNAMEs to point to Adobe-specific records 
 
 The custom delegation method enables you to fully own controlling and maintaining all aspects of DNS that are required for delivering, rendering and tracking messages.
 
-In this case, you completely own and manage our own subdomains and have full control over the certificates which are generated as part of this process.
+In this case, you completely own and manage your own subdomains and have full control over the certificates which are generated as part of this process.
 
 Learn how to [set up a custom subdomain](delegate-custom-subdomain.md). If your subdomain currently uses CNAME, you can also [migrate from CNAME to custom delegation](custom-subdomain-migration.md).
 
@@ -139,3 +139,4 @@ If you have any question regarding subdomain configuration methods, reach out to
 * Get started with [deliverability](../reports/deliverability.md), or learn how to [manage the suppression list](manage-suppression-list.md)
 
 
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-about-subdomain-delegation.md}}

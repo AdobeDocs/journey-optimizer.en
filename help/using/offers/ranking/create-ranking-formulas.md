@@ -44,9 +44,11 @@ level_v2:
 ---
 # Ranking formulas {#create-ranking-formulas}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers ranking formulas for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Ranking formulas](../../experience-decisioning/ranking/ranking-formulas.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
 ## About ranking formulas {#about-ranking-formulas}
 
@@ -60,17 +62,17 @@ To create a ranking formula, follow the steps below:
 
 1. Access the **[!UICONTROL Components]** menu, then select the **[!UICONTROL Ranking]** tab. The **[!UICONTROL Formulas]** tab is selected by default. The list of previously created formulas is displayed.
 
-    ![](../assets/rankings-list.png)
+    ![Formulas list under the Ranking tab of the Components screen](../assets/rankings-list.png)
 
 1. Click **[!UICONTROL Create ranking]** to create a new ranking formula.
 
-    ![](../assets/ranking-create-formula.png)
+    ![Ranking formulas list with the Create ranking button](../assets/ranking-create-formula.png)
 
 1. Specify the formula name, description, and formula. 
 
     In this example, we want to boost the priority of all offers with the "hot" attribute if the actual weather is hot. To do this, the **contextData.weather=hot** was passed in the decisioning call. [Learn how to work with context data](../context-data.md)
 
-    ![](../assets/ranking-syntax.png)
+    ![Create ranking formula dialog with a formula entered](../assets/ranking-syntax.png)
 
     >[!IMPORTANT]
     >
@@ -80,7 +82,7 @@ To create a ranking formula, follow the steps below:
 
     It is now ready to be used in a decision to rank eligible offers for a placement (see [Configure offers selection in decisions](../offer-activities/configure-offer-selection.md)).
 
-    ![](../assets/ranking-formula-created.png)
+    ![Formulas list with a ranking formula selected and its details pane](../assets/ranking-formula-created.png)
 
 ## Ranking formula examples {#ranking-formula-examples}
 
@@ -136,13 +138,13 @@ if( offer.characteristics.get("city") = homeAddress.city, offer.rank.priority * 
 if( offer.selectionConstraint.endDate occurs <= 24 hours after now, offer.rank.priority * 3, offer.rank.priority)
 ```
 
-### Boost offers based on the customers propensity to purchase the product being offered
+### Boost offers based on the customer's propensity to purchase the product being offered
 
 You can boost the score for an offer based on a customer propensity score.
 
 In this example, the instance tenant is *_salesvelocity* and the profile schema contains a range of scores stored in an array:
 
-![](../assets/ranking-example-schema.png)
+![Profile schema tree with the individualScoring array](../assets/ranking-example-schema.png)
 
 Given this, for a profile such as:
 
@@ -164,9 +166,21 @@ Given this, for a profile such as:
 }
 ```
 
+The offers would contain an attribute for *propensityType* which matches the category from the scores.
+
+Your ranking formula can then set the priority of each offer to equal the customer's *propensityScore* for that *propensityType*. If no score is found, use the static priority set on the offer.
+
+**Ranking formula:**
+
+```
+let score = (select _Individual_Scoring1 from _salesvelocity.individualScoring
+             where _Individual_Scoring1.core.category.equals(offer.characteristics.get("propensityType"), false)).head().core.propensityScore
+in if(score.isNotNull(), score, offer.rank.priority)
+```
+
 ### Boost offers based on context data {#context-data}
 
-[!DNL Journey Optimizer] allows you to boost certain offers based on the context data being passed in the call. For example, if the `contextData.weather=hot` is passed, the priority of all offers with `attribute=hot` must be boosted. Detailed information on how to pass context data using the **Edge Decisioning** and **Decisioning** APIs, refer to [this section](../context-data.md)
+[!DNL Journey Optimizer] allows you to boost certain offers based on the context data being passed in the call. For example, if the `contextData.weather=hot` is passed, the priority of all offers with `attribute=hot` must be boosted. For detailed information on how to pass context data using the **Edge Decisioning** and **Decisioning** APIs, refer to [this section](../context-data.md)
 
 Note that when using the **Decisioning** API, the context data is added to the profile element in the request body, such as in the example below.
 
@@ -196,7 +210,7 @@ Here are examples illustrating how to use context data in ranking formulas to bo
 
 >[!NOTE]
 >
->In the Edge Decisiohning API examples, replace `<OrgID>` with your Organization Tenant ID.
+>In the Edge Decisioning API examples, replace `<OrgID>` with your Organization Tenant ID.
 
 +++Boost the offer priority by 10 if the channel from context data matches customer's preferred channel
 
@@ -261,3 +275,5 @@ Here are examples illustrating how to use context data in ranking formulas to bo
 >[!ENDTABS]
 
 +++
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-ranking-create-ranking-formulas.md}}

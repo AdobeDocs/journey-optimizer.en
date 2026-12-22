@@ -55,13 +55,13 @@ topic_v2:
 
 In [!DNL Adobe Journey Optimizer], when configuring a new email channel configuration, upon [selecting a subdomain](email-settings.md#ip-pools) from the list, the **[!UICONTROL Enable List-Unsubscribe]** option displays. It is enabled by default.
 
-![](assets/preset-list-unsubscribe.png)
+![Enable List-Unsubscribe toggle displayed after selecting a subdomain](assets/preset-list-unsubscribe.png)
 
 The one-click list unsubscribe URL is an unsubscribe link or button displayed next to the email sender information, and lets recipients instantly opt out of your mailing lists with a single click.
 
 For example, the one-click unsubscribe URL displays a link as below in Gmail:
 
-![](assets/preset-list-unsubscribe-header.png)
+![Unsubscribe link next to the sender information in Gmail](assets/preset-list-unsubscribe-header.png)
 
 >[!IMPORTANT]
 >
@@ -70,7 +70,7 @@ For example, the one-click unsubscribe URL displays a link as below in Gmail:
 Depending on the email client, and the email configuration unsubscription settings, clicking the unsubscribe link in the email header can have the following impacts:
 
 * When the **Mailto (unsubscribe)** feature is enabled, the unsubscribe request is sent to the default unsubscribe address based on the subdomain you configured.
-* When the **One-click unsubscribe URL** feature is enabled - or if you inserted an unsubscription URL in your email body content -, the recipient is directly opted-out, either at the channel level or at the ID level (depending on how the consent is set up), when the recipient clicks on the one-click unsubscribe URL (based on the subdomain you configured).
+* When the **One-click unsubscribe URL** feature is enabled - or if you inserted an unsubscription URL in your email body content -, the recipient is directly opted out, either at the channel level or at the ID level (depending on how the consent is set up), when the recipient clicks on the one-click unsubscribe URL (based on the subdomain you configured).
 
 >[!NOTE]
 >
@@ -98,7 +98,7 @@ When the **[!UICONTROL Enable List-Unsubscribe]** option is enabled, if supporte
 
 The List unsubscribe header offers two options, which are enabled by default unless you uncheck one or both:
 
-![](assets/surface-list-unsubscribe.png){width="80%"}
+![List unsubscribe preference options in the channel configuration](assets/surface-list-unsubscribe.png){width="80%"}
 
 * A **[!UICONTROL Mailto (unsubscribe)]** address, which is the destination address where unsubscribe requests are routed to for auto-processing. In [!DNL Journey Optimizer], the unsubscribe email address is the default **[!UICONTROL Mailto (unsubscribe)]** address displayed in the channel configuration, based on the [selected subdomain](email-settings.md#subdomains). <!--With this method, clicking the Unsubscribe link sends a pre-filled email to the unsubscribe address specified in the email header.-->
 
@@ -123,7 +123,7 @@ The **[!UICONTROL Mailto (unsubscribe)]** feature and the **[!UICONTROL One-clic
 
     * In the scenario where the **[!UICONTROL Enable List-Unsubscribe]** option is toggled on and the **[!UICONTROL One-click Unsubscribe URL]** feature is unchecked, if you add a [one-click opt-out link](../email/email-opt-out.md#one-click-opt-out) to a message created using this configuration, the List unsubscribe header picks up the one-click opt-out link you have inserted in the body of the email and uses that as the one-click unsubscribe URL value.
  
-        ![](assets/preset-list-unsubscribe-opt-out-url.png)
+        ![One click Opt-out link type in the Email Designer](assets/preset-list-unsubscribe-opt-out-url.png)
 
     * If you do not add a one-click opt-out link into your message content and the default **[!UICONTROL One-click unsubscribe URL]** is unchecked in the channel configuration settings, no URL is passed into the email header as part of the List unsubscribe header.
 
@@ -149,13 +149,13 @@ Currently, [!DNL Journey Optimizer] does not append a specific tag to unsubscrib
 
 If you are managing consent outside of Adobe, select the **[!UICONTROL Customer managed]** option to enter a custom unsubscribe email address and your own one-click unsubscribe URL.
 
-![](assets/surface-list-unsubscribe-custom.png){width="80%"}
+![Customer managed option in the List unsubscribe section](assets/surface-list-unsubscribe-custom.png){width="80%"}
 
-The **[!UICONTROL One-click Unsubscribe URL]** must be POST URL.
+The **[!UICONTROL One-click Unsubscribe URL]** must be a POST URL.
 
 >[!WARNING]
 >
->If you are using the **[!UICONTROL Customer managed]** option, Adobe is not storing any unsubscribe or consent data. With the **[!UICONTROL Customer managed]** option, organizations are electing to use an external system and will be responsible for managing their consent data in such external system. There is no auto synchronization of consent data between the external system and  [!DNL Journey Optimizer]. Any synching of consent data, which is sourced from the external system to update user consent data in [!DNL Journey Optimizer], must be initiated by the organization as a data transfer to push the consent data back into [!DNL Journey Optimizer].
+>If you are using the **[!UICONTROL Customer managed]** option, Adobe is not storing any unsubscribe or consent data. With the **[!UICONTROL Customer managed]** option, organizations are electing to use an external system and will be responsible for managing their consent data in such external system. There is no auto synchronization of consent data between the external system and [!DNL Journey Optimizer]. Any synching of consent data, which is sourced from the external system to update user consent data in [!DNL Journey Optimizer], must be initiated by the organization as a data transfer to push the consent data back into [!DNL Journey Optimizer].
 
 ### Append custom attributes to your endpoints {#custom-attributes}
 
@@ -181,6 +181,16 @@ When your recipients click a custom unsubscribe link, the parameters appended to
 
 The GET call to retrieve these parameters depends on the List unsubscribe option you are using - **[!UICONTROL One-click unsubscribe URL]** or **[!UICONTROL Mailto (unsubscribe)]**.
 
+All the GET calls use the same authentication:
+
+* Use an OAuth Server-to-Server credential from Adobe Developer Console and send `Authorization: Bearer <access token>`. Learn more in the [OAuth Server-to-Server implementation guide](https://developer.adobe.com/developer-console/docs/guides/authentication/ServerToServerAuthentication/implementation){target="_blank"}.
+* Access tokens expire, usually after 24 hours (see `expires_in`). Cache and reuse them rather than generating one per call.
+* The credential needs Profile write permission in the sandbox, otherwise the API returns 403.
+
+The values of the **params**, **pid**, **emailParams**, **emailParamsSub**, and **emailParamsBody** parameters are opaque tokens. Pass them exactly as you received them (URL-encoded), and do not validate their format, because it may change.
+
+In the consent responses, **unsubscribeScope** is **channel** or **id**. Responses can also include **campaignId**, **journeyVersionId**, and **journeyActionId**. Fields without a value are left out.
+
 <!--To configure the API to send back the information to [!DNL Adobe Journey Optimizer] when a recipient has unsubscribed using the List unsubscribe option with custom endpoints, follow the steps below.-->
 
 +++ One-click unsubscribe URL
@@ -202,7 +212,7 @@ Header requirements:
 
 * x-api-key
 * x-gw-ims-org-id
-* authorization (user token from your technical account)
+* Authorization: `Bearer <access token>`
 
 Below are sample parameters and the consent response:
 
@@ -215,14 +225,14 @@ Consent response:
 
 ```
 {
-    "profileNameSpace": " CRMID ",
+    "profileNameSpace": "CRMID",
     "profileId": "5142733041546020095851529937068211571",
     "emailAddress": "john@google.com",
     "emailNameSpace": "Email",
     "sandboxId": "sandboxId",
-    "optOutLevel": "channel",
+    "unsubscribeScope": "channel",
     "channelType": "email",
-    "timestamp": "2024-11-26T14:25:09.316930Z"
+    "timestamp": "2024-11-26T14:25:09.316930Z",
     "utm": [
          {
             "utm_source": "AJO",
@@ -252,7 +262,7 @@ Header requirements:
 
 * x-api-key
 * x-gw-ims-org-id
-* authorization (user token from your technical account)
+* Authorization: `Bearer <access token>`
 
 Below are sample parameters and the consent response:
 
@@ -264,12 +274,11 @@ Consent response:
 
 ```
 {
-    "profileNameSpace": " CRMID ",
+    "profileNameSpace": "CRMID",
     "profileId": "5142733041546020095851529937068211571",
-    "emailAddress": "john@google.com",
     "emailNameSpace": "Email",
     "sandboxId": "sandboxId",
-    "optOutLevel": "channel",
+    "unsubscribeScope": "channel",
     "channelType": "email",
     "timestamp": "2024-11-26T14:25:09.316930Z"
 }
@@ -315,20 +324,19 @@ Header requirements:
 
 * x-api-key
 * x-gw-ims-org-id
-* authorization (user token from your technical account)
+* Authorization: `Bearer <access token>`
 
 Consent response:
 
 ```
 {
-    "profileNameSpace": " CRMID ",
+    "profileNameSpace": "CRMID",
     "profileId": "5142733041546020095851529937068211571",
-    "emailAddress": "john@google.com",
     "emailNameSpace": "Email",
     "sandboxId": "sandboxId",
-    "optOutLevel": "channel",
+    "unsubscribeScope": "channel",
     "channelType": "email",
-    "timestamp": "2024-11-26T14:25:09.316930Z"
+    "timestamp": "2024-11-26T14:25:09.316930Z",
     "utm": [
         {
             "utm_source": "AJO",

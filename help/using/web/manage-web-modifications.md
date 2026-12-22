@@ -53,15 +53,17 @@ You can easily manage all the components, adjustments and styles you added to yo
 
 ## Work with the Modifications pane {#use-modifications-pane}
 
+To review and manage your web experience changes in the Modifications pane, follow these steps:
+
 1. Select the **[!UICONTROL Modifications]** icon to display the corresponding pane on the left.
 
-    ![](assets/web-designer-modifications-pane.png)
+    ![Modifications pane listing the changes made to the page](assets/web-designer-modifications-pane.png)
 
 1. You can review each of the changes you made to the page.
 
 1. Select an unwanted modification and click the **[!UICONTROL Delete modification]** option from the **[!UICONTROL More actions]** button to remove it.
 
-    ![](assets/web-designer-modifications-delete.png)
+    ![Delete modification option in the More actions menu of a modification](assets/web-designer-modifications-delete.png)
 
     >[!CAUTION]
     >
@@ -71,29 +73,29 @@ You can easily manage all the components, adjustments and styles you added to yo
 
 1. To delete multiple modifications at the same time, click the **[!UICONTROL Select]** button on top of the **[!UICONTROL Modifications]** pane, check the modifications of your choice and click the **[!UICONTROL Delete]** icon.
 
-    ![](assets/web-designer-modifications-select-delete.png)
+    ![Modifications pane with two modifications selected and the Delete icon](assets/web-designer-modifications-select-delete.png)
 
 1. Use the **[!UICONTROL More actions]** button on top of the **[!UICONTROL Modifications]** pane to delete all modifications at once.
 
-    ![](assets/web-designer-delete-modifications.png)
+    ![More actions menu on top of the Modifications pane with delete all options](assets/web-designer-delete-modifications.png)
 
-1. You can also delete only the invalid modifications, meaning the changes that were overriden by other changes. For example, if you modify the color of a text and then you delete that text, the color modification becomes invalid as the text does not exist anymore.
+1. You can also delete only the invalid modifications, meaning the changes that were overridden by other changes. For example, if you modify the color of a text and then you delete that text, the color modification becomes invalid as the text does not exist anymore.
 
 1. You can cancel and redo actions using the **[!UICONTROL Undo/Redo]** button on top right of the screen.
 
-    ![](assets/web-designer-undo-redo.png)
+    ![Undo/Redo button with the Undo and Redo options in the web designer](assets/web-designer-undo-redo.png)
 
     Click and hold the button to switch between the **[!UICONTROL Undo]** and **[!UICONTROL Redo]** options. Then click the button itself to apply the desired action.
 
 ## Add modifications from the dedicated pane {#add-modifications}
 
-When editing a page using the web designer, you can  add new changes to your content directly from the **[!UICONTROL Modifications]** pane - without the need to select a component and edit it from the web designer interface. Follow the steps below.
+When editing a page using the web designer, you can add new changes to your content directly from the **[!UICONTROL Modifications]** pane - without the need to select a component and edit it from the web designer interface. Follow the steps below.
 
 1. From the **[!UICONTROL Modifications]** pane, click the **[!UICONTROL More actions]** button.
 
 1. Select **[!UICONTROL Add a modification]**.
 
-    ![](assets/web-designer-add-modification.png)
+    ![Add a modification option in the More actions menu of the Modifications pane](assets/web-designer-add-modification.png)
 
 1. Select the modification type:
 
@@ -104,7 +106,7 @@ When editing a page using the web designer, you can  add new changes to your con
 
 1. Click the **[!UICONTROL More actions]** button next to your modification and select **[!UICONTROL Info]** to display its details.
 
-    ![](assets/web-designer-add-modification-info.png)
+    ![Info details of a Set Page Head modification in the Modifications pane](assets/web-designer-add-modification-info.png)
 
 ### CSS selector {#css-selector}
 
@@ -114,7 +116,7 @@ To add a **CSS Selector** type modification, follow the steps below.
 
 1. The **[!UICONTROL CSS Element Selector]** field helps you find and select the HTML elements (or nodes in the DOM tree) you want to apply changes on. <!--specify the desired CSS element that you want to modify.-->
 
-    ![](assets/web-designer-add-modification-css.png)
+    ![Add a modification pane with CSS Selector as the Modification type](assets/web-designer-add-modification-css.png)
 
 1. Select an action type (**[!UICONTROL Set Content]** or **[!UICONTROL Set Attribute]**) and fill in the required information/content.
 
@@ -122,7 +124,7 @@ To add a **CSS Selector** type modification, follow the steps below.
 
     * **[!UICONTROL Set Attribute]**: specify an attribute to be associated with the current CSS selector so that this selector can then be identified also by this attribute. To do so, enter a name in the **[!UICONTROL Attribute name]** field and a value in the **[!UICONTROL Content]** field. If the attribute already exists, the value is updated; otherwise a new attribute is added with the specified name and value.
 
-        ![](assets/web-designer-add-modification-css-attribute.png)
+        ![Add a modification pane with Set attribute as the Action Type](assets/web-designer-add-modification-css-attribute.png)
 
 ### Page `<head>` {#page-head}
 
@@ -141,7 +143,7 @@ To add a **Page `<head>`** type modification, follow the steps below.
 
 1. Select **[!UICONTROL Page `<head>`]** as the modification type.
 
-    ![](assets/web-designer-add-modification-head-type.png)
+    ![Add a modification pane with Page head as the Modification type](assets/web-designer-add-modification-head-type.png)
 
 1. Add your custom code in the **[!UICONTROL Content]** box.
 
@@ -151,7 +153,7 @@ To add a **Page `<head>`** type modification, follow the steps below.
 
 1. Click the **[!UICONTROL Advanced editing options]** button. The personalization editor opens.
 
-    ![](assets/web-designer-add-modification-head-advanced.png)
+    ![Advanced editing options button in the Add a modification pane](assets/web-designer-add-modification-head-advanced.png)
 
     You can leverage the [!DNL Journey Optimizer] personalization editor with all its personalization and authoring capabilities. [Learn more](../personalization/personalization-build-expressions.md)
 
@@ -211,7 +213,7 @@ Each change creates a new element in the **[!UICONTROL Modifications]** panel. B
 
 +++
 
-+++ **Be careful when using the **[!UICONTROL Page `<head>`]** modification type for two campaigns impacting the same URL.**
++++ **Be careful when using the [!UICONTROL Page `<head>`] modification type for two campaigns impacting the same URL.**
 
 If you use the **[!UICONTROL Page `<head>`]** modification type for two campaigns impacting the same URL, the JavaScript is injected into the page from both campaigns. [!DNL Journey Optimizer] automatically determines the order of the delivered content. Make sure the code does not depend on placement. It is up to you to make sure there are no conflicts in the code.
 

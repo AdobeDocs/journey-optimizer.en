@@ -49,7 +49,7 @@ To configure you channel configuration:
 
 1. From the **[!UICONTROL Execution details]** section of your **[!UICONTROL Channel configuration]**, access the **[!UICONTROL Orchestrated campaigns]** tab.
 
-     ![](assets/target-dimension-3.png)
+     ![Orchestrated campaign tab in Execution details of the Channel configuration](assets/target-dimension-3.png)
 
 1. Click **[!UICONTROL Enabled]** to make it compatible with Orchestrated campaigns.
 
@@ -63,7 +63,7 @@ To configure you channel configuration:
 
 1. Select from the drop-down your [previously created Target Dimension](target-dimension.md#targeting-dimension).
 
-     ![](assets/target-dimension-4.png)
+     ![Target Dimension drop-down in the Execution dimension section](assets/target-dimension-4.png)
 
 1. If you selected **[!UICONTROL Target + Secondary Dimension]** as the delivery method, choose a **[!UICONTROL Secondary Dimension]** to define the context for message delivery.
 
@@ -86,7 +86,7 @@ To configure you channel configuration:
 
 1. From the **[!UICONTROL Delivery address]** field, click ![edit icon](assets/do-not-localize/edit.svg) to choose the specific field to use for your message delivery.
 
-     ![](assets/target-dimension-4.png)
+     ![Delivery address field in the Execution Address section](assets/target-dimension-4.png)
 
 1. Once configured, click **[!UICONTROL Submit]**.
 
@@ -113,3 +113,5 @@ www.YourLandingURL.com?utm_source=AJO&utm_campaign={{context.system.source.id}}&
 ```
 
 Learn more about URL tracking parameters in [this section](../email/url-tracking.md).
+
+{{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-channel-config.md}}

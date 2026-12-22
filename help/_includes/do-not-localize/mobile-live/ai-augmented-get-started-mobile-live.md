@@ -9,7 +9,7 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** This page introduces Live activities as persistent, real-time updates on the Android or iPhone Lock Screen and Dynamic Island, and explains that in Adobe Journey Optimizer they are sent only through API-triggered campaigns.
+* **TL;DR:** This page introduces Live activities as persistent, real-time updates on the iPhone Lock Screen and Dynamic Island, and as Live Updates on Android, and explains that in Adobe Journey Optimizer they are sent only through API-triggered campaigns.
 
 **Intents:**
 
@@ -40,10 +40,21 @@ For complete understanding, this information should be combined with the documen
 
 **FAQ:**
 
-* **Q: Which devices show Live activities?** — The page describes Live activities on the Android or iPhone Lock Screen and Dynamic Island.
+* **Q: Which devices show Live activities?** — The page describes Live activities on the iPhone Lock Screen and Dynamic Island, and as Live Updates on Android.
 * **Q: How are Live activities initiated?** — Only via API-triggered campaigns, with all personalization performed through your own payload.
 * **Q: When should I use API-triggered Marketing versus API-triggered Transactional?** — Marketing for broadcast, audience-based use cases such as sports scores or flight status; Transactional for individual 1:1 use cases such as order tracking or booking confirmations.
-* **Q: What are the quick start steps?** — Create a mobile configuration, integrate the Adobe Experience Platform Mobile SDK, create a Live activity through an API-triggered campaign, then track the impact with built-in reports.
+* **Q: What are the quick start steps?** — Create a mobile configuration for your iOS or Android app, integrate the Adobe Experience Platform Mobile SDK on iOS (Android uses the standard FCM registration token), create a Live activity through an API-triggered campaign, then track the impact with built-in reports.
+
+**Personas:**
+
+* **marketer:** Can start, update, and end Live activities programmatically through API-triggered campaigns in Adobe Journey Optimizer. Can select API-triggered Marketing for broadcast use cases, such as sports scores and flight status updates. Can select API-triggered Transactional for individual use cases, such as order tracking and booking confirmations. Where: "Guardrails".
+
+**Onboarding:**
+
+* **Level:** Beginner
+* **First minimal step:** Set up your environment by creating a mobile configuration.
+* **Success check:** You can start measuring the impact of your Live activity with built-in reports.
+* **Next:** Integrate with the Adobe Experience Platform Mobile SDK to enable real-time, dynamic updates on the Lock Screen and Dynamic Island on iOS (Android uses the standard FCM registration token): [Configure the Live activities channel](/help/using/mobile-live/mobile-live-configuration-sdk.md); Use API-triggered campaigns in Journey Optimizer to start your Live activity: [Create a Live activity message](/help/using/mobile-live/create-mobile-live.md)
 
 +++
 

@@ -63,21 +63,21 @@ Follow these steps to create multilingual content using manual translation:
 
 ## Create language settings {#language-settings}
 
-In this section, you can set your different locales for managing your multilingual content. You can also choose the attribute that you want to use to look up information related to profile language
+In this section, you can set your different locales for managing your multilingual content. You can also choose the attribute that you want to use to look up information related to profile language.
 
 1. From the **[!UICONTROL Administration]** menu, access **[!UICONTROL Channel]** > **[!UICONTROL General settings]**.
 
 1. In the **[!UICONTROL Language settings]** menu, click **[!UICONTROL Create language settings]**.
 
-    ![](assets/language_settings_1.png)
+    ![Create language setting button on the Language settings page](assets/language_settings_1.png)
 
-1. Type-in the name of your **[!UICONTROL Language settings]** and choose **[!UICONTROL Manual Translation]**.
+1. Type in the name of your **[!UICONTROL Language settings]** and choose **[!UICONTROL Manual Translation]**.
    
-1. Select the **[!UICONTROL Locales]** associated to this settings. You can add a maximum of 50 locales. A language setting needs at least two locales.
+1. Select the **[!UICONTROL Locales]** associated to this setting. You can add a maximum of 50 locales. A language setting needs at least two locales.
 
     If a **[!UICONTROL Locale]** is missing, you can manually create it beforehand from the **[!UICONTROL Translation]** menu or by API. Refer to [Create a new Locale](multilingual-locale.md).
 
-    ![](assets/multilingual-settings-2.png)
+    ![Locales field in the Select your locales section of the language settings](assets/multilingual-settings-2.png)
 
 1. Select a **[!UICONTROL Fallback preferences]** to define a backup option for when a profile does not meet the necessary criteria for content delivery.
 
@@ -90,11 +90,11 @@ In this section, you can set your different locales for managing your multilingu
 
 1. If you select **[!UICONTROL Select profile language preference attributes]**, choose the relevant attribute from the **[!UICONTROL Profile language preference attributes]** menu to look up profile language information.
 
-    ![](assets/multilingual-settings-3.png)
+    ![Profile language preference attribute dialog with Preferred language selected](assets/multilingual-settings-3.png)
 
 1. If you select **[!UICONTROL Create custom conditional rules]**, select the locale for which you want to create conditions. Then, build rules based on factors like user location, language preferences, or other contextual elements.
 
-    ![](assets/multilingual-settings-4.png)
+    ![Add conditions button for a locale in the Custom conditional settings](assets/multilingual-settings-4.png)
 
 1. Start creating conditions by adding an attribute, event, or audience to define your target group.
 
@@ -102,7 +102,7 @@ In this section, you can set your different locales for managing your multilingu
     >
     >Contextual data is available exclusively for Web, In-App, Code-based Experience and Content cards channels. If used for Email, Mobile message, Push notification or Direct mail channels, without additional attributes, the campaign or journey will be sent in the language of the first option on the list.
 
-    ![](assets/multilingual-settings-6.png)
+    ![Add conditions dialog with a Preferred language condition](assets/multilingual-settings-6.png)
 
     +++Prerequisites to use contextual events in your conditions
 
@@ -116,7 +116,7 @@ In this section, you can set your different locales for managing your multilingu
 
     2. In the rule's **[!UICONTROL IF]** section, add an event configured as below:
 
-        ![](assets/multilingual-experience-events-rule-if.png)
+        ![Event Configuration for the AEP Request Event in the IF section of a rule](assets/multilingual-experience-events-rule-if.png)
 
         * Choose the **[!UICONTROL Extension]** you are working with.
         * In the **[!UICONTROL Event type]** field, select "AEP Request Event".
@@ -125,7 +125,7 @@ In this section, you can set your different locales for managing your multilingu
 
     3. In the rule's **[!UICONTROL THEN]** section, add an action configured as below:
 
-        ![](assets/multilingual-experience-events-rule-then.png)
+        ![Action Configuration with the Attach Data action in the THEN section of a rule](assets/multilingual-experience-events-rule-then.png)
 
         * Choose the **[!UICONTROL Extension]** you are working with.
         * In the **[!UICONTROL Action Type]** field, select "Attach Data".
@@ -151,7 +151,7 @@ In this section, you can set your different locales for managing your multilingu
 
 1. Once you have created a condition for a locale, you can reuse it for other locales instead of rebuilding it from scratch. Click **[!UICONTROL Copy to...]** then select one or more target locales to apply the condition to.
 
-    ![](assets/multilingual-settings-7.png)
+    ![Copy to button and panel for copying a locale's condition to other locales](assets/multilingual-settings-7.png)
 
     >[!NOTE]
     >
@@ -161,15 +161,15 @@ In this section, you can set your different locales for managing your multilingu
 
 1. To delete a locale, click the bin icon.
 
-    ![](assets/multilingual-settings-5.png)
+    ![Reorderable locale list with bin icons in Custom conditional settings](assets/multilingual-settings-5.png)
 
 1. Click **[!UICONTROL Submit]** to create your **[!UICONTROL Language settings]**.
 
 Note that after setting up your language preferences, you will no longer have the option to edit them.
 
-To add a locale or change the conditions of an active **[!UICONTROL Language settings]**, access ![](assets/do-not-localize/Smock_More_18_N.svg) and select **[!UICONTROL Duplicate]**. This creates a copy of the existing setting that you can then edit.
+To add a locale or change the conditions of an active **[!UICONTROL Language settings]**, access ![More actions](assets/do-not-localize/Smock_More_18_N.svg) and select **[!UICONTROL Duplicate]**. This creates a copy of the existing setting that you can then edit.
 
-![](assets/multilingual-settings-8.png)
+![More actions menu with the Duplicate option on the Language settings page](assets/multilingual-settings-8.png)
 
 <!--
 1. Access the **[!UICONTROL channel configurations]** menu and create a new channel configuration or select an existing one.
@@ -194,15 +194,15 @@ After setting up your multilingual content, you are ready to craft your campaign
     
     When the content is ready, click **[!UICONTROL Save]** and return to the campaign configuration screen.
 
-    ![](assets/multilingual-campaign-2.png)
+    ![Save button and back arrow in the top bar of the Email Designer](assets/multilingual-campaign-2.png)
 
 1. From the **[!UICONTROL Actions]** menu, select **[!UICONTROL Add languages]**.
 
-    ![](assets/multilingual-campaign-9.png)
+    ![Add languages button in the Languages section of the Actions tab](assets/multilingual-campaign-9.png)
 
 1. Select the **[!UICONTROL Language settings]** you created previously. [Learn more](#language-settings)
 
-    ![](assets/multilingual-campaign-3.png)
+    ![Language settings dialog with a Manual translation setting selected](assets/multilingual-campaign-3.png)
 
 1. From the drop-down menu, select the locale to associate with your existing content.
 
@@ -212,15 +212,15 @@ After setting up your multilingual content, you are ready to craft your campaign
     >
     >This operation processes the full email payload and is subject to the same [message content size guardrail](../start/guardrails.md#message-content-size) as journey publication: a maximum of 2 MB, with a recommended size below 1 MB. For larger content, copy to fewer locales at a time.
 
-    ![](assets/multilingual-campaign-4.png)
+    ![More actions menu with the Copy to other locales option for a locale](assets/multilingual-campaign-4.png)
 
 1. After the content is copied to the selected **[!UICONTROL Locales]**, open each locale and click **[!UICONTROL Edit email body]** to translate the content.
 
-    ![](assets/multilingual-campaign-5.png)
+    ![Edit email body button for the selected locale in the Content tab](assets/multilingual-campaign-5.png)
 
 1. To disable a locale, open its **[!UICONTROL More action]** menu.
 
-    ![](assets/multilingual-campaign-6.png)
+    ![More actions menu with the Disable locale option for a locale](assets/multilingual-campaign-6.png)
 
     >[!NOTE]
     >
@@ -228,7 +228,7 @@ After setting up your multilingual content, you are ready to craft your campaign
 
 1. To deactivate the multilingual configuration, select **[!UICONTROL Add languages]** from the **[!UICONTROL Actions]** menu, then select the language to retain for your content.
 
-    ![](assets/multilingual-campaign-7.png)
+    ![Select local language dialog for deactivating the multilingual configuration](assets/multilingual-campaign-7.png)
 
 1. Click **[!UICONTROL Review to activate]** to display a summary of the campaign.
 
@@ -236,7 +236,7 @@ After setting up your multilingual content, you are ready to craft your campaign
 
 1. Preview the multilingual content to verify how it renders in each language.
 
-    ![](assets/multilingual-campaign-8.png)
+    ![Review to activate page with the Language menu open to preview each locale](assets/multilingual-campaign-8.png)
 
 Your campaign or journey is now ready to activate. After messages are sent, use reports to measure the performance of your multilingual content.
 
@@ -253,3 +253,5 @@ If multilingual content returns an error code, see [Multilingual content errors]
 1. From your delivery action, click Edit content.
 1. Click Add languages.
 -->
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-multilingual-manual.md}}
