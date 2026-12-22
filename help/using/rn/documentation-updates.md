@@ -353,14 +353,6 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 * A new **Use Image settings mode** section has been added to the generative content documentation. It explains the **Balanced**, **DAM**, and **Creative** modes available under **[!UICONTROL Image settings]**, which control whether AI-generated content sources images from your Digital Asset Management library, generates them with AI, or blends both. [Read more](../content-management/generative-uc.md#image-mode)
 
-* The **Get started with datasets** and **Query examples** pages have been updated to clarify that dataset status events (such as `sent` and `bounce`) are recorded as separate, append-only records rather than updates to an existing record. [Read more](../data/get-started-datasets.md#system-datasets)
-
-* The **AJO Entity Dataset** has been added to the system datasets list. Its reference in **Query examples** now explains write timing and why metadata records created before a journey rename can retain the earlier journey name. [Read more](../data/datasets-query-examples.md#entity-dataset)
-
-* A new **Event routing by channel** table has been added to the **Get started with datasets** page, showing which dataset receives each event type per channel — including WhatsApp quick-reply interactions (Email Tracking Experience Event Dataset) versus WhatsApp Flow template submissions (Channel Tracking Event Dataset, not Message Feedback), and SMS (Infobip) inbound keyword events (Email Tracking Experience Event Dataset by default). [Read more](../data/get-started-datasets.md#event-routing)
-
-* The **Query examples** page has been updated to clarify that, for **Journey Step Events** reaction-activity records, the `profileID` and `nodeID` fields can be empty by design, since that correlated detail is not required for journey progression at the reaction step. [Read more](../data/datasets-query-examples.md#journey-step-event)
-
 * The **Destinations** description under **Left navigation > Main sections** has been updated to note that organizations with [!DNL Real-Time CDP] or [!DNL Adobe Journey Optimizer] can also activate audiences to eligible personalization destinations, such as [!DNL Adobe Target], from the Experience Platform destinations catalog. [Read more](../start/user-interface.md#main-sections)
 
 * How-to videos have been added to the Loyalty Challenges documentation for creating challenges, setting up reward providers, and monitoring challenge performance. [Watch the challenge videos](../loyalty-challenges/create-challenges.md#video), [watch the reward provider video](../loyalty-challenges/reward-definition-guide.md#video), and [watch the Explore loyalty performance video](../loyalty-challenges/loyalty-performance.md#video).

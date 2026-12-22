@@ -133,11 +133,11 @@ Use this table to see which dataset receives each type of event, per channel —
 
 | Channel | Event type | Dataset |
 |---|---|---|
-| Email | Delivery status (`sent`, `delivered`, `bounce`) | AJO Message Feedback Event Dataset |
+| Email | Delivery feedback (statuses depend on the channel and provider) | AJO Message Feedback Event Dataset |
 | Email | Interactions (opens, clicks) | AJO Email Tracking Experience Event Dataset |
 | SMS / RCS / MMS | Delivery status | AJO Message Feedback Event Dataset |
-| SMS (Infobip) | Inbound keyword events | AJO Email Tracking Experience Event Dataset by default — routed to a custom dataset only if [explicitly configured](../mobile/custom-dataset-inbound-keywords.md) |
-| Push | Delivery status and interactions | AJO Push Tracking Experience Event Dataset |
+| Push | Delivery feedback | AJO Message Feedback Event Dataset |
+| Push | Impressions, clicks, and opens | AJO Push Tracking Experience Event Dataset |
 | WhatsApp | Delivery feedback | AJO Message Feedback Event Dataset |
 | WhatsApp | Quick-reply and other button-tap interactions | AJO Email Tracking Experience Event Dataset (`whatsAppChannelContext` field group) |
 | WhatsApp | Flow template submissions | AJO Channel Tracking Event Dataset — **not** the Message Feedback Event Dataset |

@@ -146,7 +146,7 @@ Once your WhatsApp API credentials have been successfully created, you can now c
 
 >[!NOTE]
 >
->* Delivery feedback (for example sent, delivered, read, error) is captured in the **AJO Message Feedback Event Dataset**.
+>* Delivery feedback (the statuses available depend on the provider and event) is captured in the **AJO Message Feedback Event Dataset**.
 >* Quick replies and other button-tap interactions are captured in the **AJO Email Tracking Experience Event Dataset**, under the `whatsAppChannelContext` field group.
 >* WhatsApp Flow template submissions are captured in the **AJO Channel Tracking Event Dataset**.
 >

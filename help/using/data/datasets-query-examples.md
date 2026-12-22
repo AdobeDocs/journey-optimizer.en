@@ -547,11 +547,7 @@ Dataset to store entity metadata for messages sent to the end user.
 
 The related schema is the AJO Entity Record Schema. For field names and paths, see the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}.
 
->[!NOTE]
->
->The Entity Dataset is a **metadata dataset**, not a send or delivery log. It is not the source for delivery status or interaction-event timestamps. Use the Message Feedback Event Dataset or the applicable Tracking Experience Event Dataset for delivery and interaction analysis.
-
-This dataset gives you access to marketer defined metadata which allows you to get better reporting insights when Journey Optimizer datasets are exported out for reporting visualization in external tools. Use `messageID` together with the other technical identifiers available in the relevant schemas to correlate Entity Dataset records with Message Feedback and Tracking Experience Event records. Do not assume that `messageID` alone defines a unique message grain.
+This dataset gives you access to marketer defined metadata which allows you to get better reporting insights when Journey Optimizer datasets are exported out for reporting visualization in external tools. This is achieved using the messageID attribute which helps stitch various datasets such as Message Feedback Dataset and Experience Event Tracking Datasets to get details of a message delivery from sending to tracking at a profile level.
 
 The Entity Dataset is a metadata dataset, not a send or delivery log. It does not record per-send delivery or interaction events. Use the Message Feedback Event Dataset or the Tracking Experience Event Datasets for delivery and interaction analysis.
 
