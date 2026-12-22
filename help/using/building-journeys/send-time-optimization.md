@@ -50,18 +50,18 @@ topic_v2:
 
 >[!CONTEXTUALHELP]
 >id="jo_bestsendtime_disabled"
->title="About Sent time optimization"
+>title="About Send-Time Optimization"
 >abstract="[!DNL Adobe Journey Optimizer]'s Send-Time Optimization feature, powered by Adobe's AI services, can predict the best time to send an email or push message to maximize engagement based on historical open and click rates."
 
 >[!CONTEXTUALHELP]
 >id="jo_bestsendtime_email"
 >title="Activate Send-Time Optimization"
->abstract="A radio button determines whether to optimize on email opens or email click-throughs. The send times used by the system can also be bracketed with a value for the Send within the next option."
+>abstract="Turn on Send-Time Optimization to send this email at the best time for each profile. Use **Optimize send time for** to choose between **Opens** and **Clicks**, then set in **Send within next** the maximum number of hours the system can wait before sending."
 
 >[!CONTEXTUALHELP]
 >id="jo_bestsendtime_push"
 >title="Activate Send-Time Optimization"
->abstract="Push messages defaults to the opens option, as clicks are not applicable for push messaging. The send times used by the system can also be bracketed with a value for the Send within the next option."
+>abstract="Turn on Send-Time Optimization to send this push notification at the best time for each profile. Push notifications are always optimized for opens. Use **Send within next** to set the maximum number of hours the system can wait before sending."
 
 [!DNL Adobe Journey Optimizer]'s Send-Time Optimization feature, powered by Adobe's Journey AI services, chooses the optimal send time for email and push messages to maximize customer engagement, based on your customers' historical open and click behavior.
 
