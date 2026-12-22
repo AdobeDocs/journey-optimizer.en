@@ -145,7 +145,7 @@ The AJO Message Feedback Event Dataset stores message delivery feedback generate
 
 The related schema is `AJO Message Feedback Event` Schema.
 
-To join this dataset with the AJO Email Tracking Experience Event Dataset, use `messageID`, the correlation ID shared by feedback and tracking events. Do not ingest customer data into system datasets such as this one.
+To relate the delivery outcome of a message to its email opens and clicks, join this dataset with the AJO Email Tracking Experience Event Dataset on `messageID`, the correlation ID shared by feedback and tracking events. Do not ingest customer data into system datasets such as this one.
 
 >[!NOTE]
 >
