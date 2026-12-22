@@ -57,11 +57,7 @@ topic_v2:
 
 To view the complete list of fields and attributes for each schema, consult the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}.
 
-See also several commonly used [examples to query Journey Step Events](../reports/query-examples.md). 
-
->[!CAUTION]
->
->Do not ingest customer data into Journey Optimizer system datasets.
+See also several commonly used [examples to query Journey Step Events](../reports/query-examples.md). Do not ingest customer data into Journey Optimizer system datasets.
 
 ## Choose the correct dataset {#choose-the-correct-dataset}
 
