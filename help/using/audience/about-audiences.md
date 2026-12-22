@@ -92,6 +92,8 @@ Audiences can be generated using different methods:
     * Batch Segmentation: Audiences are refreshed every 24 hours, capturing a snapshot of profiles at a fixed interval. When used in journeys, newly qualified segment members may not appear until the next snapshot. [Learn more about timing](../building-journeys/audience-qualification-events.md#timing-segment-membership).
     * Edge Segmentation: Audiences are evaluated instantaneously on the edge, allowing for real-time personalization.
 
+    Events from the [!DNL Journey Optimizer] feedback and tracking datasets, such as bounces and opens, are batch-ingested with up to two hours of latency. Choosing streaming or Edge segmentation does not make them available in real time. For an immediate reaction, use an event that your own system streams in, or an updated profile attribute. Otherwise, plan for the batch delay. [Learn more](../data/get-started-datasets.md)
+
     [Learn how to build segment definitions](creating-a-segment-definition.md) 
 
 * **Custom upload**: Import an audience using a CSV file. [Learn how to create Custom Upload audiences](custom-upload.md)
