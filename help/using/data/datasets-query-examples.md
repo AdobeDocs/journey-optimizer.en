@@ -104,6 +104,18 @@ This message does not necessarily mean the dataset failed to provision. Before c
 
 If the dataset should contain data and the table remains unavailable, collect the sandbox name, dataset name, query ID, and timestamp before contacting Adobe Support.
 
+## Choose identifiers for analysis {#choose-identifiers}
+
+The identifier to use depends on what you want to analyze. Before you write a query, check the fields available in your schema in the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}.
+
+| To analyze | Use | Keep in mind |
+|---|---|---|
+| A person | The identities in the `identityMap` field of the event. In Journey Step Events, use the `profileID` field. | Namespaces and the position of an identity in the array depend on your configuration. Inspect your own records instead of assuming a fixed namespace or position. In the Message Feedback Event Dataset, `identityMap` reflects only the identity used at runtime. [Learn more](#isp-outage-query) |
+| One message across datasets | `messageID`, shared by Message Feedback and tracking events | In some journeys, the same `messageID` can be reused. Combine it with other identifiers to count individual sends. [Learn more](#message-feedback-event-dataset) |
+| Message and journey metadata | The Entity Dataset, joined to feedback or tracking records | The Entity Dataset is a metadata dataset, not a send or delivery log. [Learn more](#entity-dataset) |
+
+No single identifier works for every pair of datasets. Validate a join on a small sample of records before you rely on it for reporting.
+
 ## Email tracking Experience event dataset{#email-tracking-experience-event-dataset}
 
 _Name in the interface: AJO Email Tracking Experience Event Dataset_
