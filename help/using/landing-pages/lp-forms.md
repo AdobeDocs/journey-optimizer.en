@@ -77,13 +77,13 @@ When creating a preset:
 
 To create a form preset, follow the steps below.
 
-1. To access the **[!UICONTROL Form presets]** inventory, select **[!UICONTROL Administration]** > **[!UICONTROL Channels]** >**[!UICONTROL Form settings]** from the left menu.
+1. To access the **[!UICONTROL Form presets]** inventory, select **[!UICONTROL Administration]** > **[!UICONTROL Channels]** > **[!UICONTROL Form settings]** from the left menu.
 
 1. Click **[!UICONTROL Create form preset]**.
 
 1. Update the name to retrieve it more easily and add a description if needed.
 
-    ![](assets/lp_create-form-preset.png){width=80%}
+    ![Create form preset screen](assets/lp_create-form-preset.png){width=80%}
 
 1. Select the **[!UICONTROL Streaming connection]** to use for that form. This is the streaming endpoint where data is sent upon submitting the form.
 
@@ -96,13 +96,19 @@ To create a form preset, follow the steps below.
     >* **Data type** must be set to **XDM** (not Raw data)
     >* **Authentication** must be **disabled** (non-authenticated connection)
     >
-    >If your  streaming connection does not appear in the list, verify that both of these conditions are met. <!--Learn how to [create a non-authenticated connection with XDM data type](https://experienceleague.adobe.com/en/docs/experience-platform/sources/ui-tutorials/create/streaming/http#create-a-streaming-connection){target="_blank"}.-->
+    >If your streaming connection does not appear in the list, verify that both of these conditions are met. <!--Learn how to [create a non-authenticated connection with XDM data type](https://experienceleague.adobe.com/en/docs/experience-platform/sources/ui-tutorials/create/streaming/http#create-a-streaming-connection){target="_blank"}.-->
 
 1. Select a **[!UICONTROL Dataset]** to link with the form. This is where the form responses will be stored and reflected. You can type to search a specific dataset or select it from the list.
 
     >[!NOTE]
     >
     >Currently only **Profile-enabled** and **Non-Profile-enabled** [!DNL Adobe Experience Platform] datasets are available for selection. One dataset can be selected at a time. System datasets cannot be used for saving form data. [Learn more on datasets](../data/get-started-datasets.md)
+
+    To use forms in [public landing pages](lp-anonymous.md), Adobe recommends selecting a **Non-Profile-enabled** dataset.
+
+    >[!CAUTION]
+    >
+    >Avoid profile-enabled datasets with public landing pages. They can create a large number of unnecessary lead profiles and corrupt existing ones.
 
 1. Click **[!UICONTROL Publish]**. Your preset is now ready to be used in a form.
 
@@ -118,7 +124,7 @@ To access the form list, select **[!UICONTROL Content Management]** > **[!UICONT
 
 All the existing forms are displayed. You can filter forms based on their status, creation or modification date.
 
-![](assets/lp_form-list.png)
+![Forms list with filters on the left](assets/lp_form-list.png)
     
 ## Create and design a form {#create-form}
 
@@ -134,9 +140,13 @@ To create a form, follow the steps below.
 
 1. Add a name. You can add a description if needed.
 
-    ![](assets/lp_create-form.png)
+    ![Create form dialog over the Forms list](assets/lp_create-form.png)
 
 1. Select a **[!UICONTROL Preset]** that contains the connection to be used and a predefined dataset for your form. [Learn how to create a form preset](#create-form-preset)
+
+    >[!NOTE]
+    >
+    >If you plan to use the form in a [public landing page](lp-anonymous.md), it is strongly recommended to select a preset linked to a **Non-Profile-enabled** dataset.
 
 1. Click **[!UICONTROL Create]**. The form designer opens, which enables you to add structures and content [components](../email/content-components.md#add-content-components) to build your content. You can use [Text](../email/content-components.md#text) and **[!UICONTROL Field]** components.
 
@@ -156,7 +166,7 @@ To create a form, follow the steps below.
 
 To add specific fields to your form, drag and drop a structure into the canvas, and drag a **[!UICONTROL Field]** component inside.<!--**[!UICONTROL Select field attribute]** or **[!UICONTROL Add custom field]**.-->
 
-![](assets/lp_create-form-field.png)
+![Form designer with a Field component and the field attribute drop-down open](assets/lp_create-form-field.png)
 
 Then select one of the following options:
 
@@ -170,23 +180,33 @@ Use this option to select an attribute based on the dataset schema linked to you
 >
 >The dataset is defined in the preset selected for your form. [Learn more](#create-form-preset)
 
-![](assets/lp_select-field-attribute.png){width=100%}
+![Select field attribute screen](assets/lp_select-field-attribute.png){width=100%}
 
 For example, you can set the Email and Person ID. When users fill in these fields, the information entered is saved to the selected dataset.
 
-![](assets/lp_create-form-field-attributes.png){width=55%}
+![Form with Email and Person ID fields](assets/lp_create-form-field-attributes.png){width=55%}
 
 To map the collected data with a Profile, select a profile identity field. The identity fields are marked as **[!UICONTROL Required]** in the attribute list - you can filter on them.
+
+>[!NOTE]
+>
+>This does not apply to forms used in [public landing pages](lp-anonymous.md) with a non-profile enabled dataset (recommended): submissions are not mapped to a profile.
     
-![](assets/lp_create-form-required-attributes.png){width=65%}
+![Select field attribute list filtered on Required fields](assets/lp_create-form-required-attributes.png){width=65%}
 
 >[!TAB Add custom field]
 
 With this option, you can just define a free field without mapping it to a field in the linked dataset.
 
-![](assets/lp_create-form-custom-field.png){width=85%}
+![Custom Field in the form designer with Add custom field selected](assets/lp_create-form-custom-field.png){width=85%}
 
 >[!ENDTABS]
+
+>[!IMPORTANT]
+>
+>Whether the form is used to capture data from an existing profile or in a public landing page, it must include all required root-level fields of the dataset schema, so that the submitted data can be successfully ingested in Adobe Experience Platform. Do not override the mandatory fields in the form configuration: this leads to ingestion failure.
+
+<!-- TBC (engineering): confirm that no identity field is required for forms linked to a non-profile enabled dataset, and whether the PII/restricted field guardrails from the PRD apply. -->
 
 ### Configure and design a field {#configure-fields}
 
@@ -205,9 +225,9 @@ Once you selected a field attribute or added a custom field, you can further adj
     * Specify **[!UICONTROL Instructions]**.<!--How will they be displayed in the form? To explain-->
     * Enter a **[!UICONTROL Default value]** which will be displayed before the users of your form fill in the field.
     * You can define a custom **[!UICONTROL Validation message]**.
-    * Set a **[!UICONTROL Maximum length]**. An error message displays if the recipients of the form exceeds the limit when filling in the field.
+    * Set a **[!UICONTROL Maximum length]**. An error message displays if the recipients of the form exceed the limit when filling in the field.
 
-    ![](assets/lp_create-form-field-details.png){width=85%}
+    ![Field details section of the Person ID field](assets/lp_create-form-field-details.png){width=85%}
 
 1. In the **[!UICONTROL Field behaviors]** section, you can define the following:
 
@@ -216,7 +236,7 @@ Once you selected a field attribute or added a custom field, you can further adj
     * Select **[!UICONTROL Prefilled Enabled]** to populate the field from the profile information if available.<!--Even for a custom field, or a field not mapped to a profile? What happens if no data is available?-->
     * Select **[!UICONTROL Enable input mask]** to replace users' input with generic characters. You can use *9* to mean any number, *a* to mean any letter, or * to mean any number or letter.<!--Not sure how you define that in the form-->
 
-    ![](assets/lp_create-form-field-behaviors.png){width=75%}
+    ![Field behaviors section of the Person ID field](assets/lp_create-form-field-behaviors.png){width=75%}
 
 ### Configure the Thank you page {#thank-you-page}
 
@@ -240,7 +260,7 @@ Set up one of the following actions:
     >
     >The conditions defined in a rule are read sequentially.
 
-    ![](assets/lp_create-form-thank-you-conditional.png){width=40%}
+    ![Thank you page settings with Conditional redirect rules](assets/lp_create-form-thank-you-conditional.png){width=40%}
 
 ## Edit a published form {#edit-form}
 
@@ -250,7 +270,7 @@ Once a form is published, you can still edit it. Follow the steps below.
 
 1. Click the **[!UICONTROL Edit form]** button.
 
-    ![](assets/lp_edit-form-button.png){width=90%}
+    ![Edit form button in the Summary pane of a published form](assets/lp_edit-form-button.png){width=90%}
 
 1. A new version of the form is created with the draft status. Click **[!UICONTROL Create draft version]**.
 
@@ -262,21 +282,25 @@ Once a form is published, you can still edit it. Follow the steps below.
 
 1. Back in the form summary, you can navigate between the two versions of the form.
 
-    ![](assets/lp_published-with-draft-form.png){width=70%}
+    ![Form summary with the Published with draft status](assets/lp_published-with-draft-form.png){width=70%}
 
 1. In the **[!UICONTROL Draft]** section, you can either publish or discard the draft, as well as edit the details or content of the form.
 
-    ![](assets/lp_edit-draft-form.png){width=75%}
+    ![Summary pane of the Draft version of a form](assets/lp_edit-draft-form.png){width=75%}
 
 ## Leverage the form in a landing page {#leverage-form-in-lp}
 
 You can now embed this form into a landing page in order to capture data corresponding to the attributes you defined in the form, and save it into the selected dataset. Follow the steps below.
 
+>[!NOTE]
+>
+>To use a form in a [public landing page](lp-anonymous.md), it is strongly recommended to create the form from a preset linked to a **non-profile enabled** dataset.
+
 1. Create a landing page. [Learn how](create-lp.md#create-landing-page)
 
 1. Select **[!UICONTROL Data Capture]** as the landing page type and click **[!UICONTROL Create]**.
 
-    ![](assets/lp_create-lp-data-capture.png){width=65%}
+    ![Type step of landing page creation with Data Capture selected](assets/lp_create-lp-data-capture.png){width=65%}
 
 1. Configure the primary page. [Learn how](create-lp.md#configure-primary-page)
 
@@ -290,7 +314,7 @@ You can now embed this form into a landing page in order to capture data corresp
 
 1. In the **[!UICONTROL Embed form]** section, select the form that you created.
 
-    ![](assets/lp_embed-form.png)
+    ![Embed form section in the right pane of the landing page designer](assets/lp_embed-form.png)
 
     >[!NOTE]
     >
@@ -298,7 +322,7 @@ You can now embed this form into a landing page in order to capture data corresp
 
 1. In the **[!UICONTROL Follow up type]** section, configure what happens when a user fills out the form:
 
-    * Choose **[!UICONTROL Form defined]** to select the action that was defined in the embeded form. [Learn more](#thank-you-page)
+    * Choose **[!UICONTROL Form defined]** to select the action that was defined in the embedded form. [Learn more](#thank-you-page)
 
     * You can also select a published [landing page](create-lp.md) to which the user is redirected after submitting the form.
 
@@ -306,7 +330,7 @@ You can now embed this form into a landing page in order to capture data corresp
 
 1. Save and test your landing page. [Learn how](create-lp.md#test-landing-page)
 
-Once your landing page is [published](create-lp.md#publish-landing-page) and used in a journey, when users fills in the form, the information entered is ingested into the selected dataset. Allow up to 15 minutes for the data to be processed and available for use.
+Once your landing page is [published](create-lp.md#publish-landing-page) and used in a journey, when users fill in the form, the information entered is ingested into the selected dataset. Allow up to 15 minutes for the data to be processed and available for use.
 
 >[!NOTE]
 >
@@ -368,3 +392,4 @@ When the form is submitted, data is sent to the **streaming connection** defined
 
 +++
 
+{{$include /help/_includes/do-not-localize/landing-pages/ai-augmented-lp-forms.md}}

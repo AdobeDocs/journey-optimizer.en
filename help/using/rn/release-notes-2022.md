@@ -9,16 +9,15 @@ role: User
 level: Beginner, Intermediate
 hide: true
 exl-id: 0997a640-3f89-4460-ba93-ea21a9d4efc5
-TQID: https://experienceleague.adobe.com/C8d6L0NrvfiqCKnEFxitLC-X-6mrG3oWvNTV2LwyWyI
+TQID: 'https://experienceleague.adobe.com/C8d6L0NrvfiqCKnEFxitLC-X-6mrG3oWvNTV2LwyWyI'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: bb359667-ec7d-4d4b-8663-5850fc219d32
     internal-label: Administration
-subfeature_v2:
   - id: a7b2bfc5-be71-4740-b371-76fa6be8df02
-    internal-label: Journey Optimizer release notes
+    internal-label: Release notes
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -104,7 +103,7 @@ This page lists all the features and improvements for [!DNL Journey Optimizer] r
 <td>
 <p>You can now create dynamic content to adapt the content of your messages based on conditional rules.</p> 
 <p>Conditional rules are created using a visual rule builder within the Expression Editor, where you can store them for further reuse across your journeys and campaigns.</p>
-<img src="assets/do-not-localize/dynamic-content.gif"/>
+<img src="assets/do-not-localize/dynamic-content.gif" alt="Conditional content variant creation in the Email Designer"/>
 <p>For more information, refer to the <a href="../personalization/get-started-dynamic-content.md">detailed documentation</a>.
 </td>
 </tr>
@@ -122,7 +121,7 @@ This page lists all the features and improvements for [!DNL Journey Optimizer] r
 <td>
 <p>In addition to existing scheduled campaigns, you can now create API-triggered campaigns in Journey Optimizer and invoke them from an external system using APIs.</p>
 <p>This allows you to cover various operational and transactional messaging needs like password resets, OTP token, among others.</p>
-<img src="assets/do-not-localize/api-triggered.gif"/>
+<img src="assets/do-not-localize/api-triggered.gif" alt="API-triggered campaign creation from the Create campaign screen"/>
 <p>For more information, refer to the <a href="../campaigns/api-triggered-campaigns.md">detailed documentation</a>.
 </td>
 </tr>
@@ -140,7 +139,7 @@ This page lists all the features and improvements for [!DNL Journey Optimizer] r
 <td>
 <p>Through attribute-based access control, administrators can control access to specific objects based on certain attributes. These attributes can be metadata added to an object, such as labels. Starting this release, administrators can also define user roles that have access to only specific fields and/or objects, and data that correspond to those fields and/or objects.</p>
 <p> The use of Attribute-based access control is currently restricted to selected customers, and will be deployed to all environments in a future release.</p>
-<img src="assets/do-not-localize/olac.gif"/>
+<img src="assets/do-not-localize/olac.gif" alt="Campaign access label assignment in the Manage access dialog"/>
 <p>For more information, refer to the <a href="../administration/object-based-access.md">detailed documentation</a>.
 </td>
 </tr>
@@ -255,7 +254,7 @@ table>
 
 **Archiving support**
 
-* The new **Entity Dataset** includes a Template field which enables you to export the format ad structure of the sent messages on all channels for archiving purpose. [Learn more](../configuration/archiving-support.md)
+* The new **Entity Dataset** includes a Template field which enables you to export the format ad structure of the sent messages on all channels for archiving purpose. [Learn more](../configuration/archiving-overview.md#not-archiving-options)
 
 **Landing pages**
 
@@ -288,7 +287,7 @@ table>
 <tr>
 <td>
 <p>Use Journey Optimizer campaigns to deliver one-time content to a specific audience using various channels. When using journeys, actions are designed to be executed in sequence. With campaigns, actions are performed simultaneously, either immediately, or based on a specified schedule. </p>
-<img src="assets/do-not-localize/campaigns.gif"/>
+<img src="assets/do-not-localize/campaigns.gif" alt="Campaign creation from the Campaigns page, with audience and schedule settings"/>
 <p>Learn how to create a campaign in the <a href="../campaigns/get-started-with-campaigns.md">detailed documentation</a> and <a href="https://video.tv.adobe.com/v/346680">feature video</a>.
 </td>
 </tr>
@@ -305,7 +304,7 @@ table>
 <tr>
 <td>
 <p>You can now create, personalize, and send SMS in Journey Optimizer, through an integration with <b>Sinch</b> or <b>Twilio</b>.</p>
-<img src="assets/do-not-localize/SMS.gif"/>
+<img src="assets/do-not-localize/SMS.gif" alt="SMS message creation and publication from the Messages page"/>
 <p>Learn how to create and send a SMS in this <a href="../mobile/create-mobile-message.md">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -358,7 +357,7 @@ table>
 <tr>
 <td>
 <p>Journey Optimizer provides a new flow for message authoring in Journeys. In-line messaging will save users significant time and streamline the workflow process to create and deliver an email, a push notification or an SMS in Journey Optimizer. By removing Messages as a separate step and instead making them editable in-line as part of an action on the Journey Canvas, users will need to click fewer buttons and navigate fewer screens to design and edit their content.</p>
-<img src="assets/do-not-localize/inline.gif"/>
+<img src="assets/do-not-localize/inline.gif" alt="Authoring an email inline from the Email action of a journey"/>
 </td>
 </tr>
 </tbody>
@@ -392,7 +391,7 @@ table>
 <tr>
 <td>
 <p>You can now run batch decisioning jobs from the user interface, so that I do not need a developer to run batch api jobs and I can reduce the time needed for marketing. This new interface allows you to create jobs and manage current/past jobs.</p>
-<img src="assets/do-not-localize/batch.gif"/>
+<img src="assets/do-not-localize/batch.gif" alt="Batch decisioning request creation from the Batch decisioning tab"/>
 <p>For more information, refer to the <a href="../offers/batch-delivery.md">detailed documentation.</p>
 </td>
 </tr>
@@ -410,7 +409,7 @@ table>
 <td>
 <p>You can now use personalized optimization model systems in decision management. This new type of model allows you to optimize and personalize offers based on audiences and offer performance.</p>
 <p>The use of personalized optimization AI models is currently restricted to selected users, and will be deployed to all environments in a future release.</p>
-<img src="assets/do-not-localize/ai-ranking.gif"/>
+<img src="assets/do-not-localize/ai-ranking.gif" alt="Personalized optimization AI ranking model creation with segments"/>
 <p>For more information, refer to the <a href="../offers/ranking/personalized-optimization-model.md">detailed documentation</a>.</p>
 </td>
 </tr>

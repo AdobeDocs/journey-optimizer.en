@@ -8,13 +8,17 @@ topic: Content Management
 role: User
 level: Intermediate
 exl-id: 925494b6-e08a-4bd3-8a2f-96a5d9cbc387
-TQID: https://experienceleague.adobe.com/RoRap9ND2FI0-rMSSM0eeWcsx7wfjdePCy8XbOMOPKA
+TQID: 'https://experienceleague.adobe.com/RoRap9ND2FI0-rMSSM0eeWcsx7wfjdePCy8XbOMOPKA'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
     internal-label: Track and monitor
+  - id: a9f73820-6899-47c2-a597-3fec28ab756a
+    internal-label: Reporting
+  - id: a653cc2e-bc85-4353-a306-399e5b247978
+    internal-label: Journey Optimizer campaigns
 subfeature_v2:
   - id: d145add9-d5b9-481b-aa8a-e15e6bb7f813
     internal-label: Performance monitoring
@@ -40,7 +44,7 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to read the Campaign live report in Adobe Journey Optimizer to monitor real-time campaign performance over the last 24 hours across the Email, In-app, Push, SMS, Web, and Direct mail channels.
+**On this page:** Learn how to read the Campaign live report in Adobe Journey Optimizer to monitor real-time campaign performance over the last 24 hours across the Email, In-app, Push, Mobile, Web, and Direct mail channels.
 
 >[!ENDSHADEBOX]
 
@@ -59,12 +63,12 @@ The Campaign **[!UICONTROL Live report]** page will be displayed with the follow
 * [Email](#email-live)
 * [In-app](#inapp-live)
 * [Push](#push-live)
-* [SMS](#sms-live)
+* [Mobile](#sms-live)
 * [Web](#web-tab)
 * [Direct mail](#direct-mail-tab)
 
 >[!AVAILABILITY]
->Orchestrated campaigns only support the SMS, Email, and Push channels. Other channels (In-app, Web, Direct mail, etc.) are not available in orchestrated campaigns and do not appear in reporting.
+>In-app and Web channels are not available in Orchestrated campaigns, so they do not appear in the reporting of these campaigns. For the channels that Orchestrated campaigns support, refer to [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
 
 The Campaign **[!UICONTROL Live report]** is divided into different widgets detailing your campaign's success and errors. Each widget can be resized and deleted if needed. For more information on this, refer to this [section](../reports/live-report.md#modify-dashboard).
 
@@ -74,7 +78,7 @@ For a detailed list of every metric available in Adobe Journey Optimizer, refer 
 
 ### Delivery {#delivery-live}
 
-![](assets/campaign_live_statistics.png)
+![Campaign's statistics KPIs in the Campaign live report](assets/campaign_live_statistics.png)
 
 The **[!UICONTROL Campaign's Statistics]** KPIs serve as a comprehensive dashboard, offering a detailed breakdown of key metrics from the last 24 hours related to your campaign. This includes essential information such as the number of profiles and the actions delivered, providing a thorough understanding of your campaign's performance and engagement.
 
@@ -105,7 +109,7 @@ From your Campaign **[!UICONTROL Live report]**, the **[!UICONTROL Email]** tab 
 >title="Email - Sending statistics"
 >abstract="The Email - Sending statistics graph summarizes essential data about your email such as Targeted or Delivered from the last 24 hours."
 
-![](assets/campaign_email_live_sending.png)
+![Email - Sending performance donut chart in the Campaign live report](assets/campaign_email_live_sending.png)
 
 The **[!UICONTROL Email - Sending Performance]** offers a thorough overview of data related to emails sent within the past 24 hours. It provides insights into essential metrics such as delivered and bounces, allowing for a detailed examination of the email sending process. 
 
@@ -127,7 +131,7 @@ The **[!UICONTROL Email - Sending Performance]** offers a thorough overview of d
 >title="Email - Statistics"
 >abstract="The Email - Statistics table provides data on profile activity for your email from the last 24 hours."
 
-![](assets/campaign_email_live_statistics.png)
+![Email - Statistics table in the Campaign live report](assets/campaign_email_live_statistics.png)
 
 The **[!UICONTROL Sending metrics by Email]** table offers a comprehensive summary of the data from the past 24 hours. It outlines essential metrics, including the size of the targeted audience and the count of successfully delivered emails. This provides valuable insights into the effectiveness and reach of your email campaigns.
 
@@ -174,7 +178,7 @@ The **[!UICONTROL Sending metrics by Email]** table offers a comprehensive summa
 >title="Email - Bounces reasons"
 >abstract="The Email - Bounces reasons graphs and table contain the data available related to bounced messages from the last 24 hours."
 
-![](assets/campaign_live_email_bounce_categories.png)
+![Email - Bounce categories and reasons donut charts in the Campaign live report](assets/campaign_live_email_bounce_categories.png)
 
 The **[!UICONTROL Bounce reasons]** and **[!UICONTROL Bounce categories]** widgets compile the available data from the last 24 hours related to bounced messages, providing detailed insights into the specific reasons and categories behind email bounces.
 
@@ -184,7 +188,7 @@ For more information on bounces, refer to the [Suppression list](../reports/supp
 
 * **[!UICONTROL Hard bounce]**: The total number of permanent errors, such as a wrong email address. This involves an error message that explicitly states that the address is invalid, such as Unknown user.
 
-* **[!UICONTROL Soft bounce]**: The total number of temporary errors, such as a a full inbox.
+* **[!UICONTROL Soft bounce]**: The total number of temporary errors, such as a full inbox.
 
 * **[!UICONTROL Ignored]**: The total number of temporary, such as Out of office, or a technical error, for example if the sender type is postmaster.
 
@@ -197,7 +201,7 @@ For more information on bounces, refer to the [Suppression list](../reports/supp
 >title="Email - Performance by date"
 >abstract="The Email - Performance by date graph presents comprehensive data from the last 24 hours regarding sent emails, offering insights into key metrics like delivered and bounces, allowing for a detailed analysis of the email sending process."
 
-![](assets/campaign_email_live_performance.png)
+![Email - Performance by date line chart in the Campaign live report](assets/campaign_email_live_performance.png)
 
 The **[!UICONTROL Email - Performance by date]** widget offers a detailed overview of key information related to your messages, presented through a graph, providing insights into the performance trends over the last 24 hours.
 
@@ -228,7 +232,7 @@ The **[!UICONTROL Email - Performance by date]** widget offers a detailed overvi
 >title="Email - Error reasons"
 >abstract="The Email - Error reasons graphs and table enable you to identify the specific errors that occurred during the sending process in the last 24 hours."
 
-![](assets/campaign_email_live_error.png)
+![Email - Error reasons table in the Campaign live report](assets/campaign_email_live_error.png)
 
 The **[!UICONTROL Error Reasons]** graphs and tables provide insight into the specific errors that occurred during the sending process in the last 24 hours. This information is valuable for understanding the nature and frequency of errors.
 
@@ -239,7 +243,7 @@ The **[!UICONTROL Error Reasons]** graphs and tables provide insight into the sp
 >title="Email - Excluded reasons"
 >abstract="The Excluded Reasons graphs and table illustrate the various factors that led to user profiles, excluded from the targeted audience, not receiving the message in the last 24 hours."
 
-![](assets/campaign_email_live_excluded.png)
+![Email - Excluded reasons donut chart in the Campaign live report](assets/campaign_email_live_excluded.png)
 
 The **[!UICONTROL Excluded Reasons]** graphs and table offer a comprehensive perspective on the various factors that led to the exclusion of user profiles from the targeted audience in the last 24 hours. 
 
@@ -252,11 +256,11 @@ Refer to [this page](exclusion-list.md) for the comprehensive list of exclusion 
 >title="Email - Best recipient domain"
 >abstract="The Email - Best recipient domain graph and table provide a detailed breakdown of the domains that recipients most frequently use to open the email, offering valuable insights into recipient behavior from the last 24 hours."
 
-![](assets/campaign_email_live_recipient.png)
+![Email - Best recipient domain bar chart in the Campaign live report](assets/campaign_email_live_recipient.png)
 
 The **[!UICONTROL Email - Best recipient domain]** graph and table provide a thorough breakdown of the domains most frequently used by profiles to open your emails in the last 24 hours. This provides valuable insights into profile behavior, helping you understand preferred platforms.
 
-### Email- Offers {#email-offers}
+### Email - Offers {#email-offers}
 
 >[!NOTE]
 >
@@ -332,7 +336,7 @@ From your Campaign **[!UICONTROL Live report]**, the **[!UICONTROL Push notifica
 >title="Push notification - Sending performance"
 >abstract="The Push Notification Sending Performance graph summarizes essential data about your push notification such as Errors or Delivered messages from the last 24 hours."
 
-![](assets/campain_push_live_sending_performance.png)
+![Push notifications - Sending performance donut chart in the Campaign live report](assets/campain_push_live_sending_performance.png)
 
 The **[!UICONTROL Push notification sending performance]** graph offers a thorough overview of data related to push notifications sent within the past 24 hours. It provides insights into essential metrics such as delivered and bounces, allowing for a detailed examination of the push notifications sending process. 
 
@@ -353,7 +357,7 @@ The **[!UICONTROL Push notification sending performance]** graph offers a thorou
 >title="Push notification - Statistics"
 >abstract="The Push Statistics table provides data on recipient activity for your push notification from the last 24 hours."
 
-![](assets/campaign_push_live_statistics.png)
+![Push notification - Statistics table in the Campaign live report](assets/campaign_push_live_statistics.png)
 
 The **[!UICONTROL Push notification - Statistics]** table provides a concise summary of essential data related to your push notifications within the last 24 hours, including key metrics such as the number of targeted messages and number of successfully delivered messages.
 
@@ -388,7 +392,7 @@ The **[!UICONTROL Push notification - Statistics]** graph offers a dynamic repre
 
 +++ Learn more about Push notification - Sending summary metrics
 
-* **[!UICONTROL Opens]**: Number of times your push notification was opened.
+* **[!UICONTROL Opens]**: Number of times your push notification was opened. Opens can be 0 or lower than the actual number if the app does not send the app-open event. Opens appears only in the last 24 hours report.
 
 * **[!UICONTROL Actions]**: Total number of actions on the push notification delivered, e.g. button click or dismissal.
 
@@ -427,7 +431,7 @@ The **[!UICONTROL Error Reasons]** table and graphs provide you with the capabil
 >title="Push notification - Breakdown by platform"
 >abstract="The Breakdown by Platform graphs and table provide a breakdown of the success of your push notifications in the last 24 hours based on the recipient's operating system."
 
-The **[!UICONTROL Push notification - Breakdown by platform]** graph and table provide a detailed analysis of the success of your push notifications in the last 24 hors, offering insights based on your profile's operating system. This breakdown enhances your understanding of how well your push notifications perform across different platforms.
+The **[!UICONTROL Push notification - Breakdown by platform]** graph and table provide a detailed analysis of the success of your push notifications in the last 24 hours, offering insights based on your profile's operating system. This breakdown enhances your understanding of how well your push notifications perform across different platforms.
 
 +++ Learn more about Push notification - Breakdown by platform metrics
 
@@ -435,7 +439,7 @@ The **[!UICONTROL Push notification - Breakdown by platform]** graph and table p
 
 * **[!UICONTROL Delivered]**: Number of messages successfully sent, in relation to the total number of sent messages.
 
-* **[!UICONTROL Opens]**: Number of times your push notification was opened.
+* **[!UICONTROL Opens]**: Number of times your push notification was opened. Opens can be 0 or lower than the actual number if the app does not send the app-open event. Opens appears only in the last 24 hours report. 
 
 * **[!UICONTROL Actions]**: Total number of actions on the push notification delivered, e.g. button click or dismissal.
 
@@ -449,7 +453,7 @@ The **[!UICONTROL Push notification - Breakdown by platform]** graph and table p
 
 ## SMS tab {#sms-live}
 
-From your Campaign **[!UICONTROL Live report]**, the **[!UICONTROL SMS]** tab details the main information relative to the SMS message sent in your campaign.
+From your Campaign **[!UICONTROL Live report]**, the **[!UICONTROL SMS]** tab details the main information relative to the Mobile message sent in your campaign.
 
 ### SMS - Statistics {#sms-statistics}
 
@@ -458,13 +462,13 @@ From your Campaign **[!UICONTROL Live report]**, the **[!UICONTROL SMS]** tab de
 >title="SMS - Statistics"
 >abstract="The SMS Sending Statistics table summarizes essential data about your SMS messages such as Targeted or Delivered messages from the last 24 hours."
 
-![](assets/campaign_live_sms_statistics.png)
+![SMS - Statistics table in the Campaign live report](assets/campaign_live_sms_statistics.png)
 
-The **[!UICONTROL SMS - Statistics]** table provides a concise summary of essential data related to your SMS messages within the last 24 hours, encompassing key metrics such as the number of targeted messages and the count of successfully delivered messages.
+The **[!UICONTROL SMS - Statistics]** table provides a concise summary of essential data related to your Mobile messages within the last 24 hours, encompassing key metrics such as the number of targeted messages and the count of successfully delivered messages.
 
 +++ Learn more about SMS - Statistics metrics
 
-* **[!UICONTROL Execution time]**: Start time of every execution of your recurring SMS message. To target only one or multiple recurring SMS messages, select it from the **[!UICONTROL Execution time]** drop-down. 
+* **[!UICONTROL Execution time]**: Start time of every execution of your recurring Mobile message. To target only one or multiple recurring Mobile messages, select it from the **[!UICONTROL Execution time]** drop-down. 
 
 * **[!UICONTROL Targeted]**: Number of user profiles who qualify as target profiles.
 
@@ -487,7 +491,7 @@ The **[!UICONTROL SMS - Statistics]** table provides a concise summary of essent
 >title="SMS - Performance by date"
 >abstract="The SMS Performance by Date widget provides key information from the last 24 hours about your messages through a graphical representation."
 
-![](assets/campaign_live_sms_performance_date.png)
+![SMS - Performance by date line chart in the Campaign live report](assets/campaign_live_sms_performance_date.png)
 
 The **[!UICONTROL SMS Performance by date]** widget offers a detailed overview of key information related to your messages, presented through a graph, providing insights into the performance trends over the last 24 hours.
 
@@ -508,7 +512,7 @@ The **[!UICONTROL SMS Performance by date]** widget offers a detailed overview o
 >title="SMS - Error reasons"
 >abstract="The SMS - Error Reasons graphs and table enable you to identify the specific errors that occurred in the last 24 hours during the sending process."
 
-The **[!UICONTROL Excluded Reasons]** graphs and table allow you to identify the specific errors that occurred during the sending process of your SMS messages within the last 24 hours, facilitating a thorough analysis of any issues encountered.
+The **[!UICONTROL Excluded Reasons]** graphs and table allow you to identify the specific errors that occurred during the sending process of your Mobile messages within the last 24 hours, facilitating a thorough analysis of any issues encountered.
 
 ### SMS - excluded reasons {#sms-excluded-reasons}
 
@@ -517,9 +521,9 @@ The **[!UICONTROL Excluded Reasons]** graphs and table allow you to identify the
 >title="SMS - Excluded reasons"
 >abstract="The Excluded Reasons graphs and table illustrate the various factors that led to user profiles, excluded from the targeted audience, not receiving the message in the last 24 hours."
 
-![](assets/campaign_live_sms_excluded.png)
+![SMS - Excluded reasons table in the Campaign live report](assets/campaign_live_sms_excluded.png)
 
-The **[!UICONTROL Excluded Reasons]** graphs and table visually depict the diverse factors that led to the exclusion of user profiles from the targeted audience, preventing them from receiving your SMS messages in the last 24 hours.
+The **[!UICONTROL Excluded Reasons]** graphs and table visually depict the diverse factors that led to the exclusion of user profiles from the targeted audience, preventing them from receiving your Mobile messages in the last 24 hours.
 
 Refer to [this page](exclusion-list.md) for the comprehensive list of exclusion reasons.
 
@@ -530,7 +534,7 @@ Refer to [this page](exclusion-list.md) for the comprehensive list of exclusion 
 >title="SMS - Bounces reasons"
 >abstract="The Bounces Reasons graphs and table contain the data available from the last 24 hours related to bounced messages."
 
-The **[!UICONTROL Bounces Reasons]** graphs and table provide a comprehensive overview of data related to bounced SMS messages, delivering valuable insights into the specific reasons behind instances of SMS message bounces in the last 24 hours.
+The **[!UICONTROL Bounces Reasons]** graphs and table provide a comprehensive overview of data related to bounced Mobile messages, delivering valuable insights into the specific reasons behind instances of Mobile message bounces in the last 24 hours.
 
 ## Web tab {#web-tab}
 
@@ -543,7 +547,7 @@ From your Campaign **[!UICONTROL Live report]**, the **[!UICONTROL Web]** tab de
 >title="Web performance"
 >abstract="The Web Performance KPIs provide comprehensive information about your visitors' engagement with your web experiences from the last 24 hours."
 
-![](assets/campaign_live_web_performance.png)
+![Web performance KPIs in the Campaign live report](assets/campaign_live_web_performance.png)
 
 The **[!UICONTROL Web performance]** KPIs offer comprehensive insights into your visitors' engagement with your web pages in the last 24 hours, encompassing key metrics such as Impressions and Interactions.
 
@@ -557,7 +561,7 @@ The **[!UICONTROL Web performance]** KPIs offer comprehensive insights into your
 
 ### Web summary {#web-summary}
 
-![](assets/campaign_live_web_summary.png)
+![Web summary line chart in the Campaign live report](assets/campaign_live_web_summary.png)
 
 >[!CONTEXTUALHELP]
 >id="ajo_campaign_live_web_summary"
@@ -594,7 +598,7 @@ From your Campaign **[!UICONTROL Live report]**, the **[!UICONTROL Direct mail]*
 >title="Direct Mail - Sending statistics"
 >abstract="The Direct Mail Sending Statistics table summarizes essential data from the last 24 hours about your Direct Mail messages such as Targeted or Delivered messages."
 
-![](assets/campaign_live_directmail_statistics.png)
+![Direct Mail - Sending statistics table in the Campaign live report](assets/campaign_live_directmail_statistics.png)
 
 The **[!UICONTROL Direct Mail - Sending statistics]** table provides a concise summary of essential data related to your Direct Mail messages, encompassing key metrics such as the number of targeted messages and the count of successfully delivered messages within the last 24 hours.
 
@@ -617,7 +621,7 @@ The **[!UICONTROL Direct Mail - Sending statistics]** table provides a concise s
 >title="Direct Mail - Error reasons"
 >abstract="The Direct Mail - Error Reasons graphs and table enable you to identify the specific errors that occurred in the last 24 hours."
 
-![](assets/campaign_live_error_reasons.png)
+![Direct Mail - Error reasons donut chart in the Campaign live report](assets/campaign_live_error_reasons.png)
 
 The **[!UICONTROL Direct Mail - Error reasons]** graphs and table provide the means to identify specific errors that occurred during the sending process of your direct mail messages, allowing for a detailed analysis of any issues encountered in the last 24 hours.
 
@@ -628,7 +632,7 @@ The **[!UICONTROL Direct Mail - Error reasons]** graphs and table provide the me
 >title="Direct Mail - Excluded reasons"
 >abstract="The Direct Mail Excluded Reasons graphs and table illustrate the various factors that led to user profiles, excluded from the targeted audience, not receiving the message in the last 24 hours."
 
-![](assets/campaign_live_directmail_excluded.png)
+![Direct Mail - Excluded reasons donut chart in the Campaign live report](assets/campaign_live_directmail_excluded.png)
 
 The **[!UICONTROL Direct Mail - Excluded reasons]** graphs and table visually illustrate the various factors that resulted in the exclusion of user profiles from the targeted audience, preventing them from receiving your direct mail messages in the last 24 hours.
 
@@ -641,3 +645,5 @@ Refer to [this page](exclusion-list.md) for the comprehensive list of exclusion 
 * [Create API-triggered campaigns](../campaigns/api-triggered-campaigns.md)
 * [Modify or stop a campaign](../campaigns/manage-campaigns.md)
 * [Campaign report](campaign-global-report-cja.md)
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-campaign-live-report.md}}

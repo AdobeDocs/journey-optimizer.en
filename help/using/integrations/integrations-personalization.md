@@ -8,19 +8,28 @@ topic: Content Management
 role: User
 level: Beginner
 keywords: integration
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: fe96aceb-8194-4a8a-a6b0-75302d02804d
     internal-label: Integrations
 subfeature_v2:
   - id: d16f7424-4847-4b90-a37c-4b52cbdabee5
     internal-label: Intelligent Services integration
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
 ---
 
 # Use External integrations for personalization {#integrations-personalization}
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how marketers apply configured integrations to personalize email, SMS, and push content and chain one API call to another for richer, dynamic messaging.
+**On this page:** Learn how marketers apply configured integrations to personalize email, mobile message, and push content and chain one API call to another for richer, dynamic messaging.
 
 >[!ENDSHADEBOX]
 
@@ -36,38 +45,38 @@ As a marketer, you can use configured integrations to personalize your content. 
 
     [Learn more on components](../email/content-components.md)
 
-    ![](assets/external-integration-content-1.png)
+    ![Add personalization button in the Text component toolbar of the Email Designer](assets/external-integration-content-1.png)
 
 1. Navigate to the **[!UICONTROL Integrations]** section and click **[!UICONTROL Open integrations]** to view all active integrations.
     
     Note that **Journey Optimizer Fragments** are available with Integrations but support outbound channels only. Once a fragment is published, adding and saving new integrations is disabled to avoid impact on existing journeys and campaigns.
 
-    ![](assets/external-integration-content-2.png)
+    ![Open integrations button in the Integrations section of Edit personalization](assets/external-integration-content-2.png)
 
 1. Select an integration and click **[!UICONTROL Save]**.
     
-    ![](assets/external-integration-content-3.png)
+    ![Select Integration dialog with an integration selected and the Save button](assets/external-integration-content-3.png)
 
 1. Enable the **[!UICONTROL Pills]** mode to unlock the advanced integration menu.
 
-    ![](assets/external-integration-content-4.png)
+    ![Pills mode button at the bottom right of the Edit personalization dialog](assets/external-integration-content-4.png)
 
 1. When you author integration personalization, the Integrations helper includes a **`required`** field that defines how failures or missing data interact with default content:
 
     * **`required=true`** (default): Rendering stops for that message. The send is excluded with **`ExternalDataLookupExclusion`**, and that exclusion is recorded in the **message feedback dataset**.
     * **`required=false`**: The result variable is set to **`null`** and rendering continues. Use default text, fallbacks, or conditional logic in your template so profiles do not receive empty content when the integration does not return data.
 
-        ![](assets/external-integration-content-8.png)
+        ![Integration attributes panel with the required field set to true](assets/external-integration-content-8.png)
 
 1. To complete your integration setup, define your integration attributes, which were previously specified during [configuration](integrations.md#configure). 
 
     You can assign values to these attributes using either static values, which remain constant, or profile attributes, which dynamically pull information from user profiles.
 
-    ![](assets/external-integration-content-5.png)
+    ![Integration attributes panel with values mapped to profile attributes](assets/external-integration-content-5.png)
 
 1. Once integration attributes are defined, you can now use the integration fields in your content for personalized messaging by clicking the ![add](assets/do-not-localize/Smock_Add_18_N.svg) icon.
 
-    ![](assets/external-integration-content-6.png)
+    ![Add buttons next to the integration fields in Edit personalization](assets/external-integration-content-6.png)
 
     >[!NOTE]
     >
@@ -77,7 +86,7 @@ As a marketer, you can use configured integrations to personalize your content. 
 
 Your integration personalization is now successfully applied to your content, ensuring each recipient receives a tailored, relevant experience based on the attributes you have configured.
 
-![](assets/external-integration-content-7.png)
+![Text component in the Email Designer with the integration token applied](assets/external-integration-content-7.png)
 
 ## Map one API call to another {#map-integration-chain}
 
@@ -93,15 +102,15 @@ The example below uses a reservation integration that returns a flight number fr
 
 1. Open your message or fragment and open the personalization editor.
 
-    ![](assets/uc-integrations-1.png)
+    ![Add personalization button in the toolbar of the selected Text component](assets/uc-integrations-1.png)
 
 1. In **[!UICONTROL Integrations]**, click **[!UICONTROL Open integrations]**.
 
-    ![](assets/uc-integrations-2.png)
+    ![Integrations section of Edit personalization with the Open integrations button](assets/uc-integrations-2.png)
     
 1. Add the integration whose response will feed the next call, for example, reservation or booking data that includes the flight identifier.
 
-    ![](assets/uc-integrations-3.png)
+    ![Select integration dialog with the reservation integration selected](assets/uc-integrations-3.png)
 
 1. (Optional) Open the **[!UICONTROL Helper function]** menu and add a helper, for example, the `Let` function, if you want to bind a named variable to the reservation response.
 
@@ -111,27 +120,27 @@ The example below uses a reservation integration that returns a flight number fr
 
 1. If you use a helper variable, map that variable to the field the reservation integration returns for downstream use, for example, the flight number in the passenger or booking payload.
 
-    ![](assets/uc-integrations-4.png)
+    ![Let statement mapped to the flightNumber field of the reservation integration](assets/uc-integrations-4.png)
 
 1. From the **[!UICONTROL Open integrations]** menu, add the second integration, for example, flight status.
 
-    ![](assets/uc-integrations-5.png)
+    ![Select integration dialog with the flight information integration selected](assets/uc-integrations-5.png)
 
 1. In the second integration, open **[!UICONTROL Integrations attributes]**. For each input that must reuse data from the first call, such as a path variable, header, or query parameter, select a mapping source from the first integration response.
 
     In the **[!UICONTROL Pills]** experience, you can map first-call output directly to second-call input without a `Let` statement. If you used `Let`, you can map through that variable instead.
 
-    ![](assets/uc-integrations-6.png)
+    ![Integration attributes panel with an input mapped to the first integration response](assets/uc-integrations-6.png)
 
 1. Insert tokens from the second integration into your content with the ![add](assets/do-not-localize/Smock_Add_18_N.svg) control, for example, destination from the flight information response.
 
-    ![](assets/uc-integrations-8.png)
+    ![Add button for the arrival city field and the token inserted in the editor](assets/uc-integrations-8.png)
 
 1. Save your content.
 
 On **[!UICONTROL Simulation]** or send, Journey Optimizer runs integrations in order: the first call uses your configured profile context, and its result builds the second request. Whether a given integration runs at simulation or send time depends on your setup and channel.
 
-![](assets/uc-integrations-7.png)
+![Simulate screen with the email preview showing the integration destination](assets/uc-integrations-7.png)
 
 ## Use Adobe Target Recommendations in your content {#use-adobe-target-in-templates}
 
@@ -257,7 +266,7 @@ Fetch and extract the mbox, then render `content` directly. Skip `parseJson`.
 
 ## How-to video {#video}
 
-This video shows how **Integrations** connect Adobe Journey Optimizer to external APIs so you can pull live data and content into **outbound** channels, Email, SMS, and Push, for more relevant personalization.
+This video shows how **Integrations** connect Adobe Journey Optimizer to external APIs so you can pull live data and content into **outbound** channels, Email, Mobile message, and Push, for more relevant personalization.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3484118/?learn=on)
 

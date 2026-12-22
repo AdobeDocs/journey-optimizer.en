@@ -9,13 +9,17 @@ role: Admin
 level: Intermediate
 keywords: configuration, experimentation, reporting, optimizer
 exl-id: 327a0c45-0805-4f64-9bab-02d67276eff8
-TQID: https://experienceleague.adobe.com/GiszI8Z-dWb13HjGdIVPEKwdSw8DwesEadPBbbqhUkM
+TQID: 'https://experienceleague.adobe.com/GiszI8Z-dWb13HjGdIVPEKwdSw8DwesEadPBbbqhUkM'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
     internal-label: Track and monitor
+  - id: 31bc9329-ef7e-5c6b-a292-c7386a476887
+    internal-label: Experimentation
+  - id: a9f73820-6899-47c2-a597-3fec28ab756a
+    internal-label: Reporting
 subfeature_v2:
   - id: d145add9-d5b9-481b-aa8a-e15e6bb7f813
     internal-label: Performance monitoring
@@ -91,7 +95,7 @@ Before being able to add a dataset to the reporting configuration, you must crea
 
 >[!NOTE]
 >
->Learn more about XDM schemas and fields groups in the [XDM System overview documentation](https://experienceleague.adobe.com/docs/experience-platform/xdm/home.html){target="_blank"}.
+>Learn more about XDM schemas and field groups in the [XDM System overview documentation](https://experienceleague.adobe.com/docs/experience-platform/xdm/home.html){target="_blank"}.
 
 <!--
 ## Objectives corresponding to each field group {#objective-list}
@@ -111,15 +115,17 @@ The table below shows which metrics will be added to the **[!UICONTROL Objective
 >
 >Any newly created datasets will be only available in Customer Journey Analytics reports.
 
-1. From the **[!UICONTROL Administration]** menu, select **[!UICONTROL Configurations]**. In the  **[!UICONTROL Reporting]** section, click **[!UICONTROL Manage]**.
+To add datasets to your reporting configuration, follow these steps:
 
-    ![](assets/reporting-config-menu.png)
+1. From the **[!UICONTROL Administration]** menu, select **[!UICONTROL Configurations]**. In the **[!UICONTROL Reporting]** section, click **[!UICONTROL Manage]**.
+
+    ![Configurations page with the Manage button in the Reporting section](assets/reporting-config-menu.png)
 
     The list of datasets that were already added is displayed.
 
 1. From the **[!UICONTROL Dataset]** tab, click **[!UICONTROL Add dataset]**.
 
-    ![](assets/reporting-config-add.png)
+    ![Add dataset button in the Dataset tab of Reporting Setup](assets/reporting-config-add.png)
 
     >[!NOTE]
     >
@@ -131,13 +137,13 @@ The table below shows which metrics will be added to the **[!UICONTROL Objective
     >
     >You can only select an event-type dataset, which must contain at least one of the supported [field groups](https://experienceleague.adobe.com/docs/experience-platform/xdm/tutorials/create-schema-ui.html#field-group){target="_blank"}: **Application Details**, **Commerce Details**, **Web Details**. If you select a dataset not matching those criteria, you will not be able to save your changes.
 
-    ![](assets/reporting-config-datasets.png)
+    ![Dataset drop-down list on the Add dataset page](assets/reporting-config-datasets.png)
 
     Learn more about datasets in the [Adobe Experience Platform documentation](https://experienceleague.adobe.com/docs/experience-platform/catalog/datasets/overview.html){target="_blank"}.
 
 1. From the **[!UICONTROL Profile ID]** drop-down list, select the dataset field attribute that will be used to identify each profile in your reports.
 
-    ![](assets/reporting-config-profile-id.png)
+    ![Profile ID drop-down list on the Add dataset page](assets/reporting-config-profile-id.png)
 
     >[!NOTE]
     >
@@ -145,7 +151,7 @@ The table below shows which metrics will be added to the **[!UICONTROL Objective
 
 1. The **[!UICONTROL Use Primary ID namespace]** option is enabled by default. If the selected **[!UICONTROL Profile ID]** is **[!UICONTROL Identity Map]**, you can disable this option and choose another namespace from the drop-down list that displays.
 
-    ![](assets/reporting-config-namespace.png)
+    ![Add dataset page with the Use Primary ID namespace option disabled](assets/reporting-config-namespace.png)
 
     Learn more about namespaces in the [Adobe Experience Platform documentation](https://experienceleague.adobe.com/docs/experience-platform/identity/namespaces.html){target="_blank"}.
 
@@ -155,6 +161,8 @@ The table below shows which metrics will be added to the **[!UICONTROL Objective
     >
     >If you selected a dataset which is not event-type, you will not be able to proceed.
 
+
+If a reporting configuration returns an error code, see [Custom channel, inbound action, and reporting dataset errors](../configuration/channel-reporting-errors.md).
 
 <!--
 When building your campaign reports, you can now see the metrics corresponding to the field groups used in the datasets you added. Go to the **[!UICONTROL Objectives]** tab and select the metrics of your choice to better fine-tune your reports. [Learn more](content-experiment.md#objectives-global)
@@ -172,3 +180,5 @@ Understand how to configure Experience Platform reporting data sources.
 
 >[!VIDEO]()
 -->
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-reporting-configuration.md}}

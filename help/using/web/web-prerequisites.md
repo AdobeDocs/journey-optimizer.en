@@ -6,7 +6,7 @@ topic: Content Management
 role: Admin
 level: Experienced
 exl-id: 9509fd67-6d12-4440-aad8-59690936be97
-TQID: https://experienceleague.adobe.com/-aO8oYADaoBnly9F95vyCCR525tQkmiRMH-fgh-Up3Q
+TQID: 'https://experienceleague.adobe.com/-aO8oYADaoBnly9F95vyCCR525tQkmiRMH-fgh-Up3Q'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -24,9 +24,14 @@ subfeature_v2:
     internal-label: Web SDK
   - id: cf64c7f6-7428-4ae5-b158-8df9771f38f4
     internal-label: Channel configurations
+  - id: 3c5473a1-8c61-58ed-83fe-e928ccbe0743
+    internal-label: Channel Configuration
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
@@ -122,7 +127,7 @@ To download and install the Visual Editing Helper browser extension, follow the 
 
 1. Make sure the Visual Editing Helper browser extension is correctly enabled in your browser's toolbar.
 
-    ![](assets/web-visual-editing-extension-edge.png)
+    ![Visual Editing Helper extension in the Edge browser toolbar](assets/web-visual-editing-extension-edge.png)
 
 The Adobe Experience Cloud Visual Editing Helper is now automatically enabled when a website is opened in the [!DNL Journey Optimizer] [web designer](web-visual-editor.md) to power authoring.
 
@@ -154,17 +159,17 @@ For pages under authentication, if the login page fails to load, or if after try
 
 For the web experience to be delivered correctly, the following settings must be defined:
 
-* In the [Adobe Experience Platform Data Collection](https://experienceleague.adobe.com/docs/experience-platform/edge/datastreams/overview.html){target="_blank"}, make sure you have a datastream defined such as under the **[!UICONTROL Adobe Experience Platform]** service you have the **[!UICONTROL Adobe Journey Optimizer]** option enabled.
+* In the [Adobe Experience Platform Data Collection](https://experienceleague.adobe.com/docs/experience-platform/edge/datastreams/overview.html){target="_blank"}, make sure you have a datastream defined such that under the **[!UICONTROL Adobe Experience Platform]** service you have the **[!UICONTROL Adobe Journey Optimizer]** option enabled.
 
     This ensures that the Journey Optimizer inbound events are correctly handled by the Adobe Experience Platform Edge. [Learn more](https://experienceleague.adobe.com/docs/experience-platform/edge/datastreams/configure.html){target="_blank"}
 
-    ![](assets/web-aep-datastream-ajo.png)
+    ![Datastream Add Service screen with Adobe Journey Optimizer option enabled](assets/web-aep-datastream-ajo.png)
 
 * In [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/profile/home.html){target="_blank"}, make sure you have one merge policy with the **[!UICONTROL Active-On-Edge Merge Policy]** option enabled. To do this, select a policy under the **[!UICONTROL Customer]** > **[!UICONTROL Profiles]** > **[!UICONTROL Merge Policies]** Experience Platform menu. [Learn more](https://experienceleague.adobe.com/docs/experience-platform/profile/merge-policies/ui-guide.html#configure){target="_blank"}
 
     This merge policy is used by [!DNL Journey Optimizer] inbound channels to correctly activate and publish inbound campaigns on the edge. [Learn more](https://experienceleague.adobe.com/docs/experience-platform/profile/merge-policies/ui-guide.html){target="_blank"}
 
-    ![](assets/web-aep-merge-policy.png)
+    ![Edit merge policy screen with Active-On-Edge Merge Policy enabled](assets/web-aep-merge-policy.png)
 
 * To troubleshoot the delivery of Journey Optimizer Web experiences, you can use the **Edge Delivery** view within **Adobe Experience Platform Assurance**. This plugin enables you to inspect request calls in detail, verify whether the expected edge calls occur as anticipated, and examine profile data, including identity maps, segment memberships, and consent settings. Additionally, you can review the activities the request qualified for and identify those it did not.
 
@@ -186,11 +191,11 @@ If you are **not** using the following pre-defined [field groups](https://experi
 
 >[!NOTE]
 >
->* The dataset is used read-only by the [!DNL Journey Optimizer] reporting system and doesn't affect data collection or data ingestion.
+>* The dataset is used read-only by the [!DNL Journey Optimizer] reporting system and does not affect data collection or data ingestion.
 >* Adding the required field groups is additive only — it applies to pages where a campaign or journey is running and leaves all other tracking untouched.
 
 ## Branded domains for assets {#branded-domains-for-assets}
 
-When authoring web experiences, if you add content coming from the [Adobe Experience Manager Assets](../integrations/assets.md) library, you  must set up the subdomain that will be used to publish this content. [Learn more](web-delegated-subdomains.md)
+When authoring web experiences, if you add content coming from the [Adobe Experience Manager Assets](../integrations/assets.md) library, you must set up the subdomain that will be used to publish this content. [Learn more](web-delegated-subdomains.md)
 
 {{$include /help/_includes/do-not-localize/web/ai-augmented-web-prerequisites.md}}

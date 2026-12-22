@@ -9,36 +9,57 @@ This section contains structured knowledge intended to support interpretation, r
 
 For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
 
-* **TL;DR:** Journey Optimizer roles are built from high-level permissions, each of which bundles the specific low-level API rights users need to read, write, publish, or delete resources across journeys, campaigns, decisions, channel configurations, and more.
+* **TL;DR:** This page lists, for each Journey Optimizer resource, the high-level permissions that can be assigned to a role and the low-level permissions each one includes.
 
 **Intents:**
 
-* Understand the distinction between high-level and low-level permissions
-* Identify which low-level permissions are granted by each high-level permission
-* Configure roles precisely for journeys, campaigns, decision management, channel configurations, and orchestrated campaigns
-* Grant Generate content access for content generation
-* Understand what the Publish journeys permission allows compared to the Manage journeys permission
+* Understand the difference between a high-level permission and the low-level permissions it encompasses.
+* Find which low-level permissions a given high-level permission includes (for example **Manage journeys** or **Manage messages presets**).
+* Choose between the Manage, View and, for journeys, campaigns and orchestrated campaigns, Publish permissions of a resource (journeys, campaigns, orchestrated campaigns, decisions, channel configurations).
+* Identify which permission allows users to export, view or manage the suppression list.
+* Identify which permission gives access to the Generate content menu in Journey Optimizer.
 
 **Glossary:**
 
-* **High-level permission**: A named permission assigned to a role (e.g., Manage journeys, Publish journeys) that encompasses one or more low-level permissions *(product-specific)*
-* **Low-level permission**: A granular API-level right (e.g., journeys.read, journeys.write) derived from and included within a high-level permission *(product-specific)*
-* **Role**: A collection of users sharing the same permissions and sandboxes within the organization *(product-specific)*
+* **High-level permission** *(product-specific)*: a permission that can be assigned to a role, such as **Publish journeys** and **Manage subdomains delegation**. High-level permissions encompass low-level permissions.
+* **Low-level permission** *(product-specific)*: a permission that comes from a high-level permission, written as an identifier such as `journeys.read` or `journeys.write`.
+* **Role**: a set of permissions allowing users to access the different features.
+* **Resource**: the group under which the page lists related high-level permissions: Journey, Journey Optimizer rules, Campaign, Decision management, Channel configurations, AI assistance and Orchestrated campaign.
+* **Journey Optimizer specific / Adobe Experience Platform specific / Decision management specific / Data Collection specific**: the groups under which the page lists the low-level permissions of a high-level permission.
 
 **Terminology:**
 
-* Do not confuse: "High-level permission" (named right assignable to a role) ≠ "Low-level permission" (underlying granular API right, not directly assignable)
-* Do not confuse: "Manage journeys" (allows create, edit, delete, stop — including live, test mode, and dry run) ≠ "Publish journeys" (allows publish, start test mode, start dry run, pause, and resume journeys)
-* Do not confuse: "Manage journeys events, data sources and actions" (full CRUD on events, sources, actions) ≠ "View journeys events, data sources and actions" (read-only access to those objects)
-* Do not confuse: "Generate content" (access to AI Assistant in Journey Optimizer) ≠ other journey or campaign permissions
-* Do not confuse: "Test mode" (referenced in Publish journeys and Manage journeys as a journey execution mode that can be started or stopped) ≠ "Dry run" (a separate journey execution mode also referenced in those same permissions)
+* Canonical name: Adobe Experience Platform — Acronym: AEP — variants: Platform.
+* Canonical name: Channel configurations resource — the page lists under it the permissions for file routing, IP pools, key registry, landing page settings, messages general settings, messages presets, PTR records, seed lists, SMS subdomains, subdomains delegations and suppression.
+* Do not confuse: **Manage messages presets** (read, create, edit, and delete channel configurations across channels at the sandbox level) ≠ **View messages presets** (view messages presets).
+* Do not confuse: **Manage orchestrated campaigns** (create new and edit/delete Orchestrated campaigns) ≠ **Manage orchestrated campaigns admin** (create new and edit/delete links and reconciliations between Adobe Experience Platform Profiles and Relational store entities).
+* Do not confuse: **Export suppression list** (download the suppression list as a CSV file) ≠ **View suppression list** (view the suppression list content and settings) ≠ **Manage suppression** (define the number of bounces before an email address is added to the suppression list, and add and delete entries to/from the suppression list).
+* Do not confuse: **View decisions** (use an existing Activity and related business objects to make the decisions) ≠ **Manage decisions** (create new and edit/delete existing Activity entities, and manage the objects used in those activities).
 
 **FAQ:**
 
-* **Q: Does the Manage journeys permission allow a user to publish journeys?** — No; publishing journeys requires the separate Publish journeys high-level permission.
-* **Q: What does the Generate content permission grant?** — Access to AI Assistant in Journey Optimizer.
-* **Q: Can a user configure journey events without the Manage journeys permission?** — Yes; Manage journeys events, data sources and actions is a separate high-level permission covering event, data source, and action configuration.
-* **Q: What low-level permissions are included in View journeys report?** — journeys_report.read and messages_report.read, plus datasets.read, queries.read, queries.write, and queries.delete from Adobe Experience Platform.
+* **What does the Journey administrator role receive from the Manage journeys permission?** The low-level permissions that allow the Journey administrator to write, read and delete journeys.
+* **Does Manage journeys allow users to publish journeys?** The page lists `journeys.publish` only under **Publish journeys**, which allows users to publish journeys.
+* **Which permission allows users to use events and data in the journey flow?** **View journeys events, data sources and actions**.
+* **Which permission allows users to download the suppression list as a CSV file?** **Export suppression list**, listed under the Campaign resource.
+* **Which permission gives access to the Generate content menu?** **Generate content**, which includes the low-level permission `ai-assistant-generated-content.generate`.
+* **Does Coworker respect these permissions?** Yes. Coworker administrators decide who can use Coworker, and Coworker respects the permissions listed on this page.
+
+**Examples:**
+
+* Journey resource: the **Journey administrator** role is assigned the **Manage journeys** permission, which results in the low-level permissions `journeys.read`, `journeys.write`, `journeys.delete` and `messages.read` (Journey Optimizer specific), and `segments.read`, `profiles.read`, `datasets.read` and `schemas.read` (Adobe Experience Platform specific).
+
+**Personas:**
+
+* **admin:** Can assign high-level permissions such as Publish journeys and Manage subdomains delegation to a role, each one encompassing low-level permissions. Can choose between permissions of a resource, for example Manage journeys, View journeys and Publish journeys for the Journey resource. Where: "Permission levels".
+* **developer:** Can find the low-level permission identifiers of each high-level permission, such as journeys.read, journeys.write, journeys.delete and messages.read under Manage journeys. Can see that View journeys report includes datasets.read, queries.read, queries.write and queries.delete. The page states that journeys.publish is listed only under Publish journeys. Where: "Journey resource".
+
+**Onboarding:**
+
+* **Level:** Experienced
+* **First minimal step:** Assign a high-level permission, such as Manage journeys, to a role.
+* **Success check:** The Journey administrator role assigned Manage journeys gets the low-level permissions that allow it to write, read and delete journeys.
 
 +++
-<!-- ai-accordion-version: 1 | source-hash: d1d9ebf9 -->
+
+<!-- ai-section-version: 1 | source-hash: a7a56d8e -->

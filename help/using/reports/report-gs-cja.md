@@ -8,13 +8,15 @@ topic: Content Management
 role: User
 level: Intermediate
 exl-id: bfd88d2a-e7b8-4e3b-85a1-4a14b0ba56dc
-TQID: https://experienceleague.adobe.com/lewg6KxoowTzp9By5yy62c8ebfa3hloA-FqkUZZfOY0
+TQID: 'https://experienceleague.adobe.com/lewg6KxoowTzp9By5yy62c8ebfa3hloA-FqkUZZfOY0'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
     internal-label: Track and monitor
+  - id: a9f73820-6899-47c2-a597-3fec28ab756a
+    internal-label: Reporting
 subfeature_v2:
   - id: d145add9-d5b9-481b-aa8a-e15e6bb7f813
     internal-label: Performance monitoring
@@ -52,19 +54,19 @@ Access to these reporting capabilities depends on the context and product areas:
 
 * **Journeys** - If you want to target a journey or deliveries in the context of a journey, from the **[!UICONTROL Journeys]** menu, access your journey and click the **[!UICONTROL View report]** button. 
 
-    From the list of existing journey, you can also select **[!UICONTROL Report]** from the advanced menu of your selected journey. [Learn more about the Journey report](journey-global-report-cja.md)
+    From the list of existing journeys, you can also select **[!UICONTROL Report]** from the advanced menu of your selected journey. [Learn more about the Journey report](journey-global-report-cja.md)
 
-    ![](assets/gs-cja-report-3.png)
+    ![View report button in the header of a live journey](assets/gs-cja-report-3.png)
 
 * **Campaigns** - If you want to target a campaign, from the **[!UICONTROL Campaigns]** menu, access your campaign and click the **[!UICONTROL Reports]** button then **[!UICONTROL View all time report]**.
 
     From the list of existing campaigns, you can also select **[!UICONTROL Report]** from the advanced menu of your selected campaign. [Learn more about the Campaign report](campaign-global-report-cja.md)
 
-    ![](assets/gs-cja-report-2.png)
+    ![View report button in the Campaign statistics section of a campaign](assets/gs-cja-report-2.png)
 
 * **Global** - If you want to target metrics for all campaigns and journeys within your environment, access the **Overview** report by navigating to the **[!UICONTROL Reports]** menu within the **[!UICONTROL Journey Management]** section. [Learn more about the Overview report](channel-report-cja.md)
 
-    ![](assets/gs-cja-report-1.png)
+    ![Reports menu in the Journey Management section of the left navigation](assets/gs-cja-report-1.png)
 
 >[!IMPORTANT]
 >
@@ -80,7 +82,7 @@ Access to these reporting capabilities depends on the context and product areas:
 
     * **[!UICONTROL Manage profiles]** permission for Adobe Journey Optimizer. [Learn more](../administration/permissions.md)
 
-* Your Customer Journey Analytics dataviews need to be configured with the following setting: **Set as default data view in Adobe Journey Optimizer**. [Learn more about data views](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/create-dataview){target="_blank"}
+* Your Customer Journey Analytics data views need to be configured with the following setting: **Set as default data view in Adobe Journey Optimizer**. [Learn more about data views](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-dataviews/create-dataview){target="_blank"}
 
 
 ## How-to video{#video}
@@ -88,3 +90,5 @@ Access to these reporting capabilities depends on the context and product areas:
 The video below shows how to use the enhanced Journey Optimizer reporting with Customer Journey Analytics.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3430413)
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-report-gs-cja.md}}

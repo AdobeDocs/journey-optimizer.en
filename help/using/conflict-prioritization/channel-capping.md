@@ -9,7 +9,7 @@ role: User
 level: Intermediate
 keywords: message, frequency, rules, pressure
 exl-id: 80bd5a61-1368-435c-9a9a-dd84b9e4c208
-TQID: https://experienceleague.adobe.com/sWjIVlyPh0ySD1s-TLxJu9zmItbncoxKO0u3DVjVt-8
+TQID: 'https://experienceleague.adobe.com/sWjIVlyPh0ySD1s-TLxJu9zmItbncoxKO0u3DVjVt-8'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -18,6 +18,8 @@ feature_v2:
     internal-label: Conflict & prioritization
   - id: d556b755-390a-43f0-be32-a08cf6236126
     internal-label: Configuration
+  - id: 736fce34-6237-51e6-acd3-371abb174feb
+    internal-label: Rules
 subfeature_v2:
   - id: f3fe4813-f254-4f8f-99cc-24bd67f119e1
     internal-label: Rules set configuration
@@ -39,13 +41,13 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-**Channel** rule sets apply capping rules to communication channels. For example, do not send more than 1 email or SMS communication per day.
+**Channel** rule sets apply capping rules to communication channels. For example, do not send more than 1 email or mobile communication per day.
 
 Leveraging channel rule sets allows you to set frequency capping by communication type to prevent overloading customers with similar messages. For example, you can create a rule set to limit the number of **promotional communications** sent to your customers and another rule set to limit the number of **newsletters** sent to them. Depending on the type of campaign that you are creating, you can then choose to apply either the promotional communication or the newsletters rule set.
 
->[!IMPORTANT]
+>[!NOTE]
 >
->To ensure channel level capping works correctly, make sure you choose the highest priority namespace while authoring a campaign or journey. Learn more about namespace priority in the [Platform Identity Service guide](https://experienceleague.adobe.com/en/docs/experience-platform/identity/features/identity-graph-linking-rules/namespace-priority){target="_blank"}
+>Channel capping works for all identity namespaces selected while authoring a campaign or journey. Capping is applied independently per namespace: profile counters are tracked separately for each namespace, so capping on one namespace does not affect capping on any other namespace.
 
 ## Create a channel capping rule
 
@@ -54,7 +56,7 @@ Leveraging channel rule sets allows you to set frequency capping by communicatio
 >title="Define the channel(s) the rule applies to"
 >abstract="Select at least one channel. Capping applies across channels as a total count."
 
-To create a channel rule set, follow these steps :
+To create a channel rule set, follow these steps:
 
 >[!NOTE]
 >
@@ -62,23 +64,23 @@ To create a channel rule set, follow these steps :
 
 1. Access the **[!UICONTROL Rules sets]** list, then click **[!UICONTROL Create rule set]**.
 
-    ![](assets/rule-sets-create-button.png)
+    ![Rule Sets list with the Create rule set button](assets/rule-sets-create-button.png)
 
 1. Select the rule set where you want to add the capping rule, or create a new rule set:
 
     * To use an existing rule set, select it from the list. Channel capping rules can only be added to rule sets with the "channel" domain. You can check this information in the rule sets lists, in the **[!UICONTROL Domain]** column.
 
-        ![](assets/journey-capping-list.png)
+        ![Rule Sets list with the Domain column](assets/journey-capping-list.png)
 
     * To create the capping rule inside a new rule set, click **[!UICONTROL Create rule set]**, specify a unique name for the rule set and select "Channel" from the **[!UICONTROL Rule Set Domain]** drop-down, then click **[!UICONTROL Save]**.
 
-      ![](assets/rule-sets-create.png)
+      ![Create rule set dialog with the Rule Set Domain drop-down](assets/rule-sets-create.png)
 
 1. In the rule set screen, click the **[!UICONTROL Add Rule]** button and define a unique name for the rule.
 
 1. The **Category** field specifies the category of message the rule applies to. For now, this field is read-only as only the **[!UICONTROL Marketing]** category is available.
 
-   ![](assets/rule-set-channels.png)
+   ![Add Rule dialog for a channel capping rule with Marketing as the Category](assets/rule-set-channels.png)
 
 1. In the **[!UICONTROL Capping count]** field, set the capping for your rule, meaning the maximum number of messages that can be sent to an individual user profile each month, week or day or hour - according to your selection in the following fields.
 
@@ -86,16 +88,14 @@ To create a channel rule set, follow these steps :
 
    The expiry of the counter for each period is as follows:
 
-   * **[!UICONTROL Hourly]** - The frequency cap is valid for the selected number of hours. The counter automatically resets at the beginning of each time window. For a 1-hour frequency cap, it resets every hour, coinciding with the end of a UTC hour.
+   * **[!UICONTROL Hourly]** - The frequency cap is valid for the selected number of hours. The counter automatically resets at the beginning of each time window. For a 1-hour frequency cap, it resets every hour, coinciding with the end of a UTC hour. For caps of several hours, the time windows are fixed and start at the hour (UTC) when the rule was created. For example, with a 6-hour cap on a rule created at 22:21 UTC, the windows are 22:00-04:00, 04:00-10:00, 10:00-16:00 and 16:00-22:00 UTC, so two emails sent at 14:25 and 16:45 UTC can both be delivered.
    * **[!UICONTROL Daily]** - The daily frequency cap is valid for the day until 23:59:59 UTC and resets to 0 at the start of the next day.
    * **[!UICONTROL Weekly]** - The frequency cap is valid until Saturday 23:59:59 UTC of that week. The expiry date applies regardless of when the rule was created. For example, if the rule is created on Thursday, this rule is valid until Saturday at 23:59:59.
    * **[!UICONTROL Monthly]** - The frequency cap is valid until the last day of the month at 23:59:59 UTC. For example, the monthly expiration for January is 01-31 23:59:59 UTC.
 
    >[!IMPORTANT]
    >
-   >* To ensure accuracy, make sure you choose the highest priority namespace while authoring a campaign or journey. Learn more about namespace priority in the [Platform Identity Service guide](https://experienceleague.adobe.com/en/docs/experience-platform/identity/features/identity-graph-linking-rules/namespace-priority){target="_blank"}<br/>
-   >
-   >* The profile counter value updates once the communication is delivered. Please be cognizant of this when you are sending large volumes of communications as the throughput could result in the recipient getting the email minutes or even hours after the initiation of the communication (in the case that you are sending millions of communications simultaneously). This matters in the case that a recipient receives two communications close together. We suggest spacing communications apart by at least two hours where possible to give sufficient time for the recipient to receive the communication and the counter value to update accordingly.
+   >The profile counter value updates once the communication is delivered. Please be cognizant of this when you are sending large volumes of communications as the throughput could result in the recipient getting the email minutes or even hours after the initiation of the communication (in the case that you are sending millions of communications simultaneously). This matters in the case that a recipient receives two communications close together. We suggest spacing communications apart by at least two hours where possible to give sufficient time for the recipient to receive the communication and the counter value to update accordingly.
 
 1. The **[!UICONTROL Every]** field allows you to repeat the frequency capping rules over multiple hours, days, weeks, or months, depending on the specified duration. Example: apply the frequency capping rule for 2 weeks.
 
@@ -103,17 +103,17 @@ To create a channel rule set, follow these steps :
 
    The counter automatically resets to 0 when a new time window begins. For a 2-day frequency cap, this reset occurs every two days at midnight UTC.
 
-1. Select the channel(s) you want to use for this rule: **[!UICONTROL Email]**, **[!UICONTROL SMS]**, **[!UICONTROL Push notification]**, **[!UICONTROL Direct mail]** or **[!UICONTROL WhatsApp]**.
+1. Select the channel(s) you want to use for this rule: **[!UICONTROL Email]**, **[!UICONTROL Mobile message]**, **[!UICONTROL Push notification]**, **[!UICONTROL Direct mail]**, **[!UICONTROL WhatsApp]**, or any [custom channel](../custom-channel/get-started-custom-channel.md) you have created.
 
-   ![](assets/rule-sets-channels.png)
+   ![Channel field of a capping rule with Push notification and WhatsApp selected](assets/rule-sets-channels.png)
 
    Select several channels if you want to apply capping across all selected channels as a total count.
 
-   For example, set capping to 5, and select both the Email and SMS channels. If a profile has already received 3 marketing emails and 2 marketing SMS messages for the selected period, this profile will be excluded from the very next delivery of any marketing email or SMS message.
+   For example, set capping to 5, and select both the Email and Mobile message channels. If a profile has already received 3 marketing emails and 2 marketing mobile messages for the selected period, this profile will be excluded from the very next delivery of any marketing email or mobile message.
 
 1. Click **[!UICONTROL Save]** to confirm the rule creation. Your message is added to the rule set, with the **[!UICONTROL Draft]** status.
 
-   ![](assets/rule-set-rule-created.png)
+   ![Rule set screen with the new capping rule in Draft status](assets/rule-set-rule-created.png)
 
 1. Repeat the steps above to add as many rules as needed to the rule set.
 
@@ -123,13 +123,13 @@ To create a channel rule set, follow these steps :
 
 To apply a rule set to a message, follow these steps:
 
-1. When creating a journey or campaign message, select one of the channels you defined for your rule set and edit the content of your message
+1. When creating a journey or campaign message, select one of the channels you defined for your rule set and edit the content of your message.
 
 1. In the content edition screen, click the **[!UICONTROL Add Business Rule]** button.
 
 1. Select the rule set you created.
 
-   ![](assets/rule-set-campaign-add-rule-button.png)
+   ![Add Business Rule button and Rule Set selector in the content edition screen](assets/rule-set-campaign-add-rule-button.png)
 
    >[!NOTE]
    >
@@ -141,7 +141,7 @@ To apply a rule set to a message, follow these steps:
 
    This allows for sufficient time to populate the counter values on the profile for the business rule you selected. If you activate the campaign immediately, the rule set counter values will not populate on the profiles of the recipients, and the message will not be counted toward their frequency capping rules for the custom rule sets. In addition, the capping may not work correctly for journeys and campaigns activated immediately and API triggered campaigns.
 
-   ![](assets/rule-set-schedule-campaign.png)
+   ![Campaign start options in the Schedule section of a campaign](assets/rule-set-schedule-campaign.png)
 
 1. You can view the number of profiles excluded from delivery in the [Customer Journey Analytics report](../reports/report-gs-cja.md), and in the [Live report](../reports/live-report.md), where frequency rules will be listed as a possible reason for users excluded from delivery.
 

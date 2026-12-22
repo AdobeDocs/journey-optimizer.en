@@ -8,13 +8,17 @@ topic: Content Management
 role: Developer, Admin
 level: Experienced
 exl-id: e96efa67-ee47-40b9-b680-f5119d8c3481
-TQID: https://experienceleague.adobe.com/7sYxw--oKKa6SnRgoXnwFxme5n-6L4pe9SR-AKZOmHA
+TQID: 'https://experienceleague.adobe.com/7sYxw--oKKa6SnRgoXnwFxme5n-6L4pe9SR-AKZOmHA'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
     internal-label: Track and monitor
+  - id: d998adac-2f81-400b-a669-d07bb196e4eb
+    internal-label: Journeys
+  - id: a9f73820-6899-47c2-a597-3fec28ab756a
+    internal-label: Reporting
 subfeature_v2:
   - id: d145add9-d5b9-481b-aa8a-e15e6bb7f813
     internal-label: Performance monitoring
@@ -27,6 +31,9 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
@@ -70,14 +77,14 @@ This field group is used in the journey schema (in relation with journeyStepEven
 
 ## profile {#profile-field}
 
-This field group is specific to journeyStepEvent: this event is in relation with journey, and doesn't have the identityMap, describing the profile identity, if any.
+This field group is specific to journeyStepEvent: this event is in relation with journey, and does not have the identityMap, describing the profile identity, if any.
 
 For journeyStepEvent, we need also to add fields related to the identity:
 
 |Field name|Type|Description|
 |---|---|------------|
-|ID|String|Profile identifier identifies the profile sent/used in a journey. E.g: foo@adobe.com.|
-|namespace|String|This field describes the Namespace referenced by the Profile used in the Journey. E.g: Email, ECID|
+|ID|String|Profile identifier identifies the profile sent/used in a journey. E.g., foo@adobe.com.|
+|namespace|String|This field describes the Namespace referenced by the Profile used in the Journey. E.g., Email, ECID|
 
 ## serviceEvents {#servicevents-field}
 
@@ -89,7 +96,7 @@ This mixin contains all fields corresponding to a profile export job. These even
 |status|String|The status of audience export job: queued, started, finished|
 |exportCountTotal|Integer|The max possible value of audience export job|
 |exportCountRealized|Integer|The actual number of audiences exported through the job|
-|exportCountFailed|Integer|The number of audiences failed while exporting through the job|
+|exportCountFailed|Integer|The number of audiences that failed while exporting through the job|
 |exportSegmentID|String|The identifier of the audience being exported|
 |eventType|String|The event type indicating whether it is an error event or info event: Info, Error|
 |eventCode|String|The error code indicating the reason for corresponding eventType|
@@ -101,7 +108,7 @@ Learn more about eventTypes [in this section](#discarded-events).
 This category contains the original step event fields. Refer to this [section](../reports/sharing-legacy-fields.md).
 
 
-## Troubleshoot discarded event types in Journey step events  {#discarded-events}
+## Troubleshoot discarded event types in Journey step events {#discarded-events}
 
 When querying journey step events for records with `eventCode = 'discard'`, you may encounter several eventTypes. 
 
@@ -131,7 +138,11 @@ Below are definitions, common causes, and troubleshooting steps for the most fre
 
     **Troubleshooting**: Reduce long-running steps on paths that can re-trigger frequently, debounce or deduplicate upstream events, and split long scenarios into multiple journeys. This is a safety guardrail and the limit is not configurable; additional events are discarded until the stack drains. For more guidance, see [Events discarded due to a blocked journey instance](../building-journeys/troubleshooting-execution.md#max-instance-stack-events-reached).
 
-* **EVENT_WITH_NO_JOURNEY**: An event was received but no active journey is configured to respond to it
+* **reentranceNotAllowed**: The state machine rejected a profile's attempt to re-enter a journey because re-entrance was not allowed. This discard record alone does not show that a new journey instance started or that the Start node ran.
+
+    **Troubleshooting**: Check whether the profile entered the same journey ID within the last 91 days, including through another version. See [Re-entrance across journey versions](../building-journeys/entry-management.md#reentrance-versions).
+
+* **EVENT_WITH_NO_JOURNEY**: An event was received but no active journey is configured to respond to it.
 
     **Common causes**: Event name/ID mismatch, journey not published, wrong sandbox/organization, test mode/profile mismatch.
     
@@ -149,5 +160,6 @@ Below are definitions, common causes, and troubleshooting steps for the most fre
 * [Dataset query samples - Journey Step Event](../data/datasets-query-examples.md#journey-step-event).
 * [Examples of queries - Event-based Queries](query-examples.md#event-based-queries).
 * [Examples of queries - Business rules queries](query-examples.md#business-rules-queries).
-* [Built-in schemas dictionary](https://experienceleague.adobe.com/tools/ajo-schemas/schema-dictionary.html)
+* [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}
 
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-sharing-field-list.md}}

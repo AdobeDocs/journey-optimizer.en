@@ -40,7 +40,7 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
 ---
-	
+    
 # Test your journey{#testing_the_journey}
 
 >[!BEGINSHADEBOX]
@@ -65,13 +65,13 @@ Adobe Journey Optimizer offers three ways to test and validate your journey:
 
 * **[Journey Test mode](#test-profiles)**: Persistent profiles explicitly flagged as test profiles in Adobe Experience Platform. They can be reused across multiple test sessions. This method is recommended for testing with consistent, predefined profile data. [Learn how to create test profiles](../audience/creating-test-profiles.md).
 
-* **[Journey Dry run](journey-dry-run.md)**: Run the journey against real production audience and segmentation data without contacting real customers or updating profile information. Action nodes such as email, SMS, and custom actions are bypassed. [Learn more about Journey Dry run](journey-dry-run.md).
+* **[Journey Dry run](journey-dry-run.md)**: Run the journey against real production audience and segmentation data without contacting real customers or updating profile information. Action nodes such as email, mobile message, and custom actions are bypassed. [Learn more about Journey Dry run](journey-dry-run.md).
 
 Not sure Test mode is the right method for you? [Compare all three validation options](choose-validation-method.md).
 
 >[!NOTE]
 >
->Before testing your journey, you must resolve all errors if any. Learn how to check errors before testing in [this section](../building-journeys/troubleshooting.md). If test profiles fail to progress in test mode, see [troubleshooting test mode transitions](troubleshooting-execution.md#troubleshooting-test-transitions).
+>Before testing, click **[!UICONTROL Validate]** in the journey header. Resolve any errors in the Alerts panel and validate again before continuing. [Learn about journey validation](publish-journey.md#validate). If test profiles fail to progress in test mode, see [troubleshooting test mode transitions](troubleshooting-execution.md#troubleshooting-test-transitions).
 
 ## Guardrails and limitations {#important_notes}
 
@@ -90,11 +90,13 @@ Review these notes before running tests in your journey.
 * **Disabling test mode** - When you disable test mode, all profiles currently in or previously entered in the journey are removed, and reporting is cleared.  
 * **Reactivation flexibility** - You can enable and disable test mode as many times as needed.  
 * **Automatic deactivation** — Journeys that remain inactive in test mode for **over a week** automatically exit test mode and return to Draft status. No journey content is lost; only the test mode session ends.
-* **Editing and publishing** -  While test mode is active, you cannot modify the journey. You can, however, directly publish the journey, no need to deactivate the test mode before.
+* **Editing and publishing** -  While test mode is active, you cannot modify the journey. You can, however, directly publish the journey; there is no need to deactivate the test mode before.
 * **Message delivery** - In test mode, messages are sent to the actual inboxes of test profiles using the same delivery pipeline as production. This differs from [Journey Dry Run](journey-dry-run.md), which simulates journey execution without delivering messages or triggering real channel actions. Neither method replicates every aspect of a live send; use a staging environment for full end-to-end validation.
+* **Quiet Hours rules** - Quiet Hours rules are not evaluated in Journey Test mode. As a result, test profiles may receive messages during a configured Quiet Hours period. Do not use Journey Test mode to validate Quiet Hours enforcement. [Learn how to validate Quiet Hours enforcement](../conflict-prioritization/quiet-hours.md#validate)
 
 ### Execution
 
+* **Shortened wait times** - Test mode overrides the configured wait and timeout durations with the **[!UICONTROL Wait time]** value (10 seconds by default), so you can validate a journey more quickly. Events such as email opens may take time to be processed, so an event can arrive after the shortened timeout and send the profile to the timeout path. Increase the **[!UICONTROL Wait time]** so that it fits your test scenario. The same applies to [Journey Simulation](simulate-journey.md), which overrides wait durations with the values defined in **[!UICONTROL Test settings]**.
 * **Split behavior** - When the journey reaches a split, the top branch is always selected in test mode. This does not reflect the statistically selected path during live execution. Reorder branches if you want a different path tested.
 * **Event timing** - If the journey includes multiple events, trigger each event in sequence. Sending an event too early (before the first wait node finishes) or too late (after the configured timeout) will discard the event. The profile will then be sent to a timeout path. Always confirm any references to event payload fields remain valid by sending the payload within the defined window. 
 * **Active date window** -  Make sure the journey's configured [start and end dates/time](journey-properties.md#dates) window includes the current time when initiating test mode. Otherwise, triggered test events are silently discarded with the log message `DISPATCHER DISCARD #16 — unqualified on journey version enablements`. To work around this during testing, temporarily set the journey start date to a time before the current moment, then restore it before publishing. Learn more about troubleshooting this issue [on this page](troubleshooting-execution.md#troubleshooting-test-transitions).
@@ -109,6 +111,10 @@ Review these notes before running tests in your journey.
 ## Activate the test mode
 
 Use the **[!UICONTROL Test mode]** method when you want to test your journey with pre-existing test profiles that you have already created in Adobe Experience Platform.
+
+Note that **[!UICONTROL Simulation]** is available in production sandboxes only. In non-production sandboxes, use **[!UICONTROL Test mode]** to test your journey.
+
+1. [Validate the journey](publish-journey.md#validate) and resolve any errors before activating test mode.
 
 1. To activate the test mode, click the **[!UICONTROL Simulate]** button, and select **[!UICONTROL Test mode]**.
 
@@ -130,11 +136,11 @@ Use the **[!UICONTROL Test mode]** method when you want to test your journey wit
 
     ![Event configuration fields with Profile Identifier input](assets/journeyuctest1-bis.png)
 
-1. After the events are received, click the **[!UICONTROL Show log]** button to view the test result and verify them. See [this section](#viewing_logs).
+1. After the events are received, click the **[!UICONTROL Show log]** button to view the test results and verify them. See [this section](#viewing_logs).
 
     ![Show log button to view test results](assets/journeyuctest2.png)
 
-1. If there is any error, deactivate the test mode, modify your journey and test it again. Once tests are done, you can publish your journey. See [this page](../building-journeys/publish-journey.md).
+1. If there is any error, deactivate test mode and modify your journey. Click **[!UICONTROL Validate]** again and resolve any configuration errors before restarting the test. Once testing is complete and validation is current and passed, you can [publish your journey](publish-journey.md).
 
 >[!NOTE]
 >
@@ -146,6 +152,7 @@ The following example walks through testing a journey that starts with a unitary
 
 To validate the journey end to end:
 
+1. Click **[!UICONTROL Validate]** in the journey header and resolve any errors before continuing. [Learn about journey validation](publish-journey.md#validate).
 1. Activate test mode by clicking **[!UICONTROL Test mode]** in the top-right corner. The canvas switches to test mode and a **[!UICONTROL Trigger an event]** button appears.
 1. Set **[!UICONTROL Wait time]** to **10 seconds** so the wait node completes quickly during testing.
 1. Click **[!UICONTROL Trigger an event]**, select your event, and enter a test profile identifier (for example, the email address of a profile flagged as a test profile in Adobe Experience Platform).
@@ -239,7 +246,7 @@ When triggering an event, the **Event configuration** screen allows you to defin
 
 When using a [business event](../event/about-events.md), use the test mode to trigger a single test profile entrance in the journey, simulate the event and pass the right profile ID. You have to pass the event parameters and the identifier of the test profile that will enter the journey in test. In test mode, there is no "Code view" mode available for journeys based on business events.
 
-Note that when you first trigger a business event, you cannot change the business event definition in the same test session. You can only make the same individual or a different individual enter the journey passing the same or another identifier. If you want to change business event parameters, you must stop and start again test mode.
+Note that when you first trigger a business event, you cannot change the business event definition in the same test session. You can only make the same individual or a different individual enter the journey passing the same or another identifier. If you want to change business event parameters, you must stop and start test mode again.
 
 ## View logs {#viewing_logs}
 
@@ -257,7 +264,7 @@ The **[!UICONTROL Show log]** button allows you to view the test results. This p
 >
 >In the test logs, in case of an error when calling a third-party system (data source or action), the error code and error response are displayed.
 
-The number of individuals (technically called instances) currently inside the journey are displayed. The following information is displayed for each individual:
+The number of individuals (technically called instances) currently inside the journey is displayed. The following information is displayed for each individual:
 
 * _Id_: the individual's internal ID in the journey. This can be used for debugging purposes.
 * _currentstep_: the step where the individual is at in the journey. We recommend adding labels to your activities to identify them more easily.
@@ -267,7 +274,7 @@ The number of individuals (technically called instances) currently inside the jo
 * _externalKeys_: the value for the key formula defined in the event.
 * _enrichedData_: the data that the journey has retrieved if the journey uses data sources.
 * _transitionHistory_: the list of steps that the individual followed. For events, the payload is displayed.
-* _actionExecutionErrors_ : information on the errors that occurred.
+* _actionExecutionErrors_: information on the errors that occurred.
 
 >[!NOTE]
 >
@@ -282,6 +289,6 @@ Here are the different statuses of an individual's journey:
 
 When an event is triggered using the test mode, a dataset is automatically generated with the name of the source.
 
-The test mode automatically creates an Experience Event and sends it to [!DNL Adobe Experience Platform]. The name of the source for this experience Event is "Journey Orchestration Test Events".
+The test mode automatically creates an Experience Event and sends it to [!DNL Adobe Experience Platform]. The name of the source for this Experience Event is "Journey Orchestration Test Events".
 
 {{$include /help/_includes/do-not-localize/building-journeys/ai-augmented-testing-the-journey.md}}

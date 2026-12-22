@@ -8,13 +8,15 @@ topic: Content Management
 role: User
 level: Intermediate
 exl-id: 1603a696-33cc-42d8-a52a-623d85f61584
-TQID: https://experienceleague.adobe.com/YVlzbYU37-JaVAAcrwMhGVY4smVBtCS-1nZs4LNdl-U
+TQID: 'https://experienceleague.adobe.com/YVlzbYU37-JaVAAcrwMhGVY4smVBtCS-1nZs4LNdl-U'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
     internal-label: Track and monitor
+  - id: a9f73820-6899-47c2-a597-3fec28ab756a
+    internal-label: Reporting
 subfeature_v2:
   - id: d145add9-d5b9-481b-aa8a-e15e6bb7f813
     internal-label: Performance monitoring
@@ -46,13 +48,13 @@ topic_v2:
 
 You can access your Content Card campaign report by clicking the **[!UICONTROL Reports]** button from your campaign, then selecting **[!UICONTROL View all time report]**. [Learn more](report-gs-cja.md)
 
-![](assets/report-access.png)
+![Reports button menu with View all time report in the campaign top bar](assets/report-access.png)
 
 >[!ENDSHADEBOX]
 
 ## Display & click trend {#display-click}
 
-![](assets/content-card-report-1.png)
+![Display & click trend graphs of the Content card campaign report](assets/content-card-report-1.png)
 
 The **[!UICONTROL Display & click trend]** graphs help you understand both the overall reach of the message and the number of unique profiles engaging with it.
 
@@ -68,7 +70,7 @@ The **[!UICONTROL Display & click trend]** graphs help you understand both the o
 
 ## Tracking data {#tracking-data}
 
-![](assets/content-card-report-2.png)
+![Tracking data table of the Content card campaign report](assets/content-card-report-2.png)
 
 The **[!UICONTROL Tracking data]** table offers a detailed snapshot of profile activity tied to your Content cards, providing essential insights into engagement and Content card effectiveness.
 
@@ -103,3 +105,5 @@ The **[!UICONTROL Tracked labels]** table offers a comprehensive overview of the
 * **[!UICONTROL Unique displays]**: Number of times the message was opened, multiple interactions of one profile are not taken into account.
 
 +++
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-campaign-global-report-cja-content.md}}

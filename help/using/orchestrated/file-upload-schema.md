@@ -95,7 +95,7 @@ Excel-based schema file uploads are supported. Download the [provided template](
 
 1. Select **[!UICONTROL Relational]** as your **Schema type**.
 
-    ![](assets/admin_schema_1.png)
+    ![Select schema type menu with the Relational option on the Schemas page](assets/admin_schema_1.png)
 
 1. Select **[!UICONTROL Upload DDL file]** to define an entity relationship diagram and create schemas.
 
@@ -104,6 +104,7 @@ Excel-based schema file uploads are supported. Download the [provided template](
     * A version identifier, such as a `lastmodified` field of type `datetime` or `number`.
     * For Change Data Capture (CDC) ingestion, a special column named `_change_request_type` of type `String`, which indicates the type of data change (e.g., insert, update, delete) and enables incremental processing.  
     * DDL file must not define more than 200 tables.
+    * A table cannot reference itself: self-referential relationships are not allowed in the DDL file.
 
 
     >[!IMPORTANT]
@@ -113,7 +114,7 @@ Excel-based schema file uploads are supported. Download the [provided template](
 
 1. Drag and drop your DDL file and click **[!UICONTROL Next]**.
 
-    Note that the maximum supported size for a DDL file is 10MB.
+    Note that the maximum supported size for a DDL file is 10MB. The file name must contain only letters, numbers, underscores (_), hyphens (-), or spaces, and include a single extension.
 
 1. Type-in your **[!UICONTROL Schema name]**.
 
@@ -121,7 +122,7 @@ Excel-based schema file uploads are supported. Download the [provided template](
 
     One attribute, such as `lastmodified`, must be designated as the version descriptor (type  `datetime`, `long`, or `int`) to ensure datasets are updated with the latest data. Users can change the version descriptor, which becomes mandatory once set. An attribute cannot be both a primary key (PK) and a version descriptor.
 
-    ![](assets/admin_schema_2.png)
+    ![Select entities and fields to import dialog with lastmodified as the version identifier](assets/admin_schema_2.png)
 
 1. Mark an attribute as `identity` and map it to a defined identity namespace.
 
@@ -137,17 +138,17 @@ You can specify relationships directly within the DDL file when creating your sc
 
 1. Access the canvas view of your data model and choose the two tables you want to link
 
-1. Click the ![](assets/do-not-localize/Smock_AddCircle_18_N.svg) button next to the Source Join, then drag and guide the arrow towards the Target Join to establish the connection.
+1. Click the ![Add](assets/do-not-localize/Smock_AddCircle_18_N.svg) button next to the Source Join, then drag and guide the arrow towards the Target Join to establish the connection.
 
     >[!NOTE]
     >
     >Composite keys spanning multiple fields are supported when defined in the DDL file. When loading from a DDL or Excel file, composite relationships between tables are created automatically. In the entity relationship view, composite links display the full set of field pairings between the linked tables.
 
-    ![](assets/admin_schema_5.png)
+    ![Link dragged from a source join to a target join between two tables](assets/admin_schema_5.png)
 
 1. Fill in the given form to define the link and click **Apply** once configured.
 
-    ![](assets/admin_schema_3.png)
+    ![Form to define the link between two tables in the relational schema canvas](assets/admin_schema_3.png)
 
     **Cardinality**:
 
@@ -159,11 +160,11 @@ You can specify relationships directly within the DDL file when creating your sc
 
 1. All links defined in your data model are represented as arrows in the canvas view. Click on an arrow between two tables to view details, make edits, or remove the link as needed.
 
-    ![](assets/admin_schema_6.png)
+    ![Relationship pane to view, edit or remove a link between two tables](assets/admin_schema_6.png)
 
 1. Use the toolbar to customize and adjust your canvas.
 
-    ![](assets/toolbar.png)
+    ![Toolbar of the relational schema canvas](assets/toolbar.png)
 
     * **Zoom in**: Magnify the canvas to see details of your data model more clearly.
 
@@ -187,7 +188,7 @@ You can specify relationships directly within the DDL file when creating your sc
 
     You can also access your DDL import jobs by opening the **[!UICONTROL Upload DDL file]** window and select **[!UICONTROL View all DDL import jobs]**.
 
-    ![](assets/admin_schema_4.png)
+    ![View all DDL import jobs link in the Create a relational schema dialog](assets/admin_schema_4.png)
 
 ## Link schemas {#link-schema}
 
@@ -201,13 +202,13 @@ Establish a relationship between the **loyalty transactions** schema and the **R
 
 1. Click **[!UICONTROL Add Relationship]** from the Customer **[!UICONTROL Field properties]**.
 
-    ![](assets/schema_1.png)
+    ![Add relationship action in Field properties of the loyalty transactions schema](assets/schema_1.png)
 
 1. Select **[!UICONTROL Many-to-One]** as the relationship **[!UICONTROL Type]**.
 
 1. Link to the existing **Recipients** schema.
 
-    ![](assets/schema_2.png)
+    ![Add relationship dialog with Many-to-one type and the Recipients reference schema](assets/schema_2.png)
 
 1. Enter a **[!UICONTROL Relationship name from current schema]** and **[!UICONTROL Relationship name from reference schema]**.
 
@@ -215,4 +216,8 @@ Establish a relationship between the **loyalty transactions** schema and the **R
 
 Continue by creating a relationship between the **loyalty rewards** schema and the **Brands** schema to associate each reward entry with the appropriate brand.
 
-![](assets/schema_3.png)
+![Add relationship dialog linking the loyalty rewards schema to the Brands schema](assets/schema_3.png)
+
+If a schema or dataset returns an error code, see [Relational schema and dataset errors](relational-schema-errors.md).
+
+{{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-file-upload-schema.md}}

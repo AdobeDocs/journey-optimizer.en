@@ -48,11 +48,11 @@ topic_v2:
 
 To manage your fragments, access the fragment list from the **[!UICONTROL Content Management]** > **[!UICONTROL Fragments]** left menu.
 
-All the fragments that were created on the current sandbox - either [from the **[!UICONTROL Fragments]** menu](create-fragments.md#create-fragments), either using the [Save as fragment](save-fragments.md) option - are displayed.
+All the fragments that were created on the current sandbox - either [from the **[!UICONTROL Fragments]** menu](create-fragments.md#create-fragments), or using the [Save as fragment](save-fragments.md) option - are displayed.
 
 The pane on the left allows you to organize fragments into folders. By default, all fragments are displayed. When selecting a folder, only the fragments and folders included in the selected folder are displayed. [Learn more](#folders)
 
-![](assets/fragment-list-folders.png)
+![Fragment list with the folder pane on the left and one folder selected](assets/fragment-list-folders.png)
 
 To find a specific item, start typing a name in the search field. When a [folder](#folders) is selected, the search applies to all fragments or folders in the first level of hierarchy of that folder<!--(not nested items)-->.
 
@@ -64,7 +64,7 @@ You can filter fragments on their:
 * State (archived or not)
 * Tags
 
-![](assets/fragment-list-filters.png){width="90%"}
+![Filters pane open in the Fragments list](assets/fragment-list-filters.png){width="90%"}
 
 You can also choose to show all fragments, or only the items that the current user created or modified.
 
@@ -78,7 +78,7 @@ From the **[!UICONTROL More actions]** button next to each fragment, you can:
 * Edit the fragment's tags. [Learn how to work with Unified tags](../start/search-filter-categorize.md#tags)
 * Move the fragment to a folder. [Learn more](#folders)
 
-![](assets/fragment-list-more-actions.png)
+![More actions menu for a fragment in the Fragments list](assets/fragment-list-more-actions.png)
 
 ### Quick launch shortcuts {#quick-launch-fragments}
 
@@ -86,9 +86,9 @@ From the **[!UICONTROL More actions]** button next to each fragment, the followi
 
 * **[!UICONTROL Edit]** — Open the fragment editor directly.
 * **[!UICONTROL Open]** — Open the fragment details and preview screen.
-* **[!UICONTROL Discard draft]** — Discard the current draft version and revert to the last published version.
+* **[!UICONTROL Discard draft]** — Discard the current draft version and revert to the last published version. You can discard changes only on a fragment that is in **[!UICONTROL Draft]** status and has a previous version.
 
-![](assets/fragment-quick-launch.png)
+![Quick launch shortcuts in the More actions menu of a fragment](assets/fragment-quick-launch.png)
 
 ### Bulk actions {#bulk-actions-fragments}
 
@@ -105,9 +105,9 @@ You can also sort the fragment list by clicking any column header, and resize co
 
 To easily navigate your fragments, you can use folders to organize them more effectively into a structured hierarchy. This enables you to categorize and manage the items according to your organization needs.
 
-![](assets/fragment-folders.png)
+![Folder pane of the Fragments list with All Fragments and Root](assets/fragment-folders.png)
 
-1. Click the **[!UICONTROL All Fragments]** button to display all the items previsously created without the folder grouping.
+1. Click the **[!UICONTROL All Fragments]** button to display all the items previously created without the folder grouping.
 
 1. Click the **[!UICONTROL Root]** folder to display all the folders created.
 
@@ -119,13 +119,13 @@ To easily navigate your fragments, you can use folders to organize them more eff
 
 1. Upon clicking the **[!UICONTROL Root]** folder or any other folder, the **[!DNL Create folder]** button displays. Select it.
 
-    ![](assets/fragment-create-folder.png)
+    ![Create folder button in the Fragments list with the Root folder selected](assets/fragment-create-folder.png)
 
 1. Type a name for the new folder and click **[!UICONTROL Save]**. The new folder displays on top of the fragment list inside the **[!UICONTROL Root]** folder, or inside the folder currently selected.
 
 1. You can click the **[!UICONTROL More actions]** button to rename or delete the folder.
 
-    ![](assets/fragment-folder-more-actions.png)
+    ![More actions menu for a folder in the Fragments list](assets/fragment-folder-more-actions.png)
 
 1. Using the **[!UICONTROL More actions]** button, you can also move the fragment to another existing folder.
 
@@ -133,14 +133,14 @@ To easily navigate your fragments, you can use folders to organize them more eff
 
 1. Now you can navigate to the folder that you just created. Each new fragment you [create](create-fragments.md) from here is saved into the current folder.
 
-    ![](assets/fragment-folder-create.png)
+    ![Empty folder opened in the Fragments list with the Create fragment button](assets/fragment-folder-create.png)
 
 ## Fragments' statuses {#fragments-statuses}
 
 >[!CONTEXTUALHELP]
 >id="ajo_fragment_statuses"
 >title="New fragments statuses"
->abstract="Since **Draft** and **Live** statuses have been introduced with Journey Optimizer June release, all fragments created before this release have the **Draft** status, even if they are used in a journey or campaign. If you make any change to these fragments, you need to publish them to make them **Live** and propagate the changes to the associated campaigns and journeys. You also need to create a new journey/campaign version and publish it. <br/>Publishing requires the <a href="https://experienceleague.adobe.com/en/docs/journey-optimizer/using/access-control/ootb-product-profiles#content-library-manage">Publish Fragment</a> user permission."
+>abstract="Since **Draft** and **Live** statuses have been introduced with Journey Optimizer June release, all fragments created before this release have the **Draft** status, even if they are used in a journey or campaign. If you make any change to these fragments, you need to publish them to make them **Live** and propagate the changes to the associated campaigns and journeys. You also need to create a new journey/campaign version and publish it. <br/>Publishing requires the **Publish Fragment** user permission."
 >additional-url="https://experienceleague.adobe.com/en/docs/journey-optimizer/using/access-control/ootb-product-profiles#content-library-manager" text="Learn more about content fragments permissions"
 
 Fragments can have multiple statuses:
@@ -174,11 +174,11 @@ To edit a fragment, follow the steps below.
 
 1. Click the desired fragment from the **[!UICONTROL Fragments]** list. The fragment properties screen opens with a preview of its content.
 
-1. You can check the list of journeys, campaigns and content templates where the fragment is currently being used. To do so, select the **[!UICONTROL Explore references]** option from the More action button. [Learn more](#explore-references)
+1. You can check the list of journeys, campaigns and content templates where the fragment is currently being used. To do so, select the **[!UICONTROL Explore references]** option from the More actions button. [Learn more](#explore-references)
 
 1. If the fragment being edited has the **[!UICONTROL Live]** status, click the **[!UICONTROL Modify]** button to create a draft version of the fragment. Click **[!UICONTROL Confirm]**.
 
-    ![](assets/fragment-live-modify.png){width="70%"}
+    ![Modify button and Modify fragment confirmation dialog for a live fragment](assets/fragment-live-modify.png){width="70%"}
 
     >[!NOTE]
     >
@@ -188,19 +188,21 @@ To edit a fragment, follow the steps below.
 
 1. To modify the fragment's content, click the **[!UICONTROL Edit]** button and update your content as you would do when creating a fragment from scratch. [Learn how to create a fragment](create-fragments.md#content)
 
-    ![](assets/fragment-edit.png){width="70%"}
+    ![Edit button on the details page of a draft fragment](assets/fragment-edit.png){width="70%"}
 
     >[!NOTE]
     >
     >When editing a published fragment, you can remove any personalization field, but you cannot add new ones to the fragment content. If you want to add personalized attributes, you must duplicate the fragment. [Learn more](#adding-new-attributes)
 
-1. Once your changes are ready, save them, then go back to the framgent details screen and click the **[!UICONTROL Publish]** button to make your modifications live. [Learn more](create-fragments.md#publish)
+1. Once your changes are ready, save them, then go back to the fragment details screen and click the **[!UICONTROL Publish]** button to make your modifications live. [Learn more](create-fragments.md#publish)
 
 When you edit a fragment, the changes are automatically propagated to all contents using that fragment, including live journeys and campaigns - except for contents where you have broken inheritance from the original fragment.
 
+Learn how to break inheritance in the [Add visual fragments to your emails](../email/use-visual-fragments.md#break-inheritance) and [Leverage expression fragments](../personalization/use-expression-fragments.md#break-inheritance) sections.
+
 >[!NOTE]
 >
->Learn how to break inheritance in the [Add visual fragments to your emails](../email/use-visual-fragments.md#break-inheritance) and [Leverage expression fragments](../personalization/use-expression-fragments.md#break-inheritance) sections.
+>Fragment updates made after a [Read Audience journey](../building-journeys/read-audience.md) has started do not affect the current run. For recurring journeys, the updates apply from the next scheduled batch run. For one-time journeys, republish the journey to apply the updates.
 
 ### Add new attributes to a live fragment {#adding-new-attributes}
 
@@ -214,13 +216,13 @@ To incorporate additional attributes to a live fragment, follow the steps below.
 
 1. Duplicate the existing fragment using the **[!UICONTROL More actions]** button.
 
-    ![](assets/fragment-list-more-actions.png){width="70%"}
+    ![Duplicate option in the More actions menu of a fragment](assets/fragment-list-more-actions.png){width="70%"}
 
 1. Select the duplicated fragment to open it and click the **[!UICONTROL Edit]** button.
 
 1. [Add the new desired attributes](../personalization/personalization-build-expressions.md#add) to the duplicated fragment, such as personalization fields.
 
-    ![](assets/fragment-add-new-attribute.png){width="70%"}
+    ![Add Personalization button in the toolbar of the fragment editor](assets/fragment-add-new-attribute.png){width="70%"}
 
 1. Save your changes and publish the new fragment. [Learn how](create-fragments.md#publish)
 
@@ -229,15 +231,25 @@ To incorporate additional attributes to a live fragment, follow the steps below.
     * [Learn how to use visual fragments](../email/use-visual-fragments.md)
     * [Learn how to use expression fragments](../personalization/use-expression-fragments.md)
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also list, update, and clone fragments with the **Content Management** skill.
+
+Try this prompt: *Clone fragment abc-123 as Promo Banner - Summer (Variant B).*
+
+[Explore Coworker skills for content management](content-management-coworker-skills.md#content-management)
+
+>[!ENDSHADEBOX]
+
 ## Explore references {#explore-references}
 
 You can display the list of the journeys, campaigns and content templates that are currently using a fragment. To do so, select **[!UICONTROL Explore references]** from the **[!UICONTROL More actions]** menu either in the fragment list or in the fragment properties screen.
 
-![](assets/fragment-explore-references.png){width="70%"}
+![Explore references option in the More actions menu of the fragment properties screen](assets/fragment-explore-references.png){width="70%"}
 
 Select a tab to toggle between journeys, campaigns, templates and fragments. You can see their status and click a name to be redirected to the corresponding item where the fragment is referenced.
 
-![](assets/fragment-usage-screen.png){width="70%"}
+![Fragment usage dialog listing the campaigns that reference a fragment](assets/fragment-usage-screen.png){width="70%"}
 
 >[!NOTE]
 >
@@ -249,7 +261,7 @@ You can clean the fragment list from the items that are no longer relevant to yo
 
 To do so, click the **[!UICONTROL More actions]** button next to the desired fragment and select **[!UICONTROL Archive]**. It will disappear from the fragment list, which prevents users from using it in future emails or templates.
 
-![](assets/fragment-list-archive.png){width="70%"}
+![Archive option in the More actions menu of a fragment in the Fragments list](assets/fragment-list-archive.png){width="70%"}
 
 >[!NOTE]
 >
@@ -257,10 +269,14 @@ To do so, click the **[!UICONTROL More actions]** button next to the desired fra
 
 To unarchive a fragment, filter on the **[!UICONTROL Archived]** items and select **[!UICONTROL Unarchive]** from the **[!UICONTROL More actions]** menu. It is now again accessible from the fragment list, and can be used in any email or template.
 
-![](assets/fragment-list-unarchive.png){width="70%"}
+![Unarchive option in the More actions menu with the Archived filter applied](assets/fragment-list-unarchive.png){width="70%"}
 
 ## Export fragments to another sandbox {#export}
 
 Journey Optimizer allows you to copy a fragment from one sandbox to another. For example, you can copy a fragment from your Stage sandbox environment to your Production sandbox.
 
-The copy process is carried via a **package export and import** between the source and target sandboxes. Detailed information on how to export objects and import them into a target sandbox are available in this section: [Copy objects to another sandbox](../configuration/copy-objects-to-sandbox.md).
+The copy process is carried out via a **package export and import** between the source and target sandboxes. Detailed information on how to export objects and import them into a target sandbox is available in this section: [Copy objects to another sandbox](../configuration/copy-objects-to-sandbox.md).
+
+If a fragment returns an error code, see [Fragments and AEM content errors](fragments-errors.md).
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-manage-fragments.md}}

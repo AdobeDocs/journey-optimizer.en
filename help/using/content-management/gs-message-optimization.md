@@ -9,7 +9,7 @@ role: User
 level: Beginner
 keywords: optimization, targeting, experimentation, A/B testing, campaigns, journeys, personalization
 exl-id: 0f563d61-7a9e-46bf-adfb-5a26e63505b9
-TQID: https://experienceleague.adobe.com/zJTy0y-AhGMaFPzA379m4D9RxyzUfzCLZkr1B1ffuZM
+TQID: 'https://experienceleague.adobe.com/zJTy0y-AhGMaFPzA379m4D9RxyzUfzCLZkr1B1ffuZM'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -18,6 +18,10 @@ feature_v2:
     internal-label: Content management
   - id: fe338112-e2ce-4876-8989-fc4d497613f1
     internal-label: Email
+  - id: 31bc9329-ef7e-5c6b-a292-c7386a476887
+    internal-label: Experimentation
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
 subfeature_v2:
   - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
     internal-label: Get started
@@ -88,7 +92,7 @@ The table below summarizes the key differences:
 | **Example** | Show different promotions by location | Test 2 subject lines to see which gets more opens |
 | **Best for** | Personalization at scale | Optimization & learning |
 
-![](../campaigns/assets/msg-optimization-experiment-vs-targeting.png){width="110%" zoomable="yes"}
+![Targeting, experiment and combination approaches to content optimization](../campaigns/assets/msg-optimization-experiment-vs-targeting.png){width="70%" zoomable="yes"}
 
 ## Common use cases {#use-cases}
 
@@ -127,7 +131,7 @@ To start optimizing your content:
 
 ## How it works {#how-it-works}
 
-Once your journey or campaign is live, profiles are evaluated against the criteria you've defined. Based on these evaluations, each profile receives the most appropriate content version:
+Once your journey or campaign is live, profiles are evaluated against the criteria you have defined. Based on these evaluations, each profile receives the most appropriate content version:
 
 1. **Profile evaluation** - When a profile enters your campaign or journey, Journey Optimizer evaluates their attributes and context.
 
@@ -140,12 +144,18 @@ Once your journey or campaign is live, profiles are evaluated against the criter
 
 ## How-to video {#video}
 
-Learn how to leverage content optimization in action or API triggered campaigns. You'll see how to target sub-audiences, create message variations by location, enable fallback content, and run multiple experiments within a single campaign. This tutorial also covers how to manage multi-channel campaigns while maintaining message consistency.
+Learn how to leverage content optimization in action or API triggered campaigns. You will see how to target sub-audiences, create message variations by location, enable fallback content, and run multiple experiments within a single campaign. This tutorial also covers how to manage multi-channel campaigns while maintaining message consistency.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3470368?quality=12)
+
+Learn how to use action groups to combine email, push, and SMS, then optimize channel selection with manual priority, customer preferences, or AI engagement scores.
+
+>[!VIDEO](https://video.tv.adobe.com/v/3505310/?learn=on)
 
 **Related topics**
 
 * [Create a campaign](../campaigns/create-campaign.md)
 * [Create a journey](../building-journeys/journey-gs.md)
 * [Content experiment](../content-management/get-started-experiment.md)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-gs-message-optimization.md}}

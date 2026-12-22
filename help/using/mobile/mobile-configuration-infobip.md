@@ -7,7 +7,7 @@ feature: SMS, Channel Configuration
 role: Admin
 level: Intermediate
 exl-id: 7b6dc89a-1a81-49c2-b2a7-bf24b9d215e3
-TQID: https://experienceleague.adobe.com/hkloRlDuOO-lNSezWvOcD3dtsHrhDqCJGo3cHq5pWog
+TQID: 'https://experienceleague.adobe.com/hkloRlDuOO-lNSezWvOcD3dtsHrhDqCJGo3cHq5pWog'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -16,11 +16,15 @@ feature_v2:
     internal-label: Communication channels
   - id: d556b755-390a-43f0-be32-a08cf6236126
     internal-label: Configuration
+  - id: 6eb7d9ad-3477-58b3-957a-080ef7738a30
+    internal-label: SMS
 subfeature_v2:
   - id: b3b09fe1-10f1-4793-9f6b-1ca0269eebe7
     internal-label: SMS and MMS channel
   - id: cf64c7f6-7428-4ae5-b158-8df9771f38f4
     internal-label: Channel configurations
+  - id: 3c5473a1-8c61-58ed-83fe-e928ccbe0743
+    internal-label: Channel Configuration
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -64,7 +68,7 @@ To configure Infobip with Journey Optimizer, follow these steps:
     |---|---|
     |SMS vendor|Infobip|
     |Name|Choose a name for your API Credential.|
-    |API base URL and API key| Access your web interface homepage or the API key management page to find your credentials. For regional or alternate domain endpoints, e.g. `api-ny2.infobip.com`, specify the complete base URL and verify your authorization token with Infobip support. </br>Learn more in [Infobip Documentation](https://www.infobip.com/docs/api){target="_blank"}|
+    |API base URL and API key| Access your web interface homepage or the API key management page to find your credentials. For regional or alternate domain endpoints, e.g. `api-ny2.infobip.com`, specify the complete base URL and verify your authorization token with Infobip support. <br>Learn more in [Infobip Documentation](https://www.infobip.com/docs/api){target="_blank"}|
     |Principal Entity ID|Enter your assigned DLT principal entity ID.|
     |Content Template ID|Enter your registered DLT content template ID.|
     |Validity Period| Enter the message validity period in hours. In the event that messages cannot be delivered within this timeframe, the system will make additional attempts to resend them. The default validity period is set to 48 hours.|
@@ -81,14 +85,14 @@ To configure Infobip with Journey Optimizer, follow these steps:
 
     >[!NOTE]
     >
-    >The dataset schema must be **[!UICONTROL XDM ExperienceEvent]** and include at least these field groups:
-    >* Adobe CJM ExperienceEvent - Message interaction details
-    >* Adobe CJM ExperienceEvent - Message Execution Details
-    >* Adobe CJM ExperienceEvent - Message Profile Details
-    >
-    >The schema and dataset must be enabled for Profile.
+    >* For current SMS webhook configurations, SMS delivery feedback events are routed to the **AJO Message Feedback Event Dataset**. Unless a custom inbound dataset is configured, inbound SMS keyword events (for example opt-out replies) are stored in the **AJO Email Tracking Experience Event Dataset**. A custom dataset is optional — select one when you want inbound keyword events for this credential to be routed to a specific profile-enabled dataset.
+    >* If you select a custom dataset, its schema must be **[!UICONTROL XDM ExperienceEvent]** and include at least these field groups:
+    >    * Adobe CJM ExperienceEvent - Message interaction details
+    >    * Adobe CJM ExperienceEvent - Message Execution Details
+    >    * Adobe CJM ExperienceEvent - Message Profile Details
+    >* The schema and dataset must be enabled for Profile.
 
-1. Click **[!UICONTROL Submit]** when you finished the configuration of your API credentials.
+1. Click **[!UICONTROL Submit]** when you have finished the configuration of your API credentials.
 
 1. In the **[!UICONTROL API Credentials]** menu, click the bin icon to delete your API credentials.
 
@@ -102,7 +106,7 @@ To configure Infobip with Journey Optimizer, follow these steps:
     >
     >The message must be structured to align with the provider's payload format.
 
-    ![](assets/verify-connection.png)
+    ![Verify SMS Connection dialog for an API credential](assets/verify-connection.png)
 
 After creating and configuring your API credential, you now need to create a channel configuration for SMS and MMS messages. [Learn more](mobile-configuration-surface.md)
 

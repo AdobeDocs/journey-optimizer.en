@@ -48,4 +48,15 @@ For complete understanding, this information should be combined with the documen
 * **Q: Where is Generate expressions with AI accessed?** — Via the AI control inside the advanced expression editor; it is currently in public beta.
 * **Q: Do conditions in the advanced editor return a different type than in simple mode?** — No; conditions always return a boolean in both modes.
 
+**Personas:**
+
+* **developer:** Can create advanced conditions on data sources and event information, define custom wait activities and define action parameters mapping in the advanced expression editor. Can choose fields from Events, Data Sources and Journey properties, and apply built-in functions and operators to manipulate values. Can manipulate map fields and collections, and apply functions to external data source parameters to perform format changes or concatenations. Can define the values of data source parameters in the main expression using the "params" keyword. The page states that creating expressions using experience events is not supported. Where: "Work with the advanced expression editor".
+
+**Onboarding:**
+
+* **Level:** Experienced
+* **First minimal step:** When you create a data source condition, select Advanced mode to access the advanced expression editor.
+* **Success check:** The autocompletion mechanism displays contextual suggestions, and the syntax validation mechanism displays errors on top of the editor.
+* **Next:** To generate Journey expressions using natural language prompts (public beta): [Generate expressions with AI](/help/using/building-journeys/expression/generate-expression.md); To create advanced conditions on data sources and event information: [advanced conditions](/help/using/building-journeys/conditions.md)
+
 +++

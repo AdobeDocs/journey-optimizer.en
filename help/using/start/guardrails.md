@@ -8,13 +8,15 @@ role: User
 level: Intermediate
 mini-toc-levels: 2
 exl-id: 5d59f21c-f76e-45a9-a839-55816e39758a
-TQID: https://experienceleague.adobe.com/k4DqGogrTZ9QrnqyFGwdgDeUI9ivpOd1iSI0c5comuU
+TQID: 'https://experienceleague.adobe.com/k4DqGogrTZ9QrnqyFGwdgDeUI9ivpOd1iSI0c5comuU'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: ad78185d-8f79-40ad-9bad-cbde74af74ee
     internal-label: Guardrails and limitations
+  - id: 2b5e3e9e-56a5-5bc7-beff-65ac2c02eeb2
+    internal-label: Guardrails
 subfeature_v2:
   - id: a6c67b0d-bd3e-4d5d-95a8-882e3709d632
     internal-label: Journey guardrails
@@ -65,7 +67,7 @@ As of February 2025, a time-to-live (TTL) guardrail is rolled out to Journey Opt
 * **90 days** for data in the profile store
 * **13 months** for data in the data lake
 
-This change will be enforced on **existing customer sandboxes** starting **October 1, 2026**. [Learn more about datasets Time-To-Live (TTL) guardrails](../data/datasets-ttl.md)
+The rollout to **existing customer sandboxes** has been delayed by Adobe (originally planned for October 1, 2026). [Learn more about datasets Time-To-Live (TTL) guardrails](../data/datasets-ttl.md)
 
 ## Journeys {#journeys-guardrails}
 
@@ -81,13 +83,15 @@ This section covers guardrails and limitations for journeys, including general j
 
   As you publish journeys, we automatically scale and adjust to ensure maximum throughput and stability. Closed journeys are counted only if they are created after this guardrail is rolled out.
 
+* A rule set with journey capping rules can be applied to a maximum of **10** live journeys. This limit is enforced when you publish a journey. [Learn how to apply capping rules to journeys](../conflict-prioritization/journey-capping.md#apply-capping)
+
 >[!NOTE]
 >
 >For publication-time guardrails, organizations that already exceed a limit when the guardrail is introduced receive an exception. Existing journeys are not impacted.
 
 * When using an audience qualification in a journey, that audience qualification activity may take up to **10 minutes** to be active and listen to profiles entering or exiting the audience.
 
-* A journey instance for a profile has a maximum size of **1 MB**. All data gathered as part of the journey execution is stored in that journey instance. Therefore, data from an incoming event, profile information retrieved from Adobe Experience Platform, custom action responses, etc. are stored in that journey instance and impact the journey size. It is advised, when a journey starts with an event, to limit the maximum size of that event payload (e.g., below **800 KB**) to avoid reaching that limit after a few activities, in the journey execution. This 800 KB guidance does not apply to business events or unitary events, which are subject to the stricter 64 KB limit described below. When the 1 MB limit is reached, the profile is in error status and will be excluded from the journey.
+* A journey instance for a profile has a maximum size of **1 MB**. All data gathered as part of the journey execution is stored in that journey instance. Therefore, data from an incoming event, profile information retrieved from Adobe Experience Platform, custom action responses, etc. are stored in that journey instance. This 1 MB limit applies to the runtime profile instance data traveling through the journey, not to the journey definition itself. It is advised, when a journey starts with an event, to limit the maximum size of that event payload (e.g., below **800 KB**) to avoid reaching that limit after a few activities, in the journey execution. This 800 KB guidance does not apply to business events or unitary events, which are subject to the stricter 64 KB limit described below. When the 1 MB limit is reached, the profile is in error status and will be excluded from the journey.
 
 * Any event that starts or enters a journey, including business events and unitary events, is subject to an additional, stricter guardrail: the event payload is limited to a maximum of **64 KB of uncompressed, minified JSON**. Events exceeding this size are dropped and do not trigger the journey. This is separate from, and stricter than, the 1 MB journey instance limit above. [Learn more about configuring business events](../event/about-creating-business.md).
 
@@ -101,7 +105,7 @@ This section covers guardrails and limitations for journeys, including general j
 
 #### Journey payload size validation {#journey-payload-size}
 
-When you save or publish a journey, Journey Optimizer validates the size of the serialized journey definition to preserve stability and performance. The payload size is measured in bytes and is not determined by the number of activities alone. Each activity contributes according to its saved configuration, including expressions, conditions, data mappings, parameters, and other configuration values.
+When you save or publish a journey, Journey Optimizer validates the size of the serialized journey definition, also called the journey payload, to preserve stability and performance. This journey definition size is different from the journey instance size, which is the runtime data carried by an individual profile as it progresses through the journey. The payload size is measured in bytes and is not determined by the number of activities alone. Each activity contributes according to its saved configuration, including expressions, conditions, data mappings, parameters, and other configuration values.
 
 Common contributors include:
 
@@ -120,9 +124,10 @@ There is no fixed size-per-activity value. Two journeys with the same number of 
 
 **Default configuration**
 
-* **Default maximum journey payload size**: **2 MB** (2,000,000 bytes). Some organizations may have custom limits configured by Adobe.
+* **Default maximum journey payload size**: **2 MB** (2,000,000 bytes). This is the maximum journey version payload that you can submit. Some organizations may have custom limits configured by Adobe.
 * **Warning threshold**: 90% of the maximum limit.
 * **Error threshold**: 100% of the maximum limit.
+* **Final processed payload size**: **4 MB**. Journey Optimizer adds system-generated processing fields to the payload internally.
 
 **Troubleshooting and recommendations**
 
@@ -145,21 +150,21 @@ For customers using the **Select** license package, the following additional lim
 
 | Limitation | Error code | Description |
 |---|---|---|
-| Only one action allowed | `ERR_PKG_SELECT_8` | Unitary journeys can contain only **one** action activity. Multiple email, push, SMS, or other action activities are not permitted within the same journey. |
+| Only one action allowed | `ERR_PKG_SELECT_8` | Unitary journeys can contain only **one** action activity. Multiple email, push, mobile messages, or other action activities are not permitted within the same journey. |
 | No conditions allowed | `ERR_PKG_SELECT_7` | Condition activities cannot be used in unitary journeys. The journey must follow a single, linear path without branching logic. |
 | No wait activities | `ERR_PKG_SELECT_6` | Wait activities cannot be added to unitary journeys. Actions must execute immediately without delays. |
 | Timeout/error transitions must go to end node | `ERR_PKG_SELECT_2` | If you configure timeout or error transitions for an action (e.g., an email action), these paths must point directly to an end node. They cannot connect to other activities or actions in the journey. |
 
 >[!TIP]
 >
->**What this means for you:** If you're on the Select package and need branching logic, wait activities, or multiple actions, you must use a Read Audience journey instead, or contact your Adobe representative about upgrading your package.
+>**What this means for you:** If you are on the Select package and need branching logic, wait activities, or multiple actions, you must use a Read Audience journey instead, or contact your Adobe representative about upgrading your package.
 
 ### Journey versions {#journey-versions-g}
 
 The following guardrails apply to the [Journey versions](../start/user-interface.md):
 
-* A journey starting with an event activity in v1 cannot start with something else than an event in further versions. You cannot start a journey with a **Audience Qualification** event.
-* A journey starting with a **Audience Qualification** activity in v1 must always start with a **Audience Qualification** in further versions.
+* A journey starting with an event activity in v1 cannot start with something else than an event in further versions. You cannot start a journey with an **Audience Qualification** event.
+* A journey starting with an **Audience Qualification** activity in v1 must always start with an **Audience Qualification** in further versions.
 * The audience and namespace chosen in **Audience Qualification** (first activity) cannot be changed in new versions.
 * The reentrance rule must be the same in all journey versions.
 * A journey starting with a **Read Audience** cannot start with another event in next versions.
@@ -181,20 +186,20 @@ You can choose from one of these two solutions:
 
 The following guardrails apply to the [Events](../event/about-events.md) in your journeys:
 
-* Journey Optimizer supports a peak volume of **5,000 inbound journey events per second** for unitary events, and **5,000 inbound journey events per second** for Read Audience based journey events, across all sandboxes. Learn more about this limitation [on this page](../event/about-events.md#event-thoughput).
+* Journey Optimizer supports a peak volume of **5,000 events per second** for each of three independent lanes, at an organization level across all sandboxes: **Profile & Organisational events**, **Technical events for Unitary journeys**, and **Technical events for Read Audience based journeys**. Technical events are emitted by journeys: resume events, wait node completion events, and quiet hours based events. The quota of a lane is not shared with the other lanes. Learn more about this limitation [on this page](../event/about-events.md#event-throughput).
 * Event-triggered journeys may take up to **5 minutes** to process the first action in the journey.
 * For system-generated events, streaming data used to initiate a customer journey must be configured within Journey Optimizer first to get a unique orchestration ID. This orchestration ID must be appended to the streaming payload coming into Adobe Experience Platform. This limitation does not apply to rule-based events.
 * Business events cannot be used in conjunction with unitary events or audience qualification activities.
 * A single event can be referenced by a maximum of **25** journeys at any one time, across all live, closed, paused, test mode, and dry run journeys. When this limit is reached, publishing any additional journey that uses that event is blocked.
 * A single XDM schema can be referenced by a maximum of **100** events across all live, closed, paused, test mode, and dry run journeys at one time. When this limit is reached, publishing any journey with an event node that references that schema is blocked.
-* Unitary journeys (starting with an event or an audience qualification) include a guardrail that prevents journeys from being erroneously triggered multiple times for the same event. Profile reentrance is temporally blocked by default for **5 minutes**. For instance, if an event triggers a journey at 12:01 for a specific profile and another one arrives at 12:03 (whether it is the same event or a different one triggering the same journey) that journey will not start again for this profile.
+* Unitary journeys (starting with an event or an audience qualification) include a guardrail that prevents journeys from being erroneously triggered multiple times for the same event. Profile reentrance is temporarily blocked by default for **5 minutes**. For instance, if an event triggers a journey at 12:01 for a specific profile and another one arrives at 12:03 (whether it is the same event or a different one triggering the same journey) that journey will not start again for this profile.
 * Journey Optimizer requires events to be streamed to Data Collection Core Service (DCCS) to be able to trigger a journey. Events ingested in batch, events inserted via **Query Service**, or events from internal Journey Optimizer datasets (Message Feedback, Email Tracking, etc.) cannot be used to trigger a journey. For use cases where you cannot get streamed events, you must build an audience based on those events and use the **Read Audience** activity instead. Audience qualification can technically be used, but is not recommended as it can cause downstream challenges based on the actions used.
 
 ### Data sources {#data-sources-g}
 
 The following guardrails apply to the [Data Sources](../datasource/about-data-sources.md) in your journeys:
 
-* External data sources can be leveraged within a customer journey to lookup external data in real time. These sources must be usable via REST API, support JSON and be able to handle the volume of requests.
+* External data sources can be leveraged within a customer journey to look up external data in real time. These sources must be usable via REST API, support JSON and be able to handle the volume of requests.
 * Internal Adobe addresses (`.adobe.*`) are not allowed in URLs and APIs.
 
 >[!NOTE]
@@ -236,8 +241,8 @@ Specific guardrails apply to the use of supplemental identifiers in journeys. Th
 
 The following guardrails apply to the [journey expression editor](../building-journeys/expression/expressionadvanced.md):
 
-* Experience event field groups can not be used in journeys starting with a Read audience, an Audience qualification or a business event activity. You must create a new audience and use an `inaudience` condition in the journey.
-* `timeSeriesEvents` attributes cannot be used in the expression editor. To access Experience Events at a profile level, please create a new field group based on a `XDM ExperienceEvent` schema.
+* Experience event field groups cannot be used in journeys starting with a Read audience, an Audience qualification or a business event activity. You must create a new audience and use an `inaudience` condition in the journey.
+* `timeSeriesEvents` attributes cannot be used in the expression editor. To access Experience Events at a profile level, please create a new field group based on an `XDM ExperienceEvent` schema.
 
 ### Journey activities {#activities}
 
@@ -247,7 +252,7 @@ The following guardrails apply to the [Audience Qualification](../building-journ
 
 * The Audience qualification activity cannot be used with Adobe Campaign activities.
 * Supplemental identifiers are not supported for Audience qualification journeys.
-* A sandbox can include a maximum of **300** Audience Qualification activities across all live, closed, paused, test mode, and dry run journeys. This limit also applies to Audience Qualification activities used as exit criteria. When this limit is reached, publishing journeys with additional Audience Qualification activities is blocked.
+* A sandbox can include a maximum of **300** Audience Qualification activities across all live, closed, paused, test mode, and dry run journeys. This limit also applies to Audience Qualification activities used as exit criteria. Audience Qualification activities used as the first activity in closed journeys are excluded from this limit. When this limit is reached, publishing journeys with additional Audience Qualification activities is blocked.
 
 Learn more about journey processing rates and throughput limits in [this section](../building-journeys/entry-management.md#journey-processing-rate).
 
@@ -258,7 +263,7 @@ Additional guardrails — including recommendations on streaming vs. batch audie
 The following guardrails apply to the **[!UICONTROL Campaign v7/v8]** and the **[!UICONTROL Campaign Standard]** activities:
 
 * Adobe Campaign activities cannot be used with a Read audience, or an Audience qualification activity.
-* **[!UICONTROL Campaign Standard]** activities cannot be used with other channel activities: Card, Code-based Experience, Email, Push, SMS, In-app messages, Web.
+* **[!UICONTROL Campaign Standard]** activities cannot be used with other channel activities: Card, Code-based Experience, Email, Push, Mobile messages, In-app messages, Web.
 * **[!UICONTROL Campaign v7/v8]** activities can be used alongside native channel activities in the same journey.
 
 #### Reaction events {#reaction-events-g}
@@ -279,7 +284,7 @@ The following guardrails apply to the **[!UICONTROL In-app message]** action. Le
 
 * In test mode, the In-app display depends on the journey's lifespan. To prevent the journey from ending too early during testing, adjust the **[!UICONTROL Wait time]** value for your **[!UICONTROL Wait]** activities.
 
-* **[!UICONTROL Reaction]** activities can not be used to react to an In-app open or click.
+* **[!UICONTROL Reaction]** activities cannot be used to react to an In-app open or click.
 
 * An activation delay may happen between the moment a user profile reaches an In-app activity in the canvas and the time they start seeing that In-app message.
 
@@ -305,6 +310,7 @@ The following guardrails apply to the [Read Audience](../building-journeys/read-
 * The **Read Audience** activity can target only one audience per journey. If multiple audiences are required, merge them into a single audience first. [Learn how to combine audiences using composition workflows](../audience/get-started-audience-orchestration.md).
 * Each organization can run up to **five** **Read Audience** instances concurrently (scheduled or business-event triggered), across all sandboxes and journeys. Avoid having more than five journeys with **Read Audience** starting at the exact same time; spread them 5 to 10 minutes apart. Learn more about journey processing rates in [this section](../building-journeys/entry-management.md#journey-processing-rate).
 * Sandbox throughput: the system manages processing per sandbox with a maximum of **20,000 profiles per second** shared across all **Read Audience** activities. Individual activities can be configured from **500 to 20,000 profiles per second**. If sandbox limits are reached, jobs may be queued.
+* Organization throughput: in addition to the sandbox limit, the system applies a maximum of **40,000 profiles per second** across all sandboxes in your organization. If the organization limit is reached, jobs may be queued.
 * Job processing timeout: **Read Audience** jobs that cannot be processed within **12 hours** are automatically cleaned up and will not execute.
 * Retries are applied by default on audience-triggered journeys while retrieving the export job. If an error occurs during export job creation, retries will be made every 10 minutes, for a maximum of **1 hour**. After that, the journey is considered failed and can therefore be executed up to 1 hour after the scheduled time.
 * For journeys using supplemental IDs, the reading rate of the **Read Audience** activity for each journey instance is limited to a maximum of **500 profiles per second**.
@@ -345,7 +351,7 @@ This section covers guardrails for audience management, profile handling, and en
 
 ### Audience and profile guardrails {#audience}
 
-* You can publish up to **10 audience compositions** in a given sandbox. If you have reached this threshold, you need to delete a composition to free up space and publish a new one.
+* You can publish up to **50 audience compositions** in a given sandbox. Compositions created with [Federated audience composition](../audience/federated-audience-composition.md) are not counted. If you have reached this threshold, you need to delete a composition to free up space and publish a new one. See also the [Experience Platform guardrails](https://experienceleague.adobe.com/en/docs/experience-platform/profile/guardrails){target="_blank"}.
 
     Learn more about audience compositions on [this page](../audience/get-started-audience-orchestration.md).
 
@@ -355,7 +361,7 @@ This section covers guardrails for audience management, profile handling, and en
 
 ## Channels & Messaging {#channel-guardrails}
 
-This section covers guardrails for all communication channels including email, SMS, inbound channels (web, in-app, code-based, content cards), and transactional messages.
+This section covers guardrails for all communication channels including email, mobile messages, inbound channels (web, in-app, code-based, content cards), and transactional messages. To see which channels are available in journeys and in each type of campaign, refer to [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
 
 >[!NOTE]
 >
@@ -368,6 +374,8 @@ The following guardrails apply to the [email channel](../email/get-started-email
 * You cannot use the same sending domain to send out email messages from [!DNL Adobe Journey Optimizer] and from another product, such as [!DNL Adobe Campaign] or [!DNL Adobe Marketo Engage] for example.
 
 * When designing email messages, the system checks for key settings and displays alerts for warnings (recommendations and best practices) and errors (blocking issues that prevent testing or activation). Learn more about email alerts and validation requirements in [this section](../email/create-email.md#check-email-alerts).
+
+* For Email Designer guardrails and limitations, such as mobile web browser, Outlook, and browser extension considerations, refer to [this section](../email/get-started-email-design.md#email-guardrails).
 
 #### Message content size for journey publication {#message-content-size}
 
@@ -390,13 +398,13 @@ This size limitation also applies to other backend operations that process the f
 
 If publication or the copy operation fails due to content size, reduce your message content and try again.
 
-### SMS guardrails {#sms-guardrails}
+### Mobile messages guardrails {#sms-guardrails}
 
-The following guardrails apply to the [SMS channel](../mobile/get-started-mobile.md):
+The following guardrails apply to the [Mobile channel](../mobile/get-started-mobile.md):
 
 * Media files for MMS can be included through a supported URL. Please ensure that the media file is uploaded separately.
 * Message feedback syncing is not currently available for MMS.
-* Consent management operates at the SMS channel level for MMS.
+* Consent management operates at the Mobile channel level for MMS.
 
 ### Inbound channel guardrails {#inbound-guardrails}
 
@@ -412,13 +420,17 @@ The following guardrails apply to the [SMS channel](../mobile/get-started-mobile
 
 * Journey Optimizer supports a maximum of **500 active inbound actions** at any moment in time. These inbound actions are counted if they are part of a live campaign or if they are a node used in a live journey. Once you reach this number, you need to deactivate older campaigns or journeys that are using inbound actions before being able to launch new ones.
 
+* An inbound message request supports a maximum of **10 lookups** of any kind, including [external data](../personalization/external-data-lookup.md) and dataset lookups. Each lookup call counts, including repeated calls to the same endpoint and calls inside an `#each` loop (once per iteration). Exceeding the limit can fail the entire request with an **HTTP 422** error, rather than returning a partial response. To stay within the limit, perform a lookup once, before any loop, and reuse its result. Reading several attributes from that result does not add lookups.
+
+* The legacy Decision management capability is not available with the Web and code-based experience channels. Use [Decisioning](../experience-decisioning/gs-experience-decisioning.md) for these channels.
+
 #### Profile management with inbound channels {#profile-management-inbound}
 
 [!DNL Journey Optimizer] inbound channels can target pseudonymous profiles, meaning profiles that are not authenticated or not known yet because they have not been engaged before on other channels. This is the case for example when targeting all visitors or audiences based on temporary IDs like ECID.
 
 This increases your total engageable profile count, which may have cost implications if the contractual number of engageable profiles you purchased is exceeded. License metrics for each package are listed on the [Journey Optimizer Product Description](https://helpx.adobe.com/legal/product-descriptions/adobe-journey-optimizer.html){target="_blank"} page. You can check the number of engageable profiles in the [license usage dashboard](../audience/license-usage.md).
 
-To keep your engageable profiles within reasonable limits, Adobe recommends setting a Time-To-Live (TTL) to automatically delete pseudonymous profiles from the Real-Time Customer Profile if they haven't been seen or engaged within a specific time window. Adobe recommends setting the TTL value to **14 days** to match the current Edge profile TTL.
+To keep your engageable profiles within reasonable limits, Adobe recommends setting a Time-To-Live (TTL) to automatically delete pseudonymous profiles from the Real-Time Customer Profile if they have not been seen or engaged within a specific time window. Adobe recommends setting the TTL value to **14 days** to match the current Edge profile TTL.
 
 >[!NOTE]
 >
@@ -447,11 +459,11 @@ The recommended size limits for content types are as follows:
 | Message | 1200 KB |
 | Landing page | 1000 KB |
 
-A warning is surfaced when a content variant exceeds its recommended size threshold. This applies to all content types and channels, and does not block saving or publishing.
+A warning is surfaced when a content variant exceeds its recommended size threshold. This applies to all content types and channels, and does not block saving or publishing. The exception is a landing page HTML template larger than 1 MB, which is rejected during validation. Reduce the size of the template.
 
 ### Generate Content guardrails {#ai-assistant-g}
 
-Guardrails and limitations for **Generate Content** — including supported channels (email, push, web, SMS) and personalization editor limitations — are listed on [this page](../content-management/gs-generative.md#generative-guardrails).
+Guardrails and limitations for **Generate Content** — including supported channels (email, push, web, mobile messages) and personalization editor limitations — are listed on [this page](../content-management/gs-generative.md#generative-guardrails).
 
 ### Landing pages guardrails {#lp-guardrails}
 
@@ -466,7 +478,7 @@ The following guardrails apply to the [landing pages](../landing-pages/get-start
 
 The following guardrails apply to the [fragments](../content-management/fragments.md):
 
-* To create, edit, archive, and publish fragments you need the **[!DNL Manage library items]** and **[Publish Fragment]** permissions included in the **[!DNL Content Library Manager]** product profile. [Learn more](../administration/ootb-product-profiles.md#content-library-manager)
+* To create, edit, archive, and publish fragments you need the **[!DNL Manage library items]** and **[!DNL Publish Fragment]** permissions included in the **[!DNL Content Library Manager]** product profile. [Learn more](../administration/ootb-product-profiles.md#content-library-manager)
 * Visual fragments are only available for the Email channel.
 * Expression fragments are not available for the In-app channel.
 * Fragments cannot exceed **700 KB**. To stay below this threshold, split large content into multiple reusable fragments, reduce heavy markup, and optimize linked assets.
@@ -477,6 +489,7 @@ The following guardrails apply to the [fragments](../content-management/fragment
   * **Across variants**: up to 120 unique fragments across all variants of a single message. A warning is shown when usage reaches 90 (75% of the limit); publishing is blocked at 120.
 
 * To use a fragment in a journey or campaign, it must be in the **Live** status.
+* A fragment cannot reference itself.
 * [Contextual attributes](../personalization/personalization-build-expressions.md) are not supported within fragments.
 * Visual fragments are not cross-compatible between the Use Themes and Manual Styling modes. To be able to use a fragment in a content where you want to apply a theme, this fragment must be created in Use Themes mode. [Learn more on themes](../email/apply-email-themes.md)
 * When tracking is enabled in a journey or a campaign, if you add links to a fragment and if this fragment is used in a message, these links are tracked such as all other links included in the message. [Learn more on links and tracking](../email/message-tracking.md)
@@ -485,7 +498,7 @@ The following guardrails apply to the [fragments](../content-management/fragment
 
 ### Decisioning & Decision management guardrails {#decisioning-guardrails}
 
-Guardrails and limitations to keep in mind when working with Decisioning or Decision management are detailed in these the Decisioning & Decision management sections:
+Guardrails and limitations to keep in mind when working with Decisioning or Decision management are detailed in these Decisioning & Decision management sections:
 
 * [Decisioning guardrails & limitations](../experience-decisioning/decisioning-guardrails.md)
 * [Decision management guardrails & limitations](../offers/decision-management-guardrails.md)

@@ -52,7 +52,7 @@ Connect a translation provider and select the locales it supports to make it ava
 
 1. Access the **[!UICONTROL Providers]** tab and click **[!UICONTROL Add Provider]**.
 
-    ![](assets/provider_1.png)
+    ![Add Provider button in the Providers tab of the Translations screen](assets/provider_1.png)
 
 1. From the **[!UICONTROL Providers]** drop-down list, choose the desired provider.
 
@@ -60,21 +60,21 @@ Connect a translation provider and select the locales it supports to make it ava
     >
     >To add a new **Provider** to the list, you can ask your **Provider** to follow the instructions detailed in [this document](https://developer.adobe.com/gcs/partner) to complete the onboarding process.
 
-    ![](assets/provider_2.png)
+    ![Providers drop-down list on the Add Provider screen](assets/provider_2.png)
 
 1. If using Microsoft Translator as the provider, input your **[!UICONTROL Subscription Key]** and **[!UICONTROL Endpoint URL]**.
 
     Click **[!UICONTROL Validate Credentials]** to test your connection.
 
-    ![](assets/provider_3.png)
+    ![Authentication section with Validate Credentials button for Microsoft Translator](assets/provider_3.png)
 
 1. Select the applicable **Supported Locales**.
 
-    ![](assets/provider_4.png)
+    ![Locales section of the Add Provider screen with supported locales selected](assets/provider_4.png)
 
 1. After completing the configuration, click **[!UICONTROL Save]** to finalize the setup.
 
-Your Provider is now configured. To edit it, open the **[!UICONTROL Providers]** menu and click ![](assets/do-not-localize/Smock_Edit_18_N.svg).
+Your Provider is now configured. To edit it, open the **[!UICONTROL Providers]** menu and click ![Edit](assets/do-not-localize/Smock_Edit_18_N.svg).
 
 ## Add an Agentic provider
 
@@ -84,15 +84,15 @@ Follow these steps to configure an Agentic Translation provider with an LLM and 
 
 1. Access the **[!UICONTROL Providers]** tab and click **[!UICONTROL Add Provider]**.
 
-    ![](assets/provider_1.png)
+    ![Add Provider button in the Providers tab of the Translations screen](assets/provider_1.png)
 
 1. From the **[!UICONTROL Providers]** drop-down list, choose **[!UICONTROL Agentic Translation]**.
 
-    ![](assets/provider_agentic_1.png)
+    ![Providers drop-down list with Agentic Translation on the Add Provider screen](assets/provider_agentic_1.png)
 
 1. In the **[!UICONTROL LLM configuration]** menu, select a provider.
 
-    ![](assets/provider_agentic_2.png)
+    ![Provider drop-down list in the LLM Configuration section](assets/provider_agentic_2.png)
 
 1. Enter the details for the selected provider:
 
@@ -118,13 +118,13 @@ Follow these steps to configure an Agentic Translation provider with an LLM and 
 
 1. Select the applicable **[!UICONTROL Supported Locales]**.
 
-    ![](assets/provider_agentic_3.png)
+    ![Locales section of the Agentic provider with supported locales selected](assets/provider_agentic_3.png)
 
 1. To configure guidelines for a locale, open the **[!UICONTROL Guidelines]** tab.
 
     You can click **[!UICONTROL Sample guideline]** to download the sample file.
 
-    ![](assets/provider_agentic_4.png)
+    ![Sample Guideline and Upload buttons in the LLM Guidelines section](assets/provider_agentic_4.png)
 
 1. Click **[!UICONTROL Upload]**, then select one of the following options:
 
@@ -135,15 +135,16 @@ Follow these steps to configure an Agentic Translation provider with an LLM and 
 
     Click **[!UICONTROL Upload file]**.
 
-    ![](assets/provider_agentic_5.png)
+    ![Upload Guidelines dialog with Upload File button](assets/provider_agentic_5.png)
 
-1. To update or delete an uploaded guideline, open ![](assets/do-not-localize/Smock_More_18_N.svg) menu and select the appropriate action.
+1. To update or delete an uploaded guideline, open the ![More actions](assets/do-not-localize/Smock_More_18_N.svg) menu and select the appropriate action.
 
-    ![](assets/provider_agentic_6.png)
+    ![Update and Delete menu for an uploaded guideline in the LLM Guidelines section](assets/provider_agentic_6.png)
 
 1. After completing the configuration, click **[!UICONTROL Save]** to finalize the setup.
 
-Your Agentic provider is now configured. To edit it, open the **[!UICONTROL Providers]** menu and click ![](assets/do-not-localize/Smock_Edit_18_N.svg).
+Your Agentic provider is now configured. To edit it, open the **[!UICONTROL Providers]** menu and click ![Edit](assets/do-not-localize/Smock_Edit_18_N.svg).
 
-![](assets/provider_agentic_7.png)
+![Edit button for the Agentic Translation provider in the Providers tab](assets/provider_agentic_7.png)
 
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-multilingual-provider.md}}

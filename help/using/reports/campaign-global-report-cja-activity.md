@@ -9,13 +9,15 @@ role: User
 level: Intermediate
 hide: true
 exl-id: 58034ec4-62dc-406c-99c4-d6b7aa107140
-TQID: https://experienceleague.adobe.com/NBJkyh9TCAPxD0u3EpwaZth7-ePjEWdg2roQ7J2-RuY
+TQID: 'https://experienceleague.adobe.com/NBJkyh9TCAPxD0u3EpwaZth7-ePjEWdg2roQ7J2-RuY'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
     internal-label: Track and monitor
+  - id: a9f73820-6899-47c2-a597-3fec28ab756a
+    internal-label: Reporting
 subfeature_v2:
   - id: d145add9-d5b9-481b-aa8a-e15e6bb7f813
     internal-label: Performance monitoring
@@ -45,15 +47,15 @@ topic_v2:
 
 You can access your Live activity campaign report by clicking the **[!UICONTROL Reports]** button from your campaign, then selecting **[!UICONTROL View all time report]**. [Learn more](report-gs-cja.md)
 
-![](assets/report-access.png)
+![Reports button menu with View all time report in the campaign top bar](assets/report-access.png)
 
 >[!ENDSHADEBOX]
 
 ## Sending Statistics {#sending-statistics-mobile}
 
-![](assets/sending-statistics-mobile-live.png)
+![Sending Statistics table of the Live activity campaign report](assets/sending-statistics-mobile-live.png)
 
-The **[!UICONTROL Sending Statistics]** table provides a detailed overview of key metrics related to your Live activity campaign. It displays essential information such as the size of the targeted audience and the number of live activity successfully delivered, helping you assess the overall reach and performance of your live activity.
+The **[!UICONTROL Sending Statistics]** table provides a detailed overview of key metrics related to your Live activity campaign. It displays essential information such as the size of the targeted audience and the number of live activities successfully delivered, helping you assess the overall reach and performance of your live activity.
 
 +++ Learn more about Sending Statistics metrics
 
@@ -77,9 +79,9 @@ The reporting differs depending on whether you are using Transactional or Market
 
 ### Transactional Live activity
 
-![](assets/activity-lifecycle.png)
+![Live activity lifecycle table for Transactional campaigns](assets/activity-lifecycle.png)
 
-For Transactional campaign, the Live activity campaign report shows all lifecycle events including remote starts, local starts, updates, and ends.
+For Transactional campaigns, the Live activity campaign report shows all lifecycle events including remote starts, local starts, updates, and ends.
 
 +++ Learn more about Live activity lifecycle metrics with Transactional campaigns
 
@@ -97,7 +99,7 @@ For Transactional campaign, the Live activity campaign report shows all lifecycl
 
 ### Marketing Live activity
 
-![](assets/activity-lifecycle-broadcast.png)
+![Live Activity Lifecycle table for Marketing campaigns](assets/activity-lifecycle-broadcast.png)
 
 Marketing campaigns use Live activity for broadcast use cases, sending updates to multiple devices simultaneously.
 
@@ -146,12 +148,14 @@ GET /im/executions/audience/{executionId}
 
 ## Error reasons {#error-reasons}
 
-![](assets/error-reasons-activity.png)
+![Error Reasons table of the Live activity campaign report](assets/error-reasons-activity.png)
 
 The **[!UICONTROL Error Reasons]** table allows you to identify the specific errors that occurred during the sending process of your Live activity, facilitating a thorough analysis of any issues encountered.
 
 ## Excluded reasons {#excluded-reasons}
 
-![](assets/excluded-activity.png)
+![Excluded Reasons table of the Live activity campaign report](assets/excluded-activity.png)
 
 The **[!UICONTROL Excluded Reasons]** table visually depicts the diverse factors that led to the exclusion of user profiles from the targeted audience, preventing them from receiving your Live activity.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-campaign-global-report-cja-activity.md}}

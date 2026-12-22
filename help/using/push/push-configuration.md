@@ -7,7 +7,7 @@ feature: Push, Channel Configuration
 role: Admin
 level: Intermediate
 exl-id: 7099d44e-5d5d-4eef-9477-f68f4eaa1983
-TQID: https://experienceleague.adobe.com/-siREKyRJBnjClebGdA0XNIf9sm7m3YqTwoC5q3-3yg
+TQID: 'https://experienceleague.adobe.com/-siREKyRJBnjClebGdA0XNIf9sm7m3YqTwoC5q3-3yg'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -18,11 +18,15 @@ feature_v2:
     internal-label: APIs and SDKs
   - id: d556b755-390a-43f0-be32-a08cf6236126
     internal-label: Configuration
+  - id: 66e1fd99-672d-5d64-aa58-eca107f0fbae
+    internal-label: Push
 subfeature_v2:
   - id: c96d2aa5-76a2-443d-8d23-5de95577c909
     internal-label: Mobile SDK
   - id: cf64c7f6-7428-4ae5-b158-8df9771f38f4
     internal-label: Channel configurations
+  - id: 3c5473a1-8c61-58ed-83fe-e928ccbe0743
+    internal-label: Channel Configuration
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -83,13 +87,13 @@ To assign **Property** and **Company** rights, follow the steps below:
 
 1. From the **[!UICONTROL Products]** tab, select the **[!UICONTROL Adobe Experience Platform Data Collection]** card.
 
-    ![](assets/push_product_1.png)
+    ![Adobe Experience Platform Data Collection card in the Admin Console Products tab](assets/push_product_1.png)
 
 1. Select an existing **[!UICONTROL Product Profile]** or create a new one with the **[!UICONTROL New profile]** button. Learn how to create a new **[!UICONTROL New profile]** in the [Admin console documentation](https://experienceleague.adobe.com/docs/experience-platform/access-control/ui/create-profile.html#ui){target="_blank"}.
 
 1. From the **[!UICONTROL Permissions]** tab, select **[!UICONTROL Property rights]**.
 
-    ![](assets/push_product_2.png)
+    ![Property Rights on the Permissions tab of a product profile in Admin Console](assets/push_product_2.png)
 
 1. Click **[!UICONTROL Add all]**. This will add the following right to your product profile:
     * **[!UICONTROL Approve]**
@@ -102,7 +106,7 @@ To assign **Property** and **Company** rights, follow the steps below:
 
 1. Then, select **[!UICONTROL Company rights]** in the left-hand menu.
 
-    ![](assets/push_product_4.png)
+    ![Company Rights in the left-hand menu of the Edit Permissions dialog](assets/push_product_4.png)
 
 1. Add the following rights:
 
@@ -111,7 +115,7 @@ To assign **Property** and **Company** rights, follow the steps below:
 
     These permissions are required for the mobile app developer to set up push credentials in **Adobe Experience Platform Data Collection** and define Push Notification channel configurations (i.e. message presets) in **Adobe Journey Optimizer**.
 
-    ![](assets/push_product_5.png)
+    ![Company Rights permission items to add in the Edit Permissions dialog](assets/push_product_5.png)
 
 1. Click **[!UICONTROL Save]**.
 
@@ -125,7 +129,7 @@ To assign this **[!UICONTROL Product profile]** to users, follow the steps below
 
 1. From the **[!UICONTROL Users]** tab, click **[!UICONTROL Add user]**.
 
-    ![](assets/push_product_6.png)
+    ![Add User button on the Users tab of a product profile in the Admin Console](assets/push_product_6.png)
 
 1. Type in your user's name or email address and select the user. Then, click **[!UICONTROL Save]**.
 
@@ -133,7 +137,7 @@ To assign this **[!UICONTROL Product profile]** to users, follow the steps below
    >
    >If the user was not previously created in the Admin console, refer to the [Add users documentation](https://helpx.adobe.com/enterprise/admin-guide.html/enterprise/using/manage-users-individually.ug.html#add-users).
 
-    ![](assets/push_product_7.png)
+    ![Add User dialog of a product profile with the user search field](assets/push_product_7.png)
 
 
 ### Check your datasets {#push-datasets}
@@ -150,7 +154,7 @@ The following schemas and datasets are available with the push notification chan
 >
 >When push tracking events are ingested into the CJM Push Tracking Experience Event dataset, some failures can happen, even though data is partly ingested successfully. This can occur if some fields in your mapping do not exist in incoming events: the system logs warnings but does not prevent ingestion of valid portions of the data. These warnings appear in batch status as 'failed' but reflect partial ingestion success.
 >
->To view the complete list of fields and attributes for each schema, consult the [Journey Optimizer schema dictionary](https://experienceleague.adobe.com/tools/ajo-schemas/schema-dictionary.html){target="_blank"}.
+>To view the complete list of fields and attributes for each schema, consult the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}.
 
 
 
@@ -187,7 +191,7 @@ The mobile app push credential registration is required to authorize Adobe to se
 
     * **For iOS**
 
-        ![](assets/add-app-config-ios.png)
+        ![Create push credentials page with iOS selected as the platform](assets/add-app-config-ios.png)
 
         1. Enter the mobile app **[!UICONTROL App ID]**.
         
@@ -209,7 +213,7 @@ The mobile app push credential registration is required to authorize Adobe to se
 
     * **For Android**
 
-        ![](assets/add-app-config-android.png)
+        ![Create push credentials page with Android selected as the platform](assets/add-app-config-android.png)
 
         1. Provide the **[!UICONTROL App ID]**, usually the package name is the app id in your `build.gradle` file.
         
@@ -255,7 +259,7 @@ Once creating your push credentials, you need to create a configuration to be ab
 
 1. Access the **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]** menu, then click **[!UICONTROL Create channel configuration]**.
 
-    ![](assets/push-config-9.png)
+    ![Create channel configuration button on the Channel configurations page](assets/push-config-9.png)
 
 1. Enter a name and a description (optional) for the configuration.
 
@@ -268,7 +272,7 @@ Once creating your push credentials, you need to create a configuration to be ab
 
 1. Select **Push** channel.
 
-    ![](assets/push-config-10.png)
+    ![Create channel configuration page with the Push channel selected](assets/push-config-10.png)
 
 1. Select **[!UICONTROL Marketing action]**(s) to associate consent policies to the messages using this configuration. All consent policies associated with the marketing action are leveraged in order to respect the preferences of your customers. [Learn more](../action/consent.md#surface-marketing-actions)
 
@@ -291,7 +295,7 @@ When you have many brands or tenants with separate apps, you can store each **[!
 
 To do so, click the Personalization icon next to the **[!UICONTROL App id]** field, select a profile attribute mapped to the app id, and save. The field uses the corresponding [Handlebars expression](../personalization/personalization-syntax.md) evaluated for each recipient at send time.
 
-![](assets/push-config-11.png){width="70%"}
+![Personalization button next to the iOS App id field in Push notification settings](assets/push-config-11.png){width="70%"}
 
 >[!CAUTION]
 >
@@ -380,26 +384,26 @@ You can use a test mobile app for this use case. For more on this, refer to this
 For this journey to work, you need to create an XDM schema. For more information, refer to [XDM documentation](https://experienceleague.adobe.com/docs/experience-platform/xdm/schema/composition.html#schemas-and-data-ingestion){target="_blank"}.
 
 1. In the DATA MANAGEMENT menu section, click **[!UICONTROL Schemas]**.
-    ![](assets/test_push_1.png)
+    ![Create schema button on the Schemas overview page](assets/test_push_1.png)
 1. Click **[!UICONTROL Create schema]**, in the top right, select **[!UICONTROL Experience Event]** and click **Next**.
-    ![](assets/test_push_2.png)
+    ![Select a class step of Create schema with Experience Event selected](assets/test_push_2.png)
 1. Enter a name and description for your schema and click **Finish**.
-    ![](assets/test_push_3.png)
+    ![Name and review step of Create schema with the Finish button](assets/test_push_3.png)
 1. In the **Field groups** section, on the left, click **Add** and select **[!UICONTROL Create a new field group]**.
 
 1. Enter a **[!UICONTROL Display Name]** and a **[!UICONTROL Description]**. Click **[!UICONTROL Add field groups]** when done. For more information on how to create field groups, refer to [XDM System documentation](https://experienceleague.adobe.com/docs/experience-platform/xdm/tutorials/create-schema-ui.html){target="_blank"}.
 
 
-    ![](assets/test_push_4.png)
+    ![Add field groups dialog with Create new field group selected](assets/test_push_4.png)
 
 1. On the left side, select the schema. In the right pane, enable this schema for **[!UICONTROL Profile]**.
 
-    ![](assets/test_push_4b.png)
+    ![Profile toggle enabled in the Schema properties pane](assets/test_push_4b.png)
 
 
 1. On the left side, select the field group, then click the + icon to create a new field. In the **[!UICONTROL Field groups properties]**, on the right side, type in a **[!UICONTROL Field name]**, **[!UICONTROL Display name]** and select **[!UICONTROL String]** as **[!UICONTROL Type]**.
 
-    ![](assets/test_push_5.png)
+    ![Field properties pane for a new String field in the schema editor](assets/test_push_5.png)
 
 1. Check **[!UICONTROL Required]** and click **[!UICONTROL Apply]**.
 
@@ -411,7 +415,7 @@ You then need to set up an event.
 
 1. Click **[!UICONTROL Create Event]**, the event configuration pane opens on the right side of the screen.
 
-    ![](assets/test_push_6.png)
+    ![Create Event button at the top right of the Events page](assets/test_push_6.png)
 
 1. Enter the name of your event. You can also add a description.
 
@@ -419,19 +423,19 @@ You then need to set up an event.
 
 1. In the **[!UICONTROL Parameters]**, select your previously created schema.
 
-    ![](assets/test_push_7.png)
+    ![Event configuration pane with Rule Based event ID type and a schema selected](assets/test_push_7.png)
 
 1. In the list of fields, check that the field created in the schema field group is selected.
 
-    ![](assets/test_push_7b.png)
+    ![Fields dialog with the field created in the schema selected](assets/test_push_7b.png)
 
 1. Click **[!UICONTROL Edit]** in the **[!UICONTROL Event ID condition]** field. Drag and drop your previously added field to define the condition that will be used by the system to identify the events that trigger your journey.
 
-    ![](assets/test_push_8.png)
+    ![Add an event id condition dialog with the event fields to drag and drop](assets/test_push_8.png)
 
 1. Type in the syntax that you will need to use to trigger your push notification in your test app, in this example **order confirmation**.
 
-    ![](assets/test_push_9.png)
+    ![Add an event id condition dialog with the field equal to order confirmation](assets/test_push_9.png)
 
 1. Select **[!UICONTROL ECID]** as your **[!UICONTROL Namespace]**.
 
@@ -447,7 +451,7 @@ Your event is now created and can now be used in a journey.
 
 1. Start by drag and dropping the event created in the previous steps from the **[!UICONTROL Events]** drop-down.
 
-    ![](assets/test_push_11.png)
+    ![Journey canvas with the event added and its configuration pane open](assets/test_push_11.png)
 
 1. From the **[!UICONTROL Actions]** drop-down, drag and drop a **[!UICONTROL Push]** activity to your journey.
 
@@ -455,11 +459,11 @@ Your event is now created and can now be used in a journey.
 
 1. Click the **[!UICONTROL Test]** toggle to start testing your push notifications and click **[!UICONTROL Trigger an event]**.
 
-    ![](assets/test_push_12.png)
+    ![Trigger an event button in the Test mode pane of the journey](assets/test_push_12.png)
 
 1. Enter your ECID in the **[!UICONTROL Key]** field then type in **order confirmation** in the second field.
 
-    ![](assets/test_push_13.png)
+    ![Event configuration dialog in Test mode with the Send button](assets/test_push_13.png)
 
 1. Click **[!UICONTROL Send]**.
 

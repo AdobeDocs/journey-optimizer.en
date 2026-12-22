@@ -6,10 +6,11 @@ description: Get started with journeys - Learn about journey types, workflow, ca
 feature: Journeys, Get Started, Overview
 role: User
 level: Beginner, Intermediate
+mini-toc-levels: 1
 keywords: journey, discover, get-start, unitary, read audience, audience qualification, business event, real-time, scheduled, batch, event-triggered, workflow, orchestration, personalization, multi-channel
 exl-id: 73cfd48b-72e6-4b72-bbdf-700a32a34bda
 version: Journey Orchestration
-TQID: https://experienceleague.adobe.com/FsZLMlzVj6CcTqVp9BPUmiCf2piZL8zaj2WfWv8FMSQ
+TQID: 'https://experienceleague.adobe.com/FsZLMlzVj6CcTqVp9BPUmiCf2piZL8zaj2WfWv8FMSQ'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -20,6 +21,10 @@ feature_v2:
     internal-label: Journeys
   - id: baecb07f-ce89-4ebb-9cd9-0f7c053f944f
     internal-label: Journey management
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
+  - id: d556b755-390a-43f0-be32-a08cf6236126
+    internal-label: Configuration
 subfeature_v2:
   - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
     internal-label: Get started
@@ -68,7 +73,7 @@ topic_v2:
 >additional-url="https://experienceleague.adobe.com/en/docs/journey-optimizer/using/orchestrate-journeys/create-journey/journey-gs" text="Create your first journey"
 
 
-[!DNL Adobe Journey Optimizer] empowers you to create personalized, multistep customer journeys that adapt in real-time to your audience's behavior and needs. Using an intuitive drag-and-drop canvas, you can orchestrate messages and actions across multiple channels, leveraging contextual data and audience targeting for maximum impact.
+[!DNL Adobe Journey Optimizer] empowers you to create personalized, multistep customer journeys that adapt in real time to your audience's behavior and needs. Using an intuitive drag-and-drop canvas, you can orchestrate messages and actions across multiple channels, leveraging contextual data and audience targeting for maximum impact.
 
 This guide provides a clear roadmap to help you understand journey fundamentals, choose the right journey type for your use case, and confidently design journeys that deliver meaningful, timely customer experiences.
 
@@ -80,7 +85,7 @@ Use [!DNL Journey Optimizer] to:
 
 * Build **real-time orchestration** use cases using contextual data stored in events or data sources
 * Design **multistep advanced scenarios** that respond dynamically to customer behavior and business events
-* Deliver **1:1 personalized experiences** at scale across email, push, SMS, in-app, web, and more
+* Deliver **1:1 personalized experiences** at scale across email, push, mobile message, in-app, web, and more
 
 ![Journey designer interface with palette, canvas, and properties pane](assets/journey38.png)
 
@@ -191,7 +196,7 @@ Use wait times, jumps, profile updates, and audience management to create sophis
 
 Building successful journeys follows a clear, repeatable process. Here is your step-by-step workflow:
 
-**1. Plan** → **2. Design** → **3. Test** → **4. Publish** → **5. Monitor** → **6. Optimize**
+**1. Plan** → **2. Design** → **3. Validate and test** → **4. Publish** → **5. Monitor** → **6. Optimize**
 
 ### 1. Plan your journey {#plan}
 
@@ -200,7 +205,7 @@ Before opening the designer, clarify your objectives:
 * **What is the goal?** (e.g., onboard new customers, re-engage inactive users)
 * **Who is the audience?** (specific segment, event-driven individuals)
 * **Which journey type fits?** (See [journey types](#journey-types) above)
-* **What channels will you use?** (email, push, SMS, etc.)
+* **What channels will you use?** (email, push, mobile message, etc.)
 
 ### 2. Design in the canvas {#design}
 
@@ -214,9 +219,11 @@ Use the journey designer to build your flow:
 
 [Learn to use the journey designer →](using-the-journey-designer.md)
 
-### 3. Test before going live {#test}
+### 3. Validate and test before going live {#test}
 
-Always test your journey to catch issues before customers experience them:
+First, click **[!UICONTROL Validate]** in the journey header. Resolve any errors in the Alerts panel and validate again before continuing. [Learn about journey validation](publish-journey.md#validate).
+
+After validation passes, test your journey to catch issues before customers experience them:
 
 * Use **Journey Simulation** for fast iteration with temporary simulated users, no test profiles needed
 * Use **test mode** to walk real (but designated test) profiles through the journey step by step
@@ -231,6 +238,7 @@ Always test your journey to catch issues before customers experience them:
 Once testing is complete, publish to make your journey live:
 
 * Review final settings and properties
+* Make sure validation is current and passed; if you changed the journey after validation, click **[!UICONTROL Validate]** again and resolve any errors before continuing
 * Publish to activate for real customers
 * Note: Live journeys can be stopped but not edited (you must create a new version)
 
@@ -258,6 +266,10 @@ Use insights to improve:
 [Optimize your journeys →](optimize.md) | [Send-time optimization →](send-time-optimization.md)
 
 ➡️ **Ready to start?** [Create your first journey now →](journey-gs.md)
+
+## Ask Coworker {#coworker}
+
+If you have access to Coworker, you can use it directly within [!DNL Journey Optimizer] to build journeys and their content, simulate their logic, and analyze their performance. Learn more about [Coworker in Journey Optimizer](../start/coworker.md) and its [skills for journeys](journeys-coworker-skills.md).
 
 ## Real-world use cases {#use-cases}
 
@@ -310,7 +322,7 @@ Send different content based on the day of the week customers enter your journey
 
 **Multi-channel campaigns**
 
-Orchestrate seamless experiences across email, push, SMS, and web channels in a single journey.
+Orchestrate seamless experiences across email, push, mobile message, and web channels in a single journey.
 
 [View use case →](journeys-uc.md)
 :::
@@ -417,7 +429,7 @@ Get a visual introduction to journey components and learn the basics of building
 
 * **Orchestrated campaigns**: Multi-step batch workflows with complex segmentation using relational data (profiles + products/stores/bookings). All profiles processed together with exact pre-send counts. Best for seasonal promotions, product launches, campaigns requiring multi-entity data.
 
-**Key difference**: Journeys maintain individual customer state for real-time actions; Action and API-triggered campaigns deliver simple messages in batch; Orchestrated campaigns provide batch workflow canvas with multi-entity segmentation capabilities.
+**Key difference**: Journeys maintain individual customer state for real-time actions; Action and API-triggered campaigns deliver simple messages in batch; Orchestrated campaigns provide a batch workflow canvas with multi-entity segmentation capabilities.
 
 <!-- waiting for DOCAC-13912 - [See detailed comparison](#journeys-vs-campaigns) -->
 [Learn about Orchestrated campaigns](../orchestrated/gs-orchestrated-campaigns.md)
@@ -433,7 +445,7 @@ Use the [decision guide](journey-types-selection.md#decision-guide) or [comparis
 
 +++ Can I edit a live journey?
 
-You can edit limited elements (name, message content), but structural changes require creating a new version. [Learn about journey versions](publish-journey.md#journey-versions)
+No. A live journey cannot be edited. To make changes, create a new version of the journey. [Learn about journey versions](publish-journey.md#journey-versions)
 
 +++
 
@@ -454,6 +466,8 @@ Use these links to find guidance, troubleshooting, and resources.
 ### Get notified about issues
 
 Set up **[journey alerts](../reports/alerts.md)** to receive real-time notifications when journeys encounter errors or unusual patterns.
+
+The **Journey Anomaly Detected** and **Custom action error rate exceeded** alerts can also trigger [AI Recommendations](../start/user-interface.md#cx-enterprise-coworker) cards on the home page. Select a card to open Coworker and review the analysis and recommended next steps already prepared (Limited Availability).
 
 ### Additional resources
 

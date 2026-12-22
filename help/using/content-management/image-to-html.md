@@ -9,12 +9,25 @@ role: User
 level: Beginner
 keywords: email, template, image, HTML, AI, design, converter
 exl-id: d13467b7-2f3c-4707-a7e0-9b46cb6cafb1
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: dc22c819-3f29-4e91-8b7d-5c6719831141
     internal-label: Content management
+  - id: fe338112-e2ce-4876-8989-fc4d497613f1
+    internal-label: Email
 subfeature_v2:
   - id: d595a60b-bcf5-4a63-a189-66a0be755cc7
     internal-label: Templates
+  - id: ee5bb250-0884-4d71-86eb-d8489e8bcadd
+    internal-label: Email design
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
 ---
 # Convert images to email content templates {#image-to-html}
 
@@ -38,7 +51,7 @@ This no-code capability enables marketers to transform visual assets from graphi
 
 >[!IMPORTANT]
 >
->Before starting to use this feature, read out related [Guardrails and recommendations](#limitations).
+>Before starting to use this feature, read our related [Guardrails and recommendations](#limitations).
 
 The main key benefits are as follows:
 
@@ -188,7 +201,7 @@ To achieve optimal results when converting images to email content templates, fo
 +++Before you start
 
 * **Save existing content**: Converting an image replaces all existing content in your email template. Always save your current work before using this feature.
-* **Plan your workflow**: Use this feature at the beginning of your email creation process, or ensure you're ready to replace all current content.
+* **Plan your workflow**: Use this feature at the beginning of your email creation process, or ensure you are ready to replace all current content.
 
 +++
 
@@ -239,7 +252,7 @@ Use the dedicated section to share your thoughts and suggestions with Adobe to h
 
 +++What happens to my existing email content when I convert an image to a content template?
 
-All existing content in your email will be deleted and replaced with the newly generated template when you upload an image for conversion. Make sure to save any important content before using this feature. It's best to this capability at the beginning of your email creation process.
+All existing content in your email will be deleted and replaced with the newly generated template when you upload an image for conversion. Make sure to save any important content before using this feature. It is best to use this capability at the beginning of your email creation process.
 
 +++
 
@@ -261,7 +274,7 @@ Yes! The generated content template opens in the Email Designer with full editin
 
 +++
 
-+++What happens if the conversion doesn't match my design exactly?
++++What happens if the conversion does not match my design exactly?
 
 The AI does its best to accurately interpret your design, but some manual refinement may be needed. Use the Email Designer to adjust any elements that need fine-tuning.
 
@@ -298,3 +311,5 @@ Yes! The image to HTML converter is ideal for migrating from other email marketi
 * [Use email templates](../email/use-email-templates.md)
 * [Leverage email themes](../email/apply-email-themes.md)
 * [Get started with email design](../email/get-started-email-design.md)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-image-to-html.md}}

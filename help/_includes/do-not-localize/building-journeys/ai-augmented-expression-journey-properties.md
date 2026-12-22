@@ -47,4 +47,15 @@ For complete understanding, this information should be combined with the documen
 * **Q: What error code is returned for an unexpected system error?** — The `error` code, which is used as the default for unexpected errors and should rarely occur.
 * **Q: Can I use Journey Properties fields to send Slack alerts on action failures?** — Yes; reference `lastNodeNameInError` and `lastErrorCode` in a custom action to include error details in a Slack notification.
 
+**Personas:**
+
+* **developer:** Can access the Journey Properties category in the simple and advanced expression editors and use its fields to build expressions. Can reference fields such as `journeyUID`, `journeyVersionUID`, `instanceUID`, `externalKey`, `organizationId`, `sandboxName`, `profileId` and `namespace`. Can reference `currentNodeId`, `currentNodeName`, `previousNodeId` and `previousNodeName` for the current and previous activity (node). Can use `lastNodeUIDInError`, `lastNodeNameInError`, `lastNodeTypeInError` and `lastErrorCode` for the latest activity (node) in error. Can define a condition per error type on the possible `lastErrorCode` errors: HTTP error codes, `capped`, `timedOut` and `error`. Can read the error code of the latest action in error with `lastExecutedActionErrorCode`, and of the latest data fetch with `lastDataFetchErrorCode`. Can read the time spent to execute the latest action and data fetch with `lastActionExecutionElapsedTime` and `lastDataFetchElapsedTime`. The page states that during the journey execution, the values are retrieved directly from the journey. Where: "List of fields".
+
+**Onboarding:**
+
+* **Level:** Experienced
+* **First minimal step:** Access the Journey Properties category in the simple or advanced expression editor, below the Event and Data source categories.
+* **Success check:** The Journey Properties category contains technical fields related to the journey for a given profile, such as the journey ID or the specific errors encountered.
+* **Next:** To read about the simple expression editor, in which you can access the Journey Properties category: [simple expression editor](/help/using/building-journeys/conditions.md); To read about the advanced expression editor, in which you can access the Journey Properties category: [advanced expression editor](/help/using/building-journeys/expression/expressionadvanced.md)
+
 +++

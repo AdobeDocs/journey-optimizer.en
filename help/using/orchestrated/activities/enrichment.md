@@ -58,13 +58,22 @@ Follow these steps to configure the **Enrichment** activity:
     * [Single enrichment attribute](#single-attribute)
     * [Collection link](#collection-link)
 
-    ![](../assets/enrichment-1.png)
- 
+    For a single enrichment attribute, you can also select the **[!UICONTROL Group]** option in the attribute properties, under **[!UICONTROL Alias]**, to group the results by this attribute (Limited Availability). [Learn more about grouped enrichment data](build-audience.md#extended-data-enrichment)
+
+    ![Enrichment activity properties with the Enrichment data section](../assets/enrichment-1.png)
+
+
+    >[!NOTE]
+    >
+    >You can enrich your audience with the [execution metadata](../../personalization/functions/helpers.md#execution-metadata) of previous messages. Use the map functions to retrieve the value of a key. [Learn more](../edit-expressions.md#map)
+    >
+    >This capability is in Limited Availability. Contact your Adobe representative to gain access.
+
 1. Click **[!UICONTROL Add link]** to create a link between the working table data and Adobe Journey Optimizer. [Learn more](#create-links)
 
     For example, if you load data from a file containing customer loyalty tier and last purchase date, you need to create a link to the profiles table to enrich recipient records with these attributes and use them for personalization or targeting.
 
-    ![](../assets/enrichment-1.png)
+    ![Enrichment activity properties with the Enrichment data section](../assets/enrichment-1.png)
 
 ## Create links between tables {#create-links}
 
@@ -79,7 +88,7 @@ To create a link:
 
 1. In the **[!UICONTROL Link definition]** section, click **[!UICONTROL Add link]**.
 
-    ![](../assets/enrichment-1.png)
+    ![Enrichment activity properties with the Enrichment data section](../assets/enrichment-1.png)
 
 1. From the **[!UICONTROL Relation type]** drop-down, select the type of relationship between the primary set and the linked data:
 
@@ -87,7 +96,7 @@ To create a link:
     * **[!UICONTROL 0 or 1 cardinality simple link]**: Each record in the primary set maps to zero or one record in the linked data.
     * **[!UICONTROL N cardinality collection link]**: Each record in the primary set can map to multiple records in the linked data.
 
-    ![](../assets/enrichment-8.png)
+    ![Relation type drop-down in the Link definition section of the Enrichment activity](../assets/enrichment-8.png)
 
 1. Select the target to link the primary set to:
 
@@ -98,6 +107,10 @@ To create a link:
 
     * **[!UICONTROL Simple join]**: Match records on a specific attribute pair. Click **[!UICONTROL Add join]**, then select the **[!UICONTROL Source]** and **[!UICONTROL Destination]** attributes to use as matching criteria.
     * **[!UICONTROL Advanced join]**: Build custom matching logic using the rule builder. Click **[!UICONTROL Create condition]** to get started.
+
+    >[!NOTE]
+    >
+    >For an **[!UICONTROL N cardinality collection link]**, each record in the primary set must have a unique join value. If several records share the same value, they all receive the same linked records, and the enriched data contains more records than expected.
 
 ## Examples {#example}
 
@@ -111,7 +124,7 @@ To do this:
 
 1. Select a simple field, such as **[!UICONTROL Date of birth]**, from the current dimension.
 
-    ![](../assets/enrichment-2.png)
+    ![Select attribute dialog with fields of the current targeting dimension](../assets/enrichment-2.png)
 
 1. Click **[!UICONTROL Confirm]**.
 
@@ -135,7 +148,7 @@ First, select the collection link that contains the data you want to enrich with
 
 1. From the **[!UICONTROL Purchases]** table, select the **[!UICONTROL Price]** field.
 
-    ![](../assets/enrichment-2.png)
+    ![Select attribute dialog with fields of the current targeting dimension](../assets/enrichment-2.png)
 
 #### Define the collection settings{#collection-settings}
 
@@ -143,13 +156,13 @@ Next, configure how the data should be collected and how many entries to include
 
 1. In the **[!UICONTROL Select how the data is collected]** dropdown, choose **[!UICONTROL Collect data]**.
 
-    ![](../assets/enrichment-4.png)
+    ![Select how the data is collected drop-down set to Collect data for Purchases](../assets/enrichment-4.png)
 
 1. In the **[!UICONTROL Lines to retrieve (Columns to create)]** field, enter `3`. 
 
 1. To perform an aggregation (e.g., average purchase amount), select **[!UICONTROL Aggregated data]**, then choose **[!UICONTROL Average]** from the **[!UICONTROL Aggregate function]** dropdown.
 
-    ![](../assets/enrichment-5.png)
+    ![Aggregate function drop-down set to Average for the Purchases enrichment data](../assets/enrichment-5.png)
 
 1. Use the **[!UICONTROL Label]** and **[!UICONTROL Alias]** fields to make the enriched attributes easier to identify in subsequent activities.
 
@@ -165,7 +178,7 @@ Finally, apply filters to ensure only relevant records are included:
 
     * **[!UICONTROL Price]** is less than 100
     
-    ![](../assets/enrichment-6.png)
+    ![Create filter dialog with two conditions on the price attribute](../assets/enrichment-6.png)
 
 1. Click **[!UICONTROL Confirm]**.
 
@@ -290,3 +303,5 @@ If you want to to view only offers from the enrichment activity, set the number 
 >
 >If you choose to have more than one offer in the **[!UICONTROL Enrichment]** activity at the **[!UICONTROL Number of offers to keep]** option, all the offers are displayed when clicking on the **[!UICONTROL Propositions]** icon.
 -->
+
+{{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-activities-enrichment.md}}

@@ -9,7 +9,7 @@ role: Admin
 level: Experienced
 keywords: retries, bounce, soft, optimizer, error
 exl-id: 05564a99-da50-4837-8dfb-bb1d3e0f1097
-TQID: https://experienceleague.adobe.com/msEFNW2-wJiuhGNuJYWWETQC18j1ihcDdmMmJGUMraA
+TQID: 'https://experienceleague.adobe.com/msEFNW2-wJiuhGNuJYWWETQC18j1ihcDdmMmJGUMraA'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -20,15 +20,24 @@ feature_v2:
     internal-label: Configuration
   - id: fe338112-e2ce-4876-8989-fc4d497613f1
     internal-label: Email
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-    internal-label: Admin
-topic_v2:
-  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
-    internal-label: Administration
+  - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
+    internal-label: Track and monitor
 subfeature_v2:
   - id: cf64c7f6-7428-4ae5-b158-8df9771f38f4
     internal-label: Channel configurations
+  - id: a7289281-9ae4-47b1-b8cf-4028b98af776
+    internal-label: Deliverability
+  - id: 3c5473a1-8c61-58ed-83fe-e928ccbe0743
+    internal-label: Channel Configuration
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
+topic_v2:
+  - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
+    internal-label: Administration
 ---
 # Retries {#retries}
 
@@ -56,7 +65,7 @@ For example:
 
 * You send an email on Monday with a retry time period set to 24 hours. The `emma.jones@mail.com` address fails to be delivered. The email is retried up to three times, and stops retrying upon reaching the 24-hour retry period.
 
-* You send another email on Wednesday. The `emma.jones@mail.com`, that already has a three-error count, is also targeted, and again fails to be delivered - twice. Two more errors are accounted for.
+* You send another email on Wednesday. The `emma.jones@mail.com` address, which already has a three-error count, is also targeted, and again fails to be delivered - twice. Two more errors are accounted for.
 
 Provided no other delivery was attempted and successful between those two emails, the `emma.jones@mail.com` address is added to the suppression list given the cumulative impact of 3 + 2 errors.
 
@@ -76,11 +85,11 @@ In case the default value of 5 does not suit your needs, you can modify the erro
 
 1. Select the **[!UICONTROL Edit suppression rules]** button.
 
-    ![](assets/suppression-list-edit-retries.png)
+    ![Edit suppression rules button on the Suppression List page](assets/suppression-list-edit-retries.png)
 
 1. Edit the allowed number of consecutive soft bounces according to your needs.
 
-    ![](assets/suppression-list-edit-soft-bounces.png)
+    ![Number of soft bounces field in the Edit suppression rules page](assets/suppression-list-edit-soft-bounces.png)
 
     You must enter an integer value between 1 and 20, meaning that the minimum number of retries is 1 and the maximum number is 20.
 
@@ -104,3 +113,4 @@ For example, you may set the retry period to 24 hours for a transactional email 
 
 Learn how to adjust the email retry parameters when creating a channel configuration in [this section](../email/email-settings.md#email-retry).
 
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-retries.md}}

@@ -7,7 +7,6 @@ feature: Journeys, Get Started, Test Profiles
 topic: Content Management
 role: User
 level: Beginner, Intermediate
-keywords: test, simulate, simulation, test mode, dry run, journey, validate, compare, choose, decision guide
 version: Journey Orchestration
 feature_v2:
   - id: baecb07f-ce89-4ebb-9cd9-0f7c053f944f
@@ -26,6 +25,10 @@ subfeature_v2:
 >[!ENDSHADEBOX]
 
 [!DNL Adobe Journey Optimizer] gives you three ways to validate a journey before it goes live. They are not interchangeable: each uses a different kind of data, fits a different stage of your build, and carries different real-world consequences. Understanding the difference up front helps you avoid two common mistakes. The first is spending time creating test profiles when a quick simulation would do. The second is assuming a validation step is fully "safe" when it can still contact real inboxes or make real outbound calls.
+
+>[!IMPORTANT]
+>
+>Before using any of these testing methods, click **[!UICONTROL Validate]** in the journey header. It runs configuration checks, including message checks, and shows errors and warnings in the Alerts panel; it does not replace testing. Resolve any errors and validate again before continuing. If you edit the journey afterwards, run **[!UICONTROL Validate]** again before testing or publishing. [Learn about journey validation](publish-journey.md#validate).
 
 This page focuses on validating journey flow and branching logic. For the full picture of testing and approval capabilities — including content preview, email rendering and spam checks, A/B experiments, and approval workflows — see [Test, validate & approve](../../rp_landing_pages/test-landing-page.md).
 
@@ -75,12 +78,13 @@ Key mechanics:
 * Journey Test mode is available only for draft journeys that use a [namespace](../audience/get-started-identity.md), since it must check against AEP whether a person is a test profile.
 * A maximum of 100 test profiles can enter a journey during a single test session, and events can only be fired from the interface, not from external systems via API.
 * Disabling Journey Test mode removes all profiles that entered the journey and clears reporting.
+* Quiet hours rules are not evaluated, so test profiles may receive messages during a configured quiet hours period. [Learn how to validate quiet hours enforcement](../conflict-prioritization/quiet-hours.md#validate)
 
 >[!IMPORTANT]
 >
 >Journey Test mode sends real messages to the actual inboxes of your test profiles, using the same delivery pipeline as production. It does not contact real customers, but it is not a "dry" simulation either — make sure your test profiles use addresses you control.
 
-**Pain point:** Creating and propagating new AEP test profiles takes time. [Journey Simulation](simulate-journey-gs.md) offers a fast alternative that requires no test profiles at all. It is useful not only while you wait for profiles to propagate, but any time creating a suitable test profile for your use case is impractical.
+**Pain point:** Test profiles are created in Adobe Experience Platform, and testing a branch requires a test profile whose data matches that branch. Creating and propagating new AEP test profiles takes time, especially for a journey with many branches. [Journey Simulation](simulate-journey-gs.md) offers a fast alternative that requires no test profiles at all. It is useful not only while you wait for profiles to propagate, but any time creating a suitable test profile for your use case is impractical.
 
 ➡️ [Test your journey](testing-the-journey.md)
 
@@ -88,7 +92,7 @@ Key mechanics:
 
 **When to use:** A final, production-realistic check right before you publish.
 
-[Journey Dry run](journey-dry-run.md) is a special journey publication mode that runs your journey against real production audience and segmentation data, without contacting real customers or updating profile information. The journey activates like a live journey, and profiles flow through branches and nodes exactly as they would in production. However, [action nodes](about-journey-activities.md) such as email, SMS, and custom actions are bypassed.
+[Journey Dry run](journey-dry-run.md) is a special journey publication mode that runs your journey against real production audience and segmentation data, without contacting real customers or updating profile information. The journey activates like a live journey, and profiles flow through branches and nodes exactly as they would in production. However, [action nodes](about-journey-activities.md) such as email, mobile messages, and custom actions are bypassed.
 
 Key mechanics:
 
@@ -134,6 +138,7 @@ None of these methods contact real customers. Profile data is also left untouche
 * **Creating AEP test profiles when Journey Simulation would do.** If you just need to validate a new branch or decision-policy path quickly, Simulation skips the wait for test-profile propagation entirely — save Journey Test mode for when you actually need real test profiles.
 * **Treating Journey Test mode as "dry."** Journey Test mode profiles receive real messages through the production delivery pipeline. Make sure your test profiles only use addresses you control.
 * **Expecting Journey Dry run to catch content or delivery issues.** Dry run bypasses action nodes entirely — it validates audience reach and branch logic, not message content or delivery mechanics. Use Simulation or Journey Test mode for that.
+* **Using any of these methods to validate quiet hours.** Quiet hours are not evaluated in Journey Simulation or Journey Test mode, and Journey Dry run bypasses channel actions. [Learn how to validate quiet hours enforcement](../conflict-prioritization/quiet-hours.md#validate)
 * **Forgetting the namespace requirement for Journey Test mode.** Journey Test mode only works on draft journeys that use a namespace, because Journey Optimizer needs a namespace to check whether a profile is flagged as a test profile.
 
 ## Next steps {#next-steps}

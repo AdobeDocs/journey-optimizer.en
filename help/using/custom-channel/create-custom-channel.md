@@ -5,13 +5,25 @@ feature: Channel Configuration
 topic: Content Management
 role: Admin
 level: Experienced
-badge: label="Limited Availability" type="Informative"
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: fe96aceb-8194-4a8a-a6b0-75302d02804d
     internal-label: Integrations
+  - id: d556b755-390a-43f0-be32-a08cf6236126
+    internal-label: Configuration
 subfeature_v2:
   - id: dcce7166-436e-4b78-aa5f-c7012ff3a9e3
     internal-label: Custom Channels
+  - id: 3c5473a1-8c61-58ed-83fe-e928ccbe0743
+    internal-label: Channel Configuration
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 ---
 
 # Set up a custom channel {#create-custom-channel}
@@ -30,7 +42,7 @@ subfeature_v2:
 
 <!--Contextual help final location TBC (here or in Settings subsection-->
 
-To be able to use a custom channel in campaigns and journeys, an administrator must first create the channel. This involves defining the endpoint, authentication, throttling policy, and message payload structure.
+To be able to use a custom channel in campaigns and journeys, an administrator must first create the channel. This involves defining the endpoint, authentication, throttling policy, and message payload structure. You can create the channel manually in the Channel Builder, as described below, or with the [Channel Builder skill in Coworker](../channels/channels-coworker-skills.md#channel-builder).
 
 The **Channel Builder** section is the central interface for defining new custom channels. <!--It is accessible to users with the **[!UICONTROL Administrator]** role. -->It enables you to create and configure custom channels, but also manage API credentials, and delegate subdomains.
 
@@ -48,7 +60,7 @@ To access the **Channel Builder** and manage your custom channels, follow the st
 
    ![Custom channels inventory](assets/custom_channels_inventory.png){width="100%"}
 
-1. The inventory lists all custom channels in your sandbox, including their current status and the authentification type used to connect to the external endpoint.
+1. The inventory lists all custom channels in your sandbox, including their current status and the authentication type used to connect to the external endpoint.
 
 1. You can filter the custom channels by status (**Draft**, **Active**, or **Archived**), who created them, and search by name.
 
@@ -70,13 +82,13 @@ To create a new custom channel, follow the steps below.
 
    ![General settings](assets/custom_channel_properties.png){width="70%"}
 
-1. In the **[!UICONTROL Properties]** section, enter a **[!UICONTROL Name]** for your custom channel. This name will appear in the journeys canvas and campaign action selector<!--and orchestrated campaigns channel list-->.
+1. In the **[!UICONTROL Properties]** section, enter a **[!UICONTROL Name]** for your custom channel. This name will appear in the journeys canvas, campaign action selector and orchestrated campaigns channel list.
 
    >[!NOTE]
    >
    >The name must be unique, begin with a letter (A-Z), include only alpha-numeric characters or special chars ( _, ., -) and should be greater than 1 character.
 
-1. You can select an icon from the default icon library, or select a SVG file from your computer.
+1. You can select an icon from the default icon library, or select an SVG file from your computer.
 
    >[!NOTE]
    >
@@ -115,7 +127,7 @@ You must configure the endpoint, which is the HTTP URL of your external messagin
 
    For each header, you can define whether its value is:
 
-   * **[!UICONTROL Constant]** – A static value set once and included in every request. For example, you can define the`Content-Type`parameter with the value `application/json` or the `Charset` parameter with the value `UTF-8`.
+   * **[!UICONTROL Constant]** – A static value set once and included in every request. For example, you can define the `Content-Type` parameter with the value `application/json` or the `Charset` parameter with the value `UTF-8`.
    * **[!UICONTROL Variable]** – If a default value is entered here, it is used unless overridden in the channel configuration. For example, you can define a variable for the user ID that is resolved at runtime. [Learn more](custom-channel-configuration.md) <!--From Custom actions section: For these parameters, you can define where to get this information (example: events, data sources), pass values manually or use the advanced expression editor for advanced use cases. Advanced uses cases can be data manipulation and other function usage. Refer to this [page](expression/expressionadvanced.md).-->
 
 1. Optionally, add **[!UICONTROL Query parameters]** using the same constant/variable pattern. Query parameters are appended to the endpoint URL at delivery time. Constant parameters are always added with the same value; variable parameters are resolved at send time, for example to pass a user identifier from the profile.
@@ -126,7 +138,7 @@ You must configure the endpoint, which is the HTTP URL of your external messagin
 
    ![Policy configuration](assets/custom_channel_endpoint_policy_config.png){width="70%"}
 
-   * **[!UICONTROL Enable throttling]** – Disabled by default. Set the maximum number of requests per second (default: **5,000c**). Once the limit is reached, requests are queued and sent as soon as possible.
+   * **[!UICONTROL Enable throttling]** – Disabled by default. Set the maximum number of requests per second (default: **5,000**). Once the limit is reached, requests are queued and sent as soon as possible.
    * **[!UICONTROL Enable retry]** – Enabled by default. Set the maximum retry count (default: **3**, configurable range: 0–10) for failed requests. This helps to avoid overwhelming the endpoint during transient failures.
    * **[!UICONTROL Timeout]** – Default: **5,000 milliseconds**. Set the maximum time to wait for a response from the endpoint before considering the request failed.
    <!--* **[!UICONTROL Enable cache]** – Disabled by default. Set the caching duration (default TTL: **600 seconds**). After the TTL (Time To Live) expires, the next request is sent to the endpoint. Caching is useful for endpoints that return the same response for identical requests, reducing load and improving performance.-->
@@ -148,7 +160,7 @@ Provide the authentication details as required by your endpoint.
 * **[!UICONTROL None]** – The request is sent without credentials.
 * **[!UICONTROL API Key]** – Provide the key name, value, and location (query parameter or header).
 * **[!UICONTROL Basic auth]** – Provide a username and password.
-* **[!UICONTROL OAuth 2.0]** – Configure the payload for OAuth 2.0 authentication.
+* **[!UICONTROL OAuth 2.0]** – Configure the payload for OAuth 2.0 authentication. [Learn more](custom-channel-oauth2.md)
 <!--* **[!UICONTROL Custom]** – Define the authentication configuration using a JSON payload.-->
 
 When the authentication type is anything other than **None**, [!DNL Journey Optimizer] automatically generates an initial set of API credentials for this channel when it is activated. You can change these credentials and create new ones in the API credentials inventory. [Learn more](custom-channel-api-credentials.md) <!--TBC-->
@@ -163,13 +175,13 @@ However, the authentication details are needed here to test the connection to yo
 >abstract="If enabled, the fields in this column appear in the channel configuration, allowing administrators to set different values per configuration (for example, a different sender ID per brand or region). This is useful for fields that may vary based on the context of the campaign or journey, such as sender information or message templates."
 >additional-url="<https://experienceleague.adobe.com/docs/journey-optimizer/using/custom-channel/custom-channel-config.html>" text="Configure dynamic parameters in the custom channel configuration"
 
-<!--Create a page on Custom channel config to explain how to use the payload in a channel configuration.-->
-
 The payload is sent to the endpoint when a profile qualifies in a campaign or journey.
 
 In the payload configuration, define the structure of the message payload and which fields marketers can author and personalize.
 
 1. Click **[!UICONTROL Define payload]**, and choose how to define the payload:
+
+   ![Define payload](assets/custom_channel_define_payload.png){width="65%"}
 
    * **[!UICONTROL Paste sample JSON payload]** – Paste a representative JSON object, and [!DNL Journey Optimizer] automatically infers a schema from it. For example:
 
@@ -182,11 +194,9 @@ In the payload configuration, define the structure of the message payload and wh
      }
      ```
 
-   * **[!UICONTROL Import JSON schema]** (Coming soon) – Upload a complete JSON schema file.
+   * **[!UICONTROL Import JSON Payload]** – Upload a complete JSON payload file.
 
-      >[!AVAILABILITY]
-      >
-      >This capability is not available yet. It will be added in a future release.
+   * **[!UICONTROL Import JSON schema]** – Upload a complete JSON schema file.
 
 1. After the schema is generated, [!DNL Journey Optimizer] displays all detected fields in a form view.
 
@@ -201,7 +211,7 @@ In the payload configuration, define the structure of the message payload and wh
    | **[!UICONTROL Required]** | If enabled, the field must have a value when the channel is used in a campaign or journey. Missing required fields trigger a validation error that prevents activation. |
    | **[!UICONTROL Channel config]** | If enabled, the field appears in the channel configuration, allowing administrators to set different values per configuration (for example, a different sender ID per brand or region). [Learn how](custom-channel-configuration.md) |
 
-   Nested fields are represented using dot notation (for example, `image.id`).<!--TBC-->
+   Nested fields are represented using dot notation (for example, `image.id`).
 
 ## Test and activate {#test-activate}
 
@@ -218,9 +228,7 @@ Once the test is successful, you can save or activate the channel.
 
 >[!IMPORTANT]
 >
->After a channel is activated, only the following fields remain editable: name, description, icon, throttling, and retry configuration. Endpoint URL, headers, query parameters, authentication, and payload structure are locked.<!--TBC-->
-
-<!--TBC: An activated channel can be **archived** (hidden from all selection drop-downs while existing journeys and campaigns continue to function), but it cannot be **deleted**. Deletion is only possible while the channel is in **[!UICONTROL Draft]** status.TBC-->
+>After a channel is activated, only the following fields remain editable: name, description, icon, throttling, and retry configuration. Endpoint URL, headers, query parameters, authentication, and payload structure are locked.
 
 ## Next steps {#next-steps}
 

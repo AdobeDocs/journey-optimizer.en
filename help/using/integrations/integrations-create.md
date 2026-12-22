@@ -8,6 +8,18 @@ topic: Content Management
 role: User
 level: Beginner
 keywords: integration
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
+feature_v2:
+  - id: fe96aceb-8194-4a8a-a6b0-75302d02804d
+    internal-label: Integrations
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
 ---
 # Work with Standard integrations {#external-sources}
 
@@ -19,7 +31,7 @@ keywords: integration
 
 >[!AVAILABILITY]
 >
-> This integration feature is restricted to outbound channels (Email, SMS, and Push) and supports pulling JSON or HTML.
+> This integration feature is restricted to outbound channels (Email, Mobile message, and Push) and supports pulling JSON or HTML.
 
 A **[!UICONTROL Standard]** integration connects Journey Optimizer directly to a third-party API so you can pull external data or content into your outbound channels for personalization.
 
@@ -81,7 +93,7 @@ Start by creating the integration and defining how it calls the external API.
 
 With the request defined, you are ready to configure authentication, policy, and the response payload.
 
-### Configure authentication, policy, and response
+### Configure authentication, policy, and response {#configure-response}
 
 After defining the request, configure how it authenticates and behaves, and shape the response used for personalization.
 
@@ -89,7 +101,7 @@ After defining the request, configure how it authenticates and behaves, and shap
 
     * **[!UICONTROL No Authentication]**: For open APIs that do not require any credentials.
 
-    * **[!UICONTROL API key]**: Authenticate requests using a static API key. Enter your **[!UICONTROL API Key Name ​]**, **[!UICONTROL API Key Value ​]** and specify your **[!UICONTROL Location]**.
+    * **[!UICONTROL API key]**: Authenticate requests using a static API key. Enter your **[!UICONTROL API Key Name]**, **[!UICONTROL API Key Value]** and specify your **[!UICONTROL Location]**.
 
     * **[!UICONTROL Basic Auth]**: Use standard HTTP Basic Authentication. Enter **[!UICONTROL Username]** and **[!UICONTROL Password]**.
 
@@ -115,7 +127,7 @@ After defining the request, configure how it authenticates and behaves, and shap
 
 1. Choose the **[!UICONTROL Response type]** between **JSON** and **HTML**.
 
-1. With the **[!UICONTROL Response payload]** field, you can decide which fields of the sample output needs to be used for message personalization. 
+1. With the **[!UICONTROL Response payload]** field, you can decide which fields of the sample output need to be used for message personalization. 
 
     Click the ![edit](assets/do-not-localize/Smock_Edit_18_N.svg) icon and paste a sample JSON response payload to automatically detect data types.
 
@@ -141,7 +153,7 @@ Once authentication, policy, and response are configured, test your connection b
 
     ![Send test connection dialog with default values for variable placeholders](assets/external-integration-config-11.png){zoomable="yes"}
 
-1. If the test returns a successful response, select **[!UICONTROL Use as response payload]** to copy the response body into the **[!UICONTROL Response payload]** field, see step 10 under [Configure your Integration](#configure), where data types can be detected and fields can be selected for personalization.
+1. If the test returns a successful response, select **[!UICONTROL Use as response payload]** to copy the response body into the **[!UICONTROL Response payload]** field, see [Configure authentication, policy, and response](#configure-response), where data types can be detected and fields can be selected for personalization.
 
     ![Successful test connection response with the Use as response payload option](assets/external-integration-config-10.png){zoomable="yes"}
 
@@ -177,7 +189,7 @@ At send time, responses from the external API may be up to **4 MB** by default. 
 
 Calls honor the **throttling** rate you configured: Journey Optimizer schedules attempts up to that limit even when the external system is down or returning errors. If **cache** is enabled, only **successful** responses are stored and reused until the cache **TTL** you defined expires; failed responses are never cached.
 
-Each queued message also carries a validity window (TTL). If processing falls behind and a message sits past that window, the system **discards** it and emits a **`MessageValidityExclusion`** event so stale work clears from the queue and resources stay available..
+Each queued message also carries a validity window (TTL). If processing falls behind and a message sits past that window, the system **discards** it and emits a **`MessageValidityExclusion`** event so stale work clears from the queue and resources stay available.
 
 **See also**
 
@@ -185,3 +197,4 @@ Each queued message also carries a validity window (TTL). If processing falls be
 * [Integrations troubleshooting FAQ](vendor-integration-faq.md#troubleshooting)
 * [Monitoring & Troubleshooting](../../rp_landing_pages/troubleshoot-journey-landing-page.md)
 
+{{$include /help/_includes/do-not-localize/integrations/ai-augmented-integrations-create.md}}

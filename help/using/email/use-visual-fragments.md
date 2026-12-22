@@ -46,27 +46,29 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-A fragment is a reusable component that can be referenced in one or more emails across Journey Optimizer campaigns, journeys or content template. This functionality allows to prebuilt multiple custom content blocks that can be used by marketing users to quickly assemble email contents in an improved design process. [Learn how to create and manage fragments](../content-management/fragments.md).
+A fragment is a reusable component that can be referenced in one or more emails across Journey Optimizer campaigns, journeys or content templates. This functionality allows you to prebuild multiple custom content blocks that can be used by marketing users to quickly assemble email contents in an improved design process. [Learn how to create and manage fragments](../content-management/fragments.md).
+
+To compare fragments, templates, and themes, see [Choose between fragments, templates, and themes](fragments-templates-themes.md).
 
 ➡️ [Learn how to manage, author and use fragments in this video](../content-management/fragments.md#video-fragments)
 
 ## Use a fragment {#use-fragment}
 
-To use a fragment into an email, follow the steps below.
+To use a fragment in an email, follow the steps below.
 
 >[!NOTE]
 >
->You can add up to 30 fragments in a given delivery. Fragments can only be nested up to 1 level.
+>You can add up to 60 unique fragments per variant. In a multilingual message, you can add up to 120 distinct fragments across all variants. Fragments can only be nested up to 1 level.
 
 1. Open any email or template content using the [Email Designer](get-started-email-design.md).
 
 1. Select the **[!UICONTROL Fragments]** icon from the left rail.
 
-    ![](assets/fragments-in-designer.png)
+    ![Fragments pane opened from the left rail of the Email Designer](assets/fragments-in-designer.png)
 
 1. The list of all visual fragments created on the current sandbox is displayed. They are sorted by creation date: recently added visual fragments are shown first in the list. You can:
 
-    * Search for a specific fragment by starting typing its label.
+    * Search for a specific fragment by starting to type its label.
     * Sort fragments in ascending or descending order.
     * Change the way the fragments are displayed (cards or list view).
     * Refresh the list.
@@ -77,17 +79,17 @@ To use a fragment into an email, follow the steps below.
 
 1. Drag and drop any fragment from the list into the area where you want to insert it.
 
-    ![](assets/fragment-insert.png)
+    ![Fragment dragged from the Fragments pane into the email content](assets/fragment-insert.png)
 
     >[!CAUTION]
     >
-    >You can add any **Draft** or **Live** fragment to your content. However, you won't be able to activate your journey or campaign if a fragment with the Draft status is being used in it. At journey or campaign publication, draft fragments will show an error and you'll need to approve them to be able to publish.
+    >You can add any **Draft** or **Live** fragment to your content. However, you will not be able to activate your journey or campaign if a fragment with the Draft status is being used in it. At journey or campaign publication, draft fragments will show an error and you will need to approve them to be able to publish.
     
 1. Like any other component, you can move the fragment around in your content.
 
 1. Select the fragment to display the corresponding pane on the right. From there, you can delete the fragment from your content, or duplicate it. You can also perform these actions directly from the contextual menu that displays on top of the fragment.
 
-    ![](assets/fragment-right-pane.png)
+    ![Fragment pane displayed on the right of the Email Designer canvas](assets/fragment-right-pane.png)
 
 1. From the **[!UICONTROL Settings]** tab, you can:
 
@@ -147,11 +149,11 @@ To customize editable fields in a fragment used in an email, follow these steps.
 
     In the example below, the image source and alt text can be edited, as well as the "Title"/"Subtitle" fields and the "More info" button URL.
 
-    ![](assets/fragment-editable-fields.png)
+    ![Editable fields of a fragment in the Settings tab](assets/fragment-editable-fields.png)
 
 1. Hover over any editable field in the central canvas. The field highlights in green and a pencil icon appears when clicking on the text it contains.
 
-    ![](assets/fragment-editable-field-selected.png){width="80%" align="center"}
+    ![Editable text field highlighted in green on the Email Designer canvas](assets/fragment-editable-field-selected.png){width="80%" align="center"}
 
 1. Edit the field text inline directly on the central Email Designer canvas.
 
@@ -187,7 +189,7 @@ To break inheritance, follow the steps below:
 
 1. Click the unlock icon from the contextual toolbar.
 
-    ![](assets/fragment-break-inheritance.png)
+    ![Unlock icon used to break fragment inheritance](assets/fragment-break-inheritance.png)
 
 1. That fragment becomes a standalone element that is not linked anymore to the original fragment. Edit it as any other content component in your content. [Learn more](content-components.md)
 
@@ -195,7 +197,7 @@ To break inheritance, follow the steps below:
 
 If the fragment was locked by its author, the unlock icon is greyed out and cannot be used to break inheritance.
 
-![](assets/fragment-locked.png)
+![Locked fragment with the unlock icon greyed out and a locked message](assets/fragment-locked.png)
 
 Locked fragments remain synchronized everywhere they appear, preventing local edits that could break brand standards or compliance requirements.
 

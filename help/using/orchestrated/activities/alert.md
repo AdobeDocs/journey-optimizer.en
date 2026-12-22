@@ -21,6 +21,11 @@ subfeature_v2:
 ---
 # Alert {#alert}
 
+>[!CONTEXTUALHELP]
+>id="ajo_orchestration_alert"
+>title="Alert"
+>abstract="The **Alert** activity notifies subscribers when Orchestrated campaign execution reaches it. Its position in the flow and upstream logic determine when it fires. For conditional alerts, place it on the relevant branch of a **Test** activity."
+
 >[!BEGINSHADEBOX]
 
 **On this page:** Learn how to configure the Alert flow control activity to notify subscribers when execution reaches a specific point in an Orchestrated campaign.
@@ -32,6 +37,8 @@ The **[!UICONTROL Alert]** activity is a **[!UICONTROL Flow control]** activity.
 The activity has no independent trigger or condition configuration. Its position in the flow and the upstream orchestration logic determine when it fires. For conditional alerts, place it on the relevant branch of a [Test activity](test.md).
 
 ## Configure the Alert activity {#alert-configuration}
+
+To configure an Alert activity in your Orchestrated campaign, follow these steps:
 
 1. Add an **[!UICONTROL Alert]** activity to your Orchestrated campaign canvas.
 

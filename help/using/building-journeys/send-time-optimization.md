@@ -50,22 +50,18 @@ topic_v2:
 
 >[!CONTEXTUALHELP]
 >id="jo_bestsendtime_disabled"
->title="About Sent time optimization"
+>title="About Send-Time Optimization"
 >abstract="[!DNL Adobe Journey Optimizer]'s Send-Time Optimization feature, powered by Adobe's AI services, can predict the best time to send an email or push message to maximize engagement based on historical open and click rates."
 
 >[!CONTEXTUALHELP]
 >id="jo_bestsendtime_email"
 >title="Activate Send-Time Optimization"
->abstract="A radio button determines whether to optimize on email opens or email click-throughs. The send times used by the system can also be bracketed with a value for the Send within the next option."
+>abstract="Turn on Send-Time Optimization to send this email at the best time for each profile. Use **Optimize send time for** to choose between **Opens** and **Clicks**, then set in **Send within next** the maximum number of hours the system can wait before sending."
 
 >[!CONTEXTUALHELP]
 >id="jo_bestsendtime_push"
 >title="Activate Send-Time Optimization"
->abstract="Push messages defaults to the opens option, as clicks are not applicable for push messaging. The send times used by the system can also be bracketed with a value for the Send within the next option."
-
->[!NOTE]
->
->Send-Time Optimization is available for built-in Email and Push actions within journeys, and for the [Wait activity](wait-activity.md#sto-wait), where it determines the optimal time to continue to the next activity. It is not currently available for messages sent through campaigns or for other action types.
+>abstract="Turn on Send-Time Optimization to send this push notification at the best time for each profile. Push notifications are always optimized for opens. Use **Send within next** to set the maximum number of hours the system can wait before sending."
 
 [!DNL Adobe Journey Optimizer]'s Send-Time Optimization feature, powered by Adobe's Journey AI services, chooses the optimal send time for email and push messages to maximize customer engagement, based on your customers' historical open and click behavior.
 
@@ -73,16 +69,26 @@ topic_v2:
 >
 >* The Send-Time Optimization feature is enabled for [!DNL Adobe Journey Optimizer] customers upon request. Contact Adobe Customer Care or your Adobe representative to activate the feature for your organization.
 >
->* Send-Time Optimization only applies to **Email** and **Push notification** channels, and to the **[!UICONTROL Wait]** activity.
->
 >* Send-Time Optimization is supported in the following AEP Hub regions: **VA7, NLD2, AUS5, CAN2, GBR9, IND2, CHE2**. These are Adobe deployment region codes, contact your Adobe representative if you are unsure which region your organization uses.
 >
+
+## Guardrails and limitations{#guardrails-limitations}
+
+* **Supported actions** - Send-Time Optimization is available for built-in Email and Push actions within journeys, and for the [Wait activity](wait-activity.md#sto-wait), where it determines the optimal time to continue to the next activity. It is not currently available for messages sent through campaigns or for other action types.
+
+* **Channels and activities** - Send-Time Optimization only applies to **Email** and **Push notification** channels, and to the **[!UICONTROL Wait]** activity.
+
+* **Minimum usage** - Use the Email and Push actions for at least 30 days before using Send-Time Optimization on Email and Push, so that enough engagement data is collected. If you have already been using these actions for 30 days or more, you can use Send-Time Optimization as soon as Adobe enables it for your organization.
+
+* **Urgent messages** - Send-Time Optimization should not be used for urgent, time-sensitive operational messages, for example, an order confirmation, a password reset notification, or a flight gate change notification.
+
+* **Quiet hours** - Send-Time Optimization has no visibility into [quiet hours](../conflict-prioritization/quiet-hours.md) rules. Quiet hours are only evaluated when a profile reaches a **message** action, so a Send-Time Optimization Wait activity can select an optimal time that falls inside a quiet-hours window for a downstream channel action. The conflict only surfaces later, when the message is sent.
 
 ## Use send-time optimization{#use-send-time-optimization}
 
 To enable and configure Send-Time Optimization on an email or push action, follow the steps below.
 
-Before starting, csonsider which messages are a good fit before you turn it on. Send-Time Optimization should not be used for urgent, time-sensitive operational messages, for example, an order confirmation, a password reset notification, or a flight gate change notification. It works best for less-urgent marketing communications, such as a weekly ad, promotional information on a new product, or information about a month-long sale.
+Before starting, consider which messages are a good fit before you turn it on. Send-Time Optimization should not be used for urgent, time-sensitive operational messages, for example, an order confirmation, a password reset notification, or a flight gate change notification. It works best for less-urgent marketing communications, such as a weekly ad, promotional information on a new product, or information about a month-long sale.
 
 1. From your Journey, open the **[!UICONTROL Configure action]** menu.
 

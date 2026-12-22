@@ -15,7 +15,7 @@ For complete understanding, this information should be combined with the documen
 
 * Build an IP warming journey to gradually increase email send volume
 * Configure a Profile cap condition to limit the number of recipients per delivery
-* Add an Email action activity to the nominal journey path
+* Add an Action activity with the Email channel to the nominal journey path
 * Remove the profile cap condition once IP warming is complete
 
 **Glossary:**
@@ -28,19 +28,29 @@ For complete understanding, this information should be combined with the documen
 
 * A Profile cap condition must be set on the Condition activity to control delivery volume during IP warming.
 * Profiles exceeding the cap limit are routed to the alternate path.
-* The journey must be recreated or modified after IP warming is complete to remove the cap condition.
+* After your IP has warmed up, you can remove the cap condition.
 
 **Terminology:**
 
-* Canonical name: IP warming — Acronym: n/a — variants: IP warm-up, sender reputation warm-up
-* Synonyms: "Profile cap" = "recipient limit condition"
-* Do not confuse: "IP warming" ≠ "email authentication" (SPF/DKIM/DMARC setup is separate)
+* Canonical name: IP warming — Acronym: n/a
 
 **FAQ:**
 
-* **Q: Why do I need to warm up my IP?** — New IP addresses have no sending history, so mailbox providers may block or spam-folder messages until reputation is established.
+* **Q: Why do I need to warm up my IP?** — If you recently moved to another email service provider, IP address, or email domain or subdomain, you need to establish your reputation as a sender; otherwise, deliveries might be blocked or moved to recipients' spam folders.
 * **Q: What happens to profiles that exceed the profile cap?** — They take the alternate path defined in the Condition activity.
 * **Q: How do I increase the cap over time?** — Edit the Limit field in the Condition activity settings and gradually raise it up to your total subscriber count.
-* **Q: When can I remove the profile cap condition?** — Once your IP has sufficient sending history and deliverability metrics are stable, you can remove the condition from the journey.
+* **Q: When can I remove the profile cap condition?** — After your IP has warmed up, you can remove this condition.
+
+**Personas:**
+
+* **marketer:** Can create a journey to ramp up email deliveries and add an Optimize activity to it. Can add an Action activity with the Email channel selected to the nominal path after the Condition activity. Can complete the journey with the activities of their choice and remove the condition after the IP has warmed up. Where: "Intents".
+* **developer:** Can select the Conditions method in the Optimize activity settings and set the Type field to Profile cap. Can set the Limit field to the maximum number of recipients for the delivery and gradually increase it up to the total number of subscribers. The page states that when this limit is reached, the entering profiles take the alternate path. Where: "FAQ".
+
+**Onboarding:**
+
+* **Level:** Intermediate, Experienced
+* **First minimal step:** Create a journey to ramp up your email deliveries.
+* **Success check:** When the journey runs, the message is sent to the entering profiles up to the maximum number of profiles specified. When this limit is reached, the entering profiles take the alternate path.
+* **Next:** To read more about optimizing deliverability in Journey Optimizer: [optimizing deliverability in Journey Optimizer](/help/using/reports/deliverability.md)
 
 +++

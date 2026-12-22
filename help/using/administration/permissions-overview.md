@@ -9,7 +9,7 @@ role: Admin, Developer
 level: Intermediate
 keywords: permissions, rights, restrictions, access, sandbox
 exl-id: b8e266b1-d8eb-4c77-9341-9761b82609b0
-TQID: https://experienceleague.adobe.com/VRUXM-o41h44PxMAKyafwqSHKmduyt48j4sr11Gh-EQ
+TQID: 'https://experienceleague.adobe.com/VRUXM-o41h44PxMAKyafwqSHKmduyt48j4sr11Gh-EQ'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -18,7 +18,11 @@ feature_v2:
     internal-label: Administration
   - id: b856530c-d60b-42d8-a19d-df2dfd7fe62a
     internal-label: Access control
-subfeature_v2: []
+  - id: d556b755-390a-43f0-be32-a08cf6236126
+    internal-label: Configuration
+subfeature_v2:
+  - id: d712382d-29ef-487a-93a7-cbebdd2ef24a
+    internal-label: Access management
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -47,6 +51,18 @@ Access control for [!DNL Journey Optimizer] is provided through **Permissions** 
 
 In order to configure access control for Journey Optimizer, you must have system or product administrator privileges for your organization. The minimum role that can grant or withdraw permissions is a product administrator. Other administrator roles that can manage permissions are system administrators (no restrictions). See the [Adobe Help Center article](https://helpx.adobe.com/enterprise/using/admin-roles.html){target="_blank"} on administrative roles for more information.
 
+>[!NOTE]
+>
+>Coworker administrators decide which users and user groups can use Coworker. Coworker then applies each user's [!DNL Journey Optimizer] permissions. Learn more about [access control for Coworker](https://experienceleague.adobe.com/en/docs/coworker/content/administration/access-control){target="_blank"}.
+
+## Give users access {#grant-access}
+
+To give a user access to [!DNL Journey Optimizer]:
+
+1. In the [!DNL Admin Console], add the user to an [!DNL Adobe Experience Platform] product profile. [Learn more about product profiles](https://experienceleague.adobe.com/en/docs/experience-platform/access-control/ui/browse){target="_blank"}
+
+1. In **[!UICONTROL Permissions]**, assign the user to a role that grants the [!DNL Journey Optimizer] permissions they need. [Learn how to assign a role](permissions.md#assigning-role)
+
 <!--
  A high-level workflow for gaining and assigning access permissions can be summarized as follows:
 
@@ -66,7 +82,7 @@ User management in [!DNL Journey Optimizer] is based on these key concepts:
 
 * **[!UICONTROL Permissions]**: Permissions are unitary rights which allow you to define the authorizations assigned to **[!UICONTROL Roles]**. Each permission is gathered under resources, e.g. Journey or Offers, which represents the different functionalities or objects in [!DNL Journey Optimizer]. Learn more in the [Permission levels](high-low-permissions.md) section.
     
-     ![](assets/do-not-localize/permissions_2.png)
+     ![Journey viewer role with its resources and permissions in a product](assets/do-not-localize/permissions_2.png)
 
 * **[!UICONTROL Sandboxes]**: Virtual sandboxes partition instances into separate, isolated virtual environments. Sandboxes are assigned through roles in Permissions. Learn more about [using sandboxes](sandboxes.md). 
 
@@ -75,9 +91,9 @@ User management in [!DNL Journey Optimizer] is based on these key concepts:
 * **Attribute-based access control**: Authorizations to manage data access for specific teams or groups of users. Attribute-based access control enables administrators to control access to specific objects and/or capabilities based on attributes. Attributes can be metadata added to an object, such as a label added to a schema field or segment. An administrator defines access policies that include attributes to manage user access permissions. Learn more about [Attribute-based access management](attribute-based-access.md).
 
 
-## Let's dive deeper
+## Next steps
 
-Now that you have an understanding of access control concepts in **[!DNL Journey Optimizer]**, it's time to dive deeper into these documentation sections to start configuring permissions.
+Now that you have an understanding of access control concepts in **[!DNL Journey Optimizer]**, it is time to dive deeper into these documentation sections to start configuring permissions.
 
 
 <table style="table-layout:fixed"><tr style="border: 0;">

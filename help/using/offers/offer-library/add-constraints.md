@@ -10,34 +10,40 @@ role: User
 level: Intermediate
 exl-id: 7234a8e8-4ab0-4f17-a833-5e452fadac35
 version: Journey Orchestration
-TQID: https://experienceleague.adobe.com/Wp9b8KmhVwqELaFaMEi-AUDIlDW0yBP6JWFEqrwifXQ
+TQID: 'https://experienceleague.adobe.com/Wp9b8KmhVwqELaFaMEi-AUDIlDW0yBP6JWFEqrwifXQ'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
+  - id: edbd1a0e-46c8-49da-8c10-dba9ec80bba9
+    internal-label: Experience Platform
 feature_v2:
   - id: ad78185d-8f79-40ad-9bad-cbde74af74ee
     internal-label: Guardrails and limitations
   - id: a4cb03e1-327e-499d-9de8-e0c0db8a63a2
-    internal-label: Decisioning
+    internal-label: Decision capabilities
   - id: a984631b-2bae-4860-9b15-69c41a799dcb
     internal-label: APIs and SDKs
+subfeature_v2:
+  - id: a7a194a0-75e2-4913-8a83-14714fbf68e6
+    internal-label: Decisioning API
+  - id: eb547372-2a95-4d13-b0fd-f720c9895880
+    internal-label: Edge Decisioning
+  - id: b4e198c6-7f7a-437c-9abd-3255b73e0994
+    internal-label: Decision management limitations
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-subfeature_v2:
-  - id: a7a194a0-75e2-4913-8a83-14714fbf68e6
-    internal-label: Decisioning API
-  - id: eb547372-2a95-4d13-b0fd-f720c9895880
-    internal-label: Edge Decisioning
 ---
 # Add constraints to an offer {#add-constraints}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers offer constraints for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Build rules](../../experience-decisioning/rules.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
 >[!CONTEXTUALHELP]
 >id="od_offer_constraints"
@@ -63,11 +69,11 @@ Constraints allow you to define the conditions under which an offer will be disp
 
 1. Configure the **[!UICONTROL Offer eligibility]**. [Learn more](#eligibility)
 
-   ![](../assets/offer-eligibility.png)
+   ![Add constraints step with the Offer eligibility section](../assets/offer-eligibility.png)
 
 1. Define the **[!UICONTROL Priority]** of the offer compared to other ones if the user qualifies for more than one offer. The higher an offer's priority will be, the higher its priority will be compared to other offers.
 
-   ![](../assets/offer-priority.png)
+   ![Add constraints step with the Priority field](../assets/offer-priority.png)
 
     >[!NOTE]
     >
@@ -75,13 +81,13 @@ Constraints allow you to define the conditions under which an offer will be disp
 
 1. Specify the offer's **[!UICONTROL Capping]**, meaning the number of times the offer will be presented. [Learn more](#capping)
 
-   ![](../assets/offer-capping.png)
+   ![Add constraints step with the Capping section](../assets/offer-capping.png)
 
 1. Click **[!UICONTROL Next]** to confirm all the constraints you defined.
         
 For example, if you set the following constraints:
 
-![](../assets/offer-constraints-example.png)
+![Add constraints step with example eligibility, priority and capping values](../assets/offer-constraints-example.png)
 
 * The offer will be considered for users that match the "Gold Loyalty Customers" decision rule only.
 * The offer's priority is set to "50", meaning the offer will be presented before offers with a priority between 1 and 49, and after the ones with a priority of at least 51.
@@ -113,17 +119,17 @@ The **[!UICONTROL Offer eligibility]** section allows you to restrict the offer 
 
 * By default, the **[!UICONTROL All visitors]** option is selected, meaning that any profile will be eligible to be presented the offer.
 
-    ![](../assets/offer-eligibility-default.png)
+    ![Offer eligibility section with the default All visitors option](../assets/offer-eligibility-default.png)
 
 * You can also limit the presentation of the offer to the members of one or several [Adobe Experience Platform audiences](../../audience/about-audiences.md).
 
     To do this, activate the **[!UICONTROL Visitors who fall into one or multiple audiences]** option, then add one or several audiences from the left pane and combine them using the **[!UICONTROL And]** / **[!UICONTROL Or]** logical operators.
     
-    ![](../assets/offer-eligibility-segment.png)
+    ![Offer eligibility set to audiences, with two audiences combined by And](../assets/offer-eligibility-segment.png)
 
 * If you want to associate a specific [decision rule](../offer-library/creating-decision-rules.md) to the offer, select **[!UICONTROL By defined decision rule]**, then drag the desired rule from the left pane into the **[!UICONTROL Decision rule]** area.
 
-    ![](../assets/offer-rule.png)
+    ![Offer eligibility set to By defined decision rule with a rule dragged in](../assets/offer-rule.png)
 
     >[!CAUTION]
     >
@@ -131,7 +137,7 @@ The **[!UICONTROL Offer eligibility]** section allows you to restrict the offer 
 
 When you select audiences or decision rules, you can see information on the estimated qualified profiles. Click **[!UICONTROL Refresh]** to update data.
 
-![](../assets/offer-eligibility-segment-estimate.png)
+![Two audiences with the Total profile estimate and Refresh button](../assets/offer-eligibility-segment-estimate.png)
 
 >[!NOTE]
 >
@@ -141,7 +147,7 @@ When you select audiences or decision rules, you can see information on the esti
 
 To apply a constraint, you can restrict the selection of offers to the members of one or several **Adobe Experience Platform audiences**, or you can use a **decision rule**, both solutions corresponding to different usages.
 
-Basically, the output of an audience is a list of profiles, whereas a decision rule is a function executed on demand against a single profile during the decisioning process. The difference between those two usages are detailed below.
+Basically, the output of an audience is a list of profiles, whereas a decision rule is a function executed on demand against a single profile during the decisioning process. The difference between those two usages is detailed below.
 
 * **Audiences**
 
@@ -201,7 +207,7 @@ The number of times an offer is proposed is calculated at email preparation time
 
 The **[!UICONTROL Choose capping event]** field allows you to define which event will be taken into account to increase the counter:
 
-![](../assets/offer-capping-event.png)
+![Create capping screen with the Choose capping event drop-down open](../assets/offer-capping-event.png)
 
 * **[!UICONTROL Decision event]** (default value): Maximum number of times an offer can be presented.
 * **[!UICONTROL Clicks]**: Maximum number of times the offer can be clicked by a user.
@@ -223,11 +229,11 @@ The **[!UICONTROL Choose capping event]** field allows you to define which event
     
         Here choose **[!UICONTROL Commerce]** > **[!UICONTROL Checkouts]** > **[!UICONTROL Value]** and select **[!UICONTROL exists]** from the drop-down list.
 
-        ![](../assets/offer-capping-custom-event.png)
+        ![Add custom event screen with a rule on the Value field set to exists](../assets/offer-capping-custom-event.png)
 
     1. Once the rule is created, it displays in the **[!UICONTROL Custom event query]** field.
 
-        ![](../assets/offer-capping-custom-event-query.png)
+        ![Create capping screen with Custom event selected and its query](../assets/offer-capping-custom-event-query.png)
 
 >[!CAUTION]
 >
@@ -239,7 +245,7 @@ The **[!UICONTROL Choose capping event]** field allows you to define which event
 
 You can specify if you want the capping to be applied across all users or to one specific profile:
 
-![](../assets/offer-capping-total.png)
+![Create capping screen with the Capping type options](../assets/offer-capping-total.png)
 
 * Select **[!UICONTROL In total]** to define how many times an offer can be proposed across the combined target audience, meaning across all users.
 
@@ -253,7 +259,7 @@ You can specify if you want the capping to be applied across all users or to one
 
 The **[!UICONTROL Capping count limit]** field allows you to specify the number of times the offer can be presented.
 
-![](../assets/offer-capping-times.png)
+![Create capping screen with the Capping event count field](../assets/offer-capping-times.png)
 
 >[!NOTE]
 >
@@ -270,7 +276,7 @@ For example, you defined a custom capping event such as the number of checkouts 
 
 The **[!UICONTROL Reset capping frequency]** field allows you to define how often the capping count is reset. To do so, define the time period for the counting (daily, weekly or monthly) and enter the number of days/weeks/months of your choice. For example, if you want the capping count to be reset every 2 weeks, select **[!UICONTROL Weekly]** from the corresponding drop-down list and type **2** in the other field.
 
-![](../assets/offer-capping-frequency.png)
+![Create capping screen with the Reset capping frequency drop-down](../assets/offer-capping-frequency.png)
 
 * The frequency capping counter reset happens at **12am UTC**, on the day that you defined or on the first day of the week/month when applicable. The week start day is **Sunday**. Any duration you choose cannot exceed **2 years** (i.e. the corresponding number of months, weeks or days).
 
@@ -282,12 +288,18 @@ The **[!UICONTROL Reset capping frequency]** field allows you to define how ofte
  
 The frequency capping counter is updated and available in an [Edge Decisioning API](../api-reference/offer-delivery-api/start-offer-delivery-apis.md#edge) decision in less than 3 seconds.
 
-Each hub region is associated with one or more edge regions. Frequency capping rules are generated and exported from each hub region to its associated edge regions. Whenever a decision is made using the Edge Decisioning API, the system enforces the rules available in the same edge region:
+Each hub region is associated with one or more edge regions. Frequency capping rules are generated and exported from each hub region **only** to its associated edge regions. They are not synchronized to other edge regions, including edge regions that are geographically close to or commonly used by your Organization. Whenever a decision is made using the Edge Decisioning API, the system enforces the rules available in the same edge region:
 
 * If there is a matching rule, the profile's frequency capping counter is incremented.
-* Otherwise, no counter is created for the profile, and the frequency capping rule does not apply. Consequently, the profile will continue to receive personalized offers even if the capping threshold is exceeded.
+* Otherwise, no counter is created for the profile, and the frequency capping rule does not apply. Consequently, the profile will continue to receive personalized offers even if the capping threshold is exceeded, regardless of how long you wait between requests.
  
-For instance, let's consider your Organization's hub region as *NLD2*, and you are sending a decisioning request from Europe (*IRL1* edge region). In this scenario, the decisioning request will increment the profile's counter, as the rules are available in the (Ireland) *IRL1* region. However, if the decisioning request originates from a region like Japan (*JPN3*), which is not an edge region tied to (Netherland) *NLD2* hub region, no counter will be created, and the frequency capping rules will not be enforced.
+For instance, let us consider your Organization's hub region as *NLD2*, and you are sending a decisioning request from Europe (*IRL1* edge region). In this scenario, the decisioning request will increment the profile's counter, as the rules are available in the (Ireland) *IRL1* region. However, if the decisioning request originates from a region like Japan (*JPN3*), which is not an edge region tied to (Netherlands) *NLD2* hub region, no counter will be created, and the frequency capping rules will not be enforced.
+
+Likewise, if your Organization's hub region is *VA7*, the rules are only available in its associated edge regions (for example, *VA6* and *OR2*). Edge Decisioning requests routed to an edge region outside this set, such as *IRL1* or an edge region in India, do not enforce frequency capping.
+
+>[!IMPORTANT]
+>
+>If your audience is global, make sure that the Edge Decisioning requests are routed to edge regions associated with your Organization's hub region. Otherwise, frequency capping is not enforced for these requests. Also note that a profile's counter is not shared across edge regions: if a profile receives an offer through one edge region and then reaches another edge region, the counter is not incremented in the second one.
 
 >[!NOTE]
 >
@@ -307,7 +319,7 @@ With the other APIs, the frequency capping counter is updated as follows:
 
 If you have defined several [representations](add-representations.md) for your offer, specify whether you want to apply capping across all placements or to each placement.
 
-![](../assets/offer-capping-placement.png)
+![Create capping screen with the capping scope options for placements](../assets/offer-capping-placement.png)
 
 * **[!UICONTROL Apply capping across all placements]**: capping counts will total all decisions across the placements associated with the offer.
     
@@ -336,7 +348,7 @@ You must proceed with care when changing the date of an offer, because this can 
 
 Capping per profile stores the capping counts on each profile. When you change the start and end date of an approved offer, the capping count for some profiles could be impacted according to the different scenarios described below.
 
-![](../assets/offer-capping-change-date.png)
+![Edit offer screen with a Warning dialog about capping when the end date changes](../assets/offer-capping-change-date.png)
 
 Here are the possible scenarios when **changing an offer start date**:
 
@@ -364,4 +376,6 @@ Let's say you have an offer with an original start date set to **January, 1**, e
     * Because a decisioning request occurred before the original end date **for profile Z**, the offer's end date can be extended to **February, 15**.
     * However, as no activity occurred before the original end date for **profiles X and Y**, their counters will expire and their capping counts will be reset to 0 on **January, 31**.
 
-![](../assets/offer-capping-change-date-ex.png)
+![Offer timeline showing the expiry extended from January 31 to February 15 and profile counters](../assets/offer-capping-change-date-ex.png)
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-library-add-constraints.md}}

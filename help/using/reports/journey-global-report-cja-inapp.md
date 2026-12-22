@@ -8,13 +8,17 @@ topic: Content Management
 role: User
 level: Intermediate
 exl-id: f10b3ab9-db0a-4759-98e4-2ac1988eb8c4
-TQID: https://experienceleague.adobe.com/7V-OqZPNGsgTsdLDt6MZyXjZ-kPA-q9NONo4r6ryvi8
+TQID: 'https://experienceleague.adobe.com/7V-OqZPNGsgTsdLDt6MZyXjZ-kPA-q9NONo4r6ryvi8'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
     internal-label: Track and monitor
+  - id: a9f73820-6899-47c2-a597-3fec28ab756a
+    internal-label: Reporting
+  - id: d998adac-2f81-400b-a669-d07bb196e4eb
+    internal-label: Journeys
 subfeature_v2:
   - id: d145add9-d5b9-481b-aa8a-e15e6bb7f813
     internal-label: Performance monitoring
@@ -52,13 +56,13 @@ topic_v2:
 
 You can access your In-app journey report by clicking the **[!UICONTROL Reports]** button within your journey. [Learn more](report-gs-cja.md)
 
-![](assets/report-access.png)
+![Reports button and its menu in the top bar of a campaign](assets/report-access.png)
 
 >[!ENDSHADEBOX]
 
 ## Display & click trend {#display-click-trend}
 
-![](assets/cja-inapp-impressions-click.png)
+![Display & Click Trend line chart of in-app message displays and clicks](assets/cja-inapp-impressions-click.png)
 
 The **[!UICONTROL Display & Click trend]** graph presents a detailed analysis of your profiles' engagement with your In-app messages, offering valuable insights into how profiles interact with your content.
 
@@ -104,7 +108,7 @@ The **[!UICONTROL Tracking data]** table offers a detailed snapshot of profile a
 
 * **[!UICONTROL Click through rate (CTR)]**: Percentage of users who interacted with the In-app messages.
 
-* **[!UICONTROL Click through open rate (CTOR)]**: Number of times the In-app messages was opened.
+* **[!UICONTROL Click through open rate (CTOR)]**: Number of times the In-app message was opened.
 
 * **[!UICONTROL Clicks]**: Number of times the user interacted with the In-app messages.
 
@@ -124,7 +128,7 @@ The **[!UICONTROL Tracking data]** table offers a detailed snapshot of profile a
 
 ## Tracked link labels {#track-link-label-inapp}
 
-![](assets/cja-inapp-tracked-link-labels.png)
+![Tracked Link Labels table of clicked link labels in in-app messages](assets/cja-inapp-tracked-link-labels.png)
 
 The **[!UICONTROL Tracked link labels]** table offers a comprehensive overview of the link labels within your In-app messages, highlighting those that generate the highest visitor traffic. This feature empowers you to identify and prioritize the most popular links.
 
@@ -142,9 +146,9 @@ The **[!UICONTROL Tracked link labels]** table offers a comprehensive overview o
 
 ## Tracked link URLs {#track-link-url-inapp}
 
-![](assets/cja-inapp-tracked-link-urls.png)
+![Tracked Link Urls table of clicked URLs in in-app messages](assets/cja-inapp-tracked-link-urls.png)
 
-The **[!UICONTROL Tracked link URLs]** table provide a comprehensive overview of the URLs within your In-app messages that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your In-app messages.
+The **[!UICONTROL Tracked link URLs]** table provides a comprehensive overview of the URLs within your In-app messages that attract the highest visitor traffic. This enables you to identify and prioritize the most popular links, enhancing your understanding of profile engagement with specific content in your In-app messages.
 
 +++ Learn more about Tracked link URLs metrics
 
@@ -153,3 +157,5 @@ The **[!UICONTROL Tracked link URLs]** table provide a comprehensive overview of
 * **[!UICONTROL Clicks]**: Number of times the user interacted with the In-app messages.
 
 +++
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-journey-global-report-cja-inapp.md}}

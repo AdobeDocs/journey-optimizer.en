@@ -8,7 +8,7 @@ feature: Web Channel, Subdomains
 level: Experienced
 keywords: web, subdomains, configuration
 exl-id: 6e00466d-4ce5-4d80-89ff-c7331a5ab158
-TQID: https://experienceleague.adobe.com/h3QU-3zrp2KR8WiQu4aJg6KjU5BaT5mM8RSR4ssSW50
+TQID: 'https://experienceleague.adobe.com/h3QU-3zrp2KR8WiQu4aJg6KjU5BaT5mM8RSR4ssSW50'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -17,6 +17,8 @@ feature_v2:
     internal-label: Communication channels
   - id: d556b755-390a-43f0-be32-a08cf6236126
     internal-label: Configuration
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
 subfeature_v2:
   - id: e5329d1b-e590-4e24-a3fb-ef3fe0f2c721
     internal-label: Subdomains
@@ -27,6 +29,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: e9001ce2-5245-4a8e-8601-dd958009072f
     internal-label: Web experience
@@ -58,7 +63,7 @@ topic_v2:
 
 ## Get started with web subdomains {#gs-web-subdomains}
 
-When authoring web experiences, if you add content coming from the [Adobe Experience Manager Assets](../integrations/assets.md) library, you  must set up the subdomain that will be used to publish this content.
+When authoring web experiences, if you add content coming from the [Adobe Experience Manager Assets](../integrations/assets.md) library, you must set up the subdomain that will be used to publish this content.
 
 You can use a subdomain that is already delegated to Adobe, or you can configure another subdomain. Learn more about delegating subdomains to Adobe in [this section](../configuration/delegate-subdomain.md).
 
@@ -76,15 +81,15 @@ To access subdomains for web experiences, follow these steps:
 
 1. Browse to the **[!UICONTROL Administration]** > **[!UICONTROL Channels]** menu, then select **[!UICONTROL Web settings]** > **[!UICONTROL Web subdomains]**. All the subdomains set up with the current sandbox are displayed.
 
-    ![](assets/web-access-subdomains.png)
+    ![Web subdomains page listing the subdomains of the current sandbox](assets/web-access-subdomains.png)
 
-1. You can filter on the user who delegated each subdomain or one the delegation status (**[!UICONTROL Draft]**, **[!UICONTROL Processing]**, **[!UICONTROL Success]** or **[!UICONTROL Failed]**).
+1. You can filter on the user who delegated each subdomain or on the delegation status (**[!UICONTROL Draft]**, **[!UICONTROL Processing]**, **[!UICONTROL Success]** or **[!UICONTROL Failed]**).
 
-    ![](assets/web-filter-subdomains.png)
+    ![Filters pane of the Web subdomains page with Delegation Status options](assets/web-filter-subdomains.png)
 
-1. The **[!UICONTROL Default]** badge is displayed next the subdomain that is currently used as default. To change the default subdomain, select **[!UICONTROL Set as default]** from the **[!UICONTROL More actions]** button next to the desired subdomain.
+1. The **[!UICONTROL Default]** badge is displayed next to the subdomain that is currently used as default. To change the default subdomain, select **[!UICONTROL Set as default]** from the **[!UICONTROL More actions]** button next to the desired subdomain.
 
-    ![](assets/web-subdomain-default.png)
+    ![Set as default option in the More actions menu next to a web subdomain](assets/web-subdomain-default.png)
 
     You can change the default web subdomain, but only one can be used at a time.
 
@@ -98,7 +103,7 @@ To use a subdomain that is already delegated to Adobe, follow the steps below:
 
 1. Select the **[!UICONTROL Use delegated subdomain]** option from the **[!UICONTROL Configuration type]** section and choose a delegated subdomain from the list.
 
-    ![](assets/web-subdomain-details.png)
+    ![Use delegated subdomain option of Configuration type in Set up web subdomain](assets/web-subdomain-details.png)
 
     >[!NOTE]
     >
@@ -108,7 +113,7 @@ To use a subdomain that is already delegated to Adobe, follow the steps below:
 
 1. To set this subdomain as default, select the corresponding option.
 
-    ![](assets/web-subdomain-details-default.png)
+    ![Set as default subdomain option selected in Set up web subdomain](assets/web-subdomain-details-default.png)
 
     Only the **default** subdomain will be used.
 
@@ -141,7 +146,7 @@ To configure a new subdomain, follow the steps below:
     >
     >* Capital letters are not allowed in subdomains.
 
-    ![](assets/web-add-your-own-domain.png)
+    ![Subdomain field with Add your own domain selected in Web subdomain details](assets/web-add-your-own-domain.png)
     
     Delegating an invalid subdomain to Adobe is not allowed. Make sure you enter a valid subdomain which is owned by your organization, such as marketing.yourcompany.com.
     
@@ -157,7 +162,7 @@ To configure a new subdomain, follow the steps below:
 
 1. Make sure that DNS record has been generated into your domain-hosting solution. If everything is configured properly, check the box "I confirm...", then click **[!UICONTROL Submit]**.
 
-    ![](assets/web-add-your-own-domain-confirm.png)
+    ![I confirm checkbox below the CNAME record in Web subdomain details](assets/web-add-your-own-domain-confirm.png)
 
     When you configure a new web subdomain, it always points to a CNAME record.
 
@@ -188,6 +193,6 @@ If you wish to undelegate a web subdomain, reach out to your Adobe representativ
 
 If the web subdomain was a [new delegated subdomain](#web-configure-new-subdomain), you can delete the CNAME DNS record that you created for the web subdomain from your hosting solution (but do not delete the original email subdomain if any).
 
-After you request is handled by Adobe, the undelegated domain is no longer displayed on the subdomain inventory page.
+After your request is handled by Adobe, the undelegated domain is no longer displayed on the subdomain inventory page.
 
 {{$include /help/_includes/do-not-localize/web/ai-augmented-web-delegated-subdomains.md}}

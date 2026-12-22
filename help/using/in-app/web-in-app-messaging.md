@@ -6,6 +6,9 @@ topic: Content Management
 role: Developer
 level: Intermediate
 keywords: in-app, message, web sdk, configuration
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: d0a62d3c-b79e-47e4-929e-40ef3cffa037
     internal-label: Communication channels
@@ -16,6 +19,12 @@ subfeature_v2:
     internal-label: Mobile SDK
   - id: cc5c44e2-54a1-4927-b794-442cd87d8f74
     internal-label: In App channel
+role_v2:
+  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
+level_v2:
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 ---
 # Configure Web In-app Messaging support in Web SDK
 
@@ -33,7 +42,7 @@ The Web In-app messaging functionality requires the latest version of the Web SD
 
 ### Configure a CSP for Web In-app Messaging {#csp}
 
-When you configure Web In-App Messaging, you must include the following directive in your CSP:
+When you configure Web In-app Messaging, you must include the following directive in your CSP:
 
 ```
 default-src  blob:;
@@ -41,7 +50,7 @@ default-src  blob:;
 
 For more information about configuring a CSP, refer to [Data Collection documentation](https://experienceleague.adobe.com/docs/experience-platform/edge/use-cases/configuring-a-csp.html){target="_blank"}.
 
-## Configure Web In-App Messaging using the Web SDK tag extension {#tag-extension}
+## Configure Web In-app Messaging using the Web SDK tag extension {#tag-extension}
 
 Refer to the [Web SDK tag extension configuration page](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/client/web-sdk/web-sdk-extension-configuration.html){target="_blank"} to understand where you can find the settings described below.
 
@@ -49,7 +58,7 @@ After you have [installed](https://experienceleague.adobe.com/docs/experience-pl
 
 In the **[!UICONTROL Personalization]** section, check the **[!UICONTROL Enable personalization storage]** option. This option allows the Web SDK to keep track of which experiences have been seen by the user across page loads.
 
-![Image showing the personalization storage option in the tag extension configuration page.](assets/enable-personalization-storage.png)
+![Enable personalization storage option in the Web SDK tag extension configuration](assets/enable-personalization-storage.png)
 
 Web In-app Messaging supports two types of triggers:
 
@@ -58,47 +67,55 @@ Web In-app Messaging supports two types of triggers:
 
 Refer to the following sections to configure the Web SDK tag extension according to the triggers you want to use.
 
-### Configuration steps for the **[!UICONTROL Send data to Experience Platform]** trigger {#send-data-platform}
+### Configuration steps for the **[!UICONTROL Sent data to Platform]** trigger {#send-data-platform}
 
-1. Select the tag property which contains your Web SDK extension and [create a new rule](https://experienceleague.adobe.com/docs/experience-platform/tags/ui/managing-resources/rules.html#create-a-rule){target="_blank"} with the following settings:
+To trigger a web in-app message when the Web SDK sends data to Platform, follow these steps:
+
+1. Select the tag property which contains your Web SDK extension and [create a new rule](https://experienceleague.adobe.com/en/docs/experience-platform/tags/ui/rules){target="_blank"} with the following settings:
 
     * **[!UICONTROL Extension]**: [!UICONTROL Core]
     * **[!UICONTROL Event Type]**: [!UICONTROL Library Loaded (Page Top)]
 
-    ![Image showing the event configuration screen.](assets/rule-configuration.png)
+    ![Event Configuration screen of the Web In-App Messaging rule](assets/rule-configuration.png)
 
 1. Select **[!UICONTROL Keep Changes]** to save the event configuration.
 
-1. You now need to add an action to the rule that you created, in the [!DNL Actions] section, select **[!UICONTROL Add]**.
+1. You now need to add an action to the rule that you created. In the [!DNL Actions] section, select **[!UICONTROL Add]**.
     
     Use the following **[!UICONTROL Action]** settings:
 
     * **[!UICONTROL Extension]**: [!UICONTROL Adobe Experience Platform Web SDK]
     * **[!UICONTROL Action Type]**: [!UICONTROL Send event]
 
-    ![Image showing the edit rule screen.](assets/add-action.png)
+    ![Add button in the Actions section of the Edit Rule screen](assets/add-action.png)
 
 1. On the right side of the screen, in the **[!UICONTROL Personalization]** section, enable the **[!UICONTROL Render visual personalization decisions]** option.
 
-    ![Image showing the personalization configuration screen.](assets/render-visual-personalization.png)
+    ![Render visual personalization decisions option in the Personalization section](assets/render-visual-personalization.png)
+
+    >[!NOTE]
+    >
+    >If a login event is used as the trigger for the In-app message, you must select the **[!UICONTROL Enabled - explicitly request the page scope and default surface]** option, even if you are not using a single-page application (SPA).
 
 1. On the right side of the screen, in the **[!UICONTROL Decision context]** section, define the **[!UICONTROL Key]**/**[!UICONTROL Value]** pairs which you used in your campaign configuration, to qualify for the in-app message.
 
-    ![Image showing the personalization configuration screen.](assets/decision-context.png)
+    ![Decision context section with a Key and Value pair](assets/decision-context.png)
 
 1. Select **[!UICONTROL Keep Changes]** to save your configuration.
 
 1. Next, you must add the newly created rule to the tag property library. To do this, go to **[!UICONTROL Publishing Flow]** and select the rule that you previously created.
 
-    ![Image showing the library screen.](assets/add-rule-to-library.png)
+    ![Edit Library screen with the Web In-App Messaging rule selected in Resource Changes](assets/add-rule-to-library.png)
 
 1. After you have added the rule to the library, select **[!UICONTROL Save & Build to Development]**.
 
-    ![Image showing the personalization configuration screen.](assets/publish-flow.png)
+    ![Save & Build to Development button in the Edit Library screen with the rule added](assets/publish-flow.png)
 
 The configuration process is now completed and your message is ready to be shown to your users.
 
 ### Configuration steps for using manual triggers {#manual-trigger}
+
+To trigger a web in-app message manually through a tag rule, follow these steps:
 
 1. Select the tag property which contains your Web SDK extension, and [create a new rule](https://experienceleague.adobe.com/docs/experience-platform/tags/ui/managing-resources/rules.html#create-a-rule){target="_blank"} with the following settings:
 
@@ -107,38 +124,38 @@ The configuration process is now completed and your message is ready to be shown
 
 1. Set the trigger for a specific element on the page, identified by a CSS selector of your choosing.
 
-    ![Image showing the event configuration screen.](assets/event-configuration-manual.png)
+    ![Event Configuration screen with the Click event type and a CSS selector](assets/event-configuration-manual.png)
 
 1. You need to add an action to the rule that you created. In the [!DNL Actions] section, select **[!UICONTROL Add]** and use the following **[!UICONTROL Action]** settings:
 
     * **[!UICONTROL Extension]**: [!UICONTROL Adobe Experience Platform Web SDK]
     * **[!UICONTROL Action Type]**: [!UICONTROL Evaluate rulesets]
 
-    ![Image showing the edit rule screen.](assets/add-action.png)
+    ![Add button in the Actions section of the Edit Rule screen](assets/add-action.png)
 
 1. On the right side of the screen, enable the **[!UICONTROL Render visual personalization decisions]** option.
 
-    ![Image showing the personalization configuration screen.](assets/manual-trigger-render.png)
+    ![Evaluate rulesets action with Render visual personalization decisions enabled](assets/manual-trigger-render.png)
 
 1. On the right side of the screen, in the **[!UICONTROL Decision context]** section, define the **[!UICONTROL Key]**/**[!UICONTROL Value]** pairs which you used in your campaign configuration, to qualify for the in-app message.
 
-    ![Image showing the personalization configuration screen.](assets/manual-trigger-decision-context.png)
+    ![Decision context section with a Key and Value pair](assets/manual-trigger-decision-context.png)
 
 1. Select **[!UICONTROL Keep Changes]** to save your configuration.
 
 1. Add the newly created rule to the tag property library. To do this, go to **[!UICONTROL Publishing Flow]** and select the rule that you previously created.
 
-    ![Image showing the library screen.](assets/add-rule-to-library.png)
+    ![Edit Library screen with the Web In-App Messaging rule selected in Resource Changes](assets/add-rule-to-library.png)
 
 1. After you have added the rule to the library, select **[!UICONTROL Save & Build to Development]**.
 
-    ![Image showing the personalization configuration screen.](assets/publish-flow.png)
+    ![Save & Build to Development button in the Edit Library screen with the rule added](assets/publish-flow.png)
 
 The configuration process is now completed and your message is ready to be shown to your users.
 
-## Configure Web In-App Messaging using the Web SDK JavaScript library {#js-library}
+## Configure Web In-app Messaging using the Web SDK JavaScript library {#js-library}
 
-As an alternative to using the Web SDK tag extension, you can also configure Web In-App Messaging directly from the Web SDK JavaScript library.
+As an alternative to using the Web SDK tag extension, you can also configure Web In-app Messaging directly from the Web SDK JavaScript library.
 
 You can display web in-app messages from Adobe Journey Optimizer in two ways.
 

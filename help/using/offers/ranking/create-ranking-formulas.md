@@ -11,34 +11,44 @@ level: Intermediate
 mini-toc-levels: 1
 exl-id: 8bc808da-4796-4767-9433-71f1f2f0a432
 version: Journey Orchestration
-TQID: https://experienceleague.adobe.com/-brGlrDOgI1E9-L4Mflz2AAPfa2eV2aRyk3LrJGs6pg
+TQID: 'https://experienceleague.adobe.com/-brGlrDOgI1E9-L4Mflz2AAPfa2eV2aRyk3LrJGs6pg'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
+  - id: edbd1a0e-46c8-49da-8c10-dba9ec80bba9
+    internal-label: Experience Platform
 feature_v2:
   - id: ad78185d-8f79-40ad-9bad-cbde74af74ee
     internal-label: Guardrails and limitations
   - id: a4cb03e1-327e-499d-9de8-e0c0db8a63a2
-    internal-label: Decisioning
+    internal-label: Decision capabilities
   - id: a984631b-2bae-4860-9b15-69c41a799dcb
     internal-label: APIs and SDKs
+  - id: 69102627-e6ba-56f5-ae85-9cc5357f529e
+    internal-label: Offers
+subfeature_v2:
+  - id: a7a194a0-75e2-4913-8a83-14714fbf68e6
+    internal-label: Decisioning API
+  - id: eb547372-2a95-4d13-b0fd-f720c9895880
+    internal-label: Edge Decisioning
+  - id: 687cafea-8a14-5656-a74f-20be1c58b419
+    internal-label: Ranking
+  - id: b4e198c6-7f7a-437c-9abd-3255b73e0994
+    internal-label: Decision management limitations
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-subfeature_v2:
-  - id: a7a194a0-75e2-4913-8a83-14714fbf68e6
-    internal-label: Decisioning API
-  - id: eb547372-2a95-4d13-b0fd-f720c9895880
-    internal-label: Edge Decisioning
 ---
 # Ranking formulas {#create-ranking-formulas}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers ranking formulas for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Ranking formulas](../../experience-decisioning/ranking/ranking-formulas.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
 ## About ranking formulas {#about-ranking-formulas}
 
@@ -52,17 +62,17 @@ To create a ranking formula, follow the steps below:
 
 1. Access the **[!UICONTROL Components]** menu, then select the **[!UICONTROL Ranking]** tab. The **[!UICONTROL Formulas]** tab is selected by default. The list of previously created formulas is displayed.
 
-    ![](../assets/rankings-list.png)
+    ![Formulas list under the Ranking tab of the Components screen](../assets/rankings-list.png)
 
 1. Click **[!UICONTROL Create ranking]** to create a new ranking formula.
 
-    ![](../assets/ranking-create-formula.png)
+    ![Ranking formulas list with the Create ranking button](../assets/ranking-create-formula.png)
 
 1. Specify the formula name, description, and formula. 
 
     In this example, we want to boost the priority of all offers with the "hot" attribute if the actual weather is hot. To do this, the **contextData.weather=hot** was passed in the decisioning call. [Learn how to work with context data](../context-data.md)
 
-    ![](../assets/ranking-syntax.png)
+    ![Create ranking formula dialog with a formula entered](../assets/ranking-syntax.png)
 
     >[!IMPORTANT]
     >
@@ -72,7 +82,7 @@ To create a ranking formula, follow the steps below:
 
     It is now ready to be used in a decision to rank eligible offers for a placement (see [Configure offers selection in decisions](../offer-activities/configure-offer-selection.md)).
 
-    ![](../assets/ranking-formula-created.png)
+    ![Formulas list with a ranking formula selected and its details pane](../assets/ranking-formula-created.png)
 
 ## Ranking formula examples {#ranking-formula-examples}
 
@@ -128,13 +138,13 @@ if( offer.characteristics.get("city") = homeAddress.city, offer.rank.priority * 
 if( offer.selectionConstraint.endDate occurs <= 24 hours after now, offer.rank.priority * 3, offer.rank.priority)
 ```
 
-### Boost offers based on the customers propensity to purchase the product being offered
+### Boost offers based on the customer's propensity to purchase the product being offered
 
 You can boost the score for an offer based on a customer propensity score.
 
 In this example, the instance tenant is *_salesvelocity* and the profile schema contains a range of scores stored in an array:
 
-![](../assets/ranking-example-schema.png)
+![Profile schema tree with the individualScoring array](../assets/ranking-example-schema.png)
 
 Given this, for a profile such as:
 
@@ -156,9 +166,21 @@ Given this, for a profile such as:
 }
 ```
 
+The offers would contain an attribute for *propensityType* which matches the category from the scores.
+
+Your ranking formula can then set the priority of each offer to equal the customer's *propensityScore* for that *propensityType*. If no score is found, use the static priority set on the offer.
+
+**Ranking formula:**
+
+```
+let score = (select _Individual_Scoring1 from _salesvelocity.individualScoring
+             where _Individual_Scoring1.core.category.equals(offer.characteristics.get("propensityType"), false)).head().core.propensityScore
+in if(score.isNotNull(), score, offer.rank.priority)
+```
+
 ### Boost offers based on context data {#context-data}
 
-[!DNL Journey Optimizer] allows you to boost certain offers based on the context data being passed in the call. For example, if the `contextData.weather=hot` is passed, the priority of all offers with `attribute=hot` must be boosted. Detailed information on how to pass context data using the **Edge Decisioning** and **Decisioning** APIs, refer to [this section](../context-data.md)
+[!DNL Journey Optimizer] allows you to boost certain offers based on the context data being passed in the call. For example, if the `contextData.weather=hot` is passed, the priority of all offers with `attribute=hot` must be boosted. For detailed information on how to pass context data using the **Edge Decisioning** and **Decisioning** APIs, refer to [this section](../context-data.md)
 
 Note that when using the **Decisioning** API, the context data is added to the profile element in the request body, such as in the example below.
 
@@ -188,7 +210,7 @@ Here are examples illustrating how to use context data in ranking formulas to bo
 
 >[!NOTE]
 >
->In the Edge Decisiohning API examples, replace `<OrgID>` with your Organization Tenant ID.
+>In the Edge Decisioning API examples, replace `<OrgID>` with your Organization Tenant ID.
 
 +++Boost the offer priority by 10 if the channel from context data matches customer's preferred channel
 
@@ -253,3 +275,5 @@ Here are examples illustrating how to use context data in ranking formulas to bo
 >[!ENDTABS]
 
 +++
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-ranking-create-ranking-formulas.md}}

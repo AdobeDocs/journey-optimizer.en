@@ -8,10 +8,18 @@ topic: Content Management
 role: User
 level: Intermediate
 keywords: integration, vendor, third-party
-subfeature_v2: []
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: fe96aceb-8194-4a8a-a6b0-75302d02804d
     internal-label: Integrations
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 ---
 
 # Vendors integration {#vendor-integration}
@@ -22,7 +30,7 @@ feature_v2:
 
 >[!ENDSHADEBOX]
 
-You can use **Integrations** in Adobe Journey Optimizer to call **external systems over HTTP** when each system exposes an **API endpoint** that suits your use case and is compatible with how Integrations issues requests and consumes responses. For complete workflow, see [Work with Integrations](integrations.md).
+You can use **Integrations** in Adobe Journey Optimizer to call **external systems over HTTP** when each system exposes an **API endpoint** that suits your use case and is compatible with how Integrations issues requests and consumes responses. For the complete workflow, see [Work with Integrations](integrations.md).
 
 The list of third-party solutions described is illustrative, not exhaustive. Other platforms may be used where they satisfy product requirements.
 

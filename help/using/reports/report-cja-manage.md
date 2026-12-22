@@ -8,13 +8,15 @@ topic: Content Management
 role: User
 level: Intermediate
 exl-id: d2ff175a-8bca-4b62-931c-a909cfd9308d
-TQID: https://experienceleague.adobe.com/xxARWBrCc61gvHReQfoliwB378PrDbsxM8ONSHrg9a4
+TQID: 'https://experienceleague.adobe.com/xxARWBrCc61gvHReQfoliwB378PrDbsxM8ONSHrg9a4'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
     internal-label: Track and monitor
+  - id: a9f73820-6899-47c2-a597-3fec28ab756a
+    internal-label: Reporting
 subfeature_v2:
   - id: d145add9-d5b9-481b-aa8a-e15e6bb7f813
     internal-label: Performance monitoring
@@ -50,7 +52,7 @@ topic_v2:
 >
 > The **Analyze in CJA** functionality is exclusively available to users with a [!DNL Customer Journey Analytics] license.
 
-![](assets/cja-analyze.png)
+![Analyze in CJA button in the top bar of a journey report](assets/cja-analyze.png)
 
 Enhance your data analysis experience with your **[!DNL Customer Journey Analytics]** license by leveraging the **[!UICONTROL Analyze in CJA]** feature available in all reports.
 
@@ -60,7 +62,7 @@ This powerful option seamlessly redirects you to your **[!DNL Customer Journey A
 
 ## Define the report period {#report-period}
 
-![](assets/cja-time-period.png)
+![Time period filter with the date range calendar open in a report](assets/cja-time-period.png)
 
 When accessing a report, you can apply a time period filter, located at the top right corner of the report.
 
@@ -78,9 +80,11 @@ You can easily export your different reports to PDF or CSV formats, which enable
 
 >[!TAB Export your report as a CSV file]
 
+To download your report data as a CSV file, follow these steps:
+
 1. From your report, click **[!UICONTROL Share]** and select **[!UICONTROL Download CSV]** to generate a CSV file at overall report-level. 
 
-   ![](assets/export_cja_csv.png)
+   ![Download CSV option in the Share menu of a report](assets/export_cja_csv.png)
 
 1. Your file is automatically downloaded and can be located in your local files.
 
@@ -88,17 +92,19 @@ You can easily export your different reports to PDF or CSV formats, which enable
 
 >[!TAB Export your report as a PDF file]
 
-1. From your report, click **[!UICONTROL Share]** and select **[!UICONTROL Downalod PDF]**.
+To download your report as a PDF file, follow these steps:
 
-   ![](assets/export_cja_pdf.png)
+1. From your report, click **[!UICONTROL Share]** and select **[!UICONTROL Download PDF]**.
+
+   ![Download PDF option in the Share menu of a report](assets/export_cja_pdf.png)
 
 1. After download has been requested, click **[!UICONTROL Download]**.
 
-   ![](assets/export_cja_pdf_2.png)
+   ![Download button in the Overview PDF is ready notification](assets/export_cja_pdf_2.png)
 
 1. Your file will automatically open in your browser.
 
-Your report is now available to view, download or share in a pdf file.
+Your report is now available to view, download or share in a PDF file.
 
 >[!ENDTABS]
 
@@ -109,7 +115,7 @@ The **Schedule export** lets you automate the delivery of up to 10 reports at we
 
 1. From your report, click **[!UICONTROL Share]** and select **[!UICONTROL Schedule export]**.
 
-   ![](assets/export-schedule-1.png)
+   ![Schedule export option in the Share menu of a report](assets/export-schedule-1.png)
 
 1. Choose your **[!UICONTROL File type]** between CSV and PDF.
 
@@ -117,7 +123,7 @@ The **Schedule export** lets you automate the delivery of up to 10 reports at we
 
 1. Enter the name of the recipients who will receive this automated delivery.
 
-   ![](assets/export-schedule-2.png)
+   ![Send file dialog with the Recipients field for a scheduled export](assets/export-schedule-2.png)
 
 1. Choose the **[!UICONTROL Frequency]**.
 
@@ -137,15 +143,15 @@ The **Schedule export** lets you automate the delivery of up to 10 reports at we
 
 1. Click **[!UICONTROL Send on schedule]**.
 
-1. To edit previously created scheduled export, click **[!UICONTROL Share]** and select **[!UICONTROL Manage schedules]**.
+1. To edit a previously created scheduled export, click **[!UICONTROL Share]** and select **[!UICONTROL Manage schedules]**.
 
-   ![](assets/export-schedule-3.png)
+   ![Manage schedules option in the Share menu of a journey report](assets/export-schedule-3.png)
 
 1. From the list of scheduled exports, choose the one you want to update and make the necessary changes.
 
 1. To delete a scheduled report, select one from the managed schedules list and click **[!UICONTROL Delete]**.
 
-   ![](assets/export-schedule-4.png)
+   ![Delete option in the actions menu of the Manage Schedules dialog](assets/export-schedule-4.png)
 
 
 ## Create a simple metric {#create-simple-metric}
@@ -158,7 +164,7 @@ You can create custom calculated metrics directly within your reports. You can g
 
    If you select more than two metrics, only the first two will be used in the metric builder.
 
-   ![](assets/cja-create-metric_2.png)
+   ![Create metric from selection option in the Campaigns table of a report](assets/cja-create-metric_2.png)
 
 1. From the Calculated metric builder, name your new metric by typing in the **[!UICONTROL Title]** field. You can also add a **[!UICONTROL Description]**.
    
@@ -170,7 +176,7 @@ You can create custom calculated metrics directly within your reports. You can g
 
 1. Select the operator, such as addition, subtraction, multiplication, or division, that will determine how the metric is calculated.
 
-   ![](assets/cja-create-metric.png)
+   ![Create a metric dialog with the operator drop-down between two metrics](assets/cja-create-metric.png)
 
 1. You can reorder the components if needed.
 
@@ -178,7 +184,7 @@ You can create custom calculated metrics directly within your reports. You can g
 
 1. Your new metric will appear next to the original metrics in your report.
 
-   ![](assets/cja-create-metric_3.png)
+   ![New People / Clicks metric column in the Channels table of a report](assets/cja-create-metric_3.png)
 
 Your newly created metric will be included when you export the report as a PDF or CSV. However, it will be removed from the report once you exit it.
 
@@ -190,11 +196,11 @@ Use the Insight builder tool to easily create tables and visualizations from you
 
 1. Select the Insight builder menu from the left-rail menu.
 
-   ![](assets/exploratory_analysis_1.png)
+   ![Insight Builder menu in the table of contents of a report](assets/exploratory_analysis_1.png)
 
 1. Build a query by choosing a **[!UICONTROL Dimension]** and a **[!UICONTROL Metric]** using the drop-down menus. You can also select a **[!UICONTROL Segment]** if needed.
 
-   ![](assets/exploratory_analysis_2.png)
+   ![Insight Builder query bar for choosing a Dimension and a Metric](assets/exploratory_analysis_2.png)
 
 1. Define the date range for your analysis to specify the period you wish to focus on. By default, the date range will be set to the one used in the report panel.
 
@@ -237,7 +243,7 @@ You can now select specific data within the table and directly create an audienc
    >
    >If you own Customer Journey Analytics, you can further personalize your metrics with additional options. [Learn more](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-components/audiences/publish)
    
-   ![](assets/audience_1.png)
+   ![Create audience window of a report with the Create button](assets/audience_1.png)
 
 1. Click the **[!UICONTROL Create]** button to finalize the audience creation. Note that this process may require some time to complete.
 
@@ -252,7 +258,7 @@ When accessing your reports, you can choose between two template types from the 
 * Adobe-provided default template 
 * Customer-generated templates
 
-![](assets/cja_template_5.png)
+![Select a template dropdown in a campaign report](assets/cja_template_5.png)
 
 If no template has been created, the **[!UICONTROL Select a template]** dropdown does not appear in your reporting interface. 
 
@@ -262,13 +268,13 @@ To create a template, follow the steps below:
 
 1. Browse the available pre-built templates and click **[!UICONTROL Use template]** to select one.
 
-   ![](assets/cja_template_1.png)
+   ![Use template button on a template card in Customer Journey Analytics](assets/cja_template_1.png)
 
 1. Adjust your report to meet your needs. Refer to [Customer Journey Analytics documentation](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/home).
 
 1. Once your custom template is complete, access the **[!UICONTROL Project]** menu and select **[!UICONTROL Save as template]**.
 
-   ![](assets/cja_template_2.png)
+   ![Save as template option in the Project menu of Customer Journey Analytics](assets/cja_template_2.png)
 
 1. Provide the necessary details for your template. Refer to [Customer Journey Analytics documentation](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/templates/create-templates#edit-or-delete-a-template) for the detailed information.
 
@@ -276,10 +282,12 @@ To create a template, follow the steps below:
    >
    > Make sure to choose **Journey Optimizer** under **[!UICONTROL Use cases]** and specify the corresponding **Journey Optimizer activity type** and **activity**. This enables your report to appear in Journey Optimizer.
 
-   ![](assets/cja_template_3.png)
+   ![Save as template dialog with the Use cases and AJO activity settings](assets/cja_template_3.png)
 
 1. In [!DNL Journey Optimizer], from your report, access your report and choose your previously created template from the **[!UICONTROL Select a template]** dropdown.
 
-   ![](assets/cja_template_4.png)
+   ![Select a template dropdown listing the saved template in a campaign report](assets/cja_template_4.png)
 
-To directly create a template from your Journey optimizer report, simply access your campaign or journey report, select **[!UICONTROL Analyze in CJA]** and customize the default template by following the steps outlined above.
+To directly create a template from your Journey Optimizer report, simply access your campaign or journey report, select **[!UICONTROL Analyze in CJA]** and customize the default template by following the steps outlined above.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-report-cja-manage.md}}

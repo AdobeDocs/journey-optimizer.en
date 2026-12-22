@@ -49,6 +49,8 @@ You will find below guardrails and limitations when using Orchestrated campaigns
 
 * **Relational data model** - Relational data is the primary model supported for ingestion, data modeling, and segmentation use cases.
 
+* **Time-series schemas** - Relational time-series schemas are not supported in Orchestrated campaigns.
+
 * **Identity field** - Schemas used for targeting must contain at least one identity field of type `String`, mapped to a defined identity namespace.
 
 * **Attributes per schema** - The average number of attributes per schema should not exceed 50 columns to maintain manageability and performance.
@@ -89,8 +91,6 @@ You will find below guardrails and limitations when using Orchestrated campaigns
 
 * **Field groups** - Field groups are not supported in the current data modeling framework.
 
-* **Composite primary keys** - Support for composite primary keys with file-upload flows is not available at this time.
-
 ## Audiences
 
 * **Scalar attributes only** - Only scalar attributes are supported in audience definitions; maps and arrays are not allowed.
@@ -100,6 +100,8 @@ You will find below guardrails and limitations when using Orchestrated campaigns
 * **Profile attribute limits** - Limits are enforced on the number of profile attributes that can be used in both batch and streaming audiences to maintain system efficiency.
 
 * **Enumerations** - Enumerations are fully supported.
+
+* **Read audience sources** - The Read audience activity only supports audiences created with Orchestrated campaigns, Custom upload, Federated Audience Composition, or Segmentation Service.
 
 * **Read Audiences not cached** - Read Audiences are not cached; each campaign execution triggers a full audience evaluation from the underlying data.
 
@@ -113,7 +115,7 @@ You will find below guardrails and limitations when using Orchestrated campaigns
 
 ## Activities limitations {#activities-limitations}
 
-* **Channel activities limit** - An Orchestrated campaign supports a maximum of 10 channel activities (Email, SMS, Push, or Direct mail). Only channel activities count toward this limit. Targeting, Data Management, and flow control activities do not count (for example, Build audience, Load file, Wait, Split, Enrichment, Reconciliation, Fork, End, or Test).
+* **Channel activities limit** - An Orchestrated campaign supports a maximum of 10 channel activities (Email, Mobile message, Push, or Direct mail). Only channel activities count toward this limit. Targeting, Data Management, and flow control activities do not count (for example, Build audience, Load file, Wait, Split, Enrichment, Reconciliation, Fork, End, or Test).
 
   If you exceed the limit when saving or publishing, the operation fails. To stay within the limit, reduce the number of channel activities or split message delivery across multiple Orchestrated campaigns.
 
@@ -121,4 +123,6 @@ You will find below guardrails and limitations when using Orchestrated campaigns
 
 ## Channel limitations
 
-Only SMS, Push, Email and Direct mail channels are supported in Orchestrated campaigns.
+Only Mobile message, Push, Email, LINE, Custom channels and Direct mail channels are supported in Orchestrated campaigns. For the full list of channels by journey and campaign type, refer to [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
+
+{{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-guardrails.md}}

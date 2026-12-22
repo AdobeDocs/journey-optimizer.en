@@ -9,14 +9,25 @@ role: Developer
 level: Beginner
 keywords: expression, editor, start, personalization
 exl-id: f448780b-91bc-455e-bf10-9a9aee0a0b24
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: fda7be7c-b81e-42c0-95a9-616e5b893c03
     internal-label: Build expressions
+  - id: e27fbada-1278-56f5-ac8f-e77b392cb15b
+    internal-label: Personalization
 subfeature_v2:
   - id: a757b957-83f3-4a4d-9775-a93854f84f77
     internal-label: Conditional instruction
   - id: cb09dcb7-3367-4b63-b02c-8a1356eb876e
     internal-label: Main functions
+role_v2:
+  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
+level_v2:
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
 ---
 # Get started with personalization{#add-personalization}
 
@@ -63,7 +74,7 @@ This playground provides a simulated environment to write and test personalizati
 
 In the **[!UICONTROL Personalization Editor]** or from the Email Designer toolbar (**[!UICONTROL Add expression]**), **[!UICONTROL Generate Content]** helps you generate new expressions from natural language, explain what existing code does, and fix issues in a selection, then apply the output when it matches your intent.
 
-![](../content-management/assets/ai-perso-generate.png)
+![Generate expression pane with a prompt in the Message personalization editor](../content-management/assets/ai-perso-generate.png)
 
 ➡️ [Learn how to work with Generate content for personalization expressions](../content-management/generative-personalization-expressions.md)
 
@@ -77,11 +88,11 @@ To do so, follow these steps:
 1. Start typing to filter available profile attributes.
 1. Select the attribute you need — it is inserted as a personalization token at the cursor position.
 
-![](assets/inline-profile-attributes.png)
+![Inline autocomplete dropdown of profile attributes in the Title field](assets/inline-profile-attributes.png)
 
-## Let's dive deeper
+## Let us dive deeper
 
-Now that you have an understanding of personalization in **[!DNL Journey Optimizer]**, it's time to dive deeper into these documentation sections to start working with the feature.
+Now that you have an understanding of personalization in **[!DNL Journey Optimizer]**, it is time to dive deeper into these documentation sections to start working with the feature.
 
 <table style="table-layout:fixed"><tr style="border: 0;">
 <td>
@@ -95,15 +106,15 @@ Now that you have an understanding of personalization in **[!DNL Journey Optimiz
 </td>
 <td>
 <a href="../personalization/personalization-syntax.md">
-<img alt="Lead" src="assets/do-not-localize/syntax.png">
+<img alt="Personalization syntax" src="assets/do-not-localize/syntax.png">
 </a>
-<div><a href="../personalization/personalization-syntax.md"><strong>Personalization syntax</strong>
+<div><a href="../personalization/personalization-syntax.md"><strong>Personalization syntax</strong></a>
 </div>
 <p>
 </td>
 <td>
 <a href="../personalization/functions/functions.md">
-<img alt="Infrequent" src="assets/do-not-localize/functions.png">
+<img alt="Helper functions list" src="assets/do-not-localize/functions.png">
 </a>
 <div>
 <a href="../personalization/functions/functions.md"><strong>Helper functions list</strong></a>
@@ -111,7 +122,7 @@ Now that you have an understanding of personalization in **[!DNL Journey Optimiz
 <p></td>
 <td>
 <a href="../personalization/personalization-recipes.md">
-<img alt="Infrequent" src="assets/do-not-localize/uc.png">
+<img alt="Personalization recipes" src="assets/do-not-localize/uc.png">
 </a>
 <div>
 <a href="../personalization/personalization-recipes.md"><strong>Personalization recipes</strong></a>
@@ -119,7 +130,7 @@ Now that you have an understanding of personalization in **[!DNL Journey Optimiz
 <p></td>
 <td>
 <a href="../personalization/personalization-use-case.md">
-<img alt="Infrequent" src="assets/do-not-localize/uc.png">
+<img alt="Personalization use cases" src="assets/do-not-localize/uc.png">
 </a>
 <div>
 <a href="../personalization/personalization-use-case.md"><strong>Personalization use cases</strong></a>

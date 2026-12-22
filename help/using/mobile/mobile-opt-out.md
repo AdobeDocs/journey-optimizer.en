@@ -8,7 +8,7 @@ topic: Content Management
 role: User
 level: Intermediate
 exl-id: 59ea67d9-e90c-4ad0-afb9-d0e0fd868855
-TQID: https://experienceleague.adobe.com/mQVaZ8jb-hBBPxDnztkayDEI4vj0KvMTREI0KxOgAf0
+TQID: 'https://experienceleague.adobe.com/mQVaZ8jb-hBBPxDnztkayDEI4vj0KvMTREI0KxOgAf0'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -17,6 +17,8 @@ feature_v2:
     internal-label: Communication channels
   - id: bb359667-ec7d-4d4b-8663-5850fc219d32
     internal-label: Administration
+  - id: 6eb7d9ad-3477-58b3-957a-080ef7738a30
+    internal-label: SMS
 subfeature_v2:
   - id: b3b09fe1-10f1-4793-9f6b-1ca0269eebe7
     internal-label: SMS and MMS channel
@@ -40,7 +42,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-In accordance with the industry standards and regulations, all SMS marketing messages must contain a way for the recipients to easily unsubscribe. [Learn more about privacy & opt-out management](../privacy/opt-out.md)
+In accordance with the industry standards and regulations, all mobile marketing messages must contain a way for the recipients to easily unsubscribe. [Learn more about privacy & opt-out management](../privacy/opt-out.md)
 
 >[!IMPORTANT]
 >
@@ -63,7 +65,7 @@ These keywords typically trigger an automatic standard reply from your third par
 
 When using Infobip, ensure that the Forwarding action is set to Pull configuration.
 
-No steps are required to ensure that SMS opt-out capabilities are working in Adobe Journey Optimizer as the keyword responses STOP, UNSTOP, START, QUIT, CANCEL, END, and UNSUBSCRIBE are automatically recognized. Profiles opt-out statuses are updated in real time in Adobe Journey Optimizer.
+No steps are required to ensure that SMS opt-out capabilities are working in Adobe Journey Optimizer as the keyword responses STOP, UNSTOP, START, QUIT, CANCEL, END, and UNSUBSCRIBE are automatically recognized. Profile opt-out statuses are updated in real time in Adobe Journey Optimizer.
 
 If you define custom opt-out keywords in your SMS API credentials, they override the default inbound keywords listed above. To keep the default keywords, such as STOP, QUIT, CANCEL, END, and UNSUBSCRIBE, functional, include them explicitly along with your custom keywords in the Opt-Out Keywords field of your SMS configuration. Otherwise, only your custom keywords are recognized, and the default keywords no longer trigger opt-out actions.
 
@@ -72,7 +74,7 @@ Note that if a customer responds STOP to a Mobile message, the provider blocks a
 
 >[!NOTE]
 >
->If you plan to use two-way SMS (reply with STOP, QUIT, etc.), ensure that you have first sent at least one one-way SMS to establish the phone number to profile mapping. Expired or misconfigured provider credentials will prevent inbound keywords from updating the user profile, resulting in missing or delayed opt-out records. Inbound responses are stored in the _AJO Email Tracking Dataset_ system dataset. [Learn more](../data/get-started-datasets.md#system-datasets)
+>If you plan to use two-way SMS (reply with STOP, QUIT, etc.), ensure that you have first sent at least one one-way SMS to establish the phone number to profile mapping. Expired or misconfigured provider credentials will prevent inbound keywords from updating the user profile, resulting in missing or delayed opt-out records. By default, inbound responses are stored in the _AJO Email Tracking Experience Event Dataset_ system dataset, unless a custom dataset is configured. [Learn more](../data/get-started-datasets.md#system-datasets)
 
 
 ## Blocklists {#sms-blocklists}
@@ -82,7 +84,7 @@ In addition to Adobe Journey Optimizer stopping the send based on the opt-out st
 
 ## Short Codes {#short-codes}
 
-By default, opt-in or help keywords for short code numbers are not handled by Adobe Journey Optimizer. To ensure compliance with industry regulations and rules for opt-out handling, it's essential to verify that your short code adheres to all guidelines. 
+By default, opt-in or help keywords for short code numbers are not handled by Adobe Journey Optimizer. To ensure compliance with industry regulations and rules for opt-out handling, it is essential to verify that your short code adheres to all guidelines. 
 
 However, Journey Optimizer does support global opt-outs based on incoming keywords with different sender-IDs.
 

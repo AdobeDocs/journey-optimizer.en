@@ -5,6 +5,9 @@ feature: Web Channel
 topic: Content Management
 role: Developer
 level: Intermediate
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: d0a62d3c-b79e-47e4-929e-40ef3cffa037
     internal-label: Communication channels
@@ -15,12 +18,18 @@ subfeature_v2:
     internal-label: Web SDK
   - id: c618a0dc-1818-4c6d-9916-0d92e6796f24
     internal-label: Web channel
+role_v2:
+  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
+level_v2:
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 ---
 # Implement single-page applications (SPAs) {#web-spa-implementation}
 
 Adobe Experience Platform Web SDK provides rich features that equip your business to execute personalization on next-generation, client-side technologies, such as single-page applications (SPAs).
 
-Traditional websites work on "page-to-page" navigation models, otherwise known as multi-page applications, where website designs are tightly coupled to URLs and transitions from one web page to another requires a page load.
+Traditional websites work on "page-to-page" navigation models, otherwise known as multi-page applications, where website designs are tightly coupled to URLs and transitions from one web page to another require a page load.
 
 Modern web applications, such as single-page applications (SPAs), have instead adopted a model that propels rapid use of browser UI rendering, which is often independent of page reloads. These experiences can be triggered by customer interactions, such as scrolls, clicks, and cursor movements. As the paradigms of the modern web have evolved, the relevance of traditional generic events, such as a page load, to deploy personalization and experimentation no longer works.
 

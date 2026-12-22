@@ -50,7 +50,7 @@ topic_v2:
 
 This section presents a use case that combines a Read Audience, an event, reaction events and email/push messages.
 
-![Simple journey flow with Read Audience, Wait, and Email activities](assets/jo-uc1.png)
+![Multi-channel journey with a Read audience, events, reactions, email and push messages](assets/jo-uc1.png)
 
 ## Description of the use case
 
@@ -81,7 +81,7 @@ For more information on audiences, [refer to this page](../audience/about-audien
 1. Drag and drop the desired fields from the left pane into the center workspace, and configure them according to your needs. In this example, use the **City** and **Birth year** attribute fields.
 1. Click **[!UICONTROL Save]**. 
 
-   ![Additional attributes panel for selecting enrichment data](assets/add-attributes.png)
+   ![Audience creation with Birth year and City attribute conditions](assets/add-attributes.png)
 
 The audience is now created and ready to be used in the journey. Using a **Read Audience** activity, all individuals belonging to the audience can enter the journey. 
 
@@ -105,19 +105,21 @@ For this, use a [rule-based event](../event/about-events.md).
 
 1. Click **[!UICONTROL Save]**. 
 
-   ![Journey with Condition activity branching into Gold members and other paths](assets/jo-uc2.png)
+   ![Purchase event configuration with Rule Based event ID type and Event ID condition](assets/jo-uc2.png)
 
 The event is now configured and ready to be used in the journey. Using the corresponding event activity, an action can be triggered every time a customer makes a purchase.
 
 ## Design the journey
 
+To build the journey flow for this use case, follow these steps:
+
 1. Start the journey with a **Read Audience** activity. Select the audience created previously. All individuals belonging to the audience enter the journey.
 
-   ![Weather condition checking if temperature is below 50 degrees](assets/jo-uc4.png)
+   ![Read Audience activity on the journey canvas with its configuration pane](assets/jo-uc4.png)
 
 1. Drop an **Email** action activity and define the content of the "first message." This message is sent to all individuals in the journey. Refer to this [section](../email/create-email.md) to learn how to configure and design an email.
 
-   ![Complete weather-based journey with temperature condition and email actions](assets/jo-uc5.png)
+   ![Action activity with the Email channel selected after the Read Audience activity](assets/jo-uc5.png)
 
 1. Add a **Reaction** event and select **Email opened**. The event is triggered when an individual belonging to the audience opens the email.
 
@@ -131,7 +133,9 @@ The event is now configured and ready to be used in the journey. Using the corre
 
 ## Test and publish the journey
 
-1. Before testing the journey, verify that it is valid and that there is no error.
+To validate the journey and make it available to your audience, follow these steps:
+
+1. Click **[!UICONTROL Validate]** in the journey header. Resolve any errors in the Alerts panel and validate again before testing. [Learn about journey validation](publish-journey.md#validate).
 
 1. Use the **Test** toggle, located in the top right corner, to activate the test mode. Refer to this [section](testing-the-journey.md) to learn how to use the test mode.
 

@@ -64,13 +64,15 @@ The following settings let you apply a background color or image at any level of
 
 ## Set a background color {#background-color}
 
+To apply background colors to your email body and content, follow these steps:
+
 1. **Body background color** - Set a **[!UICONTROL Background color]** for the whole email. Make sure you select **[!UICONTROL Body]** in the **[!UICONTROL Navigation tree]** accessible from the left palette and use the dedicated option from the **[!UICONTROL Styles]** tab on the right.
 
     ![Email Designer with Body selected in the navigation tree and the Background color option highlighted in the Styles panel](assets/background_1.png)
 
 1. **Viewport background color** - Set a **[!UICONTROL Viewport color]** to apply the same background color across all structure components, independently of the body's background color.
 
-    ![Email Designer Styles panel with the Viewport color option highlighted and a color picker open to choose the background color applied to all structures](assets/background_2.png)
+    ![Viewport color option in the Body Styles tab of the Email Designer](assets/background_2.png)
 
 1. **Structure background color** - To apply a background color to a single structure component, select it directly in the canvas or from the left palette, and set a specific color for that structure.
 
@@ -96,7 +98,7 @@ You can also set a **[!UICONTROL Background image]** for the content of a struct
 >
 >Some email programs do not support background images. When not supported, the row background color will be used instead. Make sure you select an appropriate fallback background color in case the image cannot be displayed.
 
-![Email Designer Styles panel with Background image enabled and Image placement set to Full Height - Right, showing the image filling a column](assets/background_4.png)
+![Background image settings in the Styles tab of a structure in the Email Designer](assets/background_4.png)
 
 >[!TIP]
 >
@@ -129,6 +131,6 @@ Once a background image is set, use the **[!UICONTROL Image placement]** dropdow
 
 >[!NOTE]
 >
->The edge-anchored options give you more control over which part of the image stays in view when it doesn't match the structure's proportions, compared to the centered options above.
+>The edge-anchored options give you more control over which part of the image stays in view when it does not match the structure's proportions, compared to the centered options above.
 
 {{$include /help/_includes/do-not-localize/email/ai-augmented-backgrounds.md}}

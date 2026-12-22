@@ -5,12 +5,23 @@ feature: Preview, Proofs
 role: User
 level: Beginner
 exl-id: e742c04e-2987-4466-84af-bdaf4d714552
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: dc22c819-3f29-4e91-8b7d-5c6719831141
     internal-label: Content management
 subfeature_v2:
   - id: a5683ded-e5d5-4ec6-b9fd-e1b56a94ab96
     internal-label: Proofs
+  - id: f8d2e9f0-69c9-40cd-890f-71336c8dfff7
+    internal-label: Preview
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
 ---
 # Send proofs using test profiles data {#send-proofs}
 
@@ -25,7 +36,7 @@ A proof is a specific message that allows you to test a message before sending i
 You can send proofs using either simulation method:
 
 * Click **[!UICONTROL Simulate content]**, then select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown to send proofs with test profiles.
-* Click **[!UICONTROL Simulate content]** to send proofs for content variations created with sample input data or AI auto-generation. [Learn how to simulate content variations](../test-approve/simulate-sample-input.md#proofs)
+* Click **[!UICONTROL Simulate content]** to send proofs for content variations created with sample input data or AI auto-generation. [Learn how to send proofs for content variations](../test-approve/simulate-content-variations.md#email-capabilities)
 
 For API-triggered and Action (scheduled) campaigns, you can also send proofs programmatically using the [Simulations API](https://developer.adobe.com/journey-optimizer-apis/references/simulations){target="_blank"}. This is not supported for Orchestrated campaigns.
 
@@ -65,8 +76,12 @@ To send email proofs using test profiles data, you must first select [test profi
 
     ![Select test profiles and send the proof](../email/assets/send-proof-select.png)
 
-1. Back in the **[!UICONTROL Simulate]** screen, click the  **[!UICONTROL View proofs]** button to check status.
+1. Back in the **[!UICONTROL Simulate]** screen, click the **[!UICONTROL View proofs]** button to check status.
 
     ![View proofs button to check delivery status](../email/assets/send-proof-view.png)
 
 It is recommended to send proofs after each modification to the message content.
+
+If sending a proof returns an error code, see [Proof and simulation errors](proof-simulation-errors.md).
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-proofs.md}}

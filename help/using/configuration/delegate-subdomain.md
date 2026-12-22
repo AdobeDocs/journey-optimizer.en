@@ -9,7 +9,7 @@ role: Admin
 level: Experienced
 keywords: subdomain, delegation, domain, DNS
 exl-id: 8021f66e-7725-475b-8722-e6f8d74c9023
-TQID: https://experienceleague.adobe.com/DwAI8P5ACNyZ8IGCsMoLglZ-EK0HE99ZV0yap51EfKo
+TQID: 'https://experienceleague.adobe.com/DwAI8P5ACNyZ8IGCsMoLglZ-EK0HE99ZV0yap51EfKo'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -20,6 +20,8 @@ feature_v2:
     internal-label: Configuration
   - id: fe338112-e2ce-4876-8989-fc4d497613f1
     internal-label: Email
+  - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
+    internal-label: Track and monitor
 subfeature_v2:
   - id: e5329d1b-e590-4e24-a3fb-ef3fe0f2c721
     internal-label: Subdomains
@@ -27,9 +29,14 @@ subfeature_v2:
     internal-label: Get started
   - id: cf64c7f6-7428-4ae5-b158-8df9771f38f4
     internal-label: Channel configurations
+  - id: a7289281-9ae4-47b1-b8cf-4028b98af776
+    internal-label: Deliverability
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
@@ -77,6 +84,8 @@ When setting up subdomains in [!DNL Journey Optimizer], follow the guardrails an
 
 * Delegating an invalid subdomain to Adobe is not allowed. Make sure you enter a valid subdomain which is owned by your organization, such as marketing.yourcompany.com.
 
+* You cannot delegate a root-level domain. Delegate a subdomain instead, such as marketing.yourcompany.com.
+
 * You cannot use the same sending domain to send out messages from [!DNL Adobe Journey Optimizer] and from another product, such as [!DNL Adobe Campaign] or [!DNL Adobe Marketo Engage].
 
 * Delegating both a parent and a subdomain is not supported. For example, if you delegated subdomain.domain.com, you cannot delegate email.subdomain.domain.com. Similarly, if you delegated email.subdomain.domain.com, you cannot delegate subdomain.domain.com.
@@ -96,7 +105,7 @@ The **[!UICONTROL Status]** column provides information on the subdomain delegat
 
 To access detailed information about a subdomain with the **[!UICONTROL Success]** status, open it from the list.
 
-![](assets/subdomain-delegated.png)
+![Details page of a delegated subdomain with Subdomain Verified status](assets/subdomain-delegated.png)
 
 You can:
     
@@ -107,6 +116,16 @@ You can:
 >[!CAUTION]
 >
 >Subdomain configuration is **common to all environments**. Therefore any modification to a subdomain will also impact the production sandboxes.
+
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also list and inspect your delegated subdomains with the **Channel Operation** skill.
+
+Try this prompt: *Which subdomains are used by my email channel configurations?*
+
+[Explore Coworker skills for channels](../channels/channels-coworker-skills.md#channel-operation)
+
+>[!ENDSHADEBOX]
 
 ## Set up a subdomain in Journey Optimizer {#set-up-subdomain}
 
@@ -145,25 +164,17 @@ To set up a new subdomain in [!DNL Journey Optimizer], follow the steps below.
     >
     >After creating a new subdomain with your DNS provider, allow 24-48 hours for DNS propagation before attempting delegation to Adobe.
 
-    ![](assets/subdomain-name.png)
-
-    <!--
-    CAUTION: Delegating an invalid subdomain to Adobe is not allowed. Make sure you enter a valid subdomain which is owned by your organization, such as marketing.yourcompany.com.
-
-    You cannot use the same sending domain to send out messages from [!DNL Adobe Journey Optimizer] and from another product, such as [!DNL Adobe Campaign] or [!DNL Adobe Marketo Engage].
-
-    Capital letters are not allowed in subdomains. TBC by PM
-    -->
+    ![Subdomain field in the Subdomain details section of Set up subdomain](assets/subdomain-name.png)
 
 1. Set up **[!UICONTROL DMARC record]** in the dedicated section. If the subdomain has an existing [DMARC record](dmarc-record.md), and if it is fetched by [!DNL Journey Optimizer], you can use the same values or change them as needed. If you do not add any values, the default values will be used. [Learn how to manage DMARC record](dmarc-record.md#set-up-dmarc)
 
-    ![](assets/dmarc-record-found.png)
+    ![DMARC record section with a record found on the parent domain](assets/dmarc-record-found.png)
 
 1. In the **[!UICONTROL DNS record]** section, the list of records to be placed in your DNS servers is displayed. Copy these records, either one by one, or by downloading a CSV file, then navigate to your domain hosting solution to generate the matching DNS records.
 
 1. Make sure that all the DNS records have been generated into your domain hosting solution. If everything is configured properly, check the box "I confirm...".
 
-    ![](assets/subdomain-submit.png)
+    ![DNS records and confirmation checkbox in the Set up subdomain page](assets/subdomain-submit.png)
 
 1. If you are setting up a subdomain with **CNAMEs**, go to [this section](#cname-subdomain-setup).
 
@@ -193,7 +204,7 @@ To set up a subdomain using CNAMEs, follow the steps below.
 
 1. Perform all the steps described in [this section](#set-up-subdomain).
 
-1. Before submitting your subdomain setup, you have one more step to complete - click  **[!UICONTROL Continue]**. Wait until Adobe verifies that the records are generated without errors on your hosting solution. This process can take up to 2 minutes.
+1. Before submitting your subdomain setup, you have one more step to complete - click **[!UICONTROL Continue]**. Wait until Adobe verifies that the records are generated without errors on your hosting solution. This process can take up to 2 minutes.
 
     >[!NOTE]
     >
@@ -205,26 +216,27 @@ To set up a subdomain using CNAMEs, follow the steps below.
 
 ➡️ [Learn how to create a subdomain using CNAME to point to Adobe-specific records in this video](#video)
 
-## Submit your subdomain set up {#submit-subdomain}
+## Submit your subdomain setup {#submit-subdomain}
 
 To complete your subdomain delegation, follow the steps below.
 
 1. Click **[!UICONTROL Submit]**.
-<!--
-    >[!NOTE]
+
+    >[!CAUTION]
     >
-    >If an error occurs while trying to submit a custom subdomain, refer to [this section](delegate-custom-subdomain.md#check-list).
--->
+    >Before submitting your subdomain, make sure no separate DNS zone or SOA record exists for it in any DNS hosting provider. An existing subdomain zone causes the delegation to fail. If one exists:
+    >
+    >* Remove the subdomain zone in your DNS hosting solution.
+    >* Configure NS records at the parent domain level, pointing to Adobe's nameservers.
+    >* Make sure these records resolve through all public DNS providers, including Google resolvers.
 
 1. You can create the records and submit the subdomain configuration later on using the **[!UICONTROL Save as draft]** button.
 
     >[!NOTE]
     >
-    >You will then be able to resume the subdomain delegation by opening it from the subdomains list.
+    >You can then resume the subdomain delegation by opening it from the subdomains list.
 
 1. The subdomain displays in the list with the **[!UICONTROL Processing]** status. For more on subdomains' statuses, refer to [this section](#access-delegated-subdomains).
-
-    <!--![](assets/subdomain-processing.png)-->
 
 1. Before being able to use that subdomain to send messages, make sure that all DNS records are properly created, then wait until Adobe performs the required checks, which can take up to 3 hours. [Learn more](#subdomain-validation).
 
@@ -246,15 +258,21 @@ These steps are performed by Adobe and can take **up to 3 hours**.
 
 1. **Create tracking and mirror URLs**: if the domain is email.example.com, the tracking/mirror domain will be data.email.example.com. It is secured by installing the SSL certificate.
 
-1. **Provision CDN CloudFront**: if CDN is not setup already, Adobe provisions it for the your organization's ID.
+1. **Provision CDN CloudFront**: if CDN is not set up already, Adobe provisions it for your organization's ID.
 
 1. **Create CDN domain**: if the domain is email.example.com, the CDN domain will be cdn.email.example.com.
     
 1. **Create and attach CDN SSL certificate**: Adobe creates the CDN certificate for the CDN domain and attaches the certificate to the CDN domain.
 
+    >[!CAUTION]
+    >
+    >Adobe uses a shared multi-SAN (Subject Alternative Name) SSL certificate for delegated subdomains. A CAA (Certificate Authority Authorization) or DNS validation issue on any included domain can fail the entire CDNProvisioningStep, even if the new subdomain's DNS is correct.
+    >
+    >Before delegating, check all subdomains sharing the certificate: required DNS validation records must be correct and available, and CAA records, if present, must allow issuance by Adobe's certificate authority.
+
 1. **Create forward DNS**: if this is the first subdomain that you are delegating, Adobe will create the forward DNS which is required to create PTR records - one for each of your IPs.
 
-1. **Create PTR record**: PTR record, also known as reverse DNS record, is required by the ISPs so that they do not mark the emails as spam. Gmail also recommends having PTR records for each IP. Adobe creates PTR records only when you delegate a subdomain for the first time, one for each IP, all IPs pointing that subdomain. For example, if the IP is *192.1.2.1* and the subdomain is *email.example.com*, the PTR record will be: *192.1.2.1  PTR r1.email.example.com*. You can update the PTR record afterwards to point to the new delegated domain. [Learn more about PTR records](ptr-records.md)
+1. **Create PTR record**: PTR record, also known as reverse DNS record, is required by the ISPs so that they do not mark the emails as spam. Gmail also recommends having PTR records for each IP. Adobe creates PTR records only when you delegate a subdomain for the first time, one for each IP, all IPs pointing to that subdomain. For example, if the IP is *192.1.2.1* and the subdomain is *email.example.com*, the PTR record will be: *192.1.2.1  PTR r1.email.example.com*. You can update the PTR record afterwards to point to the new delegated domain. [Learn more about PTR records](ptr-records.md)
 
 Once the checks are successful, the subdomain gets the **[!UICONTROL Success]** status. It is ready to be used to deliver messages.
 
@@ -290,7 +308,7 @@ First, perform the following steps in [!DNL Journey Optimizer]:
 
 Once done, reach out to your Adobe representative with the subdomain you want to undelegate.
 
-After you request is handled by Adobe, the undelegated domain is no longer displayed on the subdomain inventory page.
+After your request is handled by Adobe, the undelegated domain is no longer displayed on the subdomain inventory page.
 
 >[!CAUTION]
 >
@@ -299,8 +317,12 @@ After you request is handled by Adobe, the undelegated domain is no longer displ
 >* You cannot reactivate the channel configurations which were using that subdomain.
 >* You cannot delegate the same subdomain again through the user interface. If you want to do so, reach out to your Adobe representative.
 
-## How-to video{#video}
+If subdomain delegation returns an error code, see [Subdomain delegation and DNS errors](subdomain-delegation-errors.md).
+
+## How-to video {#video}
 
 Learn how to create a subdomain using CNAME to point to Adobe-specific records.
 
 >[!VIDEO](https://video.tv.adobe.com/v/339484?quality=12)
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-delegate-subdomain.md}}

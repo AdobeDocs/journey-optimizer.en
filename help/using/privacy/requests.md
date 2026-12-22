@@ -7,7 +7,7 @@ feature: Privacy
 role: User
 level: Intermediate
 exl-id: 19ec3410-761e-4a9c-a277-f105fc446d7a
-TQID: https://experienceleague.adobe.com/eZC9hzg7Yf9sZ17idMlFYOX-Rn7lwGL6J2AyFaj0CV4
+TQID: 'https://experienceleague.adobe.com/eZC9hzg7Yf9sZ17idMlFYOX-Rn7lwGL6J2AyFaj0CV4'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -16,6 +16,13 @@ feature_v2:
     internal-label: Data management activity
   - id: bb359667-ec7d-4d4b-8663-5850fc219d32
     internal-label: Administration
+  - id: 9bb0ff1a-29d5-5edf-a6a2-8ec9c30e28c8
+    internal-label: Privacy
+subfeature_v2:
+  - id: a9cf78bf-e9e4-4836-85a5-b6b3cf93bf56
+    internal-label: Consent management
+  - id: c8d5f2ce-ba44-43e9-a2bf-94a3d7d85ec3
+    internal-label: Data privacy requests
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -25,11 +32,6 @@ level_v2:
 topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-subfeature_v2:
-  - id: a9cf78bf-e9e4-4836-85a5-b6b3cf93bf56
-    internal-label: Consent management
-  - id: c8d5f2ce-ba44-43e9-a2bf-94a3d7d85ec3
-    internal-label: Data privacy requests
 ---
 # Privacy requests {#track-changes}
 
@@ -43,7 +45,7 @@ Adobe Experience Platform **Privacy Service** provides a RESTful API and user in
 
 Privacy requests can be created and managed from the **[!UICONTROL Requests]** menu.
 
-![](assets/requests.png)
+![Privacy Service dashboard opened from the Requests menu](assets/requests.png)
 
 For more information on Privacy Service and how to create and manage privacy requests, refer to the [Adobe Experience Platform documentation](https://experienceleague.adobe.com/docs/experience-platform/privacy/home.html){target="_blank"}.
 
@@ -126,7 +128,7 @@ To make requests to Access and Delete data for Adobe Journey Optimizer, you must
 
 From the UI:
 
-![](assets/accessrequest.png){width="60%" align="center"}
+![Create Request for GDPR dialog for an Access job on Adobe Journey Optimizer](assets/accessrequest.png){width="60%" align="center"}
 
 Through the API:
 
@@ -206,7 +208,7 @@ Through the API:
 
 From the UI:
 
-![](assets/deleterequest.png){width="60%" align="center"}
+![Create Request for GDPR dialog for a Delete job with several products selected](assets/deleterequest.png){width="60%" align="center"}
 
 Through the API:
 

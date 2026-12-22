@@ -9,7 +9,7 @@ role: User
 level: Intermediate
 keywords: seed list, seedlist, seed, configuration
 exl-id: 0172f6bc-da8b-4a83-a0fc-4ed41324568f
-TQID: https://experienceleague.adobe.com/eec0MMgNbimonw-XcC7mA39iPu36GJ5WDqfy0rLx4ZY
+TQID: 'https://experienceleague.adobe.com/eec0MMgNbimonw-XcC7mA39iPu36GJ5WDqfy0rLx4ZY'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -25,6 +25,10 @@ subfeature_v2:
     internal-label: Publish
   - id: cf64c7f6-7428-4ae5-b158-8df9771f38f4
     internal-label: Channel configurations
+  - id: e9a49bea-64ee-5bf8-b806-036c278dd1f1
+    internal-label: Seed Lists
+  - id: 3c5473a1-8c61-58ed-83fe-e928ccbe0743
+    internal-label: Channel Configuration
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -69,7 +73,7 @@ Seed addresses are not real profiles nor test profiles as they do not include an
 
     +++ If you are a product owner:
 
-    You need to keep track of actual messages sent out to customers. Indeed, your team and leadership may be interested in some campaigns and need to be added on an ad hoc basis for receiving copies of message at the delivery time.
+    You need to keep track of actual messages sent out to customers. Indeed, your team and leadership may be interested in some campaigns and need to be added on an ad hoc basis for receiving copies of messages at the delivery time.
 
     +++
 
@@ -93,17 +97,17 @@ To access the seed lists already created, go to **[!UICONTROL Administration]** 
 >
 >To be able to view, edit and manage seed lists, you must have the **[!UICONTROL Manage Seedlist]** permission.
 
-![](assets/seed-list-access.png)
+![Seed lists page in the Email settings with the existing seed lists](assets/seed-list-access.png)
 
 You can search seed lists by name, and/or filter on the user who created the list or on the creation date. Once selected, you can clear the filter displayed on top of the list.
 
-![](assets/seed-list-filtering.png)
+![Seed lists page filtered by creator and creation date](assets/seed-list-filtering.png)
 
 Use the **[!UICONTROL Delete]** button to permanently remove an entry.
 
 >[!CAUTION]
 >
->It is not possible to delete a seed list which is used in an active [campaign](../campaigns/review-activate-campaign.md) or [journey](../building-journeys/publish-journey.md). You need to deactivate the campaign/journey, or edit it to use another configuration that has not the seed list selected. [Learn more about using a seed list](#use-seed-list)
+>It is not possible to delete a seed list which is used in an active [campaign](../campaigns/review-activate-campaign.md) or [journey](../building-journeys/publish-journey.md), or which is associated with a channel configuration. You need to deactivate the campaign/journey, or edit it to use another configuration that does not have the seed list selected, and remove the seed list from the channel configuration. [Learn more about using a seed list](#use-seed-list)
 
 You can click a seed list name to edit it. <!--Use the **[!UICONTROL Edit]** button to edit a seed list.-->
 
@@ -130,7 +134,7 @@ To create a seed list, follow the steps below.
 
 1. Fill in the details. Start by adding a name.
 
-    ![](assets/seed-list-details.png)
+    ![Seed list details section of the Create seed list page](assets/seed-list-details.png)
 
     >[!NOTE]
     >
@@ -146,7 +150,7 @@ To create a seed list, follow the steps below.
 
 1. Add the seed addresses you want to send your deliveries to. You can either import a CSV file or manually enter email addresses.
 
-    ![](assets/seed-list-email-addresses.png)
+    ![Seed Addresses section of the Create seed list page with email addresses added](assets/seed-list-email-addresses.png)
 
     >[!NOTE]
     >
@@ -170,7 +174,7 @@ Now that your seed list is created, you can use it in any campaign or journey to
     >
     >Only one seed list can be selected at a time.
 
-    ![](assets/seed-list-surface.png)
+    ![Seed list section in the email channel configuration with a seed list selected](assets/seed-list-surface.png)
 
 1. Submit the configuration.
 
@@ -178,7 +182,7 @@ Now that your seed list is created, you can use it in any campaign or journey to
 
 1. Select the **[!UICONTROL Email]** action and select the [configuration](channel-surfaces.md) including the seed list that is relevant to you.
 
-    ![](assets/seed-list-campaign-email.png)
+    ![Email action with an Email surface selected in the Create campaign screen](assets/seed-list-campaign-email.png)
 
 1. Activate your [campaign](../campaigns/review-activate-campaign.md) or publish your [journey](../building-journeys/publish-journey.md).
 
@@ -189,3 +193,5 @@ Now each time an email message is sent out to your customers through that campai
 >[Test mode](../building-journeys/testing-the-journey.md) journeys do not send emails to the seed list. To check your email content, use the [preview and test](../content-management/preview-test.md) functionality before sending your message.
 >
 >For recurring journeys, the email delivery is sent to the seed addresses at every journey execution, provided that at least one profile reaches the email node.
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-seed-lists.md}}

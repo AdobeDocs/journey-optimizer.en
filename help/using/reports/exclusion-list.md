@@ -8,13 +8,15 @@ topic: Content Management
 role: User
 level: Intermediate
 exl-id: a34ba1a8-87d5-4f9c-a181-2f49e74e8f09
-TQID: https://experienceleague.adobe.com/Fz8Ld7Ga9jq9VNQx1RBoZSH0JonnXhy-0fBv7-zmWsw
+TQID: 'https://experienceleague.adobe.com/Fz8Ld7Ga9jq9VNQx1RBoZSH0JonnXhy-0fBv7-zmWsw'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
     internal-label: Track and monitor
+  - id: a9f73820-6899-47c2-a597-3fec28ab756a
+    internal-label: Reporting
 subfeature_v2:
   - id: d145add9-d5b9-481b-aa8a-e15e6bb7f813
     internal-label: Performance monitoring
@@ -61,6 +63,8 @@ The total exceeds the targeted audience because duplicate exclusion events are i
 
 For more details on the specific exclusion reasons, see the table below.
 
+The exclusion reason is stored in the `messageExclusion.reason` field of the message feedback events. For the fields of these events, see the [AJO schemas](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}. To query the exclusions of a send, see the example in [Exclusion reporting](../configuration/allow-list.md#reporting).
+
 ## Exclusion reasons list
 
 |Exclusion reason | Error code | Channel | Explanation |
@@ -70,7 +74,7 @@ For more details on the specific exclusion reasons, see the table below.
 | NamespaceErrorForExperimentation | 050017 | All Channels | An exclusion event is generated when Namespace in Experiment is different from the namespace of the profile. |
 | ExperimentationHoldoutExclusion | 050018 | All Channels | This exclusion event is generated when the qualified Treatment for an Experiment is "Holdout". |
 | ExcludedForControlRules | 050002 | All Channels | This exclusion event is generated when delivery of the current message results in violation of control rules, e.g. the number of emails allowed in one month. |
-| DirectMailNoVariantDefined | 050062 | DirectMail | An exclusion event is generated when in direct mail variant is not defined. |
+| DirectMailNoVariantDefined | 050062 | DirectMail | An exclusion event is generated when the direct mail variant is not defined. |
 | DirectMailNoMessageFoundForTreatment | 050061 | DirectMail  | An exclusion event is generated when the experiment is enabled for the message and no message is found for the qualified treatment. |
 | EmailNoConsent | 050101 | Email | An exclusion event is generated when the user has opted out of receiving Marketing emails. |
 | Suppressed | 050107 | Email | Exclusion due to one of the Suppression reasons. |
@@ -103,3 +107,5 @@ For more details on the specific exclusion reasons, see the table below.
 | SMSNoMessageFoundForTreatment | 050155 | SMS | An exclusion event is generated when the experiment is enabled for the message and no message is found for the qualified treatment. |
 | WebNoVariantDefined | 050041 | Web | An exclusion event is generated when no variant is defined for a web message. |
 | WebNoMessageFoundForTreatment | 050042 | Web | An exclusion event is generated when the experiment is enabled for the message and no message is found for the qualified treatment. |
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-exclusion-list.md}}

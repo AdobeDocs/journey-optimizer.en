@@ -5,6 +5,9 @@ title: Email channel
 description: Email channel
 redpen-status: CREATED_||_2025-08-11_20-35-15
 exl-id: f7c61cc3-943e-40a3-94be-f3f1bd46961d
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 ---
 # Email channel{#section-overview}
 
@@ -14,7 +17,7 @@ Email deliveries can be created:
 
 * In a **Journey**: once you added an **[!UICONTROL Email]** activity to your journey, and defined basic settings, use the **[!UICONTROL Actions: Email]** right pane to create the content for the message. [Learn how to create a journey](../using/building-journeys/journey-gs.md)
 
-* In a **Campaign**: once you created a campaign, select **[!UICONTROL Email]** as your action and define basic settings. [Learn how to create a campaign](../using/campaigns/create-campaign.md#configure)
+* In a **Campaign**: once you created a campaign, select **[!UICONTROL Email]** as your action and define basic settings. [Learn how to create a campaign](../using/campaigns/create-campaign.md#steps)
 
 
 >[!IMPORTANT]

@@ -8,13 +8,17 @@ topic: Content Management
 role: User
 level: Intermediate
 exl-id: 30d4f967-e085-44f1-973d-11e79f693e6e
-TQID: https://experienceleague.adobe.com/LvJSxPvyDrrhZGPH0EgWPfHhiHA9o3dQAXAMY-6k4-A
+TQID: 'https://experienceleague.adobe.com/LvJSxPvyDrrhZGPH0EgWPfHhiHA9o3dQAXAMY-6k4-A'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
     internal-label: Track and monitor
+  - id: a9f73820-6899-47c2-a597-3fec28ab756a
+    internal-label: Reporting
+  - id: d998adac-2f81-400b-a669-d07bb196e4eb
+    internal-label: Journeys
 subfeature_v2:
   - id: d145add9-d5b9-481b-aa8a-e15e6bb7f813
     internal-label: Performance monitoring
@@ -48,7 +52,7 @@ The **Journey report** functions as an all-encompassing dashboard, delivering an
 
 **Journey report** can be accessed directly from your journey with the **[!UICONTROL View report]** button. 
 
-![](assets/gs-cja-report-3.png)
+![View report button in the top bar of the journey canvas](assets/gs-cja-report-3.png)
 
 To learn more about Customer Journey Analytics Workspace and how to filter and analyze data, refer to [this page](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/home).
 
@@ -58,9 +62,9 @@ The **[!UICONTROL Journey]** report gives you a clear view of the most important
 
 ### Journey KPIs {#journey-perfomance}
 
-![](assets/cja-journey-kpis.png)
+![Journey KPIs tiles with the main profile counts of the journey](assets/cja-journey-kpis.png)
 
-The **[!UICONTROL Journey]** Key Performance Indicators (KPIs) function as an all-encompassing dashboard, delivering an analysis of essential metrics associated with your journey. This encompasses details such as the count of entered profile and instances of failed individual journeys, offering a comprehensive insight into your journey's effectiveness and level of engagement.
+The **[!UICONTROL Journey]** Key Performance Indicators (KPIs) function as an all-encompassing dashboard, delivering an analysis of essential metrics associated with your journey. This encompasses details such as the count of entered profiles and instances of failed individual journeys, offering a comprehensive insight into your journey's effectiveness and level of engagement.
 
 +++ Learn more about Journey KPIs metrics
 
@@ -74,7 +78,7 @@ The **[!UICONTROL Journey]** Key Performance Indicators (KPIs) function as an al
 
 ### Journey stats {#journey-stats}
 
-![](assets/cja-journey-stats.png)
+![Journey Stats table summarizing key data about the journey](assets/cja-journey-stats.png)
 
 The **[!UICONTROL Journey Statistics]** table offers a detailed summary of crucial data about your journeys. It includes key metrics like the number of failures and successful entries, providing valuable insights into the performance and reach of your emails and journeys.
 
@@ -104,13 +108,13 @@ The **[!UICONTROL Journey exclusion]** table presents the different factors that
 
 ## Action error {#action-error}
 
-![](assets/cja-journey-action-error.png)
+![Action Errors table of journey action error types](assets/cja-journey-action-error.png)
 
 The **[!UICONTROL Action errors]** widget details the different errors which occurred for your journey's actions.
 
 ## Journey canvas {#journey-canvas}
 
-![](assets/cja-journey-canvas.png)
+![Journey Canvas widget tracing profile paths through journey nodes](assets/cja-journey-canvas.png)
 
 The **[!UICONTROL Journey Canvas]** widget allows you to visually trace the trajectory of your targeted profiles as they navigate through your journey. [Learn more in Customer Journey Analytics documentation](https://experienceleague.adobe.com/en/docs/analytics-platform/using/cja-workspace/visualizations/journey-canvas/journey-canvas)
 
@@ -127,19 +131,29 @@ The following rules apply when using **[!UICONTROL Node Type]** Filtering:
 
 * You cannot create segments formed from an arrow if nodes in earlier stages of the journey have been excluded via the **[!UICONTROL Node type]** filter. In this case, the right-click functionality will be disabled on those arrows.
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also analyze where profiles drop off in a journey, and get recommendations to improve its performance, with the **Journey Analyze** skill.
+
+Try this prompt: *Show where users are dropping off in journey Fourth of July Campaign.*
+
+[Explore Coworker skills for journeys](../building-journeys/journeys-coworker-skills.md#journey-analyze)
+
+>[!ENDSHADEBOX]
+
 ## Action performance {#action-performance}
 
 ### Performance over time {#action-overtime}
 
-![](assets/cja-journey-action-performance.png)
+![Performance Over Time line chart of profiles targeted by journey actions](assets/cja-journey-action-performance.png)
 
 The **[!UICONTROL Performance Over time]** graph allows you to identify and analyze the number of profiles that meet the criteria to be considered target profiles for your actions. This visualization provides valuable insights into the effectiveness of your strategies and helps you make data-driven decisions to optimize your performance.
 
 ### Action overview {#action-overview}
 
-![](assets/cja-journey-action-overview.png)
+![Action Overview table with performance metrics for each journey action](assets/cja-journey-action-overview.png)
 
-The **[!UICONTROL Action overview]** table serves as a comprehensive dashboard, offering an analysis of key metrics related to the actions in your journey. This includes crucial details such as the number of interactions and the click-through rate
+The **[!UICONTROL Action overview]** table serves as a comprehensive dashboard, offering an analysis of key metrics related to the actions in your journey. This includes crucial details such as the number of interactions and the click-through rate.
 
 +++ Learn more about Action overview metrics
 
@@ -155,7 +169,7 @@ The **[!UICONTROL Action overview]** table serves as a comprehensive dashboard, 
 
 * **[!UICONTROL Estimated CTR]** (Click-through rate): Calculated as estimated clicks relative to the total number of delivered messages.
 
-* **[!UICONTROL Delivered]**:  Number of actions successfully sent, in relation to the total number of sent actions.
+* **[!UICONTROL Delivered]**: Number of actions successfully sent, in relation to the total number of sent actions.
 
 +++
 
@@ -163,13 +177,13 @@ The **[!UICONTROL Action overview]** table serves as a comprehensive dashboard, 
 
 ### Performance over time {#event-overtime}
 
-![](assets/cja-journey-performance-event.png)
+![Performance Over Time line chart of profiles qualifying for journey events](assets/cja-journey-performance-event.png)
 
 The **[!UICONTROL Performance over time]** graph enables you to identify and analyze the number of profiles that qualify as target profiles for your events. This powerful tool helps you track trends and patterns over time, providing valuable insights for optimizing your event strategies.
 
 ### Event overview {#event-overview}
 
-![](assets/cja-journey-events-overview.png)
+![Events Overview table of profiles qualifying for each journey event](assets/cja-journey-events-overview.png)
 
 The **[!UICONTROL Event overview]** table shows how many profiles meet your event criteria over time. This tool helps you identify patterns in qualification rates to refine your event strategy.
 
@@ -181,7 +195,7 @@ The **[!UICONTROL Event overview]** table shows how many profiles meet your even
 
 ## Targeting overview {#targeting}
 
-![](assets/cja-journey-targeting-overview.png)
+![Targeting Overview table with engagement metrics for each targeting rule](assets/cja-journey-targeting-overview.png)
 
 If you set up **[!UICONTROL Targeting rules]** for your content, the **[!UICONTROL Targeting overview]** table provides a detailed view of key engagement metrics, showing how the targeted profiles for each rule interacted with your content.
 
@@ -196,3 +210,5 @@ If you set up **[!UICONTROL Targeting rules]** for your content, the **[!UICONTR
 * **[!UICONTROL Unique click rate]**: Percentage of targeted profiles who clicked at least once.
 
 +++
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-journey-global-report-cja.md}}

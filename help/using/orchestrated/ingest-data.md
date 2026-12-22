@@ -80,7 +80,7 @@ The following Dources are supported for use with Orchestrated campaigns:
 
 ## Guidelines for relational Schema data hygiene {#cdc}
 
-For datasets enabled with **[!UICONTROL Change data capture]**, all data changes including deletions, are automatically mirrored from the source system into Adobe Experience Platform.
+For datasets enabled with **[!UICONTROL Change data capture]**, all data changes including deletions, are automatically mirrored from the source system into Adobe Experience Platform. You cannot enable **[!UICONTROL Change data capture]** on a dataset that already contains ingested data.
 
 Since Adobe Journey Optimizer Campaigns require all onboarded datasets to be enabled with **[!UICONTROL Change data capture]**, it is the customer's responsibility to manage deletions at the source. Any record deleted from the source system will automatically be removed from the corresponding dataset in Adobe Experience Platform.
 
@@ -106,15 +106,15 @@ This example demonstrates how to configure a data flow that ingests structured d
 
 1. Choose your source depending on the [Supported Sources for Orchestrated campaigns](#supported).
 
-    ![](assets/admin_sources_1.png)
+    ![Sources catalog with the Add data button on the Amazon S3 card](assets/admin_sources_1.png)
 
 1. Connect your Cloud Storage or Google Cloud Storage account if you chose cloud based sources.
 
-    ![](assets/admin_sources_2.png)
+    ![Connect Amazon S3 account step of the Add data workflow](assets/admin_sources_2.png)
 
 1. Choose the data to ingest into Adobe Experience Platform.
 
-    ![](assets/S3_config_1.png)
+    ![Select data step of the Add data workflow with a data preview](assets/S3_config_1.png)
 
 1. From the **[!UICONTROL Dataset details]** page, check **[!UICONTROL Enable Change data capture]** to display only datasets that are mapped to relational schemas and include both a primary key and a version descriptor. 
 
@@ -124,11 +124,11 @@ This example demonstrates how to configure a data flow that ingests structured d
     >
     > For **file-based sources only**, each row in the data file must include a `_change_request_type` column with values `u` (upsert) or `d` (delete). Without this column, the system will not recognize the data as supporting change tracking, and the Orchestrated campaign toggle will not appear, preventing the dataset from being selected for targeting.
 
-    ![](assets/S3_config_6.png)
+    ![Enable change data capture toggle in the Dataflow detail step of Add data](assets/S3_config_6.png)
 
 1. Select your previously created Dataset and click **[!UICONTROL Next]**.
 
-    ![](assets/S3_config_3.png)
+    ![Target dataset selection in the Dataflow detail step of Add data](assets/S3_config_3.png)
 
 1. If you are using a file-based sources only, from the **[!UICONTROL Select data]** window, upload your local files and preview their structure and contents.
 
@@ -138,7 +138,7 @@ This example demonstrates how to configure a data flow that ingests structured d
 
     Click **[!UICONTROL Next]** once done.
 
-    ![](assets/S3_config_4.png)
+    ![Mapping step of Add data with source fields mapped to target dataset fields](assets/S3_config_4.png)
 
 1. Configure the data flow **[!UICONTROL Schedule]** based on your desired frequency.
 
@@ -146,5 +146,6 @@ This example demonstrates how to configure a data flow that ingests structured d
 
 1. From the **[!UICONTROL Connections]** menu, select **[!UICONTROL Sources]** and access the **[!UICONTROL Data Flows]** tab to track flow execution, review ingested records, and troubleshoot any errors.
 
-    ![](assets/S3_config_5.png)
+    ![Dataflows tab in Sources for tracking dataflow execution](assets/S3_config_5.png)
 
+{{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-ingest-data.md}}

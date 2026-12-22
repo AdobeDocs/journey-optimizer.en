@@ -8,7 +8,7 @@ topic: Content Management, Artificial Intelligence
 role: User
 level: Beginner
 exl-id: 9dd3970c-cf24-424c-b734-f30571374942
-TQID: https://experienceleague.adobe.com/-XlVD0y5JOVf04u8AolPd3c5MQmt9h39gC-aulCjp6c
+TQID: 'https://experienceleague.adobe.com/-XlVD0y5JOVf04u8AolPd3c5MQmt9h39gC-aulCjp6c'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -24,6 +24,8 @@ subfeature_v2:
     internal-label: Publish
   - id: d6e0d39b-5df3-4c72-8263-fd834397ee97
     internal-label: AI content generation
+  - id: f659587f-8bf8-5d99-be43-652c46ebaa44
+    internal-label: Content Assistant
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -46,18 +48,18 @@ topic_v2:
 
 >[!BEGINSHADEBOX]
 
-**On this page:** Learn how to generate, refine, and finalize on-brand text content with Generate Content for email, web, landing page, push notification, and SMS channels in Adobe Journey Optimizer.
+**On this page:** Learn how to generate, refine, and finalize on-brand text content with Generate Content for email, web, landing page, push notification, and mobile channels in Adobe Journey Optimizer.
 
 >[!ENDSHADEBOX]
 
 >[!IMPORTANT]
 >
->Before starting using this capability, read out related [Guardrails and Limitations](gs-generative.md#generative-guardrails).
-></br>
+>Before you start using this capability, read the related [Guardrails and Limitations](gs-generative.md#generative-guardrails).
+><br/>
 >
 >You must agree to a [user agreement](https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html) before you can use Generate Content in Journey Optimizer. For more information, contact your Adobe representative.
 
-Use AI to generate engaging text content that resonates with your audience. Whether you need to enhance email copy, create compelling web content, craft persuasive landing page text, write push notification messages, or compose SMS messages, Generate Content helps you deliver impactful text.
+Use AI to generate engaging text content that resonates with your audience. Whether you need to enhance email copy, create compelling web content, craft persuasive landing page text, write push notification messages, or compose mobile messages, Generate Content helps you deliver impactful text.
 
 ## For Email and Web Channels {#email-web-channels}
 
@@ -143,26 +145,26 @@ Learn how to review the generated text, make refinements, and apply personalizat
 
 1. Review and activate your content:
    * **Email**: When you have defined your content, audience and schedule, you are ready to prepare your email campaign. [Learn more](../campaigns/review-activate-campaign.md)
-   * **Web**: Once you defined your web campaign settings and edited your content as desired, you can review and activate your web campaign. [Learn more](../web/create-web.md#activate-web-campaign)
+   * **Web**: Once you have defined your web campaign settings and edited your content as desired, you can review and activate your web campaign. [Learn more](../web/create-web.md#activate-web-campaign)
    * **Landing Page**: Once your landing page is ready, you can publish it to make it available for use in a message. [Learn more](../landing-pages/create-lp.md#publish-landing-page)
 
 ## For mobile channels {#mobile-channels}
 
-Generate Content can generate compelling text content for your push notifications and SMS messages, helping you create engaging mobile communications that resonate with your audience across all mobile touchpoints.
+Generate Content can generate compelling text content for your push notifications and mobile messages, helping you create engaging mobile communications that resonate with your audience across all mobile touchpoints.
 
 ### Access and configure {#mobile-access-configure}
 
-Before you begin generating text with Generate Content for mobile channels, you must set up your campaign and access Generate Content. The access method varies slightly between push notifications and SMS messages.
+Before you begin generating text with Generate Content for mobile channels, you must set up your campaign and access Generate Content. The access method varies slightly between push notifications and mobile messages.
 
 1. Create and configure your mobile campaign:
    * **Push notifications**: After creating and configuring your push notification campaign, click **[!UICONTROL Edit content]**. [Learn more](../push/create-push.md)
-   * **SMS**: After creating and configuring your SMS campaign, click **[!UICONTROL Edit content]**. [Learn more](../mobile/create-mobile-message.md)
+   * **Mobile message**: After creating and configuring your mobile campaign, click **[!UICONTROL Edit content]**. [Learn more](../mobile/create-mobile-message.md)
 
 1. Fill in the **[!UICONTROL Basic details]** for your campaign. Once done, click **[!UICONTROL Edit content]**.
 
 1. Personalize your message as needed:
    * **Push notifications**: [Learn more](../push/design-push.md)
-   * **SMS**: [Learn more](../mobile/create-mobile-message.md)
+   * **Mobile message**: [Learn more](../mobile/create-mobile-message.md)
 
 1. Access the **[!UICONTROL Show Generate Content]** menu.
    
@@ -233,3 +235,15 @@ After generating text variations for your mobile messages, you can fine-tune the
 1. Insert personalization fields to customize your content based on profiles data. Then, use either simulation method to control the rendering and check personalization settings: click **[!UICONTROL Simulate content]** to test content variations with sample input data or AI auto-generation, or click **[!UICONTROL Simulate content]**, then select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown to preview with test profiles. [Learn more](../content-management/preview-test.md)
 
 When you have defined your content, audience and schedule, you are ready to prepare your mobile campaign. [Learn more](../campaigns/review-activate-campaign.md)
+
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also generate and revise marketing copy with the **Generate Content** and **Revise and Regenerate Content** skill.
+
+Try this prompt: *Write three subject-line options and preview text for our spring promotion email.*
+
+[Explore Coworker skills for content management](content-management-coworker-skills.md#ce-channel-content)
+
+>[!ENDSHADEBOX]
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-generative-text.md}}

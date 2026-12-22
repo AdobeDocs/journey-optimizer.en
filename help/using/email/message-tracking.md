@@ -9,7 +9,7 @@ role: User
 level: Beginner, Intermediate
 keywords: links, tracking, monitor, email
 exl-id: 689e630a-00ca-4893-8bf5-6d1ec60c52e7
-TQID: https://experienceleague.adobe.com/mY-h-cTs9mlZH5XJNS9Yv3pxGVoRn-pBTHAh8TlBi8I
+TQID: 'https://experienceleague.adobe.com/mY-h-cTs9mlZH5XJNS9Yv3pxGVoRn-pBTHAh8TlBi8I'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -20,9 +20,15 @@ feature_v2:
     internal-label: Content management
   - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
     internal-label: Track and monitor
+  - id: d998adac-2f81-400b-a669-d07bb196e4eb
+    internal-label: Journeys
 subfeature_v2:
   - id: d145add9-d5b9-481b-aa8a-e15e6bb7f813
     internal-label: Performance monitoring
+  - id: ee5bb250-0884-4d71-86eb-d8489e8bcadd
+    internal-label: Email design
+  - id: 9bb4b199-a2fd-5580-9021-eafbab678ff5
+    internal-label: Monitoring
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -55,7 +61,7 @@ Use [!DNL Journey Optimizer] to add links to your content and track the messages
 
 >[!NOTE]
 >
->When links are included in your content, they expire **25 months** after the message is sent, except links to a mirror page, which expire after **90 days**. Once that delay elapses, the links are no longer available.
+>When links are included in your content, they expire **761 days** (about 25 months) after the journey or campaign is published or activated, not after the message is sent. Links to a mirror page expire after **90 days**. Once a link expires, it cannot be restored. [Learn more](#link-expiration-best-practices)
 
 ## Enable tracking {#enable-tracking}
 
@@ -65,11 +71,11 @@ You can enable tracking at the email message level by checking the **[!UICONTROL
 
 >[!TAB Enable tracking in a journey]
 
-![](assets/message-tracking-journey.png)
+![Tracking options in the Email action pane of a journey](assets/message-tracking-journey.png)
 
 >[!TAB Enable tracking in a campaign]
 
-![](assets/message-tracking-campaign.png)
+![Action tracking section in the campaign Action screen](assets/message-tracking-campaign.png)
 
 >[!ENDTABS]
 
@@ -107,7 +113,7 @@ To insert links into your email content, follow the steps below:
 
 1. Select an element (text or image) and click **[!UICONTROL Insert link]** from the contextual toolbar.
 
-    ![](assets/message-tracking-insert-link.png)
+    ![Insert link popup on a button in the Email Designer](assets/message-tracking-insert-link.png)
 
 1. Choose the type of link you want to create:
 
@@ -139,23 +145,37 @@ To insert links into your email content, follow the steps below:
     >
     >When tracked links or appended URL tracking parameters are used, leaving unsupported characters unencoded may lead to incorrect downstream URL handling after redirect. Encode any unsupported characters to help preserve the full destination URL.
 
+    If a link in the HTML is malformed, tracking cannot be added to it. Correct the link in the HTML and save again.
+
+    >[!NOTE]
+    >
+    >Tracking cannot be added to an `href` inside an MSO or VML conditional comment, for example on a `v:roundrect` element. In custom code, place the `<a href>` outside the conditional comment so that it wraps both branches.
+
 1. You can personalize your links. [Learn more](url-personalization.md)
 
 1. Save your changes.
 
 1. Once the link is created, you can still modify it from the **[!UICONTROL Settings]** and **[!UICONTROL Styles]** panes on the right.
 
-    ![](assets/message-tracking-link-settings.png)
+    ![Link settings in the Settings pane of a button in the Email Designer](assets/message-tracking-link-settings.png)
 
 >[!NOTE]
 >
 >Marketing-type email messages must include an [opt-out link](../privacy/opt-out.md#opt-out-decision-management), which is not required for transactional messages. The message category (**[!UICONTROL Marketing]** or **[!UICONTROL Transactional]**) is defined in the [channel configuration](email-settings.md#email-type) when creating the message.
 
-Once the message is sent, the retention period for a link is **25 months**. After that delay, the link is no longer available.
+The retention period for a link starts when the journey or campaign is published, not when the message is sent. See the note at the top of this page.
 
 >[!CAUTION]
 >
 >When both the **label** and **URL** of a button are made editable in a [customizable fragment](../content-management/customizable-fragments.md), tracking reports show the URL instead of the button label.
+
+### Best practices for link expiration {#link-expiration-best-practices}
+
+The expiration delay starts at publication, for both journeys and campaigns. Follow these guidelines to keep your links working:
+
+* Publish or activate your journey or campaign close to the time you start sending. The longer you wait between publication and sending, the less time the links have left. A message sent late in the 761-day period contains links that stop working shortly after delivery.
+* For long-running journeys and recurring campaigns, republish before the 761-day delay elapses so that messages sent afterwards contain newly registered links.
+* Do not rely on links in messages that were already delivered. Their links keep their original expiration date, even if you republish.
 
 ## Link to a mirror page {#mirror-page}
 
@@ -165,19 +185,21 @@ The mirror page generated by Adobe Journey Optimizer contains all personalizatio
 
 To add a link to a mirror page in your email, [insert a link](#insert-links) and select **[!UICONTROL Mirror page]** as the type of link.
 
-![](assets/message-tracking-mirror-page.png)
+![Mirror page link type selected for a button in the Email Designer](assets/message-tracking-mirror-page.png)
 
 The mirror page is automatically created. Once the email is sent, when the recipients click the mirror page link, the content of the email is displayed in their default web browser.
 
 The retention period for a mirror page is **90 days**. After that delay, the mirror page is no longer available.
 
-The mirror page URL is not currently available as a documented field in an Adobe Experience Platform dataset, and [!DNL Journey Optimizer] does not provide a public API to retrieve it using a delivery ID, message ID, message execution ID, or recipient identity. If you need to review or retain the content sent to a recipient, use [Message export](../configuration/message-export.md) or [BCC archiving](../configuration/archiving-support.md#bcc-email) instead.
+The mirror page URL is not currently available as a documented field in an Adobe Experience Platform dataset, and [!DNL Journey Optimizer] does not provide a public API to retrieve it using a delivery ID, message ID, message execution ID, or recipient identity. If you need to review or retain the content sent to a recipient, use [Message export](../configuration/message-export.md) or [BCC archiving](../configuration/archiving-support.md#enable-bcc) instead.
 
 >[!CAUTION]
 >
->* Mirror pages links are auto-generated and cannot be edited. They contain all the encrypted personalized data that is required to render the original email. As a result, using personalized attributes with large values may generate lengthy mirror pages URLs, which can prevent the link from working in web browsers that have a maximum URLs length.
+>* Mirror page links are auto-generated and cannot be edited. They contain all the encrypted personalized data that is required to render the original email. As a result, using personalized attributes with large values may generate lengthy mirror page URLs, which can prevent the link from working in web browsers that have a maximum URLs length.
 >
 >* When creating emails that rely heavily on runtime personalization (e.g., `#each` loops, nested objects, large payload data), mirror page URLs can become excessively large, particularly in API-triggered campaigns that use extensive contextual data from payloads. This can cause HTTP errors (404, 422, 502) in browsers or mail clients. Adobe recommends limiting the breadth and depth of dynamic fields, reducing reliance on complex fragments, and flattening personalization structures to prevent link failures.
+>
+>* In Outlook desktop, a long mirror page link can be truncated and stop working. The link works from Outlook on the web. To shorten the link, reduce the number of personalized attributes used in the email.
 >
 >* In the [proof](../content-management/proofs.md) sent to the test profiles, including proofs sent from journey [Simulation](../building-journeys/simulate-journey.md), the link to the mirror page is not active. It is only active in the final messages.
 
@@ -191,7 +213,7 @@ You can use [!DNL Decisioning] to personalize and optimize your email content, l
 
 ## Customize link appearance and target {#adjust-links}
 
-You can make adjustments to your links such as underlining them, change their color, or select their target.  These changes are set in the **[!UICONTROL Settings]** and **[!UICONTROL Styles]** panes on the right section of the content editor.
+You can make adjustments to your links such as underlining them, changing their color, or selecting their target. These changes are set in the **[!UICONTROL Settings]** and **[!UICONTROL Styles]** panes on the right section of the content editor.
 
 ### Target {#link-target}
 
@@ -209,7 +231,7 @@ To define the target of a link, follow these steps:
     * **[!UICONTROL Parent]**: opens the link in the parent frame.
     * **[!UICONTROL Top]**: opens the link in the full body of the window.
 
-   ![](assets/link_2.png)
+   ![Target options list in the link settings of the Email Designer](assets/link_2.png)
 
 1. Save your changes.
 
@@ -218,13 +240,13 @@ To define the target of a link, follow these steps:
 
 Check the **[!UICONTROL Underline link]** option to underline the label of your link.
 
-![](assets/link_1.png)
+![Underline link option in the link settings of a text component](assets/link_1.png)
 
 ### Link color {#link-color}
 
 To change the color of your link, click on **[!UICONTROL Link color]** from the **[!UICONTROL Styles]** tab.
 
-![](assets/link_3.png)
+![Link color option in the Styles tab of a text component](assets/link_3.png)
 
 
 ## Manage tracking {#manage-tracking}
@@ -239,13 +261,13 @@ The [Email Designer](content-from-scratch.md) allows you to manage the tracked U
 
 1. You can modify the **[!UICONTROL Tracking Type]** if needed:
 
-   ![](assets/message-tracking-edit-a-link.png)
+   ![Tracking Type settings for a link in the Links pane](assets/message-tracking-edit-a-link.png)
 
     For each tracked URL, you can set the tracking mode to one of these values:
 
     * **[!UICONTROL Tracked]**: Activates tracking on this URL.
     * **[!UICONTROL Opt out]**: Considers this URL as an opt-out or unsubscription URL.
-    * **[!UICONTROL Mirror page]**: Considers this URL is a mirror page URL.
+    * **[!UICONTROL Mirror page]**: Considers this URL as a mirror page URL.
     * **[!UICONTROL Never]**: Never activates tracking of this URL. 
 
 Reporting on openings and clicks is available in the [Live report](../reports/live-report.md) and in the [Customer Journey Analytics report](../reports/report-gs-cja.md).

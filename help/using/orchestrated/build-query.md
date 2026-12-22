@@ -51,17 +51,17 @@ To add conditions in your query, follow these steps:
 
     You can also start your query using a predefined filter. To do so, click the **[!UICONTROL Select or save filter]** button and choose **[!UICONTROL Select predefined filter]**. For more details, see [Work with predefined filters](predefined-filters.md).
 
-    ![image showing the rule builder](assets/rule-builder-add.png)
+    ![Add condition button in the rule builder of the Edit audience screen](assets/rule-builder-add.png)
 
 1. Identify the attribute from the dabatase to use as criteria for your condition. The "i" icon next to an attribute provides information on the table where it is store and its data type.
 
-    ![image showing the selection of an attribute](assets/rule-builder-select-attribute.png)
+    ![Select attribute dialog with the attributes of the Recipients table](assets/rule-builder-select-attribute.png)
 
     >[!NOTE]
     >
     >The **Edit expression** button allows you to use the expression editor to manually define an expression using fields from the database and helper functions. [Learn how to edit expressions](../orchestrated/edit-expressions.md)
 
-1. Click the ![image showing the More actions button](assets/do-not-localize/rule-builder-icon-more.svg) button next to an attribute to access these addititional options:
+1. Click the ![More actions](assets/do-not-localize/rule-builder-icon-more.svg) button next to an attribute to access these addititional options:
 
     +++ Distribution of values
 
@@ -71,9 +71,9 @@ To add conditions in your query, follow these steps:
 
     To build your condition faster, select a value and click **[!UICONTROL Select attribute and value]** to populate the attribute and value in the current condition.
 
-    You can also copy a value on your clipboard using the ![image showing the expression editor icon](assets/do-not-localize/activity-copy.svg) icon, for example to paste it into the expression editor.
+    You can also copy a value on your clipboard using the ![Copy value](assets/do-not-localize/activity-copy.svg) icon, for example to paste it into the expression editor.
 
-    ![image showing the Distribution of values interface](assets/rule-builder-distribution-values.png)
+    ![Distribution of values dialog for the Product attribute](assets/rule-builder-distribution-values.png)
 
     +++
 
@@ -83,7 +83,7 @@ To add conditions in your query, follow these steps:
 
     To access attributes you have favorited, use the **[!UICONTROL Favorites and recents]** menu. Favorite attributes appear first, followed by recently used ones, making it easy to locate the required attributes. To remove an attribute from favorites, select the star icon again.
 
-    ![image showing the favorites interface](assets/rule-builder-favorites.png)
+    ![Favorites and recents list in the Select attribute dialog](assets/rule-builder-favorites.png)
 
     +++
 
@@ -91,7 +91,7 @@ To add conditions in your query, follow these steps:
 
 1. A properties pane displays, where you can configure the desired value for the attribute.
 
-    ![image showing the rule builder with a condition added](assets/rule-builder-condition.png)
+    ![Custom condition properties pane in the rule builder](assets/rule-builder-condition.png)
 
 1. Select the **[!UICONTROL Operator]** to apply from the drop-down list. Various operators are available for use. Operators available in the drop-down list depend on the attribute's data type.
 
@@ -118,13 +118,13 @@ To add conditions in your query, follow these steps:
 
     +++
 
-1. In the **Value** field, define the expected value. You can also use the expression editor to manually define an expression using fields from the database and helper functions. To do this, click the ![image showing the expression editor icon](assets/do-not-localize/rule-builder-icon-editor.svg) icon. [Learn how to edit expressions](../orchestrated/edit-expressions.md)
+1. In the **Value** field, define the expected value. You can also use the expression editor to manually define an expression using fields from the database and helper functions. To do this, click the ![Expression editor](assets/do-not-localize/rule-builder-icon-editor.svg) icon. [Learn how to edit expressions](../orchestrated/edit-expressions.md)
 
     For date-type attributes, predefined values are available using the **[!UICONTROL Presets]** option.
 
     +++See example
     
-    ![image showing the preset option](assets/rule-builder-attribute-preset.png) 
+    ![Presets option for a date attribute in the Custom condition pane](assets/rule-builder-attribute-preset.png) 
 
     +++
 
@@ -144,15 +144,15 @@ Here, the query is targeting brands whose label is "running".
 
 1. Navigate inside the **Brand** table and select the **Label** attribute.
 
-    ![Screenshot of the Brand table](assets/rule-builder-1-1-attribute.png)
+    ![Label attribute of the Brand table in the Select attribute dialog](assets/rule-builder-1-1-attribute.png)
 
 1. Define the expected value for the attribute.
 
-    ![Screenshot of the Brand table](assets/rule-builder-1-1-attribute-value.png)
+    ![Value field in the Custom condition pane for the label attribute](assets/rule-builder-1-1-attribute-value.png)
 
 Here is a query sample where a table link has been selected directly. Available values for this table must be selected from a dedicated picker.
 
-![Screenshot of the Brand table](assets/rule-builder-1-1-attribute-table.png)
+![Value picker button for the Brand table link in the Custom condition pane](assets/rule-builder-1-1-attribute-table.png)
 
 +++ 
 
@@ -170,11 +170,11 @@ For a **1-N link**, you can define conditions in two ways:
 
     1. Clic **[!UICONTROL Add condition]** to define the sub-conditions to apply to the selected table.
 
-        ![Screenshot of the Purchase table](assets/rule-builder-1-n-purchase.png)
+        ![Purchases table condition with the Exist such as operator](assets/rule-builder-1-n-purchase.png)
 
     1. Add sub-conditions to suit your needs.
 
-        ![Screenshot of the Purchase table](assets/rule-builder-1-n-collection.png)
+        ![Sub-conditions added to the Purchases table condition](assets/rule-builder-1-n-collection.png)
 
     +++
 
@@ -182,7 +182,7 @@ For a **1-N link**, you can define conditions in two ways:
 
     Journey Optimizer provides three options for defining the condition.
 
-    ![Screenshot showing the collection condition options](assets/rule-builder-collection.png)
+    ![Collection condition options in the Custom condition pane](assets/rule-builder-collection.png)
 
     * **Default**: The recommended option for most use cases. It automatically creates an `exists such as` condition for the collection. This is equivalent to selecting the collection directly with the method described above and produces the same result. For example, selecting the **[!UICONTROL Price]** attribute from **[!UICONTROL Purchases]** creates a **[!UICONTROL Purchases exists such as]** condition. You can then set the operator and value, such as **[!UICONTROL equal to]** `0`.
 
@@ -224,13 +224,13 @@ Depending on your needs, you may need to create intermediate groups of component
 
 * To group two existing conditions, select one of the two conditions and click the ![Move up selection icon](assets/do-not-localize/rule-builder-icon-up.svg) or ![Move down selection icon](assets/do-not-localize/rule-builder-icon-down.svg) button to group it with the condition above or below.
 
-* To group an existing condition with a new one, select the condition, click the ![image showing the More actions button](assets/do-not-localize/rule-builder-icon-more.svg) button and select **[!UICONTROL Add group]**. Select the new attribute to add to the group then confirm.
+* To group an existing condition with a new one, select the condition, click the ![More actions](assets/do-not-localize/rule-builder-icon-more.svg) button and select **[!UICONTROL Add group]**. Select the new attribute to add to the group then confirm.
 
-    ![](assets/rule-builder-edit-groups.png)
+    ![More actions menu with the Add group option in the rule builder](assets/rule-builder-edit-groups.png)
 
 In the example below, we have created an intermediate group to target customers who purchased either the BrewMaster or VanillaVelvet product.
 
-![](assets/rule-builder-groups.png)
+![Rule builder with an intermediate group targeting either of two products](assets/rule-builder-groups.png)
 
 ## Check and validate your query
 
@@ -253,3 +253,5 @@ When your rule is ready, click the **[!UICONTROL Confirm]** button in the to sav
 >[!IMPORTANT]
 >
 >Selecting a predefined filter from the Rule properties pane replaces the rule that has been built in the canvas with the selected filter.
+
+{{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-build-query.md}}

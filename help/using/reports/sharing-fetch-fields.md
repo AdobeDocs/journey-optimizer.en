@@ -8,13 +8,17 @@ topic: Content Management
 role: Developer, Admin
 level: Experienced
 exl-id: 948fe843-47cf-4b20-976a-48069eb9cf5c
-TQID: https://experienceleague.adobe.com/obaiLWD6yq0dZ5ZhE69q-iLHzI99ll7XJnMNlOpJp1A
+TQID: 'https://experienceleague.adobe.com/obaiLWD6yq0dZ5ZhE69q-iLHzI99ll7XJnMNlOpJp1A'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
     internal-label: Track and monitor
+  - id: d998adac-2f81-400b-a669-d07bb196e4eb
+    internal-label: Journeys
+  - id: a9f73820-6899-47c2-a597-3fec28ab756a
+    internal-label: Reporting
 subfeature_v2:
   - id: d145add9-d5b9-481b-aa8a-e15e6bb7f813
     internal-label: Performance monitoring
@@ -27,6 +31,9 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
@@ -41,7 +48,7 @@ topic_v2:
 
 This field group will be shared by the journeyStepEvent and journeyStepProfileEvent.
 
-During a step processing, we can have N data fetch on field groups.
+During a step processing, we can have N data fetches on field groups.
 
 ## fetchTotalTime {#fetchtotaltime-field}
 
@@ -81,7 +88,7 @@ Type: string
 
 ## fetchOriginError {#fetchoriginerror-field}
   
-A timeout can occur, in two cases:
+A timeout can occur in two cases:
 
 * at the first attempt the action is executed. In this case, the execution is not finished, so there is no underlying error
 * on a retry: in this case, the actionExecOrigError/actionExecOrigErrorCode describes the error encountered on the attempt before the retry.
@@ -101,7 +108,7 @@ Type: string
 
 ## fetchOriginErrorCode {#fetchoriginerrorcode-field}
 
-The Error code provided by the system [!DNL Journey Optimizer] is querying. For example it can be a 404, 500, etc.
+The error code provided by the system [!DNL Journey Optimizer] is querying. For example, it can be a 404, 500, etc.
 
 Type: string
   
@@ -125,7 +132,7 @@ Type: long
 
 ## fetchCustomTotalTime {#fetchcustomtotaltime-field}
 
-Amount of time to fetch the custom data in millis. Remark: this amount of time is computed from the time the engine sends the enrichment event to the enrichment service and receives the response
+Amount of time to fetch the custom data in millis. Remark: this amount of time is computed from the time the engine sends the enrichment event to the enrichment service and receives the response.
 
 Type: long
 
@@ -134,3 +141,5 @@ Type: long
 How many times the custom data is fetched from external systems.
 
 Type: long
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-sharing-fetch-fields.md}}

@@ -8,13 +8,15 @@ topic: Content Management
 role: User
 level: Beginner
 exl-id: dc1bddaf-968f-405d-b8cc-b9443a838fa6
-TQID: https://experienceleague.adobe.com/fsaAAzI8lWdm37orBCXNoPFiY6tKBJ4q-N3-mpWlue8
+TQID: 'https://experienceleague.adobe.com/fsaAAzI8lWdm37orBCXNoPFiY6tKBJ4q-N3-mpWlue8'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: d0a62d3c-b79e-47e4-929e-40ef3cffa037
     internal-label: Communication channels
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
 subfeature_v2:
   - id: e09fc1e6-407c-418f-adc5-e2ffe8b8986e
     internal-label: LINE channel
@@ -39,34 +41,39 @@ Use [!DNL Journey Optimizer] to send LINE messages to your customers on their LI
 
 LINE messages can be created and sent in a journey or in a campaign:
 
-* In a **Journey**. Create a journey, add an LINE activity, and define basic settings, then browse to the **[!UICONTROL Actions: LINE]** right pane to create the content for the LINE message. Learn how to create a journey in [this page](../building-journeys/journey-gs.md).
+* In a **Journey**. Create a journey, add an Action activity, select LINE as the action type, and define basic settings, then browse to the **[!UICONTROL Actions: LINE]** right pane to create the content for the LINE message. Learn how to create a journey in [this page](../building-journeys/journey-gs.md).
 
-* In a **Campaign**. Create a campaign, select LINE as your action and define basic settings, then edit the message content to define the LINE message to send. Learn how to create [an action campaign](../campaigns/campaign-action.md#action-campaign-action) | [an API-triggered campaign](../campaigns/api-triggered-campaigns.md) | [an orchestrated campaign](../orchestrated/create-orchestrated-campaign.md#create)
+* In a **Campaign**. Create a campaign, select LINE as your action and define basic settings, then edit the message content to define the LINE message to send. Learn how to create [an action campaign](../campaigns/campaign-action.md#action-campaign-action) | [an orchestrated campaign](../orchestrated/create-orchestrated-campaign.md#create)
+
+LINE is available in journeys, in action campaigns (Marketing), and in Orchestrated campaigns. For the full list of channels by journey and campaign type, refer to [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
 
 Before creating your LINE message, configure your LINE channel with Journey Optimizer. [Learn more](line-configuration.md).
 
 <table style="table-layout:fixed"><tr style="border: 0;">
 <td>
 <a href="create-line.md">
-<img alt="Lead" src="../assets/do-not-localize/sms-create.jpeg">
+<img alt="Create" src="../assets/do-not-localize/sms-create.jpeg">
 </a>
-<div><a href="create-line.md"><strong>Create your LINE message</strong>
+<div><a href="create-line.md"><strong>Create your LINE message</strong></a>
 </div>
 </td>
 <td>
 <a href="send-line.md">
-<img alt="Infrequent" src="../assets/do-not-localize/sms-sending.jpg">
+<img alt="Send" src="../assets/do-not-localize/sms-sending.jpg">
 </a>
 <div>
 <a href="send-line.md"><strong>Send a LINE message</strong></a>
 </div>
-<p></td>
+</td>
 <td>
 <a href="line-configuration.md">
-<img alt="Infrequent" src="../assets/do-not-localize/inapp-config.jpg">
+<img alt="Configure" src="../assets/do-not-localize/inapp-config.jpg">
+</a>
 <div>
 <a href="line-configuration.md"><strong>Configure LINE channel</strong>
 </a>
 </div>
 </td>
 </tr></table>
+
+{{$include /help/_includes/do-not-localize/line/ai-augmented-get-started-line.md}}

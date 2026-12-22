@@ -56,7 +56,7 @@ By periodically exporting your data, you can ensure that you have a complete and
 
 You can export datasets to 6 cloud storage destinations which are accessible from the **[!UICONTROL Destinations]** menu, in the **[!UICONTROL Catalog]** tab.
 
-![](assets/dataset-export-setup.png)
+![Cloud storage destinations in the Destinations Catalog tab](assets/dataset-export-setup.png)
 
 Detailed information on each destination is available in Adobe Experience Platform documentation:
 
@@ -82,7 +82,7 @@ To export datasets, you need the [access control permissions](https://experience
 
 The main steps to export a dataset to a cloud storage location are as follows:
 
-![](assets/dataset-export-process.png)
+![Five-step process for exporting datasets to a cloud storage destination](assets/dataset-export-process.png)
 
 Detailed information on each step is available in [Adobe Experience Platform documentation](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/export-datasets.html){target="_blank"}.
 
@@ -102,7 +102,7 @@ Detailed information on each step is available in [Adobe Experience Platform doc
 
     <!--![](assets/dataset-export-dataset-selection.png)-->
 
-1. **Schedule the export** of your dataset. Specify when the export should start and at which frequency it should occur.
+1. **Schedule the export** of your dataset. Specify when the export should start and at which frequency it should occur. [Learn how to schedule a dataset export](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/export-datasets.html#scheduling){target="_blank"}
 
     <!--![](assets/dataset-export-schedule.png)-->
 
@@ -114,18 +114,19 @@ Once the export is complete, the content of your dataset is deposited on your cl
 
 ## Available datasets for exporting {#datasets}
 
-Understand from the table below which Journey Optimizer datasets you can export.
+Understand from the table below which Journey Optimizer datasets you can export. For the fields of each schema, see the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}.
 
 |Dataset|Description|
 | ------- | ------- |
+| AJO Channel Tracking Event Dataset | Captures inbound WhatsApp interactions, including responses, reactions, quick replies, and Flow template submissions. |
 | AJO Classification Dataset | Dataset for ingesting email and push application feedback events from Journey Optimizer. Created through SDK. |
 | AJO Consent Service Dataset | Stores consent information of a profile. |
-| AJO Email Tracking Experience Event Dataset | Interaction logs for Email channel which is used for reporting and audience creation purposes.  |
-| AJO Entity Dataset | Dataset to store entity metadata for messages sent to the end user.  |
+| AJO Email Tracking Experience Event Dataset | Interaction logs for the Email channel, used for reporting and audience creation purposes. |
+| AJO Entity Dataset | Dataset to store entity metadata for messages sent to the end user. [Learn more](datasets-query-examples.md#entity-dataset) |
 | AJO Inbound Activity Event Dataset | Dataset for Journey Optimizer web & inApp channels for delivery & interaction events. |
 | AJO Interactive Messaging Profile Dataset | Stores profiles created to support API-triggered campaigns |
-| AJO Message Feedback Event Dataset | Message delivery logs. Information on all message delivery from Journey Optimizer for reporting and audience creation purposes. Feedback from Email ISPs on bounces is also recorded in this dataset. This dataset includes events for all channels: Email, SMS/RCS/MMS, Direct Mail, etc. **This dataset uses batch ingestion — expect a data latency of up to 2 hours.**|
-| AJO Message Export Dataset | Stores sent email and SMS message content that has been marked for export. Data is retained for seven calendar days from ingestion. |
+| AJO Message Feedback Event Dataset | Message delivery logs. Information on all message delivery from Journey Optimizer for reporting and audience creation purposes. Feedback from Email ISPs on bounces is also recorded in this dataset. This dataset includes events for all channels: Email, Mobile message, Direct Mail, etc. **This dataset uses batch ingestion — expect a data latency of up to 2 hours.**|
+| AJO Message Export Dataset | Stores sent email and mobile message content that has been marked for export. Data is retained for seven calendar days from ingestion. |
 | AJO Profile Counters Extension | Holds a map of objects containing counter_value and expiryDate, keyed by counter_id |
 | AJO Push Profile Dataset | Stores push tokens of a profile. |
 | AJO Push Tracking Experience Event Dataset | Interaction logs for Push channel which is used for reporting and audience creation purposes. |

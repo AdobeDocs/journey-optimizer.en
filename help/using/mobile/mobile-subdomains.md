@@ -8,7 +8,7 @@ feature: SMS, Channel Configuration
 level: Intermediate
 keywords: SMS, subdomains, configuration
 exl-id: 08a546d1-060c-43e8-9eac-4c38945cc3e1
-TQID: https://experienceleague.adobe.com/8-zVIM8jOX2aNPSs2OWcjtG40u4aKfCHc6aroaaBFyQ
+TQID: 'https://experienceleague.adobe.com/8-zVIM8jOX2aNPSs2OWcjtG40u4aKfCHc6aroaaBFyQ'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -17,6 +17,10 @@ feature_v2:
     internal-label: Communication channels
   - id: d556b755-390a-43f0-be32-a08cf6236126
     internal-label: Configuration
+  - id: 6eb7d9ad-3477-58b3-957a-080ef7738a30
+    internal-label: SMS
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
 subfeature_v2:
   - id: e5329d1b-e590-4e24-a3fb-ef3fe0f2c721
     internal-label: Subdomains
@@ -24,6 +28,8 @@ subfeature_v2:
     internal-label: Channel configurations
   - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
     internal-label: Get started
+  - id: 3c5473a1-8c61-58ed-83fe-e928ccbe0743
+    internal-label: Channel Configuration
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -67,7 +73,7 @@ To be able to shorten URLs added to your SMS/RCS/MMS messages, you must set up t
 
 You can either use a subdomain that is already delegated to Adobe, or configure another subdomain. Learn more about delegating subdomains to Adobe in [this section](../configuration/delegate-subdomain.md).
 
-SMS subdomain configuration is **shared between all environments**. Therefore, any modification to a SMS subdomain also impacts other production sandboxes.
+SMS subdomain configuration is **shared between all environments**. Therefore, any modification to an SMS subdomain also impacts other production sandboxes.
 
 >[!NOTE]
 >
@@ -81,11 +87,11 @@ To use a subdomain that is already delegated to Adobe, follow the steps below.
 
 1. Click **[!UICONTROL Set up subdomain]**.
 
-    ![](assets/sms_set-up-subdomain.png)
+    ![SMS Subdomains page with the Set up subdomain button](assets/sms_set-up-subdomain.png)
 
 1. Select **[!UICONTROL Use delegated subdomain]** from the **[!UICONTROL Configuration type]** section.
 
-    ![](assets/sms_use-delegated-subdomain.png)
+    ![SMS subdomain details with Use delegated subdomain selected](assets/sms_use-delegated-subdomain.png)
 
 1. Enter the prefix that will display in your SMS URL.
 
@@ -97,11 +103,11 @@ To use a subdomain that is already delegated to Adobe, follow the steps below.
 
 1. Select a delegated subdomain from the list.
 
-    You cannot select a subdomain that is already used as SMS subdomain.
+    You cannot select a subdomain that is already used as an SMS subdomain.
     
     <!--Capital letters are not allowed in subdomains. TBC by PM-->
 
-    ![](assets/sms_prefix-and-subdomain.png)
+    ![SMS subdomain details with a prefix and a delegated subdomain](assets/sms_prefix-and-subdomain.png)
 
     <!--Note that you cannot use multiple delegated subdomains of the same parent domain. For example, if 'marketing1.yourcompany.com' is already delegated to Adobe for your SMS messages, you will not be able to use 'marketing2.yourcompany.com'. However, multi-level subdomains being supported for SMS, you may proceed using a subdomain of 'marketing1.yourcompany.com' (such as 'email.marketing1.yourcompany.com'), or a different parent domain.-->
 
@@ -130,11 +136,11 @@ To configure a new subdomain, follow the steps below.
 
 1. Click **[!UICONTROL Set up subdomain]**.
 
-    ![](assets/sms_set-up-subdomain.png)
+    ![SMS Subdomains page with the Set up subdomain button](assets/sms_set-up-subdomain.png)
 
 1. Select **[!UICONTROL Add your own domain]** from the **[!UICONTROL Configuration type]** section.
 
-    ![](assets/sms_add-your-own-subdomain.png)
+    ![SMS subdomain details with Add your own domain selected](assets/sms_add-your-own-subdomain.png)
 
 1. Specify the subdomain to delegate.
 
@@ -152,7 +158,7 @@ To configure a new subdomain, follow the steps below.
 
 1. Make sure that DNS record has been generated into your domain-hosting solution. If everything is configured properly, check the box "I confirm...", then click **[!UICONTROL Submit]**.
 
-    ![](assets/sms_add-your-own-subdomain-confirm.png)
+    ![Create DNS records section with the confirmation checkbox selected](assets/sms_add-your-own-subdomain-confirm.png)
 
     When you configure a new SMS subdomain, it always points to a CNAME record.
 
@@ -178,13 +184,13 @@ Here are some recommended steps and considerations:
 
 ## Undelegate a subdomain {#undelegate-subdomain}
 
-If you wish to undelegate a SMS subdomain, reach out to your Adobe representative with the subdomain you want to undelegate.
+If you wish to undelegate an SMS subdomain, reach out to your Adobe representative with the subdomain you want to undelegate.
 
 If the SMS subdomain points to a CNAME record, you can delete the CNAME DNS record that you created for the SMS subdomain from your hosting solution (but do not delete the original email subdomain if any).
 
 >[!NOTE]
 >
->A SMS subdomain can point to a CNAME record because it was either an [existing subdomain](#sms-use-existing-subdomain) delegated to Adobe using the [CNAME method](../configuration/delegate-subdomain.md#cname-subdomain-setup), or a [new SMS subdomain](#sms-configure-new-subdomain) that you configured.
+>An SMS subdomain can point to a CNAME record because it was either an [existing subdomain](#sms-use-existing-subdomain) delegated to Adobe using the [CNAME method](../configuration/delegate-subdomain.md#cname-subdomain-setup), or a [new SMS subdomain](#sms-configure-new-subdomain) that you configured.
 
 After your request is handled by Adobe, the undelegated domain is no longer displayed on the subdomain inventory page.
 

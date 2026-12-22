@@ -8,13 +8,15 @@ topic: Content Management
 role: User
 level: Intermediate
 exl-id: 69742163-7378-49ab-929e-86213d6e65e3
-TQID: https://experienceleague.adobe.com/m11Vxa3bSvaOHe1kFs5tU9oQS08lzcL0DSPyrABbXBI
+TQID: 'https://experienceleague.adobe.com/m11Vxa3bSvaOHe1kFs5tU9oQS08lzcL0DSPyrABbXBI'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
     internal-label: Track and monitor
+  - id: a9f73820-6899-47c2-a597-3fec28ab756a
+    internal-label: Reporting
 subfeature_v2:
   - id: d145add9-d5b9-481b-aa8a-e15e6bb7f813
     internal-label: Performance monitoring
@@ -55,11 +57,13 @@ The **[!UICONTROL Experimentation]** tab provides key insights into the performa
 
 Note that defining the best performer might take some time. If your experiment is not successful, it will be set to **Inconclusive**.
 
-![](assets/cja-experimentation-1.png)
+Content experiment metrics are not populated for messages sent in test mode.
+
+![Experimentation Summary panel with an Inconclusive experiment result](assets/cja-experimentation-1.png)
 
 ### Experimentation KPIs {#experimentation-kpis}
 
-![](assets/cja-experimentation-kpis.png)
+![KPIs section of the Experimentation campaign report](assets/cja-experimentation-kpis.png)
 
 The **[!UICONTROL Experimentation]** Key Performance Indicators (KPIs) function as an all-encompassing dashboard, delivering an analysis of essential metrics associated with your experimentation. 
 
@@ -73,7 +77,7 @@ The **[!UICONTROL Experimentation]** Key Performance Indicators (KPIs) function 
 
 ### Variant by Success metric {#variant-inbound}
 
-![](assets/cja-experimentation-variants.png)
+![Variant by Success metric table for two experiment variants](assets/cja-experimentation-variants.png)
 
 The **Variant by success metrics** table shows how each variant performs based on the success metric selected when setting up the experiment.
 For a deep-dive in these results and how to interpret them, refer to [this page](../content-management/get-started-experiment.md#interpret-results).
@@ -98,7 +102,9 @@ For a deep-dive in these results and how to interpret them, refer to [this page]
 
 ### Conversion rate for Success metric {#conversion-rate}
 
-![](assets/cja-experimentation-conversion.png)
+![Conversion rate for Success metric graph comparing two variants over time](assets/cja-experimentation-conversion.png)
 
 
 The **[!UICONTROL Confidence interval]** graph shows the range of possible improvement, comparing the baseline with the best-performing treatment for the chosen success metric. [Learn more](../content-management/experiment-calculations.md#adobes-statistical-methodology-any-time-valid-confidence-sequences).
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-campaign-global-report-cja-experimentation.md}}

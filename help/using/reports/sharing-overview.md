@@ -8,13 +8,17 @@ topic: Content Management
 role: Developer, Admin
 level: Experienced
 exl-id: 29d6b881-35a3-4c62-9e7d-d0aeb206ea77
-TQID: https://experienceleague.adobe.com/JnA4LJ-FiCILS42uZZ5hUBUBQLmSn-R0TwUe-eGhCCg
+TQID: 'https://experienceleague.adobe.com/JnA4LJ-FiCILS42uZZ5hUBUBQLmSn-R0TwUe-eGhCCg'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
     internal-label: Track and monitor
+  - id: d998adac-2f81-400b-a669-d07bb196e4eb
+    internal-label: Journeys
+  - id: a9f73820-6899-47c2-a597-3fec28ab756a
+    internal-label: Reporting
 subfeature_v2:
   - id: d145add9-d5b9-481b-aa8a-e15e6bb7f813
     internal-label: Performance monitoring
@@ -27,6 +31,9 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
@@ -47,7 +54,7 @@ In addition to [real-time reports](live-report.md) and built-in [reporting capab
 
 >[!NOTE]
 >
->This feature is activated by default on all instances for journey steps events. You cannot modify or update the schemas and datasets that have been created during provisioning for step events. By default, these schemas and datasets are in read-only mode.
+>This feature is activated by default on all instances for journey step events. You cannot modify or update the schemas and datasets that have been created during provisioning for step events. By default, these schemas and datasets are in read-only mode.
 
 For example, you have set up a journey that sends multiple emails. This capability allows you to combine [!DNL Journey Optimizer] data with downstream event data like how many conversions occurred, how much engagement happened on the website, or how many transactions happened in the store. The journey information can be combined with data on Adobe Experience Platform, either from other digital properties or from offline properties to give a more comprehensive view of performance.
 
@@ -75,16 +82,16 @@ The following schemas are created:
 * Journey Step Event schema for [!DNL Journey Orchestration] – Journey step event that is tied to a Journey Metadata.
 * Journey schema with Journey Fields for [!DNL Journey Orchestration] – Journey Metadata to describe Journeys.
 
-![](assets/sharing1.png)
+![Schemas list with the Journey Step Event schema and the Journey schema](assets/sharing1.png)
 
-![](assets/sharing2.png)
+![Structure of the Journey Step Event schema for Journey Orchestration](assets/sharing2.png)
 
 The following datasets are passed:
 
 * Journey Step Events
 * Journeys
 
-![](assets/sharing3.png)
+![Datasets list with the Journey Step Events and Journeys datasets](assets/sharing3.png)
 
 The lists of XDM fields passed to Adobe Experience Platform are detailed here:
 
@@ -102,3 +109,5 @@ The general workflow is:
 * To use this dataset in [!DNL Customer Journey Analytics], for cross-channel journey analysis, refer to [Customer Journey Analytics documentation](https://experienceleague.adobe.com/docs/analytics-platform/using/cja-usecases/cross-channel.html){target="_blank"}.
 
 ➡️ [Work with Customer Journey Analytics](cja-ajo.md){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-sharing-overview.md}}

@@ -10,12 +10,25 @@ level: Intermediate
 keywords: subdomain, delegation, migration, CNAME, custom delegation
 badge: label="Limited availability" type="Informative"
 exl-id: f74139cf-640f-4b7b-a0b1-6eae9c75e7e4
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: d556b755-390a-43f0-be32-a08cf6236126
     internal-label: Configuration
+  - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
+    internal-label: Track and monitor
 subfeature_v2:
   - id: e5329d1b-e590-4e24-a3fb-ef3fe0f2c721
     internal-label: Subdomains
+  - id: a7289281-9ae4-47b1-b8cf-4028b98af776
+    internal-label: Deliverability
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+level_v2:
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 ---
 # Migrate an email subdomain from CNAME to custom delegation {#migrate-cname-to-custom}
 
@@ -89,7 +102,7 @@ Follow the steps below to start migrating a given subdomain.
 
 ## Generate and send the CSR to the certificate authority {#send-csr-to-ca}
 
-To complete the migration, you need a SSL certificate issued by a Certificate Authority (CA). To receive this SSL certificate, you must first generate a Certificate Signing Request (CSR) and send it to the CA.
+To complete the migration, you need an SSL certificate issued by a Certificate Authority (CA). To receive this SSL certificate, you must first generate a Certificate Signing Request (CSR) and send it to the CA.
 
 Whether you have already started the migration process or not, follow the steps below to generate and send your new CSR.
 
@@ -133,7 +146,7 @@ Before that, verify the following:
 
 * If you have already sent your CSR to the Certificate Authority as part of the [pre-migration steps](#start-migration), make sure you have received your SSL certificate.
 
-* If you haven't already done so, follow the steps to [generate, download and send the CSR](#send-csr-to-ca).
+* If you have not already done so, follow the steps to [generate, download and send the CSR](#send-csr-to-ca).
 
 <!--
     * Click **[!UICONTROL Regenerate CSR]** and fill the form to generate the Certificate Signing Request.
@@ -192,7 +205,7 @@ Once the subdomain is active again, no changes are needed to existing channel co
 
 ## Troubleshooting checklist {#troubleshooting}
 
-If errors occur while trying to submit your custom subdomain, perform the troubleshoothing actions listed below.
+If errors occur while trying to submit your custom subdomain, perform the troubleshooting actions listed below.
 
 * _Resource could not be validated. The DNS still exists and need to be deleted._ — Make sure to delete all the records from your hosting solution. [Learn how](#delete-dns)
 * _Resource could not be validated. Please upload your SSL certificate and try again._ — The SSL certificate was not uploaded. Make sure to upload it. [Learn how](#upload-ssl-certificate)
@@ -203,3 +216,5 @@ If errors occur while trying to submit your custom subdomain, perform the troubl
 
 * [Set up a custom subdomain](delegate-custom-subdomain.md)
 * [Subdomain delegation methods](about-subdomain-delegation.md#subdomain-delegation-methods)
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-custom-subdomain-migration.md}}

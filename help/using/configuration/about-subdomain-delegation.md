@@ -9,7 +9,7 @@ role: Admin
 level: Experienced
 keywords: subdomain, optimizer, delegation
 exl-id: 1b5ca4db-44d9-49e2-ab39-a1abba223ec7
-TQID: https://experienceleague.adobe.com/s6dJd1ZWjFDyQvTGShiAR-IDsKkOdfpYXCKw0bRdTI8
+TQID: 'https://experienceleague.adobe.com/s6dJd1ZWjFDyQvTGShiAR-IDsKkOdfpYXCKw0bRdTI8'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -26,6 +26,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
@@ -47,7 +50,7 @@ topic_v2:
 >title="Your delegated subdomains display here."
 >abstract="Delegate your first subdomain. After delegation is complete, PTR records are created and email channels wil be enabled."
 
-Creating a subdomain for your email journeys andcampaigns allows brands to isolate varying types of traffic (marketing vs. corporate for example) into specific IP pools and with specific domains, which will speed up the IP warming process and improve deliverability overall.
+Creating a subdomain for your email journeys and campaigns allows brands to isolate varying types of traffic (marketing vs. corporate for example) into specific IP pools and with specific domains, which will speed up the IP warming process and improve deliverability overall.
 
 If you share a domain and it gets blocked or added to the deny list, it could impact your corporate mail delivery. However, reputation issues or blocks on a domain specific to your email marketing communications will impact just that flow of email. Using your main domain as the sender or 'From' address for multiple mail streams could also break email authentication, causing your messages to be blocked or placed in the spam folder.
 
@@ -55,26 +58,22 @@ If you share a domain and it gets blocked or added to the deny list, it could im
 >
 >You cannot use the same sending domain to send out messages from [!DNL Adobe Journey Optimizer] and from another product, such as [!DNL Adobe Campaign] or [!DNL Adobe Marketo Engage].
 
-## Why setting up subdomains? {#why-set-up-subdomains}
+## Why set up subdomains? {#why-set-up-subdomains}
 
 A subdomain is a division of your domain that can be used to isolate your brands, or various types of traffic - for example transactional messages and marketing communications.
 
-Let's take the example of the "mybrand.com" domain, that is used to send both transactional and marketing communications. In this situation, you can decide to set up two subdomains:
+Let us take the example of the "mybrand.com" domain, that is used to send both transactional and marketing communications. In this situation, you can decide to set up two subdomains:
 
-* "info.mybrand.com" subdomain for your transactional communications (purchases confirmation, password reset, etc.),
+* "info.mybrand.com" subdomain for your transactional communications (purchase confirmation, password reset, etc.),
 * "marketing.mybrand.com" subdomain for your prospecting emailings.
 
-By doing so, you will help preserve the reputation of your domain and other subdomains. For example, if the "marketing.mybrand.com" subdomains ended up being added to the block list by Internet Service Providers due to bad deliverability, this would prevent the whole "mybrand.com" domain and the "info.mybrand.com" subdomain from being added to the block list.
+By doing so, you will help preserve the reputation of your domain and other subdomains. For example, if the "marketing.mybrand.com" subdomain ended up being added to the block list by Internet Service Providers due to bad deliverability, this would prevent the whole "mybrand.com" domain and the "info.mybrand.com" subdomain from being added to the block list.
 
 When implementing a solution, there are requirements for externally-facing components: these include setting up links and web pages to be tracked, displaying mirror pages, etc.
 
 While these requirements are being managed through components hosted by both Adobe and the customer, they include URLs which can be seen by the recipients of the emails. To avoid having URLs which indicate the underlying technical solution or hosting provider, subdomains can be set up to make this transparent to the recipients of the emails.
 
-**Learn more**
-
-* Learn how to [delegate your subdomains](delegate-subdomain.md) directly from the interface
-* Learn how to [add Google TXT records](google-txt.md) to your subdomains to ensure the successful delivery of emails to Gmail addresses
-* Learn how to [access the PTR records](ptr-records.md) generated for your subdomains, allowing them to be verified by sending mail servers
+Learn how to [delegate your subdomains](delegate-subdomain.md) directly from the interface.
 
 ## Subdomain configuration methods {#subdomain-delegation-methods}
 
@@ -85,8 +84,6 @@ The available setup methods are as follows.
 ### Fully delegate a subdomain to Adobe (recommended) {#full-subdomain-delegation}
 
 [!DNL Journey Optimizer] allows you to fully delegate your subdomains to Adobe directly from the product interface. By doing so, Adobe will be able to deliver messages as a managed service by controlling and maintaining all aspects of DNS that are required for delivering, rendering and tracking.
-
-<!--The subdomain is fully delegated to Adobe. Adobe is able to control and maintain all aspects of DNS that are required for delivering, rendering and tracking messages.-->
 
 You can rely on Adobe to maintain the DNS infrastructure required to meet industry-standard deliverability requirements for your email marketing sending domains, while continuing to maintain and control DNS for your internal email domains.
 
@@ -100,7 +97,7 @@ Learn how to fully delegate a subdomain to Adobe in [this section](delegate-subd
 
 If you have domain-specific restriction policies and you want Adobe to have only partial control over DNS, you can choose to carry out all DNS-related activities on your side.
 
-CNAME subdomain set up enables you to create a subdomain and use CNAMEs to point to Adobe-specific records. Using this configuration, both you and Adobe share responsibility for maintaining DNS in order to setup environment for sending, rendering and tracking emails.
+CNAME subdomain setup enables you to create a subdomain and use CNAMEs to point to Adobe-specific records. Using this configuration, both you and Adobe share responsibility for maintaining DNS in order to set up the environment for sending, rendering and tracking emails.
 
 >[!CAUTION]
 >
@@ -114,20 +111,13 @@ Learn how to create a subdomain using CNAMEs to point to Adobe-specific records 
 
 The custom delegation method enables you to fully own controlling and maintaining all aspects of DNS that are required for delivering, rendering and tracking messages.
 
-In this case, you completely own and manage our own subdomains and have full control over the certificates which are generated as part of this process.
+In this case, you completely own and manage your own subdomains and have full control over the certificates which are generated as part of this process.
 
 Learn how to [set up a custom subdomain](delegate-custom-subdomain.md). If your subdomain currently uses CNAME, you can also [migrate from CNAME to custom delegation](custom-subdomain-migration.md).
 
-## Comparing the configuration methods
+## Compare the configuration methods {#compare-configuration-methods}
 
 The table below provides a summary of how these methods work, as well as the implied level of effort:
-<!--
-| Configuration method | How it works | Level of effort |
-|---|---|---|
-| **Full delegation** | Create the subdomain and namespace record. Adobe will then configure all DNS records required for Adobe Journey Optimizer.<br/><br/>In this setup, Adobe is fully responsible for managing the subdomain and all the DNS records. | Low |
-| **CNAME method** |  Create the subdomain and namespace record. Adobe will then provide the records to be placed in your DNS servers and will configure the corresponding values in Adobe Journey Optimizer DNS servers.<br/><br/>In this setup, both you and Adobe share responsibility for maintaining DNS. | High |
--->
-
 
 | Configuration method | How it works | Level of effort |
 |---|---|---|
@@ -139,4 +129,14 @@ Additional information on domain configuration is available in [this documentati
 
 If you have any question regarding subdomain configuration methods, reach out to Adobe, or contact Customer Care to request Deliverability consulting.
 
+## Additional resources {#additional-resources}
 
+* Learn how to [set up DMARC records](dmarc-record.md) to enhance email security and deliverability for your subdomains
+* Learn how to [add Google TXT records](google-txt.md) to your subdomains to ensure the successful delivery of emails to Gmail addresses
+* Learn how to [access the PTR records](ptr-records.md) generated for your subdomains, allowing them to be verified by sending mail servers
+* Learn how to [create IP pools](ip-pools.md) to group IP addresses and manage subdomain reputation
+* Learn how to configure subdomains for [landing pages](../landing-pages/lp-subdomains.md), [web experiences](../web/web-delegated-subdomains.md) and [mobile](../mobile/mobile-subdomains.md)
+* Get started with [deliverability](../reports/deliverability.md), or learn how to [manage the suppression list](manage-suppression-list.md)
+
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-about-subdomain-delegation.md}}

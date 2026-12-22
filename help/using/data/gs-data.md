@@ -7,13 +7,15 @@ feature: Data Management
 role: Developer, Admin, User
 level: Beginner, Intermediate
 exl-id: 25519acb-a017-446a-992b-653d3a8a3d96
-TQID: https://experienceleague.adobe.com/Dq8mzkfuxvcoAPI1vjq9lFHjz4Z5j9s42-kfMy59PeI
+TQID: 'https://experienceleague.adobe.com/Dq8mzkfuxvcoAPI1vjq9lFHjz4Z5j9s42-kfMy59PeI'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: aeebb91a-f216-4d5f-8da1-3a7e6f696ed0
     internal-label: Data management activity
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
 subfeature_v2:
   - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
     internal-label: Get started
@@ -24,9 +26,15 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
+  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
@@ -107,7 +115,7 @@ A dataset is a storage and management construct for data that conforms to a sche
 
 A source connector (also known as a **source**) helps you ingest data from multiple systems — such as Adobe Analytics, Adobe Experience Platform Web SDK, cloud storage (S3, Azure Blob), or CRM databases — into Adobe Experience Platform. Beyond raw ingestion, connectors enable the structuring, labeling, and enhancement of data using Experience Platform services, including field mapping to your XDM schemas and data governance labeling.
 
-➡️ [Learn more about source connectors](../start/get-started-sources.md)
+➡️ [Learn more about source connectors](get-started-sources.md)
 
 ### Data source (Journey Optimizer) {#data-source}
 
@@ -179,7 +187,7 @@ In Adobe Experience Platform, create datasets based on your XDM schemas and enab
 
 Configure source connectors for your enterprise systems — such as Adobe Analytics, Adobe Experience Platform Web SDK, or your CRM and POS platforms — and map incoming fields to your XDM schemas. Validate that data lands in the correct datasets and appears in Real-Time Customer Profile where expected.
 
-➡️ [Learn more about source connectors](../start/get-started-sources.md)
+➡️ [Learn more about source connectors](get-started-sources.md)
 
 ➡️ [Tutorial: Create datasets and ingest data](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/data-management/create-datasets-and-ingest-data){target="_blank"}
 
@@ -239,7 +247,7 @@ The following example shows how the concepts on this page work together in a sim
 
 1. A data engineer creates an [XDM Individual Profile schema](get-started-schemas.md) for customer attributes (name, email, loyalty tier, consent) and an XDM ExperienceEvent schema for web sign-up events.
 1. [Profile-enabled datasets](get-started-datasets.md) are created for each schema: one for CRM attributes and one for sign-up events.
-1. Web and mobile teams stream sign-up events via Adobe Experience Platform Web SDK; CRM data is ingested via a [source connector](../start/get-started-sources.md).
+1. Web and mobile teams stream sign-up events via Adobe Experience Platform Web SDK; CRM data is ingested via a [source connector](get-started-sources.md).
 1. An administrator configures the [Adobe Experience Platform data source](../datasource/adobe-experience-platform-data-source.md) in Journey Optimizer and exposes fields such as `profile.person.name.firstName`, `profile.personalEmail.address`, and `profile.loyaltyTier`.
 1. A marketer [creates a welcome journey](../building-journeys/journey-gs.md) that listens for a sign-up event and uses those profile attributes to [personalize the welcome email](../personalization/personalize.md). Journey Optimizer writes send and open events to tracking datasets and logs journey progress in journey step event datasets.
 1. A developer uses [Query Editor](get-started-queries.md) to verify that events are flowing correctly and analyzes performance (opens, clicks, time-to-send). The team adjusts the journey and content based on these insights.

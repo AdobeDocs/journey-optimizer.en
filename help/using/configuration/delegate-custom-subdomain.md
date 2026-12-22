@@ -10,7 +10,7 @@ level: Experienced
 keywords: subdomain, delegation, domain, DNS
 badge: label="Limited availability" type="Informative"
 exl-id: 34af1329-f0c8-4fcd-a284-f8f4214611d4
-TQID: https://experienceleague.adobe.com/NzVDDmULBe37NjMcby0RRpow1yNUc9bhTlZR9GTZhBY
+TQID: 'https://experienceleague.adobe.com/NzVDDmULBe37NjMcby0RRpow1yNUc9bhTlZR9GTZhBY'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -21,12 +21,19 @@ feature_v2:
     internal-label: Configuration
   - id: fe338112-e2ce-4876-8989-fc4d497613f1
     internal-label: Email
+  - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
+    internal-label: Track and monitor
 subfeature_v2:
   - id: e5329d1b-e590-4e24-a3fb-ef3fe0f2c721
     internal-label: Subdomains
+  - id: a7289281-9ae4-47b1-b8cf-4028b98af776
+    internal-label: Deliverability
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
@@ -78,6 +85,8 @@ To set up a custom subdomain, follow the steps below.
 >title="Generate the matching DNS records"
 >abstract="To delegate a custom subdomain to Adobe, you need to copy-paste the nameserver information displayed in the Journey Optimizer interface into your domain-hosting solution to generate the matching DNS records."
 
+To create the DNS records required for your custom subdomain, follow these steps:
+
 1. The list of records to be placed in your DNS servers displays. Copy these records, either one by one, or by downloading a CSV file.
 
 1. Navigate to your domain hosting solution to generate the matching DNS records.
@@ -99,6 +108,8 @@ To set up a custom subdomain, follow the steps below.
 >id="ajo_admin_subdomain_key_length"
 >title="Select a key lenght"
 >abstract="The key length can be 2048 or 4096-bit only. It cannot be changed after the subdomain is submitted."
+
+To request and upload the SSL certificate for your custom subdomain, follow these steps:
 
 1. In the **[!UICONTROL SSL Certificate]** section, click **[!UICONTROL Generate CSR]**.
 
@@ -147,6 +158,8 @@ To set up a custom subdomain, follow the steps below.
 >title="Complete the Feedback Loop steps"
 >abstract="Go to the Yahoo! Sender Hub and fill in the form to verify domain ownership. Enter the FBL reporting email address listed below, and use the OTP that will be received to verify ownership on the Yahoo! Sender Hub."
 
+To verify domain ownership and complete the Yahoo feedback loop setup, follow these steps:
+
 1. Go to the [Yahoo! Sender Hub](https://senders.yahooinc.com/) website and fill in the required form to verify your domain ownership.
 
 1. To verify the domain ownership, Yahoo! Sender Hub will require that you provide an email address. Enter the FBL reporting email address listed under **[!UICONTROL Value]**. This is an Adobe-owned email address.
@@ -171,6 +184,8 @@ To set up a custom subdomain, follow the steps below.
 
 ## Copy the SSL CDN URL validation record {#copy-ssl-cdn-url-record}
 
+To retrieve the SSL CDN URL validation record for your custom subdomain, follow these steps:
+
 1. Click **[!UICONTROL Continue]** and wait until Adobe verifies that the records are generated without errors on your hosting solution. This process can take up to 2 minutes.
 
     >[!NOTE]
@@ -183,10 +198,12 @@ To set up a custom subdomain, follow the steps below.
 
 ## Troubleshooting check list {#check-list}
 
-If errors occur while trying to submit your custom subdomain, perform the troubleshoothing actions listed below.
+If errors occur while trying to submit your custom subdomain, perform the troubleshooting actions listed below.
 
 * Check that all DNS records have properly propagated using DNS lookup tools.
 
 * Verify that your certificate meets all technical requirements before uploading.
 
 * Make sure that your certificate is uploaded in the correct format.
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-delegate-custom-subdomain.md}}

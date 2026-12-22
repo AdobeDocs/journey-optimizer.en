@@ -9,7 +9,7 @@ role: Developer, Admin
 level: Experienced
 keywords: action, third-party, custom, journeys, API
 exl-id: 4df2fc7c-85cb-410a-a31f-1bc1ece237bb
-TQID: https://experienceleague.adobe.com/q4zuwxmF2Gr5P5IkdZCKFHoA18-GGrlLD0f-WPCQ3q4
+TQID: 'https://experienceleague.adobe.com/q4zuwxmF2Gr5P5IkdZCKFHoA18-GGrlLD0f-WPCQ3q4'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -20,6 +20,10 @@ feature_v2:
     internal-label: Activities
   - id: d998adac-2f81-400b-a669-d07bb196e4eb
     internal-label: Journeys
+  - id: 2cb9b022-32b0-573b-a511-d091a4f355fb
+    internal-label: Actions
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
 subfeature_v2:
   - id: c2beecbb-b93e-4ae3-baa9-72adcdc06781
     internal-label: Action configuration
@@ -32,6 +36,9 @@ role_v2:
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
@@ -66,9 +73,9 @@ Custom actions are additional actions defined by technical users and made availa
 
 Here are the main steps required to configure a custom action:
 
-1. In the ADMINISTRATION menu section, select **[!UICONTROL Configurations]**. In the  **[!UICONTROL Actions]** section, click **[!UICONTROL Manage]**. Click **[!UICONTROL Create Action]** to create a new action. The action configuration pane opens on the right side of the screen.
+1. In the ADMINISTRATION menu section, select **[!UICONTROL Configurations]**. In the **[!UICONTROL Actions]** section, click **[!UICONTROL Manage]**. Click **[!UICONTROL Create Action]** to create a new action. The action configuration pane opens on the right side of the screen.
 
-    ![](assets/custom2.png)
+    ![Action configuration pane opened on the right side of the Actions list](assets/custom2.png)
 
 1. Enter a name for your action.
 
@@ -77,9 +84,9 @@ Here are the main steps required to configure a custom action:
     >Only alphanumeric characters and underscores are allowed. The maximum length is 30 characters.
 
 1. Add a description to your action. This step is optional.
-1. The number of journeys that use this action is displayed in the **[!UICONTROL Used in]** field. You can click the **[!UICONTROL View journeys]** button to display the list of  journeys using this action.
-1. Define the different **[!UICONTROL URL Configuration]** parameters. See [this page](../action/about-custom-action-configuration.md#url-configuration).
-1. Configure the **[!UICONTROL Authentication]** section. This configuration is the same as for data sources.  See [this section](../datasource/external-data-sources.md#custom-authentication-mode).
+1. The number of journeys that use this action is displayed in the **[!UICONTROL Used in]** field. You can click the **[!UICONTROL View journeys]** button to display the list of journeys using this action.
+1. Define the different **[!UICONTROL Endpoint Configuration]** parameters. See [this page](../action/about-custom-action-configuration.md#url-configuration).
+1. Configure the **[!UICONTROL Authentication]** section. This configuration is the same as for data sources. See [this section](../datasource/external-data-sources.md#custom-authentication-mode).
 
     >[!NOTE]
     >
@@ -104,7 +111,7 @@ Custom actions come with a few limitations listed on [this page](../start/guardr
 
 In custom action parameters, you can pass a simple collection, as well as a collection of objects. Learn more about collection limitations on [this page](../building-journeys/collections.md#limitations). 
 
-Also note that the custom actions parameters have an expected format (example: string, decimal, etc.). You must be careful to respect these expected formats. Learn more in this [use case](../building-journeys/collections.md).
+Also note that the custom action parameters have an expected format (example: string, decimal, etc.). You must be careful to respect these expected formats. Learn more in this [use case](../building-journeys/collections.md).
 
 Custom actions support JSON format only when using [request](../action/about-custom-action-configuration.md#define-the-message-parameters) or [response payloads](../action/action-response.md). 
 
@@ -118,7 +125,7 @@ Custom actions support JSON format only when using [request](../action/about-cus
 When choosing an endpoint to target using a custom action, be sure that:
 
 * This endpoint can support journey's throughput, using configurations from the [Throttling API](../configuration/throttling.md) or [Capping API](../configuration/capping.md) to limit it. Be cautious that a throttling configuration cannot go below 200 TPS. Any endpoint targeted will need to support at least 200 TPS. Learn more about journey processing rates in [this section](../building-journeys/entry-management.md#journey-processing-rate).
-* This endpoint needs to have a response time as low as possible. Depending of your expected throughput, having a high response time could impact the actual throughput.
+* This endpoint needs to have a response time as low as possible. Depending on your expected throughput, having a high response time could impact the actual throughput.
 
 A capping limit of 300,000 calls over one minute is defined for all custom actions. In addition, the default capping is performed per host and per sandbox. For example, on a sandbox, if you have two endpoints with the same host (e.g., `https://www.adobe.com/endpoint1` and `https://www.adobe.com/endpoint2`), the capping will apply for all endpoints under the adobe.com host. "endpoint1" and "endpoint2" will share the same capping configuration and having one endpoint reach the limit will have an impact on the other endpoint.
 
@@ -134,11 +141,11 @@ You should not target public endpoints with custom actions for various reasons:
 
 * Without proper capping or throttling, there is a risk of sending too many calls to a public endpoint that may not support such volume.
 * Profile data can be sent through custom actions, so targeting a public endpoint could lead to inadvertently sharing personal information externally.
-* You have no control on the data being returned by public endpoints. If an endpoint changes its API or starts sending incorrect information, those will be made available in communications sent, with potential negative impacts.
+* You have no control over the data being returned by public endpoints. If an endpoint changes its API or starts sending incorrect information, those will be made available in communications sent, with potential negative impacts.
 
 ## Consent and data governance {#privacy}
 
-In Journey Optimizer, you can apply data governance and consent policies to your custom actions to prevent specific fields from being exported to third-party systems or exclude customers who have not consented to receive email, push or SMS communication. For more information, refer to the following pages:
+In Journey Optimizer, you can apply data governance and consent policies to your custom actions to prevent specific fields from being exported to third-party systems or exclude customers who have not consented to receive email, push or mobile communication. For more information, refer to the following pages:
 
 * [Data governance](../action/action-privacy.md).
 * [Consent](../action/action-privacy.md).
@@ -148,7 +155,7 @@ In Journey Optimizer, you can apply data governance and consent policies to your
 
 When configuring a custom action, you need to define the following **[!UICONTROL Endpoint Configuration]** parameters:
 
-![](assets/action-response1bis.png){width="70%"}
+![Endpoint configuration section of the custom action configuration pane](assets/action-response1bis.png){width="70%"}
 
 1. In the **[!UICONTROL URL]** field, specify the URL of the external service:
 
@@ -176,19 +183,19 @@ When configuring a custom action, you need to define the following **[!UICONTROL
 
 1. Define the headers and query parameters:
 
-   * In the **[!UICONTROL Headers]** section, click **[!UICONTROL Add a header field]** to define the HTTP headers of the request message to be sent to the external service. The **[!UICONTROL Content-Type]** and **[!UICONTROL Charset]** header fields are set by default. You cannot delete these fields. Only the **[!UICONTROL Content-Type]** header can by modified. Its value should respect the JSON format. Here is the default value:
+   * In the **[!UICONTROL Headers]** section, click **[!UICONTROL Add a header field]** to define the HTTP headers of the request message to be sent to the external service. The **[!UICONTROL Content-Type]** and **[!UICONTROL Charset]** header fields are set by default. You cannot delete these fields. Only the **[!UICONTROL Content-Type]** header can be modified. Its value should respect the JSON format. Here is the default value:
 
-    ![](assets/content-type-header.png)
+    ![Headers section with the default Content-Type header](assets/content-type-header.png)
 
    * In the **[!UICONTROL Query parameters]** section, click **[!UICONTROL Add a Query parameter field]** to define the parameters you want to add in the URL.
 
-    ![](assets/journeyurlconfiguration2bis.png)
+    ![Headers and Query parameters sections of the custom action configuration](assets/journeyurlconfiguration2bis.png)
 
 1. Enter the label or name of the field.
 
 1. Select the type: **[!UICONTROL Constant]** or **[!UICONTROL Variable]**. If you have selected **[!UICONTROL Constant]**, then enter the constant value in the **[!UICONTROL Value]** field. If you have selected **[!UICONTROL Variable]**, then you will specify this variable when adding the custom action to a journey. [Learn more](../building-journeys/using-custom-actions.md).
 
-    ![](assets/journeyurlconfiguration2.png)
+    ![Header fields in the custom action with Constant and Variable types](assets/journeyurlconfiguration2.png)
 
     >[!NOTE]
     >
@@ -219,9 +226,15 @@ Mutual TLS (mTLS) authentication is supported in custom actions. There is no add
 
 ### Certificate-based custom authentication {#certificate-based-auth}
 
-For enterprise APIs that enforce certificate-based identity verification — such as Microsoft Entra ID — custom actions support **Certificate-Based Custom Authentication**. To enable it, set `"subType": "certificateCredential"` in the custom authorization payload configured in the **[!UICONTROL Authentication]** section.
+For enterprise APIs that enforce certificate-based identity verification, such as Microsoft Entra ID, custom actions support **Certificate-Based Custom Authentication**. To enable it, set `"subType": "certificateCredential"` in the custom authorization payload configured in the **[!UICONTROL Authentication]** section.
 
-Journey Optimizer uses Adobe's managed certificate to sign a JWT client assertion and automatically exchange it for an access token. No client secret is required.
+By default, Journey Optimizer uses Adobe's managed certificate to sign a JWT client assertion with `RS256` and automatically exchange it for an access token. No client secret is required for this default option. Omitting `alg` or setting it to `RS256` preserves the existing RSA flow.
+
+>[!AVAILABILITY]
+>
+>HMAC-signed JWT authentication is available in Limited Availability.
+
+For identity providers that accept `client_secret_jwt`, set the optional `alg` payload field (`HS256`, `HS384`, or `HS512`) and add your OAuth `client_secret` to `body.bodyParams`. Journey Optimizer uses the secret to sign the assertion without sending it in the token request. No Adobe certificate registration is required. Any other value, including lowercase, is rejected when the authentication is tested or executed. See [HMAC configuration requirements](../datasource/external-data-sources.md#hmac-credential).
 
 For the full payload structure, field descriptions, and configuration guardrails, see [Certificate-based custom authentication](../datasource/external-data-sources.md#certificate-credential).
 
@@ -231,32 +244,32 @@ You can define the payload parameter as detailed below:
 
 1. In the **[!UICONTROL Request]** section, paste an example of the JSON payload to send to the external service. This field is optional and only available for POST and PUT calling methods. 
 
-    Enable the **[!UICONTROL Allow NULL values]** option to keep Null values in the external call. Note that sending arrays of int, string, etc. with Null values within is not fully supported. For example, the following array of integers `[1, null, 2, 3]` is sent as `[1, 2, 3]` even if this option is checked. In addition to that, if such array is null, it is sent as an empty array.
+    Enable the **[!UICONTROL Allow NULL values]** option to keep Null values in the external call. Note that sending arrays of int, string, etc. with Null values within is not fully supported. For example, the following array of integers `[1, null, 2, 3]` is sent as `[1, 2, 3]` even if this option is checked. In addition to that, if such an array is null, it is sent as an empty array.
 
-    ![](assets/null-values.png){width="70%"}
+    ![Allow null values option in the Payloads section of the custom action](assets/null-values.png){width="70%"}
 
 1. In the **[!UICONTROL Response]** section, paste an example of the payload returned when the call succeeds. This field is optional and available for all calling methods. For detailed information on how to leverage API call responses in custom actions, refer to [this page](../action/action-response.md). 
 
-    ![](assets/response-values.png){width="70%"}
+    ![Payloads section of the custom action with a failure response payload defined](assets/response-values.png){width="70%"}
 
 1. (Optional) Select **[!UICONTROL Define a failure response payload]** to enable the error response payload field. When enabled, use the **[!UICONTROL Error Response]** section to paste an example of the payload returned when the call fails. The same requirements apply as for the response payload (field types and format). Learn how to leverage the failure response payload in journeys [here](../action/action-response.md).
 
-    ![](assets/response-values.png){width="70%"}
+    ![Payloads section of the custom action with a failure response payload defined](assets/response-values.png){width="70%"}
 
 >[!NOTE]
 >
 >Field names in the payload cannot contain a dot `.` character, nor start with a `$` character.
 >
 
-![](assets/customactionpayloadmessage2.png)
+![Field configuration screen for the payload fields of a custom action](assets/customactionpayloadmessage2.png)
 
-In these field configuration, you must: 
+In this field configuration, you must: 
 
 * Select the parameter type, e.g.: string, integer, etc.
 
 * Define a constant or a variable parameter:
 
-    * **Constant** means that the value of the parameter is defined in the action configuration pane by a technical persona. The value will be always the same across journeys. It does not vary and the marketer cannot see it when using the custom action in the journey. It could be for example an ID the third-party system expects. In that case, the constant value is set the field on the right of the toggle constant/variable.
+    * **Constant** means that the value of the parameter is defined in the action configuration pane by a technical persona. The value will be always the same across journeys. It does not vary and the marketer cannot see it when using the custom action in the journey. It could be for example an ID the third-party system expects. In that case, the constant value is set in the field on the right of the toggle constant/variable.
 
     * **Variable** means the value of the parameter can vary. Marketers using this custom action in a journey are free to pass the value they want or to specify where to retrieve the value for this parameter (e.g. from the event, from Adobe Experience Platform, etc.). In that case, the field on the right of the toggle constant/variable is the label marketers will see in the journey to name this parameter.
     
@@ -378,7 +391,7 @@ Before using these examples in a live journey, verify the mappings and the paylo
 
 Browse the sections below to learn more about configuring, using and troubleshooting your custom actions:
 
-* [Get started with custom actions](../action/action.md) - Learn what is a custom action and how they help you connect to your third-party systems
+* [Get started with custom actions](../action/action.md) - Learn what a custom action is and how it helps you connect to your third-party systems
 * [Use custom actions](../building-journeys/using-custom-actions.md) - Learn how to use custom actions in your journeys
 * [Custom action troubleshooting](../action/troubleshoot-custom-action.md) - Learn how to troubleshoot a custom action
 * [Pass collections into custom action parameters](../building-journeys/collections.md) - Learn how to pass a collection in custom action parameters that is dynamically populated at runtime

@@ -7,9 +7,12 @@ role: User
 level: Experienced
 exl-id: 20246512-ab7e-451a-83de-49cc339c481a
 version: Journey Orchestration
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: a4cb03e1-327e-499d-9de8-e0c0db8a63a2
-    internal-label: Decisioning
+    internal-label: Decision capabilities
   - id: a984631b-2bae-4860-9b15-69c41a799dcb
     internal-label: APIs and SDKs
 subfeature_v2:
@@ -17,6 +20,12 @@ subfeature_v2:
     internal-label: Decisioning API
   - id: eb547372-2a95-4d13-b0fd-f720c9895880
     internal-label: Edge Decisioning
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 ---
 # Work with placements {#create-decision}
 
@@ -34,7 +43,7 @@ When you add a decision policy to an email, you need to associate a placement to
 
 The list of placements is accessible in the **[!UICONTROL Strategy setup]** menu. Filters are available to help you retrieve placements according to a specific channel surface or tags.
 
-![](assets/placements-list.png)
+![Placements list with the Email channel selected](assets/placements-list.png)
 
 >[!NOTE]
 >
@@ -50,7 +59,7 @@ To create a placement, follow these steps:
 
 1. Define the placement's properties:
 
-    ![](assets/placement-create.png)
+    ![Create placement form for the Email channel](assets/placement-create.png)
 
     * **[!UICONTROL Name]**: The name of the placement. Make sure to define a meaningful name to retrieve it more easily.
     * **[!UICONTROL Description]**: A description of the placement.
@@ -62,4 +71,6 @@ To create a placement, follow these steps:
 
 Once the placement is created, it displays in the placements list when adding a decision policy into an email. You can select it to display its properties and edit it. [Learn how to create decision policies](../experience-decisioning/create-decision.md)
 
-![](assets/placement-list.png)
+![Select a placement to build syntax dialog in the email designer](assets/placement-list.png)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-placements.md}}

@@ -9,14 +9,27 @@ role: User
 level: Beginner
 hide: true
 keywords: journey, campaign, comparison, choose, decision, workflow, real-time, batch, orchestration, multi-step, scheduled, API-triggered, event-driven
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: d998adac-2f81-400b-a669-d07bb196e4eb
     internal-label: Journeys
   - id: a653cc2e-bc85-4353-a306-399e5b247978
     internal-label: Journey Optimizer campaigns
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
 subfeature_v2:
   - id: fdac7813-bd56-47ae-9f6d-fa94ad1c5dee
     internal-label: Overview
+  - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
+    internal-label: Get started
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
 ---
 
 # Journeys vs campaigns: choose the right approach {#journeys-vs-campaigns}
@@ -37,7 +50,7 @@ subfeature_v2:
 
 The answer usually comes down to one question: *what needs to happen, and for whom?*
 
-If you need **each customer to move at their own pace** — receiving messages based on what they do, waiting, then reacting to their next action — use a **Journey**. Journeys keep track of where each profile is and what they've done, making them ideal for multi-step experiences like onboarding sequences, cart abandonment flows, or loyalty programs.
+If you need **each customer to move at their own pace** — receiving messages based on what they do, waiting, then reacting to their next action — use a **Journey**. Journeys keep track of where each profile is and what they have done, making them ideal for multi-step experiences like onboarding sequences, cart abandonment flows, or loyalty programs.
 
 If you want to **send a message to a group of people on a schedule** — a newsletter, a product announcement, a seasonal promotion — use an **Action campaign**. Everyone in the audience receives the message at the same time, with no need for per-profile logic. Action campaigns also support inbound channel activations (in-app, web, content cards, code-based) for low-latency edge personalization.
 
@@ -61,7 +74,7 @@ If you need a **complex batch workflow with advanced segmentation, multi-entity 
 
 ### Journeys: 1:1 real-time orchestration
 
-A Journey is a canvas where each profile travels their own path at their own pace. AJO tracks where each person is in the flow and reacts in real time to their behavior — whether that's an action they take, a period of inactivity, or a change in their profile.
+A Journey is a canvas where each profile travels their own path at their own pace. AJO tracks where each person is in the flow and reacts in real time to their behavior — whether that is an action they take, a period of inactivity, or a change in their profile.
 
 Key capabilities include wait activities that create personalized timing between steps, conditional branching that routes profiles to different paths, frequency capping to control how often a customer receives messages, and test mode to validate logic before going live. Journeys can also split profiles into percentage-based groups for A/B experiments across paths.
 
@@ -106,19 +119,23 @@ Monday 9 AM → Send newsletter to 100,000 subscribers → All receive simultane
 
 ### Channels
 
-All three approaches support the full AJO outbound channel set: email, push, SMS, LINE, and WhatsApp. The table below shows differences for inbound and digital channels.
+Email, push, and mobile messages are available in journeys, action campaigns, and API-triggered campaigns. The table below shows where the other channels are available.
 
 | Channel | Journeys | Action campaigns | API-triggered campaigns |
 |---------|:--------:|:----------------:|:-----------------------:|
-| In-app | ✅ | ✅ | ✅ |
+| In-app | ✅ | ✅ | ❌ |
 | Web | ✅ | ✅ | ❌ |
 | Code-based | ✅ | ✅ | ❌ |
 | Content cards | ✅ | ✅ | ❌ |
 | Direct mail | ✅ | ✅ | ❌ |
+| LINE | ✅ | ✅ | ❌ |
+| WhatsApp | ✅ | ✅ | ❌ |
+| Custom channels | ✅ | ✅ | Marketing only |
+| iOS Live activities | ❌ | ❌ | ✅ |
 
 >[!NOTE]
 >
->For Orchestrated campaigns channel availability, see [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
+>For channel availability in transactional action campaigns and Orchestrated campaigns, see [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
 
 ### Advanced capabilities
 

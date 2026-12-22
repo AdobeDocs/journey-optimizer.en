@@ -8,10 +8,18 @@ topic: Content Management
 role: User
 level: Intermediate
 keywords: integration, FAQ, external data, personalization
-subfeature_v2: []
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: fe96aceb-8194-4a8a-a6b0-75302d02804d
     internal-label: Integrations
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 ---
 # Frequently asked questions about Integrations {#vendor-integration-faq}
 
@@ -28,7 +36,7 @@ Below are frequently asked questions about **Integrations** in Adobe Journey Opt
 
 +++ What do Integrations do in Journey Optimizer?
 
-It connects external data sources into Journey Optimizer so you can pull content and data from third party systems into your campaigns and journeys, and personalize messages using that data.
+They connect external data sources into Journey Optimizer so you can pull content and data from third party systems into your campaigns and journeys, and personalize messages using that data.
 
 ➡️ [Learn more on the Integrations overview](integrations.md)
 
@@ -98,7 +106,7 @@ In campaign or journey content, use **[!UICONTROL Add personalization]** on a Te
 
 +++ Can I use Integrations in journeys and campaigns?
 
-Yes. The feature is available for both journeys and campaigns for **outbound** channels (for example email, SMS, and push), within current product limits.
+Yes. The feature is available for both journeys and campaigns for **outbound** channels (for example email, mobile message, and push), within current product limits.
 
 ➡️ [Learn more on journeys and campaigns](integrations.md#limitations)
 
@@ -116,7 +124,7 @@ The Integrations feature is supported in Fragments.
 
 +++ Which channels support Integrations?
 
-**Outbound** channels are supported (for example email, SMS, and push).
+**Outbound** channels are supported (for example email, mobile message, and push).
 
 ➡️ [Learn more on supported channels](integrations.md#limitations)
 
@@ -168,7 +176,7 @@ Verify the endpoint URL, HTTP method, path templates, headers and query paramete
 
 +++
 
-+++ Why marketers do not see my integration in the picker?
++++ Why do marketers not see my integration in the picker?
 
 Integrations must be **activated** after a successful test. Only active integrations appear when marketers open **[!UICONTROL Integrations]**. If the integration is still draft or inactive, complete activation first.
 

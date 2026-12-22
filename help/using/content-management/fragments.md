@@ -8,7 +8,7 @@ topic: Content Management
 role: User
 level: Beginner, Intermediate
 exl-id: 7131a953-baca-4e7c-a8df-97c0bd6ac567
-TQID: https://experienceleague.adobe.com/2XVXr3MjYnD-7o0C2ARXQ8j3sJOFfJfvjfCEZdkV50I
+TQID: 'https://experienceleague.adobe.com/2XVXr3MjYnD-7o0C2ARXQ8j3sJOFfJfvjfCEZdkV50I'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -17,6 +17,8 @@ feature_v2:
     internal-label: Content management
   - id: fe338112-e2ce-4876-8989-fc4d497613f1
     internal-label: Email
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
 subfeature_v2:
   - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
     internal-label: Get started
@@ -52,15 +54,15 @@ topic_v2:
 
 A fragment is a reusable component that can be referenced in one or more emails across [!DNL Journey Optimizer] campaigns and journeys. This functionality allows you to prebuild multiple custom content blocks that can be used by marketing users to quickly assemble email contents in an improved design process.
 
-![](../rn/assets/do-not-localize/fragments.gif)
+![Email content assembly from the Fragments pane of the Email Designer](../rn/assets/do-not-localize/fragments.gif)
 
 ➡️ [Learn how to manage, author and use fragments in these videos](#video-fragments)
 
 To make the best use of fragments:
 
-* **Create your own fragments**: Create visual or expression fragments, either from scratch or by saving content as fragment. [Learn how to create a fragment](create-fragments.md). In addition, you can leverage Journey Optimizer **Content REST API** to manage content fragments. For more on this, refer to the [Journey Optimizer APIs documentation](https://developer.adobe.com/journey-optimizer-apis/references/content){target="_blank"}.
-* **Reuse your fragments:** Use them as many times as needed in your content. See [Add visual fragments](../email/use-visual-fragments.md) and [Leverage expression fragments](../personalization/use-expression-fragments.md)
-* **Use dynamic fragments:** Resolve which fragment to inject at runtime per recipient, based on profile attributes, dataset lookups, or context data. [Learn how to use dynamic fragments](dynamic-fragments.md)
+* **Create your own fragments**: Create visual or expression fragments, either from scratch or by saving content as a fragment. [Learn how to create a fragment](create-fragments.md). In addition, you can leverage Journey Optimizer **Content REST API** to manage content fragments. For more on this, refer to the [Journey Optimizer APIs documentation](https://developer.adobe.com/journey-optimizer-apis/references/content){target="_blank"}.
+* **Reuse your fragments:** Use them as many times as needed in your content. See [Add visual fragments](../email/use-visual-fragments.md) and [Leverage expression fragments](../personalization/use-expression-fragments.md).
+* **Use dynamic fragments:** Resolve which fragment to inject at runtime per recipient, based on profile attributes, dataset lookups, or context data. [Learn how to use dynamic fragments](dynamic-fragments.md).
 
 
 >[!NOTE]
@@ -73,7 +75,7 @@ To make the best use of fragments:
 
 ## Before starting {#fragment-prerequisites}
 
-To create, edit, archive, and publish fragments you need the **[!DNL Manage library items]** and **[Publish Fragment]** permissions included in the **[!DNL Content Library Manager]** product profile. [Learn more](../administration/ootb-product-profiles.md#content-library-manager)
+To create, edit, archive, and publish fragments you need the **[!DNL Manage library items]** and **[!DNL Publish Fragment]** permissions included in the **[!DNL Content Library Manager]** product profile. [Learn more](../administration/ootb-product-profiles.md#content-library-manager)
 
 In this version, the following limitations apply:
 
@@ -91,7 +93,7 @@ Two types of fragments are available:
 
 All created fragments are accessible from the **[!UICONTROL Content Management]** > **[!UICONTROL Fragments]**  left menu. [Learn how to manage fragments](../content-management/manage-fragments.md)
 
-![](assets/fragment-list.png)
+![Fragments list opened from the Content Management left menu](assets/fragment-list.png)
 
 ## How-to video {#video-fragments}
 
@@ -102,3 +104,5 @@ Learn how to manage, author, and use **visual fragments** in [!DNL Journey Optim
 Learn how to manage, author, and use **expression fragments** in [!DNL Journey Optimizer].
 
 >[!VIDEO](https://video.tv.adobe.com/v/3424587/?quality=12)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-fragments.md}}

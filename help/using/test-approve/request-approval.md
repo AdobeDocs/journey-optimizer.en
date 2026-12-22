@@ -48,6 +48,8 @@ Access to the approval workflow is determined by your specific use case:
 
 ## Send approval request
 
+For journeys, first click **[!UICONTROL Validate]** in the journey header. Resolve any errors in the Alerts panel and validate again before requesting approval. [Learn about journey validation](../building-journeys/publish-journey.md#validate).
+
 After creating your campaign or journey, click the **[!UICONTROL Request Approval]** button. This will check if there is an active approval policy in your sandbox that applies to the campaign or journey.
 
 * If an applicable approval policy is found, your campaign or journey will be sent for review.
@@ -58,7 +60,7 @@ The **[!UICONTROL Request approval]** pane opens. Provide a message for the appr
 
 ![Approval request dialog](assets/approval-request.png)
 
-While the campaign or journey is **[!UICONTROL In review]** state, you have the option to cancel the approval request. By clicking the **[!UICONTROL Cancel request]** button, the campaign or journey will return to the draft stage, and a notification will be sent to the reviewers informing them that the request has been canceled. You can then make the necessary edits and resubmit the campaign or journey for approval.
+While the campaign or journey is in **[!UICONTROL In review]** state, you have the option to cancel the approval request. By clicking the **[!UICONTROL Cancel request]** button, the campaign or journey will return to the draft stage, and a notification will be sent to the reviewers informing them that the request has been canceled. You can then make the necessary edits and resubmit the campaign or journey for approval.
 
 ![Cancel approval request button](assets/approval-cancel.png)
 
@@ -66,10 +68,12 @@ While the campaign or journey is **[!UICONTROL In review]** state, you have the 
 
 Once the approval request has been sent to the approvers, they can review it and either activate the journey/campaign to make it live or request changes if necessary. [Learn how to review & approve a request](review-approve-request.md)
 
-If the approvers request changes, you are notified through an email and a Journey Optimizer alert, which is accessible when clicking the bell icon on top right of the screen, in the **[!UICONTROL Requests]** tab.
+If the approvers request changes, you are notified through an email and a Journey Optimizer alert, which is accessible when clicking the bell icon on the top right of the screen, in the **[!UICONTROL Requests]** tab.
 
 ![Changes requested notification](assets/changes-requested.png)
 
 To go through the change request, open it from the email or the alert to access the journey or campaign and make the requested changes. When your journey/campaign is ready to be reviewed again, send a new approval request using the **[!UICONTROL Request approval]** button.
+
+For journeys, run **[!UICONTROL Validate]** again after making changes and resolve any errors before resubmitting the approval request.
 
 {{$include /help/_includes/do-not-localize/test-approve/ai-augmented-request-approval.md}}

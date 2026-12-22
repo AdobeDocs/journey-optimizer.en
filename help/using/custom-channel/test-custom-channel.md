@@ -5,12 +5,25 @@ feature: Channel Configuration
 topic: Content Management
 role: User
 level: Beginner
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: fe96aceb-8194-4a8a-a6b0-75302d02804d
     internal-label: Integrations
+  - id: d556b755-390a-43f0-be32-a08cf6236126
+    internal-label: Configuration
 subfeature_v2:
   - id: dcce7166-436e-4b78-aa5f-c7012ff3a9e3
     internal-label: Custom Channels
+  - id: 3c5473a1-8c61-58ed-83fe-e928ccbe0743
+    internal-label: Channel Configuration
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
 ---
 
 # Test your custom channel {#test-custom-channel}
@@ -25,7 +38,7 @@ Before activating a journey or campaign that uses a custom channel, validate tha
 
 ## Test the connection from the Channel Builder {#test-connection}
 
-While a custom channel is in **[!UICONTROL Draft]** status, use the **[!UICONTROL Test]** button in the Channel Builder to send a test request to your endpoint and validate the end-to-end connection before activating. [Learn more](create-custom-channel.md#test-connection)
+While a custom channel is in **[!UICONTROL Draft]** status, use the **[!UICONTROL Test]** button in the Channel Builder to send a test request to your endpoint and validate the end-to-end connection before activating. [Learn more](create-custom-channel.md#test-activate)
 
 ![Test connection button](assets/custom_channel_test_connection.png){width="70%"}
 
@@ -36,6 +49,16 @@ This test confirms:
 * That the endpoint returns an HTTP 2xx response.
 
 Check your external system's logs to confirm that the test request was received with the expected headers and payload structure.
+
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also test a custom channel with the **Channel Builder** skill.
+
+Try this prompt: *Test my new custom channel.*
+
+[Explore Coworker skills for channels](../channels/channels-coworker-skills.md#channel-builder)
+
+>[!ENDSHADEBOX]
 
 ## Preview and test your custom channel experience {#preview-test}
 

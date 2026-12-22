@@ -54,7 +54,7 @@ This use case explains all the steps required to send an email using the integra
 >
 >In order to use this integration, you must have Campaign v7/v8 build 9125 or higher.
 
-First, create a transactional email template in Campaign. Then, in Journey Optimizer, create the event, action, and design the journey.
+First, create a transactional email template in Campaign. Then, in Journey Optimizer, create the event and the action, and design the journey.
 
 To learn more about the Campaign integration, refer to these pages:
 
@@ -128,6 +128,8 @@ Your Campaign instance must be provisioned for this integration. The Transaction
 1. Add the action and map each field to the correct field in Journey Optimizer. 
 
     ![Action parameter mapping with expression editor for dynamic values](assets/accintegration-uc-10.png)
+
+1. Click **[!UICONTROL Validate]** in the journey header. Resolve any errors in the Alerts panel and validate again before continuing. [Learn about journey validation](publish-journey.md#validate).
 
 1. Test your journey.
 

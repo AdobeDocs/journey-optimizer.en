@@ -9,7 +9,7 @@ role: Admin
 level: Experienced
 keywords: channel, surface, technical, parameters, optimizer
 exl-id: 9038528f-3da0-4e0e-9b82-b72c67b42391
-TQID: https://experienceleague.adobe.com/tdx7MWEI1dzl2d8XsgStZmt2ccngiRJapEF-yxfv5vw
+TQID: 'https://experienceleague.adobe.com/tdx7MWEI1dzl2d8XsgStZmt2ccngiRJapEF-yxfv5vw'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -27,9 +27,14 @@ subfeature_v2:
     internal-label: Get started
   - id: e5329d1b-e590-4e24-a3fb-ef3fe0f2c721
     internal-label: Subdomains
+  - id: 3c5473a1-8c61-58ed-83fe-e928ccbe0743
+    internal-label: Channel Configuration
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
@@ -56,13 +61,13 @@ topic_v2:
 >title="Marketing action"
 >abstract="Choose the Marketing actions to link consent policies to the messages using this setup. All consent policies connected to the marketing action will be used to honor your customers' preferences."
 
-With [!DNL Journey Optimizer], you can set up channel configurations (i.e. message presets) that define all the technical parameters required for your messages: email type, sender email and name, reply and error routing, mobile apps, SMS configuration, and more. 
+With [!DNL Journey Optimizer], you can set up channel configurations (i.e. message presets) that define all the technical parameters required for your messages: email type, sender email and name, reply and error routing, mobile apps, mobile message configuration, and more. 
 
 >[!CAUTION]
 >
 > * To create, edit and delete channel configurations, you must have the [Manage messages presets](../administration/high-low-permissions.md#administration-permissions) permission.
 >
-> * You must perform the [Email configuration](../email/get-started-email-config.md), [Push configuration](../push/push-configuration.md), [SMS configuration](../mobile/mobile-configuration.md), [In-app configuration](../in-app/inapp-configuration.md), [Code-based configuration](../code-based/code-based-configuration.md), [Web configuration](../web/web-configuration.md) and [Direct mail configuration](../direct-mail/direct-mail-configuration.md) steps before creating channel configurations.
+> * You must perform the [Email configuration](../email/get-started-email-config.md), [Push configuration](../push/push-configuration.md), [Mobile configuration](../mobile/mobile-configuration.md), [In-app configuration](../in-app/inapp-configuration.md), [Code-based configuration](../code-based/code-based-configuration.md), [Web configuration](../web/web-configuration.md) and [Direct mail configuration](../direct-mail/direct-mail-configuration.md) steps before creating channel configurations.
 
 Once channel configurations have been configured, you will be able to select them when creating messages from a journey or a campaign.
 
@@ -77,7 +82,7 @@ You can also use the guided channel setup to automate and validate channel setup
 >[!CONTEXTUALHELP]
 >id="ajo_admin_message_presets_header"
 >title="Channel configuration settings"
->abstract="When setting up a channel configuration, select the channel it applies to, and define all the technical parameters required for your sending, such as email type, sender name, mobile apps, SMS configuration, and more."
+>abstract="When setting up a channel configuration, select the channel it applies to, and define all the technical parameters required for your sending, such as email type, sender name, mobile apps, mobile configuration, and more."
 
 >[!CONTEXTUALHELP]
 >id="ajo_admin_message_presets"
@@ -93,15 +98,15 @@ To create a channel configuration, follow these steps:
 
 1. Access the **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]** menu, then click **[!UICONTROL Create channel configuration]**.
 
-    ![](assets/preset-create.png)
+    ![Create channel configuration button on the Channel configurations page](assets/preset-create.png)
 
 1. Enter a name and a description (optional) for the configuration, then select the channel to configure.
 
-    ![](assets/preset-general.png)
+    ![Channel configuration details section of the Create channel configuration page](assets/preset-general.png)
 
     >[!NOTE]
     >
-    > Names must begin with a letter (A-Z). It can only contain alpha-numeric characters. You can also use underscore `_`, dot`.` and hyphen `-` characters.
+    > Names must begin with a letter (A-Z). They can only contain alpha-numeric characters. You can also use underscore `_`, dot `.` and hyphen `-` characters.
 
 1. To assign custom or core data usage labels to the configuration, you can select **[!UICONTROL Manage access]**. [Learn more about Object Level Access Control (OLAC)](../administration/object-based-access.md).
 
@@ -113,18 +118,18 @@ To create a channel configuration, follow these steps:
     >
     >Consent policies are currently only available for organizations that have purchased the **Healthcare Shield** and **Privacy and Security Shield** add-on offerings.
 
-    ![](assets/surface-marketing-action.png)
+    ![Marketing Action field with marketing actions selected in a channel configuration](assets/surface-marketing-action.png)
 
 1. Once all the parameters have been configured, click **[!UICONTROL Submit]** to confirm. You can also save the channel configuration as draft and resume its configuration later on.
 
-    ![](assets/preset-submit.png)
+    ![Save as draft and Submit buttons at the top of the Create channel configuration page](assets/preset-submit.png)
 
     >[!NOTE]
     >
     >You cannot proceed with email configuration creation while the selected IP pool is under [edition](ip-pools.md#edit-ip-pool) (**[!UICONTROL Processing]** status), and has never been associated with the selected subdomain. [Learn more](#subdomains-and-ip-pools)
     >
     >Save the configuration as draft and wait until the IP pool has the **[!UICONTROL Success]** status to resume configuration creation.
-    
+
 1. Once the channel configuration has been created, it displays in the list with the **[!UICONTROL Processing]** status.
 
     During this step, several checks will be performed to verify that it has been configured properly. <!--The processing time is around **48h-72h**, and can take up to **7-10 business days**.-->
@@ -133,7 +138,7 @@ To create a channel configuration, follow these steps:
     > When creating an email configuration for a subdomain, the processing time varies as detailed below:
     >
     > * For **new subdomains**, the process for creating the first channel configuration can take **10 min to 10 days**.
-    > * For **non production sandboxes**, or if the selected subdomain is **already used** in another approved channel configuration, the process takes only up to **3 hours**.
+    > * For **non-production sandboxes**, or if the selected subdomain is **already used** in another approved channel configuration, the process takes only up to **3 hours**.
 
 
     These checks include configuration and technical tests that are performed by the Adobe team:
@@ -153,21 +158,31 @@ To create a channel configuration, follow these steps:
 
 1. Once the checks are successful, the channel configuration gets the **[!UICONTROL Active]** status. It is ready to be used to deliver messages.
 
-    ![](assets/preset-active.png)
+    ![Active status of a channel configuration in the Channel configurations list](assets/preset-active.png)
 
 ## Monitor channel configurations {#monitor-channel-surfaces}
 
 All your channel configurations display in the **[!UICONTROL Channels]** > **[!UICONTROL Channel configurations]** menu. Filters are available to help you browse through the list (channel, user, status).
 
-![](assets/preset-filters.png)
+![Filters pane of the Channel configurations page with the Status drop-down open](assets/preset-filters.png)
 
 Once created, channel configurations can have the following statuses:
 
 * **[!UICONTROL Draft]**: The channel configuration has been saved as a draft and has not been submitted yet. Open it to resume the configuration.
-* **[!UICONTROL Processing]**: The channel configuration has been submitted and is going through several verifications steps.
+* **[!UICONTROL Processing]**: The channel configuration has been submitted and is going through several verification steps.
 * **[!UICONTROL Active]**: The channel configuration has been verified and can be selected to create messages.
 * **[!UICONTROL Failed]**: One or several checks have failed during the channel configuration verification.
 * **[!UICONTROL Deactivated]**: The channel configuration is deactivated. It cannot be used to create new messages.
+
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also view, list, and inspect your channel configurations with the **Channel Operation** skill.
+
+Try this prompt: *Show me all my email channel configurations.*
+
+[Explore Coworker skills for channels](../channels/channels-coworker-skills.md#channel-operation)
+
+>[!ENDSHADEBOX]
 
 ### Channel configuration failure reasons {#channel-config-failure}
 
@@ -175,9 +190,9 @@ In case a channel configuration creation fails, the details on each possible fai
 
 If one of these errors occurs, contact [Adobe Customer Care](https://helpx.adobe.com/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html){target="_blank"} to get assistance.
 
-* **SPF validation failed**: SPF (Sender Policy Framework) is an email authentication protocol that allows to specify authorized IPs that can send emails from a given subdomain. SPF validation failure means that the IP addresses in the SPF record do not match the IP addresses used for sending emails to the mailbox providers. 
+* **SPF validation failed**: SPF (Sender Policy Framework) is an email authentication protocol that allows you to specify authorized IPs that can send emails from a given subdomain. SPF validation failure means that the IP addresses in the SPF record do not match the IP addresses used for sending emails to the mailbox providers. 
 
-* **DKIM validation failed**: DKIM (DomainKeys Identified Mail) allows the recipient server to verify that the received message was sent by the genuine sender of the associated domain and that the content of the original message was not altered on its way. DKIM validation failure means that the receiving mail servers are unable to verify the authenticity of the message content and its association with the sending domain.:
+* **DKIM validation failed**: DKIM (DomainKeys Identified Mail) allows the recipient server to verify that the received message was sent by the genuine sender of the associated domain and that the content of the original message was not altered on its way. DKIM validation failure means that the receiving mail servers are unable to verify the authenticity of the message content and its association with the sending domain.
 
 * **MX record validation failed**: MX (Mail eXchange) record validation failure means that the mail servers responsible for accepting inbound emails on behalf of a given subdomain are not correctly configured.
 
@@ -199,7 +214,7 @@ To edit a channel configuration, follow the steps below.
 
 1. From the list, click a channel configuration name to open it.
 
-    ![](assets/preset-name.png)
+    ![Channel configuration name link in the Channel configurations list](assets/preset-name.png)
 
 1. Edit its properties as desired.
 
@@ -219,7 +234,7 @@ For channel configurations that have the **[!UICONTROL Active]** status, you can
 
 Click the **[!UICONTROL Recent update]** icon that is displayed next to the active configuration name.
 
-![](assets/preset-recent-update-icon.png)
+![Recent update button next to an active channel configuration name](assets/preset-recent-update-icon.png)
 
 <!--You can also access the update details from an active channel configuration while update is in progress.-->
 
@@ -231,7 +246,7 @@ On the **[!UICONTROL Recent update]** screen, you can see information such as th
 
 A channel configuration update can have the following statuses:
 
-* **[!UICONTROL Processing]**: The channel configuration update has been submitted and is going through several verifications steps.
+* **[!UICONTROL Processing]**: The channel configuration update has been submitted and is going through several verification steps.
 * **[!UICONTROL Success]**: The updated channel configuration has been verified and can be selected to create messages.
 * **[!UICONTROL Failed]**: One or several checks have failed during the channel configuration update verification.
 
@@ -257,7 +272,7 @@ If you edit a configuration that was already active:
 
 >[!NOTE]
 >
->You cannot modify a channel configuration while update is in progress. You can still click its name, but all the fields are greyed out. The changes will not be reflected until the update is successful.
+>You cannot modify a channel configuration while an update is in progress. You can still click its name, but all the fields are greyed out. The changes will not be reflected until the update is successful.
 
 #### Success {#success}
 
@@ -292,17 +307,19 @@ To deactivate a channel configuration, follow the steps below.
 
 1. Select **[!UICONTROL Deactivate]**.
 
-    ![](assets/preset-deactivate.png)
+    ![Deactivate option in the More actions menu of an active channel configuration](assets/preset-deactivate.png)
 
 >[!NOTE]
 >
->Deactivated channel configurations cannot be deleted to avoid any issue in journeys using these configurations to send messages.
+>Deactivated channel configurations cannot be deleted to avoid any issue in journeys using these configurations to send messages. Their names remain reserved, so you cannot reuse them for new channel configurations.
 
 You cannot directly edit a deactivated channel configuration. However, you can duplicate it and edit the copy to create a new version that you will use to create new messages. You can also activate it again, and wait until the update is successful to edit it.
 
-![](assets/preset-activate.png)
+![Activate option in the More actions menu of a deactivated channel configuration](assets/preset-activate.png)
 
 ## Add tags to a channel configuration {#channel-config-tags}
+
+To organize your channel configurations with tags, follow these steps:
 
 1. Access the channel configurations list.
 
@@ -312,12 +329,14 @@ You cannot directly edit a deactivated channel configuration. However, you can d
 
 1. Select Adobe Experience Platform tags from the list to categorize your channel configuration for improved search. [Learn how to work with Unified Tags](../start/search-filter-categorize.md#tags)
 
-    ![](assets/config-edit-tags.png)
+    ![Edit Tags option in the More actions menu of an active channel configuration](assets/config-edit-tags.png)
 
-1. Once you assigned tags to your channel configurations, you can [filter](../start/search-filter-categorize.md#filter-on-tags) them on tags.
+1. Once you have assigned tags to your channel configurations, you can [filter](../start/search-filter-categorize.md#filter-on-tags) them on tags.
 
-## How-to video{#video-presets}
+## How-to video {#video-presets}
 
 Learn what channel configurations are and how they are used in Adobe Journey Optimizer.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3433124/?learn=on)
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-channel-surfaces.md}}

@@ -7,9 +7,12 @@ role: User
 level: Intermediate
 exl-id: 1b73b398-050a-40bb-a8ae-1c66e3e26ce8
 version: Journey Orchestration
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: a4cb03e1-327e-499d-9de8-e0c0db8a63a2
-    internal-label: Decisioning
+    internal-label: Decision capabilities
   - id: a984631b-2bae-4860-9b15-69c41a799dcb
     internal-label: APIs and SDKs
 subfeature_v2:
@@ -17,6 +20,12 @@ subfeature_v2:
     internal-label: Decisioning API
   - id: eb547372-2a95-4d13-b0fd-f720c9895880
     internal-label: Edge Decisioning
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 ---
 # Create selection strategies {#selection-strategies}
 
@@ -42,17 +51,19 @@ A selection strategy is reusable, and consists of a collection associated with a
 
 ## Access and manage selection strategies
 
+To view and manage the selection strategies used in your decisions, follow these steps:
+
 1. Go to **[!UICONTROL Decisioning]** > **[!UICONTROL Strategy setup]** > **[!UICONTROL Selection strategies]**.
 
 1. All the selection strategies created so far are listed. Filters are available to help you retrieve strategies according to the ranking method.
 
-    ![](assets/strategy-list-filters.png)
+    ![Selection strategies list with the Ranking method filters](assets/strategy-list-filters.png)
 
 1. Click a selection strategy name to edit it.
 
 1. The collection, ranking method and eligibility selected for each strategy are also displayed. You can click the icon next to each collection name to directly edit a collection.
 
-    ![](assets/strategy-list-edit-collection.png)
+    ![Selection strategies list with the icon next to a collection name](assets/strategy-list-edit-collection.png)
 
 ## Create a selection strategy {#create-selection-strategy}
 
@@ -60,7 +71,7 @@ To create a selection strategy, follow the steps below.
 
 1. From the **[!UICONTROL Selection strategies]** inventory, click **[!UICONTROL Create selection strategy]**.
 
-    ![](assets/strategy-create-button.png)
+    ![Create selection strategy button in the Selection strategies inventory](assets/strategy-create-button.png)
 
 1. Add a name for your strategy.
 
@@ -70,13 +81,13 @@ To create a selection strategy, follow the steps below.
 
 1. Fill in the details for your selection strategy, starting by the name.
 
-    ![](assets/strategy-create-screen.png)
+    ![Create selection strategy screen with empty fields](assets/strategy-create-screen.png)
 
 1. Select the [collection](collections.md) that contains the offers to consider.
 
 1. Use the **[!UICONTROL Eligibility]** field to restrict the selection of offers for this selection strategy.
 
-    ![](assets/strategy-create-eligibility.png)
+    ![Eligibility drop-down on the Create selection strategy screen](assets/strategy-create-eligibility.png)
 
     * To restrict the selection of the offers to the members of an Experience Platform audience, select **[!UICONTROL Audiences]** and choose an audience from the list. [Learn how to work with audiences](../audience/about-audiences.md)
 
@@ -84,7 +95,7 @@ To create a selection strategy, follow the steps below.
 
 1. Define the ranking method you want to use to select the best offer for each profile. [Learn more](#select-ranking-method)
 
-    ![](assets/strategy-create-ranking.png)
+    ![Ranking method drop-down on the Create selection strategy screen](assets/strategy-create-ranking.png)
 
     * By default, if multiple offers are eligible for this strategy, the [Offer priority](#offer-priority) method uses the value defined in the offers.
 
@@ -110,7 +121,7 @@ If several offers are eligible for a given selection strategy, you can choose th
 
 By default, when several offers are eligible in a decision policy, the items with the highest **priority** will be delivered to the customers first.
 
-![](assets/item-priority.png){width=85%}
+![Priority field on the Attributes step of the Create offer item screen](assets/item-priority.png){width=85%}
 
 Offers' priority scores are assigned when creating a [decision item](items.md).
 
@@ -130,5 +141,6 @@ Once an AI model has been created, you can use it in a selection strategy. If mu
 
 >[!NOTE]
 >
->Currently the [Lift Measurement](ranking/auto-optimization-model.md#lift) report is only available for the [Personalized optimization](ranking/personalized-optimization-model.md) AI model.
+>Currently the [Lift Measurement](ranking/ai-model-observability.md#access-ai-model-details) report is only available for the [Personalized optimization](ranking/personalized-optimization-model.md) AI model.
 
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-selection-strategies.md}}

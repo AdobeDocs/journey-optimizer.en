@@ -34,7 +34,7 @@ subfeature_v2:
 >[!CONTEXTUALHELP]
 >id="ajo_orchestration_change_dimension"
 >title="Change dimension activity"
->abstract="This activity allows you to change the targeting dimension as you are building an audience. It shifts the axis depending on the data template and the input dimension. For example, you can switch from the "contracts" dimension to the "clients" dimension."
+>abstract="This activity allows you to change the targeting dimension as you are building an audience. It shifts the axis depending on the data template and the input dimension. For example, you can switch from the **contracts** dimension to the **clients** dimension."
 
 As a marketer, you can enhance audience targeting by shifting from one data entity to a related one within an Orchestrated campaign. This enables you to move beyond user profiles and focus on specific behaviors, such as purchases, bookings, or other interactions.
 
@@ -56,7 +56,7 @@ Follow these steps to configure the **[!UICONTROL Change dimension]** activity:
 
 1. Add a **[!UICONTROL Change dimension]** activity to your Orchestrated campaign.
 
-   ![](../assets/orchestrated-change-dimension.png)
+   ![Change dimension activity properties with the New target dimension field](../assets/orchestrated-change-dimension.png)
 
 1. Define the **[!UICONTROL New target dimension]**. The Change dimension step uses an external join: all records from the input population pass through, including those with no matching entry in the new dimension.
 
@@ -67,10 +67,12 @@ Follow these steps to configure the **[!UICONTROL Change dimension]** activity:
 
 ## Example {#example}
 
-This use case focuses on sending an SMS to profiles who have created a wishlist within the past month.
+This use case focuses on sending a mobile message to profiles who have created a wishlist within the past month.
 
 Begin with a **[!UICONTROL Build audience]** activity, using the **[!UICONTROL Wishlist]** targeting dimension to identify all relevant wishlists.
 
-Then, add a **[!UICONTROL Change dimension]** activity to switch the targeting dimension from **[!UICONTROL Wishlist]** to **[!UICONTROL Recipient].** This step ensures the Orchestrated campaign targets the correct profiles linked to those wishlists, allowing the SMS to be sent to the intended profiles.
+Then, add a **[!UICONTROL Change dimension]** activity to switch the targeting dimension from **[!UICONTROL Wishlist]** to **[!UICONTROL Recipient].** This step ensures the Orchestrated campaign targets the correct profiles linked to those wishlists, allowing the mobile message to be sent to the intended profiles.
 
-![](../assets/orchestrated-change-dimension-example.png)
+![Campaign flow from Build audience through Change dimension to Recipients, then SMS](../assets/orchestrated-change-dimension-example.png)
+
+{{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-activities-change-dimension.md}}

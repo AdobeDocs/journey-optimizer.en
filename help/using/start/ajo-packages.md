@@ -9,12 +9,23 @@ role: Admin, User
 level: Beginner
 keywords: journey optimizer, package, license, campaigns, journeys, channels, decisioning, outbound, mobile, web, modular, sms, mms, whatsapp, add-ons, select, prime, ultimate, legacy
 hide: true
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: bb359667-ec7d-4d4b-8663-5850fc219d32
     internal-label: Administration
 subfeature_v2:
   - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
     internal-label: Get started
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
 ---
 
 # Adobe Journey Optimizer packages and capabilities {#ajo-packages}
@@ -31,7 +42,7 @@ Package availability and included capabilities may vary based on your agreement,
 
 >[!TIP]
 >
->**Not sure which model you're on?** If you purchased [!DNL Adobe Journey Optimizer] under the modular packaging model, the base offers and add-ons described on this page apply to you. If you see **Select**, **Prime**, or **Ultimate** referenced in your contract, you are on a legacy packaging model — contact your Adobe representative to confirm your current entitlements.
+>**Not sure which model you are on?** If you purchased [!DNL Adobe Journey Optimizer] under the modular packaging model, the base offers and add-ons described on this page apply to you. If you see **Select**, **Prime**, or **Ultimate** referenced in your contract, you are on a legacy packaging model — contact your Adobe representative to confirm your current entitlements.
 
 ## Quick answers {#quick-answers}
 
@@ -77,7 +88,7 @@ Three base offers are available. Each one matches a different way of engaging cu
 |--|:-----------------------------:|:----------------------------:|:----------------------------------------:|
 | [Audience-based batch orchestration](../campaigns/get-started-with-campaigns.md) | ✓ | Limited<sup>1</sup> | ✓ |
 | [Real-time event-driven orchestration](../building-journeys/journey-gs.md) | — | ✓ | ✓ |
-| Transactional messaging (email, push, SMS) | ✓ | ✓ | ✓ |
+| Transactional messaging (email, push, mobile messages) | ✓ | ✓ | ✓ |
 | [Channel add-ons available](#channel-addons) | ✓ | ✓ | ✓ |
 | [Decisioning add-on available](#decisioning-addon) | ✓ | ✓ | ✓ |
 
@@ -105,7 +116,7 @@ Includes Deliverability Fundamentals for IP warming support on new instances. Fo
 
 Engage app users with in-session and persistent mobile experiences.
 
-**Includes:** [in-app messaging](../in-app/get-started-in-app.md), [push notifications](../push/get-started-push.md), [content cards](../content-card/get-started-content-card.md), [code-based channels](../code-based/get-started-code-based.md) for mobile surfaces
+**Includes:** [in-app messaging](../in-app/get-started-in-app.md), [push notifications](../push/get-started-push.md), [content cards](../../rp_landing_pages/content-card-landing-page.md), [code-based channels](../code-based/get-started-code-based.md) for mobile surfaces
 
 **Typical use cases:** onboarding flows, feature announcements, loyalty nudges, real-time in-app offers
 
@@ -125,7 +136,7 @@ Personalize web experiences without deploying code.
 
 The **All Channels** add-on bundles Outbound Delivery + Mobile + Web in a single purchase.
 
-**Includes:** every channel from the three individual add-ons — [email](../email/get-started-email.md), [push notifications](../push/get-started-push.md), [direct mail](../direct-mail/get-started-direct-mail.md), [in-app messaging](../in-app/get-started-in-app.md), [content cards](../content-card/get-started-content-card.md), [web channel](../web/get-started-web.md), and [code-based channels](../code-based/get-started-code-based.md)
+**Includes:** every channel from the three individual add-ons — [email](../email/get-started-email.md), [push notifications](../push/get-started-push.md), [direct mail](../direct-mail/get-started-direct-mail.md), [in-app messaging](../in-app/get-started-in-app.md), [content cards](../../rp_landing_pages/content-card-landing-page.md), [web channel](../web/get-started-web.md), and [code-based channels](../code-based/get-started-code-based.md)
 
 **Typical use cases:** coordinated omnichannel programs that span outbound, mobile app, and web — for example, a campaign that follows up an email with an in-app message and a personalized web banner
 
@@ -139,15 +150,15 @@ The **All Channels** add-on bundles Outbound Delivery + Mobile + Web in a single
 
 ### Additional channels {#additional-channels}
 
-Some channels aren't tied to a single channel add-on. Their availability depends on your licensed configuration, agreement, and — for partner channels — a third-party business account.
+Some channels are not tied to a single channel add-on. Their availability depends on your licensed configuration, agreement, and — for partner channels — a third-party business account.
 
-**📲 SMS / MMS** — Send text and multimedia messages to mobile phone numbers. Transactional SMS (real-time, event-triggered) is supported with every base offer; broader marketing use of SMS / MMS depends on your licensed configuration. [Learn how to send mobile messages](../mobile/get-started-mobile.md)
+**📲 Mobile messages** — Send text and multimedia messages to mobile phone numbers. Transactional SMS (real-time, event-triggered) is supported with every base offer; broader marketing use of Mobile messages depends on your licensed configuration. [Learn how to send mobile messages](../mobile/get-started-mobile.md)
 
 **💬 WhatsApp** — Send messages through WhatsApp Business. Requires a WhatsApp Business account, and availability depends on your agreement and licensed configuration. [Learn how to use WhatsApp](../whatsapp/get-started-whatsapp.md)
 
 >[!NOTE]
 >
->Confirm SMS / MMS and WhatsApp availability for your organization with your Adobe representative — these channels are not part of the standard Outbound Delivery, Mobile, or Web add-ons.
+>Confirm Mobile messages and WhatsApp availability for your organization with your Adobe representative — these channels are not part of the standard Outbound Delivery, Mobile, or Web add-ons.
 
 ## Step 3 — Add advanced capabilities {#advanced-addons}
 
@@ -172,24 +183,24 @@ Determined by your base offer.
 
 | Capability | Campaigns | Journeys | Campaigns & Journeys |
 |-----------|:---------:|:--------:|:--------------------:|
-| Transactional messaging ([email](../email/get-started-email.md), [push](../push/get-started-push.md), [SMS](../mobile/get-started-mobile.md)) | ✓ | ✓ | ✓ |
+| Transactional messaging ([email](../email/get-started-email.md), [push](../push/get-started-push.md), [mobile message](../mobile/get-started-mobile.md)) | ✓ | ✓ | ✓ |
 | [Batch campaigns](../campaigns/get-started-with-campaigns.md) | ✓ | — | ✓ |
-| [Orchestrated campaigns](../orchestrated/gs-orchestrated-campaigns.md) _(email, SMS, push, direct mail only)_ | ✓ | — | ✓ |
+| [Orchestrated campaigns](../orchestrated/gs-orchestrated-campaigns.md) _(email, mobile messages, push, direct mail, LINE, custom channels only)_ | ✓ | — | ✓ |
 | [Automated journeys](../building-journeys/journey-gs.md) | — | ✓ | ✓ |
 | [Real-time event triggers](../event/about-events.md) | — | ✓ | ✓ |
 
 ### Channels and advanced capabilities {#channel-capabilities}
 
-Most channels are available on all three base offers and require the listed add-on. A few — such as SMS / MMS and WhatsApp — depend on your licensed configuration.
+Most channels are available on all three base offers and require the listed add-on. A few — such as Mobile messages and WhatsApp — depend on your licensed configuration.
 
 | Capability | Availability | Add-on required |
 |-----------|-------------|----------------|
 | [Email](../email/get-started-email.md) | All base offers | Outbound Delivery |
 | [Push notifications](../push/get-started-push.md) | All base offers | Outbound Delivery |
 | [Direct mail](../direct-mail/get-started-direct-mail.md) | All base offers | Outbound Delivery |
-| [SMS / MMS](../mobile/get-started-mobile.md) | Based on your licensed configuration | Based on your licensed configuration |
+| [Mobile messages](../mobile/get-started-mobile.md) | Based on your licensed configuration | Based on your licensed configuration |
 | [In-app messaging](../in-app/get-started-in-app.md) | All base offers | Mobile |
-| [Content cards](../content-card/get-started-content-card.md) | All base offers | Mobile |
+| [Content cards](../../rp_landing_pages/content-card-landing-page.md) | All base offers | Mobile |
 | [Web channel](../web/get-started-web.md) | All base offers | Web |
 | [Code-based experiences](../code-based/get-started-code-based.md) | All base offers | Mobile or Web |
 | [WhatsApp](../whatsapp/get-started-whatsapp.md) | Based on your licensed configuration | WhatsApp |
@@ -198,13 +209,13 @@ Most channels are available on all three base offers and require the listed add-
 
 >[!NOTE]
 >
->**Transactional messaging vs. channel add-ons.** Basic transactional messaging (event-triggered email, push, and SMS) is included with every base offer. The **Outbound Delivery**, **Mobile**, and **Web** add-ons unlock full marketing and campaign use of those channels, along with the additional surfaces listed above.
+>**Transactional messaging vs. channel add-ons.** Basic transactional messaging (event-triggered email, push, and mobile message) is included with every base offer. The **Outbound Delivery**, **Mobile**, and **Web** add-ons unlock full marketing and campaign use of those channels, along with the additional surfaces listed above.
 
 ## Frequently asked questions {#faq}
 
 +++**Which channels are supported in Orchestrated campaigns?**
 
-[Orchestrated campaigns](../orchestrated/gs-orchestrated-campaigns.md) (multi-step audience workflows using the Campaign Orchestration feature) support **email, SMS, push notifications, and direct mail** only. Web, in-app, code-based, and content card channels are not supported in orchestrated campaign workflows.
+[Orchestrated campaigns](../orchestrated/gs-orchestrated-campaigns.md) (multi-step audience workflows using the Campaign Orchestration feature) support **email, mobile messages, push notifications, direct mail, LINE, and custom channels** only. Web, in-app, code-based, and content card channels are not supported in orchestrated campaign workflows. For the full list of channels by journey and campaign type, refer to [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
 
 +++
 
@@ -214,7 +225,7 @@ No. Decisioning is a distinct advanced capability add-on and is not included in 
 
 +++
 
-+++**I've heard of Select, Prime, or Ultimate. Are those still the current packaging model?**
++++**I have heard of Select, Prime, or Ultimate. Are those still the current packaging model?**
 
 [!DNL Adobe Journey Optimizer] is now offered through a modular packaging model built around base offers (Campaigns, Journeys, Campaigns & Journeys) and add-ons. If you are an existing customer using Select, Prime, or Ultimate terminology, see [Legacy packaging](#legacy-packaging) below for a capability reference, or contact your Adobe representative to confirm your current entitlements.
 
@@ -232,7 +243,7 @@ The sections above describe the current modular packaging model. If your agreeme
 
 - Scheduled batch campaigns and transactional messaging
 - Core campaign and journey execution
-- Email, SMS, push, and custom action channel foundations
+- Email, mobile, push, and custom action channel foundations
 - Standard orchestration guardrails
 
 **Prime** — Includes everything in Select, plus real-time orchestration and inbound channels:
@@ -252,7 +263,7 @@ The sections above describe the current modular packaging model. If your agreeme
 | Capability | What you can do | Select | Prime | Ultimate | Learn more |
 |-----------|----------------|:------:|:-----:|:--------:|-----------|
 | **Email** | Design and send personalized email messages | ✓ | ✓ | ✓ | [Learn how to send email](../email/get-started-email.md) |
-| **SMS / MMS** | Send text and multimedia messages | ✓ | ✓ | ✓ | [Learn how to send mobile messages](../mobile/get-started-mobile.md) |
+| **Mobile messages** | Send text and multimedia messages | ✓ | ✓ | ✓ | [Learn how to send mobile messages](../mobile/get-started-mobile.md) |
 | **Push notifications** | Send mobile push alerts | ✓ | ✓ | ✓ | [Learn how to send push notifications](../push/get-started-push.md) |
 | **Batch campaigns** | Schedule messages to an audience | ✓ | ✓ | ✓ | [Learn how to create campaigns](../campaigns/get-started-with-campaigns.md) |
 | **Automated journeys** | Design event-triggered customer journeys | ✓ | ✓ | ✓ | [Learn how to build journeys](../building-journeys/journey-gs.md) |
@@ -260,7 +271,7 @@ The sections above describe the current modular packaging model. If your agreeme
 | **In-app messaging** | Display messages inside your mobile app | — | ✓ | ✓ | [Learn how to use in-app messaging](../in-app/get-started-in-app.md) |
 | **Web channel** | Personalize web pages in real time | — | ✓ | ✓ | [Learn how to use the web channel](../web/get-started-web.md) |
 | **Code-based experiences** | Personalize any surface via API or SDK | — | ✓ | ✓ | [Learn how to use code-based experiences](../code-based/get-started-code-based.md) |
-| **Content cards** | Deliver persistent, non-intrusive in-product messages | — | ✓ | ✓ | [Learn how to use content cards](../content-card/get-started-content-card.md) |
+| **Content cards** | Deliver persistent, non-intrusive in-product messages | — | ✓ | ✓ | [Learn how to use content cards](../../rp_landing_pages/content-card-landing-page.md) |
 | **Direct mail** | Create and send physical mail pieces | — | Available with Prime and above | ✓ | [Learn how to use direct mail](../direct-mail/get-started-direct-mail.md) |
 | **Decisioning** | Select the best offer for each customer in real time | — | — | ✓ | [Learn how to use decisioning](../experience-decisioning/gs-experience-decisioning.md) |
 | **AI-powered ranking** | Optimize offer and content selection using machine learning | — | — | ✓ | [Learn about AI models](../offers/ranking/ai-models.md) |
@@ -270,12 +281,12 @@ The sections above describe the current modular packaging model. If your agreeme
 
 ## Next steps {#next-steps}
 
-Now that you understand how [!DNL Adobe Journey Optimizer] is packaged, here's where to go next:
+Now that you understand how [!DNL Adobe Journey Optimizer] is packaged, here is where to go next:
 
 - **Get started with the product** — Set up your environment and learn the core concepts. [Get started with Journey Optimizer](get-started.md)
 - **Plan your implementation** — Follow the structured onboarding path for your project. [Onboarding project guide](onboarding-hub.md)
 - **Check feature availability** — See which features are live, their lifecycle status (GA / LA / Beta), and when they shipped. [Feature availability](ajo-features-availability.md)
 - **Find the right use case** — Map your engagement goals to the capabilities that support them. [Use case guide](ajo-use-case-guide.md)
-- **Configure your channels** — Once you know which add-ons you have, set up the channels you need: [email](../email/get-started-email.md), [push notifications](../push/get-started-push.md), [SMS / MMS](../mobile/get-started-mobile.md), [in-app messaging](../in-app/get-started-in-app.md), [content cards](../content-card/get-started-content-card.md), [the web channel](../web/get-started-web.md), and [code-based experiences](../code-based/get-started-code-based.md).
+- **Configure your channels** — Once you know which add-ons you have, set up the channels you need: [email](../email/get-started-email.md), [push notifications](../push/get-started-push.md), [Mobile messages](../mobile/get-started-mobile.md), [in-app messaging](../in-app/get-started-in-app.md), [content cards](../../rp_landing_pages/content-card-landing-page.md), [the web channel](../web/get-started-web.md), and [code-based experiences](../code-based/get-started-code-based.md).
 
 {{$include /help/_includes/do-not-localize/start/ai-augmented-ajo-packages.md}}

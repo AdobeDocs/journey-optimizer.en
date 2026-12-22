@@ -10,34 +10,40 @@ role: User
 level: Intermediate
 exl-id: 7a217c97-57e1-4f04-a92c-37632f8dfe91
 version: Journey Orchestration
-TQID: https://experienceleague.adobe.com/30rooSeteomQEDdTg97LiJDU6-YUiRA0Au3DJp-LQH0
+TQID: 'https://experienceleague.adobe.com/30rooSeteomQEDdTg97LiJDU6-YUiRA0Au3DJp-LQH0'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
+  - id: edbd1a0e-46c8-49da-8c10-dba9ec80bba9
+    internal-label: Experience Platform
 feature_v2:
   - id: ad78185d-8f79-40ad-9bad-cbde74af74ee
     internal-label: Guardrails and limitations
   - id: a4cb03e1-327e-499d-9de8-e0c0db8a63a2
-    internal-label: Decisioning
+    internal-label: Decision capabilities
   - id: a984631b-2bae-4860-9b15-69c41a799dcb
     internal-label: APIs and SDKs
+subfeature_v2:
+  - id: a7a194a0-75e2-4913-8a83-14714fbf68e6
+    internal-label: Decisioning API
+  - id: eb547372-2a95-4d13-b0fd-f720c9895880
+    internal-label: Edge Decisioning
+  - id: b4e198c6-7f7a-437c-9abd-3255b73e0994
+    internal-label: Decision management limitations
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-subfeature_v2:
-  - id: a7a194a0-75e2-4913-8a83-14714fbf68e6
-    internal-label: Decisioning API
-  - id: eb547372-2a95-4d13-b0fd-f720c9895880
-    internal-label: Edge Decisioning
 ---
 # Create decisions {#create-offer-activities}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers decisions for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Create decision policies](../../experience-decisioning/create-decision-policy.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
 Decisions are containers for your offers that will leverage the Offer Decision Engine in order to pick the best offer to deliver, depending on the target of the delivery.
 
@@ -45,7 +51,7 @@ Decisions are containers for your offers that will leverage the Offer Decision E
 
 The list of decisions is accessible in the **[!UICONTROL Offers]** menu > **[!UICONTROL Decisions]** tab. Filters are available to help you retrieve decisions according to their status or start and end dates.
 
-![](../assets/activities-list.png)
+![Decisions tab of the Offers menu with Status and Date filters](../assets/activities-list.png)
 
 Before creating a decision, make sure that the components below have been created in the Offer Library:
 
@@ -61,13 +67,15 @@ Before creating a decision, make sure that the components below have been create
 >title="Offer decision details"
 >abstract="Specify the decision's name and define a start and end date and time if needed. To assign custom or core data usage labels to the decision, select **[!UICONTROL Manage access]**."
 
+To create an offer decision and define its details, follow these steps:
+
 1. Access the decision list, then click **[!UICONTROL Create decision]**.
 
 1. Specify the decision's name.
 
 1. Define a start and end date and time if needed, then click **[!UICONTROL Next]**.
 
-    ![](../assets/activities-name.png)
+    ![Details step of the Create new offer decision screen with start and end dates](../assets/activities-name.png)
 
 1. To assign custom or core data usage labels to the decision, select **[!UICONTROL Manage access]**. [Learn more about Object Level Access Control (OLAC)](../../administration/object-based-access.md)
 
@@ -88,23 +96,25 @@ Before creating a decision, make sure that the components below have been create
 >title="Evaluation criteria"
 >abstract="Evaluation criteria consists in an offer collection associated with an eligibility constraint and a ranking method to determine the offers to be shown in the placement. The sequence of evaluation criteria determines which collection would be evaluated first. At least one evaluation criterion is required."
 
+To define where offers are delivered and how they are evaluated, follow these steps:
+
 1. Select a placement from the drop-down list. It will be added to the first decision scope in your decision.
 
-    ![](../assets/activities-placement.png)
+    ![Add decision scopes step with the Placement drop-down open](../assets/activities-placement.png)
 
 1. Click **[!UICONTROL Add]** to select evaluation criteria for this placement.
 
-    ![](../assets/activities-evaluation-criteria.png)
+    ![Evaluation criteria section of decision scope 1 with the Add button](../assets/activities-evaluation-criteria.png)
 
-    Each criteria consists in an offer collection associated with an eligibility constraint and a ranking method to determine the offers to be shown in the placement.
+    Each criterion consists of an offer collection associated with an eligibility constraint and a ranking method to determine the offers to be shown in the placement.
     
     >[!NOTE]
     >
-    >At least one evaluation criteria is required.
+    >At least one evaluation criterion is required.
 
 1. Select the offer collection that contains the offers to consider, then click **[!UICONTROL Add]**.
 
-    ![](../assets/activities-collection.png)
+    ![Add offer collection dialog with the Collection preview](../assets/activities-collection.png)
 
     >[!NOTE]
     >
@@ -112,7 +122,7 @@ Before creating a decision, make sure that the components below have been create
 
     The selected collection is added to the criteria.
 
-    ![](../assets/activities-collection-added.png)
+    ![Evaluation criteria section with the chosen offer collection added](../assets/activities-collection-added.png)
 
 1. Use the **[!UICONTROL Eligibility]** field to restrict the selection of offers for this placement.
 
@@ -120,17 +130,17 @@ Before creating a decision, make sure that the components below have been create
 
     * To restrict the selection of the offers to the members of an Experience Platform audience, select **[!UICONTROL Audiences]**, then click **[!UICONTROL Add audiences]**.
 
-        ![](../assets/activity_constraint_segment.png)
+        ![Eligibility drop-down open with the Audiences option](../assets/activity_constraint_segment.png)
     
         Add one or several audiences from the left pane, and combine them using the **[!UICONTROL And]** / **[!UICONTROL Or]** logical operators.
 
-        ![](../assets/activity_constraint_segment2.png)
+        ![Select audiences dialog with two audiences combined with And](../assets/activity_constraint_segment2.png)
 
         Learn how to work with audiences in [this section](../../audience/about-audiences.md).
 
     * If you want to add a selection constraint with a decision rule, use the **[!UICONTROL Decision rule]** option and select the rule of your choice.
 
-        ![](../assets/activity_constraint_rule.png)
+        ![Eligibility set to Decision rule with the Add decision rule button](../assets/activity_constraint_rule.png)
 
         Learn how to create a decision rule in [this section](../offer-library/creating-decision-rules.md).
 
@@ -140,11 +150,11 @@ Before creating a decision, make sure that the components below have been create
     >
     >Profile estimates are unavailable when rule parameters include data not in the profile such as context data. For example, an eligibility rule that requires the current weather to be ≥80 degrees.
 
-    ![](../assets/activity_constraint-estimate.png)
+    ![Decision rule information pop-over with the Total profile estimate](../assets/activity_constraint-estimate.png)
 
 1. Define the ranking method you want to use to select the best offer for each profile. [Learn more](../offer-activities/configure-offer-selection.md).
 
-    ![](../assets/activity_ranking-method.png)
+    ![Ranking method drop-down open](../assets/activity_ranking-method.png)
 
     * By default, if multiple offers are eligible for this placement, the **[!UICONTROL Offer priority]** method uses the value defined in the offers: the offer with the highest priority score will be delivered to the user.
 
@@ -152,21 +162,21 @@ Before creating a decision, make sure that the components below have been create
 
 1. Click **[!UICONTROL Add]** to define more criteria for the same placement.
 
-    ![](../assets/activity_add-collection.png)
+    ![Evaluation criteria section with criterion 1 configured and an Add button below](../assets/activity_add-collection.png)
 
 1. When you add several criteria, they will be evaluated in a specific order. The first collection that was added to the sequence will be evaluated first, and so on. [Learn more](#evaluation-criteria-order)
     
     To change the default sequence, you can drag and drop the collections to reorder them as wanted.
 
-    ![](../assets/activity_reorder-collections.png)
+    ![Offer collection of the second criterion dragged above the first one](../assets/activity_reorder-collections.png)
     
 1. You can also evaluate several criteria at the same time. To do so, drag and drop the collection on top of another.
 
-    ![](../assets/activity_move-collection.png)
+    ![Offer collection dragged on top of criterion 1](../assets/activity_move-collection.png)
 
     They now have the same rank and thus will be evaluated at the same time. [Learn more](#evaluation-criteria-order)
 
-    ![](../assets/activity_same-rank-collections.png)
+    ![Two offer collections grouped under criterion 1 with the same rank](../assets/activity_same-rank-collections.png)
 
     >[!CAUTION]
     >
@@ -176,7 +186,7 @@ Before creating a decision, make sure that the components below have been create
 
 1. To add another placement for your offers as part of this decision, use the **[!UICONTROL New scope]** button. Repeat the steps above for each decision scope.
 
-    ![](../assets/activity_new-scope.png)
+    ![Add decision scopes step with the New scope button tooltip](../assets/activity_new-scope.png)
 
     >[!NOTE]
     >
@@ -190,19 +200,19 @@ As described above, an evaluation criteria consists of a collection, eligibility
 
 Inside a single decision scope, multiple criteria and their grouping determine the priority of the criteria and ranking of eligible offers. The first criteria has the highest priority and the criteria combined within the same 'group' have the same priority.
 
-For example, you have two collections, one in evaluation criteria A and one in evaluation criteria B. The request is for two offers to be sent back. Let's say there are two eligible offers from evaluation criteria A and three eligible offers from evaluation criteria B.
+For example, you have two collections, one in evaluation criteria A and one in evaluation criteria B. The request is for two offers to be sent back. Let us say there are two eligible offers from evaluation criteria A and three eligible offers from evaluation criteria B.
 
-* If the two evaluation criteria are **not combined** and/or in sequential order (1 and 2), the top two eligible offers from the evaluation criteria will be returned in the first row. If there are not two eligible offers for the first evaluation criteria, the decision engine will move on to the next evaluation criteria in sequence to find as many offers are still needed, and ultimately will return a fallback if needed.
+* If the two evaluation criteria are **not combined** and/or in sequential order (1 and 2), the top two eligible offers from the evaluation criteria will be returned in the first row. If there are not two eligible offers for the first evaluation criteria, the decision engine will move on to the next evaluation criteria in sequence to find as many offers as are still needed, and ultimately will return a fallback if needed.
 
-    ![](../assets/activity_consecutive-rank-collections.png)
+    ![Two evaluation criteria numbered 1 and 2, each with its own offer collection](../assets/activity_consecutive-rank-collections.png)
 
 * If the two collections are **evaluated at the same time**, as there are two eligible offers from evaluation criteria A and three eligible offers from evaluation criteria B, the five offers will all be stack ranked together based on the value determined by the respective ranking methods. Two offers are requested, therefore the top two eligible offers from these five offers will be returned.
 
-    ![](../assets/activity_same-rank-collections.png)
+    ![Two offer collections grouped under criterion 1 with the same rank](../assets/activity_same-rank-collections.png)
 
 +++ **Example with multiple criteria**
 
-Now let's consider an example where you have multiple criteria for a single scope divided into different groups.
+Now let us consider an example where you have multiple criteria for a single scope divided into different groups.
 
 You defined three criteria. Criteria 1 and Criteria 2 are combined together in Group 1 and Criteria 3 is independent (Group 2).
 
@@ -215,11 +225,11 @@ The eligible offers for each criteria and their priority (used in the ranking fu
 * Group 2:
     * Criteria 3 - (Offer 5, Offer 6) - Priority 0
 
-The highest priority criteria offers is evaluated first and added to the ranked offers list.
+The highest priority criteria offers are evaluated first and added to the ranked offers list.
 
 **Iteration 1:**
 
-Criteria 1 and Criteria 2 offers are evaluated together (Offer 1, Offer 2, Offer 3, Offer 4, Offer 5). Let's say the result is:
+Criteria 1 and Criteria 2 offers are evaluated together (Offer 1, Offer 2, Offer 3, Offer 4, Offer 5). Let us say the result is:
 
 Offer 1 - 10
 Offer 2 - 20
@@ -227,16 +237,16 @@ Offer 3 - 30 from Criteria 1, 45 from Criteria 2. The highest of both will be co
 Offer 4 - 40
 Offer 5 - 50
 
-The ranked offer are now as follows: Offer 5, Offer 3, Offer 4, Offer 2, Offer 1.
+The ranked offers are now as follows: Offer 5, Offer 3, Offer 4, Offer 2, Offer 1.
 
 **Iteration 2:**
 
-Criteria 3 offers are evaluated (Offer 5, Offer 6). Let's say the result is:
+Criteria 3 offers are evaluated (Offer 5, Offer 6). Let us say the result is:
 
 * Offer 5 - Will not be evaluated since it already exists in the result above.
 * Offer 6 - 60
 
-The ranked offers are now as follows: Offer 5 , Offer 3, Offer 4, Offer 2, Offer 1, Offer 6.
+The ranked offers are now as follows: Offer 5, Offer 3, Offer 4, Offer 2, Offer 1, Offer 6.
 
 +++
 
@@ -250,7 +260,7 @@ When you add several decision scopes to a decision, and if duplication is not al
 >
 >The **[!UICONTROL Allow Duplicates across placements]** parameter is set at the placement level. If duplication is set to false for any placement in a decisioning request, all placements in the request will inherit the false setting. [Learn more about duplication parameter](../offer-library/creating-placements.md)
 
-Let's take an example where you added two decision scopes such as:
+Let us take an example where you added two decision scopes such as:
 
 * Scope 1: There are four eligible offers (Offer 1, Offer 2, Offer 3, Offer 4) and the request is for two offers to be sent back.
 * Scope 2: There are four eligible offers (Offer 1, Offer 2, Offer 3, Offer 4) and the request is for two offers to be sent back.
@@ -290,7 +300,7 @@ The selection is as follows:
 
 When duplication is allowed across all placements, the same offer can be proposed multiple times across different placements. If enabled, the system will consider the same offer for multiple placements. [Learn more about duplication parameter](../offer-library/creating-placements.md)
 
-Let's take the same example as above where you added two decision scopes such as:
+Let us take the same example as above where you added two decision scopes such as:
 
 * Scope 1: There are four eligible offers (Offer 1, Offer 2, Offer 3, Offer 4) and the request is for two offers to be sent back.
 * Scope 2: There are four eligible offers (Offer 1, Offer 2, Offer 3, Offer 4) and the request is for two offers to be sent back.
@@ -339,7 +349,7 @@ After you defined the decision scopes, define the [fallback offer](../offer-libr
 
 To do so, select it from the list of available fallback offers for the placements defined in the decision.
 
-![](../assets/add-fallback-offer.png)
+![Add fallback offer step with a fallback offer selected](../assets/add-fallback-offer.png)
 
 >[!NOTE]
 >
@@ -353,18 +363,18 @@ You can click the **[!UICONTROL Open offer library]** link to display the list o
 
 If everything is configured properly, a summary of the decision properties displays. 
 
-1. Make sure the decision is ready to be used to  present offers to customers. All the decision scopes and the fallback offer it contains are displayed.
+1. Make sure the decision is ready to be used to present offers to customers. All the decision scopes and the fallback offer it contains are displayed.
 
-    ![](../assets/review-decision.png)
+    ![Summary step showing the decision scopes and the Fallback offer section](../assets/review-decision.png)
 
 1. You can expand or collapse each placement. You can preview the available offers, eligibility and ranking details for each placement. You can also display information on the estimated qualified profiles. Click **[!UICONTROL Refresh]** to update data.
 
-    ![](../assets/review-decision-details.png)
+    ![Summary step with the Eligibility pop-over and profile estimate](../assets/review-decision-details.png)
 
 1. Click **[!UICONTROL Finish]**.
 1. Select **[!UICONTROL Save and activate]**.
 
-    ![](../assets/save-activities.png)
+    ![Save offer decision dialog with the Save and activate button](../assets/save-activities.png)
     
     You can also save the decision as draft, in order to edit and activate it later on.
 
@@ -376,23 +386,23 @@ It is now ready to be used to deliver offers to customers.
 
 From the decision list, you can select the decision to display its properties. From there you can also edit it, change its status (**Draft**, **Live**, **Complete**, **Archived**), duplicate the decision, or delete it.
 
-![](../assets/decision_created.png)
+![Decisions list with a live decision selected and its properties panel](../assets/decision_created.png)
 
 Select the **[!UICONTROL Edit]** button to go back to the decision edition mode, where you can modify the decision's [details](#create-activity), [decision scopes](#add-decision-scopes) and [fallback offer](#add-fallback).
 
 >[!IMPORTANT]
 >
->If changes are made to an offer decision which is being used in a journey's message, you need to unpublish the journey and republish it.  This will ensure that the changes are incorporated into the journey's message and that the message is consistent with the latest updates.
+>If changes are made to an offer decision which is being used in a journey's message, you need to unpublish the journey and republish it. This will ensure that the changes are incorporated into the journey's message and that the message is consistent with the latest updates.
 
 Select a live decision and click **[!UICONTROL Deactivate]** to set the decision status back to **[!UICONTROL Draft]**.
 
 To set again the status to **[!UICONTROL Live]**, select the **[!UICONTROL Activate]** button that is now displayed.
 
-![](../assets/decision_activate.png)
+![Draft decision selected in the Decisions list with the Activate button](../assets/decision_activate.png)
 
 The **[!UICONTROL More actions]** button enables the actions described below.
 
-![](../assets/decision_more-actions.png)
+![More actions menu open for a selected live decision](../assets/decision_more-actions.png)
 
 * **[!UICONTROL Complete]**: sets the decision's status to **[!UICONTROL Complete]**, meaning the decision cannot be called anymore. This action is only available for activated decisions. The decision is still available from the list, but you cannot set its status back to **[!UICONTROL Draft]** or **[!UICONTROL Approved]**. You can only duplicate, delete or archive it.
 
@@ -410,24 +420,25 @@ The **[!UICONTROL More actions]** button enables the actions described below.
 
 You can also delete or change the status of multiple decisions at the same time by selecting the corresponding checkboxes.
 
-![](../assets/decision_multiple-selection.png)
+![Three decisions selected in the Decisions list with the More actions menu open](../assets/decision_multiple-selection.png)
 
 If you want to change the status of several decisions with different statuses, only the relevant statuses will be changed.
 
-![](../assets/decision_change-status.png)
+![Change status dialog to confirm the status change for selected decisions](../assets/decision_change-status.png)
 
 Once a decision has been created, you can click its name from the list.
 
-![](../assets/decision_click-name.png)
+![Decisions list with the cursor on a decision name and its details panel](../assets/decision_click-name.png)
 
 This enables you to access detailed information for that decision. Select the **[!UICONTROL Change log]** tab to [monitor all the changes](../get-started/user-interface.md#changes-logs) that have been made to the decision.
 
-![](../assets/decision_information.png)
+![Decision details page with the Change log tab](../assets/decision_information.png)
 
-## How-to video{#video}
+## How-to video {#video}
 
 Learn how to create offer activities in decision management.
 
 >[!VIDEO](https://video.tv.adobe.com/v/329606?quality=12)
 
 
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-activities-create-offer-activities.md}}

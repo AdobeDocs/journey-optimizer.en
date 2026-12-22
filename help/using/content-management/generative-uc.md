@@ -8,7 +8,7 @@ topic: Content Management, Artificial Intelligence
 role: User
 level: Beginner
 exl-id: 958ad2bb-b62e-431d-8ad6-7b294cbba544
-TQID: https://experienceleague.adobe.com/VAyIDrwFJtWtOd0h8nr9LK5F21Oe9wIWwvV-zFvCHtM
+TQID: 'https://experienceleague.adobe.com/VAyIDrwFJtWtOd0h8nr9LK5F21Oe9wIWwvV-zFvCHtM'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -26,6 +26,8 @@ subfeature_v2:
     internal-label: Publish
   - id: d6e0d39b-5df3-4c72-8263-fd834397ee97
     internal-label: AI content generation
+  - id: f659587f-8bf8-5d99-be43-652c46ebaa44
+    internal-label: Content Assistant
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -284,7 +286,7 @@ The **[!UICONTROL Mode]** option under **[!UICONTROL Image settings]** controls 
       Choose a folder from your Digital Asset Management library to set your DAM path.
     * **[!UICONTROL Creative]** (default): AI creates images with generative AI and does not pull images directly from your Digital Asset Management library.
 
-    ![](assets/image-mode-3.png)
+    ![Asset selection mode and DAM path in the Image settings menu](assets/image-mode-3.png)
 
 1. Click **[!UICONTROL Generate]** and browse the **[!UICONTROL Variation suggestions]** to find the desired Asset.
 
@@ -292,10 +294,12 @@ The **[!UICONTROL Mode]** option under **[!UICONTROL Image settings]** controls 
 
 1. If the image is coming from your library, click the **[!UICONTROL Image options]** to browse through your other relevant assets.
 
-    ![](assets/image-mode-1.png)
+    ![Variation in the Generate Email dialog with the Image options button](assets/image-mode-1.png)
 
 1. Click **[!UICONTROL Apply]** to change your asset.
 
 1. If AI does not find a matching image in your Digital Asset Management library, the variation shows a placeholder image. Add reference content or upload an image manually, then generate again.
 
-    ![](assets/image-mode-2.png)
+    ![Variation with a No Image Available placeholder in the Generate Email dialog](assets/image-mode-2.png)
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-generative-uc.md}}

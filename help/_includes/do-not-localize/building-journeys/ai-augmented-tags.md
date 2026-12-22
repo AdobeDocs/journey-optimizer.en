@@ -42,4 +42,15 @@ For complete understanding, this information should be combined with the documen
 * **Q: Who can delete tags or create tag categories?** — Only administrators can delete tags and manage tag categories via the Administration > Tags menu.
 * **Q: Why use tag categories instead of naming conventions?** — Tag categories enforce consistency through a controlled list, allow instant multi-dimensional filtering, keep journey names short and milestone-focused, and scale easily by adding new categories without rewriting naming rules.
 
+**Personas:**
+
+* **marketer:** Can add tags in the Tags field of the journey properties, selecting an existing tag or, if it is not available, selecting Create. Can display only journeys with certain tags using the filter of the Journey list, which also shows tags in a dedicated column. Can add or remove tags from any type of journey, such as live or draft, with the More actions icon and Edit tags. Can select the appropriate tag from each category in the journey properties each time a new journey is created. The page states that tags are case-insensitive and are preserved when a journey is duplicated or a new version is created. Where: "Add tags to a journey".
+
+**Onboarding:**
+
+* **Level:** Intermediate
+* **First minimal step:** In the journey properties, start typing the name of the desired tag in the Tags field and select it from the list.
+* **Success check:** The list of tags defined is displayed below the Tags field.
+* **Next:** To track business information for reporting, such as cost center or product line, instead of tags (available in Limited Availability): [custom metadata](/help/using/administration/custom-metadata.md)
+
 +++

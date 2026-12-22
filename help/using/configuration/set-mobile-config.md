@@ -9,7 +9,7 @@ role: Admin
 level: Experienced
 keywords: channel, surface, technical, parameters, optimizer
 exl-id: 846e0d11-798b-4f3b-80db-848a17d32830
-TQID: https://experienceleague.adobe.com/wZkMADPKflUPDtBaSa0eEdHESX-0X0MQCqmk98fZn9k
+TQID: 'https://experienceleague.adobe.com/wZkMADPKflUPDtBaSa0eEdHESX-0X0MQCqmk98fZn9k'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -23,9 +23,14 @@ subfeature_v2:
     internal-label: Sandboxes
   - id: cf64c7f6-7428-4ae5-b158-8df9771f38f4
     internal-label: Channel configurations
+  - id: 3c5473a1-8c61-58ed-83fe-e928ccbe0743
+    internal-label: Channel Configuration
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
@@ -73,13 +78,13 @@ The Guided Channel Setup supports the following platforms and channels.
 
 >[!TAB Web]
 
-**SDK:** Javascript
+**SDK:** JavaScript
 
 **Channels:** Web Basic
 
 >[!ENDTABS]
 
-Note that for each platform that you would like to setup, it is required to create a separate configuration. This is because each app requires a unique Channel Configuration, and this provides the flexibility to determine which channels you would like for each platform.
+Note that for each platform that you would like to set up, it is required to create a separate configuration. This is because each app requires a unique Channel Configuration, and this provides the flexibility to determine which channels you would like for each platform.
 
 ## Prerequisites {#prereq}
 
@@ -428,3 +433,4 @@ For the **Initial configuration**, below is a comprehensive list of all the reso
 
 >[!ENDTABS]
 
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-set-mobile-config.md}}

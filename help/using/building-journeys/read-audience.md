@@ -76,7 +76,7 @@ The **Read Audience** activity is the journey entry-point activity that adds all
 >* **Loyalty tier upgrade** → Audience Qualification. As soon as a profile reaches Gold status in a streaming audience, they enter the journey immediately to receive a congratulations email.
 >* **Re-engagement series** → Read Audience. You run a recurring journey every 30 days targeting profiles inactive for 90+ days.
 
-**Key limits:** One Read Audience per journey (must be the first activity); one audience per activity; up to five concurrent Read Audience runs per organization; 20,000 profiles per second per sandbox; 12-hour job timeout. Full details in [Guardrails and limitations](../start/guardrails.md#read-segment-g).
+**Key limits:** One Read Audience per journey (must be the first activity, or come right after a business event, where it is added automatically); one audience per activity; up to five concurrent Read Audience runs per organization; 20,000 profiles per second per sandbox; 12-hour job timeout. Full details in [Guardrails and limitations](../start/guardrails.md#read-segment-g).
 
 **Prerequisites:** An [!DNL Adobe Experience Platform] audience that is built and evaluated (Realized status), a people-based identity namespace selected for the journey, and—for recurring runs—understanding of [scheduling and throughput limits](../start/guardrails.md#read-segment-g).
 
@@ -109,6 +109,8 @@ You will set: **Audience** (mandatory), **Namespace** (mandatory), **Reading rat
 >id="ajo_journey_read_segment_namespace"
 >title="Namespace"
 >abstract="The identity (e.g. email, ECID) used to identify individuals entering the journey. Only people-based namespaces are available, and profiles without this identity cannot enter. By default, the field is pre-filled with the last used namespace."
+
+To add a Read Audience activity and select the profiles that enter your journey, follow these steps:
 
 1. Unfold the **[!UICONTROL Orchestration]** category and drop a **[!UICONTROL Read Audience]** activity into your canvas.
 
@@ -179,7 +181,7 @@ This value is stored in the journey version payload. The default value is 5,000 
 
 >[!NOTE]
 >
->The overall reading rate per sandbox is set to 20,000 profiles per second. Therefore, the reading rate of all the read audiences that run simultaneously in the same sandbox add up to at most 20,000 profiles per second. You cannot modify this cap. Learn more about journey processing rates and throughput in [this section](entry-management.md#journey-processing-rate).
+>The overall reading rate per sandbox is set to 20,000 profiles per second. Therefore, the reading rates of all the read audiences that run simultaneously in the same sandbox add up to at most 20,000 profiles per second. You cannot modify this cap. Learn more about journey processing rates and throughput in [this section](entry-management.md#journey-processing-rate).
 
 ### Schedule the journey {#schedule}
 
@@ -237,6 +239,10 @@ By default, journeys are configured to run once. To define a specific date/time 
 
     ![Scheduler type dropdown with frequency options: once, daily, weekly, monthly](assets/read-segment-schedule-list.png)
 
+    >[!NOTE]
+    >
+    >The journey schedule and batch audience evaluation schedule are separate. Changing the journey's start time does not change when the audience is evaluated. Review the batch evaluation schedule separately before coordinating it with a production journey. See [Batch evaluation and audience freshness](../audience/creating-a-segment-definition.md#batch-evaluation-and-audience-freshness).
+
 For recurring journeys, specific options are available to help you manage the entry of profiles into the journey. Expand the sections below for more information on each option.
 
 >[!NOTE]
@@ -245,7 +251,7 @@ For recurring journeys, specific options are available to help you manage the en
 >
 >Each Read Audience execution uses the audience membership available at the time that execution runs. For batch audiences, [!DNL Journey Optimizer] reads from the latest available batch audience snapshot. It does not recalculate the audience in real time when the journey starts.
 >
->For recurring journeys, each occurrence uses the snapshot available for that occurrence. If you want the journey to wait for the latest batch audience evaluation before it runs, enable **[!UICONTROL Trigger after batch audience evaluation]**.
+>For recurring journeys, each occurrence uses the snapshot available for that occurrence. For **Read Audience** journeys configured with **daily recurrence**, enable **[!UICONTROL Trigger after batch audience evaluation]** to wait for fresh audience data within the configured time window before the journey runs. This option is available only for daily recurrence. It does not control audience evaluation for Action campaigns. Monitor the audience evaluation status in Adobe Experience Platform and the journey activity logs.
 
 ![Read audience recurring options: Incremental read, Force reentrance, Trigger after batch](assets/read-audience-options.png)
 
@@ -333,7 +339,7 @@ To activate this mode, click the **Segment Filters** toggle. Two fields are disp
 
 The **[!UICONTROL Read Audience]** activity allows you to test the journey on a unitary profile.
 
-To do this, activate the test mode.
+First, click **[!UICONTROL Validate]** in the journey header. Resolve any errors in the Alerts panel and validate again before activating test mode. [Learn about journey validation](publish-journey.md#validate).
 
 ![Test mode interface for Read Audience activity with test profile selection](assets/read-segment-test-mode.png)
 
@@ -343,11 +349,21 @@ Once the test is running, the **[!UICONTROL Show logs]** button allows you to se
 
 ![Test logs showing audience execution results and profile flow](assets/read-segment-log.png)
 
-Once the tests are successful, you can publish your journey (see [Publishing the journey](../building-journeys/publish-journey.md)). Individuals belonging to the audience will enter the journey on the date/time specified in the journey's properties **[!UICONTROL Scheduler]** section.
+Once the tests are successful and validation is current and passed, you can [publish your journey](publish-journey.md). If you changed the journey after validation, run **[!UICONTROL Validate]** again and resolve any errors before continuing. Individuals belonging to the audience will enter the journey on the date/time specified in the journey's properties **[!UICONTROL Scheduler]** section.
 
 >[!NOTE]
 >
 >For recurring audience-based journeys, the journey will automatically close once its last occurrence is executed. If no end date/time has been specified, you will have to close the journey to new entrances manually to end it.
+
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also create audience-targeted journeys with the **Journey Create** skill.
+
+Try this prompt: *Build a loyalty appreciation journey for SUV owners, including a thank you push notification with a free carwash offer and a follow-up push notification reminder if the first notification is not interacted with within 1 day.*
+
+[Explore Coworker skills for journeys](journeys-coworker-skills.md#journey-create)
+
+>[!ENDSHADEBOX]
 
 ## Audience targeting in journeys {#audience-targeting-in-journeys}
 
@@ -404,12 +420,12 @@ This section helps you resolve **audience count mismatches** (fewer or more prof
 | Fewer (or more) profiles entered than the audience size | [Timing and data propagation](#timing-and-data-propagation), [Data validation and monitoring](#data-validation-and-monitoring) |
 | Read Audience processed zero profiles; alert fired | [Zero profiles processed](#zero-profiles-processed) |
 | Entries delayed or missing for batch audiences | [Timing and data propagation](#timing-and-data-propagation) |
-| Custom-upload enrichment attribute is missing or “Enriched audience not found” appears | [Troubleshoot enrichment attributes](../audience/enrichment-attributes.md#faq-enrichment) |
+| Custom-upload enrichment attribute is missing or "Enriched audience not found" appears | [Troubleshoot enrichment attributes](../audience/enrichment-attributes.md#faq-enrichment) |
 | Need to verify segment job status or namespace | [Data validation and monitoring](#data-validation-and-monitoring) |
 
 ### Zero profiles processed {#zero-profiles-processed}
 
-If the **Read Audience** activity has not processed any profile (e.g. you see the [Read Audience alert](../reports/alerts.md#alert-read-audiences)):
+If the **Read Audience** activity has not processed any profile (e.g. you see the [Read Audience alert](../reports/alerts.md#available-alerts)):
 
 1. **Check if the audience is empty** – In [!DNL Adobe Experience Platform], verify the audience size and that profiles are in **Realized** status. An empty or not-yet-evaluated audience will result in zero entries.
 2. **Check namespace** – The namespace selected in the Read Audience activity must be present on the profiles in your audience. Profiles without that identity cannot enter the journey. [Learn more about namespaces](../event/about-creating.md#select-the-namespace).
@@ -428,6 +444,16 @@ If the issue persists after these checks, see [Timing and data propagation](#tim
 * **Add a Wait activity**: For streaming audiences with recently ingested data, consider adding a **Wait** activity at the beginning of the journey to allow time for data propagation and profile qualification. [Learn more about the Wait activity](wait-activity.md)
 
 * **`inAudience()` condition timing:** When using `inAudience()` in a condition node within a Read Audience journey, segment membership is read from the batch projection of the profile. Data in this projection is refreshed within **2 hours** after ingestion. For full details on propagation timing scenarios, refer to the [inAudience function documentation](functions/functioninaudience.md#propagation-timing).
+
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also check how long a Read Audience batch took, and which stage caused a delay, with the **Journey Execution Timeline** skill.
+
+Try this prompt: *Which batch of [Journey Name] took longest, and which stage caused the delay?*
+
+[Explore Coworker skills for journeys](journeys-coworker-skills.md#journey-execution-timeline)
+
+>[!ENDSHADEBOX]
 
 ### Data validation {#data-validation-and-monitoring}
 
@@ -460,7 +486,7 @@ If count mismatches or zero-profile runs persist after following the steps above
 
 Retries are applied by default on audience-triggered journeys (starting with a **Read Audience** or a **Business Event**) while retrieving the export job. If an error occurs during the export job creation, retries will be made every 10mn, for 1 hour max. After that, we will consider it as a failure. Those types of journeys can therefore be executed up to 1 hour after the scheduled time.
 
-Unsuccessful **Read Audience** triggers are captured and displayed in **Alerts**. The **Read Audience alert** warns you if a **Read Audience** activity has not processed any profile 10 minutes after the scheduled execution time. This failure can be caused by technical issues or an empty audience. If the failure is due to technical issues, retries can still occur depending on the issue type. For example, if export job creation fails, we retry every 10 minutes for up to 1 hour. [Learn more](../reports/alerts.md#alert-read-audiences)
+Unsuccessful **Read Audience** triggers are captured and displayed in **Alerts**. The **Read Audience alert** warns you if a **Read Audience** activity has not processed any profile 10 minutes after the scheduled execution time. This failure can be caused by technical issues or an empty audience. If the failure is due to technical issues, retries can still occur depending on the issue type. For example, if export job creation fails, we retry every 10 minutes for up to 1 hour. [Learn more](../reports/alerts.md#available-alerts)
 
 For the full list of Read Audience guardrails (including retry and throughput limits), see [Guardrails and limitations](../start/guardrails.md#read-segment-g).
 

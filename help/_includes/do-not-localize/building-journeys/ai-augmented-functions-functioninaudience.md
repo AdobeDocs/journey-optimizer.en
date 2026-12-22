@@ -44,4 +44,15 @@ For complete understanding, this information should be combined with the documen
 * **Q: How quickly is audience membership available after a profile update in a Read Audience journey?** — In a Read Audience journey before a Wait activity, data is read from the batch projection refreshed within 2 hours after ingestion.
 * **Q: Can I pass a profile attribute as the audience name parameter?** — No, the audience name must be a string constant; field references and expressions are not supported.
 
+**Personas:**
+
+* **developer:** Can check whether an individual belongs to a specific audience with `inAudience(<string>)`, which returns `true` for realized status and `false` for exited status. Can combine multiple audience checks with AND, or write a negation check such as `inAudience("Unsubscribed") == false`. Can retrieve up to 100 audiences within a single journey. The page states that the audience name must be a string constant, not a field reference or an expression. Where: "inAudience function".
+
+**Onboarding:**
+
+* **Level:** Experienced
+* **First minimal step:** Write a condition expression such as `inAudience("Premium Customers") == true`, with the audience name as a string constant.
+* **Success check:** The function returns `true` when the individual is a member of the audience (realized status) and `false` when not (exited status).
+* **Next:** For more information on merge policy behavior when using multiple audiences with the `inAudience` function: [Journey properties](/help/using/building-journeys/journey-properties.md); To create conditional journey paths based on audience membership: [Using audiences in conditions](/help/using/building-journeys/conditions.md)
+
 +++

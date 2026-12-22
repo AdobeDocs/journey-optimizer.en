@@ -8,10 +8,23 @@ topic: Content Management
 role: User
 level: Beginner, Intermediate
 keywords: modules, email designer, headers, hero, cards, footer, email layout, drag and drop
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: fe338112-e2ce-4876-8989-fc4d497613f1
     internal-label: Email
-subfeature_v2: []
+subfeature_v2:
+  - id: ee5bb250-0884-4d71-86eb-d8489e8bcadd
+    internal-label: Email design
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 ---
 
 # Use modules in the Email Designer {#email-layout-modules}
@@ -43,7 +56,7 @@ To display and leverage the available modules in the Email Designer, follow the 
 
 1. In the left pane, click the **[!UICONTROL Modules]** tab.
 
-    ![](assets/email_designer_modules_tab.png)
+    ![Modules tab in the left pane of the Email Designer](assets/email_designer_modules_tab.png)
 
 1. Browse the available module categories, or use the search bar to filter by name.
 
@@ -51,7 +64,7 @@ To display and leverage the available modules in the Email Designer, follow the 
 
 1. Locate the module variant you want to use, then drag and drop it directly onto your email canvas.
 
-    ![](assets/email_designer_modules_drag.png)
+    ![Hero module variant added from the Modules tab to the email canvas](assets/email_designer_modules_drag.png)
 
 1. The module is inserted with its default content. Click any element on the canvas to start editing content inline. Click any text area to type directly, or click an image to replace it using your asset library.
 
@@ -61,11 +74,11 @@ To display and leverage the available modules in the Email Designer, follow the 
 
 1. Use the **[!UICONTROL Settings]** and **[!UICONTROL Styles]** tabs in the right pane to adjust properties and [styling](get-started-email-style.md), just as you would for any other email element.
 
-    ![](assets/email_designer_modules_settings.png){width="70%"}
+    ![Settings tab in the right pane for an element of the inserted module](assets/email_designer_modules_settings.png){width="70%"}
 
 1. You can also add [content components](content-components.md) directly to the module. Switch to the **[!UICONTROL Components]** tab in the left pane, then drag and drop a component into the module. The component inherits the module's styling by default, but you can override it as needed.
 
-    ![](assets/email_designer_modules_components.png){width="60%"}
+    ![Contents list in the Components tab of the Email Designer left pane](assets/email_designer_modules_components.png){width="60%"}
 
 ## Available modules {#available-modules}
 

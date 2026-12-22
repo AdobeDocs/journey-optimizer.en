@@ -8,12 +8,22 @@ topic: Content Management
 role: User
 level: Beginner, Intermediate
 exl-id: bae533c5-1bfc-48bf-9f8d-1145383c040c
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: bb359667-ec7d-4d4b-8663-5850fc219d32
     internal-label: Administration
-subfeature_v2:
   - id: a7b2bfc5-be71-4740-b371-76fa6be8df02
-    internal-label: Journey Optimizer release notes
+    internal-label: Release notes
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 ---
 # Release Notes 2024 {#release-notes-2024}
 
@@ -38,7 +48,7 @@ This release brings the new capabilities detailed below:
 <td>
 <p>Journey Optimizer now allows you to lock content in email templates, either by locking the entire template or specific structures and component. This allows you to prevent unintentional edits or deletions, giving you greater control over template customization, and improving the efficiency and reliability of your email campaigns.</p>
 <p>For more information, refer to the <a href="../content-management/content-locking.md">detailed documentation</a>.</p>
-<img src="assets/do-not-localize/gif-content-locking.gif">
+<img src="assets/do-not-localize/gif-content-locking.gif" alt="Locking content in an email template with lock type settings">
 <p>Available since Oct 24, 2024</p>
 </td>
 </tr>
@@ -56,7 +66,7 @@ This release brings the new capabilities detailed below:
 <td>
 <p>With the Code-based experience channel, Adobe Journey Optimizer allows you to do advanced personalization and testing for any of your inbound properties, enabling seamless delivery of tailored experiences across diverse touchpoints such as web apps, mobile apps, desktop apps, video consoles, TV connected devices, smart TVs, kiosks, ATMs, IoT devices, and more. The Code-based experience channel is now available in the journey canvas.</p>
 <p>For more information, refer to the <a href="../code-based/create-code-based.md">detailed documentation</a>.</p>
-<img src="../assets/do-not-localize/code-based-journey.gif"/>
+<img src="../assets/do-not-localize/code-based-journey.gif" alt="Code-based experience action in the journey canvas"/>
 <p>Available since Oct 1, 2024</p>
 </tr>
 </tbody>
@@ -73,7 +83,7 @@ This release brings the new capabilities detailed below:
 <td>
 <p>With the Web channel, Adobe Journey Optimizer allows you to personalize the web experience you deliver to your customers through inbound web journeys. The Web channel is now available in the journey canvas.</p>
 <p>For more information, refer to the <a href="../web/create-web.md">detailed documentation</a>.</p>
-<img src="../assets/do-not-localize/web-journey.gif"/>
+<img src="../assets/do-not-localize/web-journey.gif" alt="Web action in the journey canvas with a web configuration"/>
 <p>Available since Oct 1, 2024</p>
 </tr>
 </tbody>
@@ -95,7 +105,7 @@ This release brings the new capabilities detailed below:
 <li><b>Journey Arbitration</b>: This new capability enables you to prioritize the most important journeys for your customers. You can create a rule to suppress entry into a lower priority journey when a customer qualifies for an upcoming journey of higher priority.</li>
 <li><b>Frequency capping by communication type: </b>With rule sets, you can now set granular rules by communication type (e.g., Sales, Promotional) to prevent overloading customers with similar messages. You can control frequency across multiple channels, automatically excluding over-solicited profiles to ensure a better customer experience.</li></ul>
 
-<img src="assets/do-not-localize/gif-conflict.gif">
+<img src="assets/do-not-localize/gif-conflict.gif" alt="Conflict management settings and Potential conflicts dialog for a journey">
 
 <p>Conflict and priority management capabilities are available in Limited Availability to a select group of customers. Please note that these features will be gradually rolled out to more users in the future. Reach out to your account team if interested in being added to the waitlist for these features.</p>
 
@@ -137,7 +147,7 @@ Previously available for a set of organizations (LA), the following capabilities
 <p>For increased flexibility and control over your email settings, you can define dynamic subdomains and personalized header parameters when creating email channel configurations.
 </p>
 <p>For more information, refer to the <a href="../email/surface-personalization.md">detailed documentation</a>.</p>
-<img src="assets/do-not-localize/surface-perso.gif"/>
+<img src="assets/do-not-localize/surface-perso.gif" alt="Dynamic Subdomain and personalized From name in an email channel configuration"/>
 <p>Available since Oct 23, 2024</p>
 </tr>
 </tbody>
@@ -155,7 +165,7 @@ Previously available for a set of organizations (LA), the following capabilities
 <td>
 <p>With approval policies, you can now set up an approval process within Journey Optimizer that allows marketing teams to ensure campaigns and journeys are reviewed and signed off by the appropriate stakeholders before they go live.</p>
 <p>For more information, refer to the <a href="../test-approve/gs-approval.md">detailed documentation</a>.</p>
-<img src="assets/do-not-localize/approval.gif"/>
+<img src="assets/do-not-localize/approval.gif" alt="Approval policy creation and approval request on a campaign"/>
 <p>Available since Oct 22, 2024</p>
 </td>
 </tr>
@@ -207,7 +217,7 @@ Previously available for a set of organizations (LA), the following capabilities
 <td>
 <p>You can now effortlessly create content in multiple languages within a single campaign or journey. With this feature, you can switch between languages when editing your campaign or your journey, streamlining the entire editing process and improving your capability to efficiently manage multilingual content.</p>
 <p>For more information, refer to the <a href="../content-management/multilingual-gs.md">detailed documentation</a>.</p>
-<img src="assets/do-not-localize/multilingual.gif">
+<img src="assets/do-not-localize/multilingual.gif" alt="Multilingual campaign content with locales and language settings">
 </td>
 </tr>
 </tbody>
@@ -226,7 +236,7 @@ Previously available for a set of organizations (LA), the following capabilities
 <p>Journey Optimizer reporting is now generally available (GA) and comes with an improved interoperability with Customer Journey Analytics capabilities, standardizing reporting across both platforms and improving data consistency and reliability. This seamless integration between Journey Optimizer and Customer Journey Analytics provides a clearer view of performance metrics, enabling users to make more informed decisions.</p>
 <p>With General Availability, four new features are introduced: the ability to create simple metrics, create and publish audiences, ask ad-hoc questions using Insight Builder, and schedule reports to be automatically emailed to key recipients.</p>
 <p>For more information, refer to the <a href="../reports/report-cja-manage.md">detailed documentation</a>.</p>
-<img src="assets/do-not-localize/ajo-cja.gif">
+<img src="assets/do-not-localize/ajo-cja.gif" alt="Journey and campaign reports in the new reporting experience">
 <p>Important: The current reporting experience will be retired as of January 2025. After this date, the new reporting experience will become the standard. We recommend familiarizing yourself with the new features and functionalities to ensure a smooth transition. <a href="../reports/report-gs-cja.md">Learn how to get started with Journey Optimizer new Reporting interface</a></p>
 <p>Available since Oct 16, 2024</p>
 </tr>
@@ -247,7 +257,7 @@ Previously available for a set of organizations (LA), the following capabilities
 <p>Journey optimizer now allows you to test different variants of your content by previewing it and sending email proofs using sample input data uploaded from a file or added manually. All the profiles attributes used in your content for personalization are automatically detected by the system and can be used for your tests to create multiple variants.</p>
 <p>This capability is currently available to all customers as a public beta, for the Email, SMS and Push notfication channels.</p>
 <p>For more information, refer to the <a href="../test-approve/simulate-sample-input.md">detailed documentation</a>.</p>
-<img src="assets/do-not-localize/gif-simulate.gif">
+<img src="assets/do-not-localize/gif-simulate.gif" alt="Simulate screen with content variants and Send Proof for an email">
 </td>
 </tr>
 </tbody>
@@ -375,7 +385,7 @@ This release brings the new capabilities detailed below.
 <p>Content cards are a new digital messaging feature in Adobe Journey Optimizer that delivers personalized and engaging content directly within mobile apps and websites. Unlike traditional push notifications, Content Cards integrate seamlessly into the user interface, offering persistent, non-intrusive updates that enhance user interaction and experience.</p>
 <p>This feature enables marketers to present relevant, rich media content to users, driving higher engagement and ensuring important messages are seen without disrupting the user journey.</p>
 <p>For more information, refer to the <a href="../../rp_landing_pages/content-card-landing-page.md">detailed documentation</a>.</p>
-<img src="assets/do-not-localize/content-card.gif"/>
+<img src="assets/do-not-localize/content-card.gif" alt="Content Card Layout panel with a preview in a campaign"/>
 </td>
 </tr>
 </tbody>
@@ -393,7 +403,7 @@ This release brings the new capabilities detailed below.
 <p>With approval policies, you can now set up an approval process within Journey Optimizer that allows marketing teams to ensure campaigns and journeys are reviewed and signed off by the appropriate stakeholders before they go live.</p>
 <p>Approval policies are currently only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.</p>
 <p>For more information, refer to the <a href="../test-approve/gs-approval.md">detailed documentation</a>.</p>
-<img src="assets/do-not-localize/approval.gif"/>
+<img src="assets/do-not-localize/approval.gif" alt="Approval policy creation and approval request on a campaign"/>
 </td>
 </tr>
 </tbody>
@@ -446,7 +456,7 @@ This release brings the new capabilities detailed below.
 <p>Once you have created and personalized your message, take your content to the next level with AI Assistant in Journey Optimizer. You can now use AI Assistant to optimize your message's impact by experimenting with different main titles, and images. Each variant is managed as a unique Treatment, to measure and compare which title effectively generates more clicks.</p>
 <p>Immerse yourself in a hands-on experience with <a href="https://experienceleague.adobe.com/en/apps/journey-optimizer/ai-assistant-content-accelerator">our live feature preview</a>, designed to let you explore its features firsthand and fully understand its capabilities.</a>.</p>
 <p>For more information, refer to the <a href="../content-management/gs-generative.md">detailed documentation</a>.</p>
-<img src="assets/do-not-localize/ai-content.gif"/>
+<img src="assets/do-not-localize/ai-content.gif" alt="AI Assistant panel and Generate HTML variations in the Email Designer"/>
 <p>Availability date: Sept 12, 2024</p>
 </td>
 </tr>
@@ -464,7 +474,7 @@ This release brings the new capabilities detailed below.
 <td>
 <p>Guided Channel Setup enables you to automate and validate channel setup in a unified experience, speeding up the process of getting started with Journey Optimizer. This new guided setup streamlines rapid channel configuration, ensuring all necessary resources are readily installed and working within Experience Platform, Journey Optimizer, and Data Collection. This enables marketing, product and data engineering teams to quickly begin with campaign and journey creation.</p>
 <p>For more information, refer to the <a href="../configuration/set-mobile-config.md">detailed documentation</a>.</p>
-<img src="assets/do-not-localize/guided-setup.gif"/>
+<img src="assets/do-not-localize/guided-setup.gif" alt="Guided channel setup workflow for mobile and web channels"/>
 <p>Availability date: Sept 3, 2024</p>
 </br>
 </td>
@@ -673,7 +683,7 @@ This release brings the new capabilities listed below.
 <tr>
 <td>
 <p>You can now configure additional SMS providers within Journey Optimizer, in addition of the default providers Sinch, Infobip, and Twilio.</p>
-<img src="assets/do-not-localize/byo_sms.gif"/>
+<img src="assets/do-not-localize/byo_sms.gif" alt="Custom SMS provider setup, from API credentials to channel surface"/>
 <p>For more information, refer to the <a href="../mobile/mobile-configuration-custom.md">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -724,7 +734,7 @@ This release brings the new capabilities detailed below.
 <tr>
 <td>
 <p>You can now define specific fields in a fragment that can be edited when the fragment is added to a campaign or journey. This allows for the adjustment of content portions at the time of use, providing flexibility to override default values with context-specific details.</p>
-<img src="../content-management/assets/do-not-localize/gif-fragments.gif"/>
+<img src="../content-management/assets/do-not-localize/gif-fragments.gif" alt="Editable fields in a fragment in the Email Designer"/>
 <p>For more information, refer to the <a href="../content-management/customizable-fragments.md">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -742,7 +752,7 @@ This release brings the new capabilities detailed below.
 <tr>
 <td>
 <p>Journey Optimizer reporting comes with an improved interoperability with Customer Journey Analytics capabilities, standardizing reporting across both platforms and improving data consistency and reliability. This seamless integration between Journey Optimizer and Customer Journey Analytics provides a clearer view of performance metrics, enabling users to make more informed decisions.</p>
-<img src="assets/do-not-localize/ajo-cja.gif"/>
+<img src="assets/do-not-localize/ajo-cja.gif" alt="Journey and campaign reports in the new reporting experience"/>
 <p>For more information, refer to the <a href="../reports/report-gs-cja.md">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -759,7 +769,7 @@ This release brings the new capabilities detailed below.
 <tr>
 <td>
 <p>AI Assistant is a user interface feature that you can use to navigate and understand Adobe concepts and get operational insights for your specific environment. It is available in several products across [!DNL Adobe CX Enterprise], including Adobe Journey Optimizer.</p>
-<p>For more information, refer to the <a href="../start/ai-features.md#ai-assistant">detailed documentation</a>.</p>
+<p>For more information, refer to the <a href="../start/coworker.md">detailed documentation</a>.</p>
 </td>
 </tr>
 </tbody>
@@ -843,7 +853,7 @@ Read more in the [content fragment](../content-management/fragments.md) document
 
 * Global timeout of Journeys has been extended to 91 days. [Read more](../building-journeys/journey-properties.md#global_timeout)
 
-    Any new journeys created will have this new timeout reflected. Please refer to this [FAQ section](../building-journeys/journey-properties.md#timeout-faq) to learn more. Please note these changes will be rolled out gradually over the course of the month of June.
+    Any new journeys created will have this new timeout reflected. Please note these changes will be rolled out gradually over the course of the month of June.
 
 
 * Adobe Journey Optimizer now supports privacy delete/access requests as well as data life cycle management requests. [Read more](../privacy/requests.md)
@@ -903,7 +913,7 @@ This release brings the new capabilities detailed below.
 <p>Experience Decisioning simplifies personalization by offering a centralized catalog of marketing offers known as 'decision items' and a sophisticated decision engine. This engine leverages rules and ranking criteria to select and present the most relevant decision items to each individual.</p>
 <p>These decision items are seamlessly integrated into a wide range of inbound configurations through the new code-based experience channel, now accessible within Journey Optimizer campaigns. Experience Decisioning decision policies are available for use in code-based experience campaigns only.</p>
 <p>Experience Decisioning is currently only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.</p>
-<img src="assets/do-not-localize/gif-exd.gif"/>
+<img src="assets/do-not-localize/gif-exd.gif" alt="Create selection strategy screen in Experience Decisioning"/>
 <p>For more information, refer to the <a href="../experience-decisioning/gs-experience-decisioning.md">detailed documentation</a>.</p>
 </td>
 </tr>
@@ -1058,7 +1068,7 @@ This release brings the new capabilities detailed below.
 <tr>
 <td>
 <p>With the SMS Channel, you can now enhance your communication by sending Multimedia Message Service (MMS) messages, enabling the sharing of images, GIFs, or videos with your customers. Initialy only available with Sinch, MMS is now also available with Infobip and Twilio.</p>
-<img src="assets/do-not-localize/mms.gif"/>
+<img src="assets/do-not-localize/mms.gif" alt="MMS option in the Compose message panel of an SMS campaign"/>
 </td>
 </tr>
 </tbody>
@@ -1074,9 +1084,9 @@ This release brings the new capabilities detailed below.
 <tr>
 <td>
 <p>This release comes with an improved canvas user interface for journeys, and provides a more intuitive and efficient user experience. Activities are clearer and present more information on the journey canvas with fewer clicks.</p>
-<img src="assets/new-canvas3.gif"/>
+<img src="assets/new-canvas3.gif" alt="Improved journey canvas with a Condition path leading to an Email activity"/>
 <p>Alongside the improved journey canvas design, we're introducing the ability to see last 24 hours reporting metrics directly in the journey canvas. </p>
-<img src="assets/new-canvas6bis.png"/>
+<img src="assets/new-canvas6bis.png" alt="Live journey canvas with last 24 hours metrics on each activity"/>
 <p><strong>Note</strong>: These changes will be gradually rolled out to all environments starting April release.</p>
 <p>For more information, refer to the <a href="new-canvas.md">detailed documentation</a>.</p>
 </td>
@@ -1174,7 +1184,7 @@ This release brings the new capability detailed below.
 <li>Granular editing precision: edit specific content at individual locations within your apps or web pages</li>
 <li>Versatile implementation: support for server-side, API-based, or SDK-based implementation methods to seamlessly integrate with your development environment.</li></ul></p>
 <p>For more information, refer to the <a href="../code-based/get-started-code-based.md">detailed documentation</a>.</p>
-<img src="assets/do-not-localize/code-based.gif"> 
+<img src="assets/do-not-localize/code-based.gif" alt="Code-based experience campaign creation with the code editor"> 
 </tr>
 </tbody>
 </table>
@@ -1221,7 +1231,7 @@ This release brings the new capabilities listed below.
 <td>
 <p>You can now use the new Web In-App messaging capability to display personalized content directly on websites, through modal-overlay messages. This feature enables you to engage effectively with web visitors, enhancing user interaction, retention, and conversion rates.<br/><br/></p>
 <p>For more information, refer to the <a href="../in-app/create-in-app-web.md">detailed documentation</a>.<br></br></p>
-<img src="assets/do-not-localize/web_inapp.gif">
+<img src="assets/do-not-localize/web_inapp.gif" alt="Web in-app message with a Modal layout in the In-App Message editor">
 </tr>
 </tbody>
 </table>
@@ -1238,7 +1248,7 @@ This release brings the new capabilities listed below.
 <td>
 <p>In addition to Email, content templates are now available for the following channels: Push, In-app, SMS and Direct mail, each channel having dedicated template types. For Email, you can now select the Content type, which allows you to save the subject line as part of your email template. <br/><br/></p>
 <p>For more information, refer to the <a href="../content-management/content-templates.md">detailed documentation</a>.<br></br></p>
-<img src="assets/do-not-localize/multi-chan-templates.gif"> 
+<img src="assets/do-not-localize/multi-chan-templates.gif" alt="Content template creation with channel and Content type selection"> 
 </tr>
 </tbody>
 </table>
@@ -1309,7 +1319,7 @@ This release brings the new capabilities listed below.
 <p>Journey Optimizer now supports the DMARC authentication technology.</p>
 <p>Starting February 1st, 2024, Google and Yahoo! are requiring that you have a DMARC record for any domain you use to send email to them. Make sure that you have DMARC record set up for all the subdomains that you have delegated or are delegating to Adobe in Journey Optimizer.</p>
 <p>For more information, refer to the <a href="../configuration/dmarc-record-update.md">detailed documentation</a>.</p>
-<br/><img src="assets/do-not-localize/dmarc.gif"/>
+<br/><img src="assets/do-not-localize/dmarc.gif" alt="DMARC record settings in the Set up subdomain screen"/>
 </tr>
 </tbody>
 </table>
@@ -1325,7 +1335,7 @@ This release brings the new capabilities listed below.
 <td>
 <p>Leverage a catalog of industry-specific use case playbooks in Real-Time CDP and Journey Optimizer to address common use cases that you can perform using Adobe Experience Platform and Adobe Journey Optimizer.</p><p>Once you have chosen the playbook that best fits your needs, you can enable it to generate the assets needed to support your use case such as journeys, messages, schemas or segments, and customize them to your schema for faster time to value.</p>
 <p>For more information, refer to the <a href="../start/ajo-use-case-guide.md#playbooks">detailed documentation</a>.</p>
-<br/><img src="assets/do-not-localize/playbooks.gif"/>
+<br/><img src="assets/do-not-localize/playbooks.gif" alt="Playbooks catalog and the resources of an Abandoned Browsing playbook"/>
 </tr>
 </tbody>
 </table>

@@ -56,6 +56,18 @@ topic_v2:
 >additional-url="https://experienceleague.adobe.com/en/courses/ajo-ai-powered-on-brand-content-creation-for-marketers" text="Take the AI content course"
 
 
+## How it works {#how-it-works}
+
+You create an email by adding an **[!UICONTROL Email]** action to a [journey](../building-journeys/journey-gs.md) or a [campaign](../campaigns/create-campaign.md). You then define the email content, which includes the subject line, the sender information, and the email body. While you work, alerts tell you which settings are missing. Once all error alerts are resolved, you can test the email and activate the journey or campaign to send the message.
+
+## Constraints and limitations {#constraints}
+
+* The subject line is mandatory and must not include line breaks.
+* You must resolve all error alerts to test or activate the journey or campaign. [Learn more about alerts](#check-email-alerts)
+* The email uses a channel configuration. If that configuration is deleted after you create the message, select another one in the message properties.
+* For optimal delivery, the size of your email should not exceed 100KB. [Learn how to optimize the HTML size](#optimize-html-size)
+* Marketing emails must include an opt-out link, which is not required for transactional messages. [Learn more about opt-out](email-opt-out.md)
+
 ## Add an email action {#email-action}
 
 >[!CONTEXTUALHELP]
@@ -70,15 +82,17 @@ To create an email in [!DNL Journey Optimizer], add an **[!UICONTROL Email]** ac
 
 >[!TAB Add an email to a journey]
 
+To add an email message to a journey, follow these steps:
+
 1. Open your journey, then drag and drop an **[!UICONTROL Action]** activity from the **[!UICONTROL Actions]** section of the palette. Learn more about the [Action activity](../building-journeys/journey-action.md).
 
     >[!IMPORTANT]
     >
-    >Legacy native channel activities (Email, Push, SMS, In-app, Web, Code-based experience, and Content Card) are deprecated as of the March 2026 release. Existing journeys using these activities continue to work without any changes—no migration is required.
+    >Legacy native channel activities (Email, Push, Mobile message, In-app, Web, Code-based experience, and Content Card) are deprecated as of the March 2026 release. Existing journeys using these activities continue to work without any changes—no migration is required.
 
 1. Select **[!UICONTROL Email]** as the action type.
 
-    ![](assets/email_journey.png)
+    ![Action activity in the palette and the Actions: Email pane of a journey](assets/email_journey.png)
 
 1. Enter a **[!UICONTROL Label]** to identify your action in the journey canvas.
 
@@ -86,11 +100,11 @@ To create an email in [!DNL Journey Optimizer], add an **[!UICONTROL Email]** ac
 
 1. You are directed to the **[!UICONTROL Actions]** tab. From there, select or create the email configuration to use. [Learn more](email-settings.md)
 
-    ![](assets/email-action-config.png)
+    ![Email configuration field in the Actions tab of the email action](assets/email-action-config.png)
 
-1. Additionnally:
+1. Additionally:
 
-    * You can apply capping rules to your email action by selecting a rule set in the **[!UICONTROL Business rules]** drop-down list. [Learn more](../conflict-prioritization/channel-capping.md)
+    * You can apply capping rules to your Action activity with the Email channel selected by selecting a rule set in the **[!UICONTROL Business rules]** drop-down list. [Learn more](../conflict-prioritization/channel-capping.md)
 
     * You can use the **[!DNL Send time optimization]** option to predict the best time to send the message to maximize engagement based on historical open and click rates. [Learn how](../building-journeys/send-time-optimization.md)
 
@@ -102,17 +116,19 @@ For more information on how to create, configure and publish a journey, refer to
 
 >[!TAB Add an email to a campaign]
 
+To create a campaign that sends an email message, follow these steps:
+
 1. [Create a campaign](../campaigns/create-campaign.md), and select **[!UICONTROL Email]** as your action.
 
-1. Complete the steps to create an email campaign, such as the campaign properties, [audience](../audience/about-audiences.md), and [schedule](../campaigns/campaign-schedule.md).
+    ![Create campaign screen with the Email action selected](assets/email_campaign.png)
 
-    ![](assets/email_campaign_steps.png)
+1. Complete the steps to create an email campaign, such as the campaign properties, [audience](../audience/about-audiences.md), and [schedule](../campaigns/campaign-schedule.md).
 
 1. Select the **[!UICONTROL Email]** action.
 
 1. Select or create the email configuration. [Learn more](email-settings.md)
 
-    ![](assets/email_campaign.png)
+    ![Campaign page with the Email configuration field in the Action section](assets/email_campaign_steps.png)
 
 <!--
 From the **[!UICONTROL Action]** section, specify if you want to track how your recipients react to your delivery: you can track email opens, and/or clicks on links and buttons in your email.
@@ -123,6 +139,44 @@ For more information on how to create, configure and activate a campaign, refer 
 
 >[!ENDTABS]
 
+### Override email channel configuration {#override-email-channel-configuration}
+
+When building your email campaign or journey, you can override specific values inherited from the selected channel configuration directly at the action level.
+
+This enables you to **change only specific fields** in your settings without creating a new channel configuration, allowing for targeted adjustments while maintaining the overall setup.
+
+For more precise control, you can also [personalize](../personalization/personalization-build-expressions.md) these override fields **using contextual data**, in addition to profile attributes and helper functions.
+
+>[!NOTE]
+>
+>As opposed to channel configuration which is defined at setup time, the email action runs in a journey or campaign execution context where contextual attributes are available.
+
+After selecting the email configuration, enable **[!UICONTROL Override email channel configuration]**.
+
+![Email action with Override email channel configuration toggle enabled](../campaigns/assets/create-campaign-action-override.png){width=80%}
+
+You can override:
+
+* Email header fields: **[!UICONTROL From name]**, **[!UICONTROL From email prefix]**, **[!UICONTROL Reply to name]**, and **[!UICONTROL Reply to email]**. Overriding these fields allows sender details to reflect information such as the relevant advisor, location, or branch for each recipient, rather than routing all sends through a single corporate address. [Learn more on header parameters](header-parameters.md)
+
+  ![Email header override fields including From and Reply-to parameters](../campaigns/assets/create-campaign-action-override-header.png){width=70%}
+
+  For example, a customer visits one of your stores, discusses selected items with a relationship manager, and shares their email address. A few days later, you can send a personalized follow-up email and override the sender name and email address so the message appears to come from that same relationship manager, creating a more consistent and relevant experience.
+
+* Execution address: **[!UICONTROL Delivery address]**. When several email addresses are available for a given profile, [!DNL Journey Optimizer] uses the execution field set in the [general settings](../configuration/primary-email-addresses.md) or in the [channel configuration](email-settings.md#execution-address) to determine which email address to use from the profile service in priority. In some cases, you may want to override the delivery address set globally and define a different value at the action level.
+
+  ![Execution address override field in the email action](../campaigns/assets/create-campaign-action-override-exec-address.png){width=70%}
+
+* List-unsubscribe values: **[!UICONTROL Mailto (unsubscribe)]** and **[!UICONTROL One-click unsubscribe URL]**. The one-click [List unsubscribe](list-unsubscribe.md) URL is an unsubscribe link or button displayed next to the email sender information and lets recipients instantly opt out of your mailing lists with a single click. Here you can replace the unsubscribe address and one-click unsubscribe URL set at the channel configuration level.
+
+  ![List unsubscribe override fields in the email action](../campaigns/assets/create-campaign-action-override-list.png){width=70%}
+
+The configured value displays under each override field. To keep the configured value for a setting, leave that field empty.
+
+>[!CAUTION]
+>
+>For API-triggered campaigns, as the context is generated from the API payload at runtime, contextual attributes are not available in the personalization editor when defining the email action, so they must be entered manually. The expression path must match the API payload structure exactly as no check is performed by [!DNL Journey Optimizer]. [Learn more on contextual data syntax](../campaigns/api-triggered-campaign-content.md#contextual)
+
 ## Define your email content {#define-email-content}
 
 <!-- update the quarry component with right ID value-->
@@ -132,25 +186,21 @@ For more information on how to create, configure and activate a campaign, refer 
 >title="Configure email content"
 >abstract="Create the content of your email. Define its subject, then leverage the Email Designer to build and personalize the body of the email."
 
-After adding the email action to your journey or campaign, you need to define the email content including the subject line, sender information, and email body using the Email Designer. Follow these steps:
+After adding the email action to your journey or campaign, you need to define the email content including the subject line, sender information, and email body using the Email Designer. For an overview of the parts of an email, see [Email content model](get-started-email-design.md#email-content-model). Follow these steps:
 
 1. From the journey or campaign configuration screen, click the **[!UICONTROL Edit content]** button to configure the email content. [Learn more](get-started-email-design.md)
 
-    ![](assets/email_campaign_edit_content.png)
+    ![Edit content button of the Email action in a campaign](assets/email_campaign_edit_content.png)
 
 1. Toggle **[!UICONTROL Enable decisioning]** if you want to add decision policies in your email. 
 
    Decision policies are containers for your offers that leverage the Decisioning engine to dynamically return the best content to deliver for each audience member. [Learn how to add a decision policy in an email](../experience-decisioning/create-decision.md#create-decision)
 
-    ![](assets/../../experience-decisioning/assets/decision-policy-enable.png)
-
-    >[!AVAILABILITY]
-    >
-    >For now, decision policy creation in emails is available in Limited Availability. Contact your Adobe representative to gain access.
+    ![Enable decisioning toggle on the email content screen of a campaign](assets/../../experience-decisioning/assets/decision-policy-enable.png)
 
 1. In the **[!UICONTROL Header]** section, check the **[!UICONTROL From name]**, **[!UICONTROL From email]** and **[!UICONTROL BCC]** fields. They are configured in the email configuration that you selected. [Learn more](email-settings.md) <!--check if same for journey-->
 
-    ![](assets/email_designer_edit_content_header.png)
+    ![Header section of the email content screen in a campaign](assets/email_designer_edit_content_header.png)
 
 1. Add a subject line for your message. To configure and personalize the subject line with the personalization editor, click the **[!UICONTROL Open personalization dialog]** icon. [Learn more](../personalization/personalization-build-expressions.md)
 
@@ -160,11 +210,11 @@ After adding the email action to your journey or campaign, you need to define th
    
 1. Click the **[!UICONTROL Edit email body]** button to access the Email Designer and  start building your content. [Learn more](get-started-email-design.md)
 
-    ![](assets/email_designer_edit_email_body.png)
+    ![Edit email body button in the Body section of the email content screen](assets/email_designer_edit_email_body.png)
 
 1. If you are in a campaign, you can also click the **[!UICONTROL Code Editor]** button to code your own content in plain HTML using the pop-up window that displays.
 
-    ![](assets/email_designer_edit_code_editor.png)
+    ![Pop-up window to code your own HTML content of the email](assets/email_designer_edit_code_editor.png)
 
     >[!NOTE]
     >
@@ -176,7 +226,7 @@ After adding the email action to your journey or campaign, you need to define th
 
 As you are designing your messages, alerts are displayed in the interface (on top right of the screen) when key settings are missing.
 
-![](assets/email_journey_alerts_details.png)
+![Error and warning details dialog opened from the Alerts button](assets/email_journey_alerts_details.png)
 
 >[!NOTE]
 >
@@ -192,7 +242,7 @@ Two types of alerts can happen:
 
         >[!NOTE]
         >
-        >Marketing-type email messages must include an opt-out link, which is not required for transactional messages. The message category (**[!UICONTROL Marketing]** or **[!UICONTROL Transactional]**) is defined at the [channel configuration](email-settings.md#email-type) level and when [creating the message](#create-email-journey-campaign) from a journey or a campaign.
+        >Marketing-type email messages must include an opt-out link, which is not required for transactional messages. The message category (**[!UICONTROL Marketing]** or **[!UICONTROL Transactional]**) is defined at the [channel configuration](email-settings.md#email-type) level and when [creating the message](#email-action) from a journey or a campaign.
 
     * **[!UICONTROL Text version of HTML is empty]**: do not forget to define a text version of your email body, as it will be used when HTML content cannot be displayed. Learn how to create the text version in [this section](text-version-email.md).
 
@@ -233,7 +283,7 @@ Two types of alerts can happen:
 
 This optimization is not applied automatically — you must manually enable it in the [Edit content](#define-email-content) screen.
 
-![](assets/email-optimize-html-size.png)
+![Optimize HTML size checkbox in the Body section of the email content screen](assets/email-optimize-html-size.png)
 
 >[!IMPORTANT]
 >
@@ -271,7 +321,7 @@ Once your message content has been defined, you can preview its content using ei
 
 You can also validate your content quality to assess readability, effectiveness, and content cohesiveness. [Learn more about content quality validation](../content-management/brands-score.md#validate-quality)
 
-![](assets/email_designer_edit_simulate.png)
+![Simulate content button on the Edit content screen of an email](assets/email_designer_edit_simulate.png)
 
 Detailed information on how to select test profiles and preview your content is available in the [Content Management](../content-management/preview-test.md) section.
 
@@ -279,7 +329,7 @@ When your email is ready, complete the configuration of your [journey](../buildi
 
 >[!NOTE]
 >
->To track the behavior of your recipients through email openings and/or interactions, make sure that the dedicated options in the **[!UICONTROL Tracking]** section are enabled in the journey's [email activity](../building-journeys/journey-action.md) or in the email [campaign](../campaigns/create-campaign.md).<!--to move?-->
+>To track the behavior of your recipients through email openings and/or interactions, make sure that the dedicated options in the **[!UICONTROL Tracking]** section are enabled in the journey's [Action activity with the Email channel selected](../building-journeys/journey-action.md) or in the email [campaign](../campaigns/create-campaign.md).<!--to move?-->
 
 ### Test HTML size optimization {#optimize-html-proof}
 
@@ -295,7 +345,7 @@ If you have enabled the [HTML size optimization](#optimize-html-size) option, yo
 
 1. To test the optimized version, click the **[!UICONTROL Send proof]** button and select the **[!UICONTROL Optimize HTML size]** option. This will send a proof with the reduced HTML size to your test recipients.
 
-    ![](assets/email-optimize-size-proof-option.png)
+    ![Optimize HTML size option in the Send proof dialog](assets/email-optimize-size-proof-option.png)
 
     >[!NOTE]
     >
@@ -338,5 +388,7 @@ Control the rendering of your email, and check personalization settings with tes
 
 You must also check alerts in the upper section of the editor.  Some of them are simple warnings, but others can prevent you from using the message. 
 -->
+
+If your email content returns an error code, see [Content authoring errors](../content-management/content-authoring-errors.md).
 
 {{$include /help/_includes/do-not-localize/email/ai-augmented-create-email.md}}

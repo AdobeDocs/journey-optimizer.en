@@ -9,15 +9,17 @@ role: Developer
 level: Experienced
 exl-id: c9e14d4d-f2e2-43f9-b1c5-4b005ce858ad
 version: Journey Orchestration
-TQID: https://experienceleague.adobe.com/uUlnfdFBE4-6tCklMD-ZwpyVI75hMgSoFftS8n-cC1Y
+TQID: 'https://experienceleague.adobe.com/uUlnfdFBE4-6tCklMD-ZwpyVI75hMgSoFftS8n-cC1Y'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
+  - id: edbd1a0e-46c8-49da-8c10-dba9ec80bba9
+    internal-label: Experience Platform
 feature_v2:
   - id: ad78185d-8f79-40ad-9bad-cbde74af74ee
     internal-label: Guardrails and limitations
   - id: a4cb03e1-327e-499d-9de8-e0c0db8a63a2
-    internal-label: Decisioning
+    internal-label: Decision capabilities
   - id: a984631b-2bae-4860-9b15-69c41a799dcb
     internal-label: APIs and SDKs
 subfeature_v2:
@@ -25,9 +27,14 @@ subfeature_v2:
     internal-label: Decisioning API
   - id: eb547372-2a95-4d13-b0fd-f720c9895880
     internal-label: Edge Decisioning
+  - id: b4e198c6-7f7a-437c-9abd-3255b73e0994
+    internal-label: Decision management limitations
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
@@ -36,9 +43,11 @@ topic_v2:
 ---
 # Context data & edge decisioning requests {#edge}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../experience-decisioning/gs-experience-decisioning.md)
+>This page covers context data for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Leverage context data in Decisioning](../experience-decisioning/context-data.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../experience-decisioning/gs-experience-decisioning.md).
 
 This section guides you through passing context data in Edge Decisioning requests and using them in eligibility rules. We will explore an end-to-end use case that demonstrates how to deliver personalized offers based on the type of device customers are using. 
 
@@ -48,7 +57,7 @@ This use case involves several key steps:
 1. [Use context data in eligibility rules](#rules): Create rules that determine which offers to show based on the user's device type.
 1. [Design device-specific offers](#offers): Create tailored offers for each device type and link them to the corresponding rules.
 1. [Create an offer collection](#collection): Group all offers together into a static collection.
-1. [Configure a decision](#decision) : Create a new decision that leverages the Offer Decision Engine to pick the best offer to present to users based on their device type.
+1. [Configure a decision](#decision): Create a new decision that leverages the Offer Decision Engine to pick the best offer to present to users based on their device type.
 1. [Pass context data in the Edge Decisioning request](#request): Pass context data through your API request to retrieve and present the appropriate offers to users.
 
 >[!BEGINSHADEBOX]
@@ -78,7 +87,7 @@ Unlike passing context in a free format using the Decisioning API, the Edge Deci
 
 1. Create a dataset (here "Offer Context") and make sure it is enabled for profile.
 
-1. Create a new datastream from the **[!UICONTROL Data Collection]** > **[!UICONTROL Datastreams]** menu. Learn how to create and configure datastream in [!DNL Adobe Experience Platform] [Datastreams guide](https://experienceleague.adobe.com/en/docs/experience-platform/datastreams/configure){target="_blank"}
+1. Create a new datastream from the **[!UICONTROL Data Collection]** > **[!UICONTROL Datastreams]** menu. Learn how to create and configure a datastream in [!DNL Adobe Experience Platform] [Datastreams guide](https://experienceleague.adobe.com/en/docs/experience-platform/datastreams/configure){target="_blank"}
 
    Here, we have created an "Offer Context" datastream, with the "Offer Content" event schema selected.
 
@@ -298,3 +307,5 @@ Here is a sample response:
     ]
 }
 ```
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-context-data-edge.md}}

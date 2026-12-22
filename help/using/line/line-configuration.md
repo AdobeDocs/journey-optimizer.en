@@ -7,7 +7,7 @@ feature: Line, Channel Configuration
 role: Admin
 level: Intermediate
 exl-id: 8ad0e57b-6bdc-43b0-9511-31e2ac1be1f9
-TQID: https://experienceleague.adobe.com/yDRCVzfdPGXisgxJ59UT8HYsdXI82H07Ol--YP7wmE0
+TQID: 'https://experienceleague.adobe.com/yDRCVzfdPGXisgxJ59UT8HYsdXI82H07Ol--YP7wmE0'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -21,6 +21,8 @@ subfeature_v2:
     internal-label: LINE channel
   - id: cf64c7f6-7428-4ae5-b158-8df9771f38f4
     internal-label: Channel configurations
+  - id: 3c5473a1-8c61-58ed-83fe-e928ccbe0743
+    internal-label: Channel Configuration
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -31,7 +33,7 @@ topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
 ---
-# Configure LINE channel in Journey Optimizer {#line-configuration}
+# Configure the LINE channel {#line-configuration}
 
 >[!BEGINSHADEBOX]
 
@@ -41,19 +43,19 @@ topic_v2:
 
 1. Access the **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]** menu, then click **[!UICONTROL Create channel configuration]**.
 
-    ![](assets/line-config-1.png)
+    ![Create channel configuration button in the Channel configurations list](assets/line-config-1.png)
 
 1. Enter a name and a description (optional) for the configuration, then select the channel to configure.
 
     >[!NOTE]
     >
-    > Names must begin with a letter (A-Z). It can only contain alpha-numeric characters. You can also use underscore `_`, dot`.` and hyphen `-` characters.
+    > Names must begin with a letter (A-Z). They can only contain alpha-numeric characters. You can also use underscore `_`, dot `.` and hyphen `-` characters.
 
 1. To assign custom or core data usage labels to the configuration, you can select **[!UICONTROL Manage access]**. [Learn more on Object Level Access Control (OLAC)](../administration/object-based-access.md).
 
 1. Select **LINE** channel.
 
-    ![](assets/line-config-2.png)
+    ![Select channel field with LINE selected in Create channel configuration](assets/line-config-2.png)
 
 1. Select **[!UICONTROL Marketing action]**(s) to associate consent policies to the messages using this configuration. All consent policies associated with the marketing action are leveraged in order to respect the preferences of your customers. [Learn more](../action/consent.md#surface-marketing-actions)
 
@@ -66,7 +68,7 @@ topic_v2:
 
     Reach out to your Adobe representative to set up your **[!UICONTROL Channel settings]**.
 
-    ![](assets/line-config-2.png)
+    ![LINE Settings section of the Create channel configuration screen](assets/line-config-2.png)
 
 1. Select your **[!UICONTROL LINE user ID]** you want to map. This is the identifier used to link messages to individual users within your LINE channel.
 
@@ -76,7 +78,7 @@ topic_v2:
     >
     >For an end-to-end example of unifying LINE user IDs with customer profiles using Identity Service, see the community article [Unifying LINE User IDs with Customer Profiles using AEP Identity Stitching](https://experienceleaguecommunities.adobe.com/adobe-journey-optimizer-15/unifying-line-user-ids-with-customer-profiles-in-adobe-journey-optimizer-using-aep-identity-stitching-248680){target="_blank"}.
 
-1. Type-in your **[!UICONTROL Sender Name]**, such as your brand's name.
+1. Type in your **[!UICONTROL Sender Name]**, such as your brand's name.
 
 1. Submit your changes.
 
@@ -97,7 +99,7 @@ POST https://platform.adobe.io/journey/imp/config/channel-settings
 |Authorization| User token from your technical account|
 |x-api-key| Client ID from Adobe Developer Console|
 |x-gw-ims-org-id| Your IMS Organization ID|
-|x-sandbox-name| Sandbox name, e.g., prod|
+|x-sandbox-name| Name of the sandbox where the API operations take place, for example `prod`|
 |Content-Type| Must be application/json|
 
 

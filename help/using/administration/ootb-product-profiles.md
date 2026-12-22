@@ -9,7 +9,7 @@ role: Admin, User
 level: Intermediate
 keywords: permissions, authoring, messages
 exl-id: 5a968bd8-cf76-4242-aa80-3cfb3d551511
-TQID: https://experienceleague.adobe.com/LkOCFOSH-AzwWMoteNN-XI3R2yYkO5iBrVwMtobd4iI
+TQID: 'https://experienceleague.adobe.com/LkOCFOSH-AzwWMoteNN-XI3R2yYkO5iBrVwMtobd4iI'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -18,7 +18,11 @@ feature_v2:
     internal-label: Administration
   - id: b856530c-d60b-42d8-a19d-df2dfd7fe62a
     internal-label: Access control
-subfeature_v2: []
+  - id: d556b755-390a-43f0-be32-a08cf6236126
+    internal-label: Configuration
+subfeature_v2:
+  - id: d712382d-29ef-487a-93a7-cbebdd2ef24a
+    internal-label: Access management
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -131,7 +135,7 @@ This role includes the following permissions:
 |-|-|
 | Adobe Experience Platform |<ul> <li>**[!DNL Manage merge policies]**: read, create, edit, and delete merge policies.</li> <li>**[!DNL Manage profiles]**: read, create, edit, and delete profiles.</li> <li>**[!DNL Manage segments]**: read, create, edit, and delete segment definitions.</li> <li>**[!DNL View datasets]**: read-only access to datasets.</li> <li>**[!DNL Read Identity namespace]**: read-only access to identity namespace.</li> <li>**[!DNL View schemas]**: read-only access to schemas.</li> <li>**[!DNL Sandbox]**: grant access to sandboxes.</li> </ul> |
 | Channel configurations |<ul> <li>**[!DNL Manage alerts]**: enable/disable alerts for journeys and entitlements.</li> <li>**[!DNL Manage IP pools]**: read, create, edit, and delete ip pool.</li> <li>**[!DNL Manage Landing page settings]**: create, edit and delete Landing page subdomains and Landing page presets.</li> <li>**[!DNL Manage messages general settings]**: read, create, edit, and delete message general settings.</li> <li>**[!DNL Manage messages presets]**: read, create, edit, and delete content branding.</li> <li>**[!DNL Manage PTR records]**: read and edit PTR records.</li> <li>**[!DNL Manage SMS settings]**: create, edit and delete API credentials and SMS channel configurations required to enable SMS channel.</li> <li>**[!DNL Manage subdomains delegation]**: read, create, edit, and delete subdomain delegation.</li> <li>**[!DNL Manage suppression rules]**: access read, create, edit and delete suppression rules.</li> <li>**[!DNL View PTR records]**: read-only access to PTR records.</li> <li>**[!DNL View suppression list]**: read and export local suppression list.</li> </ul> |
-| Data Governance |<ul> <li>**[!DNL Manage data usage policies]**: read, create, edit, and delete data usage policies.</li> <li>**[!DNL Manage usage label]**: read, create, and delete usage labels.</li> <li>**[!DNL View data usage policies]**: read-only access to data usage policies.</li> <li>**[!DNL View user activity log]**: read-only access to view recorded audit logs of Experience Platform activities..</li> </ul> |
+| Data Governance |<ul> <li>**[!DNL Manage data usage policies]**: read, create, edit, and delete data usage policies.</li> <li>**[!DNL Manage usage labels]**: read, create, and delete usage labels.</li> <li>**[!DNL View data usage policies]**: read-only access to data usage policies.</li> <li>**[!DNL View user activity log]**: read-only access to view recorded audit logs of Experience Platform activities..</li> </ul> |
 | Decision management |<ul> <li>**[!DNL Manage decisions]**: read, create, edit, and delete decisions.</li> <li>**[!DNL Manage ranking strategies]**: read, create, edit, and delete ranking strategies.</li> </ul> |
 | Journeys |<ul> <li>**[!DNL Manage journeys]**: read, create, edit, stop (live, test mode and dry run) and delete journeys. </li> <li>**[!DNL Manage journeys events, data sources and actions]**: read, create, edit, and delete events, sources or actions.</li> <li>**[!DNL Publish journeys]**: publish, start test mode, start dry run, pause and resume journeys. </li> <li>**[!DNL View journeys report]**: read and edit journeys report.</li> </ul> |
 | Journey Optimizer Library |<ul> <li>**[!DNL Manage Library Items]**: add and delete saved expressions in the [!DNL Journey Optimizer] Library.</li> </ul> |
@@ -147,7 +151,7 @@ This role includes the following permissions:
 |Adobe Experience Platform| <ul><li>**[!DNL Manage merge policies]**: read, create, edit, and delete merge policies.</li><li>**[!DNL Manage profiles]**: read, create, edit, and delete profiles.</li><li>**[!DNL Manage segments]**: read, create, edit, and delete segment definitions.</li><li>**[!DNL View datasets]**: read-only access to datasets.</li><li>**[!DNL View schemas]**: read-only access to schemas.</li></ul>|
 |Channel configurations| <ul><li>**[!DNL View channel configurations]**: read-only access to channel configurations.</li></ul>|
 |Decision management| <ul><li>**[!DNL Manage decisions]**: read, create, edit, and delete decisioning entities.</li><li>**[!DNL Manage ranking strategies]**: read, create, edit, and delete custom reports and use action features.</li></ul>|
-|Journeys| <ul><li>**[!DNL Manage journeys]**: read, create, edit, stop (live, test mode and dry run) and delete journeys. </li><li>**[!DNL Publish journey]**: publish, start test mode, start dry run, pause and resume journeys. </li><li>**[!DNL View journeys events, data sources and actions]**: read-only access to journey events, journey custom actions and journey data sources sources.</li><li>**[!DNL View journeys report]**: read, edit journey reports.</li></ul>|
+|Journeys| <ul><li>**[!DNL Manage journeys]**: read, create, edit, stop (live, test mode and dry run) and delete journeys. </li><li>**[!DNL Publish journeys]**: publish, start test mode, start dry run, pause and resume journeys. </li><li>**[!DNL View journeys events, data sources and actions]**: read-only access to journey events, journey custom actions and journey data sources sources.</li><li>**[!DNL View journeys report]**: read, edit journey reports.</li></ul>|
 
 ## [!DNL Journey Manager] {#journey-manager}
 
@@ -164,7 +168,7 @@ This role includes the following permissions:
 
 ## [!DNL Journey Viewer] {#journey-viewer}
 
-The **[!DNL Journey viewer]** role allows read-only access to the **[!UICONTROL Journeys]** and **[!UICONTROL Decision management]** capabilities. 
+The **[!DNL Journey Viewer]** role allows read-only access to the **[!UICONTROL Journeys]** and **[!UICONTROL Decision management]** capabilities. 
 
 Users assigned to this role will not be able to edit or publish. 
 
