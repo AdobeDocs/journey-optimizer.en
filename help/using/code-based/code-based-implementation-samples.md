@@ -87,7 +87,7 @@ To fetch, display, and track code-based experiences with the Web SDK, follow the
     }).then(applyPersonalization("#sample-json-content"));
     ```
 
-1. Code-based experience items should be manually applied by the implementation code (using the [`applyPersonalization`](https://github.com/adobe/alloy-samples/blob/ac83b6927d007dc456caad2c6ce0b324c99c26c9/ajo/personalization-client-side/public/script.js){target="_blank"} method) to update the DOM based on the decision.
+1. Code-based experience items should be manually applied by the implementation code to update the DOM based on the decision. The sample uses [`applyPersonalization`](https://github.com/adobe/alloy-samples/blob/ac83b6927d007dc456caad2c6ce0b324c99c26c9/ajo/personalization-client-side/public/script.js){target="_blank"}, a helper function defined in the sample application. It is not a Web SDK command.
 
 1. For code-based experience journeys and campaigns, display events must manually be sent to indicate when the content has been displayed. This is done via the `sendEvent` command.
 
