@@ -102,7 +102,7 @@ Detailed information on each step is available in [Adobe Experience Platform doc
 
     <!--![](assets/dataset-export-dataset-selection.png)-->
 
-1. **Schedule the export** of your dataset. Specify when the export should start and at which frequency it should occur.
+1. **Schedule the export** of your dataset. Specify when the export should start and at which frequency it should occur. [Learn how to schedule a dataset export](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/export-datasets.html#scheduling){target="_blank"}
 
     <!--![](assets/dataset-export-schedule.png)-->
 
