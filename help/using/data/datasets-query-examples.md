@@ -110,8 +110,8 @@ The identifier to use depends on what you want to analyze. Before you write a qu
 
 | To analyze | Use | Keep in mind |
 |---|---|---|
-| A person | The identities in the `identityMap` field of the event. In Journey Step Events, use the `profileID` field. | Namespaces and the position of an identity in the array depend on your configuration. Inspect your own records instead of assuming a fixed namespace or position. In the Message Feedback Event Dataset, `identityMap` reflects only the identity used at runtime. [Learn more](#isp-outage-query) |
-| One message across datasets | `messageID`, shared by Message Feedback and tracking events | In some journeys, the same `messageID` can be reused. Combine it with other identifiers to count individual sends. [Learn more](#message-feedback-event-dataset) |
+| A person | The identities in the `identityMap` field of the event. For Journey Step Events, check `profileID` where it is populated, alongside the identities available in the record and your schema. | Namespaces and the position of an identity in the array depend on your configuration. Inspect your own records instead of assuming a fixed namespace or position. In the Message Feedback Event Dataset, `identityMap` reflects only the identity used at runtime. [Learn more about runtime identity in feedback events](#isp-outage-query) |
+| Feedback and tracking events for a message | `messageID`, shared by Message Feedback and tracking events | In some journeys, the same `messageID` can be reused. Combine it with other identifiers to count individual sends. [Learn more](#message-feedback-event-dataset) |
 | Message and journey metadata | The Entity Dataset, joined to feedback or tracking records | The Entity Dataset is a metadata dataset, not a send or delivery log. [Learn more](#entity-dataset) |
 
 No single identifier works for every pair of datasets. Validate a join on a small sample of records before you rely on it for reporting.
