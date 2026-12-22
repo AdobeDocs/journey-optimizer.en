@@ -8,10 +8,18 @@ topic: Content Management
 role: User
 level: Intermediate
 keywords: integration, vendor, third-party
-subfeature_v2: []
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: fe96aceb-8194-4a8a-a6b0-75302d02804d
     internal-label: Integrations
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 ---
 # Sample Vendor configurations {#vendor-integration}
 
@@ -33,7 +41,7 @@ Use these grouped links to jump to the relevant vendor pattern quickly:
 
 * **Content management system:** [Contentful](#contentful), [Sitecore](#sitecore), [Salsify](#salsify), [Contentstack](#contentstack), [Akeneo](#akeneo), [Magnolia](#magnolia)
 * **Loyalty and rewards:** [Voucherify](#voucherify), [Talon.One](#talon-one), [Antavo](#antavo), [Salesforce Loyalty](#salesforce-loyalty), [Capillary](#capillary)
-* **Templates, personalization and recommendations:** [Stensul](#stensul), [Marigold](#marigold), [Adobe Target Recommendations](#adobe-target-recommendations)
+* **Templates, personalization and recommendations:** [Stensul](#stensul), [Marigold](#marigold), [Adobe Target Recommendations](#adobe-target-recommendations), [Vibes mobile passes](#vibes)
 * **Data, weather, and operations:** [AccuWeather](#accuweather), [ShipStation](#shipstation), [RevenueCat](#revenuecat), [Databricks](#databricks)
 * **Reviews, consent, and social:** [Bynder](#bynder), [Trustpilot](#trustpilot), [Bazaarvoice](#bazaarvoice), [OneTrust](#onetrust), [Meta](#meta), [Aprimo](#aprimo), [Epsilon (Epsilon3)](#epsilon)
 
@@ -572,7 +580,7 @@ Example pattern: `https://{domain}/magnoliaAuthor/.rest/delivery/...` or public 
 | --- | --- | --- | --- |
 | API Key | Authorization | `<bearer_token>` | Header |
 
-Note: Delivery API is to use the rest-anonymous role for content that doesn't require a login. For secure access to protected data, a more robust method like API tokens or OAuth 2.0 is preferred.
+Note: Delivery API is to use the rest-anonymous role for content that does not require a login. For secure access to protected data, a more robust method like API tokens or OAuth 2.0 is preferred.
 
 +++
 
@@ -1091,7 +1099,7 @@ Use the procedure below to configure this integration in Journey Optimizer. See 
 
 1. Configure authentication (API key or OAuth per Stensul API documentation).
 
-1. Define path variables , e.g. template ID.
+1. Define path variables, e.g. template ID.
 
 1. Paste a sample JSON response for field detection.
 
@@ -1273,7 +1281,7 @@ The table below lists example values for this integration request.
 | Parameter | Name | Type | Value | Mandatory |
 | --- | --- | --- | --- | --- |
 | client | client | Variable | `<customer_client_code>` | Yes (on) |
-| sessionId | sessionId | Variable | ` <session_identifier>` | Yes (on) |
+| sessionId | sessionId | Variable | `<session_identifier>` | Yes (on) |
 
 **Authentication**
 
@@ -1336,6 +1344,104 @@ Refer to [Target authentication configuration](https://experienceleague.adobe.co
 
 +++
 
+
+### Vibes mobile passes {#vibes}
+
+>[!IMPORTANT]
+>
+>This configuration example was independently tested by Adobe as an example pattern. It is not maintained by or formally supported by Vibes. Confirm current API details with Vibes documentation.
+
+>[!BEGINSHADEBOX]
+
+Vibes creates and manages mobile passes for Apple Wallet and Google Wallet. With Journey Optimizer, you can send pass installation links and use custom channels to deliver personalized pass updates and wallet messages.
+
+Typical use cases include loyalty and membership cards, coupons and offers, and event tickets. For example, you can invite customers to install a pass, notify them of a balance or tier change, send reminders, and expire a pass after redemption.
+
+>[!ENDSHADEBOX]
+
++++ Learn more about prerequisites and limitations for Vibes mobile passes.
+
+The following prerequisites apply:
+
+* A Vibes account with published wallet campaigns and Apple Wallet or Google Wallet templates.
+* Your Vibes API credentials, company key, campaign SmartLink token, and the API endpoints supported for your environment.
+* Access to Journey Optimizer to configure custom channels and the channels that distribute installation links.
+* Test devices with installed passes for each wallet platform you support.
+
+The following limitations and exclusions apply:
+
+* Vibes handles pass design, signing, hosting, and wallet registration. Journey Optimizer handles audience selection, timing, and personalization.
+* Whether a wallet notification is visible depends on the operating system, user settings, and platform limits.
+* Inbound events, such as installation or removal callbacks, are not processed automatically. To update an Adobe Experience Platform profile or trigger a journey from these events, set up a separate ingestion path.
+
++++
+
+Use the procedures below to distribute passes, then configure pass updates and wallet messaging in Journey Optimizer. See **Sample integration fields** for example request details, and confirm those values with the vendor documentation for your environment.
+
+**Create and distribute passes**
+
+1. In Vibes Wallet Manager, create a wallet campaign, configure the pass templates and personalized fields, and publish the templates.
+
+1. Add the campaign's SmartLink to an Email, SMS, or other supported message in Journey Optimizer. Include the Vibes parameters that identify the recipient and set the initial pass values.
+
+1. Send a proof, open the SmartLink on a test device, and install the pass. Verify that the pass appears in the wallet and that Vibes records the installation.
+
+**Configure updates and messaging**
+
+1. [Create a custom channel](../custom-channel/create-custom-channel.md) for pass updates and another for wallet messaging. Use the POST endpoints and payloads that Vibes supports for your environment.
+
+1. Add your Vibes API credentials and set the content type to JSON. Choose timeout, retry, and throttling values that suit the Vibes service.
+
+1. For pass updates, map each recipient to the ID of their installed wallet item. You can get these IDs from Vibes passholder data and store the mapping in your customer data. The wallet campaign ID is the campaign's SmartLink token.
+
+1. Activate the channels and [create a channel configuration](../custom-channel/custom-channel-configuration.md) for each. Then select them in your journey or campaign actions, and use profile or contextual data to personalize pass tokens and message content.
+
+1. Run a controlled test on Apple Wallet and Google Wallet separately. Check that Journey Optimizer sent the expected request, that the API response and Vibes state are correct, and that the installed pass shows the intended result.
+
+The table below lists example values for this integration request.
+
++++ Sample integration fields
+
+Confirm the hostname and API contract with Vibes. The public Vibes reference for updating a wallet item documents `PUT`. For custom channels, use the `POST` endpoint that Vibes provides for Journey Optimizer. See [Update a wallet item](https://developer-platform.vibes.com/reference/update-a-wallet-item){target="_blank"}, [Wallet Messaging API](https://developer-platform.vibes.com/reference/wallet-messaging-api){target="_blank"}, and [Create a wallet message](https://developer-platform.vibes.com/reference/post_create-a-wallet-message){target="_blank"}.
+
+| Field | Pass update | Wallet message |
+| --- | --- | --- |
+| **URL path** | `/companies/{{company_key}}/campaigns/wallet/{{wallet_id}}/items/{{wallet_item_id}}` | `/companies/{{company_key}}/campaigns/wallet/{{wallet_id}}/messages` |
+| **HTTP method** | Vibes-supported `POST` endpoint for Journey Optimizer | `POST` |
+| **Content-Type** | `application/json` | `application/json` |
+| **Authentication** | Vibes API credentials | Vibes API credentials |
+| **Recipient selection** | Dynamic wallet-item ID | Vibes-supported message filters |
+
+For wallet messages, configure filters to target only the intended passes. If you omit filters, the message can go to every pass in the campaign.
+
+**Update a pass**
+
+See [Update a wallet item](https://developer-platform.vibes.com/reference/update-a-wallet-item){target="_blank"}. Use the token names defined in your pass template:
+
+```json
+{"tokens":{"loyalty_tier":"Rose Gold","balance":"1,250 points"}}
+```
+
+**Send a wallet message**
+
+See [Create a wallet message](https://developer-platform.vibes.com/reference/post_create-a-wallet-message){target="_blank"}. Use the following message body together with the recipient filters for your test or audience:
+
+```json
+{"message":{"template":"Your rewards balance has been updated."}}
+```
+
+Verify both that Vibes accepts the message and that it appears as expected on the device.
+
++++
+
+**Manage the pass lifecycle**
+
+* **Expire or redeem:** Set `expiration_date` to a past timestamp and update any status field that your template uses. Check how the pass and its barcode behave on each platform.
+* **Removal and reinstallation:** Track registration with Vibes installation and removal callbacks or with passholder state. An expired pass can remain installed on the device. Customers can reinstall a pass by opening the SmartLink again.
+* **Inbound events:** To update an Adobe Experience Platform profile or trigger a journey from callbacks, set up and validate a separate ingestion path.
+* **Revocation:** Confirm the supported mechanism with Vibes. Expiring a pass does not guarantee that it is removed from the device.
+
+Monitor Journey Optimizer action results alongside Vibes records and device behavior. Before you enable retries for an operation, verify how Vibes handles repeated requests.
 
 ## Data, weather, and operations {#data-weather-and-operations}
 
@@ -1515,7 +1621,7 @@ The following **Get Timer** example illustrates one ShipStation automation timin
 | --- | --- | --- | --- |
 | API Key | apiKey | `<your_api_key>` | Header |
 
-**Requet payload**
+**Request payload**
 
 ```Sample Request Payload
 
@@ -2405,3 +2511,4 @@ Example pattern: `https://{your-instance}.epsilon3.io/api/v1/planning/events` wi
 
 +++
 
+{{$include /help/_includes/do-not-localize/integrations/ai-augmented-vendor-integration.md}}

@@ -21,18 +21,12 @@ feature_v2:
   - id: baecb07f-ce89-4ebb-9cd9-0f7c053f944f
     internal-label: Journey management
 subfeature_v2:
-  - id: b3a93754-a8b8-46eb-9421-7eccaeeb3dff
-    internal-label: Best practices
-  - id: c3f67a94-f1ff-4f5e-bf6f-bc22405930a3
-    internal-label: Wait activity
-  - id: cfba2953-2ce9-4b00-a00c-71cd338ae63f
-    internal-label: Custom actions
   - id: d8353d85-5da7-453d-bd68-40ad33fa0ab7
     internal-label: Action activities
   - id: f42b4d14-fe8a-428b-b62e-e7995eaab1b3
     internal-label: Audience Qualification events
-  - id: fa683eda-48de-4558-af32-2673edcd44fe
-    internal-label: Events
+  - id: c3f67a94-f1ff-4f5e-bf6f-bc22405930a3
+    internal-label: Wait activity
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -82,7 +76,7 @@ How profiles enter journeys and their expected rate depends on the first activit
 
 * **Audience qualification** journeys (unitary scenario, where you want to trigger a journey when a profile qualifies or disqualifies for a streaming audience): the maximum is 5,000 TPS. Note that this is a shared limit with journeys starting with events and is also shared across journeys at an **organization level**.
 
-* **Unitary event** journeys (unitary scenario, where you want to trigger a journey when an event is emitted from a profile): same as above, both sharing the same 5,000 TPS limit. More information regarding journey event throughput is available in [this section](../event/about-events.md#event-thoughput).
+* **Unitary event** journeys (unitary scenario, where you want to trigger a journey when an event is emitted from a profile): same as above, both sharing the same 5,000 TPS limit. More information regarding journey event throughput is available in [this section](../event/about-events.md#event-throughput).
 
 * **Business event** journeys (a unitary-to-batch scenario because a business event is always followed by a Read audience): business events count toward the 5,000 TPS quota. The Read audience activity that follows has the same limit as journeys starting with a Read audience (20,000 TPS).
 
@@ -96,7 +90,7 @@ After entrance, you can use **Unitary event** or **Audience qualification** acti
 
 ### Action activities {#action-activities-impact}
 
-Finally, **action** activities can be impacted by the profile load coming from journeys and can also affect processing rate. These include native channels like Email, SMS, and Push, plus custom actions, jumps to other journeys, and update profile activities. For example, a custom action targeting an external endpoint with a high response time will slow the journey processing rate.
+Finally, **action** activities can be impacted by the profile load coming from journeys and can also affect processing rate. These include native channels like Email, Mobile message, and Push, plus custom actions, jumps to other journeys, and update profile activities. For example, a custom action targeting an external endpoint with a high response time will slow the journey processing rate.
 
 For custom actions, the default capping is 300,000 calls per minute, which can be changed with a custom capping policy. Learn more about custom action capping in [this section](../configuration/external-systems.md#capping).
 
@@ -129,6 +123,8 @@ A profile cannot be active in the same journey more than once at the same time, 
 Re-entrance settings are configured on the current journey version, but [!DNL Journey Optimizer] also checks whether the profile is already active in another active version of the same journey. If the profile is still progressing through an earlier version, a new entry is blocked until that active instance ends or the profile is removed.
 
 Publishing a new journey version does not move in-flight profiles to the new version. Profiles who already entered a previous version stay in that version until they exit the journey. If they become eligible again later, they enter the latest live version.
+
+When re-entrance is disabled, the 91-day restriction is tracked across all versions that share the same journey ID. Publishing a new version does not reset it: a profile cannot re-enter another version of that journey within 91 days of entering an earlier version. After the restriction expires, an eligible profile can enter the latest live version.
 
 **Example**
 
@@ -188,55 +184,4 @@ After 91 days, a Read audience journey switches to the **Finished** status. This
 * [End a journey](end-journey.md) - Understand how journeys close and finish
 * [Journey use cases](jo-use-cases.md) - See complete examples with entry and exit configurations
 
-+++ AI Knowledge Reference
-
-This section contains structured knowledge intended to support interpretation, retrieval, and question answering related to this topic.
-
-For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
-
-* **TL;DR:** This page explains how profile entry management works across the four journey types in Adobe Journey Optimizer, including throughput limits, reentrance settings, and the behavior of Wait and action activities on processing rate.
-
-**Intents:**
-
-* Understand the entry behavior and throughput limits for each journey type (Unitary event, Business event, Read audience, Audience qualification)
-* Enable or disable profile reentrance and configure the reentrance wait period
-* Allow multiple business event executions for a Business journey
-* Identify how Wait activities and action activities affect journey processing rate
-* Ensure a profile is not present in the same journey at the same time
-
-**Glossary:**
-
-* **Reentrance**: The ability for a profile to enter the same journey again after previously exiting it; configurable with a wait period *(product-specific)*
-* **Reentrance wait period**: The minimum time that must pass before a profile can re-enter a journey; default is 5 minutes, maximum is 90 days in journey properties *(product-specific)*
-* **TPS (Transactions Per Second)**: The throughput rate at which profiles can enter or be processed in a journey *(product-specific)*
-* **Unitary event journey**: A journey triggered by a single event associated with one profile *(product-specific)*
-* **Read audience journey**: A journey that processes a batch of profiles belonging to a defined audience, either once or on a recurring schedule *(product-specific)*
-* **Business event journey**: A journey triggered by a business event that targets an audience, creating one journey instance per profile *(product-specific)*
-* **Audience qualification journey**: A journey triggered when a profile enters or exits a streaming audience in real-time *(product-specific)*
-
-**Guardrails:**
-
-* A profile cannot be present multiple times in the same journey at the same time across all active versions.
-* Read audience journeys: maximum 20,000 TPS (sandbox-level quota; shared across all concurrent Read Audience journeys in the same sandbox)
-* Audience qualification and Unitary event journeys: maximum 5,000 TPS (org-level quota; shared with each other across all sandboxes in the org)
-* Business events count toward the 5,000 TPS org-level quota; the subsequent Read audience activity shares the 20,000 TPS sandbox-level quota
-* Default reentrance wait period is 5 minutes; maximum configurable value is 90 days in journey properties
-* Fixed-time Wait activities can cause profile surges exceeding 20,000 TPS and are not recommended.
-* Custom action default capping is 300,000 calls per minute.
-* For Business journeys, audience data from the first execution is reused for 1 hour.
-
-**Terminology:**
-
-* Canonical name: Profile entrance management — Acronym: n/a — variants: profile entry management, journey entry
-* Synonyms: "reentrance" = "re-entry"
-* Do not confuse: "Unitary event journey" ≠ "Audience qualification journey" — both are unitary scenarios but triggered differently (event emission vs. audience membership change)
-
-**FAQ:**
-
-* **Q: Can a profile enter the same journey twice simultaneously?** — No, the system uses the profile identity as a key and prevents the same profile from being at different places in the same journey at the same time.
-* **Q: What is the default reentrance wait period?** — 5 minutes, configurable up to a maximum of 90 days in journey properties.
-* **Q: How many profiles per second can a Read audience journey process?** — Up to 20,000 TPS at sandbox level, though this maximum may not be achievable if multiple journeys run simultaneously in the same sandbox.
-* **Q: What happens to throughput after a Wait activity with a fixed time?** — Multiple profiles may exit the wait simultaneously, potentially exceeding 20,000 TPS; relative-time Wait activities are recommended to avoid this.
-* **Q: Can a profile appear in a Business journey multiple times at the same time?** — Yes, but only in the context of different business events.
-
-+++
+{{$include /help/_includes/do-not-localize/building-journeys/ai-augmented-entry-management.md}}

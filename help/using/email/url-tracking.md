@@ -9,7 +9,7 @@ role: Admin
 level: Experienced
 keywords: settings, email, configuration
 exl-id: 5a12280c-b937-4cd9-a1ef-563bab48e42e
-TQID: https://experienceleague.adobe.com/q1T-efX3vK77d1PfKA8mWU73w6Cj4-H95RynkHHg16U
+TQID: 'https://experienceleague.adobe.com/q1T-efX3vK77d1PfKA8mWU73w6Cj4-H95RynkHHg16U'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -21,9 +21,14 @@ feature_v2:
 subfeature_v2:
   - id: fae48155-b23f-40d2-a252-a25bce350b4d
     internal-label: Email configuration
+  - id: 38b66663-ea7b-5c28-aa45-6a882ffbe560
+    internal-label: Surface
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
@@ -58,13 +63,13 @@ The parameters defined in the corresponding section will be appended to the end 
 
 You can add up to 10 tracking parameters using the **[!UICONTROL Add new parameter]** button.
 
-![](assets/preset-url-tracking.png){width="80%"}
+![URL tracking parameters section with three parameters defined](assets/preset-url-tracking.png){width="80%"}
 
 To configure a URL tracking parameter, you can directly enter the desired values in the **[!UICONTROL Name]** and **[!UICONTROL Value]** fields.
 
 You can also edit each **[!UICONTROL Value]** field using the [personalization editor](../personalization/personalization-build-expressions.md). Click the edition icon to open the editor. From there, you can select the available contextual attributes and/or directly edit the text.
 
-![](assets/preset-url-tracking-editor.png)
+![Personalization editor opened from a URL tracking parameter Value field](assets/preset-url-tracking-editor.png)
 
 The following predefined values are available through the personalization editor:
 
@@ -100,8 +105,10 @@ Below are examples of Adobe Analytics and Google Analytics compatible URLs.
 
 You can dynamically preview the resulting tracking URL. Each time you add, edit or remove a parameter, the preview is automatically updated.
 
-![](assets/preset-url-tracking-preview.png)
+![Preview tracking URL section below the URL tracking parameters](assets/preset-url-tracking-preview.png)
 
 >[!NOTE]
 >
 >You can also add dynamic personalized tracking parameters to the links present in your email content. [Learn more](surface-personalization.md#personalize-url-tracking)
+
+{{$include /help/_includes/do-not-localize/email/ai-augmented-url-tracking.md}}

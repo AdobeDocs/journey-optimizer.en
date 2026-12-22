@@ -7,13 +7,21 @@ role: User
 level: Intermediate
 exl-id: 033a11b8-c848-4e4a-b6f0-62fa0a2152bf
 version: Journey Orchestration
-TQID: https://experienceleague.adobe.com/yfeFpaNi0rYVeyXdzaZ7SfoZnu-BkyivCMDzED7dpsM
+TQID: 'https://experienceleague.adobe.com/yfeFpaNi0rYVeyXdzaZ7SfoZnu-BkyivCMDzED7dpsM'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: a4cb03e1-327e-499d-9de8-e0c0db8a63a2
     internal-label: Decision capabilities
+  - id: a984631b-2bae-4860-9b15-69c41a799dcb
+    internal-label: APIs and SDKs
+  - id: a653cc2e-bc85-4353-a306-399e5b247978
+    internal-label: Journey Optimizer campaigns
+  - id: d998adac-2f81-400b-a669-d07bb196e4eb
+    internal-label: Journeys
+  - id: b3538224-471e-4c63-a444-9b19d89ae29c
+    internal-label: Activities
 subfeature_v2:
   - id: a7a194a0-75e2-4913-8a83-14714fbf68e6
     internal-label: Decisioning API
@@ -49,6 +57,16 @@ In [!DNL Journey Optimizer], you can create two types of reusable rules:
 * [Decision rules](#decision-rules)
 * [Targeting rules](#targeting-rules)
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also create, explain, simulate, and optimize rules conversationally using the **Decisioning Rule Workflow** skill.
+
+Try this prompt: *Create an eligibility rule targeting loyalty members in tier 2 or above.*
+
+[Explore Coworker skills for Decisioning](experience-decisioning-coworker-skills.md#rules-ranking)
+
+>[!ENDSHADEBOX]
+
 ### Decision rules {#decision-rules}
 
 Decision rules allow you to define the audience for decision items by applying constraints, either directly at the decision item level, or within a specific selection strategy. This enables you to precisely control which items should be presented to whom.
@@ -73,7 +91,7 @@ Many times, they are a combination of multiple attributes, in addition to custom
 
 You can use these rules either:
 
-* When creating [content optimization targeting](../building-journeys/path-targeting.md) in journeys or campaigns;
+* When creating [content optimization targeting](../content-management/optimization-targeting.md) in journeys or campaigns;
 * When building [journey path optimization](../building-journeys/path-targeting.md).
 
 ➡️ [Discover this feature in video](#video)
@@ -94,11 +112,11 @@ The following actions are available:
     * Duplicate a rule.
     * Delete a rule.
 
-![](assets/rules-list.png){width=100%}
+![Rules list with the More actions menu open](assets/rules-list.png){width=100%}
 
 * Click the **[!UICONTROL More info]** icon to display the formula that makes up the rule.
 
-![](assets/rule-formula.png){width=60%}
+![Rules list with the More info tooltip showing a rule formula](assets/rule-formula.png){width=60%}
 
 ## Create a rule {#create}
 
@@ -117,10 +135,10 @@ To create a rule, follow these steps:
 
 1. If you chose **[!UICONTROL Create from scratch]**, select the rule entity to specify which type of object the rule is being created for.
 
-    ![](assets/rules-select-entity.png){width=90%}
+    ![Create rule dialog with the Decision item rule entity selected](assets/rules-select-entity.png){width=90%}
 
     * **[!UICONTROL Decision item]** - The rule can be applied on a [decision item](#decision-rules) in the context of Decisioning;
-    * **[!UICONTROL Targeting]** - The rule can be used when building [targeting](#targeting-rules) rules, either as part of [content optimization](../building-journeys/path-targeting.md) in a campaign or a journey, either in the [Optimize journey activity](../building-journeys/path-targeting.md).
+    * **[!UICONTROL Targeting]** - The rule can be used when building [targeting](#targeting-rules) rules, either as part of [content optimization](../content-management/optimization-targeting.md) in a campaign or a journey, either in the [Optimize journey activity](../building-journeys/path-targeting.md).
 
     If you create a **[!UICONTROL Decision item]** rule, you can select **[!UICONTROL Enable dataset lookup]** to use data from Adobe Experience Platform to enrich your decision logic with external data. This is especially useful for attributes that frequently change, such as product availability, or real-time pricing. [Learn how to use Adobe Experience Platform data for decisioning](../experience-decisioning/aep-data-exd.md)
 
@@ -129,18 +147,20 @@ To create a rule, follow these steps:
 1. Build the rule to suit your needs using the Adobe Experience Platform Segment Builder. To do this, you can leverage various data sources such as:
     * Profile attributes;
     * Decision item attributes - only available when creating a **[!UICONTROL Decision item]** rule;
-    * Audiences;
+    * Audiences, including the [enrichment attributes](../audience/enrichment-attributes.md#rules) of audiences created with audience composition (Limited Availability);
     * Context data coming from Adobe Experience Platform. [Learn how to leverage context data](context-data.md)
 
-    ![](assets/decision-rules-build.png){width=85%}
+    ![Rule builder with the Fields pane and two conditions](assets/decision-rules-build.png){width=85%}
+
+    The Segment Builder provided to create rules presents some specificities compared to the one used with the Adobe Experience Platform Segmentation service. However, the global process described in the documentation is valid to build rules in [!DNL Journey Optimizer]. [Learn how to build segment definitions](../audience/creating-a-segment-definition.md)
 
     >[!NOTE]
     >
-    >The Segment Builder provided to create rules presents some specificities compared to the one used with the Adobe Experience Platform Segmentation service. However, the global process described in the documentation is valid to build rules in [!DNL Journey Optimizer]. [Learn how to build segment definitions](../audience/creating-a-segment-definition.md)
+    >Rules do not support attributes that you reach through a relationship between schemas. A campaign that uses a decision policy with such a rule cannot be activated.
 
 1. As you are adding and configuring new fields in the workspace, the **[!UICONTROL Audience properties]** pane displays information on the estimated profiles belonging to the audience. Click **[!UICONTROL Refresh estimate]** to update data.
 
-    ![](assets/decision-rule-audience-properties.png){width=85%}
+    ![Audience properties pane showing the estimated profiles count](assets/decision-rule-audience-properties.png){width=85%}
 
     >[!NOTE]
     >
@@ -171,15 +191,15 @@ You can start AI-assisted rule authoring from two places:
 
 * From the Create rule dialog, in the **[!UICONTROL Create with AI]** tab:
 
-    ![](assets/rule-ai-create.png){width=85%}
+    ![Create rule dialog on the Create with AI tab](assets/rule-ai-create.png){width=85%}
 
 * From the rule builder, using the **[!UICONTROL AI Assistant]** button.
 
-    ![](assets/rule-ai-generate.png){width=85%}
+    ![AI Assistant button on the Edit rule screen](assets/rule-ai-generate.png){width=85%}
 
 In the AI Assistant pane, describe the rule you want to build in plain language. The AI Assistant generates a rule suggestion, that you can apply to the builder, or discard.
 
-![](assets/rule-ai-generate-prompt.png)
+![Rule assistant pane with a suggested rule](assets/rule-ai-generate-prompt.png)
 
 >[!CAUTION]
 >
@@ -189,28 +209,53 @@ In the AI Assistant pane, describe the rule you want to build in plain language.
 
 Before using a rule in your decisioning strategy or campaign, you can test it with sample or generated data to validate the rule logic and ensure it behaves as expected.
 
+### Access the simulation workspace
+
+To open the simulation workspace for your decision rule, follow these steps:
+
 1. Open an existing rule or [create a new one](#create) then click the **[!UICONTROL Simulate rule]** button.
 
-    ![](assets/rule-simulate-button.png)
-
+    ![Simulate rule button on the Create rule screen](assets/rule-simulate-button.png)
 
 1. The simulation screen opens with several sections:
 
-    ![](assets/rule-simulate-new.png)
+    ![Simulate screen with no test variants](assets/rule-simulate-new.png)
 
     * **Test Variants**: Where you generate or create manual test variants
     * **Rule expression**: Displays the rule definition for reference
     * **Simulation result**: Shows whether the Profile will be eligible by this Rule or not
 
-1. Add test variants with the attributes required by your rule using one of the two methods below:
+### Add test variants
+
+To define the inputs used to simulate your decision rule, follow these steps:
+
+1. Add test variants with the attributes required by your rule using one of the following methods:
     * To create a manual sample, select the **[!UICONTROL Create sample]** button.
     * To generate test variants using AI, click the **[!UICONTROL Generate]** button.
 
-  >[!NOTE]
-  >
-  >AI-based test variant generation is available to organizations with access to Adobe AI capabilities.
+    >[!NOTE]
+    >
+    >AI-based test variant generation is available to organizations with access to Adobe AI capabilities.
 
 The Test variants section is automatically populated with the created or generated samples. Each variant includes  attributes used in your rule. You can edit the field values directly to simulate different scenarios.
+
+### Populate variants with Adobe Experience Platform test profiles
+
+Once you have created or generated a variant, you can use attributes from an [Adobe Experience Platform test profile](../audience/creating-test-profiles.md) to populate its attributes.
+
+1. Select **[!UICONTROL Edit]** on a variant then click the **[!UICONTROL Select AEP profile]** button.
+
+    ![Select AEP profile button in a test variant](assets/rule-simulate-aep.png)
+
+1. Select an identity namespace, enter the corresponding identity value.
+
+    The **Recents** area lists profiles that you have successfully applied. Recent profiles are stored in the browser per organization and sandbox, are ordered with the newest first, and are limited to 10 entries.
+
+    ![Select AEP profile screen with an empty Recents table](assets/ranking-formula-simulate-aep-recents.png)
+
+1. Click the **[!UICONTROL Select profile]** button. The test profile's attributes are added to the selected variant.
+
+### View the simulation results
 
 To view the rule evaluation results, select a test variant from the list. The Simulation result area shows whether the Profile will be eligible by this Rule or not.
 
@@ -218,7 +263,7 @@ In the example below, the first test variant shows a **[!UICONTROL Pass]** simul
 
 | Pass example | Failed example |
 | --- | --- |
-| ![](assets/rule-simulate-pass.png) | ![](assets/rule-simulate-fail.png) |
+| ![Simulation result showing Pass and the evaluation output Eligible](assets/rule-simulate-pass.png) | ![Simulation result showing False and the evaluation output Not eligible](assets/rule-simulate-fail.png) |
 | The variant data satisfies all rule conditions, so the profile qualifies for the rule. | One or more conditions are not met, so the profile does not qualify for the rule. |
 
 ## AI-powered rule optimization {#optimize}
@@ -229,7 +274,7 @@ In the example below, the first test variant shows a **[!UICONTROL Pass]** simul
 >
 >AI-powered rule optimization relies on the same generative AI capabilities as **Generate Content**, and uses the same access controls. Users must be granted the **[!UICONTROL Generate Content]** permission on the **[!UICONTROL AI Assistant]** resource. For details, refer to [Access Generate Content](../content-management/gs-generative.md#generative-access).
 
-![](assets/decision-rules-ai.png)
+![Rules list with a red information icon next to some rules](assets/decision-rules-ai.png)
 
 To optimize a rule:
 
@@ -237,7 +282,7 @@ To optimize a rule:
 
 1. The **[!UICONTROL Optimize]** window opens, displaying the original PQL expression alongside the AI-suggested version.
 
-    ![](assets/decision-rules-ai-details.png)
+    ![Optimize dialog with the Original PQL expression](assets/decision-rules-ai-details.png)
 
 1. To validate that both expressions behave identically, click **[!UICONTROL Download Optimisation Analysis (TSV)]** to download a file showing how simulated profiles are evaluated against each version.
 
@@ -248,3 +293,5 @@ To optimize a rule:
 Learn how to create, duplicate, and apply reusable **targeting rules** in Adobe Journey Optimizer to efficiently personalize campaigns based on customer attributes like region, language, and behavior—saving time while enhancing audience precision.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3476127/?quality=12)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-rules.md}}

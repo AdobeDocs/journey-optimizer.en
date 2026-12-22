@@ -9,7 +9,7 @@ role: Admin,Leader
 level: Intermediate
 keywords: abac, attribute, authorizations, data, access, sensitive, assets
 exl-id: 162b0848-313a-447e-9237-5a6dbc8102c6
-TQID: https://experienceleague.adobe.com/PrmjDN7KDV5Y1NRxfEyQ-3ADOIWjgMv2OuRXitt-Wzk
+TQID: 'https://experienceleague.adobe.com/PrmjDN7KDV5Y1NRxfEyQ-3ADOIWjgMv2OuRXitt-Wzk'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -18,9 +18,11 @@ feature_v2:
     internal-label: Administration
   - id: b856530c-d60b-42d8-a19d-df2dfd7fe62a
     internal-label: Access control
+  - id: d556b755-390a-43f0-be32-a08cf6236126
+    internal-label: Configuration
 subfeature_v2:
-  - id: b856530c-d60b-42d8-a19d-df2dfd7fe62a
-    internal-label: Access control
+  - id: d712382d-29ef-487a-93a7-cbebdd2ef24a
+    internal-label: Access management
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -63,7 +65,7 @@ Note that **[!UICONTROL Roles]**, **[!UICONTROL Policies]**, and **[!UICONTROL P
 
 >[!IMPORTANT]
 >
->>Before managing permissions for a role, create a policy. For more information, refer to [Adobe Experience Platform documentation](https://experienceleague.adobe.com/docs/experience-platform/access-control/abac/permissions-ui/policies.html){target="_blank"}.
+>Before managing permissions for a role, create a policy. For more information, refer to [Adobe Experience Platform documentation](https://experienceleague.adobe.com/docs/experience-platform/access-control/abac/permissions-ui/policies.html){target="_blank"}.
 
 **[!UICONTROL Roles]** are a set of users that share the same permissions, labels, and sandboxes within your organization. Each user belonging to a **[!UICONTROL Role]** is entitled to the Adobe apps and services contained in the product. You can also create your own **[!UICONTROL Roles]** to fine-tune users' access to certain functionalities or objects in the interface.
 
@@ -77,27 +79,27 @@ To grant selected users access to the **Nationality** field labeled C2, create a
 
 1. From the drop-down, select your **[!UICONTROL Sandbox]**.
 
-    ![](assets/role_2.png)
+    ![Sandboxes drop-down in the Permissions role editor](assets/role_2.png)
 
 1. From the **[!UICONTROL Resources]** menu, click **[!UICONTROL Adobe Experience Platform]** to open the different capabilities. Here, we select **[!UICONTROL Journeys]**.
 
-    ![](assets/role_3.png)
+    ![Journeys resource dragged from the Adobe Experience Platform resources list](assets/role_3.png)
 
 1. From the drop down, select the **[!UICONTROL Permissions]** linked to the selected feature such as **[!UICONTROL View journeys]** or **[!UICONTROL Publish journeys]**.
 
-    ![](assets/role_6.png)
+    ![Permissions drop-down for the Journeys resource in the role editor](assets/role_6.png)
 
 1. After saving your newly created **[!UICONTROL Role]**, click **[!UICONTROL Properties]** to further configure access to your role.
 
-    ![](assets/role_7.png)
+    ![Properties button in the top bar of the role editor](assets/role_7.png)
 
 1. From the **[!UICONTROL Users]** tab, click **[!UICONTROL Add users]**.
 
-    ![](assets/role_8.png)
+    ![Users tab with the Add Users button on the role properties page](assets/role_8.png)
 
 1. From the **[!UICONTROL Labels]** tab, select **[!UICONTROL Add label]**. 
 
-    ![](assets/role_9.png)
+    ![Labels tab with the Add Labels button on the role properties page](assets/role_9.png)
 
 1. Select the **[!UICONTROL Labels]** you want to add to your role and click **[!UICONTROL Save]**. For this example, grant the label C2 for users to access the previously restricted schema's field.
 
@@ -117,11 +119,11 @@ Note that you can also add  **[!UICONTROL Label]** to  **[!UICONTROL Schema]**, 
 
 1. Create your **[!UICONTROL Schema]**. For more information, refer to [this documentation](https://experienceleague.adobe.com/docs/experience-platform/xdm/schema/composition.html){target="_blank"}.
 
-    ![](assets/label_1.png)
+    ![Schemas browse page with the Create schema button](assets/label_1.png)
 
 1. In the newly created **[!UICONTROL Schema]**, we first add the **[!UICONTROL Demographic details]** field group that contains the **Nationality** field.
 
-    ![](assets/label_2.png)
+    ![Add field groups dialog with the Demographic Details field group selected](assets/label_2.png)
 
 1. From the **[!UICONTROL Labels]** tab, check the restricted field name, here **Nationality**. Then, from the right pane menu, select **[!UICONTROL Edit governance labels]**.
 
@@ -129,13 +131,13 @@ Note that you can also add  **[!UICONTROL Label]** to  **[!UICONTROL Schema]**, 
 
 1. Select the corresponding **[!UICONTROL Label]**, in this case, the C2 - Data cannot be exported to a third-party. For the detailed list of available labels, refer to [this page](https://experienceleague.adobe.com/docs/experience-platform/data-governance/labels/reference.html#contract-labels){target="_blank"}.
 
-    ![](assets/label_4.png)
+    ![Edit labels dialog with the C2 label selected for the Nationality field](assets/label_4.png)
 
 1. Further personalize your schema if needed, then enable it. For detailed steps on how to enable your schema, refer to this [page](https://experienceleague.adobe.com/docs/experience-platform/xdm/ui/resources/schemas.html#profile){target="_blank"}.
 
 Your schema's field will now only be visible and usable by users who are part of a role set with the C2 label. By applying a **[!UICONTROL Label]** to your **[!UICONTROL Field name]**, the **[!UICONTROL Label]** will automatically apply to the **Nationality** field in every created schema.
 
-![](assets/label_5.png)
+![Labels tab of a schema with a contract label on the Nationality field](assets/label_5.png)
 
 ## Access labeled objects in Adobe Journey Optimizer {#attribute-access-ajo}
 
@@ -155,23 +157,23 @@ After labeling the **Nationality** field name in a new schema and role, the impa
 
 1. After selecting your previously created **[!UICONTROL Schema]**, click **[!UICONTROL Edit]** from the **[!UICONTROL Fields]** category.
 
-    ![](assets/journey_3.png)
+    ![Edit Data Source pane with the schema selected and the Fields Edit button](assets/journey_3.png)
 
 1. Select the **[!UICONTROL Field name]** you want to target. Here we select the restricted **Nationality** field.
 
-    ![](assets/journey_4.png)
+    ![Fields dialog with the Nationality field selected](assets/journey_4.png)
 
 1. Create a journey that sends an email to users with a specific nationality. Add an **[!UICONTROL Event]** and a **[!UICONTROL Condition]**.
 
-    ![](assets/journey_5.png)
+    ![Journey canvas with an event followed by a Condition activity and its pane](assets/journey_5.png)
 
 1. Select the restricted **Nationality** field to start building your expression.
 
-    ![](assets/journey_6.png)
+    ![Add an expression dialog with the Nationality field selected from the tree](assets/journey_6.png)
 
 1. Edit your **[!UICONTROL Condition]** to target a specific population with the restricted **Nationality** field. 
 
-    ![](assets/journey_7.png)
+    ![Add an expression dialog with a condition on the Nationality field](assets/journey_7.png)
 
 1. Personalize your journey as needed, here we add an **[!UICONTROL Email]** action.
 
@@ -185,50 +187,4 @@ If User Y, without access to label C2 objects, needs to access this journey with
 * User Y will not be able to test the journey.
 * User Y will not be able to publish the journey.
 
-+++ AI Knowledge Reference
-
-This section contains structured knowledge intended to support interpretation, retrieval, and question answering related to this topic.
-
-For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
-
-* **TL;DR:** Protect sensitive data fields in Journey Optimizer by applying governance labels to schema fields and assigning matching labels to roles, so unauthorized users cannot view, edit, test, or publish journeys that use those restricted fields.
-
-**Intents:**
-
-* Create a role and assign a governance label to restrict access to specific schema fields
-* Apply a label to a schema field in Adobe Experience Platform to enforce access restrictions
-* Use a labeled schema field in a Journey Optimizer journey
-* Understand how users without the required label experience access restrictions in journeys
-* Manage Roles, Policies, and Products via the attribute-based access control API
-
-**Glossary:**
-
-* **ABAC (Attribute-based access control)**: A capability to define authorizations to manage data access for specific teams or groups of users based on attributes such as labels *(product-specific)*
-* **Role**: A set of users sharing the same permissions, labels, and sandboxes within an organization *(product-specific)*
-* **Label**: A governance marker (e.g., C2) applied to schema fields, datasets, or audiences to control which roles can access them *(product-specific)*
-* **Policy**: A configuration that must be created before managing permissions for a role — prerequisite for ABAC *(product-specific)*
-* **XDM schema**: Experience Data Model schema used to define data structure in Adobe Experience Platform *(product-specific)*
-
-**Guardrails:**
-
-* A policy must be created before managing permissions for a role (prerequisite, as stated in the Important note on the page)
-* Incorrect label usage can break access for people and trigger policy violations (as stated in the Warning on the page)
-* Users without a label matching a restricted field cannot: view the restricted field name, edit expressions referencing it in advanced mode, test the journey, or publish the journey
-
-**Terminology:**
-
-* Canonical name: Attribute-based access control — Acronym: ABAC — variants: attribute-based access management
-* Canonical name: Experience Data Model — Acronym: XDM — variants: XDM schema, XDM schemas
-* Synonyms: "Label" = "governance label" = "data governance label"
-* Do not confuse: "Role" (a group of users with shared permissions and labels) ≠ "Policy" (rules governing enforcement of data access based on labels)
-* Do not confuse: ABAC (controls access to schema fields, datasets, and audiences via label policies at the platform level) ≠ OLAC (controls access to specific Journey Optimizer objects like journeys and campaigns)
-
-**FAQ:**
-
-* **Q: Can labels be added to built-in roles?** — Yes, labels can be added to both custom and built-in roles.
-* **Q: What happens to a user who lacks the label for a restricted field in a journey?** — The field is not visible to them; they cannot edit expressions referencing it, test the journey, or publish the journey.
-* **Q: Can labels be applied to objects other than schema fields?** — Yes; labels can also be applied to schemas, datasets, and audiences.
-* **Q: Is there an API for managing roles, policies, and products with ABAC?** — Yes; Roles, Policies, and Products can be accessed via the attribute-based access control API.
-
-+++
-<!-- ai-accordion-version: 1 | source-hash: aa94c226 -->
+{{$include /help/_includes/do-not-localize/administration/ai-augmented-attribute-based-access.md}}

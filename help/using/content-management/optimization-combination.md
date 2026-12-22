@@ -22,7 +22,9 @@ topic_v2:
     internal-label: Experimentation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-feature_v2: []
+feature_v2:
+  - id: dc22c819-3f29-4e91-8b7d-5c6719831141
+    internal-label: Content management
 subfeature_v2:
   - id: f29a52db-c90c-4345-902e-b586d1406d8d
     internal-label: Content experiment
@@ -45,23 +47,23 @@ To combine both targeting and experiments in a journey or campaign, follow the s
 
 1. Create a journey or a campaign where you define several targeting rules. [Learn how](optimization-targeting.md)
 
-    ![](../campaigns/assets/msg-optimization-create-targeting.png){width=85%}
+    ![Targeting rule settings screen with rules for US, France and India residents](../campaigns/assets/msg-optimization-create-targeting.png){width=85%}
 
 1. Create an experiment for the first targeting rule.
 
 1. Design and configure your content experiment as wanted. [Learn how](../content-management/content-experiment.md)
 
-    ![](../campaigns/assets/msg-optimization-targeting-with-experiment.png){width=85%}
+    ![Create targeting rules screen with an experiment on the first targeting rule](../campaigns/assets/msg-optimization-targeting-with-experiment.png){width=85%}
 
     Once the experimentation is defined, it applies only to the first targeting rule.
 
 1. Back in the **[!UICONTROL Actions]** tab, select **[!UICONTROL Edit content]**.
 
-1. For the group defined by your first targeting rule, you can define a specific content for each variant of your experiment.
+1. For the group defined by your first targeting rule, you can define specific content for each variant of your experiment.
 
-    If you added more than one inbound action to your journey or campaign, the same combination of targeting and experiment applies to each action. However, you need to define a specific content for each variant of each action.
+    If you added more than one inbound action to your journey or campaign, the same combination of targeting and experiment applies to each action. However, you need to define specific content for each variant of each action.
 
-    ![](../campaigns/assets/msg-optimization-targeting-experiment-design.png){width=85%}
+    ![Content tab with targeting rules and experiment variants for each action](../campaigns/assets/msg-optimization-targeting-experiment-design.png){width=85%}
 
 1. Proceed similarly for the other targeting rules, and design the corresponding content for each variant.
 
@@ -74,3 +76,5 @@ Once the journey/campaign is live, users from each targeted group are randomly a
 
 E.g. explaining how a marketer can look at the report to determine which treatment (e.g. which message content) is performing the best for the targeting audience
 -->
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-optimization-combination.md}}

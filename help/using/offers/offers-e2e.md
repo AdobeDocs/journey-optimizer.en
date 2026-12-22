@@ -10,34 +10,44 @@ role: User
 level: Intermediate
 exl-id: 851d988a-2582-4c30-80f3-b881d90771be
 version: Journey Orchestration
-TQID: https://experienceleague.adobe.com/m5tujeeveBXer8JDWUhe3-QmJhQMV9czOWC-8StyaT0
+TQID: 'https://experienceleague.adobe.com/m5tujeeveBXer8JDWUhe3-QmJhQMV9czOWC-8StyaT0'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
+  - id: edbd1a0e-46c8-49da-8c10-dba9ec80bba9
+    internal-label: Experience Platform
 feature_v2:
-  - id: a4cb03e1-327e-499d-9de8-e0c0db8a63a2
-    internal-label: Decision capabilities
   - id: ad78185d-8f79-40ad-9bad-cbde74af74ee
     internal-label: Guardrails and limitations
+  - id: a4cb03e1-327e-499d-9de8-e0c0db8a63a2
+    internal-label: Decision capabilities
+  - id: a984631b-2bae-4860-9b15-69c41a799dcb
+    internal-label: APIs and SDKs
+  - id: fe338112-e2ce-4876-8989-fc4d497613f1
+    internal-label: Email
+subfeature_v2:
+  - id: a7a194a0-75e2-4913-8a83-14714fbf68e6
+    internal-label: Decisioning API
+  - id: eb547372-2a95-4d13-b0fd-f720c9895880
+    internal-label: Edge Decisioning
+  - id: b4e198c6-7f7a-437c-9abd-3255b73e0994
+    internal-label: Decision management limitations
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-subfeature_v2:
-  - id: a7a194a0-75e2-4913-8a83-14714fbf68e6
-    internal-label: Decisioning API
-  - id: eb547372-2a95-4d13-b0fd-f720c9895880
-    internal-label: Edge Decisioning
 ---
 # Use case: Configure personalized offers to use them in an email {#configure-add-personalized-offers-email}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../experience-decisioning/gs-experience-decisioning.md)
+>This page covers an end-to-end use case for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Decisioning use case](../experience-decisioning/experience-decisioning-uc.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../experience-decisioning/gs-experience-decisioning.md).
 
-This section presents an end-to-end example to show how to configure offers and use them in a email, based on a decision you previously created.
+This section presents an end-to-end example to show how to configure offers and use them in an email, based on a decision you previously created.
 
 ## Main steps {#main-steps}
 
@@ -79,7 +89,7 @@ The key steps to configure offers, include them in a decision and leverage this 
 
 The overall Decision Management process to use offers in an email can be described as follows:
 
-![](assets/offers-e2e-process.png)
+![Six-step Decision management process from defining components to delivering offers](assets/offers-e2e-process.png)
 
 ## Define the components {#define-components}
 
@@ -97,7 +107,7 @@ You will find them under the **[!UICONTROL Decision Management]** > **[!UICONTRO
     * *Email - Image*
     * *Non-digital - Text*
 
-    ![](assets/offers-e2e-placements.png)
+    ![Components screen on the Placements tab with three placements](assets/offers-e2e-placements.png)
 
     The detailed steps to create placements are described in [this section](../../using/offers/offer-library/creating-placements.md).
 
@@ -110,7 +120,7 @@ You will find them under the **[!UICONTROL Decision Management]** > **[!UICONTRO
     * *Female Customers*
     * *Male Customers*
 
-    ![](assets/offers-e2e-rules.png)
+    ![Components screen on the Rules tab with two rules](assets/offers-e2e-rules.png)
 
     The detailed steps to create rules are described in [this section](../../using/offers/offer-library/creating-decision-rules.md).
 
@@ -120,7 +130,7 @@ You will find them under the **[!UICONTROL Decision Management]** > **[!UICONTRO
 
     In this example, create the *Yoga* collection qualifier.
 
-    ![](assets/offers-e2e-tag.png)
+    ![Collection qualifier tab with the Yoga collection qualifier](assets/offers-e2e-tag.png)
 
     The detailed steps to create collection qualifiers are described in [this section](../../using/offers/offer-library/creating-tags.md).
 
@@ -152,17 +162,17 @@ You can now create and configure your offers. In this example, you will create f
 
 1. Select an appropriate image for the first two placements. Enter custom text for the *Non-digital - Text* placement.
 
-    ![](assets/offers-e2e-representations.png)
+    ![Add representations step with an image and a custom text representation](assets/offers-e2e-representations.png)
 
 1. In the **[!UICONTROL Offer eligibility]** section, select **[!UICONTROL By defined decision rule]** and drag and drop the rule of your choice.
 
-    ![](assets/offers-e2e-eligibility.png)
+    ![Add constraints step with Offer eligibility set to By defined decision rule](assets/offers-e2e-eligibility.png)
 
 1. Fill out the **[!UICONTROL Priority]**. In this example, add *25*.
 
 1. Review your offer, then click **[!UICONTROL Save and approve]**.
 
-    ![](assets/offers-e2e-review.png)
+    ![Review step of the offer creation](assets/offers-e2e-review.png)
 
 1. In this example, create three more offers with the same representations, but different assets. Assign them with different rules and priorities, such as:
 
@@ -171,11 +181,13 @@ You can now create and configure your offers. In this example, you will create f
     * Third offer - Decision rule: *Male Customers*, Priority: *25*
     * Fourth offer - Decision rule: *Male Customers*, Priority: *15*
 
-    ![](assets/offers-e2e-offers-created.png)
+    ![Offers list with the four personalized offers](assets/offers-e2e-offers-created.png)
 
 The detailed steps to create and configure offers are described in [this section](../../using/offers/offer-library/creating-personalized-offers.md).
 
 ## Create a fallback offer {#create-fallback}
+
+To provide an alternative when no personalized offer is eligible, follow these steps:
 
 1. Create a fallback offer.
 
@@ -187,11 +199,11 @@ The detailed steps to create and configure offers are described in [this section
     * One corresponding to the *Email - Image* placement
     * One corresponding to the *Non-digital - Text* placement
 
-    ![](assets/offers-e2e-fallback-representations.png)
+    ![Add representations step of the fallback offer with two image representations](assets/offers-e2e-fallback-representations.png)
 
 1. Review your fallback offer, then click **[!UICONTROL Save and approve]**.
 
-![](assets/offers-e2e-fallback.png)
+![Offers list with the approved fallback offer and its details panel](assets/offers-e2e-fallback.png)
 
 Your fallback offer is now ready to be used in a decision.
 
@@ -205,7 +217,7 @@ When configuring the decision, you will need to add your personalized offers as 
 
 1. Use the *Yoga* collection qualifier to select the four personalized offers you created earlier.
 
-    ![](assets/offers-e2e-collection-using-tag.png)
+    ![Dynamic collection preview filtered by the Yoga collection qualifier](assets/offers-e2e-collection-using-tag.png)
 
 The detailed steps to create a collection are described in [this section](../../using/offers/offer-library/creating-collections.md).
 
@@ -221,11 +233,11 @@ To create and configure an offer decision, follow the main steps below:
 
 1. Select the *Web - Image*, *Email - Image* and *Non-digital - Text* placements.
 
-    ![](assets/offers-e2e-decision-placements.png)
+    ![Add decision scopes step with the three selected placements](assets/offers-e2e-decision-placements.png)
 
 1. For each placement, add the collection you created.
 
-    ![](assets/offers-e2e-decision-collection.png)
+    ![Add collection dialog with a dynamic collection selected](assets/offers-e2e-decision-collection.png)
 
 1. If you defined a ranking when [building your components](#define-components), you can assign it to a placement in the decision. If multiple offers are eligible to be presented in this placement, the decision will use this formula to calculate which offer to deliver first.
 
@@ -233,11 +245,11 @@ To create and configure an offer decision, follow the main steps below:
 
 1. Select the fallback offer that you created. It will be displayed as an available fallback offer for the three selected placements.
 
-    ![](assets/offers-e2e-decision-fallback.png)
+    ![Add fallback offer step of the decision creation](assets/offers-e2e-decision-fallback.png)
 
 1. Review your decision, then click **[!UICONTROL Save and approve]**.
 
-    ![](assets/offers-e2e-review-decision.png)
+    ![Summary step of the decision creation](assets/offers-e2e-review-decision.png)
 
 Your decision is now ready to be used to deliver optimized and personalized offers.
 
@@ -247,4 +259,6 @@ The detailed steps to create and configure a decision are described in [this sec
 
 Now that your decision is live, you can insert it into an email message. To do so, follow the steps detailed on [this page](../../using/email/add-offers-email.md).
 
-![](assets/offers-e2e-offers-displayed.png)
+![Email Designer with the Offer decision tab of an offer decision component](assets/offers-e2e-offers-displayed.png)
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offers-e2e.md}}

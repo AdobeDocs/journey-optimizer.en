@@ -11,13 +11,24 @@ keywords: expression, editor
 mini-toc-levels: 1
 badge: label="Limited Availability" type="Informative"
 exl-id: 44a8bc87-5ab0-45cb-baef-e9cd75432bde
-TQID: https://experienceleague.adobe.com/8D-sZ8--lEZSWcfVb9Q-dT59WqBQM2tRV5ses3PX0Ps
+TQID: 'https://experienceleague.adobe.com/8D-sZ8--lEZSWcfVb9Q-dT59WqBQM2tRV5ses3PX0Ps'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: aeebb91a-f216-4d5f-8da1-3a7e6f696ed0
     internal-label: Data management activity
+  - id: e27fbada-1278-56f5-ac8f-e77b392cb15b
+    internal-label: Personalization
+  - id: 736fce34-6237-51e6-acd3-371abb174feb
+    internal-label: Rules
+subfeature_v2:
+  - id: a1cdc218-59b7-4eef-b5cf-2a7ad74b3371
+    internal-label: Journey Optimizer schemas
+  - id: d6e5c7fd-c1d6-4137-98cd-138ccde6752f
+    internal-label: Datasets
+  - id: cf3fbcd7-c075-4ae4-8de5-96e736ab2ea3
+    internal-label: Data ingestions
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
@@ -27,13 +38,6 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-subfeature_v2:
-  - id: a1cdc218-59b7-4eef-b5cf-2a7ad74b3371
-    internal-label: Journey Optimizer schemas
-  - id: d6e5c7fd-c1d6-4137-98cd-138ccde6752f
-    internal-label: Datasets
-  - id: cf3fbcd7-c075-4ae4-8de5-96e736ab2ea3
-    internal-label: Data ingestions
 ---
 # Use Adobe Experience Platform data {#aep-data}
 
@@ -52,9 +56,9 @@ subfeature_v2:
 
 >[!NOTE]
 >
->The data lookup capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative. For full details about the release cycle and availability phases, see [Journey Optimizer release cycle](../rn/releases.md).
+>The data lookup capability is in Limited Availability and is available to all Journey Optimizer customers.
 
-Learn more on how to access and work with datasets in this section : [Get started with datasets](../data/get-started-datasets.md)
+Learn more on how to access and work with datasets in this section: [Get started with datasets](../data/get-started-datasets.md)
 
 ## Must-read
 
@@ -98,13 +102,15 @@ Before you begin, please review the following restrictions and guidelines:
 
 In order to leverage data from your dataset for personalization, you need to enable the dataset for lookup.
 
+You can enable a dataset for lookup either in the dataset management interface or with an API call.
+
 ### Prerequisites {#prerequisites-enable}
 
-The schema associated with your dataset that you wish to enable for lookup must be of record-type. The schema should NOT be of profile or event class. 
+The schema associated with your dataset that you wish to enable for lookup must be of record-type. The schema must NOT be of Profile or Event type.
 
 +++Example
 
-![](assets/data-lookup-schema.png)
+![Schema details with the Other base class selected](assets/data-lookup-schema.png)
 
 +++
 
@@ -112,7 +118,7 @@ The schema must have a primary identity defined.
 
 +++Example
 
-![](assets/data-lookup-primary.png)
+![Schema field properties with Primary identity checked](assets/data-lookup-primary.png)
 
 +++
 
@@ -120,7 +126,7 @@ If a custom namespace was not yet defined, ensure that the identity is a non-per
 
 +++Example
 
-![](assets/aep-data-namespace.png)
+![Create identity namespace screen with Non-people identifiers selected](assets/aep-data-namespace.png)
 
 +++
 
@@ -128,7 +134,7 @@ If a custom namespace was not yet defined, ensure that the identity is a non-per
 
 In the dataset management user interface, use the toggle to enable the dataset for lookup.  
  
-![](assets/aep-data-enable.png)
+![Enable for lookup toggle in the dataset management interface](assets/aep-data-enable.png)
 
 ### API Method
 
@@ -138,11 +144,11 @@ Follow the directions detailed in [this documentation](https://developer.adobe
 
 * The developer project must have the Adobe Journey Optimizer and Adobe Experience Platform APIs added to their project. 
 
-    ![](assets/aep-data-api.png)
+    ![Developer project with Experience Platform API and Adobe Journey Optimizer added](assets/aep-data-api.png)
 
 * You must have manage datasets permission as part of your role.
 
-* The schema for which the dataset is based on must contain a primary identity that can act as the lookup key. 
+* The schema on which the dataset is based must contain a primary identity that can act as the lookup key. 
 
 #### API call structure 
 
@@ -175,12 +181,14 @@ Once a dataset has been enabled for lookup, you can review the status of ingesti
 
 This process indicator helps in understanding when new batches of data are available in the lookup service.  
 
-![](assets/aep-data-monitoring.png)
+![Monitoring Journey Optimizer tab with ingestion status of Data lake and Lookup Store](assets/aep-data-monitoring.png)
 
 ## Next steps
 
-After a dataset has been enabled for lookup using an API call, you can use the data with [!DNL Journey Optimizer] personalization and Decisioning capabilities. For more information, refer to these sections:
+After a dataset has been enabled for lookup, either in the dataset management interface or using an API call, you can use the data with [!DNL Journey Optimizer] personalization and Decisioning capabilities. For more information, refer to these sections:
 
 * [Use Adobe Experience Platform data for personalization](../personalization/aep-data-perso.md)
 * [Use Adobe Experience Platform data for decisioning](../experience-decisioning/aep-data-exd.md)
 * [Use Adobe Experience Platform data for journey orchestration](../building-journeys/dataset-lookup.md)
+
+{{$include /help/_includes/do-not-localize/data/ai-augmented-lookup-aep-data.md}}

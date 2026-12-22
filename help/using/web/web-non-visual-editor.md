@@ -6,13 +6,15 @@ topic: Content Management
 role: User
 level: Experienced
 exl-id: 00d2fc73-3ac8-421c-982a-0f3ec7e3dacd
-TQID: https://experienceleague.adobe.com/AVN9LN-KzTpcMx-dexxN7i1i2nB4496dzSZ473a3NJE
+TQID: 'https://experienceleague.adobe.com/AVN9LN-KzTpcMx-dexxN7i1i2nB4496dzSZ473a3NJE'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: d0a62d3c-b79e-47e4-929e-40ef3cffa037
     internal-label: Communication channels
+  - id: a984631b-2bae-4860-9b15-69c41a799dcb
+    internal-label: APIs and SDKs
 subfeature_v2:
   - id: c618a0dc-1818-4c6d-9916-0d92e6796f24
     internal-label: Web channel
@@ -21,6 +23,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
@@ -47,11 +52,11 @@ To author your web experiences with the non-visual editor, follow the steps belo
 
 1. Click **[!UICONTROL Add a modification]** to start editing your web content.
 
-    ![](assets/web-campaign-add-modification-button.png)
+    ![Add a modification button in the Web screen with Visual editor turned off](assets/web-campaign-add-modification-button.png)
 
 1. The non-visual editor displays. You can add your first modification using the left pane.
 
-    ![](assets/web-non-visual-editor.png)
+    ![Add a modification pane of the non-visual editor](assets/web-non-visual-editor.png)
 
 1. In the drop-down list, select the modification type. 
     
@@ -66,13 +71,13 @@ To author your web experiences with the non-visual editor, follow the steps belo
 
 1. Enter your content and **[!UICONTROL Save]** your changes.
 
-    ![](assets/web-non-visual-editor-ex-save.png)
+    ![Save button in the Add a modification pane of the non-visual editor](assets/web-non-visual-editor-ex-save.png)
 
 1. Your first modification displays on top of the **[!UICONTROL Modifications]** pane.
 
     Click the **[!UICONTROL More actions]** button next to your modification and select **[!UICONTROL Info]** to display its details. You can also **[!UICONTROL Delete the modification]** if needed.
 
-    ![](assets/web-non-visual-editor-ex-more.png){width="50%"}
+    ![Info and Delete modification options in a modification's More actions menu](assets/web-non-visual-editor-ex-more.png){width="50%"}
 
     >[!NOTE]
     >
@@ -83,13 +88,15 @@ To author your web experiences with the non-visual editor, follow the steps belo
 
 1. In addition, you can select any element of your website and track the clicks on that element. To enable click tracking, and define the actions to track, click the second icon on the left rail, as shown below:
     
-    ![](assets/web-campaign-click.png){width="50%"}
+    ![Click track pane of the non-visual editor with Add Component button](assets/web-campaign-click.png){width="50%"}
 
     Use the **Add Component** button to select a new action to track. Learn more about click tracking usage in [this section](monitor-web-experiences.md#use-click-tracking).
 
 
 1. Click the arrow on top left of the screen to browse back to the journey or campaign edition screen. You can see the current number of changes and add more modifications.
 
-    ![](assets/web-campaign-modifications.png)
+    ![Web screen of a campaign with the current number of modifications](assets/web-campaign-modifications.png)
 
     You can also switch to the web designer if desired. All your modifications will be preserved.
+
+{{$include /help/_includes/do-not-localize/web/ai-augmented-web-non-visual-editor.md}}

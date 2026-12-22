@@ -48,13 +48,13 @@ To access and manage content templates, ensure the following:
 
 To access the content template list, select **[!UICONTROL Content Management]** > **[!UICONTROL Content Templates]** from the left menu.
 
-![](assets/content-template-list.png)
+![Content Templates entry in the Content Management left menu and the template list](assets/content-template-list.png)
 
-All the templates created on the current sandbox—either from a journey or a campaign using the **[!UICONTROL Save as template]** option, or from the **[!UICONTROL Content Templates]** menu—are displayed. [Learn how to create templates](#create-content-templates)
+All the templates created on the current sandbox—either from a journey or a campaign using the **[!UICONTROL Save as template]** option, or from the **[!UICONTROL Content Templates]** menu—are displayed. [Learn how to create templates](create-content-templates.md)
 
 The pane on the left allows you to organize content templates into folders. By default, all templates are displayed. When selecting a folder, only the templates and folders included in the selected folder are displayed. [Learn more](#folders)
 
-![](assets/content-template-list-folders.png)
+![Folders pane on the left of the Content Templates list with a folder selected](assets/content-template-list-folders.png)
 
 To find a specific item, start typing a name in the search field. When a [folder](#folders) is selected, the search applies to all content templates or folders in the first level of hierarchy of that folder<!--(not nested items)-->.
 
@@ -67,7 +67,7 @@ You can sort content templates by:
 
 You can also choose to display only the items created or modified by you.
 
-![](assets/content-template-list-filters.png)
+![Filters pane of the Content templates list with channel filters applied](assets/content-template-list-filters.png)
 
 >[!NOTE]
 >
@@ -77,7 +77,7 @@ You can also choose to display only the items created or modified by you.
 
 To easily navigate your content templates, use folders to organize them more effectively into a structured hierarchy. This enables you to categorize and manage the items according to your organization's needs.
 
-![](assets/content-template-folders.png)
+![Folders pane with the All Templates button and the Root folder hierarchy](assets/content-template-folders.png)
 
 1. Click the **[!UICONTROL All content templates]** button to display all the items previously created without the folder grouping.
 
@@ -91,21 +91,21 @@ To easily navigate your content templates, use folders to organize them more eff
 
 1. Upon clicking the **[!UICONTROL Root]** folder or any other folder, the **[!DNL Create folder]** button displays. Select it.
 
-    ![](assets/content-template-create-folder.png)
+    ![Create folder button in the Root folder of the Content Templates list](assets/content-template-create-folder.png)
 
 1. Type a name for the new folder and click **[!UICONTROL Save]**. The new folder displays on top of the content template list inside the **[!UICONTROL Root]** folder, or inside the folder currently selected.
 
 1. You can click the **[!UICONTROL More actions]** button to rename or delete the folder.
 
-    ![](assets/content-template-folder-more-actions.png)
+    ![More actions menu for a folder in the Content Templates list](assets/content-template-folder-more-actions.png)
 
 1. Using the **[!UICONTROL More actions]** button, you can also move the content template to another existing folder.
 
-    ![](assets/content-template-folder-moved.png)
+    ![Folders pane with a folder moved under another folder and a confirmation message](assets/content-template-folder-moved.png)
 
 1. Navigate to the folder that you just created. Each new content template you [create](create-content-templates.md) from here is saved into the current folder.
 
-    ![](assets/content-template-folder-create.png)
+    ![Create template button in a new empty folder of the Content Templates list](assets/content-template-folder-create.png)
 
 ## Edit and delete content templates {#edit}
 
@@ -115,7 +115,7 @@ From the **[!UICONTROL More actions]** button next to each template, you can acc
 * **[!UICONTROL Simulate content]**: Preview and test the template content.
 * **[!UICONTROL Delete]**: Delete the template.
 
-Additional shortcuts are available depending on the channel, access the drop-down below to learn more:
+Additional shortcuts are available depending on the channel. Access the drop-down below to learn more:
 
 +++ For email templates
 
@@ -125,25 +125,35 @@ Additional shortcuts are available depending on the channel, access the drop-dow
 * **[!UICONTROL Spam report]**: Analyze the template against spam filters.
 * **[!UICONTROL Render email]**: Preview how the email renders across different email clients.
 
-![](assets/content-template-quick-launch-email.png)
+![More actions menu of an email content template with the Email submenu](assets/content-template-quick-launch-email.png)
 
 +++
 
-+++ For SMS templates
++++ For Mobile templates
 
 * **[!UICONTROL Check character count/segments]**: Check the character count and number of segments used by the message.
 
-![](assets/content-template-quick-launch-sms.png)
+![More actions menu of an SMS content template with the SMS submenu](assets/content-template-quick-launch-sms.png)
 
 +++
 
 To edit a template's full content, click the desired item from the list and make the desired changes. You can also edit the content template properties by clicking the edit button next to the template's name.
 
-    ![](assets/content-template-edit.png)
+![SMS content template editor with the edit button next to the template name](assets/content-template-edit.png)
 
 >[!NOTE]
 >
 >When a template is edited or deleted, campaigns or journeys including content created using this template are not impacted.
+
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also list, inspect, and update content templates with the **Content Management** skill.
+
+Try this prompt: *List my email content templates.*
+
+[Explore Coworker skills for content management](content-management-coworker-skills.md#content-management)
+
+>[!ENDSHADEBOX]
 
 ## Bulk actions {#bulk-actions-templates}
 
@@ -151,7 +161,7 @@ You can select multiple templates at once and apply bulk operations to all of th
 
 You can also sort the template list by clicking most column headers, and resize columns by dragging the column border to fit the data you need.
 
-## [!BADGE limited Availability]{type=Informative} display templates as thumbnails {#template-thumbnails}
+## [!BADGE Limited Availability]{type=Informative} display templates as thumbnails {#template-thumbnails}
 
 Select the **[!UICONTROL Grid view]** mode to display each template as a thumbnail.
 
@@ -159,7 +169,7 @@ Select the **[!UICONTROL Grid view]** mode to display each template as a thumbna
 >
 >This capability is released in Limited Availability (LA) for a small set of customers.
 
-![](assets/content-template-grid-view.png)
+![Content templates displayed as thumbnails with the Grid view button selected](assets/content-template-grid-view.png)
 
 >[!NOTE]
 >
@@ -169,7 +179,7 @@ When you update content, wait a few seconds for the changes to reflect in the th
 
 ## Troubleshooting {#troubleshooting}
 
-+++I can't see the Content Templates menu in the left navigation
++++I cannot see the Content Templates menu in the left navigation
 
 Your role is missing the **Manage content templates** permission. Ask your administrator to add the **Content Management** resource with the **Manage content templates** permission to your role. [Learn more](../administration/permissions.md)
 
@@ -193,3 +203,4 @@ Journey Optimizer allows you to copy a content template from one sandbox to anot
 
 The copy process is carried out via a **package export and import** between the source and target sandboxes. Detailed information on how to export objects and import them into a target sandbox is available in this section: [Copy objects to another sandbox](../configuration/copy-objects-to-sandbox.md)
 
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-access-content-templates.md}}

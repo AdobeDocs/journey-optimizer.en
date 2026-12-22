@@ -10,6 +10,10 @@ product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
+  - id: b423a773-0a58-4a77-b65d-3dd4ae6ef841
+    internal-label: Campaign Orchestration
+  - id: b3538224-471e-4c63-a444-9b19d89ae29c
+    internal-label: Activities
 topic_v2:
   - id: c7d04a2c-412a-4c9d-9d7a-4456eaa5adeb
     internal-label: Governance
@@ -61,13 +65,13 @@ Start by creating a new relational schema manually in Adobe Experience Platform.
 
 1. Select **[!UICONTROL Relational]** as your **Schema type**.
 
-    ![](assets/admin_schema_1.png){zoomable="yes"}
+    ![Select schema type menu with the Relational option on the Schemas page](assets/admin_schema_1.png){zoomable="yes"}
 
 1. Choose **[!UICONTROL Create manually]** to build schema by manually adding fields.
 
 1. Enter your **[!UICONTROL Schema display name]**.
 
-    ![](assets/schema_manual_8.png){zoomable="yes"}
+    ![Create relational schema page with the Schema display name entered](assets/schema_manual_8.png){zoomable="yes"}
 
 1. Click **Finish** to proceed to your schema creation.
 
@@ -92,9 +96,9 @@ Any schema used for targeting must include at least one identity field of type `
 
 +++
 
-1. In the canvas, click ![](assets/do-not-localize/Smock_AddCircle_18_N.svg) next to your **Schema name** to start adding attributes.
+1. In the canvas, click ![Add](assets/do-not-localize/Smock_AddCircle_18_N.svg) next to your **Schema name** to start adding attributes.
 
-    ![](assets/schema_manual_1.png){zoomable="yes"}
+    ![Add button next to the schema name in the schema editor canvas](assets/schema_manual_1.png){zoomable="yes"}
 
 1. Enter your attribute **[!UICONTROL Field name]**, **[!UICONTROL Display name]** and **[!UICONTROL Type]**.
 
@@ -123,7 +127,7 @@ Any schema used for targeting must include at least one identity field of type `
     * A version identifier, such as a `lastmodified` field of type `datetime` or `number`.
     * For Change Data Capture (CDC) ingestion, a special column named `_change_request_type` of type `String`, which indicates the type of data change (e.g., insert, update, delete) and enables incremental processing. Note that `_change_request_type` should not be part of the table schema, it should only be added to the data file during ingestion.
 
-    ![](assets/schema_manual_2.png){zoomable="yes"}
+    ![Keys panel in the schema editor showing the primary key and version identifier](assets/schema_manual_2.png){zoomable="yes"}
 
 1. Click **[!UICONTROL Save]**.
 
@@ -137,13 +141,13 @@ Creating a relationship between two schemas lets you enhance Orchestrated campai
 
 1. From your newly created schema, select the attribute you want to use as the link and click **[!UICONTROL Add relationship]**.
 
-    ![](assets/schema_manual_3.png){zoomable="yes"}
+    ![Add relationship action in the Field properties pane of the schema editor](assets/schema_manual_3.png){zoomable="yes"}
 
 1. Choose the **[!UICONTROL Reference schema]** and **[!UICONTROL Reference field]** to establish the relationship with.
 
     In this example, the `customer` attribute is linked to the `recipients` schema.
 
-    ![](assets/schema_manual_4.png){zoomable="yes"}
+    ![Add relationship dialog linking the customer attribute to the Recipients schema](assets/schema_manual_4.png){zoomable="yes"}
 
 1. Enter a Relationship name from current schema and from reference schema.
 
@@ -155,13 +159,13 @@ After defining your schema, you can now create a dataset based on it. The datase
 
 1. Navigate to the **[!UICONTROL Data Management]** > **[!UICONTROL Datasets]** menu and click **[!UICONTROL Create dataset]**.
 
-    ![](assets/schema_manual_5.png){zoomable="yes"}
+    ![Create dataset button on the Datasets overview page](assets/schema_manual_5.png){zoomable="yes"}
 
 1. Select **[!UICONTROL Create dataset from schema]**.
 
 1. Choose your previously created schema, here **Loyalty memberships**, and click **[!UICONTROL Next]**.
 
-    ![](assets/schema_manual_6.png){zoomable="yes"}
+    ![Select schema step of Create dataset from schema with a schema selected](assets/schema_manual_6.png){zoomable="yes"}
 
 1. Enter a **[!UICONTROL Name]** for your **[!UICONTROL Dataset]** and click **[!UICONTROL Finish]**.
 
@@ -183,10 +187,14 @@ Refer to [Adobe Developer documentation](https://developer.adobe.com/journey-opt
 
 1. From the **[!UICONTROL Datasets]** settings, enable the **Orchestrated campaigns** option to mark the dataset available for use in your Orchestrated campaigns.
 
-    ![](assets/schema_manual_7.png){zoomable="yes"}
+    ![Orchestrated Campaigns toggle in the dataset properties pane](assets/schema_manual_7.png){zoomable="yes"}
 
 1. Wait a few minutes for the enablement process to complete. Note that data ingestion and campaign use will only be possible once this setting is fully activated.
 
 You can now start ingesting data into your schema using the source of your choice. 
 
 ➡️ [Learn how to ingest data](ingest-data.md)
+
+If a schema or dataset returns an error code, see [Relational schema and dataset errors](relational-schema-errors.md).
+
+{{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-manual-schema.md}}

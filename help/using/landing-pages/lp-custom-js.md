@@ -9,7 +9,7 @@ role: Developer
 level: Experienced
 keywords: landing, landing page, javascript, code
 exl-id: 2a7ebead-5f09-4ea5-8f00-8b5625963290
-TQID: https://experienceleague.adobe.com/h-F683Mfa0y21OXjFHlow5FHQA-EOgFanOyMP7R7jug
+TQID: 'https://experienceleague.adobe.com/h-F683Mfa0y21OXjFHlow5FHQA-EOgFanOyMP7R7jug'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -28,6 +28,9 @@ subfeature_v2:
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 ---
 # Use custom JavaScript in a landing page {#lp-custom-js}
 
@@ -45,9 +48,9 @@ To insert custom JavaScript into landing page content, you can either do the fol
 
 * Import existing HTML content when starting to create your content, and select the file which includes your custom JavaScript code. Learn how to import content [in this section](../email/existing-content.md).
 
-* Design your landing page from scratch or from a saved template. Drag and drop the **[!UICONTROL HTML]** content component into the canvas and show the source code to add your JavaSCript into the component. Learn how to use the HTML component in [this section](../email/content-components.md#HTML). <!--You can also simply switch the whole landing page content to code view and enter or paste your JavaScript code.-->
+* Design your landing page from scratch or from a saved template. Drag and drop the **[!UICONTROL HTML]** content component into the canvas and show the source code to add your JavaScript into the component. Learn how to use the HTML component in [this section](../email/content-components.md#HTML). <!--You can also simply switch the whole landing page content to code view and enter or paste your JavaScript code.-->
 
-    ![](assets/lp_designer-html-component.png)
+    ![Html component in the Contents list and on the canvas](assets/lp_designer-html-component.png)
 
 * Enter or paste JavaScript code directly into the content designer. Learn how to code your own content [in this section](../email/code-content.md).
 
@@ -59,7 +62,7 @@ For the landing page to be correctly displayed, use the following syntax as desc
 
 ## Code initialization
 
-To initalize your JavaScript code, you must use the `lpRuntimeReady` event. This event will be triggered post successful initialization of the library. The callback will be executed with the `lpRuntime` object to expose the library method and hooks.
+To initialize your JavaScript code, you must use the `lpRuntimeReady` event. This event will be triggered post successful initialization of the library. The callback will be executed with the `lpRuntime` object to expose the library method and hooks.
 
 `LpRuntime` stands for "Landing page Runtime". This object is the main library identifier. It will expose hooks, form submission methods, and other utility methods that can be used in custom JavaScript.
 
@@ -275,3 +278,5 @@ Using JavaScript you can add listeners of input fields and attach a custom analy
 </body>
 </html>
 ```
+
+{{$include /help/_includes/do-not-localize/landing-pages/ai-augmented-lp-custom-js.md}}

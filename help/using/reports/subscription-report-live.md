@@ -8,15 +8,17 @@ topic: Content Management
 role: User
 level: Intermediate
 exl-id: 140c858d-9566-403c-a0e7-395437bb4e42
-TQID: https://experienceleague.adobe.com/HQQwigQCPewCozw-u5fEe9dyWvsNduoY2W-EW5zqlBA
+TQID: 'https://experienceleague.adobe.com/HQQwigQCPewCozw-u5fEe9dyWvsNduoY2W-EW5zqlBA'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
-  - id: a9f73820-6899-47c2-a597-3fec28ab756a
-    internal-label: Reporting
   - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
     internal-label: Track and monitor
+  - id: a9f73820-6899-47c2-a597-3fec28ab756a
+    internal-label: Reporting
+  - id: af6bcde9-4f08-5a7a-9651-da0a28d11b0a
+    internal-label: Subscriptions
 subfeature_v2:
   - id: d145add9-d5b9-481b-aa8a-e15e6bb7f813
     internal-label: Performance monitoring
@@ -51,11 +53,11 @@ Live reports, accessible from the Last 24 hrs tab, display events that took plac
 
 To access your reports, click the **[!UICONTROL Report]** icon of your selected subscription list.
 
-![](assets/subscription_report_7.png)
+![Report icon in the row of a selected subscription list](assets/subscription_report_7.png)
 
 The subscription **[!UICONTROL Live report]** is divided into different widgets detailing your subscriptions and unsubscriptions. Each widget can be resized and deleted if needed. For more information on this refer to this [section](live-report.md).
 
-![](assets/subscription_report_3.png)
+![Subscription live report with performance KPIs and by journey tables](assets/subscription_report_3.png)
 
 The **[!UICONTROL Subscription performance]** KPIs and the **[!UICONTROL Subscriptions by journey]**/**[!UICONTROL Unsubscribes by journey]** tables detail the main information relative to visitors' engagement with your landing page. The tables and KPIs contain the data available related to your landing page, such as:
 
@@ -65,6 +67,8 @@ The **[!UICONTROL Subscription performance]** KPIs and the **[!UICONTROL Subscri
 
 The **[!UICONTROL Subscription performance]** graph shows the evolution of subscriptions in the last 24 hours.
 
-![](assets/subscription_report_4.png)
+![Subscriptions and Unsubscribes breakdown charts of the Subscription live report](assets/subscription_report_4.png)
 
 The **Subscriptions - Breakdown** and **Unsubscribes - Breakdown** graphs represent the total number of persons who subscribed or unsubscribed in the last 24 hours depending on the messages, landing pages and channels.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-subscription-report-live.md}}

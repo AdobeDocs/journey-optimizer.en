@@ -9,23 +9,345 @@ topic: Content Management
 role: User
 level: Beginner, Intermediate
 exl-id: 83c8f206-bce3-4cc8-94a3-575ec1d999bc
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
   - id: a7b2bfc5-be71-4740-b371-76fa6be8df02
     internal-label: Release notes
-subfeature_v2:
-  - id: eac3bd2c-b027-4dfa-80d2-0bd752ae4794
-    internal-label: Product updates
-  - id: e437f8db-d1f7-44c0-bdc0-b0a361adc4c0
-    internal-label: Pre-release notes
-  - id: c4e1378f-bb85-43a2-8b7c-1623ad3b14b5
-    internal-label: Documentation updates
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 ---
 
 # Documentation updates {#latest-updates}
 
 This page lists all the latest changes in [!DNL Journey Optimizer] documentation, in addition to the updates related to the Monthly release features and improvements.
 
+>[!TIP]
+>
+>Short on time? The [Documentation highlights](documentation-highlights.md) page picks out the most useful documentation updates of the last two months, with a short summary of why each one matters.
+
+## December 2026 {#december-2026}
+
+* Each skill on the Coworker pages for journeys, campaigns, channels, content management, Decisioning, and Loyalty now links to the documentation of the same tasks in Journey Optimizer. The feature pages also mention when you can do the same task with Coworker, with a sample prompt. [Read more](../start/coworker.md#cx-coworker-skills)
+
+* The **Send-Time Optimization** page now groups its limits in a **Guardrails and limitations** section: supported actions, the 30-day minimum usage, urgent messages, and quiet hours. [Read more](../building-journeys/send-time-optimization.md#guardrails-limitations)
+
+* The **Campaign errors** page now covers campaign versions and folders, channel optimization, business rules, and wave sending, with steps to fix the new error codes. [Read more](../campaigns/campaign-errors.md)
+
+* The **Get started with email**, **Create an email**, and **Get started with email design** pages now describe the email workflow in three steps, the prerequisites, how an email is created in a journey or a campaign, its constraints and limitations, and the parts of an email in a new **Email content model** section. The **Email opt-out management** page now includes a table that compares the three opt-out methods. [Read more](../email/get-started-email.md#email-workflow)
+
+* The **Wait** activity page of Orchestrated campaigns now documents the **Query** type (Limited Availability), which pauses the campaign until data in a table meets a condition, within a timeout. [Read more](../orchestrated/activities/wait.md#query)
+
+* The **Build audience** page of Orchestrated campaigns now documents extended data enrichment (Limited Availability). You can add enrichment data to the audience, group the results with aggregate functions, and use a **Build audience** activity after another activity to filter its inbound population. [Read more](../orchestrated/activities/build-audience.md#extended-data-enrichment)
+
+* The **Work with Adobe Experience Manager Content Fragments** and **Considerations and troubleshooting** pages now list more prerequisites and troubleshooting cases: an uppercase organization ID in the tag name, published Content Fragment models, access to every repository that your content uses, the same Healthcare Shield setup on both sides, and Dispatcher rewrite rules that must not rewrite Content Fragment API requests. [Read more](../integrations/aem-fragments-limitations.md)
+
+* The **Use supplemental identifiers in journeys** page now explains Express Activation, which activates every record of an external audience independently, without a matching profile record in Profile Service. [Read more](../building-journeys/supplemental-identifier.md)
+
+* The **Configure and track your journey metrics** page now includes the **Indirect clicks** metric, which counts clicks on journey messages or other downstream actions after a profile is exposed to a path experiment, and lists it among the metrics available when your dataset is not configured. [Read more](../building-journeys/success-metrics.md)
+
+* The **Simulate your journey** page now states that **Simulation** is available in production sandboxes only, and that you use **Test mode** in non-production sandboxes. [Read more](../building-journeys/simulate-journey.md)
+
+* The **Code-based implementation methods samples** page now explains that display events require both `eventType` and `propositionEventType`, and that tokens are optional in display events. Both display examples now include `propositionEventType`. [Read more](../code-based/code-based-implementation-samples.md#client-side-how)
+
+* The **Decisioning guardrails & limitations** page now explains that the limit of 100 custom attributes applies per sandbox, includes deprecated fields, and is enforced when the decision policy is built. [Read more](../experience-decisioning/decisioning-guardrails.md#others)
+
+* The **Channel optimization** page now shows how a channel is selected for each customer, in two new diagrams: an example of three customers who each receive the message on the first channel available to them, and the steps Journey Optimizer follows to rank the channels, check the top-ranked one, and fall back to the next one. [Read more](../building-journeys/channel-optimization.md)
+
+* The **Send using waves** page now explains that profiles not covered by numeric wave sizes are sent in an extra **default** wave, 1 minute after the last configured wave. [Read more](../delivery/send-using-waves.md#faq)
+
+* The **Get started with the Optimize activity** page now explains how optimizing the path of a journey differs from optimizing the content of a message, and shows how each method of the **Optimize** activity routes a profile, in two new diagrams. [Read more](../building-journeys/optimize.md#journey-path)
+
+* The diagram of the **Get started with content optimization** page has been redrawn. It now shows how targeting, experimentation, and the combination of both assign content to each profile. [Read more](../content-management/gs-message-optimization.md#targeting-vs-experimentation)
+
+* The **Email opt-out management** page now includes a diagram of the two-step opt-out flow. It shows that clicking the unsubscribe link only opens the landing page, and that submitting the form completes the unsubscription. The **Landing page use cases** page also includes a diagram of the opt-out landing page, from the unsubscribe link in the email to the confirmation subpage and the profile update, and the **Create a landing page** page a diagram of where recipients go after the primary page. [Read more](../email/email-opt-out.md#send-message-unsubscribe-link)
+
+* The **Landing page use cases** page now shows the subscription flow in a redesigned diagram, and its steps now include publishing the journey or activating the campaign, and using a campaign instead of a journey to send the registration email. The five-step diagram of the **Create a landing page** page has also been redrawn. [Read more](../landing-pages/lp-use-cases.md#subscription-to-a-service)
+
+* The **Use audience enrichment attributes** page now explains how to use the enrichment attributes of an audience created with audience composition in the targeting rules of the **Optimize** activity in your journeys and in Decisioning decision rules (Limited Availability). It also states that this capability supports batch and unitary journeys for outbound channels only. [Read more](../audience/enrichment-attributes.md#rules)
+
+* The **Channels in journeys & campaigns** table now lists LINE as available in Orchestrated campaigns, and the Get started page of each channel that is not available in every journey and campaign type now links to it. The Orchestrated campaigns pages, the **Packages and capabilities** page, and the **Journeys vs campaigns** page now show the same channel availability. The in-app, web, content card, LINE, and WhatsApp pages no longer suggest that these channels can be used in API-triggered campaigns. [Read more](../channels/gs-channels.md#channels)
+
+* The **Journey capping & arbitration** and **Guardrails and limitations** pages now state that a rule set can be applied to a maximum of 10 live journeys, and that this limit is enforced when you publish a journey. [Read more](../conflict-prioritization/journey-capping.md#apply-capping)
+
+* The **Use Email Designer content components** page now explains that the **Text** component toolbar formats only the text you select, while the **Styles** tab applies to the whole text component. [Read more](../email/content-components.md#text)
+
+* The **Content cards configuration Web SDK** page now explains how to keep a web content card hidden after a user dismisses it: with Web SDK 2.37.0 or later, sending the `dismiss` event is enough and no `evaluateRulesets` call is needed. The page includes an example and describes what to do with earlier versions, and the **Create content cards** page has been updated accordingly. [Read more](../content-card/content-card-configuration-sdk.md#dismiss-content-cards)
+
+* A new **Use Coworker in Journey Optimizer** page replaces the **Work with AI** page. It explains how to open Coworker from the top bar and use its panel, and introduces the Coworker skills. The Coworker skill pages are now grouped in a new **Coworker** section, with a simpler layout and sample prompts for each task. [Read more](../start/coworker.md)
+
+* The **Coworker for Orchestrated campaigns** page now documents the **Orchestrated Campaign Workflow** skill, which replaces the Orchestrated Campaign List, Orchestrated Campaign Get, and Orchestrated Campaign Workflow Renderer skills. [Read more](../campaigns/campaigns-coworker-skills.md#orchestrated-campaign-workflow)
+
+* The **Web channel configuration** page now explains that the **Default authoring and preview URL** can contain query parameters, and that **Browse** mode lets you navigate to URLs with query parameters that match the pages matching rule. [Read more](../web/web-configuration.md#web-page-matching-rule)
+
+* The [!DNL Journey Optimizer] **Guardrails and limitations** page now explains the difference between the journey definition size (journey payload) and the journey instance size. The 1 MB limit applies to the runtime data of each profile, while the journey payload is limited to 2 MB when you submit it and to 4 MB after processing. [Read more](../start/guardrails.md#journey-payload-size)
+
+* The **Create loyalty challenges** page now explains that a generated journey starting with a **Read Audience** activity needs a 60-minute **Wait** activity before the content card. [Read more](../loyalty-challenges/create-challenges.md#generate-journey)
+
+* The **List unsubscribe** page now explains how to authenticate the decrypt API with an OAuth Server-to-Server credential, and states that the parameter values are opaque tokens. The sample consent responses have also been corrected. [Read more](../email/list-unsubscribe.md#configure-decrypt-api)
+
+* The **Code your own email content** and **Manage the text version of an email** pages now state that, with **Code your own**, the plain text version of an email is not generated or synchronized automatically, and that you must manage it manually. [Read more](../email/text-version-email.md#plain-text-default)
+
+* A new **Send one message per recipient from one-to-many data** page explains how to build an Orchestrated campaign that sends one personalized message to each recipient who is linked to several related records, such as purchases or plans. It describes how to link and collect the records with the **Enrichment** activity, reconcile and deduplicate them so that each recipient keeps one row, and validate the record counts before sending. [Read more](../orchestrated/one-to-many-uc.md)
+
+* The **Create your first decision item** page has been updated with the following information:
+
+    * Experience events and decision requests must use the same primary identity.
+    * Daily capping requires the highest priority identity namespace defined in the sandbox.
+    * For a custom event rule, the event path must match the experience event as it is collected.
+    * Capping is enforced only when the decision item is approved.
+    * Impression and click events are not collected automatically when you render offers on web pages with the Adobe Experience Platform Web SDK.
+
+  [Read more](../experience-decisioning/items.md#capping)
+
+* The **Update a decision item** API page now explains how to update a decision item with a PUT request that contains the complete item, instead of PATCH. [Read more](../experience-decisioning/api-reference/decisions-items/update.md)
+
+* The **Read audience** page for Orchestrated campaigns now states that this activity only supports audiences created with Orchestrated campaigns, Custom upload, Federated Audience Composition, or Segmentation Service. The **Guardrails and limitations** and **Frequently asked questions** pages for Orchestrated campaigns now list the same audience types. [Read more](../orchestrated/activities/read-audience.md#read-audience-configuration)
+
+* The **Benefits of migrating to Decisioning** page now describes the related optimization capabilities with their availability, states the Decisioning add-on requirement, and labels Experience Platform dataset lookup as Limited Availability. The **Get started with Decisioning** and **Get started with decision management** pages now link to it. [Read more](../experience-decisioning/migrate-to-decisioning.md)
+
+* The **Work with API triggered campaigns** page now has a **Guardrails and limitations** section that lists the main limits of API triggered campaigns, including that Decisioning based on context attributes is available in Limited Availability only. [Read more](../campaigns/api-triggered-campaigns.md#guardrails)
+
+* The **Personalized optimization model** page now explains that only the display and success events from decisions that the model ranked count toward the training minimums. [Read more](../experience-decisioning/ranking/personalized-optimization-model.md#dataset)
+
+* The **Ranking formulas** page now explains that a decision item attribute with no value on an item gives that item a ranking score of zero. [Read more](../experience-decisioning/ranking/ranking-formulas.md#ranking-guardrails)
+
+* The **Build rules** page now explains that rules do not support attributes that you reach through a relationship between schemas. [Read more](../experience-decisioning/rules.md#create)
+
+* The **Audience activation in Journey Optimizer** page now includes a table that shows where you can use each audience type, and states that Data Distiller audiences are not supported. [Read more](../audience/target-audiences.md#audience-types)
+
+* A new **Decisioning activation and runtime behavior** page explains how changes to Decisioning objects are activated and propagated, and how campaigns and journeys use the most recently activated objects without republishing. The **Benefits of migrating to Decisioning** page now compares this behavior with legacy Decision management. [Read more](../experience-decisioning/activation-runtime-behavior.md)
+
+* The **Access & manage campaigns** page now explains where to follow the audience export and delivery jobs of Action campaigns that target a batch audience: the **Job schedules** view in Adobe Experience Platform. [Read more](../campaigns/manage-campaigns.md#statuses)
+
+* The **Work with AI**, **Get started with access control**, and **Permission levels** pages now state that administrators control who can use Coworker, and that Coworker respects your [!DNL Journey Optimizer] permissions. [Read more](../start/coworker.md)
+
+## November 2026 {#november-2026}
+
+* The **Frequency capping by channel and communication type** page now explains that hourly caps of several hours use fixed time windows that start at the hour (UTC) when the rule was created. [Read more](../conflict-prioritization/channel-capping.md)
+
+* The **Audit actions on Journey Optimizer resources** page now lists all the [!DNL Journey Optimizer] audit log categories and their actions, grouped by area and named as in the audit logs filters. [Read more](../privacy/audit-logs.md#events)
+
+* The **Dataset query examples** page now includes a **Custom channel delivery data** section with the custom channel fields and sample queries to list custom channel messages, find failed deliveries, and join messages with their delivery feedback. [Read more](../data/datasets-query-examples.md#custom-channel-delivery-data)
+
+* The **Orchestrate campaign activities** page now explains that you can't start or publish an orchestrated campaign if an enabled activity needs data from a disabled activity, and that you can pause the activity instead. [Read more](../orchestrated/orchestrate-activities.md#manage)
+
+* The **Preview & test your content** page now presents the two **Simulate content** methods, with content variations as the default, and states that you can send proofs and check email rendering with either method. [Read more](../content-management/preview-test.md#methods)
+
+* The **Add a channel activity in a multistep campaign** page now clarifies that the target audience of a channel activity is not available to the activities that follow it, and that a **Build audience** or **Read audience** activity must precede each channel activity. It also notes how this differs from Adobe Campaign workflows. [Read more](../orchestrated/activities/channels.md#channel-guardrails)
+
+* The **Create code-based experiences** and **Use editable form fields in code-based experiences** pages now explain that you can change or edit a decision policy from the **Decisioning** section in the right rail, without opening the code editor. [Read more](../code-based/create-code-based.md#edit-code)
+
+* The **Connect your systems and environments** landing page and its child landing pages now group the topics by task, for developers and administrators. [Read more](../../rp_landing_pages/connect-systems-landing-page.md)
+
+* The **Get started with sources connectors** page moved to the Data management section. [Read more](../data/get-started-sources.md)
+
+* The **Integrate with other solutions** page now includes Marketo Engage and points to the Send with Adobe solutions pages for Campaign. The **Use and assign sandboxes** page now explains how sandboxes apply to API calls. [Read more](../integrations/ajo-integrations.md)
+
+* The **Use Journey Optimizer APIs** page now lists the Journey Optimizer APIs by task, with a link to each API reference and user guide, and links to the troubleshooting pages. [Read more](../configuration/ajo-apis.md)
+
+* A new **Make your first Journey Optimizer API call** page explains how to get credentials and an access token, and how to send a first request to the Journeys API. [Read more](../configuration/first-api-call.md)
+
+* The **Send using waves** page now includes concrete numbers in the call center and high-volume use cases. [Read more](../delivery/send-using-waves.md#use-cases)
+
+* The **Access & manage campaigns** page now states that a stopped one-time campaign can be resumed only once, within a limited time after it is stopped. [Read more](../campaigns/manage-campaigns.md#stop)
+
+* The **Get started with IP warmup plans** page now describes more accurately the community blog about scheduling IP warmup runs around the daily batch segmentation job. [Read more](../configuration/ip-warmup-gs.md#additional-resources)
+
+* The **Enrichment** activity page now states that, for an N cardinality collection link, each record in the primary set must have a unique join value; otherwise, the enriched data contains more records than expected. [Read more](../orchestrated/activities/enrichment.md#create-links)
+
+* The **Build segment definitions** page now states that, to build a segment on email opens, you must use the `interactionType = 'open'` field of the AJO Email Tracking Experience Event Schema instead of the `directMarketing.emailOpened` event. [Read more](../audience/creating-a-segment-definition.md#create)
+
+* The **Update decision rules** and **Update an eligibility rule** pages now state that, to change a rule through the API, you must update only `condition.value` or make the change in the user interface. Editing the `segmentModel` through the API is not supported and can leave the rule disabled and inaccessible in the user interface. The **Update an eligibility rule** page also explains the `condition.value` and `segmentModel` parameters, and now correctly refers to a PATCH request. [Read more](../experience-decisioning/api-reference/eligibility-rules/update.md)
+
+* The **Define landing page-specific content**, **Landing page use cases**, **Create a subscription list**, and **Landing page errors** pages now highlight that each subscription list can be used only once on a primary page, including when a checkbox and the additional update of the form button point to the same list. [Read more](../landing-pages/lp-content.md#use-form-component)
+
+* The **Code your own email content** page and the **Add metadata to your email content** page now state that the **Preheader** field is not available in Code your own mode, and that you must add the preheader text directly in your HTML code. [Read more](../email/code-content.md)
+
+* The **Ranking formulas** pages for Decisioning and Decision management now include the PQL ranking formula for the example that boosts offers based on the customer's propensity to purchase the product being offered. [Read more](../experience-decisioning/ranking/ranking-formulas.md)
+
+* The **Guardrails and limitations** page and the **Decision management guardrails & limitations** page now state that Decision management is not available with the Web and code-based experience channels, and point to Decisioning for these channels. [Read more](../start/guardrails.md#inbound-guardrails)
+
+* The **Decisioning guardrails** page now explains that decision requests that arrive at the exact same millisecond can return fallback offers, and how to avoid it. [Read more](../experience-decisioning/decisioning-guardrails.md#decision-requests)
+
+* The **Schedule an API triggered campaign** page now states that the **Throttle delivery** option is not supported for API triggered campaigns, in standard or High throughput mode, and advises pacing your API calls upstream to limit the sending rate. [Read more](../campaigns/api-triggered-campaign-schedule.md#set-rate-control)
+
+* The **Get started with Decisioning** page now shows the Decisioning process chart before the steps, lists the permissions you need in a new **Prerequisites** section, and links to the new **How Decisioning works** page. A new **Go further with Decisioning** section links to guardrails, the FAQ, email placements, reporting, troubleshooting, and the API reference, and replaces the **Decisioning** landing page, which has been removed. [Read more](../experience-decisioning/gs-experience-decisioning.md)
+
+* The **Decisioning frequently asked questions** page now answers questions about getting started, key concepts, the differences between Decision management and Decisioning, audiences versus decision rules, the order of selection strategies, why an item was not shown, and how long changes take to apply. [Read more](../experience-decisioning/decisioning-faq.md)
+
+* A new **How Decisioning works** page explains how decision items, collections, rules, ranking methods, selection strategies, and decision policies fit together, and what happens each time a profile needs content. It also shows how Decision management objects map to Decisioning. [Read more](../experience-decisioning/how-decisioning-works.md)
+
+* A new **Understand and troubleshoot item selection** page explains how eligibility, capping, ranking, and fallback items decide which decision items a profile receives, and lists the checks to run when an item was not shown. [Read more](../experience-decisioning/decisioning-troubleshooting.md)
+
+* The **Personalized optimization model** pages for Decisioning and Decision Management now include a note reminding you that you are responsible for ensuring that the data used to train the model is appropriate and compliant, and that sensitive information or proxies for it may introduce bias. [Read more](../experience-decisioning/ranking/personalized-optimization-model.md#how)
+
+* The **Work with journey events** page now has an **Event duplication handling** section. It explains that event duplication can occur, for example during infrastructure auto-scaling or because of duplication from Adobe Experience Platform, and that [!DNL Journey Optimizer] is designed to support "at-least-once" processing. [Read more](../event/about-events.md#event-duplication)
+
+* The **Quiet hours** page now has a **Best practices** section that helps you choose between a standard time zone and the recipient's local time zone, and between **Queue message** and **Discard message**, and that suggests combining quiet hours with frequency capping. It also states that there is no fallback to a default time zone when a profile has no time zone value. [Read more](../conflict-prioritization/quiet-hours.md#best-practices)
+
+* The **Add multiple inbound actions** content is now available on a single page in the **Execution settings** section, covering both journeys and action campaigns. The **Action** activity and **Configure the campaign action** pages now link to it. [Read more](../delivery/multiple-inbound-actions.md)
+
+* The suppression categories and failure reasons are now described in the **Suppression list** page of the deliverability section, together with hard bounces, soft bounces, and spam complaints. The **Manage the suppression list** page now focuses on accessing, editing, and downloading the suppression list. [Read more](../reports/suppression-list.md#suppression-categories-and-reasons)
+
+* The **Suppression list** page now explains how to include the addresses on your suppression list in a specific email delivery for compliance scenarios (Limited Availability), while the Adobe global suppression list, consent, and opt-out are still honored. [Read more](../reports/suppression-list.md#include-suppressed-addresses)
+
+* All **Decision management** pages, including the API reference pages, now start with a banner that identifies them as covering the legacy capability and links to the equivalent **Decisioning** content. [Read more](../offers/get-started/starting-offer-decisioning.md)
+
+* The **Incremental query** activity page now clarifies that each run returns only records whose date field value is later than the previous execution, regardless of when the records were ingested. [Read more](../orchestrated/activities/incremental-query.md)
+
+* The **Use Adobe Experience Platform data** page now clarifies that you can enable a dataset for lookup either in the dataset management interface or with an API call. [Read more](../data/lookup-aep-data.md#enable)
+
+* The **Use supplemental identifiers in journeys** page now explains what happens when an external audience is created without `expressActivation: true`: Journey Optimizer deduplicates records by profile ID, so only one row per profile is admitted. [Read more](../building-journeys/supplemental-identifier.md#external-audiences)
+
+* The **Create AI models** and **Personalized optimization model** pages now describe the prerequisites for using profile and context features, how to use the AI model in a selection strategy and decision policy, and how to pass context values in the decision request. [Read more](../experience-decisioning/ranking/create-ai-models.md#use-ai-model)
+
+* The **Frequency capping** and **Conflict management & prioritization** pages now state that capping works for all identity namespaces and is applied independently per namespace. The restriction to the highest priority namespace has been removed. [Read more](../conflict-prioritization/channel-capping.md)
+
+* The **Honor email open tracking consent** page has a new **Apply the option to existing messages** section. It explains what to do for existing messages after you turn on **Honor open tracking consent**: republish transactional messages, and how the setting applies to scheduled and in-progress campaigns and to event-based and read-audience journeys. [Read more](../email/open-tracking-consent.md#existing-messages)
+
+* The **Coworker for journeys** and **Coworker for Loyalty** pages now include how-to videos that show Coworker creating a journey from a natural language prompt or an image, creating, simulating, and analyzing a cross-channel journey, comparing journey versions, simulating a journey, and creating a loyalty challenge. [Read more](../building-journeys/journeys-coworker-skills.md#journey-create-videos)
+
+* The **Incremental query** activity page has a new **Check the last execution date** section. It explains that the **Last execution date** field is displayed under **Processed data** once the activity has run, and shows the cutoff date used by the next run. This field is read-only. [Read more](../orchestrated/activities/incremental-query.md#incremental-query-last-execution)
+
+* The **Integrate with external systems** and **Throttling API** pages now explain what happens to events that stay in the throttling queue for more than 6 hours: they are dropped and reported with a `timedout` status in `actionExecutionError`, the same status used when a call exceeds the journey timeout duration. [Read more](../configuration/external-systems.md#timeout)
+
+* The **Use decision policies in messages** page now includes a how-to video that shows how to use Decisioning to personalize your web page within the web visual editor. [Watch the video](../experience-decisioning/use-decision-policy.md#video)
+
+* The **Use supplemental identifiers in journeys** page now consistently states that Read audience journeys with supplemental IDs support Unified Profile Service, CSV import, and Federated Audience Composition audiences. [Read more](../building-journeys/supplemental-identifier.md#external-audiences)
+
+* The **Start and monitor your Orchestrated campaigns** page now explains how to test a campaign flow and how to test a channel activity with **Run test**. The **Channel activities** page now describes the requirements for sending a proof. [Read more](../orchestrated/start-monitor-campaigns.md#test)
+
+* The **Events** and **Journey guardrails** pages now explain the three independent lanes that apply to event throughput limits: Profile & Organisational events, technical events for Unitary journeys, and technical events for Read Audience based journeys. [Read more](../event/about-events.md#event-throughput)
+
+## October 2026 {#october-2026}
+
+* The **Activate High throughput mode for API-triggered campaigns** page has a new **Configure High throughput API-triggered campaigns** section. It provides step-by-step guidance to set up High throughput yourself in the UI, with no request to Adobe Customer Care: create a dedicated IP pool and a High throughput email channel configuration for email, or a High throughput push channel configuration for push. [Read more](../campaigns/api-triggered-high-throughput.md#configure-high-throughput)
+
+* The **Use audiences enrichment attributes** page now clarifies that you can use enrichment attributes from external audiences created through the External Audience API, and that the audience ID you provide does not need to match the one assigned by Adobe Experience Platform. The page has also been reorganized with new **Considerations** and **Add enrichment attributes from audience composition to a Field Group** sections. [Read more](../audience/enrichment-attributes.md#considerations)
+
+* The **Use supplemental identifiers in journeys** page now clarifies that setting `expressActivation: true` in the API payload at audience creation applies to all external audiences created via API, not only CSV audiences. Federated Audience Composition audiences are the exception: the flag is set automatically. [Read more](../building-journeys/supplemental-identifier.md#external-audiences)
+
+* A new **Choose a consent level for opt-outs** page explains the difference between the **Channel** and **Identity** consent levels, with an example and guidance on which to choose. The **List unsubscribe** and **Manage email opt-out** pages now link to it. [Read more](../email/consent-level.md)
+* The **Frequency capping**, **Quiet hours**, and **Rule sets** pages now list custom channels among the channels supported by business rules. [Read more](../conflict-prioritization/channel-capping.md)
+* The **Personalize URLs in emails** page now explains that you must use triple curly braces (`{{{ ... }}}`) for the dynamic part of a personalized URL, so special characters are not escaped. [Read more](../email/url-personalization.md#use-braces)
+
+* A new **Troubleshooting overview** page and 14 error pages give the cause and the fix for each error code, grouped by feature area: Journeys, Campaigns, Content, and Configuration. Related feature pages now link to the matching error page. [Read more](../../rp_landing_pages/troubleshooting-overview-landing-page.md)
+
+* Notes have been added to clarify that custom upload (CSV) audiences are not supported as targeting audiences for inbound channel actions, including in-app messages and web or code-based experiences. Campaigns that use them with an inbound channel fail with an upstream error. [Read more](../audience/target-audiences.md#guardrails)
+
+* The **Use visual fragments** page has been updated to reflect the current fragment limits: you can add up to 60 unique fragments per variant, and up to 120 distinct fragments across all variants of a multilingual message. [Read more](../email/use-visual-fragments.md)
+
+* The **Batch delivery** page now clarifies that batch decisioning uses profile snapshot data, which does not include experience events (xEvents). Offers that depend on xEvent data may not qualify, and the fallback offer may be returned. Use profile attributes or audiences instead. [Read more](../offers/batch-delivery.md)
+
+* The **Guardrails and limitations** page now documents the maximum of 10 lookups per inbound message request, including external data and dataset lookups. It explains how lookups are counted, that exceeding the limit can fail the entire request with an HTTP 422 error, and how to reduce lookups. [Read more](../start/guardrails.md#inbound-guardrails)
+
+* The **Datasets Time-to-live (TTL) guardrails** and **Guardrails and limitations** pages now state that the TTL rollout to existing customer sandboxes has been delayed by Adobe (originally planned for October 1, 2026). The TTL page also links to the Experience Platform TTL guide for initiating a TTL update outside of this rollout. [Read more](../data/datasets-ttl.md)
+
+* A caution has been added to the **Customizable fragments** page to inform users that enabling rich text on a legacy customizable visual fragment may cause styling loss in journeys, campaigns, or templates already using it. [Read more](../content-management/customizable-fragments.md#rich-text-visual)
+
+* A new **Configure OAuth 2.0 authentication** page explains how to set up OAuth 2.0 authentication for custom channels, including the token request payload (form or JSON), credential paths, token extraction, and where the token is added to delivery requests. It also lists the limits and validation rules. [Read more](../custom-channel/custom-channel-oauth2.md)
+
+* A new **Archiving** section groups the options for retaining sent messages. The new **Get started with message archiving** page compares BCC email and Message Export, and explains why mirror pages and the Entity Dataset are not archiving options. The BCC page has been renamed **Archive emails using BCC**, and **Export message content** now sits in the same section. [Read more](../configuration/archiving-overview.md)
+
+* The **Channel configuration** section has been reorganized to make it easier to navigate. Redundant landing pages have been removed, and their content now lives in the **Get started with channels configuration** and **Subdomain delegation** pages. [Read more](../configuration/get-started-configuration.md)
+
+* The **Manage fragments** page now clarifies that fragment changes made after a Read Audience journey has started apply to the next batch run for recurring journeys, while one-time journeys must be republished. [Read more](../content-management/manage-fragments.md#edit-fragments)
+
+* The **Manage allowed IPs** page now clarifies that changes to the allowed list are cached and can take up to one hour to be enforced, whether you add, edit, or remove IPs. [Read more](../configuration/waf-ip-allowlist.md#waf-ip-allowlist-add)
+
+* The **Add constraints to an offer** page now clarifies that Edge Decisioning frequency capping is enforced only in edge regions associated with your Organization's hub region, and that profile counters are not shared across edge regions. A VA7 example and guidance for global audiences have been added. [Read more](../offers/offer-library/add-constraints.md#frequency-capping)
+
+* The **Delegate a subdomain** page now clarifies that CAA or DNS validation record issues on any domain sharing a multi-SAN SSL certificate can block certificate provisioning, even when the new subdomain's DNS records are correct. Guidance has been added for checking DNS validation records and CAA configuration across all subdomains sharing the certificate. [Read more](../configuration/delegate-subdomain.md#subdomain-validation)
+
+* A caution has been added to the **Delegate a subdomain** page to inform users that a separate DNS zone or SOA record for the subdomain causes the delegation to fail. It explains how to remove the subdomain zone and configure NS records at the parent domain level instead. [Read more](../configuration/delegate-subdomain.md#submit-subdomain)
+
+* The **Create a decision item** page now explains that the `x-schema-id` header must contain the full URI of the **Personalized Offer Items - Experience Decisioning** schema of your tenant, not only the schema ID or a schema version number. [Read more](../experience-decisioning/api-reference/decisions-items/create.md)
+
+## September 2026 {#september-2026}
+
+* A note has been added to clarify that some email providers, such as Gmail, do not share user-level spam complaint data, so recipients who mark a message as spam are not automatically added to the suppression list. [Read more](../reports/suppression-list.md#spam-complaints)
+
+* The **Create a direct mail message** page now clarifies extraction-file generation in the **Journey** and **Campaign** tabs: journey files follow the routing frequency and can result in multiple files per day, while campaign files are generated when each campaign execution starts. The page also explains how to ensure one file per day for journeys. [Read more](../direct-mail/create-direct-mail.md#create-dm-campaign)
+
+* Guidance for custom-upload audiences now clarifies activation timing and adds troubleshooting for unavailable enrichment attributes in journeys. [Read more](../audience/enrichment-attributes.md#faq-enrichment)
+
+* Quiet Hours guidance now clarifies how weekly periods that cross midnight are applied. [Read more](../conflict-prioritization/quiet-hours.md)
+
+* Approval guidance now clarifies editing restrictions while campaigns and journeys are under review. [Read more](../test-approve/gs-approval.md)
+
+* The **Navigate the interface** page has been updated to reflect the current interface: references to the Use-cases widget were removed, the screenshot was refreshed, and CX Enterprise Coworker is now documented with its home-page prompt. [Read more](../start/user-interface.md#home-page)
+
+* The `inAudience` guardrails now include the workaround for sandboxes with more than 5,000 audiences, where older audiences can be rejected during journey authoring because validation checks only the 5,000 most recently updated audiences. [Read more](../building-journeys/functions/functioninaudience.md#guardrails)
+
+* Guidance for email mirror pages has been expanded: the documentation now explains that mirror page URLs cannot be retrieved through a public API or dataset, recommends Message Export or BCC archiving for retaining sent content, and clarifies that mirror page links are inactive in proofs and simulations. [Read more](../email/message-tracking.md#mirror-page)
+
+* A new **Interactive demo** page is now available for Loyalty Challenges, linking to a self-guided, clickable demo that covers the marketer's challenge creation flow (including Bring your own data and the insights dashboards), the end customer experience, and Loyalty Challenge Management in CX Coworker. [Read more](../loyalty-challenges/loyalty-challenges-demo.md)
+
+* The **Personalize your email background** page has been expanded and improved. It now documents the full **Image placement** dropdown for background images and adds new best practices for background colors and images, including a recommendation to test background images across real email clients rather than relying solely on the Email Designer preview. [Read more](../email/backgrounds.md)
+
+* The **Design content from scratch with the Email Designer** page has been reorganized and clarified: it distinguishes the **[!UICONTROL n:n column]** structure from the fixed-preset structures, documents that a structure's column count can be increased without losing existing content, explains column-stacking behavior on mobile, and adds a new step on using **[!UICONTROL Modules]** to quick-start email creation. [Read more](../email/content-from-scratch.md)
+
+* The **Design your journey** page now includes a full tutorial section on the new canvas experience, covering how to add activities, use the toolbar icons, select multiple activities for bulk actions, copy and paste activities, and join or detach branches. [Read more](../building-journeys/using-the-journey-designer.md#canvas-capabilities)
+
+* New guidance has been added for verifying custom action delivery: the **Dataset query examples** page now explains how to choose between the Message Feedback Event, Email Tracking, and Journey Step Event datasets depending on the action type, and documents how to resolve a "Table not provisioned for dataset" error. The **Journey step events overview** and **Troubleshoot your live journey execution** pages have been updated accordingly, clarifying that a successful custom action call only confirms that Journey Optimizer executed the action, not that the external system delivered a message. [Read more](../data/datasets-query-examples.md#choose-the-correct-dataset)
+
+* Information about CX Coworker has been added to the **Work with AI** page, covering what CX Coworker is, how it relates to AI Assistant, and references to the official Coworker documentation. Dedicated skills pages have also been added to each capability guide — [CX Coworker skills for journeys](../building-journeys/journeys-coworker-skills.md), [CX Coworker skills for loyalty](../loyalty-challenges/loyalty-coworker-skills.md), and [CX Coworker content management tools](../content-management/content-management-coworker-skills.md). [Read more](../start/coworker.md)
+
+* A new **Analyze Journey Anomalies** skill has been documented under **Journey Analyze** in the CX Coworker page. It detects unexpected spikes, drops, or flatlines in a journey's entry, exit, or send counts against historical baselines, and runs read-only diagnostics to surface a likely root cause. [Read more](../building-journeys/journeys-coworker-skills.md#journey-analyze)
+
+* The **Guardrails and limitations** and **Journey properties** pages have been updated to document the default journey payload limit as **2 MB (2,000,000 bytes)**, clarify that the value reflects the serialized journey definition rather than activity count alone, and explain the 90% warning and 100% blocking thresholds. [Read more](../start/guardrails.md#journey-payload-size) and [learn more](../building-journeys/journey-properties.md#journey-payload-size)
+
+* The **Guardrails and limitations** page has been corrected to reflect the fact that visual fragments over 100 KB or expression fragments over 200 KB can no longer cause truncation issues in email delivery: now a single 700 KB fragment size guardrail applies. [Read more](../start/guardrails.md#fragments-guardrails)
+
+* The **Create a Live activity** page has been corrected: the `executionMetadata` field is available only for **API-triggered Transactional** campaigns, not for API-triggered Marketing campaigns as previously stated. [Read more](../mobile-live/create-mobile-live.md#metadata)
+
+* The **AJO Message Feedback Event Dataset** documentation has been expanded to clarify that it covers message delivery feedback across all channels (Email, SMS/RCS/MMS, Direct Mail), not just email and push, and now includes a **Classify test and non-test executions** section explaining how to interpret the `isTestExecution` field, including `NULL` or missing values. [Read more](../data/datasets-query-examples.md#classify-test-executions)
+
+* A new **Content Management** capability has been documented for CX Coworker, powered by 15 read/write MCP tools that let you discover, create, update, clone, and publish content templates, fragments, landing pages, and journey/campaign inline message content using natural language prompts. [Read more](../content-management/content-management-coworker-skills.md#content-management)
+
+* The **Add content to your landing page** documentation now describes a **Make form field mandatory** option for consent checkboxes: when enabled, the form cannot be submitted unless the checkbox is selected, and the check is enforced both client-side and server-side. [Read more](../landing-pages/lp-content.md#use-form-component)
+
+* The **Get started with Journey Simulation** page has been updated to document that Content Decision nodes and the **Optimize** activity's Targeting rule method are now supported in Simulation (previously listed as blocking), with a new **Decisioning behavior** table detailing how offer eligibility, eligibility rules and audiences, and ranking methods are evaluated during a simulation run. [Read more](../building-journeys/simulate-journey-gs.md#limitations)
+
+* The **Convert images to email content templates** page has been corrected to remove an inaccurate permissions requirement: the **Manage content templates** permission is not required to access and create templates with the image to HTML converter — only the **Generate Content** permission is needed. [Read more](../content-management/image-to-html.md#access-image-to-html)
+
+* The **External systems (custom actions)** page has been corrected: the circuit breaker for slow custom action endpoints now activates when more than 20% of calls in a 120-second window exceed **5 seconds** (previously documented as 10 seconds). [Read more](../configuration/external-systems.md#response-time)
+
+* The **Configure your Channel configuration** page now includes a note clarifying that the schema used for secondary dimension must have a primary key, and that composite primary keys are not supported. [Read more](../orchestrated/channel-config.md)
+
+* The **Loyalty data and datasets** and **Get started with sources** pages have been updated to include LAVA as a supported loyalty and rewards connector, alongside Talon.One, Capillary, and Kobie. [Read more](../loyalty-challenges/loyalty-data-and-datasets.md)
+
+* The **Delegate a subdomain** and **Configure web subdomains** pages have been updated to reflect that, depending on your license contract, you may now be able to delegate up to 3000 subdomains, up from the previous cap of 100. [Read more](../configuration/delegate-subdomain.md#guardrails)
+
 ## August 2026 {#august-2026}
+
+* The **Add visual fragments to your emails** page now clarifies that a fragment with dynamic content and an empty default state appears blank in the Email Designer — simulate with a matching profile to preview the content. [Read more](../email/use-visual-fragments.md#fragment-dynamic-content)
+
+* The **Track your messages** page has been updated to clarify that unsupported URL characters (e.g., apostrophes) must be percent-encoded, and that leaving them unencoded can break tracked links and URL tracking parameters. [Read more](../email/message-tracking.md#insert-links)
+
+* The **Send using waves** page has been updated to document that the last wave in a read-audience journey must be scheduled within **6 days and 18 hours** of the journey start. Exceeding this window triggers a validation error and prevents the journey from entering test mode or going live. [Read more](../delivery/send-using-waves.md#limitations-guardrails)
+
+* A new **Suppress feedback events** section has been added to the **Decision management data collection** page, documenting how to use the `dryRun` flag to suppress decision events during testing and prevent feedback from being captured for reporting and frequency capping counters. [Read more](../offers/data-collection/data-collection.md#suppress-feedback)
+
+* A new **Choose a validation method** page is now available. It compares Journey Simulation, Test mode, and Journey Dry run — the data each uses, whether it sends real messages, common mistakes to avoid, and a decision guide for picking the right method at each stage of building a journey. [Read more](../building-journeys/choose-validation-method.md)
+
+* The **Guardrails and limitations** page has been updated to clarify the Audience Qualification activity and Events guardrails: wording now consistently refers to Audience Qualification **activities** (rather than nodes), including when used as exit criteria, and both guardrails now explicitly cover **live, closed, paused, test mode, and dry run** journeys. [Read more](../start/guardrails.md#audience-qualif-g)
+
+* A note has been added to the **Test HTML size optimization** section to clarify that proof sizes reflect the HTML template size (Handlebars at minimum value), not the final delivered email size, which may be larger once dynamic expressions are resolved at delivery time. [Read more](../email/create-email.md#optimize-html-proof)
+
+* A new **Mobile web browser limitations** section has been added to the **Get started with email design** page, documenting why emails may render differently in Gmail or Outlook when accessed via a mobile browser, along with a workaround tip. [Read more](../email/get-started-email-design.md#mobile-web-limitations)
+
+* A new **Outlook rendering considerations** section has been added to the **Get started with email design** page, listing common Outlook quirks to account for during design: even numbers for padding and widths, pixel-based table widths, HTML image width attributes, ALT text, borders on table cells, and rounded corners. [Read more](../email/get-started-email-design.md#outlook-tips)
 
 * The **Datasets Time-to-live (TTL) guardrails** page has been updated with a significantly expanded **Impacted datasets** table, now covering all Journey Optimizer system-generated datasets (including several not previously listed, such as the AJO Consent Service, Interactive Messaging Profile, Push Profile, and Message Export datasets) along with a new **Availability** column indicating whether each dataset is included by default or requires a specific add-on or license. The **Guardrails and limitations** page has also been updated to reflect the confirmed enforcement date for this guardrail: the change will be enforced on **existing customer sandboxes** starting **October 1, 2026**. [Read more](../data/datasets-ttl.md#datasets)
 
@@ -39,6 +361,10 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 * The **Query examples** page has been updated to clarify that, for **Journey Step Events** reaction-activity records, the `profileID` and `nodeID` fields can be empty by design, since that correlated detail is not required for journey progression at the reaction step. [Read more](../data/datasets-query-examples.md#journey-step-event)
 
+* The **Destinations** description under **Left navigation > Main sections** has been updated to note that organizations with [!DNL Real-Time CDP] or [!DNL Adobe Journey Optimizer] can also activate audiences to eligible personalization destinations, such as [!DNL Adobe Target], from the Experience Platform destinations catalog. [Read more](../start/user-interface.md#main-sections)
+
+* How-to videos have been added to the Loyalty Challenges documentation for creating challenges, setting up reward providers, and monitoring challenge performance. [Watch the challenge videos](../loyalty-challenges/create-challenges.md#video), [watch the reward provider video](../loyalty-challenges/reward-definition-guide.md#video), and [watch the Explore loyalty performance video](../loyalty-challenges/loyalty-performance.md#video).
+
 ## July 2026 {#july-2026} 
 
 * A new **Delivery settings** section has been added to the documentation navigation. It groups delivery-related features that apply across journeys, campaigns, and orchestrated campaigns: **Send using waves**, **Send-Time optimization**, and **Channel optimization** have all been moved there from the Journeys section.
@@ -47,11 +373,13 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 * A tip pointing to the Experience League community article on **how to detach and rejoin nodes** in the new journey canvas has been added to the **Design your journey** page. [Read more](../building-journeys/using-the-journey-designer.md)
 
-* The **Grid** component section has been added to the **Email Designer content components** page. It lets you organize content into a structured grid of rows and columns, where each cell can contain other content components. [Read more](../email/content-components.md#grid)
+* The **Grid** component section has been added to the **Use the Email Designer content components** page. The Grid component lets you organize content into a structured grid of rows and columns, where each cell can contain other content components. [Read more](../email/content-components.md#grid)
 
 * The **Decisioning Migration API** documentation has been updated with a clarification that the target sandbox **can be the same as the source sandbox**. The migration process handles this scenario and ensures data integrity regardless of whether objects are migrated within the same sandbox or to a different one. [Read more](../experience-decisioning/decisioning-migration-api.md#target-sandbox-preparation)
 
-* A new **CX Coworker Skills** page is now available. It provides comprehensive documentation of all Journey Skills available in Journey Optimizer, including Journey Create, Channel Content Create, Loyalty Challenge Management, and Journey Analyze, with use cases, sample prompts, and best practices for each skill. [Read more](../start/ajo-coworker-skills.md)
+* The **Decisioning Migration API** documentation has been enhanced with comprehensive guidance on migrating Decision management objects to Decisioning. New sections include: entity mapping reference with 10 naming conventions, in-scope vs. out-of-scope coverage, detailed request/response model comparisons, three implementation patterns (client-side, server-side, hybrid) with cookie handling, event tracking requirements with 5 event JSON examples, cross-sandbox migration prerequisites, an end-to-end 5-step migration process, and migration FAQs. [Read more](../experience-decisioning/decisioning-migration-api.md)
+
+* A new **CX Coworker Skills** page is now available. It provides comprehensive documentation of all Journey Skills available in Journey Optimizer, including Journey Create, Channel Content Create, Loyalty Challenge Management, and Journey Analyze, with use cases, sample prompts, and best practices for each skill. [Read more](../start/coworker.md)
 
 * The **To Precision** function documentation has been updated to clarify that `toPrecision` behaves like JavaScript `toFixed()`: it returns a string with a fixed number of decimal places, including zero-padding when needed. [Read more](../personalization/functions/math.md#to-precision)
 
@@ -135,7 +463,7 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 
 * The **Key Terminology** page has been overhauled: six new terms added, a new **Conflict & prioritization terms** section introduced, and a new **When terms look similar** disambiguation guide added for four commonly confused term pairs. Adobe Experience Platform-specific terms have been removed and replaced with a note linking to the Adobe Experience Platform glossary. [Read more](../start/terminology.md)
 
-* The **Deep links** documentation has been expanded with a new **Authoring deep links** section detailing the two options available for email (Email Designer UI and Personalization Editor code) and the URL function syntax for SMS. The **Create an SMS message** page now includes a deep link step in the content authoring flow. [Read more](../email/deeplinks.md)
+* The **Deep links** documentation has been expanded with a new **Authoring deep links** section detailing the two options available for email (Email Designer UI and Personalization Editor code) and the URL function syntax for mobile messages. The **Create a Mobile message** page now includes a deep link step in the content authoring flow. [Read more](../email/deeplinks.md)
 
 * The **Url** helper reference has been updated with a dedicated section in the Personalization documentation. [Read more](../personalization/functions/helpers.md#url)
 
@@ -320,767 +648,3 @@ This page lists all the latest changes in [!DNL Journey Optimizer] documentation
 * A detailed section has been added to help users generate Base64-encoded OpenSSH private keys for SFTP authentication when configuring file routing for Direct Mail to avoid connection errors. [Read more](../direct-mail/direct-mail-configuration.md#ssh-key-generation)
 
 * A note has been added to the subdomain delegation documentation to inform users to allow 24-48 hours for DNS propagation before attempting delegation to Adobe. [Read more](../configuration/delegate-subdomain.md#set-up-subdomain)
-
-## December 2025 {#december-2025}
-
-* The Custom upload audiences for decisioning documentation has been updated to include a required API flag for retrieving enrichment data. When using CSV-uploaded audiences in offer decisioning, you must include `"xdm:enrichedAudience": true` in your API request payload to retrieve enrichment attributes in the offer decision response. [Read more](../offers/custom-upload-decisioning.md#must-read)
-
-* A note has been added in the proof sending documentation to clarify that frequency capping rules apply to proofs. The page now includes a "Must-read" section with important considerations about frequency capping behavior, mirror page limitations, and asset accessibility rules. [Read more](../content-management/proofs.md)
-
-* A new communication channels availability table has been added to the Get started with channels page, showing which channels are supported across journeys and campaigns (Action campaigns, API-triggered campaigns, and Orchestrated campaigns). [Read more](../channels/gs-channels.md#channels)
-
-* A new comprehensive tracking landing page has been created to help users discover and access all tracking and monitoring capabilities available in [!DNL Journey Optimizer]. [Read more](../start/get-started-tracking.md)
-
-* The Email opt-out management page has been enhanced with detailed information about the unsubscribe flow, explaining the expected order of events for landing page opt-out. [Read more](../email/email-opt-out.md#send-message-unsubscribe-link)
-
-* The Subscription list documentation has been updated to include information about streaming segment eligibility criteria. [Read more](../landing-pages/subscription-list.md#define-subscription-list)
-
-* A new IP warmup deliverability guide is available, providing comprehensive guidance on reputation fundamentals, pre-flight preparation, monitoring metrics, and best practices for transitioning from zero reputation to successful inbox placement. [Read more](../configuration/ip-warmup-deliverability-guide.md)
-
-* A warning has been added to the Landing page and Email opt-out sections to clarify that clicking an unsubscribe link only opens the landing page, but users must submit the form to complete the opt-out process. [Read more](../landing-pages/lp-use-cases.md#configure-opt-out)
-
-* A new journey use cases library is now available, bringing together a collection of practical use cases including tactical patterns (suppression logic, personalization techniques, journey exit strategies) and complete end-to-end scenarios covering marketing and technical workflows. [Read more](../building-journeys/jo-use-cases.md)
-
-* A new use case is now available demonstrating how to configure a journey to send emails only on weekdays (Monday-Friday), with automatic queuing for weekend entries to be sent on Monday at a specified time. [Read more](../building-journeys/weekday-email-uc.md)
-
-* A new page is now available explaining [!DNL Journey Optimizer]'s decision capabilities, including the differences between the next-generation Decisioning framework and the established Decision management solution, and their key benefits for delivering personalized offers across channels. [Read more](../experience-decisioning/gs-decision.md)
-
-* A new section has been added to the Audience activation documentation explaining how to activate non-supported audience types (such as Customer Journey Analytics audiences) in [!DNL Journey Optimizer] by wrapping them in a new segment definition in the Audience portal. [Read more](../audience/target-audiences.md#activation-non-supported)
-
-* A new section has been added to the Wait activity documentation explaining how profiles parked at a Wait activity in Read Audience journeys automatically refresh their attributes from the Unified Profile Service (UPS). This clarifies that profile data may change during journey execution after a wait node, which can produce unexpected results if you expect consistent snapshot data throughout the journey. [Read more](../building-journeys/wait-activity.md#profile-refresh)
-
-* A caution note has been added to the Path Experimentation section warning users not to edit the metadata of a path experiment once it has been published, as this will disrupt the calculation and reporting of experiment results. [Read more](../building-journeys/path-experimentation.md)
-
-* A note has been added to the Create a form preset section to specify the requirements for streaming connections to display in the selection drop-down list. [Read more](../landing-pages/lp-forms.md#create-form-preset)
-
-* A new page is now available in the Decisioning section on how to configure data collection for tracking impressions, clicks, and custom events. [Read more](../experience-decisioning/data-collection/schema-requirement.md)
-
-* The Content generation with AI assistant documentation has been reorganized for improved clarity and usability. The previous five channel-specific pages (Email, Push, SMS, Web, and Landing Page) have been consolidated into three generation-type pages: [Generate full content](../content-management/generative-full-content.md), [Generate text](../content-management/generative-text.md), and [Generate images](../content-management/generative-image.md).
-
-## November 2025 {#november-2025}
-
-* A new Decisioning FAQ page is now available, covering topics such as capping rules, AI model configuration, traffic requirements, and offer optimization strategies. [Read more](../experience-decisioning/decisioning-faq.md)
-
-* The Get started with email design page has been updated to clarify how to access the Email Designer. [Read more](../email/get-started-email-design.md)
-
-* A troubleshooting section has been added to the DMARC record page to address DNS propagation latency. [Read more](../configuration/dmarc-record.md#troubleshooting)
-
-* The Work with GenStudio for Performance Marketing page has been improved with new sections including key capabilities, common use cases, prerequisites, and frequently asked questions. [Read more](../integrations/genstudio.md)
-
-* A guardrail on targeting pseudonymous profiles with inbound channels has been added to the Guardrails and limitations page: targeting unauthenticated visitors increases your total engageable profile count, so Adobe recommends setting a Time-To-Live (TTL) for automatic profile deletion to manage the associated costs. [Read more](../start/guardrails.md#profile-management-inbound)
-
-* Two tutorials about configuring the Web SDK for decisioning and code-based experiences are now referenced on the Code-based implementation methods samples page. [Read more](../code-based/code-based-decisioning-implementations.md#tutorials)
-
-* A note has been added to specify that assets and images remain accessible for up to 2 years (730 days) from first publication and require re-publishing after expiry. [Read more](../content-management/proofs.md)
-
-* A comprehensive AI Assistant content prompting guide is now available. This guide teaches you how to craft effective prompts to create high-converting, brand-aligned marketing content. Learn best practices for writing marketing objectives, using brand assets, and optimizing content for different channels. [Read more](../content-management/ai-assistant-prompting-guide.md)
-
-* A note has been added to the segment definition documentation to clarify that the `frequencyMap` attribute is not supported for use in segment definitions and cannot be used as part of audience segmentation criteria. For frequency-based targeting, consider using frequency capping rules under business rules. [Read more](../audience/creating-a-segment-definition.md)
-* A new example showing how to use custom action responses in native channels has been added to the API call responses documentation. The example demonstrates how to iterate over nested arrays from custom action responses using Handlebars syntax in email, push, and SMS messages. [Read more](../action/action-response.md#response-in-channels)
-
-* A new section has been added to the Campaign v7/v8 integration documentation explaining how to update existing custom actions when the Real-Time (RT) endpoint changes. The section includes step-by-step instructions for updating the endpoint URL, testing the connection, and validating changes before saving. [Read more](../action/acc-action.md#update-action)
-
-* New limitations and best practices sections have been added to the visual fragments documentation to warn users about unsupported nesting of fragments containing conditional content inside other unlocked fragments with conditional content. The guidance includes troubleshooting steps for compatibility mode issues and recommendations for proper email structure design. [Read more](../email/use-visual-fragments.md#fragment-dynamic-content)
-
-* A troubleshooting section has been added to the journey live reporting documentation to help users resolve missing reporting data issues. The section covers journey name synchronization with reporting datasets, data refresh timing, access permissions verification, and journey status requirements. [Read more](../building-journeys/report-journey.md#troubleshooting-missing-data)
-
-* Three new FAQ items have been added to the assets documentation explaining asset expiration and lifecycle management. Topics covered include the Time-To-Live (TTL) policy for AEM assets (730 days), how to resolve broken images due to asset expiration, and information about upcoming improvements to asset expiration logic. [Read more](../integrations/assets.md#faq-assets)
-
-* A comprehensive troubleshooting section has been added to the Read Audience activity documentation to address audience count mismatches between estimated and actual profiles entering journeys. The section covers timing and data propagation issues, data validation and monitoring techniques, and best practices including the use of the "Trigger after batch audience evaluation" option. [Read more](../building-journeys/read-audience.md#audience-count-mismatch)
-
-* A note has been added to the Audience Qualification events documentation to clarify streaming segmentation latency (up to 2 hours) and recommend adding a Wait activity or buffer time for time-sensitive journeys. [Read more](../building-journeys/audience-qualification-events.md#streamed-speed-segment-qualification)
-
-* A new section has been added to the email guardrails documenting the 2MB message content size limit for journey publication, including best practices to keep authored content under 1MB to allow for backend processing overhead. [Read more](../start/guardrails.md#message-content-size)
-
-* Enhanced documentation for the Incremental read option in Read Audience activities to clarify snapshot timing dependencies and the 24-hour look-back limitation, including recommendations to prevent missing profiles. [Read more](../building-journeys/read-audience.md)
-
-* A note was added to the dataset lookup guardrails to specify that lookups cannot be chained together. [Read more](../data/lookup-aep-data.md#guidelines)
-
-* WhatsApp and LINE channels are now available for Action campaigns. [Read more](../campaigns/campaign-content.md)
-
-* A comprehensive new section on journey processing rate has been added to the entry management documentation, covering profile entrance rates, events and audience qualifications inside journeys, wait activities impact, and action activities impact. [Read more](../building-journeys/entry-management.md#journey-processing-rate)
-
-* When designing email messages, the system now checks for key settings and displays alerts for warnings and errors. Information about email alerts and validation requirements has been added to the Guardrails page. [Read more](../email/create-email.md#check-email-alerts)
-
-* The caution note stating that frequency capping cannot be enabled or disabled for previously created offers has been removed from the Add constraints to an offer page. [Read more](../offers/offer-library/add-constraints.md#capping)
-
-* Documentation on how to work with journey step events is now available. [Read more](../reports/journey-step-events-overview.md)
-
-* A new comprehensive guide on journey entry and exit criteria is now available, covering best practices, real-world examples, and practical guidance for managing when profiles enter and exit journeys in [!DNL Adobe Journey Optimizer]. [Read more](../building-journeys/entry-exit-criteria-guide.md)
-
-* A new page explaining how to iterate over contextual data in messages is now available. This guide covers how to use Handlebars syntax to display dynamic lists from events, custom action responses, dataset lookups, and other context sources in your personalization. [Read more](../personalization/iterate-contextual-data.md)
-
-* The query for identifying discarded events in journeys has been corrected to include proper filters for segment export job errors, dispatcher discards, and state machine discards. [Read more](../reports/query-examples.md#common-queries)
-
-* Introductory sentences have been added to all 37 query examples in the query examples documentation to provide better context and explain what each query does before presenting the SQL code. This improves user understanding and provides clearer guidance on when to use each query. [Read more](../reports/query-examples.md)
-
-## October 2025 {#october-2025}
-
-* You can now convert images to HTML templates using the image to HTML converter. [Read more](../content-management/image-to-html.md)
-
-* Information about the [!DNL Adobe Journey Optimizer] release cycle is now available. [Read more](releases.md)
-
-* A new Journeys Frequently Asked Questions page is now available. [Read more](../building-journeys/journey-faq.md)
-
-* Monitor your custom actions functionality is now available. [Read more](../action/reporting.md)
-
-* High throughput mode for API triggered campaigns is now available. [Read more](../campaigns/api-triggered-high-throughput.md)
-
-* An error codes reference for journeys is now available. [Read more](../building-journeys/error-codes-reference.md)
-
-* Journey Optimizer Experimentation Accelerator documentation is now available. [Read more](../content-management/experiment-accelerator-gs.md)
-
-* A new section has been added to the **formatDate** helper function documentation. This section clarifies the meaning of key pattern symbols such as y, Y, M, d, and D. [Read more](../personalization/functions/dates.md#pattern-characters)
-
-* A PQL example was added to the Decisioning ranking formula section, to show on how to boost offers based on a profile's ZIP code and annual income. [Read more](../experience-decisioning/ranking/ranking-formulas.md#ranking-formula-examples)
-
-* A limitation was added to the journey test mode section to mention that the test mode does not support custom upload audience attribute enrichment. [Read more](../building-journeys/testing-the-journey.md#important_notes)
-
-* A new section was added to the [Decision management guardrails & limitations](../offers/decision-management-guardrails.md#configurations) and [Decisioning guardrails & limitations](../experience-decisioning/decisioning-guardrails.md#configurations) pages to specify the maximum number of supported configurations (20,000), corresponding to the total number of capping rules that exist in your sandbox.
-
-* Added a note in the journey's Condition activity section to document that condition evaluation will fail for profiles containing more than two cross-device identities. [Read more](../building-journeys/conditions.md)
-
-* A new page was added to describe how you can use consent policies to honor your customers' preferences based on their choices, while respecting their consent. [Read more](../action/preference-center.md)
-
-* A note has been added to the Get started with profiles and Guardrails pages to specify that when ingesting data, emails are case-sensitive, meaning that duplicate profiles may be created and used when targeting the corresponding recipient. [Read more](../audience/get-started-profiles.md)
-
-* A new `render` attribute was introduced in the personalization editor. Set it to `false` in cases you want to hide the content of an expression fragment. [Read more](../personalization/use-expression-fragments.md#use-expression-fragment)
-
-* A list of guardrails was added to the section describing how to leverage fragments attached to decision items within decision policies. [Read more](../experience-decisioning/use-decision-policy.md#fragments)
-
-* Added best practices for dataset lookups: keep toggles on to avoid indexing issues, and understand how batch deletions affect lookup data. [Read more](../data/lookup-aep-data.md#guidelines)
-
-* Added a limitation noting that only Unified Profile Service audiences are supported when using Read audience journeys with supplemental identifiers. [Read more](../building-journeys/supplemental-identifier.md#guardrails)
-
-* Documentation for the Experimentation Accelerator has been relocated to a separate collection. [Read more](https://experienceleague.adobe.com/en/docs/experimentation-accelerator/using/overview)
-
-## September 2025 {#september-2025}
-
-* A new Inbound channel section has been added to the Guardrails and limitations page to gather all limitations applying to the web, In-app, code-based experiences and content cards channels. It includes the peak volume limit of 5,000 inbound requests per second for all inbound requests, and the maximum of 500 active inbound actions. [Read more](../start/guardrails.md#inbound-guardrails)
-
-* A Frequently Asked Questions page has been released for Orchestrated campaigns. [Read more](../orchestrated/orchestrated-campaigns-faq.md)
-
-* A troubleshooting section has been added to the Journey Step events documentation with definitions, common causes, and troubleshooting steps for the most frequent discard eventTypes. [Read more](../reports/sharing-field-list.md#discarded-events)
-
-* The documentation on how to use supplemental identifiers in journeys now includes a table that details how profiles behave when exit criteria are applied in journeys using supplemental IDs. [Read more](../building-journeys/supplemental-identifier.md#exit-criteria)
-
-* A troubleshooting section has been added to understand profile discards in paused journeys. [Read more](../building-journeys/journey-pause.md#discards-troubleshoot)
-
-* Information has been added in the schemas overview documentation to differentiate standard and relational schemas used for Orchestrated campaigns. [Read more](../data/gs-data.md)
-
-* Information has been added in the Decisioning and Decision management documentation on the requirements to successfully train [auto-optimization](../experience-decisioning/ranking/auto-optimization-model.md) and [personalized optimization](../experience-decisioning/ranking/personalized-optimization-model.md) models.
-
-* Clarified that Interactive Message Execution REST API calls have a 60-second timeout, with internal retries to ensure delivery. [Read more](../campaigns/trigger-campaigns.md)
-
-* The Decisioning item collections page was updated to clarify the behavior of the **CONTAINS** operator when defining rules. [Read more](../experience-decisioning/collections.md)
-
-* The Assign priority scores page was updated with the specific steps to define a priority score for inbound channel actions within the **Action** activity. [Read more](../conflict-prioritization/priority-scores.md#priority-action)
-
-## August 2025 {#august-2025}
-
-* A new page listing the best practices for designing accessible email and landing page content with [!DNL Journey Optimizer] was added. [Read more](../email/accessible-content.md)
-
-* The documentation for supplemental identifiers in journeys has been updated with the following clarifications:
-
-    * After adding a supplemental identifier to a schema, a new event (for event-triggered journeys) or a new field group (for Read audience journeys) must be created. Existing entities do not refresh automatically and will not recognize the new identifier.
-
-    * Supplemental identifiers are not validated against Data Usage Labeling & Enforcement (DULE) policies and are not considered during data governance checks in journeys.
-
-        [Read more](../building-journeys/supplemental-identifier.md)
-
-* The Optimization in campaigns page was updated to reflect the fact that optimization is now also available in journeys. [Read more](../content-management/gs-message-optimization.md)
-
-* A link to the tutorial video describing how to leverage message optimization in a campaign was added. [Read more](../content-management/gs-message-optimization.md)
-
-## July 2025 {#july-2025}
-
-* The campaigns interface now features two separate tabs: **Action** and **API Triggered**. The documentation has been updated accordingly, with information for each campaign type organized into dedicated sections to improve clarity and usability. [Read more](../campaigns/get-started-with-campaigns.md)
-
-* The [Get started with subdomain delegation](../configuration/about-subdomain-delegation.md) and [Delegate a subdomain](../configuration/delegate-subdomain.md) pages have been updated to better present the different delegation methods and the steps to set them up.
-
-* A note has been added to the Fragments section, specifying that when tracking is enabled in a journey or a campaign, if links are present in a fragment and if this fragment is used in a message, these links are tracked such as all other links included in the message. [Learn more](../content-management/create-fragments.md#content)
-
-* The guardrails and limitations applying to subdomain delegation in [!DNL Journey Optimizer] have been enriched and consolidated into one dedicated section. [Read more](../configuration/delegate-subdomain.md#guardrails)
-
-* A note has been added to the Create fallback offers and Create decision pages to mention that fallback offers should contain all representations used within a decision. [Read more](../offers/offer-library/creating-fallback-offers.md)
-
-* The guardrails applying to fragments have been enriched. [Read more](../start/guardrails.md#fragments-guardrails).
-
-* A note has been added to specify that links added to messages expire after 25 months and links to mirror pages after 90 days. [Read more](../email/message-tracking.md)
-
-<!--* The possible email error types that could happen upon sending email deliveries with are now listed in a dedicated section. [Read more](../configuration/email-error-types.md)-->
-
-## June 2025 {#june-2025}
-
-* Added a new section on how to add and use rich text such as line breaks, bold, italics etc., to customizable fragments by using HTML components. [Read more](../content-management/customizable-fragments.md#rich-text)
-
-* The Decisioning part has been updated with a specific section dedicated to building AI models. [Read more](../experience-decisioning/ranking/ai-models.md)
-
-* Added a recommendation about the usage of the `actionExecutionTime` field in the journeyStep events action. [Read more](../reports/sharing-execution-fields.md#actionexecutiontime-field)
-
-* Added a note about the `messageID` which may not be unique for each individual delivery. [Read more](../data/datasets-query-examples.md)
-
-* Added a recommendation about historical events management in data hygiene operations. [Read more](../privacy/data-hygiene.md#data-hygiene-recommendations)
-
-* Added a guardrail about landing pages not being supported for migration between sandboxes. [Read more](../configuration/copy-objects-to-sandbox.md#global)
-
-* Added a caution note about nested JSON objects not supported in custom authentication for custom actions. [Read more](../datasource/external-data-sources.md)
-
-* Added a caution note about conditional content variant naming in the Email designer. [Read more](../personalization/create-conditions.md)
-
-* Updated the "Undelegate a landing page subdomain" section. [Read more](../landing-pages/lp-subdomains.md#undelegate-subdomain)
-
-* Clarified journey reentrance rules when using supplemental identifiers. [Read more](../building-journeys/supplemental-identifier.md#guardrails)
-
-* Added a new note to clarify that you must use the expression editor in Advanced mode when selecting the supplemental identifier attribute during event configuration. [Learn more](../building-journeys/supplemental-identifier.md#add)
-
-* Added clarification on how journey reentrance works with supplemental identifiers. [Learn more](../building-journeys/supplemental-identifier.md#guardrails)
-
-## May 2025 {#may-2025}
-
-* Adobe integrations available with [!DNL Journey Optimizer] are now listed in the "Connect your systems and environments" section. [Read more](../integrations/ajo-integrations.md)
-
-* The content integrations are now grouped in the Content Management section. [Read more](../integrations/content-integrations.md)
-
-* Architecture diagrams for Adobe Experience Platform and [!DNL Journey Optimizer] have been updated. [Read more](../start/get-started.md#architecture)
-
-* Added a video about the personalization editor playground to help you learn how to write and test personalization code using sample data. [Read more](../personalization/personalize.md#video-perso)
-
-* The maximum number of addresses in a seed list has been increased from 50 to 300. [Read more](../configuration/seed-lists.md#create-seed-list)
-
-* A new step detailing how to wrap code when using decision policies in the code-based experience editor has been added to the Create decision policies page. [Read more](../experience-decisioning/create-decision.md#create-decision)
-
-* A note has been added to the Code-based experiences documentation to specify that when you have multiple code-based experience actions running on the same surface, the campaign or journey's priority score determines what is delivered to the end-user if they qualify for more than one action. [Read more](../code-based/code-based-surface.md#surface-definition)
-
-* A new page on troubleshooting inbound actions in journeys provides a step-by-step guide to identify and resolve issues independently before reaching out to support. [Read more](../building-journeys/troubleshooting-inbound.md)
-
-* A new [page](../code-based/code-based-decisioning-implementations.md) has been added to describe how to add the following flags to your client implementation when using decisioning in code-based experiences:
-
-    * Adding the `dryRun` flag to test decisioning in code-based experiences. [Read more](../code-based/code-based-decisioning-implementations.md#code-based-test-decisions)
-
-    * Apply deduplication to decisioning requests in code-based experiences. [Read more](../code-based/code-based-decisioning-implementations.md#code-based-decisioning-deduplication)
-
-## April 2025 {#apr-2025}
-
-* The Configuration chapter is now split into three chapters: [Channel configuration](../configuration/get-started-configuration.md), [Journey configuration](../configuration/about-data-sources-events-actions.md), and [Connect your systems](../configuration/ajo-apis.md).
-* Added a caution note about using experience events in journey expressions and conditions. [Read more](../building-journeys/expression/expressionadvanced.md#discovering-the-interface)
-* Added a note on the Direct mail configuration page about temporary storage of the output file. [Read more](../direct-mail/direct-mail-configuration.md)
-* Added a tip in the journey advanced expression editor section about the condition format guidelines. [Read more](../building-journeys/expression/expressionadvanced.md)
-* Added a caution note in the `inAudience` function section about impacts and best practices when renaming an audience. [Read more](../building-journeys/functions/functioninaudience.md)
-* Added a recommendation about the native keywords usage when using two-way SMS. [Read more](../mobile/mobile-opt-out.md)
-* Updated the journey test page with a note about the need for including an identity namespace in the event used. [Read more](../building-journeys/testing-the-journey.md)
-* Currently, you cannot undelegate subdomains through the [!UICONTROL Journey Optimizer] user interface - you must reach out to your Adobe representative. Steps to undelegate a subdomain are now detailed for [Emails](../configuration/delegate-subdomain.md#undelegate-subdomain), [SMS](../mobile/mobile-subdomains.md#undelegate-subdomain), [Web experiences](../web/web-delegated-subdomains.md#undelegate-subdomain), and [Landing pages](../landing-pages/lp-subdomains.md#undelegate-subdomain).<!--[Read more](../configuration/delegate-subdomain.md#undelegate-subdomain)-->
-* Added clarification about the optional `maxHttpConnections` parameter in the journeys Capping API, including guidance on how to use it alongside throttling configurations for the same endpoint. [Read more](../configuration/throttling.md)
-* In the Decisioning section, added guidance explaining that approved offer items cannot be deleted if they are used in a collection or a decision. Included steps to change their status to "Draft" using the **[!UICONTROL Undo approve]** option. [Read more](../experience-decisioning/items.md#manage)
-* Information on sandboxes have been grouped together into a new "Sandboxes management" section. This new section provides information on how to use and assign sandboxes, and how to use package export and import capabilitie to copy objects such as journeys, content templates, or fragments, across multiple sandboxes. [Read more](../administration/sandboxes.md)
-
-## March 2025 {#mar-2025}
-
-* The page about Audience Qualification events has been updated with new recommendations. [Read more](../building-journeys/audience-qualification-events.md)
-* Custom action troubleshooting capability is now available to all customers (GA). [Read more](../action/troubleshoot-custom-action.md)
-* Data Hygiene is now Data Lifecycle in the product user interface. The documentation has been updated to reflect this change. [Read more](../privacy/data-hygiene.md)
-* The missing Landing Page built-in permissions have been added to the documentation. [Read more](../administration/ootb-permissions.md)
-* A note has been added about scheduling recurring campaigns. [Read more](../campaigns/create-campaign.md)
-* The section about inserting links and enabling tracking in an email message has been updated and reorganized. [Read more](../email/message-tracking.md)
-* The section about personalization capabilities into [!DNL Adobe Journey Optimizer] has been reorganized and improved. [Read more](../personalization/personalize.md)
-* Decision management API to list personalized offers has been updated with a sample to perform pagination if multiple personalized offers are missing from the response. [Read more](../offers/api-reference/offers-api/personalized-offers/offers-list.md)
-* A new page gathering all information regarding the List unsubscribe feature has been created for improved clarity. [Read more](../email/list-unsubscribe.md)
-* The Frequency capping section has been updated with information on how the frequency capping counter is updated for the Decisioning and Batch Decisioning APIs, in addition to the Edge Decisioning API. [Read more](../offers/offer-library/add-constraints.md#frequency-capping)
-
-## February 2025 {#feb-2025}
-
-* The Read Audience activity guardrails have been updated to specify that only one activity can be used in a journey and that it can target only one audience. [Read more](../building-journeys/read-audience.md)
-* Journey guardrails when using Adobe Campaign activities have been updated. [Read more](../start/guardrails.md#ac-g)
-* Steps to create your first journeys have been detailed, and links to the documentation section have been added. [Read more](../building-journeys/journey-gs.md)
-* A new page is now available to detail the journey dashboard and filtering user interface. [Read more](../building-journeys/journey-ui.md)
-* Documentation for **[!UICONTROL Send-Time optimization]** and its related FAQ have been updated, improved and moved to a new dedicated page. [Read more](../building-journeys/send-time-optimization.md)
-* New guardrails have been added for journey events. [Read more](../start/guardrails.md#events-g)
-* The built-in channel actions page has been reorganized. [Read more](../building-journeys/journey-action.md)
-* Guardrails & limitations have been added in the Decisioning and Decision management sections.
-    * [Decisioning guardrails & limitations](../experience-decisioning/decisioning-guardrails.md)
-    * [Decision management guardrails & limitations](../offers/decision-management-guardrails.md)
-* A new section on context data has been added in the Decision management documentation. It provides information on how to leverage context data in the decisioning engine, for example to design a decision rule that requires the current weather to be ≥80 degrees at the time the decision request is made. [Read more](../offers/context-data.md)
-
-## January 2025 {#jan-2025}
-
-* A new section on the **[!UICONTROL Execution address]** option in the email configuration has been added. The primary address is defined at the sandbox level, but the default setting can be overridden for a specific email configuration. [Read more](../email/email-settings.md#execution-address)
-
-* The **Get started with deliverability** page has been updated with the possibility to create IP warmup workflows directly from the user interface. [Read more](../reports/deliverability.md#reputation)
-
-* The **Header parameters** section has been updated to reflect the new labels and changes in the user interface. [Read more](../email/email-settings.md#email-header)
-
-* The **Forward email** section has been updated to specify that all emails sent to the **From email** address are forwarded to the forward email address. If no forward email is specified, these emails are discarded. [Read more](../email/email-settings.md#email-settings)
-
-* The maximum size of contextual attributes passed into an API-triggered campaign request has been updated to 200kb. [Read more](../campaigns/api-triggered-campaigns.md#contextual)
-
-* A new section has been added to the **Manage fragments** page to describe how to add new attributes to a live fragment. The whole page has also been improved. [Read more](../content-management/manage-fragments.md#adding-new-attributes)
-
-* A "Guardrails & limitations" section has been added to the conflict management & prioritizations tools documentation. [Read more](../conflict-prioritization/gs-conflict-prioritization.md)
-
-* A new end-to-end use case has been added to present all the steps needed to use Decisioning in content experiments with the [!DNL Journey Optimizer] code-based experience channel. [Read more](../experience-decisioning/experience-decisioning-uc.md)
-
-* The **Configure email settings** page has been divided into several sub-pages for improved readability, including new standalone pages dedicated to [List unsubscribe](../email/list-unsubscribe.md), [Header parameters](../email/header-parameters.md) and [URL tracking](../email/url-tracking.md).
-
-+++ 2024
-
-## December 2024 {#december-2024}
-
-* A note has been added to help troubleshoot a potential error message when making an API call to enable datasets for personalization using Adobe Experience Platform data. [Read more](../personalization/aep-data-perso.md)
-
-## October 2024 {#oct-2024}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] October '24 release have been detailed in the documentation. [Read more](release-notes.md)
-* All communication channels available in [!DNL Journey Optimizer] are now grouped in a dedicated section of the documentation. [Read more](../channels/gs-channels.md)
-* The **Configure your code-based experience** page has been improved to make the process clearer, including the section explaining what a surface URI is. [Read more](../code-based/code-based-configuration.md)
-* The **Create web channel configuration** page has been updated to clarify the steps when creating a pages matching rule, which also apply to Code-based experience configuration. [Read more](../web/web-configuration.md#web-page-matching-rule)
-* A note about the upcoming time-to-live (TTL) guardrail for system-generated datasets has been added. [Read more](../data/get-started-datasets.md)
-* A new section has been added to describe how to preview your code-based personalized experiences right on your browser or on your mobile devices, using the **Preview on device** option when simulating content in a journey or a campaign. [Read more](../code-based/test-code-based.md#preview-on-device)
-* A new page has been added on how to leverage Custom upload audiences for decisioning. [Read more](../offers/custom-upload-decisioning.md)
-* A new page has been added to introduce the decision capabilities available in [!DNL Journey Optimizer]. [Read more](../experience-decisioning/gs-decision.md)
-* Guardrails and limitations have been added to the Decisioning documentation. [Read more](../experience-decisioning/gs-experience-decisioning.md#guardrails)
-
-## September 2024 {#sept-2024}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] Sept '24 release have been detailed in the documentation. [Read more](release-notes.md)
-* Added a section about journey retry management. [Read more](../building-journeys/read-audience.md#read-audience-retry)
-* The FAQ about Capping/throttling rule for custom actions has been updated to mention the default capping rule. [Read more](../configuration/external-systems.md#faq)
-* The Control access section has been updated with permissions related to AI Assistant Content Generator. [Read more](../administration/high-low-permissions.md#ai-orchestrated-campaign)
-* A video about AI Assistant Content Generator for email generation has been added. [Read more](../content-management/generative-full-content.md#video)
-
-+++
-
-<!--
-## August 2024 {#aug-2024}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] August '24 release have been detailed in the documentation. [Read more](release-notes.md)
-* Performance guardrails for Decision management have been updated to mention Decisioning APIs delivery throughputs with/without Edge Segmentation. [Read more](../start/guardrails.md#decision-management)
-* Journey guardrails have been updated. [Read more](../start/guardrails.md#journeys-guardrails-journeys)
-
-
-## July 2024 {#july-2024}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] July '24 release have been detailed in the documentation. [Read more](release-notes.md)
-* A personalization use case has been added on how to personalize an email with information related health plans and prescriptions. [Read more](../personalization/perso-uc-plan-prescriptions.md)
-
-## June 2024 {#june-2024}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] June '24 release have been detailed in the documentation. [Read more](release-notes.md)
-* A note about the usage of merge policies in journeys has been added on [this page](../building-journeys/journey-properties.md#merge-policies).
-* The page about how to configure a **Wait** activity in a journey has been reorganized and improved. [Read more](../building-journeys/wait-activity.md)
-* A new page has been created to detail journey's properties. [Read more](../building-journeys/journey-properties.md)
-
-## May 2024 {#may-2024}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] May '24 release have been detailed in the documentation. [Read more](release-notes.md)
-* The section on seed lists has been updated regarding recurring journeys. [Read more](../configuration/seed-lists.md#use-seed-list)
-* The setion on external data sources has been updated. [Read more](../datasource/external-data-sources.md#custom-authentication-access-token)
-* The global journey timeout of 30 days has been added to the Guardrail and limitation page. [Read more](../start/guardrails.md#journeys-guardrails-journeys)
-* The section on the Adobe Campaign v7/v8 integration has been updated with information on provisionning. [Read more](../action/acc-action.md#access)
-* The expression editor used to personalize content has been renamed in the documentation to "personalization editor" to clearly differenciate it from the [Journey expression editor](../building-journeys/expression/expressionadvanced.md). [Read more](../personalization/personalization-build-expressions.md)
-
-## April 2024 {#april-2024}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] April '24 release have been detailed in the documentation. [Read more](release-notes.md#apr-2024)
-* Configuration steps for In-app messaging have been detailed. [Read more](../in-app/inapp-configuration.md)
-* Documentation for [Offer decisioning APIs](../offers/api-reference/offer-delivery-api/decisioning-api.md) and [Batch decisioning APIs](../offers/api-reference/offer-delivery-api/batch-decisioning-api.md) have been updated.
-* Information has been added in the Decision management documentation regarding edge and hub regions management when using frequency capping with the Edge Decisioning API. [Read more](../offers/offer-library/add-constraints.md#frequency-capping)
-* Information has been added on identity creation with custom namespaces when working with API-triggered campaigns. [Read more](../campaigns/api-triggered-campaigns.md)
-* Screeshots have been updated to reflect the improved Journey canvas.
-* Naming constraints has been updated in the following page: [Configure a unitary event](../event/about-creating.md), [Configure a business event](../event/about-creating-business.md#gs-business-events), [Configure a custom action](../action/about-custom-action-configuration.md#configuration-steps), [External data sources](../datasource/external-data-sources.md)
-* A note has been added on Send Time Optimization availability. [Read more](../building-journeys/send-time-optimization.md)
-* A new technical use case has been added on how to create a custom action to send data to Experience Platform. [Read more](../building-journeys/custom-action-aep.md)
-
-## March 2024 {#march-2024}
- 
-* A Frequently Asked Questions section has been added to address common questions regarding the use of audience composition and custom upload audiences in Journey Optimizer. [Read more](../audience/about-audiences.md#faq)
-* All new features and improvements coming with [!DNL Journey Optimizer] March '24 release have been detailed in the documentation. [Read more](release-notes.md#mar-2024)
-* The page on profile entrance management has been improved. [Read more](../building-journeys/entry-management.md)
-* Troubleshooting information has been added to the Alerts page. [Read more](../reports/alerts.md#alert-profile-error-rate)
-* Information on the Wait activity has been added to the page on journey reports. [Read more](../reports/sharing-overview.md)
-* For Journeys in test mode, following shortcuts have been disabled:
-    * T: Shortcut to toggle the test mode on or off.
-    * E: Shortcut used to trigger an event in an event-based journey.
-    * P: Shortcut to trigger an event in an audience-based journey for which the Single profile at a time option is turned on.
-    * L: Shortcut designated to display the test logs.
-* The Message frequency rules page has been updated with a new subsection on daily frequency cap, which is available on demand in addition to weekly or monthly capping.
-* The Work with consent policies page has been improved and updated with useful links to the Experience Platform documentation. [Read more](../action/consent.md)
-* A new section has been added to reflect the fact that you can display HTML email content templates as thumbnails with the Grid view mode (Limited Availability). [Read more](../content-management/content-templates.md#template-thumbnails)
-* A new section has been added to the Deliverability page to explain what feedback loops are and how to leverage them. [Read more](../reports/deliverability.md#feedback-loops)
-* A note has been added to the Create personalized offers section to specify that the size of an offer including all its representations cannot exceed 300KB. [Read more](../offers/offer-library/creating-personalized-offers.md#create-offer)
-
-## February 2024 {#feb-2024}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] February '24 release have been detailed in the documentation. [Read more](release-notes.md#feb-2024)
-* The Journey Optimizer + Workfront integration has been added to the integrations page. [Read more](../integrations/ajo-integrations.md)
-* Information has been added on how to personalize offers' representations based on context data. [Read more](../offers/offer-library/add-representations.md#context-data)
-* The guardrails page has ben updated with a note on custom actions which support JSON format only when using request or response payloads. [Read more](../start/guardrails.md#custom-actions-g)
-* Additional information has been added about the basic authentication type in external datasources. [Read more](../datasource/external-data-sources.md)
-* A note has been added to clearly differenciate the [Journey expression editor](../building-journeys/expression/expressionadvanced.md) from the [personalization editor](../personalization/functions/functions.md).
-* The list of functions available in the advanced expression editor has been updated. [Read more](../building-journeys/expression/functions.md)
-* The page on the Split function has been updated. [Read more](../building-journeys/functions/functioninaudience.md)
-* Information has been added regarding the impact of the opt-in or opt-out of push notifications on In-app messages. [Read more](../in-app/create-in-app.md)
-* The Message frequency rules page has been updated to reflect the Duration options available in the user interface (weekly or monthly).
-* The Edit a PTR record section has been updated to clarify the fact that PTR records cannot be created manually and that you need to edit PTR records to assign them new subdomains. [Read more](../configuration/ptr-records.md#edit-ptr-record)
-
-## January 2024 {#jan-2024}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] January '24 release have been detailed in the documentation. [Read more](release-notes.md)
-* A guardrail about the journey size has been added. [Read more](../start/guardrails.md#journeys-guardrails-journeys)
-* Journey timeout management has been detailed [in the following section](../building-journeys/journey-properties.md#global_timeout).
-* Journey Optimizer [documentation home](../../ajo-home.md) page has been redesigned.
-* Recommendations about the Update Profiles activity have been added. [Read more](../building-journeys/update-profiles.md) 
-* Information has been added regarding the behavior of timeouts on event activities in journeys. When no event is received during the specified timeout period, individuals will continue the journey if no timeout path is defined. [Read more](../building-journeys/general-events.md#events-specific-time)
-* In-app channel configuration prerequisites have been updated with a note about the usage of a custom Dataset preference merge policy. [Read more](../in-app/inapp-configuration.md)
-* More details have been added about how to manipulate collections in a custom action response. [Read more](../action/action-response.md#exp-syntax).
-* A link to the [Schema Dictionary for Adobe Journey Optimizer](https://experienceleague.adobe.com/tools/ajo-schemas/schema-dictionary.html) has been added to the home page.
-* An outdated reference to the AJO Message resource has been removed from the list of resources available in the Audit Log. When an update is done on a message in a journey, a **Journey** log is created. [Read more](../privacy/audit-logs.md)
-* Additional recommendations have been added about the usage of the **Read Audience** activity. [Read more](../building-journeys/read-audience.md#must-read)
-* The Get started with Adobe Experience Platform audiences page has been improved with a list of audience generation methods. [Read more](../audience/about-audiences.md)
-* Best practices have been added when choosing an endpoint to target using a custom action. [Read more](../action/about-custom-action-configuration.md)
-* An note has been added to notify users that events cannot be fired from external systems using an API. [Read more](../building-journeys/testing-the-journey.md#important_notes)
-* Information on the **currentActionField** function has been added to the list of [collection management functions](../building-journeys/expression/collection-management-functions.md). An expression sample leveraging the function has been added in the [Use API call reponses in custom actions](../action/action-response.md) page.
-* Update custom authentication doc regarding cache duration. [Read more] (../datasource/external-data-sources.md)
-* Support of `<listObject>` has been modified in multiple functions.
-* Update the **duration** parameter in the `toString` function. [Read more](../building-journeys/functions/conversion-functions.md#toString)
-* For some external data sources use-cases, usage of custom actions is recommended.
-* Event field syntax has been updated. The following syntax is deprecated `@(my_event.myfield}` and replaced by `@event{my_event.myfield}`. [Read more](../building-journeys/expression/field-references.md)
-
-+++ 2023
-
-## November 2023 {#nov-2023}
-
-* The guardrail that limits all custom actions has been changed from 150,000 calls over 30 seconds to 300,000 calls over one minute. In addition, the default capping no longer applies to each endpoint. It is now performed per host and per sandbox. For example, on a sandbox, if you have two endpoints with the same host (eg: `https://www.adobe.com/endpoint1` and `https://www.adobe.com/endpoint2`), the capping will apply for all endpoints under the adobe.com host. "endpoint1" and "endpoint2" will share the same capping configuration and having one endpoint reach the limit will have an impact on the other endpoint. [Read more](../action/about-custom-action-configuration.md)
-* A new status for email campaigns has been added to the list of campaigns' statuses. [Read more](../campaigns/manage-campaigns.md#modify-an-action-campaign)
-* The Get started with Adobe Experience Platform audiences section has been updated to reflect the audience evaluation methods available and how to select them. [Read more](../audience/about-audiences.md#evaluation-method-in-journey-optimizer)
-* A new subsection has been added to specify which events should be avoided when building your audience if you are using the streaming segmentation evaluation method. [Read more](../audience/about-audiences.md#streaming-segmentation-events-guardrails)
-
-## October 2023 {#oct-2023}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] October '23 release have been detailed in the documentation. [Read more](release-notes.md)
-* Added GIFs to illustrate some key capabilities, such as: [Content templates](../content-management/content-templates.md), [Fragments](../content-management/fragments.md), [Computed attributes](../audience/computed-attributes.md), [Direct mail](../direct-mail/get-started-direct-mail.md), [Tags](../start/search-filter-categorize.md#tags), [Decision management optimization models](../offers/ranking/personalized-optimization-model.md), [API-triggered campaigns](../campaigns/api-triggered-campaigns.md), and [Content experiment](../content-management/content-experiment.md).
-* The Schema creation process has been updated to reflect latest updates in the user interface, coming with Adobe Experience Platform changes. [Read more](../audience/creating-test-profiles.md) 
-* Decision management guardrails have been added to the Guardrails and limitations page. [Read more](../start/guardrails.md#decision-management)
-* The Header parameters section has been updated to reflect how out-of-office notifications and challenge responses are handled (they are received on the **[!UICONTROL Error email]**). [Read more](../email/email-settings.md#email-header)
-* A new section on how to preview and test your content has been created. [Read more](../content-management/preview-test.md)
-* The Implement single-page applications page has been moved to the Adobe Experience Paltform Web SDK documentation. [Read more](https://experienceleague.adobe.com/docs/experience-platform/edge/personalization/ajo/web-spa-implementation.html){target="_blank"}
-* The Capping section has been updated to reflect the label changes relating to offer capping in the Decision management interface. [Read more](../offers/offer-library/add-constraints.md#capping)
-* The Add dynamic content into emails has been updated with details on how to delete a variant. [Read more](../personalization/dynamic-content.md#emails)
-* The example for capping & throttling configurations has been updated. [Read more](../configuration/external-systems.md)
-* The limitation regarding scalar arrays has been removed from the external data source section. [Read more](../datasource/external-data-sources.md)
-* The multi-channel journey use case has been updated. [Read more](../building-journeys/journeys-uc.md)
-* The Journey Optimizer documentation set has been updated to reflect the new Experience Platform schema creation process. 
-
-## September 2023 {#september-2023}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] September '23 release have been detailed in the documentation. [Read more](release-notes.md)
-* A new page has been added with scaling best practices and real-time stitching guidance. [Read more](../start/best-practices.md)
-* A Frequently-Asked-Questions section has been added for Send-Time Optimization. [Read more](../building-journeys/send-time-optimization.md#faq-send-time)
-* A note has been added for the audience qualification activity. It may take up to 10 minutes to be active and listen to profiles entering or exiting the audience. [Read more](../building-journeys/audience-qualification-events.md#batch-speed-segment-qualification)
-* A list of limitations to be aware of when creating decision rules has been added to the Decision management documentation. [Read more](../offers/offer-library/creating-decision-rules.md)
-* Links to access control documentation have been updated. [Read more](../administration/permissions.md)
-* In-app channel prerequisites have been updated with Adobe Experience Platform Data Collection details. [Read more](../in-app/inapp-configuration.md)
-* Some expressions presented in ranking formula examples have been updated to avoid validation errors. [Read more](../offers/ranking/create-ranking-formulas.md#ranking-formula-examples)
-* A warning has been added to the Define decision scopes section to specify that if AI model is used in an evaluation criteria group, all the evaluation criteria in that group must use the AI ranking method, with the same specific AI model. Moreover, only one evaluation criteria group can use AI model. [Read more](../offers/offer-activities/create-offer-activities.md#add-decision-scopes)
-
-## August 2023 {#august-2023}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] August '23 release have been detailed in the documentation. [Read more](release-notes.md)
-* The note about **authentication cache management** in journey has been updated to detail that the token is not shared between different journeys. [Read more](../datasource/external-data-sources.md#custom-authentication-mode)
-* The page about journey **entry management** has been updated to clarify behavior. [Read more](../building-journeys/entry-management.md)
-* Offer decisioning **export datasets** are now enabled by default. The note about the previous behavior has been removed.  [Read more](../offers/export-catalog/get-started-export.md)
-* Various **campaign report metrics** have been renamed, in both Live and Global reports. [Read more](../reports/campaign-live-report.md)
-* A new section has been added on content experiment prerequisites for the web channel. [Read more](../web/web-prerequisites.md#experiment-prerequisites)
-* A warning has been added on the **Work with content templates** page to indicate that currently tracking is not supported when testing email content templates. To test tracking, you must use the content template in an email and send a proof. [Read more](../content-management/content-templates.md#content-templates)
-* Several warnings have been added in the **Create and publish landing pages** section to specify that you cannot access your landing page by simply copy-pasting into a web browser the URL defined when creating the page, even if published. Instead you can test it using the preview function. [Read more](../landing-pages/create-lp.md)
-* A new section has been added on how to **manage consent** for the direct mail channel. [Read more](../direct-mail/test-send-direct-mail.md)
-
-## July 2023 {#july-2023}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] July '23 release have been detailed in the documentation. [Read more](release-notes.md)
-* The wait activity documentation page has been improved with additional information and best practices related to the global timeout and reentrance usage. [Read more](../building-journeys/wait-activity.md)
-* The page on entry management has been improved. [Read more](../building-journeys/entry-management.md)
-* Additional information has been added about the throttling rate in the Read audience activity documentation. [Read more](../building-journeys/read-audience.md)
-* Additional information has been added about retries. [Read more](../start/guardrails.md#general-actions-g)
-* The **Implement personalization consent** section has been updated to describe how to manually enforce personalization consent in campaigns: you can use the segment rule builder to create an audience containing opt-out profiles or add a split activity to a composition workflow. [Read more](../privacy/opt-out.md#opt-out-expression-editor)
-
-## June 2023 {#june-2023}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] June '23 release have been detailed in the documentation. [Read more](release-notes.md)
-* Information has been added about the discard rate ratio in the Journeys overview screen. [Read more](../building-journeys/journey-gs.md#journey-access)
-* A note has been added with the steps to follow if you modify your schema with new enumeration values after creating an event [Read more](../event/about-creating.md)
-* A recommendation has been added to use journeyVersionID instead of journeyVersionName when querying journeys. [Read more](../reports/sharing-common-fields.md#journeyversionid-field)
-* Additional examples on the evaluation criteria order have been added to the **Create decisions** section to illustrate cases where multiple criteria and multiple decision scopes are used. [Read more](../offers/offer-activities/create-offer-activities.md#evaluation-criteria-order)
-* Decision management documentation has been clarified with a note specifying that the use of Object Level Access Control is not available for dynamic collections. [Read more](../offers/offer-library/creating-collections.md)
-
-## May 2023 {#may-2023}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] May '23 release have been detailed in the documentation. [Read more](release-notes.md)
-* A new page has been added to describe how to set up the subdomain that will be used to publish content coming from the Adobe Experience Manager Assets Essentials in your web experiences. [Read more](../web/web-delegated-subdomains.md)
-* A new subsection has been added to explain how to add personalized tracking parameters to URLs in the Email Designer. [Read more](../email/message-tracking.md#url-tracking)
-* A new section has been added to describe how to ensure that the choice of your customers who opt out from having their profile data used for personalization is honored. [Read more](../privacy/opt-out.md#opt-out-personalization)
-* A note has been added about using special international characters in URLs included in email contents. [Read more](../email/message-tracking.md#insert-links)
-* The permission needed to test and publish landing pages has been added. [Read more](../landing-pages/create-lp.md)
-* A note has been added about the Adobe Experience Platform endpoints needed to have your custom events accounted for in Decision management frequency capping. [Read more](../offers/data-collection/schema-requirement.md#track-custom-events)
-
-## April 2023 {#apr-2023}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] April '23 release have been detailed in the documentation. [Read more](release-notes.md)
-* A note has been added to specify that built-in actions cannot be removed. [Read more](../start/guardrails.md#custom-actions-g)
-* Information has been added on serviceEvents as well as a query example to check the details of a serviceEvent. [Read more](../reports/query-examples.md#common-queries) 
-* A note has been added to specify that you cannot perform queries on time series. [Read more](../building-journeys/conditions.md)
-* Adobe Experience Manager Assets Essentials and Adobe Stock have been added to the multi-solution integration page. [Read more](../integrations/ajo-integrations.md)
-* The warning on multi-level email subdomains not being allowed has been removed as they are now supported. [Read more](../configuration/delegate-subdomain.md)
-* A note has been added to specify that, if changes are made to an offer decision which is being used in a journey's message, you need to unpublish the journey and republish it. [Read more](../building-journeys/publish-journey.md)
-* Explanation on how to make sure events are correctly accounted for in the capping counter has been clarified in the Decision management **Capping event** section. [Read more](../offers/offer-library/add-constraints.md#capping-event)
-* A new section has been added to the **Change execution addresses** page. It specifies that it is possible to override the execution field set globally in the journey advanced parameters, but the email address override should only be used for specific use cases. Most of the time, the value defined as the primary address in the **Execution fields** is the one that should be used. [Read more](../configuration/primary-email-addresses.md#override-execution-address-journey)
-* The **URL tracking** section now provides the list and description of all contextual attributes that can be set for URL tracking in an email channel configuration. [Read more](../email/email-settings.md#url-tracking)
-
-## March 2023 {#march-2023}
-
-* The Journey Optimizer schema dictionary is now available. You will find the complete list of fields and attributes for each schema.  [Read more](https://experienceleague.adobe.com/tools/ajo-schemas/schema-dictionary.html)
-* All new features and improvements coming with [!DNL Journey Optimizer] March '23 release have been detailed in the documentation. [Read more](release-notes.md)
-* Added a step to enable Adobe Analytics events in your journeys. [Read more](../event/about-analytics.md)
-* A new section has been created in the Decision management guide on how to collect offer decisioning feedback in Adobe Experience Platform, including which offers are displayed and how users interact with them. [Read more](../offers/data-collection/data-collection.md)
-* A new subsection has been added to the **Create decision** section to explain the difference between evaluating criteria in a sequential order or at the same time. [Read more](../offers/offer-activities/create-offer-activities.md#evaluation-criteria-order)
-* A guardrail has been added for read audience journeys with incremental read. You cannot create a new version, you need to duplicate the journey. [Read more](../start/guardrails.md#journey-versions-g)
-* The use case on how to limit throughput put has been updated with information on throttling capabilities. [Read more](../building-journeys/limit-throughput.md)
-* A note has been added to specify that scalar arrays are not supported in response payload definition. [Read more](../datasource/external-data-sources.md)
-* The section on profile cap conditions has been updated. [Read more](../building-journeys/conditions.md#profile_cap)
-
-## February 2023 {#feb-2023}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] Feb '23 release have been detailed in the documentation. [Read more](release-notes.md)
-* Information has been added about the canvas toolbar. [Read more](../building-journeys/using-the-journey-designer.md#gs-journey-design)
-* Information has been added to state that internal Adobe addresses are not allowed in URLs and APIs. [Read more](../start/guardrails.md)
-* A note has been added in the API-triggered campaigns documentation to specify that contextual attributes passed into the request cannot exceed 50kb. [Read more](../campaigns/api-triggered-campaigns.md#contextual)
-* Information was added on how opt-out information is stored in the **Consent Service Dataset** after recipients are unsubscribed through a landing page. [Read more](../landing-pages/lp-use-cases.md#configure-opt-out)
-
-## January 2023 {#jan-2023}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] Jan '23 release have been detailed in the documentation. [Read more](release-notes.md)
-* Information has been added on custom authentication endpoints in the capping documentation. [Read more](../configuration/external-systems.md)
-* A new custom authentication example has been added in the external datasources section. [Read more](../datasource/external-data-sources.md#custom-authentication-mode)
-* A note has been added about Data Collection Core Service (DCCS) for event-triggered journeys. [Read more](../start/guardrails.md#events-g)
-* A note on identity namespace retrieval has been added in the [Read audience](../building-journeys/read-audience.md), [Audience qualification](../building-journeys/audience-qualification-events.md) and [Event creation](../event/about-creating.md) sections.
-* Accessibility features in [!DNL Journey Optimizer] are now grouped in a dedicated page. [Read more](../start/accessibility.md)
-* The examples have been updated in the Operators section of the advanced expression editor documentation. [Read more](../building-journeys/expression/operators.md)
-* A note has been added about the limitation on lookup with array of objects. [Read more](../event/experience-event-schema.md#relationships_limitations)
-* Added a new page about data management in [!DNL Journey Optimizer]. [Read more](../data/gs-data.md)
-* Added a table listing all codes that can be returned in the response when delivering offers using the Decisioning API. [Read more](../offers/api-reference/offer-delivery-api/decisioning-api.md)
-
-+++
-
-+++ 2022
-
-## December 2022 {#december-2022}
-
-* The Messages guide has been reorganized and split into dedicated guides for each channel:
-
-    * [Email channel](../email/get-started-email.md)
-    * [Push notification channel](../../rp_landing_pages/push-landing-page.md)
-    * [SMS channel](../mobile/get-started-mobile.md)
-
-* The Configuration guide has been reorganized for improved readability. [Read more](../configuration/get-started-configuration.md)
-
-## November 2022 {#november-2022}
-
-* Added a new page about Journey Optimizer integrations. [Read more](../integrations/ajo-integrations.md)
-* Added a recommendation about the length of mirror pages URLs. [Read more](../email/message-tracking.md)
-* A new subsection in the email settings configuration has been added on the reply to email address, including recommendations to ensure proper reply management. [Read more](../email/email-settings.md#send-to-suppressed-email-addresses)
-* Added a section on how to modify the content of a message in a live journey. [Read more](../building-journeys/journey-action.md#update-live-content)
-
-## October 2022 {#october-2022}
-
-* Added a journey use case on how to limit throughput using External Data Sources and Custom Actions. [Read more](../building-journeys/limit-throughput.md)
-* The journey use case section has been reorganized into two categories: [Business use cases](../building-journeys/journeys-uc.md) and [Technical use cases](../building-journeys/collections.md).
-* The **Entity Dataset** section has been updated with more details. [Read more](../data/datasets-query-examples.md#entity-dataset)
-* The opt-out management and consent policies sections have been reorganized. [Read more](../privacy/opt-out.md)
-* The section on advanced parameters in journey messages has been clarified and now specifies that email address override should only be used for specific use cases. Most of the time, the value defined as the primary address in the **Execution fields** is the one that should be used. 
-* Added a note to the **Configure landing page subdomains** section to specify that capital letters are not allowed in landing page subdomains. [Read more](../landing-pages/lp-subdomains.md)
-
-## September 2022 {#september-2022}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] September '22 release have been detailed in the documentation. [Read more](release-notes.md)
-* Added a best practice related to the use of wait activities in recurring read audience journeys. [Read more](../building-journeys/read-audience.md#configuring-segment-trigger-activity)
-* Added new step event query examples as well as information on the difference between id, instanceid and profileid. [Read more](../reports/query-examples.md).
-* Updated the pages related to the [toDateOnly](../building-journeys/functions/conversion-functions.md#toDateOnly) and [toString](../building-journeys/functions/conversion-functions.md#toString) functions.
-* Added details on the time condition parameters. [Read more](../building-journeys/conditions.md#time_condition)
-* Added information on built-in datasets. [Read more](../data/get-started-datasets.md#access-datasets)
-* The Global report and Live report sections have been improved and reorganized. [Read more](../reports/report-gs-cja.md)
-* A list of every reporting metric available in Adobe Journey Optimizer has been added.
-[Read more](../reports/report-gs-cja.md#email-and-sms-metrics)
-* The BCC email section has been moved to the new Support for archiving page. [Read more](../configuration/archiving-support.md)
-
-## August 2022 {#august-2022}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] August '22 release have been detailed in the documentation. [Read more](release-notes.md)
-* The Frequency rules section has been updated to reflect the new in-line messaging flow.
-* A video showing how to configure subscriptions and create landing pages is now referenced in the Get started with landing pages section. [Read more](../landing-pages/get-started-lp.md#video)
-* A limitation has been added for journeys using Read Audience activities. [Read more](../building-journeys/read-audience.md)
-* The expression editor operators page has been improved. [Read more](../building-journeys/expression/operators.md)
-* A section on how to schedule a campaign has been added. [Read more](../campaigns/create-campaign.md)
-* General syntax rules section for expression editor has been updated to take into account the new rule regarding the backslash symbol escaping in literal functions. The existing published messages are not impacted by this change. Only the new or draft messages must be updated. [Read more](../personalization/personalization-syntax.md#general-rules)
-
-## July 2022 {#july-2022}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] July '22 release have been detailed in the documentation. [Read more](release-notes.md)
-* The **Set up channel configurations** section has been clarified and updated with links to the page describing how to configure the SMS channel. [Read more](../configuration/channel-surfaces.md#create-channel-surface)
-* In the journey properties, the **Profile Time zone** option is now disabled by default. [Read more](../building-journeys/timezone-management.md#timezone-from-profiles)
-* In the **Wait** activity, the **Fixed date** option is no longer available. [Read more](../building-journeys/wait-activity.md)
-* Added more information on the **Incremental read** option in the **Read audience** activity. [Read more](../building-journeys/read-audience.md#configuring-segment-trigger-activity)
-* Added recommendations on the **Profile cap** condition type. [Read more](../building-journeys/conditions.md#profile_cap)
-* Added a limitation on business events. [Read more](../start/guardrails.md#events-g)
-
-## June 2022 {#june-2022}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] June '22 release have been detailed in the documentation. [Read more](release-notes.md)
-* A new section about Privacy requests has been added to the documentation. [Read more](../privacy/requests.md)
-* A new section about Audit logs on resources has been added to the documentation. [Read more](../privacy/audit-logs.md)
-* A new section about how to add HTML or JSON content coming from Adobe Experience Cloud Asset library to an offer representation has been added to the documentation. [Read more](../offers/offer-library/add-representations.md#html-json)
-* Added a new page on journey lifecyle. [Read more](../building-journeys/journey.md) 
-* Updated the Wait activity page. [Read more](../building-journeys/wait-activity.md)
-* Added the list of Adobe Journey Optimizer datasets with query examples. [Read more](../data/datasets-query-examples.md)
-* The Allowed list page has been moved to the Configuration section. [Read more](../configuration/allow-list.md)
-* The Suppression list page has been updated to clarify some information, including the fact that all ASCII characters comprised between 32 and 126 are allowed in the reason for suppression field. [Read more](../configuration/manage-suppression-list.md)
-* The link to guardrails and static limits for Decision management has been added. [Read more](../start/guardrails.md)
-* Send-Time Optimization is now available for all customers. The beta mention has been removed. [Read more](../building-journeys/send-time-optimization.md)
-* The Batch Decisioning API has been added to the list of available APIs to delivery personalized offers. [Read more](../offers/api-reference/offer-delivery-api/start-offer-delivery-apis.md)
-
-## May 2022 {#may-2022}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] May '22 release have been detailed in the documentation. [Read more](release-notes.md)
-* New query examples related to [audience qualification](../reports/query-examples.md#segment-qualification-queries) and [events](../reports/query-examples.md#event-based-queries) have been added.
-* The email design section now mentions new built-in templates available to start content with. Related screenshots have been updated. [Read more](../email/get-started-email-design.md)
-* Links to key resources have been updated in Journey Optimizer documentation home page.
-* Screenshots for landing page and subscription reporting have been updated. [Read more](../reports/live-report.md)
-* A note has been added stating that the Delete method is not supported in custom actions. [Read more](../action/about-custom-action-configuration.md)
-* Links to how-to videos have been updated.
-* The [Email configuration](../configuration/about-subdomain-delegation.md), [Message presets](../configuration/channel-surfaces.md) and [Configure landing pages](../landing-pages/lp-subdomains.md) sections have been reorganized for improved readability.
-* The URL tracking section has been updated and improved with examples. [Read more](../email/email-settings.md#url-tracking)
-* A new subsection on setting up a forward email address has been added. Note that you cannot do it through the user interface. [Read more](../email/email-settings.md#email-settings)
-
-## April 2022 {#april-2022}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] April '22 release have been detailed in the documentation. [Read more](release-notes.md)
-* The **reactions** event documentation page has been updated. [Read more](../building-journeys/reaction-events.md)
-* Videos for Decision management capabilities have been updated to reflect Journey Optimizer user interface. [Read more](../offers/get-started/starting-offer-decisioning.md)
-* The **Get Started with Datasets** section has been improved to detail how to access and create datasets. [Read more](../data/get-started-datasets.md)
-* Links to help guides and product release notes have been added to the **Adobe Journey Optimizer Documentation** home page. [Read more](https://experienceleague.adobe.com/docs/journey-optimizer.html)
-* The **Create message presets** section now specifies that you cannot proceed with preset creation while the selected IP pool is under edition (**[!UICONTROL Processing]** status) and has never been associated with the selected subdomain. [Read more](../configuration/channel-surfaces.md#subdomains-and-ip-pools)
-* The message presets **URL tracking** section has been updated to reflect minor changes in the user interface. [Read more](../configuration/channel-surfaces.md#url-tracking)
-
-## March 2022 {#march-2022}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] March '22 release have been detailed in the documentation. [Read more](release-notes.md)
-* A new page on getting started with AI models has been added to the **Offer decisioning** section, including a thorough description of the [auto-optimization model](../offers/ranking/auto-optimization-model.md), the algorithm it uses and more technical details. [Read more](../offers/ranking/ai-models.md)
-* The test profile creation page has been moved to the  **Audience, profiles and identity** section. [Read more](../audience/creating-test-profiles.md)
-* Added an example on how to add an expression as a default value in the expression editor. [Read more](../building-journeys/expression/field-references.md#default-value)
-* The **Create personalized offers** section has been reorganized for improved readability. [Read more](../offers/offer-library/creating-personalized-offers.md)
-* A new section has been added to describe the impacts that changing an offer's start and/or end dates may have on this offer's frequency capping. [Read more](../offers/offer-library/add-constraints.md#capping-change-date)
-* The **Change the primary email addresses** section has been updated to reflect the user interface changes. [Read more](../configuration/primary-email-addresses.md)
-
-## February 2022 {#feb-2022}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] Feb '22 release have been detailed in the documentation. [Read more](release-notes.md)
-* The [replace](../building-journeys/functions/string-functions.md#replace) and [replaceAll](../building-journeys/functions/string-functions.md#replaceAll) function documentation pages have been updated with additional information and examples regarding the target parameter.
-* Best practices have been added to the [Operators](../building-journeys/expression/operators.md#important-notes) page.
-
-## January 2022 {#january-2022}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] Jan '22 release have been detailed in the documentation. [Read more](release-notes.md)
-* The **Offer decisioning AI rankings** section has been updated with a more detailed description of the auto-optimization model. [Read more](../offers/ranking/auto-optimization-model.md)
-* A new section on the schema requirements needed to be able to send in event types when using an AI model has been added. [Read more](../offers/data-collection/schema-requirement.md)
-* The section related to [!DNL Journey Optimizer] personalization capabilities has been reorganized for better readability. [Read more](../personalization/personalize.md)
-* The **Create message presets** section has been divided into several sections for improved clarity. [Read more](../configuration/channel-surfaces.md#create-channel-surface)
-* The **Opt-out management** section has been clarified and slightly reorganized. [Read more](../privacy/opt-out.md#opt-out-decision-management)
-* The **Insert links** section has been updated to reflect the recent user interface changes. [Read more](../email/message-tracking.md#insert-links)
-
-+++
-
-+++ 2021
-
-## November 2021 {#november-2021}
-
-* A full description of the **advanced expression editor** used in journeys is now available. [Read more](../building-journeys/expression/expressionadvanced.md)
-* A new section about **CNAME subdomain delegation method** has been added. [Read more](../configuration/delegate-subdomain.md#cname-subdomain-setup)
-
-## October 2021 {#october-2021}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] Oct '21 release have been detailed in the documentation. [Read more](release-notes.md)
-* Added **Date time function** list. [Read more](../personalization/functions/dates.md)
-* New **Get Started sections per user persona**. Take your own path to get to your goals faster! [Read more](../start/quick-start.md)
-* New **Edit a message preset** section. [Read more](../configuration/channel-surfaces.md#edit-channel-surface)
-* New **Edit a PTR record** section. [Read more](../configuration/ptr-records.md#edit-ptr-record)
-* New **Deactivate a message preset** section. [Read more](../configuration/channel-surfaces.md#edit-channel-surface)
-* New limitations added to the **Decision Management API developer guide** on offer constraints not supported with the mobile [!DNL Experience Edge] workflows. [Read more](../offers/api-reference/offers-api/personalized-offers/create.md#limitations)
-* New **Create simulations** section. [Read more](../offers/offer-activities/simulation.md)
-* Updated **Add decision scopes** section. [Read more](../offers/offer-activities/create-offer-activities.md#add-decision-scopes)
-* Updated **Define content for your representations** section, including a new [subsection](../offers/offer-library/creating-personalized-offers.md#custom-text) on how to define and personalize custom text. [Read more](../offers/offer-library/creating-personalized-offers.md#content)
-
-## September 2021 {#september-2021}
-
-* The following function pages have been updated: [sethours](../building-journeys/functions/date-functions.md#setHours), [getListItem](../building-journeys/functions/list-functions.md#getListItem), [inSegment](../building-journeys/functions/functioninaudience.md)
-
-* The following functions have been added: [filter](../building-journeys/functions/list-functions.md#filter), [intersect](../building-journeys/functions/list-functions.md#intersect), [toDateOnly](../building-journeys/functions/conversion-functions.md#toDateOnly)
-
-* The dateOnly date type has been added in the expression editor documentation. [Read more](../building-journeys/expression/data-types.md)
-
-* Added details on custom action cache duration. [Read more](../datasource/external-data-sources.md#custom-authentication-mode)
-
-* Added information on custom action default ports. [Read more](../action/about-custom-action-configuration.md#url-configuration)
-
-* Added information on multiple business event use cases. [Read more](../event/about-creating-business.md#multiple-business-events)
-
-* Added commonly used examples to query Journey Step Events in Data Lake. [Read more](../reports/query-examples.md)
-
-* Added a new **Limitations** page. [Read more](../start/guardrails.md)
-
-* Improved the **Quick start** page with steps for different personas. [Read more](../start/quick-start.md)
-
-* Now all the Decision management features described in the dedicated section also apply to the Adobe Experience Platform users leveraging the Offer Decisioning application. [Read more](../offers/get-started/starting-offer-decisioning.md)
-
-* Added a subsection to clarify the differences between using audiences versus decision rules when applying a constraint to restrict the selection of offers for a given placement. [Read more](../offers/offer-activities/create-offer-activities.md#decision-list)
-
-* Added specific ranking formula examples to illustrate some real-life use cases. [Read more](../offers/ranking/create-ranking-formulas.md#ranking-formula-examples)
-
-* Added a subsection on how to edit IP pools. [Read more](../configuration/ip-pools.md#edit-ip-pool)
-
-## August 2021 {#august-2021}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] August '21 release have been detailed in the documentation. [Read more](release-notes.md)
-* Updated Decision management permissions. [Read more](../administration/ootb-product-profiles.md)
-* Updated Email Designer screenshots with latest UI.
-* Updated the configuration procedure for custom actions with dynamic URL paths and dynamic headers. [Read more](../action/about-custom-action-configuration.md#url-configuration)
-* Added a section about accessibility features and shortcuts. [Read more](../start/user-interface.md#accessibility)
-* Added a section about audience evaluation methods. [Read more](../audience/about-audiences.md#evaluation-method-in-journey-optimizer)
-* Added notes to the Suppression list, Allowed list and Email global/live report sections to specify that profiles with Suppressed and Not allowed statuses are excluded from the Email report Sent metrics. [Read more](../reports/report-gs-cja.md)
-* Added a new section to describe how to retrieve email addresses or domains that were excluded from a sending because they were not on the allowed list. [Read more](../configuration/allow-list.md#reporting)
-* Updated the Enable the allow list section. [Learn more](../configuration/allow-list.md#enable-allow-list)
-* Updated the Monitor message presets section with the possible preset creation failure reasons and details on such errors. [Read more](../configuration/channel-surfaces.md#monitor-channel-surfaces)
-* Updated and renamed the Retry time period section to reflect the fact that you can now adjust the email retry setting in the message presets. [Read more](../configuration/retries.md#retry-duration)
-* Updated the Delegate a subdomain section with more detailed information on the validation process performed by Adobe. [Read more](../configuration/delegate-subdomain.md#subdomain-validation)
-* Added a section to describe how to manually add email addresses and domains to the suppression list. [Read more](../configuration/manage-suppression-list.md#add-addresses-and-domains)
-* Updated the [Access the suppression list](../configuration/manage-suppression-list.md#access-suppression-list) section and [Retries](../configuration/retries.md) sections to reflect the new user interface.
-* The new flow to add and configure representations when creating an offer has been documented. [Read more](../offers/offer-library/creating-personalized-offers.md#representations)
-
-## July 2021 {#july-2021}
-
-* All new features and improvements coming with [!DNL Journey Optimizer] July '21 release have been detailed in the documentation. [Read more](release-notes.md)
-* Added direct links to Experience Platform services documentation in [!DNL Journey Optimizer] home page and table of contents
-* New landing pages for Experience Platform services available in [!DNL Journey Optimizer] 
-* Added links to [!DNL Journey Optimizer] product description in the home page
-* Added tutorial videos in multiple pages
-* Optimized home page imagery
-* Moved, improved and renamed 'Message tracking' section to 'Add links and track messages'. [Read more](../email/message-tracking.md)
-* Added a subsection on mirror pages. [Read more](../email/message-tracking.md#mirror-page)
-* Renamed 'offer activities' as 'decisions' and 'decisions' as 'decision scopes' in documentation and screens. [Read more](../offers/get-started/starting-offer-decisioning.md)
-* New use case: [personalize a message with helper functions](../personalization/personalization-use-case-helper-functions.md)
-* Updated the Read audience documentation to reflect materialized segment impacts. [Read more](../building-journeys/read-audience.md)
-* Updated the Journey limitations. [Read more](../start/guardrails.md)
-* Updated the Configure offers selection in decisions section. [Read more](../offers/offer-activities/configure-offer-selection.md)
-* Added a warning to mention that event-based offers are not currently supported. [Read more](../offers/offer-library/creating-personalized-offers.md#eligibility)
-* Documented the Decision management new **[!UICONTROL Overview]** tab. [Read more](../offers/get-started/user-interface.md#overview)
-* Added new sections to describe the actions available from the offer and decision lists: [Offer list](../offers/offer-library/creating-personalized-offers.md#offer-list) and [Decision list](../offers/offer-activities/create-offer-activities.md#decision-list).
-
-+++
--->

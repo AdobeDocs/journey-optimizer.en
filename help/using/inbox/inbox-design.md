@@ -6,6 +6,25 @@ topic: Content Management
 role: User
 level: Beginner
 exl-id: 0ab71b21-0085-4a93-b319-3c960bd8f7dd
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
+feature_v2:
+  - id: d0a62d3c-b79e-47e4-929e-40ef3cffa037
+    internal-label: Communication channels
+  - id: dc22c819-3f29-4e91-8b7d-5c6719831141
+    internal-label: Content management
+subfeature_v2:
+  - id: bd995268-c4fc-41c8-8f09-eb370effe46e
+    internal-label: Inbox channel
+  - id: bc543dba-f0db-4234-b5da-877a5c1664e2
+    internal-label: Content cards
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
 ---
 # Design an Inbox {#inbox-design}
 
@@ -29,7 +48,7 @@ For the complete procedure to create an inbox campaign, refer to [Create an Inbo
 
    * **[!UICONTROL Carousel layout]**: shows cards in a horizontal carousel so profiles can swipe or move sideways through highlights without leaving the inbox surface.
    
-    ![](assets/inbox-design-1.png)
+    ![Inbox layout options in the Inbox settings pane](assets/inbox-design-1.png)
 
 1. Specify the inbox **capacity**, the maximum number of content cards the inbox is configured to hold.
 
@@ -41,7 +60,7 @@ For the complete procedure to create an inbox campaign, refer to [Create an Inbo
 
    * **[!UICONTROL Placement]**: Use the drop-down to choose where the unread icon appears to align with your layout.
 
-    ![](assets/inbox-design-2.png)
+    ![Unread settings section in the Inbox settings pane](assets/inbox-design-2.png)
 
 1. Under **[!UICONTROL Empty state]**, configure what profiles see when there are no messages to display:
 
@@ -51,17 +70,19 @@ For the complete procedure to create an inbox campaign, refer to [Create an Inbo
 
    * **[!UICONTROL Dark image URL]**: Optional image tuned for dark mode so the empty state looks correct without low contrast or harsh edges.
 
-    ![](assets/inbox-design-3.png)
+    ![Empty state settings section in the Inbox settings pane](assets/inbox-design-3.png)
 
 1. Click the ![rail icon](assets/do-not-localize/Smock_Rail_18_N.svg) to open the preview panel and review how the empty inbox appears.
 
-    ![](assets/inbox-design-3.png)
+    ![Empty state preview button above the inbox preview](assets/inbox-design-5.png)
 
 1. In the **[!UICONTROL Data]** section, click **[!UICONTROL Add meta]** to add custom key/value pairs to the payload.
 
-1. Click the ![](assets/do-not-localize/Smock_StarOutline_18_N.svg) icon to open a dark mode preview of the inbox and confirm your dark theme colors and images.
+1. Click the ![Dark mode preview](assets/do-not-localize/Smock_StarOutline_18_N.svg) icon to open a dark mode preview of the inbox and confirm your dark theme colors and images.
 
-    ![](assets/inbox-design-4.png)
+    ![Dark mode preview button above the inbox preview](assets/inbox-design-4.png)
 
-When you are ready, review your settings and activate the inbox. After activation, you can use it with [Content cards](../content-card/create-content-card.md).
+When you are ready, review your settings and activate the campaign. After activation, you can use it with [Content cards](../content-card/create-content-card.md).
+
+{{$include /help/_includes/do-not-localize/inbox/ai-augmented-inbox-design.md}}
 

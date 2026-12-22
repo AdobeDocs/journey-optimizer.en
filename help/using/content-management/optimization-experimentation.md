@@ -11,7 +11,9 @@ TQID: https://experienceleague.adobe.com/2ponHAr61o0hTMYuG5l9mQuh79-WeQz9eRuCF7d
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
-feature_v2: []
+feature_v2:
+  - id: dc22c819-3f29-4e91-8b7d-5c6719831141
+    internal-label: Content management
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -65,11 +67,11 @@ To set up experimentation and determine which message drives the most purchases,
 
 1. In the **[!UICONTROL Optimization]** section, select **[!UICONTROL Create experiment]**.
 
-    ![](../campaigns/assets/msg-optimization-select-experiment.png){width=85%}
+    ![Create experiment button in the Optimization section of the Actions tab](../campaigns/assets/msg-optimization-select-experiment.png){width=85%}
 
 1. Design and configure your content experiment as wanted. [Learn how](../content-management/content-experiment.md)
 
-    ![](../campaigns/assets/msg-optimization-create-experiment.png){width=85%}
+    ![Create experiment screen with treatments and their distribution](../campaigns/assets/msg-optimization-create-experiment.png){width=85%}
 
     Once the experiment is defined, it applies to all the actions inserted in that campaign or through the journey **[!UICONTROL Action]** activity, meaning that the same customers see the same offers across all surfaces.
 

@@ -10,7 +10,7 @@ level: Beginner
 mini-toc-levels: 1
 keywords: campaign, how to , start, optimizer
 exl-id: e2506a43-e4f5-48af-bd14-ab76c54b7c90
-TQID: https://experienceleague.adobe.com/3yMQM-hovd-3HgT9PlhNvpKlxG3m4NMqnZwv-dbZACU
+TQID: 'https://experienceleague.adobe.com/3yMQM-hovd-3HgT9PlhNvpKlxG3m4NMqnZwv-dbZACU'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -19,6 +19,8 @@ feature_v2:
     internal-label: Journey Optimizer campaigns
   - id: d556b755-390a-43f0-be32-a08cf6236126
     internal-label: Configuration
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
 subfeature_v2:
   - id: f7479fa1-474b-479d-8c98-f6cee5865a38
     internal-label: API triggered campaigns
@@ -109,17 +111,17 @@ topic_v2:
 >[!CONTEXTUALHELP]
 >id="ajo_campaigns_create_scheduled_transactional"
 >title="Campaigns"
->abstract="Deliver single or recurring outbound transactional actions. Supported channels: Email, SMS, Push notifications."
+>abstract="Deliver single or recurring outbound transactional actions."
 
 >[!CONTEXTUALHELP]
 >id="ajo_campaigns_create_api_marketing"
 >title="Campaigns"
->abstract="Deliver personalized marketing communications to targeted audiences. Supported channels: Email, SMS, Push notifications."
+>abstract="Deliver personalized marketing communications to targeted audiences. Supported channels: Email, Mobile messages, Push notifications."
 
 >[!CONTEXTUALHELP]
 >id="ajo_campaigns_create_api_transactional"
 >title="Campaigns"
->abstract="Deliver transactional communications to individual profiles or sets of profiles. Supported channels: Email, SMS, Push notifications."
+>abstract="Deliver transactional communications to individual profiles or sets of profiles. Supported channels: Email, Mobile messages, Push notifications."
 
 Adobe Journey Optimizer empowers you to deliver targeted, one-time content to specific audiences across multiple channels. Using campaigns, you can execute coordinated marketing actions simultaneously, reaching your audience with the right message at the right time.
 
@@ -132,11 +134,11 @@ This guide provides a clear roadmap to help you understand campaign fundamentals
 Use [!DNL Journey Optimizer] campaigns to:
 
 * Deliver **one-time or recurring content** to targeted audience segments
-* Execute **coordinated multi-channel communications** across email, push, SMS, in-app, web, and more
+* Execute **coordinated multi-channel communications** across email, push, mobile, in-app, web, and more
 * Trigger **automated responses** via API calls for real-time, event-driven messaging
 * Design **complex marketing workflows** with visual orchestration tools
 
-![](assets/gs-campaigns.png)
+![List of Action campaigns in the Campaigns menu](assets/gs-campaigns.png)
 
 ➡️ **Ready to start building?** [Create your first campaign](create-campaign.md) in minutes.
 
@@ -144,7 +146,7 @@ Use [!DNL Journey Optimizer] campaigns to:
 
 **Before you start building**, it's important to understand which type of campaign fits your use case. Adobe Journey Optimizer supports three campaign types, each designed for different scenarios and activation mechanisms:
 
-![](assets/campaign-modal.png)
+![Create your campaign dialog for choosing a campaign type](assets/campaign-modal.png)
 
 >[!BEGINTABS]
 
@@ -200,6 +202,8 @@ Before working with campaigns, make sure you have the following in place:
 
 * **Audiences** - Audiences must be available in Adobe Experience Platform before creating campaigns. [Get started with audiences →](../audience/about-audiences.md)
 
+    Only audiences generated using segment definitions, custom upload, composition workflows, or Federated Audience Composition can be targeted. [Learn which audience types you can use →](../audience/target-audiences.md#audience-types)
+
     >[!NOTE]
     >
     >Every profile engaged by a campaign counts toward your organization's **Engageable Profiles** license metric (rolling 12-month window, counted once per sandbox). Activating a campaign to a large or new audience can cause a significant increase in this count. [Monitor your Engageable Profiles count](../audience/license-usage.md)
@@ -242,7 +246,7 @@ Before starting, clarify your objectives:
 * **What's the goal?** (e.g., drive conversions, increase engagement, notify customers)
 * **Who's the audience?** (e.g., build or select from Adobe Experience Platform)
 * **Which campaign type fits?** (See [campaign types](#campaign-types) above)
-* **What channels will you use?** (email, push, SMS, in-app, web, etc.) → [See supported channels by campaign type](../channels/gs-channels.md#channels)
+* **What channels will you use?** (email, push, mobile, in-app, web, etc.) → [See supported channels by campaign type](../channels/gs-channels.md#channels)
 * **When should it execute?** (immediate, scheduled, or API-triggered)
 
 +++
@@ -267,7 +271,7 @@ Create compelling messages for your audience:
 
 * Use the **Email Designer** for rich email experiences
 * Configure **push notifications** with images and deep links
-* Design **SMS/RCS/MMS messages** with personalization
+* Design **Mobile messages** with personalization
 * Create **in-app** and **web** experiences
 * Add **personalization** using profile attributes and contextual data
 
@@ -316,6 +320,10 @@ Track how your campaign performs:
 **Type-specific guides:** [Action campaign reports](../reports/campaign-global-report-cja.md) | [API-triggered campaign monitoring](api-triggered-campaigns.md#monitor) | [Orchestrated campaign analytics](../orchestrated/create-orchestrated-campaign.md)
 
 +++
+
+## Ask Coworker {#coworker}
+
+If you have access to Coworker, you can use it directly within [!DNL Journey Optimizer] to create and edit your Action and API-triggered campaigns, check whether they're ready to publish, copy or retire them, and browse and inspect your Orchestrated campaigns. Learn more about [Coworker in Journey Optimizer](../start/coworker.md) and its [skills for campaigns](campaigns-coworker-skills.md).
 
 ## Let's dive deeper {#get-started-types}
 
@@ -392,3 +400,5 @@ Use targeting rules and content experiments to deliver personalized content and 
 :::
 
 ::::
+
+{{$include /help/_includes/do-not-localize/campaigns/ai-augmented-get-started-with-campaigns.md}}

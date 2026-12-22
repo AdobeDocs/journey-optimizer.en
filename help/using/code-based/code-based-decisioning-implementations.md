@@ -6,7 +6,7 @@ topic: Content Management
 role: Developer
 level: Experienced
 exl-id: f9477611-b792-4b28-8ec2-6bbea2fa3328
-TQID: https://experienceleague.adobe.com/64oNHWa7T8cd-RDZWq0hsAdopo0eh1bhst6NVQpA0Tk
+TQID: 'https://experienceleague.adobe.com/64oNHWa7T8cd-RDZWq0hsAdopo0eh1bhst6NVQpA0Tk'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -15,12 +15,17 @@ feature_v2:
     internal-label: Communication channels
   - id: a984631b-2bae-4860-9b15-69c41a799dcb
     internal-label: APIs and SDKs
+  - id: 1210f62b-45d9-5d36-8d8d-0f9049ffa368
+    internal-label: Code-based Experiences
 subfeature_v2:
   - id: f88eedcc-cf3e-46b8-9e94-0293589325f3
     internal-label: Code based channel
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
@@ -63,11 +68,9 @@ After publishing your campaign, add the `dryRun` flag into the XDM event `data` 
 }
 ```
 
-<!--
 >[!CAUTION]
 >
->Adding the `dryRun` flag to your request will prevent feedback to be captured for reporting and frequency counters from being added to.
--->
+>The `dryRun` flag is intended for testing purposes only. Make sure to remove it before going live, as leaving it active in production will silently suppress all feedback data and prevent frequency capping counters from being incremented.
 
 ## Deduplication of decision items in code-based implementations {#code-based-decisioning-deduplication}
 
@@ -85,7 +88,7 @@ For any decisioning request, you can have one or more decision policies/placemen
 
   * If `allowDuplicateDecisionItems` is set to `false`: all items in the response are unique (regardless of which message/decision policy/placement the item is for).
 
-  * If `allowDuplicateDecisionItems` is set to `true` (default): items in the response can be duplicate (if multiple messages/decision policies/placements qualify for the same decision item for that request).
+  * If `allowDuplicateDecisionItems` is set to `true` (default): items in the response can be duplicates (if multiple messages/decision policies/placements qualify for the same decision item for that request).
 
 ### Apply deduplication in a request {#deduplication-in-request}
 
@@ -150,13 +153,13 @@ curl --location 'https://edge-int.adobedc.net/ee/v1/interact?configId=2f21d344-b
 
 ### Deduplication response {#deduplication-response}
 
-Let's say you have the same decision policy with header and footer placement in a single request.
+Let us say you have the same decision policy with header and footer placement in a single request.
 
 * Decisioning returns two propositions.
 
 * If `itemId-X` is the single decision item that qualifies for both decision policy and placement combination:
 
-  * If `allowDuplicateDecisionItems` is `true`(default): `itemId-X` is returned back for both propositions in a single response.
+  * If `allowDuplicateDecisionItems` is `true` (default): `itemId-X` is returned back for both propositions in a single response.
 
   * If `allowDuplicateDecisionItems` is `false`:
 
@@ -325,3 +328,4 @@ Learn how to use decisioning in Journey Optimizer to personalize content offers 
 Learn how to configure the Web SDK and use decisioning with code-based experiences to personalize offers using real-time weather data and contextual information in [this tutorial](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/personalizing-offers-with-real-time-weather-data/introduction){target="_blank"}.
 
 
+{{$include /help/_includes/do-not-localize/code-based/ai-augmented-code-based-decisioning-implementations.md}}

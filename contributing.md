@@ -34,6 +34,22 @@ All submissions should come in the form of pull requests and need to be reviewed
 by project committers. Read [GitHub's pull request documentation](https://help.github.com/articles/about-pull-requests/)
 for more information on sending pull requests.
 
+## Numbered-list introductions
+
+Before a numbered list, add a context-specific sentence explaining the purpose of
+the steps, for example: "To create a journey, follow these steps:" For a numbered
+overview or checklist, introduce the process or checks instead of implying that
+the reader must perform a procedure. Keep existing introductions that already
+provide this context. This requirement does not apply to bulleted lists.
+
+Run `python3 scripts/check-list-intros.py` before submitting changes. This
+read-only check flags numbered lists that open a section, tab, or expandable
+block without introductory prose, including lists after callouts or images.
+Review the wording and lists elsewhere in the article manually. Code fences,
+HTML comments, and YAML front matter are ignored. Run the checker's tests with
+`python3 -m unittest discover -s scripts -p 'test_*.py'`. Both commands run in CI
+and require only Python 3.9 or later, with no additional packages.
+
 <!--
 Lastly, please follow the [pull request template](PULL_REQUEST_TEMPLATE.md) when
 submitting a pull request!

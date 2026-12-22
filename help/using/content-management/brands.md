@@ -78,9 +78,9 @@ To assign permissions for brands, follow these steps:
 
 1. Add the **AI Assistant** resource, then select **Manage brand kit** or **[!UICONTROL Enable AI assistant]** from the drop-down menu. 
 
-    Note that **[!UICONTROL Enable Ai assistant]** permission only provides read-only access to the **[!UICONTROL Brands]** menu.
+    Note that **[!UICONTROL Enable AI assistant]** permission only provides read-only access to the **[!UICONTROL Brands]** menu.
 
-    ![](assets/brands-permission.png){zoomable="yes"}
+    ![AI Assistant resource drop-down with the Manage Brand Kit permission in a role](assets/brands-permission.png){zoomable="yes"}
 
 1. Click **Save** to apply changes.
 
@@ -90,7 +90,7 @@ To assign permissions for brands, follow these steps:
 
 1. Enter the user's name, email address, or choose from the list, then click **Save**.
 
-1. If the user was not previously created, refer to the [this documentation](https://experienceleague.adobe.com/en/docs/experience-platform/access-control/abac/permissions-ui/users).
+1. If the user was not previously created, refer to [this documentation](https://experienceleague.adobe.com/en/docs/experience-platform/access-control/abac/permissions-ui/users).
 
 +++
 
@@ -105,7 +105,7 @@ To create and manage your brand guideline, you can either enter the details your
 
 1. In the **[!UICONTROL Brands]** menu, click **[!UICONTROL Create brand]**.
 
-    ![](assets/brands-1.png)
+    ![Create brand button on the Brands page](assets/brands-1.png)
 
 1. Enter a **[!UICONTROL Name]** for your brand.
 
@@ -113,7 +113,7 @@ To create and manage your brand guideline, you can either enter the details your
 
     The information extraction process now begins. Note that it may take several minutes to complete.
 
-    ![](assets/brands-2.png)
+    ![Create brand dialog with a name and an uploaded brand guidelines PDF](assets/brands-2.png)
 
 1. Your Content and visual creation standards are now automatically populated. Browse through the different tabs to adapt the information as needed. [Learn more](#personalize)
 
@@ -121,11 +121,11 @@ To create and manage your brand guideline, you can either enter the details your
 
     To remove existing content, use the **[!UICONTROL Clear section]** or **[!UICONTROL Clear category]** options.
 
-    ![](assets/brands-15.png)
+    ![Advanced menu of the Writing style section with the Clear section option](assets/brands-15.png)
 
 1. Click **[!UICONTROL Filter]** to filter guidelines by channel or element type.
 
-    ![](assets/brands-18.png)
+    ![Filter guidelines by panel opened from the Filter button of the Writing style tab](assets/brands-18.png)
 
 1. Once configured, click **[!UICONTROL Save]**, then **[!UICONTROL Publish]** to make your brand guideline available in Generate Content.
 
@@ -135,9 +135,9 @@ To create and manage your brand guideline, you can either enter the details your
     >
     >This creates a temporary copy in edit mode, replacing the live version once published.
 
-    ![](assets/brands-8.png)
+    ![Edit brand button for a published brand](assets/brands-8.png)
 
-1. From your **[!UICONTROL Brands]** dashboard, open the advanced menu by clicking the ![](assets/do-not-localize/Smock_More_18_N.svg) icon to: 
+1. From your **[!UICONTROL Brands]** dashboard, open the advanced menu by clicking the ![Advanced menu](assets/do-not-localize/Smock_More_18_N.svg) icon to: 
 
     * View brand
     * Open in new tab
@@ -148,17 +148,28 @@ To create and manage your brand guideline, you can either enter the details your
     * Unpublish
     * Delete
 
-    ![](assets/brands-6.png)
+    ![Advanced menu of a brand on the Brands dashboard](assets/brands-6.png)
 
 Your brand guidelines are now accessible from the **[!UICONTROL Brand]** drop-down in the Generate Content menu, enabling it to generate content and assets aligned with your specifications. [Learn more about Generate Content](gs-generative.md)
 
-![](assets/brands-7.png)
+![Brand drop-down in the AI Assistant pane of the Email Designer](assets/brands-7.png)
 
 ### Set a default brand {#default-brand}
 
 You can designate a default brand to be automatically applied when generating content and calculating alignment scores during campaign creation.
 
-To set a default brand, go to your **[!UICONTROL Brands]** dashboard. Open the advanced menu by clicking the by clicking the ![](assets/do-not-localize/Smock_More_18_N.svg) icon and select **[!UICONTROL Mark as default brand]**.
+To set a default brand, go to your **[!UICONTROL Brands]** dashboard. Open the advanced menu by clicking the ![Advanced menu](assets/do-not-localize/Smock_More_18_N.svg) icon and select **[!UICONTROL Mark as default brand]**.
 
-![](assets/brands-9.png)
+![Mark as default brand option in the advanced menu of a brand](assets/brands-9.png)
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also find and apply your brand guidelines with the **Brand Lookup** skill.
+
+Try this prompt: *Pull the writing and visual guidelines for our Acme brand.*
+
+[Explore Coworker skills for content management](content-management-coworker-skills.md#ce-channel-content)
+
+>[!ENDSHADEBOX]
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-brands.md}}

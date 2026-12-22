@@ -40,14 +40,16 @@ level_v2:
 
 >[!ENDSHADEBOX]
 
+<!-- **When to use this approach:** To save time by starting from a sample or saved template and reusing content. Compare all methods on the [Start creating content](../../rp_landing_pages/start-creating-content-landing-page.md#choose-method) page. -->
+
 >[!CONTEXTUALHELP]
 >id="ajo_use_template"
 >title="Build content from a template"
 >abstract="To start creating your email content, select either an out-of-the-box template or a custom existing template - created from scratch or saved as template from a previous email."
 
-From the **[!UICONTROL Create your email]** screen, use the **[!UICONTROL Select design template]** section to start building your content from a template.
+From the **[!UICONTROL Create your email]** screen, use the **[!UICONTROL Select design template]** section to start building your content from a template. To compare fragments, templates, and themes, see [Choose between fragments, templates, and themes](fragments-templates-themes.md).
 
-![](assets/email_designer-templates.png)
+![Select design template section with the Sample templates tab](assets/email_designer-templates.png)
 
 You can choose from:
 
@@ -67,18 +69,20 @@ You can choose from:
 
 1. To use a custom template, go to the **[!UICONTROL Saved templates]** tab.
 
-    ![](assets/email_designer-saved-templates-tab.png)
+    ![Saved templates tab in the Select design template section](assets/email_designer-saved-templates-tab.png)
 
 1. The list of all [content templates](../content-management/content-templates.md#content-templates) created on the current sandbox displays. You can sort them **[!UICONTROL By name]**, **[!UICONTROL Last modified]** and **[!UICONTROL Last created]**.
 
-    ![](assets/email_designer-saved-templates-filter.png)
+    ![Saved templates list with the Sort by drop-down expanded](assets/email_designer-saved-templates-filter.png)
 
 1. Select the template of your choice from the list.
 
 1. Once selected, you can navigate between all the templates of one category (sample or saved depending on your selection) using the right and left arrrows.
 
-    ![](assets/email_designer-saved-templates-navigate.png)
+    ![Template preview with previous and next navigation arrows](assets/email_designer-saved-templates-navigate.png)
 
 1. Click **[!UICONTROL Use this template]** on top right of the screen.
 
 1. Edit your content as desired using the Email Designer.
+
+{{$include /help/_includes/do-not-localize/email/ai-augmented-use-email-templates.md}}

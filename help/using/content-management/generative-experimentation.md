@@ -8,7 +8,7 @@ topic: Content Management, Artificial Intelligence
 role: User
 level: Beginner
 exl-id: c47af613-0529-4922-bd0d-5ef4cc619305
-TQID: https://experienceleague.adobe.com/YrQS5ldhaFXfS3J7tScdZQrXy-K4sS8h5e6dLkMD8rI
+TQID: 'https://experienceleague.adobe.com/YrQS5ldhaFXfS3J7tScdZQrXy-K4sS8h5e6dLkMD8rI'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -26,6 +26,8 @@ subfeature_v2:
     internal-label: Publish
   - id: d6e0d39b-5df3-4c72-8263-fd834397ee97
     internal-label: AI content generation
+  - id: f659587f-8bf8-5d99-be43-652c46ebaa44
+    internal-label: Content Assistant
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -61,11 +63,11 @@ Once you've crafted and personalized your messages, elevate your content with Ge
 
     In this example, we generated a subscription confirmation email with a promo code.
 
-    ![](assets/experiment-genai-1.png)
+    ![Generate content pane with a text prompt in the Email Designer](assets/experiment-genai-1.png)
 
 1. Browse through the generated **[!UICONTROL Variations]** and click **[!UICONTROL Preview]** to view a full-screen version of the selected variation.
 
-    ![](assets/experiment-genai-2.png)
+    ![Variations pane listing generated text with the Preview button](assets/experiment-genai-2.png)
 
 1. Select **[!UICONTROL Enable Experiment]** to start creating **[!UICONTROL Treatments]** for your Experimentation.
 
@@ -73,7 +75,7 @@ Once you've crafted and personalized your messages, elevate your content with Ge
 
 1. Click **Add to experiment**.
 
-    ![](assets/experiment-genai-3.png)
+    ![Generate Text dialog with a variation selected and the Add to experiment button](assets/experiment-genai-3.png)
 
 1. From your Content Experiment, you can now start configuring your content experimentation. [Learn more about Content Experiment](../content-management/content-experiment.md)
 

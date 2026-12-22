@@ -8,7 +8,7 @@ role: Developer
 level: Beginner
 keywords: external, API, optimizer, capping
 exl-id: 377b2659-d26a-47c2-8967-28870bddf5c5
-TQID: https://experienceleague.adobe.com/004R6qxDnmHDaqIT7IJ1mm2yp-s6RvsJFeElaXwRg9A
+TQID: 'https://experienceleague.adobe.com/004R6qxDnmHDaqIT7IJ1mm2yp-s6RvsJFeElaXwRg9A'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -17,6 +17,10 @@ feature_v2:
     internal-label: Configuration
   - id: fe96aceb-8194-4a8a-a6b0-75302d02804d
     internal-label: Integrations
+  - id: d998adac-2f81-400b-a669-d07bb196e4eb
+    internal-label: Journeys
+  - id: 629f438c-ea49-5ade-aa39-c2a256ff3036
+    internal-label: API
 subfeature_v2:
   - id: d2e8a157-b3b0-4143-9ff3-809bf400be56
     internal-label: Sandboxes
@@ -52,10 +56,10 @@ The table below lists the available commands for the capping API. Detailed infor
 | [!DNL POST] | /endpointConfigs/`{uid}`/canDeploy  | Check if an endpoint capping configuration can be deployed or not |
 | [!DNL PUT] | /endpointConfigs/`{uid}` | Update an endpoint capping configuration |
 | [!DNL GET] | /endpointConfigs/`{uid}` | Retrieve an endpoint capping configuration |
-| [!DNL DELETE] | /endpointConfigs/`{uid}` | Delete an enpoint capping configuration |
+| [!DNL DELETE] | /endpointConfigs/`{uid}` | Delete an endpoint capping configuration |
 
 When a configuration is created or updated, a check is automatically performed to guarantee the syntax and the integrity of the payload.
-If some problems occur, the operation returns warning or errors to help you correct the configuration.
+If some problems occur, the operation returns warnings or errors to help you correct the configuration.
 
 In addition, a Postman collection is available [here](https://github.com/AdobeDocs/JourneyAPI/blob/master/postman-collections/Journeys_Capping-API_postman-collection.json) to help you in your testing configuration. 
 
@@ -105,7 +109,7 @@ Example:
     "GET"
   ],
   "services": {
-    "dataSource": {
+    "action": {
       "rating": {
         "maxCallsCount": 500,
         "periodInMs": 1000
@@ -141,6 +145,8 @@ The potential errors are:
 * **ERR_ENDPOINTCONFIG_111**: capping config: can't create endpoint config: invalid payload
 * **ERR_ENDPOINTCONFIG_112**: capping config: can't create endpoint config: expecting a JSON payload
 * **ERR_AUTHORING_ENDPOINTCONFIG_1**: invalid service name `<!--<given value>-->`: must be 'dataSource' or 'action'
+* **ERR_AUTHORING_ENDPOINTCONFIG_2**: endpoint not whitelisted: please contact your administrator
+  * If you see this error when attempting to configure a capping rule for a custom action, be sure you are setting "action" (not "dataSource") as the service name in the create or update payload. See example above.
 
 The potential warning is:
 
@@ -150,7 +156,7 @@ The potential warning is:
 
 This section lists key use cases for managing capping configurations in [!DNL Journey Optimizer] and the associated API commands required to implement the use case.
 
-Details on each API command is available in the [API description & Postman collection](#description).
+Details on each API command are available in the [API description & Postman collection](#description).
 
 +++Create and deploy a new capping configuration
 
@@ -212,3 +218,5 @@ API calls to use:
 1. **`deploy`** – Deploys the updated configuration.  
 
 +++
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-capping.md}}

@@ -8,10 +8,23 @@ topic: Content Management, Artificial Intelligence
 role: User
 level: Beginner
 exl-id: f0585411-c862-45f2-9a10-d8a72497c533
-feature_v2: []
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
+feature_v2:
+  - id: dc22c819-3f29-4e91-8b7d-5c6719831141
+    internal-label: Content management
 subfeature_v2:
   - id: d6e0d39b-5df3-4c72-8263-fd834397ee97
     internal-label: AI content generation
+  - id: f659587f-8bf8-5d99-be43-652c46ebaa44
+    internal-label: Content Assistant
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
 ---
 # Generate images with AI {#generative-image}
 
@@ -23,8 +36,8 @@ subfeature_v2:
 
 >[!IMPORTANT]
 >
->Before starting using this capability, read out related [Guardrails and Limitations](gs-generative.md#generative-guardrails).
-></br>
+>Before you start using this capability, read our related [Guardrails and Limitations](gs-generative.md#generative-guardrails).
+><br/>
 >
 >You must agree to a [user agreement](https://www.adobe.com/legal/licenses-terms/adobe-dx-gen-ai-user-guidelines.html) before you can use Generate Content in Journey Optimizer. For more information, contact your Adobe representative.
 
@@ -89,7 +102,7 @@ Learn how to craft effective prompts and configure image settings to generate vi
 
 After generating image variations, you can review the results, check brand alignment, edit in Adobe Express, and select the best option for your content.
 
-1. Browse the **[!UICONTROL Variation suggestions]** to find the desired Asset.
+1. Browse the **[!UICONTROL Variation suggestions]** to find the desired asset.
 
 1. Click the percentage icon to view your **[!UICONTROL Brand Alignment Score]** and identify any misalignments with your brand.
 
@@ -135,7 +148,7 @@ To use Generate Content for push notifications, you will need to set up your pus
 
 1. Access the **[!UICONTROL Show Generate Content]** menu.
 
-    ![Screenshot showing the Show Generate Content menu](assets/push-genai-1.png){zoomable="yes"}
+    ![Show AI Assistant button in the Content tab of a push notification](assets/push-genai-1.png){zoomable="yes"}
 
 ### Generate image {#mobile-generate-content}
 
@@ -149,7 +162,7 @@ After accessing Generate Content, you can adjust the generation settings to crea
     
     ![Generate Content image generation for push](assets/push-gen-img.png){zoomable="yes"}
 
-1. Select **[!UICONTROL Image]** as field to generate.
+1. Select **[!UICONTROL Image]** as the field to generate.
 
 1. Choose your **[!UICONTROL Image settings]**:
 
@@ -191,3 +204,15 @@ After generating image variations for your push notifications, you can fine-tune
 1. Click **[!UICONTROL Select]** once you found the appropriate content.
 
 When you have defined your content, audience and schedule, you are ready to prepare your push campaign. [Learn more](../campaigns/review-activate-campaign.md)
+
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also generate and adjust images with the **Generate Image** skill.
+
+Try this prompt: *Generate a premium hero image for this spring-sale email using the approved brand direction.*
+
+[Explore Coworker skills for content management](content-management-coworker-skills.md#ce-channel-content)
+
+>[!ENDSHADEBOX]
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-generative-image.md}}

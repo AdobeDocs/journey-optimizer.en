@@ -1,35 +1,38 @@
 ---
 solution: Journey Optimizer
 product: journey optimizer
-title: Archiving support in Journey Optimizer
-description: Learn how to archive messages
+title: Archive emails using BCC in Journey Optimizer
+description: Learn how to retain copies of sent emails using BCC in Journey Optimizer
 feature: Channel Configuration
 topic: Administration
 role: Admin
 level: Experienced
 keywords: archive, messages, HIPAA, BCC, emails
 exl-id: 186a5044-80d5-4633-a7a7-133e155c5e9f
-TQID: https://experienceleague.adobe.com/c-KUmfpDqZGIGl5CTOPzisa09sFu-hzTU3DbktO3IXg
+TQID: 'https://experienceleague.adobe.com/c-KUmfpDqZGIGl5CTOPzisa09sFu-hzTU3DbktO3IXg'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
-  - id: baecb07f-ce89-4ebb-9cd9-0f7c053f944f
-    internal-label: Journey management
   - id: bb359667-ec7d-4d4b-8663-5850fc219d32
     internal-label: Administration
   - id: d556b755-390a-43f0-be32-a08cf6236126
     internal-label: Configuration
-  - id: fe338112-e2ce-4876-8989-fc4d497613f1
-    internal-label: Email
+  - id: baecb07f-ce89-4ebb-9cd9-0f7c053f944f
+    internal-label: Journey management
 subfeature_v2:
   - id: ead8d40a-1b24-451e-a7c4-b2f1acb19f2e
     internal-label: Journey versions
   - id: cf64c7f6-7428-4ae5-b158-8df9771f38f4
     internal-label: Channel configurations
+  - id: 3c5473a1-8c61-58ed-83fe-e928ccbe0743
+    internal-label: Channel Configuration
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
@@ -42,36 +45,28 @@ topic_v2:
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
 ---
-# Support for archiving {#archiving-support}
-
->[!BEGINSHADEBOX]
-
-**On this page:** Learn how to archive the messages you send with Adobe Journey Optimizer for compliance, including the built-in BCC email capability for the email channel and dataset-based options for other channels.
-
->[!ENDSHADEBOX]
-
-## How to archive messages {#about-archiving}
-
-Regulations such as HIPAA require that [!DNL Journey Optimizer] should provide a way to archive messages sent to individuals. Indeed, if your customers raise a claim, they should have the ability to get a copy of the sent message for verification purpose.
-
-* For the email channel, [!DNL Journey Optimizer] provides a built-in BCC email capability. [Learn more](#bcc-email)
-
-* Additionnaly, for all channels, you can use the 'Template' field in the **Entity Dataset**, which contains the details of the non-personalized message templates. Export the dataset with this field to save metadata such as: who sent the message, to whom and when. Note that personalized data is not exported - only the template (format and structure of the message) is taken into account. [Learn more](../data/datasets-query-examples.md#entity-dataset)
-
->[!NOTE]
->
->[!DNL Journey Optimizer] does not own support for SMS archival requirement. For dedicated archival support, work with your SMS vendor (Sinch, Infobip, or Twilio).
-
-## How to use BCC for emails {#bcc-email}
+# Archive emails using BCC {#archiving-support}
 
 >[!CONTEXTUALHELP]
 >id="ajo_admin_preset_bcc"
 >title="Define a BCC email address"
 >abstract="You can keep a copy of sent emails by sending them to a BCC inbox. Enter the email address of your choice so that every email sent is blind-copied to this BCC address. Note that the BCC address domain must be different from any subdomain delegated to Adobe. This feature is optional."
 
+>[!BEGINSHADEBOX]
+
+**On this page:** Learn how to configure BCC email in Adobe Journey Optimizer to retain copies of sent emails in your own mailbox or external archiving system.
+
+>[!ENDSHADEBOX]
+
+[!DNL Journey Optimizer] provides a built-in BCC email capability to send copies of outbound emails to a dedicated mailbox. Your organization can retain these copies in the mailbox or process them using an external archiving system.
+
+>[!NOTE]
+>
+>For a comparison of the archiving options in Journey Optimizer, see [Get started with message archiving](archiving-overview.md).
+
 You can send blind carbon copy (BCC) of an email sent by [!DNL Journey Optimizer] to a dedicated BCC address. This optional feature allows you to retain copies of email communications you send to your users for compliance and/or archival purposes. The BCC address is not visible to other recipients of the message.
 
-### Enable BCC email {#enable-bcc}
+## Enable BCC email {#enable-bcc}
 
 To enable the **[!UICONTROL BCC email]** option, enter the email address of your choice in the dedicated field of the [channel configuration](channel-surfaces.md). You can specify any external address in correct format, except an email address defined on a subdomain delegated to Adobe. For example, if you delegated the *marketing.luma.com* subdomain to Adobe, any address like *abc@marketing.luma.com* is prohibited.
 
@@ -80,7 +75,7 @@ To enable the **[!UICONTROL BCC email]** option, enter the email address of your
 >* You can only define one BCC email address. Make sure it has enough reception capacity to store all emails sent using the current channel configuration. More recommendations are listed in [this section](#bcc-recommendations-limitations).
 >* If you have purchased the Healthcare Shield add-on offering, ensure that your BCC address's ISP supports the TLS 1.2 protocol.
 
-![](assets/preset-bcc.png)
+![Bcc email section in the email channel configuration](assets/preset-bcc.png)
 
 Once configuration is done, all email messages based on this configuration are blind-copied to the BCC email address you entered. From there, messages can be processed and archived using an external system.
 
@@ -90,21 +85,19 @@ Once configuration is done, all email messages based on this configuration are b
 
 The BCC email address setting is immediately saved and processed at the configuration level. When you create a new message using this configuration, the BCC email address is automatically displayed.
 
-![](assets/preset-bcc-in-msg.png)
+![BCC address shown in the email preview and the Header of a message](assets/preset-bcc-in-msg.png)
 
 However, the BCC address gets picked up for sending communications following the logic described [here](../email/email-settings.md).
 
-### Recommendations and limitations {#bcc-recommendations-limitations}
+## Recommendations and limitations {#bcc-recommendations-limitations}
 
-* To ensure your privacy compliance, BCC emails must be processed by an archiving system capable of storing securely personally identifiable information (PII).
+* To ensure your privacy compliance, BCC emails must be processed by an archiving system capable of securely storing personally identifiable information (PII).
 
 * As messages can contain sensitive or private data, such as personally identifiable information (PII), make sure the BCC address is correct, and secure the access to messages.
 
 * Your inbox used for BCC should be properly managed for space and delivery. If the inbox returns bounces, some emails may not be received and therefore will fail to get archived.
 
-* Messages may be delivered to the BCC email address before the target recipients. BCC messages can also been sent even though the original messages may have [bounced](../reports/suppression-list.md#delivery-failures).
-
-    <!--OR: Only successfully sent emails are taken in account. [Bounces](../reports/suppression-list.md#delivery-failures) are not. TO CHECK -->
+* Messages may be delivered to the BCC email address before the target recipients. BCC messages can also be sent even though the original messages may have [bounced](../reports/suppression-list.md#delivery-failures).
 
 * Do not open or click through the emails sent to the BCC address as it is taken into account in the total opens and clicks from the send analysis, which could cause some miscalculations in [reports](../reports/report-gs-cja.md). 
 
@@ -114,7 +107,7 @@ However, the BCC address gets picked up for sending communications following the
 >
 >Do not click the unsubscribe link in the emails sent to the BCC address as you will immediately unsubscribe the corresponding recipients.
 
-### GDPR compliance {#gdpr-compliance}
+## GDPR compliance {#gdpr-compliance}
 
 Regulations such as GDPR state that Data Subjects should be able to modify their consent at any time. Because the BCC emails you are sending with Journey Optimizer include securely personally identifiable information (PII), you must edit the **[!UICONTROL AJO Secondary Recipient Feedback Event Schema]** to be able to manage these PII in compliance with GDPR and similar regulations.
 
@@ -122,9 +115,9 @@ To do this, follow the steps below.
 
 1. Go to **[!UICONTROL Data management]** > **[!UICONTROL Schemas]** > **[!UICONTROL Browse]** and select **[!UICONTROL AJO Secondary Recipient Feedback Event Schema]**.
 
-    ![](assets/preset-bcc-schema.png){width="95%"}
+    ![Schemas Browse tab with the AJO Secondary Recipient Feedback Event Schema](assets/preset-bcc-schema.png){width="95%"}
 
-1. Click to expand **[!UICONTROL _experience]**, **[!UICONTROL customerJourneyManagment]** then **[!UICONTROL secondaryRecipientDetail]**.
+1. Click to expand **[!UICONTROL _experience]**, **[!UICONTROL customerJourneyManagement]** then **[!UICONTROL secondaryRecipientDetail]**.
 
 1. Select **[!UICONTROL originalRecipientAddress]**.
 
@@ -134,7 +127,7 @@ To do this, follow the steps below.
 
 1. Select a namespace from the drop-down list.
 
-    ![](assets/preset-bcc-schema-identity.png){width="85%"}
+    ![Schema editor with the identity settings of originalRecipientAddress](assets/preset-bcc-schema-identity.png){width="85%"}
 
 1. Click **[!UICONTROL Apply]**.
 
@@ -142,17 +135,17 @@ To do this, follow the steps below.
 >
 >Learn more about managing Privacy and the applicable regulations in the [Experience Platform documentation](https://experienceleague.adobe.com/docs/experience-platform/privacy/home.html){target="_blank"}.
 
-### BCC reporting data {#bcc-reporting}
+## BCC reporting data {#bcc-reporting}
 
-Reporting as such on BCC is not available in the journey and message reports. However, information is stored on a system dataset called **[!UICONTROL AJO Secondary Recipient Feedback Event Dataset]**. You can run queries against this dataset to find useful information for debugging purpose for example.
+Reporting as such on BCC is not available in the journey and message reports. However, information is stored on a system dataset called **[!UICONTROL AJO Secondary Recipient Feedback Event Dataset]**. You can run queries against this dataset to find useful information for debugging purposes, for example. For the fields of this dataset, see the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"} (currently listed there as AJO Email BCC Feedback Event Schema).
 
 To access this dataset through the user interface, select **[!UICONTROL Data management]** > **[!UICONTROL Datasets]** > **[!UICONTROL Browse]**. Learn more about how to access datasets in [this section](../data/get-started-datasets.md#access-datasets).
 
-![](assets/preset-bcc-dataset.png){width="85%"}
+![Datasets Browse tab with the AJO Secondary Recipient Feedback Event Dataset](assets/preset-bcc-dataset.png){width="85%"}
 
 To run queries against this dataset, you can use the Query Editor provided by the [Adobe Experience Platform Query Service](https://experienceleague.adobe.com/docs/experience-platform/query/api/getting-started.html){target="_blank"}. To access it, select **[!UICONTROL Data management]** > **[!UICONTROL Queries]** and click **[!UICONTROL Create query]**. [Learn more](../data/get-started-queries.md)
 
-![](assets/preset-bcc-queries.png){width="100%"}
+![Query Editor opened from the Queries entry of the Data management menu](assets/preset-bcc-queries.png){width="100%"}
 
 Depending on what information you are looking for, you can run the following queries.
 
@@ -175,9 +168,9 @@ Depending on what information you are looking for, you can run the following que
 
     >[!NOTE]
     >
-    >To get the `<journey version id>`parameter, select the corresponding journey version from the **[!UICONTROL Journey management]** > **[!UICONTROL Journeys]** menu. The journey version ID is displayed at the end of the URL displayed in your web browser. [Learn more about journey versions](../building-journeys/publish-journey.md#journey-versions)
+    >To get the `<journey version id>` parameter, select the corresponding journey version from the **[!UICONTROL Journey management]** > **[!UICONTROL Journeys]** menu. The journey version ID is displayed at the end of the URL displayed in your web browser. [Learn more about journey versions](../building-journeys/publish-journey.md#journey-versions)
     >
-    >![](assets/preset-bcc-action-id.png){width="85%"}
+    >![Journey version ID at the end of the browser URL of a journey canvas](assets/preset-bcc-action-id.png){width="85%"}
 
 1. Run this query to fetch all message feedback events (especially feedback status) generated for a particular message targeted to a specific user within the last 2 days:
 
@@ -227,7 +220,7 @@ Depending on what information you are looking for, you can run the following que
     WHERE  
     timestamp > now() - INTERVAL '2' day  AND
     _experience.customerJourneyManagement.messageExecution.journeyVersionID = '<journey version id>' AND 
-    _experience.customerJourneyManagement.messageExecution.journeyActionID = '<journeyaction id>' AND 
+    _experience.customerJourneyManagement.messageExecution.journeyActionID = '<journey action id>' AND 
     _experience.customerJourneyManagement.secondaryRecipientDetail.originalRecipientAddress = '<recipient email address>'
     ORDER BY EventTime DESC;
     ```
@@ -251,7 +244,7 @@ Depending on what information you are looking for, you can run the following que
     WHERE bcc.timestamp > now() - INTERVAL '30' DAY;
    ```
 
-### Use message header to reconcile BCC copy and sent email information {#bcc-header}
+## Use message header to reconcile BCC copy and sent email information {#bcc-header}
 
 When your email BCC copies are archived on an external system for example, you can retrieve the information on the corresponding sent emails using a header included in the message.
 
@@ -315,3 +308,5 @@ WHERE
   bcc._experience.customerJourneyManagement.messageProfile.messageProfileID = '<x-message-profile-id>'
 ORDER BY mfe.timestamp DESC;
 ```
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-archiving-support.md}}

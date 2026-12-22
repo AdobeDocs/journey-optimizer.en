@@ -7,18 +7,22 @@ feature: Get Started
 role: Developer
 level: Intermediate
 exl-id: 8beaafc2-e68d-46a1-be5c-e70892575bfb
-TQID: https://experienceleague.adobe.com/BAnAycmwv9oD4On4LSMwm7bBRKOuw5Tbv5a-r3ND-Dw
+TQID: 'https://experienceleague.adobe.com/BAnAycmwv9oD4On4LSMwm7bBRKOuw5Tbv5a-r3ND-Dw'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
-  - id: d998adac-2f81-400b-a669-d07bb196e4eb
-    internal-label: Journeys
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
+  - id: d556b755-390a-43f0-be32-a08cf6236126
+    internal-label: Configuration
 subfeature_v2:
-  - id: af7571a6-3ddb-4c1c-abdf-4d4dde592140
-    internal-label: Source connectors
   - id: d08afb72-92f6-4856-88e3-11ec34313c2f
     internal-label: Event configuration
+  - id: af7571a6-3ddb-4c1c-abdf-4d4dde592140
+    internal-label: Source connectors
+  - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
+    internal-label: Get started
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
@@ -58,22 +62,14 @@ As a **Data Architect** or **Data Engineer**, you set up and maintain the custom
 >[!NOTE]
 >
 >**Implementation order:** [Administrator](administrator.md) → You are here: **Data Engineer** → [Developer](developer.md) → [Marketer](marketer.md)
->
->Complete [Administrator setup](administrator.md) before starting data foundation work.
-
->[!NOTE]
->
->Learn more about **data ingestion** in [Adobe Experience Platform documentation](https://experienceleague.adobe.com/docs/experience-platform/ingestion/home.html){target="_blank"}.
-
->[!TIP]
->
->New to data in Journey Optimizer? Start with the [Get started with data management](../../data/gs-data.md) overview to understand schemas, datasets, identities, the profile fragment model, and the full data readiness checklist before diving into configuration.
 
 ## Essential data configuration steps
 
+New to data in Journey Optimizer? Start with the [Get started with data management](../../data/gs-data.md) overview to understand schemas, datasets, identities, the profile fragment model, and the full data readiness checklist before diving into configuration.
+
 Follow these steps to set up the data foundation for Journey Optimizer:
 
-1. **Create identity namespaces**. In Adobe [!DNL Journey Optimizer], **Identities** link consumers across devices and channels, the result is an identity graph. The linked identity graph is used to personalize experiences based on interactions across all of your business touchpoints. Learn more about identities and identity namespaces [on this page](../../audience/get-started-identity.md).
+1. **Create identity namespaces**. In Adobe [!DNL Journey Optimizer], **Identities** link consumers across devices and channels; the result is an identity graph. The linked identity graph is used to personalize experiences based on interactions across all of your business touchpoints. Learn more about identities and identity namespaces [on this page](../../audience/get-started-identity.md).
 
    In addition, configure **supplemental identifiers** to enable the same profile to enter multiple journey instances based on secondary identifiers like order IDs or booking IDs. Learn about [supplemental identifiers](../../building-journeys/supplemental-identifier.md).
 
@@ -86,17 +82,17 @@ Follow these steps to set up the data foundation for Journey Optimizer:
 
    For advanced scenarios, prepare **datasets for runtime lookups** to enrich journey execution with real-time data from record datasets. Learn about [dataset lookup](../../building-journeys/dataset-lookup.md).
 
-1. **Configure source connectors**. Adobe Journey Optimizer allows data to be ingested from external sources while providing you with the ability to structure, label, and enhance incoming data using Platform services. You can ingest data from a variety of sources such as Adobe applications, cloud-based storages, databases, and many others. Learn more about Source connectors [on this page](../get-started-sources.md).
+1. **Configure source connectors**. Adobe Journey Optimizer allows data to be ingested from external sources while providing you with the ability to structure, label, and enhance incoming data using Platform services. You can ingest data from a variety of sources such as Adobe applications, cloud-based storages, databases, and many others. Learn more about Source connectors [on this page](../../data/get-started-sources.md) and about data ingestion in the [Adobe Experience Platform documentation](https://experienceleague.adobe.com/docs/experience-platform/ingestion/home.html){target="_blank"}.
 
 1. **Create test profiles**. Test profiles are required when using the [test mode](../../building-journeys/testing-the-journey.md) in a journey, and to [preview and test your messages](../../content-management/preview-test.md) before sending. Steps to create test profiles are detailed [on this page](../../audience/creating-test-profiles.md).
 
 1. **Configure computed attributes** (optional). Create derived attributes from profile data to simplify segmentation and personalization. Computed attributes automatically calculate complex metrics like "total purchases in last 90 days" or "average order value". Learn about [computed attributes](../../audience/computed-attributes.md).
 
-1. **Message export datasets** (optional). When message export is enabled at the channel configuration level, sent email and SMS content is automatically exported to a dedicated Experience Platform dataset for compliance, archiving, or downstream analysis. Learn about [message export](../../configuration/message-export.md).
+1. **Message export datasets** (optional). When message export is enabled at the channel configuration level, sent email and mobile content is automatically exported to a dedicated Experience Platform dataset for compliance, archiving, or downstream analysis. Learn about [message export](../../configuration/message-export.md).
 
 In addition, to be able to send messages in journeys, you must configure **[!UICONTROL Data Sources]**, **[!UICONTROL Events]** and **[!UICONTROL Actions]**. Learn more [in this section](../../configuration/about-data-sources-events-actions.md).
 
-![](../assets/admin-menu.png)
+![Admin Controls dashboard opened from Configurations in the left menu](../assets/admin-menu.png)
 
 * The **Data Source** configuration allows you to define a connection to a system to retrieve additional information that will be used in your journeys. Learn more about Data Sources [in this section](../../datasource/about-data-sources.md).
 
@@ -162,3 +158,5 @@ Collaborate with [Marketers](marketer.md) on audiences and data:
 | Marketer | [Get started for marketers](marketer.md) |
 
 Back to [Roles and responsibilities overview](../quick-start.md) · Back to [Get started](../../../rp_landing_pages/get-started-landing-page.md)
+
+{{$include /help/_includes/do-not-localize/start/ai-augmented-path-data-engineer.md}}

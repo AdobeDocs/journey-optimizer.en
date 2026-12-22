@@ -14,15 +14,15 @@ product_v2:
 feature_v2:
   - id: bb359667-ec7d-4d4b-8663-5850fc219d32
     internal-label: Administration
-  - id: d998adac-2f81-400b-a669-d07bb196e4eb
-    internal-label: Journeys
-subfeature_v2:
   - id: b856530c-d60b-42d8-a19d-df2dfd7fe62a
     internal-label: Access control
-  - id: c343082f-e963-4f57-a96b-b64d27f8118e
-    internal-label: IP warmup plans
+  - id: d556b755-390a-43f0-be32-a08cf6236126
+    internal-label: Configuration
+subfeature_v2:
   - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
     internal-label: Get started
+  - id: c343082f-e963-4f57-a96b-b64d27f8118e
+    internal-label: IP warmup plans
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -69,12 +69,15 @@ Follow these steps to configure access management:
 
 1. **Create sandboxes** to partition your instances into separate, isolated virtual environments. **Sandboxes** are created in [!DNL Journey Optimizer]. Learn more in the [Sandboxes](../../administration/sandboxes.md) section.
     
+    >[!TIP]
+    >Data, audiences, journeys, and settings do not carry across sandboxes. Plan at least one development sandbox for building and testing, and one production sandbox for sending to customers. Channel configurations are also set up per sandbox, so messages cannot be sent from a sandbox until you configure them there. [Read the five core concepts](../understanding-ajo.md#five-concepts)
+
     >[!NOTE]
     >As a **System Administrator**, if you cannot see the **[!UICONTROL Sandboxes]** menu in [!DNL Journey Optimizer], you need to update your permissions. Learn how to update your role on [this page](../../administration/permissions.md#edit-product-profile).
     
 1. **Understand roles**. Roles are a set of unitary rights which allows users access to certain functionalities or objects in the interface. Learn more in the [out-of-the-box roles](../../administration/ootb-product-profiles.md) section.
 
-1. **Set permissions** for roles, including **Sandboxes**, and give access to your team members by assigning them to different roles. Permissions are unitary rights that allow you to define the authorizations assigned to **[!UICONTROL Role]**. Each permission is gathered under capabilities, e.g. Journey or Offers, which represents the different functionalities or objects in [!DNL Journey Optimizer]. Learn more in the [Permission levels](../../administration/high-low-permissions.md) section.
+1. **Set permissions** for roles, including **Sandboxes**, and give access to your team members by assigning them to different roles. Permissions are unitary rights that allow you to define the authorizations assigned to **[!UICONTROL Role]**. Each permission is gathered under capabilities, e.g. Journey or Offers, which represent the different functionalities or objects in [!DNL Journey Optimizer]. Learn more in the [Permission levels](../../administration/high-low-permissions.md) section.
 
 1. **Use object-level access control** (optional). Apply access labels to objects like journeys, campaigns, and channel configurations to control which users can access specific resources. Learn more about [Object-level access control (OLAC)](../../administration/object-based-access.md).
 
@@ -91,37 +94,51 @@ To enable [Marketers](marketer.md) to create and send messages, access the **ADM
 
 Follow these steps:
 
-1. **Set up channel configurations**. Define all the technical parameters required for email, SMS, push notifications, web push, direct mail, and other channels:
+1. **Set up channel configurations**. Define all the technical parameters required for email, mobile messages, push notifications, web push, direct mail, and other channels:
 
     * Define **push notification settings** in both [!DNL Adobe Experience Platform] and Adobe Experience Platform Data Collection. [Learn more](../../push/push-gs.md)
 
     * Configure **web push notifications** to deliver notifications to mobile and desktop browsers. [Learn more](../../push/push-configuration-web.md)
 
-    * Create **channel configurations** to configure all the technical parameters required for email, SMS, push, in-app, web, and other channels. [Learn more](../../configuration/channel-surfaces.md)
+    * Create **channel configurations** to configure all the technical parameters required for email, mobile messages, push, in-app, web, and other channels. [Learn more](../../configuration/channel-surfaces.md)
 
-    * Configure the **SMS channel** to set up all the technical parameters required for SMS. [Learn more](../../mobile/mobile-configuration.md)
+    * Configure the **Mobile channel** to set up all the technical parameters required for Mobile messages. [Learn more](../../mobile/mobile-configuration.md)
 
     * Manage the number of days during which **retries** are performed before sending email addresses to the suppression list. [Learn more](../../configuration/manage-suppression-list.md)
 
-    * Enable **message export** at the channel configuration level to archive sent email and SMS content when required (add-on offering). [Learn more](../../configuration/message-export.md)
+    * Enable **message export** at the channel configuration level to archive sent email and Mobile content when required (add-on offering). [Learn more](../../configuration/message-export.md)
 
 1. **Delegate subdomains**: for any new subdomain to be used in Journey Optimizer, the first step will be to delegate it. [Learn more](../../configuration/about-subdomain-delegation.md). You can migrate subdomains from CNAME to custom delegation when needed. [Learn more](../../configuration/custom-subdomain-migration.md)
 
-    ![](../assets/subdomain.png)
+    ![Subdomains page in the Email settings of Channels](../assets/subdomain.png)
 
 1. **Create IP pools**: improve your email deliverability and reputation by grouping together IP addresses provisioned with your instance. [Learn more](../../configuration/ip-pools.md)
 
-    ![](../assets/ip-pool.png)
+    ![IP pools page in the Email settings of Channels](../assets/ip-pool.png)
 
 1. **Manage the suppression and allowed lists**: improve your deliverability with suppression and allowed lists
     
     * A [suppression list](../../reports/suppression-list.md) consists of email addresses that you want to exclude from your deliveries, because sending to these contacts could hurt your sending reputation and delivery rates. You can monitor all the email addresses that are automatically excluded from sending in a journey, such as invalid addresses, addresses that consistently soft-bounce, and could adversely affect your email reputation, and recipients who issue a spam complaint of some kind against one of your email messages. Learn how to manage the [suppression list](../../configuration/manage-suppression-list.md) and [retries](../../configuration/retries.md).
 
-    ![](../assets/suppression-list-filtering-example.png)
+    ![Suppression list page with category and reason filters applied](../assets/suppression-list-filtering-example.png)
 
     * The [allowed list](../../configuration/allow-list.md) enables you to specify individual email addresses or domains that will be the only recipients or domains authorized to receive the emails you are sending from a specific sandbox. This can prevent you from sending emails accidentally to real customer addresses when you are in a testing environment. Learn how to [enable the allowed list](../../configuration/allow-list.md).
 
     Learn more about deliverability management in [!DNL Adobe Journey Optimizer] [on this page](../../reports/deliverability.md).
+
+## Configure journeys
+
+Once channels are configured, set up the technical building blocks that journey authors need before they can build and publish journeys:
+
+* **Data Sources** — Connect journeys to external systems to retrieve additional data at run time (for example, loyalty tier, reservation status).
+* **Events** — Define the triggers that start or advance journeys when a customer action or business signal occurs.
+* **Actions** — Configure custom connections to third-party systems when using external message delivery platforms.
+
+For a step-by-step overview and configuration checklist, see [Configure journeys: Data Sources, Events, and Actions](../../configuration/about-data-sources-events-actions.md).
+
+>[!NOTE]
+>
+>This configuration is typically performed by a Data Engineer or technical administrator in coordination with journey authors.
 
 ## Additional capabilities
 
@@ -164,7 +181,7 @@ Collaborate with [Developers](developer.md) on API access and testing:
 Collaborate with [Marketers](marketer.md) on permissions and channel setup:
 
 * Assign appropriate permissions to create journeys and campaigns
-* Configure channels they'll use (email, push, SMS, etc.)
+* Configure channels they will use (email, push, mobile, etc.)
 * Support testing environments and approval workflows
 * Enable access to new features and capabilities
 * Share decision guides to help your team choose the right approach: [Journeys vs Campaigns](../journeys-vs-campaigns.md) and [Journey types: choose the right one](../../building-journeys/journey-types-selection.md)
@@ -175,9 +192,9 @@ Collaborate with [Marketers](marketer.md) on permissions and channel setup:
 
 Once the environment is configured:
 
-1. **Verify setup**: Confirm that all team members can access their required features
-2. **Monitor usage**: Use the administration dashboards to track system usage and identify issues
-3. **Maintain permissions**: Regularly review and update permissions as team roles evolve
+* **Verify setup**: Confirm that all team members can access their required features
+* **Monitor usage**: Use the administration dashboards to track system usage and identify issues
+* **Maintain permissions**: Regularly review and update permissions as team roles evolve
 
 ## Other role guides {#other-role-guides}
 
@@ -189,3 +206,5 @@ Once the environment is configured:
 | Marketer | [Get started for marketers](marketer.md) |
 
 Back to [Roles and responsibilities overview](../quick-start.md) · Back to [Get started](../../../rp_landing_pages/get-started-landing-page.md)
+
+{{$include /help/_includes/do-not-localize/start/ai-augmented-path-administrator.md}}

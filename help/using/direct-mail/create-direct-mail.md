@@ -16,6 +16,8 @@ product_v2:
 feature_v2:
   - id: d0a62d3c-b79e-47e4-929e-40ef3cffa037
     internal-label: Communication channels
+  - id: dc22c819-3f29-4e91-8b7d-5c6719831141
+    internal-label: Content management
 subfeature_v2:
   - id: f8d2e9f0-69c9-40cd-890f-71336c8dfff7
     internal-label: Preview
@@ -72,6 +74,8 @@ Browse the tabs below to learn how to add a Direct mail message in a campaign or
 
 >[!TAB Add a Direct mail message to a Journey]
 
+To add a direct mail message to a journey, follow these steps:
+
 1. Open your journey then drag and drop a **[!UICONTROL Direct mail]** activity from the **Actions** section of the palette.
 
 1. Provide basic information on your message (label, description, category), then choose the message configuration to use. The **[!UICONTROL configuration]** field is pre-filled, by default, with the last configuration used for that channel by the user. For more information on how to configure a journey, refer to [this page](../building-journeys/journey-gs.md).
@@ -90,7 +94,13 @@ Browse the tabs below to learn how to add a Direct mail message in a campaign or
 
 When your extraction file is ready, complete the configuration of your [journey](../building-journeys/journey-gs.md) to send it.
 
+>[!NOTE]
+>
+>Journey direct mail extraction files are generated according to the file routing frequency. Profiles are included in the next export after they reach the **[!UICONTROL Direct mail]** activity. With a frequency shorter than 24 hours, profiles can arrive in different export windows and produce multiple files during a day. To ensure one file per day, use a 24-hour routing frequency. For more information, see [Understand export timing and file generation](direct-mail-configuration.md#dm-export-timing).
+
 >[!TAB Add a Direct mail message to a Campaign]
+
+To create a direct mail campaign, follow these steps:
 
 1. Access the **[!UICONTROL Campaigns]** menu, then click **[!UICONTROL Create campaign]**.
 
@@ -100,9 +110,9 @@ When your extraction file is ready, complete the configuration of your [journey]
 
 1. To define your target audience, click the **[!UICONTROL Select audience]** button and choose from the available Adobe Experience Platform audiences. [Learn more](../audience/about-audiences.md).
 
-   >[!IMPORTANT]
+   >[!NOTE]
    >
-   >For now, audience selection is restricted to 3 million profiles. This limitation can lifted upon request to your Adobe representative.
+   >Audience selection supports up to 100 million profiles.
 
 1. In the **[!UICONTROL Identity namespace]** field, select the appropriate namespace to identify individuals within the chosen audience. [Learn more](../event/about-creating.md#select-the-namespace).
 
@@ -119,6 +129,10 @@ When your extraction file is ready, complete the configuration of your [journey]
 1. Campaigns can be scheduled for a specific date or set to recur at regular intervals. Learn how to configure the **[!UICONTROL Schedule]** of your campaign in [this section](../campaigns/campaign-schedule.md). 
     
 You can now start configuring the extraction file to send to your direct mail provider.
+
+>[!NOTE]
+>
+>Campaign direct mail extraction files are generated when the campaign starts. For recurring campaigns, a file is generated for each campaign execution.
 
 >[!ENDTABS]
 
@@ -138,11 +152,7 @@ The extraction file is required by direct mail providers to send mail to your cu
 
 1. From the campaign or journey configuration screen, click the **[!UICONTROL Edit content]** button to configure the extraction file content.
 
-1. To add decision policies to your direct mail message, select a column in the **[!UICONTROL Data Fields]** section and open the personalization editor using the ![](../experience-decisioning/assets/do-not-localize/editor-icon.svg) icon. Navigate to the **[!UICONTROL Decision policies]** menu to create and insert a decision policy. You can then use decision item attributes as column data in the extraction file.
-
-   >[!AVAILABILITY]
-   >
-   >Experience Decisioning in direct mail is a new capability. Previously, direct mail extraction files could not use the Decisioning engine; you can now add decision policies and include decision item attributes as column data in the export.
+1. To add decision policies to your direct mail message, select a column in the **[!UICONTROL Data Fields]** section and open the personalization editor using the ![Personalization editor](../experience-decisioning/assets/do-not-localize/editor-icon.svg) icon. Navigate to the **[!UICONTROL Decision policies]** menu to create and insert a decision policy. You can then use decision item attributes as column data in the extraction file.
 
    [Learn how to add a decision policy in direct mail](../experience-decisioning/create-decision-policy.md#add). For batch decisioning workflows and examples (personalized direct mail or export to downstream systems), see [Batch decisioning in direct mail](../experience-decisioning/batch-decisioning-direct-mail.md).
 
@@ -165,6 +175,8 @@ The extraction file is required by direct mail providers to send mail to your cu
    1. Click the **[!UICONTROL Add]** button to create a new column.
 
    1. The **[!UICONTROL Formatting]** pane displays on the right-hand side, allowing you to set up the selected column. Specify a **[!UICONTROL Label]** for the column.
+
+      Each column must have a **[!UICONTROL Label]**.
    
    1. In the **[!UICONTROL Data]** field, select the profile attributes to display using the [personalization editor](../personalization/personalization-build-expressions.md).
 
@@ -184,5 +196,8 @@ You can now test your direct mail message and send it to your audience. [Learn h
 * [Configure direct mail channel](direct-mail-configuration.md)
 * [Test and send direct mail](test-send-direct-mail.md)
 * [Preview and test content](../content-management/preview-test.md)
+* [Content authoring errors](../content-management/content-authoring-errors.md)
 
 For common questions about direct mail, see [Get started with direct mail](get-started-direct-mail.md). 
+
+{{$include /help/_includes/do-not-localize/direct-mail/ai-augmented-create-direct-mail.md}}

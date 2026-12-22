@@ -9,10 +9,10 @@ product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
-  - id: d998adac-2f81-400b-a669-d07bb196e4eb
-    internal-label: Journeys
   - id: fd59660e-de8a-4bfb-85dc-7fa546030c49
     internal-label: Conflict & prioritization
+  - id: d556b755-390a-43f0-be32-a08cf6236126
+    internal-label: Configuration
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -61,7 +61,7 @@ To assign a priority score to a journey or campaign, enter a numeric value (from
 
 If you were authoring this campaign and wanted to make sure that this campaign content is shown, you would give it a score of 100.  
 
-![](assets/priority-score.png)
+![Priority field in the Conflict management section of the journey properties](assets/priority-score.png)
 
 >[!IMPORTANT]
 >
@@ -86,8 +86,10 @@ In the **[!UICONTROL Conflict management]** section, the **[!UICONTROL Use journ
 
 To assign a priority score to the inbound actions defined in the **[!UICONTROL Action]** activity, unselect the **[!UICONTROL Use journey priority]** option and enter a numeric value (from 0-100) in the **[!UICONTROL Priority]** field. The higher the number, the higher the priority. 
 
-![](assets/action-journey-priority-score.png){width=70%}
+![Conflict management section of the Action activity with Use journey priority turned off](assets/action-journey-priority-score.png){width=70%}
 
 ## How-to video {#video}
 
 >[!VIDEO](https://video.tv.adobe.com/v/3435529?quality=12)
+
+{{$include /help/_includes/do-not-localize/conflict-prioritization/ai-augmented-priority-scores.md}}

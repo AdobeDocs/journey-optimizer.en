@@ -41,20 +41,24 @@ level_v2:
 
 Use the **[!UICONTROL Schedule]** tab to define the campaign schedule.
 
+>[!NOTE]
+>
+>When a campaign targets a batch audience, campaign scheduling and audience evaluation are separate clocks. The campaign uses the latest completed audience snapshot available when execution begins; changing the campaign start time does not recalculate the audience. Allow approximately two hours after segmentation completes for the audience to become ready for use, but treat this as a variable planning estimate rather than a guarantee. Actual timing depends on the sandbox, audience size, ingestion volume, export processing, and system load. If the audience is still being evaluated or exported, the campaign can use the previous completed snapshot. The **[!UICONTROL Trigger after batch audience evaluation]** control applies to supported recurring Read Audience journeys, not Action campaigns; schedule campaign execution after the expected segmentation and export completion and verify actual sandbox timing.
+
 ## Set a campaign start date
 
 By default, Action campaigns start once they are activated manually, and end as soon as the message has been sent once. If you do not want to execute your campaign right after its activation, you can specify a date and time at which the message should be sent in the **[!UICONTROL Campaign start]** section.
 
 When scheduling campaigns in [!DNL Adobe Journey Optimizer], ensure your start date/time aligns with the desired first delivery. For recurring campaigns, if the initial scheduled time has already passed, the campaigns will roll over to the next available time slot according to their recurrence rules.
 
-![](assets/campaign-start.png)
+![Campaign start section of the Schedule tab with a specific date and time](assets/campaign-start.png)
 
 ## Send at recipient's local time {#profile-timezone}
 
 >[!CONTEXTUALHELP]
 >id="ajo_campaigns_schedule_profile_timezone"
 >title="Use profile timezone"
->abstract="Send messages based on each recipient's profile timezone. All recipients will receive the message at the same local time, regardless of their geographic location. The system uses the "timeZone" field from Adobe Experience Platform profiles, with the campaign creator's timezone as fallback."
+>abstract="Send messages based on each recipient's profile timezone. All recipients will receive the message at the same local time, regardless of their geographic location. The system uses the `timeZone` field from Adobe Experience Platform profiles, with the campaign creator's timezone as fallback."
 
 When scheduling a campaign for a specific date and time, you can choose to send messages based on each recipient's profile timezone. This ensures that all recipients receive the message at the same local time, regardless of their geographic location.
 
@@ -62,7 +66,7 @@ For example, if you schedule a campaign to send at 9 AM using profile timezone, 
 
 >[!AVAILABILITY]
 >
->Scheduling using profile time zones is available for these outbound channels only: Email, Push, SMS, WhatsApp, and LINE.
+>Scheduling using profile time zones is available for these outbound channels only: Email, Push, Mobile message, WhatsApp, and LINE.
 
 To enable profile timezone scheduling:
 
@@ -70,7 +74,7 @@ To enable profile timezone scheduling:
 
 1. Enable the **[!UICONTROL Use profile timezone]** option.
 
-   ![](assets/campaign-profile-timezone.png)
+   ![Use profile timezone option in the Campaign start section of the Schedule tab](assets/campaign-profile-timezone.png)
 
 **How it works:**
 
@@ -86,9 +90,9 @@ For IANA naming, the identifiers are case-sensitive and must match the official 
 
 ## Set an execution frequency
 
-For **Email**, **SMS**, and **Push notification** actions, you can define a frequency at which the campaign's message should be sent. To do this, use the **[!UICONTROL Action triggers]** options in the campaign creation screen to specify if the campaign should be executed daily, weekly, or monthly.
+For **Email**, **Mobile message**, and **Push notification** actions, you can define a frequency at which the campaign's message should be sent. To do this, use the **[!UICONTROL Action triggers]** options in the **[!UICONTROL Schedule]** tab to specify if the campaign should be executed daily, weekly, or monthly.
 
-![](assets/campaign-frequency.png)
+![Action triggers section in the Schedule tab with a weekly frequency](assets/campaign-frequency.png)
 
 >[!NOTE]
 >
@@ -98,11 +102,11 @@ For **Email**, **SMS**, and **Push notification** actions, you can define a freq
 
 The **[!UICONTROL Campaign end]** section allows you to specify when a campaign should stop being executed. Outside of the specified dates, the campaign will not be executed.
 
-![](assets/campaign-end.png)
+![Campaign end section of the Schedule tab with After number of occurrences selected](assets/campaign-end.png)
 
 ## Set rate control
 
-[!DNL Journey Optimizer] allows you to enable rate control for outbound actions (Email, SMS, Push notifications).
+[!DNL Journey Optimizer] allows you to enable rate control for outbound actions (Email, Mobile messages, Push notifications).
 
 This feature is particularly useful for preventing overload on downstream systems, such as landing pages or customer care platforms. For example, you can set a rate limit of 165 messages per second to ensure steady delivery without overwhelming downstream systems.
 
@@ -111,11 +115,11 @@ To set rate control, enable the **[!UICONTROL Throttle delivery]** option in the
 * Minimum delivery rate supported: 1 per second.
 * Maximum delivery rate supported: 2000 per second when the "Throttle delivery" option is enabled.
 
-![](assets/throttling-rate-control.png)
+![Delivery settings section of the Schedule tab with Throttle delivery enabled](assets/throttling-rate-control.png)
 
 >[!IMPORTANT]
 >
->When setting a delivery rate, the maximum timeframe for which campaign audience can execute is 12 hours. If the delivery rate is set to a value which does not allow all the audience to be sent the message in the 12 hour timeframe, then the remaining profiles would be excluded from the campaign. You can see the count of these excluded profiles in the campaign report.
+>When setting a delivery rate, the maximum timeframe for which the campaign audience can execute is 12 hours. If the delivery rate is set to a value which does not allow all the audience to be sent the message in the 12 hour timeframe, then the remaining profiles would be excluded from the campaign. You can see the count of these excluded profiles in the campaign report.
 
 ## Send using waves
 
@@ -126,3 +130,5 @@ To deliver your campaign message in batches over time instead of all at once, yo
 ## Next steps {#next}
 
 Once your campaign schedule is ready, you can review and activate the campaign. [Learn more](review-activate-campaign.md)
+
+{{$include /help/_includes/do-not-localize/campaigns/ai-augmented-campaign-schedule.md}}

@@ -9,10 +9,10 @@ product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
-  - id: d998adac-2f81-400b-a669-d07bb196e4eb
-    internal-label: Journeys
   - id: fd59660e-de8a-4bfb-85dc-7fa546030c49
     internal-label: Conflict & prioritization
+  - id: d556b755-390a-43f0-be32-a08cf6236126
+    internal-label: Configuration
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -65,11 +65,11 @@ To create a journey capping rule, follow these steps:
 
     * To use an existing rule set, select it from the list. Journey capping rules can only be added to rule sets with the "journey" domain. You can check this information in the rule sets lists, in the **[!UICONTROL Domain]** column.
 
-        ![](assets/journey-capping-list.png)
+        ![Rule Sets list with the Domain column](assets/journey-capping-list.png)
 
     * To create the capping rule inside a new rule set, click **[!UICONTROL Create rule set]**, specify a unique name for the rule set and select "Journey" from the **[!UICONTROL Rule Set Domain]** drop-down, then click **[!UICONTROL Save]**.
 
-        ![](assets/journey-capping-rule-set.png)
+        ![Create rule set dialog with Journey as the Rule Set Domain](assets/journey-capping-rule-set.png)
 
 1. In the rule set screen, click the **[!UICONTROL Add Rule]** button then provide a unique name for the rule.
 
@@ -78,7 +78,7 @@ To create a journey capping rule, follow these steps:
     * **[!UICONTROL Journey Entry Cap]**: Limits the number of entries into the journey over a given period for a profile.
     * **[!UICONTROL Journey Concurrency Cap]**: Limits how many journeys a profile can be enrolled in simultaneously.
 
-    ![](assets/journey-capping-concurrency.png)
+    ![Add Rule dialog with the Rule Type set to Journey Concurrency Cap](assets/journey-capping-concurrency.png)
 
 1. Expand the sections below to learn how to configure each type of capping:
 
@@ -89,7 +89,7 @@ To create a journey capping rule, follow these steps:
         
     In this example, we want to restrict profiles from entering more than "5" journeys in a month.
 
-    ![](assets/journey-capping-entry-example.png)
+    ![Add Rule dialog for a Journey Entry Cap of 5 journeys per month](assets/journey-capping-entry-example.png)
 
     >[!NOTE]
     >
@@ -109,7 +109,7 @@ To create a journey capping rule, follow these steps:
 
     In this example, we want to restrict profiles from entering the journey if they are already enrolled into another journey containing the same rule set. If another journey within the next 7 days has a higher priority score, the profile will not enter this journey.
 
-    ![](assets/journey-capping-concurrency-example.png){width="50%" zommable="yes"}
+    ![Add Rule dialog for a Journey Concurrency Cap with a 7 Days look ahead](assets/journey-capping-concurrency-example.png){width="50%" zommable="yes"}
 
     +++
 
@@ -126,20 +126,23 @@ To create a journey capping rule, follow these steps:
 
 To apply a capping rule to a journey, access the journey and open its properties. In the **[!UICONTROL Capping rules]** drop-down, select the relevant rule set. Once the journey is activated, the capping rules defined in the rule set will take effect. 
 
-![](assets/journey-capping-apply.png)
+![Capping rules drop-down in the Conflict management section of journey properties](assets/journey-capping-apply.png)
 
 >[!NOTE]
 >
->If a journey is activated immediately, it can take up to 10 minutes for the system to begin suppressing customers. As a result, a message displays if you try to publish a journey with a start time thatis less than 10 minutes.
+>* A rule set can be applied to a maximum of 10 live journeys. This limit is enforced when you publish a journey.
+>* If a journey is activated immediately, it can take up to 10 minutes for the system to begin suppressing customers. As a result, a message displays if you try to publish a journey with a start time that is less than 10 minutes.
 
 ## Monitor rule set exclusions {#monitor}
 
 Once a journey is live, you can check in the journey report if the rule set has led to any exclusion from the journey, in the **[!UICONTROL Journey Exclusions]** table. The Journey Exclusions table includes detailed breakdowns of exclusions by rule set and rule name, providing insights into why profiles were discarded. [Learn how to work with journey reports](../reports/journey-global-report-cja.md)
 
-![](assets/journey-report.png)
+![Journey Exclusions table in the Journey Overview report](assets/journey-report.png)
 
 In addition, you can use the [Adobe Experience Platform Query Service](https://experienceleague.adobe.com/docs/experience-platform/query/api/getting-started.html){target="_blank"} to build queries to identify which rule caused a profile to not enter into a given journey. Query examples, including the discard sub-reason (`CAP_REACHED` or `LOWER_PRIORITY`), are available in [this section](../reports/query-examples.md#business-rules-queries).
 
 ## How-to video {#video}
 
 >[!VIDEO](https://video.tv.adobe.com/v/3435530?quality=12)
+
+{{$include /help/_includes/do-not-localize/conflict-prioritization/ai-augmented-journey-capping.md}}

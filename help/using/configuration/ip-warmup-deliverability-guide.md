@@ -9,7 +9,7 @@ role: Admin
 level: Experienced
 keywords: IP, deliverability, reputation, ISP, engagement
 exl-id: a4c4890e-fc69-498c-83c3-8a37c34e36ed
-TQID: https://experienceleague.adobe.com/NbOj5vAefLYsLD268hmcilqpbsyE1nxje86nTy1Jbco
+TQID: 'https://experienceleague.adobe.com/NbOj5vAefLYsLD268hmcilqpbsyE1nxje86nTy1Jbco'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -21,19 +21,18 @@ feature_v2:
   - id: fe338112-e2ce-4876-8989-fc4d497613f1
     internal-label: Email
 subfeature_v2:
-  - id: b3a93754-a8b8-46eb-9421-7eccaeeb3dff
-    internal-label: Best practices
   - id: c343082f-e963-4f57-a96b-b64d27f8118e
     internal-label: IP warmup plans
-  - id: cf64c7f6-7428-4ae5-b158-8df9771f38f4
-    internal-label: Channel configurations
+  - id: b3a93754-a8b8-46eb-9421-7eccaeeb3dff
+    internal-label: Best practices
   - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
     internal-label: Get started
-  - id: e5329d1b-e590-4e24-a3fb-ef3fe0f2c721
-    internal-label: Subdomains
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
@@ -81,7 +80,7 @@ Before you begin warming up your IP addresses, ensure all foundational elements 
 |------|----------------|-------------------|
 | Reserve fixed IP(s) and delegate subdomains in AJO | All future reputation attaches to these infrastructure elements. | Navigate to **[!UICONTROL Administration]** > **[!UICONTROL Channels]** > **[!UICONTROL Email settings]** > **[!UICONTROL Subdomains]**. [Learn more](delegate-subdomain.md) |
 | Configure SPF and DKIM | Confirms your sending server is legitimate and authorized. | Automatically handled by Adobe after [subdomain delegation](delegate-subdomain.md) and [channel configuration creation](channel-surfaces.md). |
-| Ensure DMARC record is configured (p=none)| Enables email authentication reporting and future enforcement policies. | Check that DMARC record is set up for all delegated subdomains. When delegating a new subdomain, you can set up DMARC directly in the interface. [Learn more](dmarc-record.md) |
+| Ensure DMARC record is configured (p=none) | Enables email authentication reporting and future enforcement policies. | Check that DMARC record is set up for all delegated subdomains. When delegating a new subdomain, you can set up DMARC directly in the interface. [Learn more](dmarc-record.md) |
 | Configure seed list monitoring | Detects inbox placement issues early in your warm-up process. | Add seed addresses when creating your channel configuration. [Learn more](seed-lists.md) |
 | Build Phase 1 high-engagement audience | Boosts early engagement metrics with your most active recipients. | Create an audience of less than 5,000 contacts who opened or clicked in the last 30 days. [Learn more](../audience/creating-a-segment-definition.md) |
 
@@ -107,6 +106,8 @@ Adobe Journey Optimizer includes a streamlined [IP warmup plans](ip-warmup-gs.md
 
 ### How it works
 
+To build sender reputation using IP warmup plans, follow these steps:
+
 1. **Create IP warmup campaigns**: Build one or more campaigns with the **[!UICONTROL IP warmup plan activation]** option enabled. [Learn more](ip-warmup-campaign.md)
 
 1. **Set up your plan**: Access **[!UICONTROL Administration]** > **[!UICONTROL Channels]** > **[!UICONTROL Email settings]** > **[!UICONTROL IP warmup plans]** and upload your phased warmup template prepared with your deliverability consultant. [Learn more](ip-warmup-plan.md)
@@ -131,7 +132,7 @@ Monitor these key performance indicators throughout your warmup:
 |--------|-----------------|-------------------|
 | Complaint rate | ≤ 0.1% | If exceeded, audit segment and suppress chronic complainers. |
 | Hard bounce rate | ≤ 2% | If exceeded, review list quality and hygiene practices. |
-| Open rate | ≥ 10% | If too low, verify you're targeting engaged audiences. |
+| Open rate | ≥ 10% | If too low, verify you are targeting engaged audiences. |
 
 ## Troubleshooting playbook {#troubleshooting}
 
@@ -145,11 +146,11 @@ Use this decision matrix to address common issues during your warmup:
 
 >[!IMPORTANT]
 >
->It's better to slow down your warmup than to attempt to repair a damaged sender reputation later. Always prioritize maintaining healthy metrics over aggressive volume ramping.
+>It is better to slow down your warmup than to attempt to repair a damaged sender reputation later. Always prioritize maintaining healthy metrics over aggressive volume ramping.
 
 ## Post-warmup best practices {#post-warmup}
 
-Once you've completed your warmup plan and metrics have stabilized:
+Once you have completed your warmup plan and metrics have stabilized:
 
 * **Maintain consistency**: Keep daily volume increases below 30% week-over-week to preserve your established reputation.
 
@@ -185,3 +186,5 @@ Once you've completed your warmup plan and metrics have stabilized:
 * [Delegate subdomains](delegate-subdomain.md)
 * [Manage suppression list](manage-suppression-list.md)
 * [Deliverability Best Practice Guide](https://experienceleague.adobe.com/docs/deliverability-learn/deliverability-best-practice-guide/introduction.html)
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-ip-warmup-deliverability-guide.md}}

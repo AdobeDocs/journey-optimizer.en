@@ -10,6 +10,10 @@ product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
+  - id: b423a773-0a58-4a77-b65d-3dd4ae6ef841
+    internal-label: Campaign Orchestration
+  - id: b3538224-471e-4c63-a444-9b19d89ae29c
+    internal-label: Activities
 subfeature_v2:
   - id: b5e335a9-0e5f-4dda-8845-c4ac5dca2be4
     internal-label: Orchestration activities
@@ -34,18 +38,18 @@ Save a custom filter from the rule builder to make it available for future use. 
 
 1. Optional: To make certain fields editable when using the filter, select the field and toggle on **[!UICONTROL Set as parameter]**. When you apply the filter, only these fields can be edited.
 
-    ![](assets/predefined-filter-parameter-enable.png)
+    ![Set as parameter toggle in the Custom condition pane of the rule builder](assets/predefined-filter-parameter-enable.png)
 
 1. To save the filter, click **[!UICONTROL Select or save filter]**, and select **[!UICONTROL Save as filter]**.
 
-    ![](assets/predefined-filter-save.png)
+    ![Save as filter option in the Select or save filter menu](assets/predefined-filter-save.png)
 
 1. Enter a label and a description for the filter, then click **[!UICONTROL Save]**.
 
     * To save the filter as a favorite, toggle on the **[!UICONTROL Favorite filter]** option. Learn more in [this section](#fav-filter).
     * To make the filter accessible to other users, enable the **[!UICONTROL Shared filter]** option. Learn more in [this section](#share-filter).
 
-    ![](assets/predefined-filter-save-name.png)
+    ![Save filter dialog to create a new predefined filter](assets/predefined-filter-save-name.png)
 
 Your custom filter is now available in the **Predefined Filters** list.
 
@@ -57,7 +61,7 @@ Predefined filters are available when defining queries in the rule builder.
 
 1. Choose **[!UICONTROL Select predefined filter]** and select a filter. You can also directly select a predefined filter from the list if it has been added to favorites.
 
-    ![](assets/predefined-filter-apply.png)
+    ![Select or save filter menu with the Favorite filters list in the rule builder](assets/predefined-filter-apply.png)
 
     >[!IMPORTANT]
     >
@@ -65,15 +69,15 @@ Predefined filters are available when defining queries in the rule builder.
 
 1. The filter opens in the canvas. Continue editing the condition as needed.
 
-    ![](assets/predefined-filter-added.png)
+    ![Conditions of the selected predefined filter opened in the rule builder canvas](assets/predefined-filter-added.png)
 
     If the filter you selected includes parameters, only the fields marked as parameters can be edited. They display in the pane next to the **[!UICONTROL Rule properties]** pane.
 
-    ![](assets/predefined-filter-parameter-apply.png)
+    ![Parameter pane of a predefined filter next to the Rule properties pane](assets/predefined-filter-parameter-apply.png)
 
     To edit the predefined filter itself, click the ![ellipsis button](assets/do-not-localize/rule-builder-icon-more.svg) button and select **[!UICONTROL Switch to rule edition]**. All changes apply only to the current rule you are building. The predefined filter is not modified.
 
-    ![](assets/predefined-filter-parameter-edit.png)
+    ![Switch to rule edition option in the more actions menu of a predefined filter](assets/predefined-filter-parameter-edit.png)
 
 ## Save a filter as a favorite {#fav-filter}
 
@@ -99,4 +103,6 @@ To edit or delete predefined filters, follow these steps:
 
 1. Select the ![ellipsis button](assets/do-not-localize/rule-builder-icon-more.svg) button next to a filter and choose the desired action.
 
-![](assets/predefined-filters-edit.png)
+![Actions menu of a filter in the Select predefined filter dialog](assets/predefined-filters-edit.png)
+
+{{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-predefined-filters.md}}

@@ -9,14 +9,18 @@ badge: label="Limited availability" type="Informative"
 role: User
 level: Beginner, Intermediate
 exl-id: c22a44a8-e4e2-453a-9ca2-b80f7c0edc19
-TQID: https://experienceleague.adobe.com/yMcftppDHaPWoP51PuYrV9OrzZxyrUcRwgoOvnlcbho
+TQID: 'https://experienceleague.adobe.com/yMcftppDHaPWoP51PuYrV9OrzZxyrUcRwgoOvnlcbho'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: fe96aceb-8194-4a8a-a6b0-75302d02804d
     internal-label: Integrations
-subfeature_v2: []
+  - id: dc22c819-3f29-4e91-8b7d-5c6719831141
+    internal-label: Content management
+subfeature_v2:
+  - id: f659587f-8bf8-5d99-be43-652c46ebaa44
+    internal-label: Content Assistant
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -56,7 +60,7 @@ topic_v2:
 
 ## Get started with GenStudio {#gs-genstudio}
 
-[Adobe GenStudio for Performance Marketing](https://experienceleague.adobe.com/en/docs/genstudio-for-performance-marketing/user-guide/home){target="_blank"} is a generative AI-first application that lets marketing teams create their own ads and emails to drive impactful, personalized marketing campaigns that adhere to your brand standards and complies with your enterprise policies. By leveraging Adobe AI technology, it provides a comprehensive suite of tools that simplify the complexities of content creation and management so that creatives can focus on innovation.
+[Adobe GenStudio for Performance Marketing](https://experienceleague.adobe.com/en/docs/genstudio-for-performance-marketing/user-guide/home){target="_blank"} is a generative AI-first application that lets marketing teams create their own ads and emails to drive impactful, personalized marketing campaigns that adhere to your brand standards and comply with your enterprise policies. By leveraging Adobe AI technology, it provides a comprehensive suite of tools that simplify the complexities of content creation and management so that creatives can focus on innovation.
 
 >[!AVAILABILITY]
 >
@@ -146,7 +150,7 @@ Start by exporting a [!DNL Journey Optimizer] HTML template including your brand
 
 1. In the Email Designer, select **[!UICONTROL Export HTML]** from the **[!UICONTROL More]** button.
 
-    ![](assets/genstudio-export-template.png){zoomable="yes"}
+    ![Export HTML option in the More menu of the Email Designer](assets/genstudio-export-template.png){zoomable="yes"}
 
 1. Upload this HTML exported template into [!DNL GenStudio for Performance Marketing]. <!--Make sure you detect the fields that the generative AI uses to insert content in order to create an actionable template.-->
 
@@ -170,7 +174,7 @@ Once you have created email variations in GenStudio, import them back into [!DNL
 
 1. On the Email Designer home page, select **[!UICONTROL Import HTML]** and click the **[!UICONTROL Adobe GenStudio for Performance Marketing]** button.
 
-    ![](assets/genstudio-pem-import-email.png){zoomable="yes"}
+    ![Import your email dialog with the Adobe GenStudio for Performance Marketing button](assets/genstudio-pem-import-email.png){zoomable="yes"}
 
 1. Browse the GenStudio experiences to start building your content. You can filter the experiences on several criteria such as products, personas, brands, or even colors.
 
@@ -178,15 +182,15 @@ Once you have created email variations in GenStudio, import them back into [!DNL
 
 1. Select an experience and click **[!UICONTROL Use]**.
 
-    ![](assets/genstudio-use-experience.png){zoomable="yes"}
+    ![Select an Experience dialog with one experience selected and the Use button](assets/genstudio-use-experience.png){zoomable="yes"}
 
 1. Select the folder where you want to import the GenStudio experience.
 
-    ![](assets/genstudio-choose-destination.png){zoomable="yes"}
+    ![Choose destination dialog for selecting the folder of the GenStudio experience](assets/genstudio-choose-destination.png){zoomable="yes"}
 
 1. The selected content displays in the Email Designer.
 
-    ![](assets/genstudio-email-content.png){zoomable="yes"}
+    ![Imported GenStudio experience displayed in the Email Designer](assets/genstudio-email-content.png){zoomable="yes"}
 
     >[!NOTE]
     >
@@ -200,7 +204,7 @@ Once you have created email variations in GenStudio, import them back into [!DNL
 
 1. Create several treatments and repeat the steps above to import and quickly leverage the other email experience variations that you created in [!DNL GenStudio].
 
-    ![](assets/genstudio-define-treatments.png){zoomable="yes"}
+    ![Treatments panel of a campaign with three email treatments](assets/genstudio-define-treatments.png){zoomable="yes"}
 
 1. Save your changes and [activate](../campaigns/review-activate-campaign.md) the campaign.
 
@@ -250,3 +254,5 @@ Yes, GenStudio is designed for collaboration. Multiple team members with appropr
 Discover the process of exporting an email template from Journey Optimizer to GenStudio for Performance Marketing, crafting brand-compliant emails using the template in GenStudio, and importing them seamlessly back into Journey Optimizer.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3456038/?quality=12)
+
+{{$include /help/_includes/do-not-localize/integrations/ai-augmented-genstudio.md}}

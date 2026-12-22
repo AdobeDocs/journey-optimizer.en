@@ -14,6 +14,8 @@ product_v2:
 feature_v2:
   - id: d0a62d3c-b79e-47e4-929e-40ef3cffa037
     internal-label: Communication channels
+  - id: a984631b-2bae-4860-9b15-69c41a799dcb
+    internal-label: APIs and SDKs
 subfeature_v2:
   - id: cc5c44e2-54a1-4927-b794-442cd87d8f74
     internal-label: In App channel
@@ -48,13 +50,13 @@ topic_v2:
 
 You can edit the In-app content to configure experience options:
 
-* In a **[!UICONTROL Campaign]**, from the **[!UICONTROL Action]** menu, click the **[!UICONTROL Edit content]** button to configure the message content.
+* In a **[!UICONTROL Campaign]**, from the **[!UICONTROL Action]** menu.
 
-    ![](assets/edit-in-app-content.png)
+    ![Content tab of a campaign opened to design the In-app message](assets/edit-in-app-content.png)
 
-* In a **[!UICONTROL Journey]**, from the advanced menu of your In-app **[!UICONTROL Action]**, you can start designing your content with the **[!UICONTROL Edit content]** button.
+* In a **[!UICONTROL Journey]**, from the advanced menu of your In-app **[!UICONTROL Action]**, you can start designing your content with the **[!UICONTROL Configure action]** button.
     
-    ![](assets/design_inapp_journey.png)
+    ![Configure action button in the In-app message action pane of a journey](assets/design_inapp_journey.png)
 
 The **[!UICONTROL Advanced formatting]** toggle activates additional options to customize the experience.
 
@@ -69,7 +71,7 @@ Once your In-app message is created, and its content defined and personalized, y
 
 From the **[!UICONTROL Message Layout]** section, select one of the four different layout options to choose from depending on your messaging needs. 
 
-![](assets/in_app_web_design_1.png)
+![Message layout section with layout options for the In-app message](assets/in_app_web_design_1.png)
 
 * **[!UICONTROL Fullscreen]**: This type of layout covers the entire screen of your audience devices.
     
@@ -98,11 +100,11 @@ From the **Content** tab, you can define and personalize the content of the noti
 ### Close button {#close-button}
 
 >[!CONTEXTUALHELP]
->id="ajo_campaigns_inapp_authoring_close"
+>id="ajo_campaigns_Inapp_authoring_closeButtton"
 >title="Choose the Style of your Close button."
 >abstract="The close button section gives you options to select variations of the message close button and an option to upload a custom image."
 
-![](assets/in_app_web_design_2.png)
+![Close button Style drop-down on the Content tab](assets/in_app_web_design_2.png)
 
 Choose the **[!UICONTROL Style]** of your **[!UICONTROL Close button]**.
 
@@ -121,15 +123,15 @@ If the **[!UICONTROL Advanced formatting mode]** is switched on, you can check t
 ### Media {#add-media}
 
 >[!CONTEXTUALHELP]
->id="ajo_campaigns_inapp_authoring_media"
+>id="ajo_campaigns_Inapp_authoring_Media"
 >title="Add media to your In-app message to create a compelling experience for end user."
 >abstract="Provide either a direct link to content or use the asset selector to pick media in Asset Essentials to add to your message."
 
-The **[!UICONTROL Media]** field allows you to add media to your In-app message to create a compelling experience for end user.
+The **[!UICONTROL Media]** field allows you to add media to your In-app message to create a compelling experience for end users.
 
-![](assets/in_app_web_design_3.png)
+![Media section with the Media URL field on the Content tab](assets/in_app_web_design_3.png)
 
-Type-in your Media URL or click the **[!UICONTROL Select Assets]** icon to directly add assets stored in your Assets library to your In-app message. [Learn more about asset management](../integrations/assets.md).
+Type in your Media URL or click the **[!UICONTROL Select Assets]** icon to directly add assets stored in your Assets library to your In-app message. [Learn more about asset management](../integrations/assets.md).
 You can also add an **[!UICONTROL Alternative text]** for screen reading applications.
 
 +++More options with advanced formatting
@@ -141,13 +143,13 @@ If the **[!UICONTROL Advanced formatting mode]** is switched on, you can customi
 ### Content {#title-body}
 
 >[!CONTEXTUALHELP]
->id="ajo_campaigns_inapp_authoring_content"
+>id="ajo_campaigns_Inapp_authoring_Content"
 >title="To compose your message, enter the content in the Header and Body fields."
 >abstract="Both header and body text can be added here. To include personalization tokens, open the personalization dialog."
 
 To compose your message, enter the content in the **[!UICONTROL Header]** and **[!UICONTROL Body]** fields.
 
-![](assets/in_app_web_design_4.png)
+![Content section for the message text on the Content tab](assets/in_app_web_design_4.png)
 
 Use the **[!UICONTROL Personalization]** icon to add personalization. Learn more about personalization in Adobe Journey Optimizer personalization editor [in this section](../personalization/personalize.md).
 
@@ -164,19 +166,19 @@ If the **[!UICONTROL Advanced formatting mode]** is switched on, you can choose 
 ### Buttons {#add-buttons}
 
 >[!CONTEXTUALHELP]
->id="ajo_campaigns_inapp_authoring_buttons"
+>id="ajo_campaigns_inapp_authoring_ctabuttons"
 >title="Add buttons for users to interact with your In-app message."
 >abstract="This section will allow you to add call-to-action buttons to your message. You can include custom text and targets for each button."
 
 Add buttons for users to interact with your In-app message.
 
-![](assets/in_app_web_design_5.png)
+![Buttons section with the Add button option on the Content tab](assets/in_app_web_design_5.png)
 
 To personalize your button:
 
 1. Edit the Button #1 text (primary) field. You can also use the **[!UICONTROL Personalization]** icon to define content and personalization data.
 
-1. Choose your **[!UICONTROL Interact event]** which defines your button's action after users interacted with it.
+1. Choose your **[!UICONTROL Interact event]** which defines your button's action after users interact with it.
 
 1. Enter your web URL or deep link in the **[!UICONTROL Target]** field.
 
@@ -207,11 +209,16 @@ From the **Settings** tab, you can define the message layout and preview your In
 >title="Preview your In-app message."
 >abstract="This is the preview image that will be displayed when your message is sent to the device's message summary."
 
+>[!CONTEXTUALHELP]
+>id="ajo_campaigns_Inapp_authoring_settingsPreview"
+>title="Preview your In-app message."
+>abstract="This is the preview image that will be displayed when your message is sent to the device's message summary."
+
 >[!NOTE]
 >
 >Preview is only available for Mobile In-app messages.
 
-![](assets/in_app_content_6.png)
+![Preview section with the App preview field on the Settings tab](assets/in_app_content_6.png)
 
 The **[!UICONTROL App Preview]** allows you to add a background behind your In-app message:
 
@@ -224,11 +231,17 @@ The **[!UICONTROL App Preview]** allows you to add a background behind your In-a
 ### Layout {#layout-options}
 
 >[!CONTEXTUALHELP]
->id="ajo_campaigns_inapp_authoring_layout"
+>id="ajo_campaigns_Inapp_authoring_layout"
 >title="Define the message layout of your In-app message."
 >abstract="This section allows you to add a background to your In-app message. This requires the UI takeover to be enabled."
 
-![](assets/in_app_web_design_6.png)
+>[!CONTEXTUALHELP]
+>id="ajo_campaigns_Inapp_authoring_settingsLayout"
+>title="Define the message layout of your In-app message."
+>abstract="This section allows you to add a background to your In-app message. This requires the UI takeover to be enabled."
+
+
+![Layout section with the Background image field on the Settings tab](assets/in_app_web_design_6.png)
 
 The **[!UICONTROL Background image]** field allows you to add a background to your In-app message:
 
@@ -243,7 +256,7 @@ The **[!UICONTROL Background image]** field allows you to add a background to yo
 >title="Define the message advanced settings."
 >abstract="This section empowers you to enhance the personalization of your in-app content, especially when you have Advanced Formatting enabled."
 
-![](assets/in_app_web_design_7.png)
+![Message section with the UI takeover option on the Settings tab](assets/in_app_web_design_7.png)
 
 The UI takeover option, enabled by default, allows you to darken the background behind your In-app message to emphasize the focus on your content.
 
@@ -259,27 +272,27 @@ If the **[!UICONTROL Advanced formatting mode]** is switched on, you can further
 
 * **[!UICONTROL Customize position]**: allows you to customize the position of your In-app messages on your users' screen. You can change the Vertical and Horizontal alignments.
 
-* **[!UICONTROL Customize animation]**: allows you to customize your Display and Dismiss animations, e.g. if you In-app notification appears from the left or top of your user's device.
+* **[!UICONTROL Customize animation]**: allows you to customize your Display and Dismiss animations, e.g. if your In-app notification appears from the left or top of your user's device.
 
-* **[!UICONTROL Message round corner]**: allows you to add round corner to your In-app notification by changing the **[!UICONTROL Corner radius]**.
+* **[!UICONTROL Message round corner]**: allows you to add round corners to your In-app notification by changing the **[!UICONTROL Corner radius]**.
 
 +++
 
 ## Data tab {#data-tab}
 
-From the **Data** tab, you can define a **[!UICONTROL Key]**​ and **[!UICONTROL Value]** to include custom variables in the payload. These key/value pairs allow you to pass additional data, depending on your specific configuration. 
+From the **Data** tab, you can define a **[!UICONTROL Key]** and **[!UICONTROL Value]** to include custom variables in the payload. These key/value pairs allow you to pass additional data, depending on your specific configuration. 
 
 For more information, refer to the [Developer documentation](https://developer.adobe.com/client-sdks/edge/adobe-journey-optimizer/in-app-message/tutorials/messaging-metadata).
 
 1. From the **[!UICONTROL Data]** tab, select **[!UICONTROL Add key/value pair]**.
     
-    ![](assets/in-app-data-menu.png)
+    ![Add key/value pair button on the Data tab](assets/in-app-data-menu.png)
 
-1. Fill in the **[!UICONTROL Key]**​ and **[!UICONTROL Value]** fields.
+1. Fill in the **[!UICONTROL Key]** and **[!UICONTROL Value]** fields.
 
-    ![](assets/in-app-data-menu-1.png)
+    ![Data tab with two key/value pairs filled in](assets/in-app-data-menu-1.png)
 
-1. Click ![](assets/do-not-localize/Smock_Delete_18_N.svg) to delete any pair needed.
+1. Click ![Delete](assets/do-not-localize/Smock_Delete_18_N.svg) to delete any pair needed.
 
 **Related topics:**
 
@@ -292,3 +305,7 @@ For more information, refer to the [Developer documentation](https://developer.a
 The video below shows how to author and test your In-app messages.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3410471?quality=12&learn=on)
+
+If your in-app content returns an error code, see [Content authoring errors](../content-management/content-authoring-errors.md).
+
+{{$include /help/_includes/do-not-localize/in-app/ai-augmented-design-in-app.md}}

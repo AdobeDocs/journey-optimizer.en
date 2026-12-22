@@ -9,8 +9,12 @@ role: User
 level: Intermediate
 keywords: fragments, journey, reuse, nodes, canvas, inventory, reusable
 version: Journey Orchestration
-feature_v2: []
-subfeature_v2: []
+feature_v2:
+  - id: baecb07f-ce89-4ebb-9cd9-0f7c053f944f
+    internal-label: Journey management
+subfeature_v2:
+  - id: b15c7c2e-788c-4eb7-86a8-390565b0d2c9
+    internal-label: Journey design
 ---
 
 # Journey Fragments {#journey-fragments}
@@ -37,7 +41,7 @@ To work with journey fragments, you need the following [permissions](../administ
 
 ## Access the Fragment Inventory {#journey-fragments-inventory}
 
-Journey fragments are accessible from the **[!UICONTROL Journeys]** section. Open the **[!UICONTROL Fragments]** tab to browse all available fragments in your sandbox.
+Journey fragments are accessible from the **[!UICONTROL Journeys]** section. Open the **[!UICONTROL Journey fragments]** tab to browse all available fragments in your sandbox.
 
 You can filter the list by fragment name, status, creation date, creator, last modified date, or tag.
 
@@ -59,7 +63,7 @@ To save journey nodes as a fragment directly from the journey canvas:
 1. Open a journey and select one or more connected nodes on the canvas.
 1. Click the **[!UICONTROL Save as Fragment]** icon in the toolbar.
 
-    ![Icon to insert a journey fragment](assets/journey-fragment-icon.png)
+    ![Icon to save the selected nodes as a journey fragment](assets/journey-fragment-icon.png)
 
 1. Enter a unique name for the fragment within your sandbox.
 
@@ -169,6 +173,7 @@ The following guardrails apply to journey fragments:
 * Only **connected nodes** can be saved together as a fragment.
 * A fragment **cannot contain a [Jump](jump.md) activity**.
 * A fragment can contain a **maximum of 20 nodes**.
+* In a fragment, a **[!UICONTROL Wait]** activity cannot immediately follow a **[!UICONTROL Business event]** activity. Insert another activity between them.
 * A sandbox can have a **maximum of 200 active fragments**.
 
 **Fragment usage**
@@ -197,7 +202,7 @@ A standard entry pattern — such as a [Read Audience](read-audience.md) node fo
 
 **Preferred channel**
 
-A fragment can evaluate a profile's preferred communication channel — email, push, or SMS — and route the profile accordingly. This logic can be reused across any journey involving outbound messaging, ensuring consistent channel preference management. The fragment can include the [Optimize](optimize.md) activity and all three channel branches.
+A fragment can evaluate a profile's preferred communication channel — email, push, or Mobile message — and route the profile accordingly. This logic can be reused across any journey involving outbound messaging, ensuring consistent channel preference management. The fragment can include the [Optimize](optimize.md) activity and all three channel branches.
 
 ![Preferred channel fragment example](assets/journey-fragments-uc-preferred-channel.png)
 
@@ -209,7 +214,7 @@ A timed welcome sequence — such as a series of three messages introducing a pr
 
 **Reaction-based wait and reminder**
 
-A fragment can encapsulate an Email activity followed by a [Reaction](reaction-events.md), waiting for the profile to open the email within a set number of days and sending a reminder if they did not. This logic is commonly reused in nurturing journeys and trial conversion flows. The fragment can include the Email and Reaction activities.
+A fragment can encapsulate an Action activity with the Email channel selected, followed by a [Reaction](reaction-events.md), waiting for the profile to open the email within a set number of days and sending a reminder if they did not. This logic is commonly reused in nurturing journeys and trial conversion flows. The fragment can include the Action and Reaction activities.
 
 ![Reaction-based reminder fragment example](assets/journey-fragments-uc-reminder.png)
 
@@ -226,3 +231,5 @@ A fragment can encapsulate an Email activity followed by a [Reaction](reaction-e
 **If I update a Journey Fragment, do existing journeys update too?**
 
 No. Journey fragments use a **copy behavior**: inserting a fragment creates a static copy of its nodes. Any updates made to the original fragment are not reflected in journeys that have already used it.
+
+{{$include /help/_includes/do-not-localize/building-journeys/ai-augmented-journey-fragments.md}}

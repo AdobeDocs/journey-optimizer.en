@@ -9,7 +9,7 @@ role: Admin
 level: Experienced
 keywords: IP, group, subdomains, deliverability
 exl-id: c2434086-2ed4-4cd0-aecd-2eea8f0a55f6
-TQID: https://experienceleague.adobe.com/UdieayUZxB6syucHx93TgILpTl6Tmg2DggCKuYAt048
+TQID: 'https://experienceleague.adobe.com/UdieayUZxB6syucHx93TgILpTl6Tmg2DggCKuYAt048'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -18,11 +18,9 @@ feature_v2:
     internal-label: Administration
   - id: d556b755-390a-43f0-be32-a08cf6236126
     internal-label: Configuration
-  - id: fe338112-e2ce-4876-8989-fc4d497613f1
-    internal-label: Email
-subfeature_v2:
   - id: b856530c-d60b-42d8-a19d-df2dfd7fe62a
     internal-label: Access control
+subfeature_v2:
   - id: c343082f-e963-4f57-a96b-b64d27f8118e
     internal-label: IP warmup plans
   - id: e5329d1b-e590-4e24-a3fb-ef3fe0f2c721
@@ -30,6 +28,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
@@ -58,13 +59,13 @@ To assign the corresponding permission to a specific **[!UICONTROL Role]**:
 
 1. From your **[!UICONTROL Role]** dashboard, click **[!UICONTROL Edit]**.
 
-    ![](assets/ip_permissions_1.png)
+    ![Edit button on the Role details page in the Permissions product](assets/ip_permissions_1.png)
 
 1. Drag and drop the **[!UICONTROL IP Warmup Configurations]** resource to assign permission.
 
 1. From the **[!UICONTROL IP Warmup Configurations]** resource drop-down, select which permission(s) your user needs: **[!UICONTROL View IP Warmup Plans]**, **[!UICONTROL Manage IP Warmup Plans]**, and/or **[!UICONTROL View IP Warmup Reports]**. You can select them all at once if needed. 
 
-    ![](assets/ip_permissions_2.png)
+    ![IP Warmup Configurations resource drop-down in the role editor](assets/ip_permissions_2.png)
 
 1. Click **[!UICONTROL Save]**.
 
@@ -74,15 +75,15 @@ To assign the corresponding role to a **[!UICONTROL User]**:
 
 1. From your **[!UICONTROL Role]** dashboard, access the **[!UICONTROL Users]** tab.
 
-    ![](assets/ip_permissions_3.png)
+    ![Users tab on the Deliverability Consultants role page](assets/ip_permissions_3.png)
        
 1. Click **[!UICONTROL Add user]** to assign the **[!UICONTROL Deliverability Consultant]** built-in role.
 
-    ![](assets/ip_permissions_4.png)
+    ![Add Users button on the Users tab of the Deliverability Consultants role](assets/ip_permissions_4.png)
 
 1. Select your **[!UICONTROL User]** and click **[!UICONTROL Save]**.
 
-    ![](assets/ip_permissions_5.png)
+    ![Save button in the Add Users dialog after selecting a user](assets/ip_permissions_5.png)
 
 +++
 
@@ -114,7 +115,7 @@ Before being able to create an IP warmup plan in the [!DNL Journey Optimizer] in
 
 Below is an example of a file containing an IP warmup plan.
 
-![](assets/ip-warmup-sample-file.png)
+![Warmup Plan tab of an example IP warmup plan Excel file](assets/ip-warmup-sample-file.png)
 
 ### Warmup Plan tab {#ip-warmup-plan-tab}
 
@@ -122,7 +123,7 @@ To create your IP warmup plan, fill in the first tab with the data you need to f
 
 * In the example above, a plan has been prepared spanning over 17 days (called '**runs**') to reach a target volume of over one million profiles.
 
-* This planned is executed through six **phases**, each of them containing at least one run.
+* This plan is executed through six **phases**, each of them containing at least one run.
 
 * You can have up to 6 columns (4 columns for domain groups, one for the **Others** column and one for **Engagement Days** column). In this example, the plan is divided into six columns:
 
@@ -145,7 +146,7 @@ Use the **[!UICONTROL Custom Domain Group]** tab to define a new domain group. F
 
 For example, if you add the custom domain Roadrunner, you want the following subdomains to be included - such as in the example below: roadrunner.com, nc.rr.com, tampabay.rr.com, rochester.rr.com, etc.
 
-![](assets/ip-warmup-sample-file-custom.png)
+![Custom Domain Group tab of the IP warmup plan Excel file](assets/ip-warmup-sample-file-custom.png)
 
 If you do not need custom domains, leave the **[!UICONTROL Custom Domain Group]** tab empty.
 
@@ -153,7 +154,7 @@ If you do not need custom domains, leave the **[!UICONTROL Custom Domain Group]*
 
 The **OOTB Domain Groups** tab of the IP Warmup plan template contains all the out-of-the-box main domain groups you can add to your plan.
 
-![](assets/ip-warmup-sample-file-ootb.png)
+![OOTB Domain Groups tab of the IP warmup plan Excel file](assets/ip-warmup-sample-file-ootb.png)
 
 >[!NOTE]
 >
@@ -219,7 +220,7 @@ au.com;ezweb.ne.jp;uqmobile.jp
 
 ### Example {#example}
 
-Let's say you want to have two custom domain groups:
+Let us say you want to have two custom domain groups:
 
 * One for Hotmail domains only.
 * One for all other domains from the domain group Microsoft (thus excluding all Hotmail domains).
@@ -228,7 +229,7 @@ Domains outside Hotmail and from the domain group Microsoft will be gathered int
 
 1. In the **[!UICONTROL Custom Domain Group]** tab, create the **Hotmail** domain group.
 
-1. Add all the the Hotmail domains on the same row.
+1. Add all the Hotmail domains on the same row.
 
     You can [copy and paste](#copy-paste) all the Hotmail domains listed in the [OOTB Domain Groups tab](#ootb-domain-groups-tab) section.
 
@@ -236,7 +237,7 @@ Domains outside Hotmail and from the domain group Microsoft will be gathered int
 
 1. Create the **Microsoft_X** domain group.
 
-1. Add all the the Microsoft domains that are not Hotmail on the same row. Similarly, you can [copy and paste](#copy-paste) them from the list above.
+1. Add all the Microsoft domains that are not Hotmail on the same row. Similarly, you can [copy and paste](#copy-paste) them from the list above.
 
 1. Go back to the **[!UICONTROL IP Warmup Plan]** tab.
 
@@ -260,9 +261,11 @@ Each domain now displays in a different column on the same row.
 
 ## Access and manage IP warmup plans {#manage-ip-warmup-plans}
 
+To view and manage your existing IP warmup plans, follow these steps:
+
 1. Access the **[!UICONTROL Administration]** > **[!UICONTROL Channels]** > **[!UICONTROL Email settings]** > **[!UICONTROL IP warmup plans]** menu. All the IP warmup plans created so far are displayed.
 
-    ![](assets/ip-warmup-filter-list.png)
+    ![Status filter panel on the IP warmup plans page](assets/ip-warmup-filter-list.png)
 
 1. You can filter on the status. The different statuses are:
 
@@ -278,7 +281,7 @@ Each domain now displays in a different column on the same row.
     >* Only plans with the **Not started** status can be deleted.
     >* The selected IP warmup plan will be permanently deleted.
 
-    ![](assets/ip-warmup-delete-plan.png)
+    ![Delete button for a Not started plan in the IP warmup plans list](assets/ip-warmup-delete-plan.png)
 
 ## Create an IP warmup plan {#create-ip-warmup-plan}
 
@@ -297,13 +300,13 @@ Each domain now displays in a different column on the same row.
 
 To create an IP warmup plan, follow the steps below.
 
-1. Access the **[!UICONTROL Administration]** > **[!UICONTROL Channels]** > **[!UICONTROL Email settings]**> **[!UICONTROL IP warmup plans]** menu, then click **[!UICONTROL Create IP warmup plan]**.
+1. Access the **[!UICONTROL Administration]** > **[!UICONTROL Channels]** > **[!UICONTROL Email settings]** > **[!UICONTROL IP warmup plans]** menu, then click **[!UICONTROL Create IP warmup plan]**.
 
-    ![](assets/ip-warmup-create-plan.png)
+    ![Create IP warmup plan button on the IP warmup plans page](assets/ip-warmup-create-plan.png)
 
 1. Fill in the IP warmup plan details: give it a name and a description.
 
-    ![](assets/ip-warmup-plan-details.png)
+    ![IP warmup plan details form on the Create IP warmup plan page](assets/ip-warmup-plan-details.png)
 
 1. Select the [configuration](channel-surfaces.md) that you want to warm up. Only marketing configurations are available for selection. [Learn more about email type](../email/email-settings.md#email-type)
 
@@ -317,7 +320,7 @@ To create an IP warmup plan, follow the steps below.
     You can also download the Excel template from the [!DNL Journey Optimizer] user interface and upload it after filling it with the IP warmup details.
     -->
 
-    ![](assets/ip-warmup-upload-success.png)
+    ![Create IP warmup plan page after the plan file is uploaded successfully](assets/ip-warmup-upload-success.png)
 
     >[!NOTE]
     >
@@ -325,10 +328,12 @@ To create an IP warmup plan, follow the steps below.
 
 1. Click **[!UICONTROL Create]**. All the phases, runs, columns and their content defined in the file you uploaded are automatically displayed in the [!DNL Journey Optimizer] interface.
 
-    ![](assets/ip-warmup-plan-uploaded.png)
+    ![IP warmup plan page with the phases and runs from the uploaded file](assets/ip-warmup-plan-uploaded.png)
 
     >[!NOTE]
     >
-    >The **[!UICONTROL Targeted]** column shows the sum of all the profiles targeted for each run, meaning all the profiles from each domain groups that you defined, including the **Others** column if any. 
+    >The **[!UICONTROL Targeted]** column shows the sum of all the profiles targeted for each run, meaning all the profiles from each domain group that you defined, including the **Others** column if any. 
 
 You are now ready to execute your IP warmup plan. [Learn more](ip-warmup-execution.md)
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-ip-warmup-plan.md}}

@@ -12,6 +12,8 @@ product_v2:
 feature_v2:
   - id: b3538224-471e-4c63-a444-9b19d89ae29c
     internal-label: Activities
+  - id: b423a773-0a58-4a77-b65d-3dd4ae6ef841
+    internal-label: Campaign Orchestration
 subfeature_v2:
   - id: b5e335a9-0e5f-4dda-8845-c4ac5dca2be4
     internal-label: Orchestration activities
@@ -41,7 +43,7 @@ To create an Orchestrated campaign, follow these steps:
 
     You will choose whether each message is marketing or transactional when you add a [channel activity](../orchestrated/activities/channels.md).
 
-     ![](assets/create-modal.png)
+     ![Create your campaign dialog with the Orchestration option selected](assets/create-modal.png)
 
 1. Define the campaign properties.
 
@@ -53,12 +55,18 @@ To create an Orchestrated campaign, follow these steps:
 
      1. Use the **[!UICONTROL Tags]** field to assign Adobe Experience Platform Unified Tags to your campaign. This allows you to easily classify them and improve search from the Orchestrated campaigns list. [Learn how to work with tags](../start/search-filter-categorize.md#tags).
      
+     1. If custom metadata fields have been defined and selected for Orchestrated campaigns, they are displayed in the **[!UICONTROL Metadata fields]** section of the campaign properties. Fill them in to track specific business information such as line of business, product or cost center. Fields marked with an asterisk are required. The values you enter are recorded in the **AJO Orchestrated Campaign Custom Metadata Dataset**, so you can use them for reporting and to build audiences. [Learn more on custom metadata](../administration/custom-metadata.md)
+
+         >[!AVAILABILITY]
+         >
+         >This capability is available in Limited Availability. Submit this [request form](https://forms.cloud.microsoft/r/WWZGnxTaCV) or contact your Adobe representative to gain access.
+
      1. Click **[!UICONTROL Save]**.
 
 
      You can access the campaign properties at any time using the ![Campaign settings icon](assets/do-not-localize/campaign-settings.svg) button next to the campaign's name.
 
-     ![](assets/inventory-create.png)
+     ![Campaign settings dialog opened from the button next to the campaign name](assets/inventory-create.png)
 
 ## Schedule the campaign {#schedule}
 
@@ -93,7 +101,7 @@ To configure the campaign schedule, follow these steps:
 
 1. Open the campaign and click the **[!UICONTROL As soon as possible]** button.
 
-     ![](assets/create-schedule.png)
+     ![Scheduler dialog opened from the As soon as possible button of the campaign](assets/create-schedule.png)
 
 1. Select an execution frequency for the campaign, then configure the available options. The settings vary depending on the selected frequency:
 
@@ -171,3 +179,5 @@ In the following example, the activity is configured so that the Orchestrated ca
 ## Next steps {#next}
 
 Once your campaign settings and schedule are configured, you are ready to start orchestrating the differents tasks it will perform. [Learn how to orchestrate campaign activities](../orchestrated/orchestrate-activities.md)
+
+{{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-create-orchestrated-campaign.md}}

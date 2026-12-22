@@ -10,15 +10,15 @@ level: Intermediate
 hide: true
 exl-id: ec1af88c-7b0a-4eaf-97e1-0d9676268fed
 badge: label="Beta" type="Informative"
-TQID: https://experienceleague.adobe.com/x-01SLf7JHabLWahy--Kbf8OQIDaUbu7r6YrM-vSs0o
+TQID: 'https://experienceleague.adobe.com/x-01SLf7JHabLWahy--Kbf8OQIDaUbu7r6YrM-vSs0o'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
-  - id: a9f73820-6899-47c2-a597-3fec28ab756a
-    internal-label: Reporting
   - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
     internal-label: Track and monitor
+  - id: a9f73820-6899-47c2-a597-3fec28ab756a
+    internal-label: Reporting
 subfeature_v2:
   - id: d145add9-d5b9-481b-aa8a-e15e6bb7f813
     internal-label: Performance monitoring
@@ -76,13 +76,13 @@ The **[!UICONTROL Campaign's Statistics]** widget details the main information r
 >
 >The **Objectives report** feature is currently only available for a set of organizations (Limited Availability). For more information, contact your Adobe representative.
 
-![](assets/performance_report.gif)
+![Campaign report Objective tab with the Select an objective dropdown](assets/performance_report.gif)
 
 The **[!UICONTROL Objectives]** tab allows you to better fine-tune your deliveries' reports by targeting one specific metric.
 
-The **[!UICONTROL Objectives]** listed are linked to **[!UICONTROL Datasets]** that define a connection to a system in order to retrieve additional information. A list of built-in **[!UICONTROL Objectives]** is available but you can add your own by adding new **[!UICONTROL Dataset]**. For the detailed procedure, refer to this [section](../reports/reporting-configuration.md).
+The **[!UICONTROL Objectives]** listed are linked to **[!UICONTROL Datasets]** that define a connection to a system in order to retrieve additional information. A list of built-in **[!UICONTROL Objectives]** is available but you can add your own by adding a new **[!UICONTROL Dataset]**. For the detailed procedure, refer to this [section](../reports/reporting-configuration.md).
 
-After selecting the Objectives you want to target on, the two **[!UICONTROL Performance overview]** and **[!UICONTROL Campaign objective]** widgets will provide a detailed summary of your delivery performance. 
+After selecting the Objectives you want to target, the two **[!UICONTROL Performance overview]** and **[!UICONTROL Campaign objective]** widgets will provide a detailed summary of your delivery performance. 
 
 With the **[!UICONTROL Campaign objective]** widget, you can also choose to compare your main objective with another metric.
 
@@ -94,11 +94,11 @@ With the **[!UICONTROL Campaign objective]** widget, you can also choose to comp
 
 The **[!UICONTROL Experimentation]** tab provides key insights into the performance of each variant, and identifies the most successful one.
 
-Note that defining the best performer might take some time, it will be represented by this icon ![](assets/experimentation_report_1.png).
+Note that defining the best performer might take some time; it will be represented by this icon ![Not yet conclusive badge](assets/experimentation_report_1.png).
 
 +++Learn more about the different metrics and widgets available for the Experimentation report.
 
-The **[!UICONTROL Experiment result]** widget details the performance of each variant. You can change your baseline by selecting one of the treatment from the **[!UICONTROL Baseline]** the drop-down. The best treatment will be represented with a star icon.
+The **[!UICONTROL Experiment result]** widget details the performance of each variant. You can change your baseline by selecting one of the treatments from the **[!UICONTROL Baseline]** drop-down. The best treatment will be represented with a star icon.
 
 The table presents the following metrics:
 
@@ -116,3 +116,5 @@ The **[!UICONTROL Confidence interval]** graph measures uncertainty around impro
 +++
 
 For a deep-dive in these results and how to interpret them, refer to [this page](../content-management/get-started-experiment.md#interpret-results).
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-objective-report.md}}

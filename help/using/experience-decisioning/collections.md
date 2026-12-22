@@ -7,24 +7,26 @@ role: User
 level: Intermediate
 exl-id: 099d1439-34f7-47fe-9181-0e9ce2032a01
 version: Journey Orchestration
-TQID: https://experienceleague.adobe.com/prHnL1lwDR5YZrYfB94Gp0-VH9pOf4kK2NJiUu1mLIU
+TQID: 'https://experienceleague.adobe.com/prHnL1lwDR5YZrYfB94Gp0-VH9pOf4kK2NJiUu1mLIU'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: a4cb03e1-327e-499d-9de8-e0c0db8a63a2
     internal-label: Decision capabilities
+  - id: a984631b-2bae-4860-9b15-69c41a799dcb
+    internal-label: APIs and SDKs
+subfeature_v2:
+  - id: a7a194a0-75e2-4913-8a83-14714fbf68e6
+    internal-label: Decisioning API
+  - id: eb547372-2a95-4d13-b0fd-f720c9895880
+    internal-label: Edge Decisioning
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
 level_v2:
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-subfeature_v2:
-  - id: a7a194a0-75e2-4913-8a83-14714fbf68e6
-    internal-label: Decisioning API
-  - id: eb547372-2a95-4d13-b0fd-f720c9895880
-    internal-label: Edge Decisioning
 ---
 # Collections {#collections}
 
@@ -47,7 +49,7 @@ subfeature_v2:
 >[!CONTEXTUALHELP]
 >id="ajo_exd_strategy_collection"
 >title="Choose a collection"
->abstract="Select the collection that contains the offers to consider. This step is mandatory when creating a selection strategy. Collections allow you to categorize and group your decision items according to your preferences. For instance, you can create a collection that includes all decision items with the "Yoga" value in the "Category" custom attribute."
+>abstract="Select the collection that contains the offers to consider. This step is mandatory when creating a selection strategy. Collections allow you to categorize and group your decision items according to your preferences. For instance, you can create a collection that includes all decision items with the **Yoga** value in the **Category** custom attribute."
 
 Collections allow you to categorize and group your decision items according to your preferences. These categories are created by crafting rules that leverage the attributes of decision items.
 
@@ -75,10 +77,12 @@ To create a collection, follow these steps:
     1. Repeat these steps to add as many rules as necessary. When multiple rules are added, you can choose between the **And** and **Or** operators to combine them. To do this, click the operator badge to switch between the two choices.
     1. Click the **[!UICONTROL Preview collection]** button to display the items that meet the rules that you have defined.
 
-    ![](assets/collection-create.png)
+    ![Create collection form with a Collection rules section](assets/collection-create.png)
 
 1. Once the collection rules have been defined, click **[!UICONTROL Create]**. The collection now displays in the list.
 
 >[!NOTE]
 >
->Each item collection can contain up to 500 offer items. [Learn more about Decisioning guardrails & limitations](gs-experience-decisioning.md#guardrails)
+>Each item collection can contain up to 500 offer items. [Learn more about Decisioning guardrails & limitations](decisioning-guardrails.md#item-collections)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-collections.md}}

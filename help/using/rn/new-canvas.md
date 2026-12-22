@@ -10,20 +10,23 @@ role: User
 level: Beginner, Intermediate
 hide: true
 exl-id: 03828fca-dde7-4b3b-b890-2c007d1245cc
-TQID: https://experienceleague.adobe.com/-QKSnBRN9yPYEq5ay9wD-uf4lLduJqmtlFWDnLYt1gk
+TQID: 'https://experienceleague.adobe.com/-QKSnBRN9yPYEq5ay9wD-uf4lLduJqmtlFWDnLYt1gk'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
   - id: a7b2bfc5-be71-4740-b371-76fa6be8df02
     internal-label: Release notes
-subfeature_v2:
-  - id: eac3bd2c-b027-4dfa-80d2-0bd752ae4794
-    internal-label: Product updates
-  - id: e437f8db-d1f7-44c0-bdc0-b0a361adc4c0
-    internal-label: Pre-release notes
-  - id: c4e1378f-bb85-43a2-8b7c-1623ad3b14b5
-    internal-label: Documentation updates
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
@@ -60,7 +63,7 @@ There is one limitation to the new journey model; it will **not be possible to c
 
 In the screenshot below, you can see the redesigned UI for the journey canvas (only available with the new model):
 
-![Redesigned journey canvas showing square activity boxes (Loyalty members read audience, Condition) branching into Welcome email and Slack message activities](assets/new-canvas2.png)
+![Redesigned journey canvas with square activity boxes branching from a Condition](assets/new-canvas2.png)
 
 **Any new feature added to the journey designer (including live reporting) will only be available for journeys on the new model from this point forward.**
 
@@ -68,14 +71,14 @@ In the screenshot below, you can see the redesigned UI for the journey canvas (o
 
 With the new journey model, we're introducing a new-and-improved **journey canvas UI**, which fits seamlessly within the [!DNL Adobe CX Enterprise] solutions and app ecosystem, making for an intuitive and efficient user experience. Any journey in the new model will be on that new design.
 
-![Animated demonstration of the new journey canvas design, showing a journey with Start, a Loyalty members read-audience activity, and End nodes](assets/new-canvas3.gif)
+![Building a journey on the redesigned canvas, from Read audience to Email](assets/new-canvas3.gif)
 
 Activities will now be represented by square boxes with the following capabilities:
 
 * The first line represents the activity type which will often be overwritten by more contextual information (on Read Audiences, it will contain the name of the selected audience), or by a custom label if you define one. 
 * The second line always represents the activity type.
 
-![Activity box showing the activity label "Loyalty members" on the first line and the activity type "Read audience" on the second line](assets/new-canvas4.png)
+![Activity box with the Loyalty members label above the Read audience type](assets/new-canvas4.png)
 
 This new UI improves the readability of the journey canvas by providing **clearer activity labels and types**.
 
@@ -93,7 +96,7 @@ For each activity within every live journey using the new model, you have access
 * The count of profiles entering this activity.
 * The count of profiles exiting this activity due to an error.
 
-![Live journey canvas showing entered and error counts for each activity, including Test profiles, Condition, and multiple Slack custom actions across different paths](assets/new-canvas6bis.png)
+![Live journey canvas with Entered and Error counts on each activity](assets/new-canvas6bis.png)
 
 <!--
 `

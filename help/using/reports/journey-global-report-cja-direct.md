@@ -8,15 +8,17 @@ topic: Content Management
 role: User
 level: Intermediate
 exl-id: 6fae8beb-ca40-40a1-8939-c309fbf46c4f
-TQID: https://experienceleague.adobe.com/PJzFoRuT00YI5StKCspzxvklhZKh-53PLDvJjTRuGk4
+TQID: 'https://experienceleague.adobe.com/PJzFoRuT00YI5StKCspzxvklhZKh-53PLDvJjTRuGk4'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
-  - id: a9f73820-6899-47c2-a597-3fec28ab756a
-    internal-label: Reporting
   - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
     internal-label: Track and monitor
+  - id: a9f73820-6899-47c2-a597-3fec28ab756a
+    internal-label: Reporting
+  - id: d998adac-2f81-400b-a669-d07bb196e4eb
+    internal-label: Journeys
 subfeature_v2:
   - id: d145add9-d5b9-481b-aa8a-e15e6bb7f813
     internal-label: Performance monitoring
@@ -48,13 +50,17 @@ topic_v2:
 
 You can access your Direct mail journey report by clicking the **[!UICONTROL View report]** button within your journey. [Learn more](report-gs-cja.md)
 
-![](assets/report-access-jo.png)
+![View report button in the top bar of the journey](assets/report-access-jo.png)
 
 >[!ENDSHADEBOX]
 
+>[!NOTE]
+>
+>Direct mail channel-level metrics appear only after the scheduled file export, not immediately when profiles enter or exit the Direct mail action. Feedback events are generated after export, so the reporting delay depends on the [export frequency configured for journeys](../direct-mail/direct-mail-configuration.md#file-routing-configuration).
+
 ## Sending Statistics {#sending-statistics-directmail}
 
-![](assets/cja-direct-sending-stat.png)
+![Sending Statistics table for direct mail in the journey report](assets/cja-direct-sending-stat.png)
 
 The **[!UICONTROL Sending Statistics]** table gives you an insight of your direct mail journeys' performance. See key metrics like the number of targeted recipients and successfully delivered pieces, helping you gauge the reach and effectiveness of your mailings.
 
@@ -76,7 +82,7 @@ The **[!UICONTROL Sending Statistics]** table gives you an insight of your direc
 
 ## Delivery status {#delivery-status-directmail}
 
-![](assets/cja-direct-delivery-status.png)
+![Delivery Status donut chart for direct mail in the journey report](assets/cja-direct-delivery-status.png)
 
 The **[!UICONTROL Delivery status]** graph provides a comprehensive view of data related to sent direct mail messages in your journey, offering insights into key metrics such as delivered and errors. This enables a detailed analysis of the direct mail messages sending process, providing valuable information on the efficiency and performance of your journeys.
 
@@ -84,7 +90,7 @@ The **[!UICONTROL Delivery status]** graph provides a comprehensive view of data
 
 * **[!UICONTROL Delivered]**: Number of direct mail messages successfully sent, in relation to the total number of sent direct mail messages.
 
-* **[!UICONTROL Outbound errors]**: Total number of errors that occurred during a the sending process preventing your direct mail messages from being sent to profiles.
+* **[!UICONTROL Outbound errors]**: Total number of errors that occurred during the sending process preventing your direct mail messages from being sent to profiles.
 
 * **[!UICONTROL Outbound exclusions]**: Number of profiles which have been excluded by Adobe Journey Optimizer.
 
@@ -96,8 +102,10 @@ The **[!UICONTROL Error Reasons]** table allows you to identify the specific err
 
 ## Excluded reasons {#exclude-reasons-directmail}
 
-[](assets/cja-direct-excluded.png)
+![Excluded Reasons table of profile exclusion reasons for direct mail](assets/cja-direct-excluded.png)
 
 The **[!UICONTROL Exclude Reasons]** table visually depicts the diverse factors that led to the exclusion of user profiles from the targeted audience, preventing them from receiving your direct mail messages.
 
 Refer to [this page](exclusion-list.md) for the comprehensive list of exclusion reasons.
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-journey-global-report-cja-direct.md}}

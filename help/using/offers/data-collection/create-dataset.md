@@ -9,34 +9,53 @@ role: Developer
 level: Experienced
 exl-id: 99963ef4-0b19-475e-96f4-2eac3f680c6f
 version: Journey Orchestration
-TQID: https://experienceleague.adobe.com/SnbdXcSaDXxO1OapmRL3YYwRmCbBFqcuPlxFt-NEZCc
+TQID: 'https://experienceleague.adobe.com/SnbdXcSaDXxO1OapmRL3YYwRmCbBFqcuPlxFt-NEZCc'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
+  - id: edbd1a0e-46c8-49da-8c10-dba9ec80bba9
+    internal-label: Experience Platform
 feature_v2:
-  - id: a4cb03e1-327e-499d-9de8-e0c0db8a63a2
-    internal-label: Decision capabilities
   - id: ad78185d-8f79-40ad-9bad-cbde74af74ee
     internal-label: Guardrails and limitations
-role_v2:
-  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
-    internal-label: Developer
-topic_v2:
-  - id: d3cdead0-685a-4489-9250-4bb709942f66
-    internal-label: Data collection
-  - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
-    internal-label: Data management
+  - id: a4cb03e1-327e-499d-9de8-e0c0db8a63a2
+    internal-label: Decision capabilities
+  - id: a984631b-2bae-4860-9b15-69c41a799dcb
+    internal-label: APIs and SDKs
+  - id: 69102627-e6ba-56f5-ae85-9cc5357f529e
+    internal-label: Offers
+  - id: aeebb91a-f216-4d5f-8da1-3a7e6f696ed0
+    internal-label: Data management activity
 subfeature_v2:
   - id: a7a194a0-75e2-4913-8a83-14714fbf68e6
     internal-label: Decisioning API
   - id: eb547372-2a95-4d13-b0fd-f720c9895880
     internal-label: Edge Decisioning
+  - id: 687cafea-8a14-5656-a74f-20be1c58b419
+    internal-label: Ranking
+  - id: b4e198c6-7f7a-437c-9abd-3255b73e0994
+    internal-label: Decision management limitations
+  - id: d6e5c7fd-c1d6-4137-98cd-138ccde6752f
+    internal-label: Datasets
+role_v2:
+  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
+topic_v2:
+  - id: d3cdead0-685a-4489-9250-4bb709942f66
+    internal-label: Data collection
+  - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
+    internal-label: Data management
 ---
 # Create a dataset to collect events {#create-dataset}
 
->[!TIP]
+>[!IMPORTANT]
 >
->Decisioning, [!DNL Adobe Journey Optimizer]'s new decisioning capability, is now available via the code-based experience and email channels! [Learn more](../../experience-decisioning/gs-experience-decisioning.md)
+>This page covers creating a dataset to collect events for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Create a dataset to collect events](../../experience-decisioning/data-collection/create-dataset.md).
+>
+>Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
 To collect experience events, you first need to create a dataset where these events will be sent.
 
@@ -46,24 +65,24 @@ Start by creating the schema that will be used in your dataset:
 
 1. Click **[!UICONTROL Create schema]**, in the top right, select **[!UICONTROL Experience Event]** and click **Next**.
 
-    ![](../assets/ai-ranking-xdm-event.png)
+    ![Select a class step of Create schema with Experience Event selected](../assets/ai-ranking-xdm-event.png)
 
     >[!NOTE]
     >
     >Learn more about XDM schemas and fields groups in the [XDM System overview documentation](https://experienceleague.adobe.com/docs/experience-platform/xdm/home.html){target="_blank"}.
 
 1. Enter a name and description for your schema and click **Finish**.
-    ![](../assets/ai-ranking-xdm-event-2.png)
+    ![Name and review step of schema creation](../assets/ai-ranking-xdm-event-2.png)
 
 1. From the **[!UICONTROL Field groups]** section on the left, select **[!UICONTROL Add]**.
 
-    ![](../assets/ai-ranking-fields-groups.png)
+    ![Untitled schema composition screen with the Add button for Field groups](../assets/ai-ranking-fields-groups.png)
 
 1. In the **[!UICONTROL Search]** field, type "proposition interaction".
 
 1. Select the **[!UICONTROL Experience Event - Proposition Interactions]** field group and click **[!UICONTROL Add field groups]**.
 
-    ![](../assets/ai-ranking-add-field-group.png)
+    ![Add field groups dialog with Experience Event - Proposition Interactions selected](../assets/ai-ranking-add-field-group.png)
 
     >[!CAUTION]
     >
@@ -81,13 +100,13 @@ you are now ready to create a dataset using this schema. To do this, follow the 
 
 1. Click **[!UICONTROL Create dataset]** and select **[!UICONTROL Create dataset from schema]**.
 
-    ![](../assets/ai-ranking-create-dataset-from-schema.png)
+    ![Create dataset page with the Create dataset from schema option](../assets/ai-ranking-create-dataset-from-schema.png)
     
 1. Select the schema you just created from the list and click **[!UICONTROL Next]**.
 
 1. Provide a unique name for the dataset in the **[!UICONTROL Name]** field and click **[!UICONTROL Finish]**.
 
-    ![](../assets/ai-ranking-dataset-name.png)
+    ![Configure dataset step with a name entered in the Name field](../assets/ai-ranking-dataset-name.png)
 
 >[!NOTE]
 >

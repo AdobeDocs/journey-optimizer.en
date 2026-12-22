@@ -25,8 +25,6 @@ subfeature_v2:
     internal-label: Email design
   - id: f8d2e9f0-69c9-40cd-890f-71336c8dfff7
     internal-label: Preview
-  - id: fb9a80eb-bebc-492f-a0e9-584595621ebb
-    internal-label: Publish
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -48,6 +46,8 @@ topic_v2:
 **On this page:** Learn how to design email content from scratch in the Adobe Journey Optimizer Email Designer by adding structures and content components, then personalizing and previewing your email.
 
 >[!ENDSHADEBOX]
+
+<!-- **When to use this approach:** To build a responsive email visually, by adding structure and content components in the Email Designer. Compare all methods on the [Start creating content](../../rp_landing_pages/start-creating-content-landing-page.md#choose-method) page. -->
 
 >[!CONTEXTUALHELP]
 >id="ac_structure_components_email"
@@ -101,52 +101,61 @@ To start building your content, follow the steps below:
 
 1. From the Designer home page, select the **[!UICONTROL Design from scratch]** option.
 
-    ![](assets/email_designer.png)
+    ![Create your email screen with the Design from scratch option](assets/email_designer.png)
 
+1. To get started quickly, use **[!UICONTROL Modules]** — ready-to-use, pre-designed content blocks such as headers, hero sections, and footers — to speed up email creation and keep your campaigns visually consistent. [Learn more about modules](email-modules.md)
 
-1. Accelerate your email creation with Generate Content and generate complete email content with text and images using [Generate full content with AI](../content-management/generative-full-content.md).
+    ![Modules tab in the left panel of the Email Designer](assets/email_designer_modules_tab.png)
 
-1. Start designing your content by drag and dropping **[!UICONTROL Structures]** into the canvas to define the layout of your email.
+1. Otherwise, design your content by dragging and dropping **[!UICONTROL Structures]** into the canvas to define the layout of your email.
 
-   >[!NOTE]
+   >[!TIP]
    >
-   >Stacking columns is not compatible with all email programs. When not supported, columns will not be stacked.
-
-    <!--Once placed in the email, you cannot move nor remove your components unless there is already a content component or a fragment placed inside. This is not true in AJO - TBC?-->
+   >Alternatively, accelerate your email creation with Generate Content to generate complete email content, including text and images, using [Generate full content with AI](../content-management/generative-full-content.md). You can then skip ahead to previewing and validating your content.
 
 1. Add as many **[!UICONTROL Structures]** as needed and edit their settings in the dedicated pane on the right.
 
-    ![](assets/email_designer_structure_components.png)
+    ![Structures panel and Structure settings pane in the Email Designer](assets/email_designer_structure_components.png)
 
-    Select the **[!UICONTROL n:n column]** component to define the number of columns of your choice (between 3 and 10). You can also define the width of each column by moving the arrows at the bottom of each column.
+    >[!NOTE]
+    >
+    >On narrow screens (e.g. mobile), columns stack vertically by default for readability. Some email clients do not support this behavior, in which case columns remain side-by-side. You can also turn this off using the **[!UICONTROL Do not stack columns on mobile]** toggle in the **[!UICONTROL Settings]** tab.
 
-   >[!NOTE]
-   >
-   >Each column size cannot be under 10% of the total width of the structure component. You cannot remove a column that is not empty.
+1. Most of the structures (**[!UICONTROL 1:1 column]**, **[!UICONTROL 2:2 column]**, **[!UICONTROL 1:2 column Left]**, and so on) are fixed presets. Select the **[!UICONTROL n:n column]** component instead to define any number of columns of your choice (between 3 and 10).
 
-1. Expand the **[!UICONTROL Contents]** section and add as many elements as you need into one or more structure components. [Learn more about content components](content-components.md)
+    ![Email Designer showing the Settings tab for a selected structure component, with the Columns number field highlighted](assets/email_designer_structure_columns.png)
 
-1. Each component can be further customized using the **[!UICONTROL Settings]** or **[!UICONTROL Style]** tabs in the right menu. For example, you can change the text style, padding or margin of each component. [Learn more about alignment and padding](alignment-and-padding.md)
+    You can increase the **[!UICONTROL Columns number]** of an existing structure at any time from the **[!UICONTROL Settings]** tab, even after adding content to it — your existing content is preserved instead of being lost.
 
-    ![](assets/email_designer_structure_component.png)
+    You can also adjust the width of each column directly on the canvas or by editing the percentages in the **[!UICONTROL Settings]** tab.
+
+    >[!NOTE]
+    >
+    >Each column size cannot be under 10% of the total width of the structure component. You cannot remove a column that is not empty.
+
+1. From the **[!UICONTROL Contents]** section, add as many elements as you need into one or more structure components. [Learn more about content components](content-components.md)
+
+1. Each component can be further customized using the **[!UICONTROL Settings]** or **[!UICONTROL Styles]** tabs in the right menu. For example, you can change the text style, padding or margin of each component. [Learn more about alignment and padding](alignment-and-padding.md)
+
+    ![Contents section and Settings tab of an Image component in the Email Designer](assets/email_designer_structure_component.png)
 
 1. From the **[!UICONTROL Asset picker]**, you can directly select assets stored in the **[!UICONTROL Assets library]**. [Learn more about asset management](../integrations/assets.md)
 
     Double-click the folder which contains your assets. Drag and drop them into a structure component.
 
-    ![](assets/email_designer_asset_picker.png)
+    ![Email Designer Assets panel showing the asset library files, with an image being dragged into the canvas](assets/email_designer_asset_picker.png)
 
-1. Insert personalization fields to customize your content from profiles attributes, audience memberships, Contextual attributes, and more. [Learn more about content personalization](../personalization/personalize.md)
+1. Insert personalization fields to customize your content from profile attributes, audience memberships, Contextual attributes, and more. [Learn more about content personalization](../personalization/personalize.md)
 
-    ![](assets/email_designer_personalization.png)
+    ![Email Designer text toolbar with the Add Personalization button highlighted above a selected text block](assets/email_designer_personalization.png)
 
 1. Click **[!UICONTROL Enable condition content]** to add dynamic content and adapt the content to the targeted profiles based on conditional rules. [Get started with dynamic content](../personalization/get-started-dynamic-content.md)
 
-    ![](assets/email_designer_dynamic-content.png)
+    ![Enable conditional content button in the toolbar of a Text component](assets/email_designer_dynamic-content.png)
 
 1. Click the **[!UICONTROL Links]** tab from the left pane to display all the URLs of your content that will be tracked. You can modify their **[!UICONTROL Tracking Type]** or **[!UICONTROL Label]** and add **[!UICONTROL Tags]** if needed. [Learn more about links and tracking](message-tracking.md)
 
-    ![](assets/email_designer_links.png)
+    ![Links tab in the Email Designer with a tracked URL expanded for editing](assets/email_designer_links.png)
 
 1. If needed, you can further personalize your email by clicking **[!UICONTROL Switch to code editor]** from the advanced menu. This allows you to edit the email source code, for example to add tracking or custom HTML tags. [Learn more about the code editor](code-content.md)
 
@@ -156,8 +165,14 @@ To start building your content, follow the steps below:
 
 1. Once your content is ready, use either simulation method to check rendering. You can choose the desktop or mobile view. Detailed information is available in the [Content Management](../content-management/preview-test.md) section.
 
-    ![](assets/email_designer_simulate_content.png)
+    ![Email Designer canvas with the Simulate Content button highlighted in the top toolbar](assets/email_designer_simulate_content.png)
 
 1. You can also validate your content quality to assess readability, effectiveness, and content cohesiveness. [Learn more about content quality validation](../content-management/brands-score.md#validate-quality)
 
 1. When your content is ready, click **[!UICONTROL Save]**.
+
+    >[!NOTE]
+    >
+    >With auto save, your changes are automatically saved in the Email Designer after about 10 seconds of inactivity. This capability is in Limited Availability. Contact your Adobe representative to gain access.
+
+{{$include /help/_includes/do-not-localize/email/ai-augmented-content-from-scratch.md}}

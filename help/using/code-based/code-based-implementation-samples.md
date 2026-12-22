@@ -6,7 +6,7 @@ topic: Content Management
 role: Developer
 level: Experienced
 exl-id: e5ae8b4e-7cd2-4a1d-b2c0-8dafd5c4cdfd
-TQID: https://experienceleague.adobe.com/YJlONn7IigQAhIQJLvX58tmAYzvaTCnRdModuGJTeB0
+TQID: 'https://experienceleague.adobe.com/YJlONn7IigQAhIQJLvX58tmAYzvaTCnRdModuGJTeB0'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -17,12 +17,17 @@ feature_v2:
     internal-label: APIs and SDKs
   - id: df64005d-8f9a-422e-ba4d-c6f6dc3454b4
     internal-label: Use cases
+  - id: 1210f62b-45d9-5d36-8d8d-0f9049ffa368
+    internal-label: Code-based Experiences
 subfeature_v2:
   - id: f88eedcc-cf3e-46b8-9e94-0293589325f3
     internal-label: Code based channel
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
@@ -49,7 +54,7 @@ Code-based experience supports any type of customer implementation. On this page
 
 >[!IMPORTANT]
 >
->Follow [this link](https://github.com/adobe/alloy-samples/tree/main/ajo){target="_blank"} to find sample implementations for different personalization and experimentation use cases. Check them out and run them in order to better understand what are the implementation steps needed and how the end-to-end personalization flow works.
+>Follow [this link](https://github.com/adobe/alloy-samples/tree/main/ajo){target="_blank"} to find sample implementations for different personalization and experimentation use cases. Check them out and run them in order to better understand what implementation steps are needed and how the end-to-end personalization flow works.
 
 ➡️ Learn more about configuring the Web SDK for code-based experiences and decisioning in [these tutorials](code-based-decisioning-implementations.md#tutorials)
 
@@ -67,6 +72,8 @@ If you have a client-side implementation, you can use one of the AEP client SDKs
 
 ### How it works - Web SDK {#client-side-how}
 
+To fetch, display, and track code-based experiences with the Web SDK, follow these steps:
+
 1. [Web SDK](https://experienceleague.adobe.com/docs/experience-platform/edge/home.html){target="_blank"} is included on the page.
 
 1. You need to use the `sendEvent` command and specify the [surface URI](code-based-surface.md)<!--( or location/path)--> to fetch personalization content.
@@ -80,7 +87,7 @@ If you have a client-side implementation, you can use one of the AEP client SDKs
     }).then(applyPersonalization("#sample-json-content"));
     ```
 
-1. Code-based experience items should be manually applied by the implementation code (using the [`applyPersonalization`](https://github.com/adobe/alloy-samples/blob/ac83b6927d007dc456caad2c6ce0b324c99c26c9/ajo/personalization-client-side/public/script.js){target="_blank"} method) to update the DOM based on the decision.
+1. Code-based experience items should be manually applied by the implementation code to update the DOM based on the decision. The sample uses [`applyPersonalization`](https://github.com/adobe/alloy-samples/blob/ac83b6927d007dc456caad2c6ce0b324c99c26c9/ajo/personalization-client-side/public/script.js){target="_blank"}, a helper function defined in the sample application. It is not a Web SDK command.
 
 1. For code-based experience journeys and campaigns, display events must manually be sent to indicate when the content has been displayed. This is done via the `sendEvent` command.
 
@@ -101,12 +108,17 @@ If you have a client-side implementation, you can use one of the AEP client SDKs
                   scopeDetails: scopeDetails,
                 },
               ],
+              propositionEventType: {
+                display: 1
+              },
             },
           },
         },
       });
     }
     ```
+
+    Display events require both `eventType` and `propositionEventType`. If either is missing, the display counter does not increment. Tokens are optional in display events. If you omit `propositionAction.tokens`, the display is recorded for all the items of the decision. If you display only some of the items, add `propositionAction` with the `tokens` of the displayed items, as in the interaction example in the next step.
 
 1. For code-based experience journeys and campaigns, interaction events must manually be sent to indicate when a user has interacted with the content. This is done via the `sendEvent` command.
 
@@ -173,15 +185,17 @@ Requests to Adobe Experience Platform API are required to get propositions and s
 
 **Flow Diagram**
 
-![](assets/code-based-client-side-implementation.png)
+![Client-side implementation flow from page load to display notifications](assets/code-based-client-side-implementation.png)
 
 ## Server-side implementation {#server-side-implementation}
 
-If you have a server-side implementation, you can use one the AEP Edge Network API.
+If you have a server-side implementation, you can use the AEP Edge Network API. For identity handling on server-to-server calls, see [Server-to-server collection](https://experienceleague.adobe.com/en/docs/experience-platform/collection/identity/overview#server-to-server){target="_blank"}.
 
 The steps below describe the process of fetching the content published on the edge by the code-based experience journeys and campaigns in a sample Edge Network API implementation for a webpage and displaying the personalized content.
 
 ### How it works
+
+The server-side sample fetches and displays personalized content through the following request sequence:
 
 1. The web page is requested and any cookies previously stored by the browser prefixed with `kndctr_` are included.
 1. When the page is requested from the app server, an event is sent to the [interactive data collection endpoint](https://experienceleague.adobe.com/docs/experience-platform/edge-network-server-api/data-collection/interactive-data-collection.html) to fetch personalization content. This sample app makes use of some helper methods to simplify building and sending requests to the API (see [aepEdgeClient.js](https://github.com/adobe/alloy-samples/blob/ac83b6927d007dc456caad2c6ce0b324c99c26c9/common/aepEdgeClient.js){target="_blank"}). But the request is simply a `POST` with a payload that contains an event and query. The cookies (if available) from the prior step are included with the request in the `meta>state>entries` array.
@@ -265,7 +279,7 @@ The steps below describe the process of fetching the content published on the ed
       ).then((res) => res.json());
       ```
 
-1. The JSON experience from the code-based experience journeys and campaign is read from the response and used when producing the HTML response.
+1. The JSON experience from the code-based experience journeys and campaigns is read from the response and used when producing the HTML response.
 
 1. For code-based experience journeys and campaigns, display events must manually be sent in the implementation to indicate when the journey or campaign content has been displayed. In this example, the notification is sent server-side during the request lifecycle.
 
@@ -294,6 +308,9 @@ The steps below describe the process of fetching the content published on the ed
                       scopeDetails,
                     };
                   }),
+                  propositionEventType: {
+                    display: 1,
+                  },
                 },
               },
             },
@@ -338,7 +355,7 @@ Requests to Adobe Experience Platform API are required to get propositions and s
 
 **Flow Diagram**
 
-![](assets/code-based-server-side-implementation.png)
+![Server-side implementation flow from page request to rendered HTML](assets/code-based-server-side-implementation.png)
 
 ## Hybrid implementation {#hybrid-implementation}
 
@@ -396,3 +413,5 @@ To help you get started with implementing code-based experiences, refer to the c
 
 * **Decisioning implementation**: To learn how to implement decisioning capabilities on a code-based campaign, follow [this use case tutorial](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/decisioning/experience-decisioning/experience-decisioning-uc){target="_blank"}.
 -->
+
+{{$include /help/_includes/do-not-localize/code-based/ai-augmented-code-based-implementation-samples.md}}

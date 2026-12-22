@@ -8,18 +8,26 @@ feature: Push, Overview
 role: Admin
 level: Intermediate
 exl-id: 9718c4b6-2558-4dfd-9d8f-f8845def19ba
-TQID: https://experienceleague.adobe.com/Nrs2AwD4RfgeXcAP3mhZBwt6WQUd4vUBC9CeCtIIgCU
+TQID: 'https://experienceleague.adobe.com/Nrs2AwD4RfgeXcAP3mhZBwt6WQUd4vUBC9CeCtIIgCU'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: d0a62d3c-b79e-47e4-929e-40ef3cffa037
     internal-label: Communication channels
+  - id: a984631b-2bae-4860-9b15-69c41a799dcb
+    internal-label: APIs and SDKs
+  - id: 66e1fd99-672d-5d64-aa58-eca107f0fbae
+    internal-label: Push
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
 subfeature_v2:
   - id: c96d2aa5-76a2-443d-8d23-5de95577c909
     internal-label: Mobile SDK
   - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
     internal-label: Get started
+  - id: fdac7813-bd56-47ae-9f6d-fa94ad1c5dee
+    internal-label: Overview
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -42,7 +50,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-This page helps you setup and understand key services and workflows involved with push notifications in [!DNL Journey Optimizer]. 
+This page helps you set up and understand key services and workflows involved with push notifications in [!DNL Journey Optimizer]. 
 
 
 >[!AVAILABILITY]
@@ -56,10 +64,10 @@ Steps to configure push channel in [!DNL Adobe Journey Optimizer] are detailed o
 
 The following pictorial shows the systems and services involved with associated data flows highlighting how push notifications are delivered from an end-to-end service standpoint.
 
-![](assets/push-flow.png)
+![End-to-end data flow of push notification delivery across systems and services](assets/push-flow.png)
 
-1. Registration of your branded mobile app (Android or iOS) with Apple's APNs and Google FCM push messaging messaging services
-1. Messaging services generate a push token, which, is an identifier that [!DNL Adobe Journey Optimizer] will use to target the specific device with a push notification.
+1. Registration of your branded mobile app (Android or iOS) with Apple's APNs and Google FCM push messaging services
+1. Messaging services generate a push token, which is an identifier that [!DNL Adobe Journey Optimizer] will use to target the specific device with a push notification.
 1. The previously generated push token is passed to Adobe Experience Platform and synchronized with the Real-time Customer Profile; this is done OOTB with an easy to integrate client SDK
 
     >[!NOTE]
@@ -72,15 +80,15 @@ The following pictorial shows the systems and services involved with associated 
 1. Personalized push payloads are forwarded to an internal push messaging delivery service
 1. This internal service then validates the credentials of the app associated with the message, and
 1. Sends the message to Apple & Google messaging services for final delivery
-1. Feedback from messaging services are noted, errors and successes are logged for reporting in Journey Live & Customer Journey Analytics report
+1. Feedback from messaging services is noted, errors and successes are logged for reporting in Journey Live & Customer Journey Analytics report
 1. Push notifications are delivered to end-user devices
-1. End-user push notification interactions are send in as Experience Events from the end-user client via SDK integration
+1. End-user push notification interactions are sent in as Experience Events from the end-user client via SDK integration
 
 ## Roles of key services in push notifications {#roles-of-key-services}
 
 * **Push notification service providers** are the core component web services that deliver notifications from remote servers to mobile apps.
     
-    [!DNL Adobe Journey Optimizer]  supports both Android and iOS platforms and consequently integrate with following:
+    [!DNL Adobe Journey Optimizer]  supports both Android and iOS platforms and consequently integrates with the following:
     * [Firebase Cloud Messaging (FCM)](https://firebase.google.com/docs/cloud-messaging) - to send notifications to Android mobile app
     * [Apple Push Notification Service (APNs)](https://developer.apple.com/library/archive/documentation/NetworkingInternet/Conceptual/RemoteNotificationsPG/APNSOverview.html) - to send notifications to iOS mobile app
 
@@ -100,7 +108,7 @@ The following pictorial shows the systems and services involved with associated 
 
 The following pictorial shows the various steps, end-to-end, involved in configuring the components that form the skeleton of push data flow. The action items have been categorized based on the role performing the configuration and the component being configured. 
 
-![](assets/user-flow.png)
+![Push setup workflow across business admin, mobile app developer and marketer roles](assets/user-flow.png)
 
 **Related topics**
 
@@ -109,3 +117,5 @@ The following pictorial shows the various steps, end-to-end, involved in configu
 * [Create a push notification](create-push.md)
 * [Add a message in a journey](../building-journeys/journey-action.md)
 * [Add a message in a campaign](../campaigns/create-campaign.md)
+
+{{$include /help/_includes/do-not-localize/push/ai-augmented-push-gs.md}}

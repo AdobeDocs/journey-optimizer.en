@@ -8,29 +8,34 @@ role: Developer, Admin
 level: Experienced
 keywords: platform, data lake, create, lake, datasets, profile
 exl-id: dcdd3c81-0f00-4259-a8a5-9062a4c40b6f
-TQID: https://experienceleague.adobe.com/VYD0k1jjQB-7iEShgFWKDfaVl5BFvtnxxjSrqBiYThw
+TQID: 'https://experienceleague.adobe.com/VYD0k1jjQB-7iEShgFWKDfaVl5BFvtnxxjSrqBiYThw'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: aeebb91a-f216-4d5f-8da1-3a7e6f696ed0
     internal-label: Data management activity
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
+  - id: d556b755-390a-43f0-be32-a08cf6236126
+    internal-label: Configuration
 subfeature_v2:
-  - id: b3a93754-a8b8-46eb-9421-7eccaeeb3dff
-    internal-label: Best practices
-  - id: a1cdc218-59b7-4eef-b5cf-2a7ad74b3371
-    internal-label: Journey Optimizer schemas
-  - id: d6e5c7fd-c1d6-4137-98cd-138ccde6752f
-    internal-label: Datasets
-  - id: cf3fbcd7-c075-4ae4-8de5-96e736ab2ea3
-    internal-label: Data ingestions
   - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
     internal-label: Get started
+  - id: d6e5c7fd-c1d6-4137-98cd-138ccde6752f
+    internal-label: Datasets
+  - id: b3a93754-a8b8-46eb-9421-7eccaeeb3dff
+    internal-label: Best practices
+  - id: b109ff62-f345-4cfc-b7c8-a9955b2d2455
+    internal-label: Data model
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
@@ -65,22 +70,22 @@ All data that is ingested into Adobe Experience Platform is persisted within the
 
 The **Datasets** workspace in [!DNL Adobe Journey Optimizer] user interface allows you to explore data and create datasets. To open the Datasets dashboard, select **Datasets** in the left-navigation.
 
-![](assets/datasets-home.png)
+![Datasets dashboard Overview tab with the Getting started with data section](assets/datasets-home.png)
 
 Select the **Browse** tab to display the list of all available datasets for your organization. Details are displayed for each listed dataset, including its name, the schema the dataset adheres to, and status of the most recent ingestion run. By default, only the datasets that you have ingested into are shown. If you want to see the system-generated datasets, enable the **Show system datasets** toggle from the filter.
 
-![](assets/ajo-system-datasets.png)
+![Datasets Browse tab with the Show system datasets toggle turned on](assets/ajo-system-datasets.png)
 
 
 Select the name of a dataset to access its Dataset activity screen and see details of the dataset you selected. The activity tab includes a graph visualizing the rate of messages being consumed as well as a list of successful and failed batches.
 
 To preview a dataset, select **Preview dataset** near the top-right corner of your screen to preview the most recent successful batch in this dataset. When a dataset is empty, the preview link is deactivated.
 
-![](assets/dataset-preview.png)
+![Dataset preview dialog with the dataset schema and its records](assets/dataset-preview.png)
 
 ## [!DNL Journey Optimizer] system datasets {#system-datasets}
 
-This sections lists system datasets used by [!DNL Journey Optimizer]. To view the complete list of fields and attributes for each schema, consult the [Journey Optimizer schema dictionary](https://experienceleague.adobe.com/tools/ajo-schemas/schema-dictionary.html){target="_blank"}.
+This sections lists system datasets used by [!DNL Journey Optimizer]. To view the complete list of fields and attributes for each schema, consult the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}.
 
 >[!CAUTION]
 >
@@ -92,11 +97,12 @@ This sections lists system datasets used by [!DNL Journey Optimizer]. To view th
 >
 >For event datasets, AJO can append multiple records as delivery or interaction events are received. A later event does not update or replace an earlier event in place. The events and raw status values available depend on the channel, provider, and event type. Therefore, a message can have multiple records, but not every message produces every status.
 
-    * _Reporting - Message Feedback Event Dataset_: Message delivery logs. Information on all message delivery from Journey Optimizer for reporting and audience creation purposes. Feedback from Email ISPs on bounces is also recorded in this dataset. **This dataset uses batch ingestion — expect a data latency of up to 2 hours.**
+    * _Reporting - Message Feedback Event Dataset_: Message delivery logs. Information on all message delivery from Journey Optimizer for reporting and audience creation purposes. Feedback from Email ISPs on bounces is also recorded in this dataset. **This dataset uses batch ingestion — expect a data latency of up to 2 hours.** Its events cannot qualify audiences in real time or trigger journeys. [Learn more](../event/about-events.md#data-cycle) For field-level definitions and paths, see the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}. For SQL reporting examples, see [Dataset query examples](../data/datasets-query-examples.md).
     * _Reporting - Email Tracking Experience Event Dataset_: Interaction logs for the Email channel, and WhatsApp channel context data under the `whatsAppChannelContext` field group. Used for reporting and audience creation. Information stored includes actions performed by the end-user on email (opens, clicks, etc.) and WhatsApp interactions.
     * _Reporting - Push Tracking Experience Event Dataset_: Interaction logs for Push channel which is used for reporting and audience creation purposes. Information stored informs on actions performed by the end-user on push notifications.
     * _Reporting - Journey Step Event_: Captures All Journey Step Experience Events generated from Journey Optimizer to be consumed by services like Reporting. Also critical for building reports in Customer Journey Analytics for YoY analysis. Tied to a Journey Metadata.
     * _Reporting - Journeys_: Metadata dataset housing information of each step in a journey.
+    * _AJO Entity Dataset_: Metadata for messages sent to the end user. It is not a send or delivery log. [Learn more](../data/datasets-query-examples.md#entity-dataset)
     * _Reporting - BCC_: Feedback Event Dataset which stores the delivery logs for BCC emails. To be used for reporting purposes.
     * _AJO Entity Dataset_: Stores marketer-defined metadata for messages sent to the end user. Used to join and enrich reporting across the Message Feedback and Experience Event Tracking datasets. [Learn more](datasets-query-examples.md#entity-dataset)
     * _AJO Channel Tracking Event Dataset_ (`ajo_channel_tracking_event_dataset` table in Query Service): Captures WhatsApp Flow template submissions. Quick-reply and other button-tap interactions are captured in the _AJO Email Tracking Experience Event Dataset_ under the `whatsAppChannelContext` field group.
@@ -107,7 +113,7 @@ This sections lists system datasets used by [!DNL Journey Optimizer]. To view th
 
 * Message Export
 
-    _AJO Message Export Dataset_: stores the content of sent email and SMS messages for export purposes. Records are retained for 7 calendar days from ingestion. Available only for organizations that have purchased the Message Export add-on. [Learn more](../configuration/message-export.md)
+    _AJO Message Export Dataset_: stores the content of sent email and mobile messages for export purposes. Records are retained for 7 calendar days from ingestion. Available only for organizations that have purchased the Message Export add-on. [Learn more](../configuration/message-export.md)
 
 * Intelligent Services
 
@@ -189,3 +195,5 @@ Learn more about Data Governance and data usage labels in the [Data Governance d
 >* [Data Ingestion documentation](https://experienceleague.adobe.com/docs/experience-platform/ingestion/home.html){target="_blank"}.
 >* [Data management license entitlement best practices](https://experienceleague.adobe.com/en/docs/experience-platform/landing/license/data-management-best-practices#data-management-best-practices){target="_blank"}
 >* [Managing profile-enabled schemas](https://experienceleague.adobe.com/en/docs/experience-platform/xdm/schema/best-practices#managing-profile-enabled-schemas){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/data/ai-augmented-get-started-datasets.md}}

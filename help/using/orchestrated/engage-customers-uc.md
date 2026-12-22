@@ -11,8 +11,12 @@ product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
+  - id: b423a773-0a58-4a77-b65d-3dd4ae6ef841
+    internal-label: Campaign Orchestration
   - id: df64005d-8f9a-422e-ba4d-c6f6dc3454b4
     internal-label: Use cases
+  - id: b3538224-471e-4c63-a444-9b19d89ae29c
+    internal-label: Activities
 topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
@@ -43,7 +47,7 @@ Note that this use case starts with an audience that already exists in Experienc
 
 >[!ENDSHADEBOX]
 
-![](assets/uc-interest-14.png){zoomable="yes"}
+![Orchestrated campaign canvas with churn split, wishlist email and SMS or push follow-ups](assets/uc-interest-14.png){zoomable="yes"}
 
 This campaign targets customers who have browsed the exercise equipment category. The audience is deduplicated and segmented by churn risk, how likely someone is to stop engaging or buying.
 
@@ -51,7 +55,7 @@ High-risk customers are gathered into a separate new audience which will later b
 
 1. Start by setting up a new campaign specifically aimed at **Wishlist re-engagement**. This ensures your messaging focuses on customers who have already shown purchase intent by saving products to their wishlist.
 
-    ![](assets/uc-reengagement-1.png){zoomable="yes"}
+    ![Create your campaign dialog with Orchestration - Marketing selected](assets/uc-reengagement-1.png){zoomable="yes"}
 
 1. Fill in your **[!UICONTROL Campaign Settings]** such as the Campaign name, description, start and end dates, and relevant tags.
 
@@ -59,17 +63,17 @@ High-risk customers are gathered into a separate new audience which will later b
 
     Recipients are identified with their email addresses selected from the **[!UICONTROL Entity]** field.
 
-    ![](assets/uc-interest-1.png){zoomable="yes"}
+    ![Read audience activity configuration pane in the campaign canvas](assets/uc-interest-1.png){zoomable="yes"}
 
 1. Add a **[!UICONTROL Deduplication]** activity to remove duplicate email addresses from your audience, ensuring that each customer receives only one message.
 
 1. Click **[!UICONTROL Add attribute]** and select email as the attribute for deduplication.
 
-    ![](assets/uc-interest-2.png){zoomable="yes"}
+    ![Deduplication activity configuration with email as the deduplication attribute](assets/uc-interest-2.png){zoomable="yes"}
 
 1. Next, add a **[!UICONTROL Split]** activity to segment customers by their likelihood of churn, allowing you to deliver personalized experiences tailored to each customer group.
 
-    ![](assets/uc-interest-3.png){zoomable="yes"}
+    ![Activities menu with Split in the Targeting activities list](assets/uc-interest-3.png){zoomable="yes"}
 
 1. Click **[!UICONTROL Add segment]** to create three groups:
 
@@ -79,13 +83,13 @@ High-risk customers are gathered into a separate new audience which will later b
 
     * High risk
 
-    ![](assets/uc-interest-5.png){zoomable="yes"}
+    ![Add segment button in the Split activity pane with risk segments](assets/uc-interest-5.png){zoomable="yes"}
 
 1. Click **[!UICONTROL Create filter]** to define the churn probability for each group.
 
     Use the **Condition editor** to set the specific values that determine each customer's churn risk.
 
-    ![](assets/uc-interest-6.png){zoomable="yes"}
+    ![Edit filter dialog with the condition churnprop equal to 1](assets/uc-interest-6.png){zoomable="yes"}
 
 1. Each segment are handled differently:
 
@@ -104,11 +108,11 @@ For customers identified as having a high risk of churn, create a dedicated audi
 
 1. Add a **[!UICONTROL Save Audience]**.
 
-    ![](assets/uc-interest-7.png){zoomable="yes"}
+    ![Activities menu on the High risk branch with Save Audience in Targeting activities](assets/uc-interest-7.png){zoomable="yes"}
 
 1. Add a **[!UICONTROL Label]** to your audience and choose the **[!UICONTROL Profile mapping field]**, here **recipients-email**.
 
-    ![](assets/uc-interest-8.png){zoomable="yes"}
+    ![Save Audience activity pane with Profile mapping field set to Recipients - email](assets/uc-interest-8.png){zoomable="yes"}
 
 This audience is then saved in [!DNL Adobe Experience Platform], where it can later be used for a specific targeted campaign.
 
@@ -118,7 +122,7 @@ For customers at low and medium risk of churn, set up a multi-step campaign aime
 
 1. Combine both Low and Medium risks with a **[!UICONTROL Union]** activity.
 
-    ![](assets/uc-interest-9.png){zoomable="yes"}
+    ![Combine activity pane with the Union option selected](assets/uc-interest-9.png){zoomable="yes"}
 
 1. Add an **[!UICONTROL Enrichment]** activity to personalize the campaign with Wishlist and product information.  
 
@@ -130,18 +134,20 @@ For customers at low and medium risk of churn, set up a multi-step campaign aime
 
     This enriches the message with detailed wishlist information.
 
-    ![](assets/uc-interest-10.png){zoomable="yes"}
+    ![Enrichment activity pane with the WishlistItems enrichment data](assets/uc-interest-10.png){zoomable="yes"}
 
 1. Create a new audience for retargeting based on engagement with emails.
 
     Here we create an audience based on email click events, to retarget all of the people who interacted with a previously sent email, and more specifically, clicked on a link within that message.
 
-    ![](assets/uc-interest-11.png){zoomable="yes"}
+    ![Edit audience dialog with Interaction Type equal to Message link clicked](assets/uc-interest-11.png){zoomable="yes"}
 
-1. Divide engagement evenly to send a follow-up through SMS or push notifications to encourage conversions.
+1. Divide engagement evenly to send a follow-up through mobile messages or push notifications to encourage conversions.
 
-    ![](assets/uc-interest-12.png){zoomable="yes"}
+    ![Split by channel preference activity with a 50 percent limit on the Push segment](assets/uc-interest-12.png){zoomable="yes"}
 
 1. Create the message content for each channel including profile attributes, such as the recipient's name, along with enrichment data like Wishlist items, to personalize each message.
 
-    ![](assets/uc-interest-13.png){zoomable="yes"}
+    ![Split by channel preference followed by SMS and Push follow-up activities](assets/uc-interest-13.png){zoomable="yes"}
+
+{{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-engage-customers-uc.md}}

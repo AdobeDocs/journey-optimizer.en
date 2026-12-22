@@ -6,8 +6,23 @@ topic: Content Management, Artificial Intelligence
 role: User
 level: Beginner, Intermediate
 exl-id: 0c2f95ce-28a0-480c-9829-b7e4975b6340
-feature_v2: []
-subfeature_v2: []
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
+feature_v2:
+  - id: fe338112-e2ce-4876-8989-fc4d497613f1
+    internal-label: Email
+subfeature_v2:
+  - id: ee5bb250-0884-4d71-86eb-d8489e8bcadd
+    internal-label: Email design
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
+    internal-label: Beginner
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 ---
 # Optimize email for AI inboxes {#email-text-optimizer}
 
@@ -35,7 +50,7 @@ Typical questions recipients may ask in AI-assisted inbox experiences are *What 
 
 * Also, the assistants may proactively search for discounts or coupons related to the brand and fold those into the answer, so the user is no longer looking at only what your message actually promised. That behavior is useful to end users, but dilutes control for marketers who need answers to track the real terms in the send.
 
-To prevent these issues, [!DNL Journey Optimizer] creates an additional specific version of your messages so that coupons, discount ranges, call to actions, and other priorities appear up front in clear linear copy. <!--This version is different from the HTML view and default or custom plain text version of your messages.-->
+To prevent these issues, [!DNL Journey Optimizer] creates an additional specific version of your messages so that coupons, discount ranges, calls to action, and other priorities appear up front in clear linear copy. <!--This version is different from the HTML view and default or custom plain text version of your messages.-->
 
 The goal is for inbox AI to ground summaries and Q&A in your defined offers and actions—instead of leaning on a thin default text part or on unrelated web results.
 
@@ -89,7 +104,7 @@ To optimize the content of your email for AI inbox experiences with [!DNL Journe
 
 1. Once happy with your version, click the **[!UICONTROL Optimize Email]** button to confirm. You can also use the **[!UICONTROL Re-optimize]** button to generate a new version.
 
-1. You are redirect to the **[!UICONTROL HTML]** view and your email is now successfully optimized for AI inboxes. To access again or edit the optimized version, click the **[!UICONTROL Optimized for AI Inbox]** button.
+1. You are redirected to the **[!UICONTROL HTML]** view and your email is now successfully optimized for AI inboxes. To access again or edit the optimized version, click the **[!UICONTROL Optimized for AI Inbox]** button.
 
     ![Re-optimize button in the Email Designer](assets/optimize-ai-inbox-optimized-button.png){zoomable="yes" width="80%"}
 
@@ -119,3 +134,5 @@ The Optimize email for AI inboxes capability helps you prepare a version of your
 
 * [Get started with email design](get-started-email-design.md)
 * For Adobe generative features more broadly, see [Get started with Generate Content](../content-management/gs-generative.md).
+
+{{$include /help/_includes/do-not-localize/email/ai-augmented-llm-email-optimizer.md}}

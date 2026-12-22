@@ -13,15 +13,17 @@ product_v2:
 feature_v2:
   - id: d0a62d3c-b79e-47e4-929e-40ef3cffa037
     internal-label: Communication channels
+  - id: a984631b-2bae-4860-9b15-69c41a799dcb
+    internal-label: APIs and SDKs
+  - id: dc22c819-3f29-4e91-8b7d-5c6719831141
+    internal-label: Content management
 subfeature_v2:
-  - id: f29a52db-c90c-4345-902e-b586d1406d8d
-    internal-label: Content experiment
-  - id: f8d2e9f0-69c9-40cd-890f-71336c8dfff7
-    internal-label: Preview
   - id: c618a0dc-1818-4c6d-9916-0d92e6796f24
     internal-label: Web channel
   - id: d056adbe-402d-4f42-9746-f3d424e598b1
     internal-label: Web SDK
+  - id: f8d2e9f0-69c9-40cd-890f-71336c8dfff7
+    internal-label: Preview
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -84,17 +86,17 @@ To add a **Web** activity to a journey, follow these steps:
 
 1. Drag and drop an **[!UICONTROL Action]** activity from the **[!UICONTROL Actions]** section of the palette. Learn more about the [Action activity](../building-journeys/journey-action.md).
 
-    >[!IMPORTANT]
+    >[!IMPORTANT] 
     >
-    >Legacy native channel activities (Email, Push, SMS, In-app, Web, Code-based experience, and Content Card) are deprecated as of the March 2026 release. Existing journeys using these activities continue to work without any changes—no migration is required.
+    >Legacy native channel activities (Email, Push, Mobile messages, In-app, Web, Code-based experience, and Content Card) are deprecated as of the March 2026 release. Existing journeys using these activities continue to work without any changes—no migration is required.
 
 1. Select **[!UICONTROL Web]** as the action type.
 
-   ![](assets/web-activity-journey.png)
+   ![Journey canvas with a Web action and its Actions: Web properties panel](assets/web-activity-journey.png)
 
     >[!NOTE]
     >
-    >As **Web** is an inbound experience activity, it comes with a 3-days **Wait** activity. [Learn more](../building-journeys/wait-activity.md#auto-wait-node)
+    >As **Web** is an inbound experience activity, it comes with a 3-day **Wait** activity. [Learn more](../building-journeys/wait-activity.md#auto-wait-node)
 
 1. Enter a **[!UICONTROL Label]** to identify your action in the journey canvas.
 
@@ -102,9 +104,9 @@ To add a **Web** activity to a journey, follow these steps:
 
 1. You are directed to the **[!UICONTROL Actions]** tab. From there, select or create the [Web configuration](web-configuration.md) to use.
 
-    ![](assets/web-activity-configuration.png)
+    ![Actions tab of the Web action with the Web configuration field](assets/web-activity-configuration.png)
 
-1. You can add one or more inbound actions to your web experience by clicking the **[!UICONTROL Add action]** button. [Learn more](../building-journeys/journey-action.md#multi-action)
+1. You can add one or more inbound actions to your web experience by clicking the **[!UICONTROL Add action]** button. [Learn more](../delivery/multiple-inbound-actions.md)
 
 1. Go back to the journey canvas. If necessary, complete your journey flow by dragging and dropping additional actions or events. [Learn more](../building-journeys/about-journey-activities.md)
 
@@ -118,19 +120,19 @@ To start building your web experience through a campaign, follow the steps below
 
 1. Create a campaign. [Learn more](../campaigns/create-campaign.md)
 
-1. Select the type of campaign that you want to execute
-
-    * **Scheduled - Marketing**: execute the campaign immediately or on a specified date. Scheduled campaigns are aimed at sending marketing messages. They are configured and executed from the user interface.
-
-    * **API-triggered - Marketing/Transactional**: execute the campaign using an API call. API-triggered campaigns are aimed at sending either marketing, or transactional messages, i.e. messages sent out following an action performed by an individual: password reset, cart purchase etc. [Learn how to trigger a campaign using APIs](../campaigns/api-triggered-campaigns.md)
+1. Select the **Scheduled - Marketing** campaign type.
 
 1. Complete the steps to create a web campaign, such as the campaign properties, [audience](../audience/about-audiences.md), and [schedule](../campaigns/create-campaign.md#schedule).
+
+    >[!CAUTION]
+    >
+    >Custom upload (CSV) audiences are not supported for web experiences. [Learn more](../audience/target-audiences.md#guardrails)
 
 1. Select the **[!UICONTROL Web]** action.
 
 1. Select or create the web configuration. [Learn more about web configuration](web-configuration.md)
 
-    ![](assets/web-campaign-steps.png)
+    ![Action section of a web campaign with the Web configuration field](assets/web-campaign-steps.png)
 
 1. Click the **[!UICONTROL Edit content]** button to edit your content as desired. [Learn more](#edit-web-content)
 
@@ -165,17 +167,17 @@ To start authoring your web experience, follow the steps below.
 
 1. From the **[!UICONTROL Action]** tab of the campaign or the **[!UICONTROL Web]** activity in the journey, select **[!UICONTROL Edit content]**.
 
-    ![](assets/web-campaign-edit-content.png)
+    ![Edit content button in the Action section of a web campaign](assets/web-campaign-edit-content.png)
 
 1. The edition screen displays. You can either:
 
     * Click the **[!UICONTROL Edit web page]** button to start authoring your content using the web designer for a visual experience. [Learn more](web-visual-editor.md)
 
-        ![](assets/web-campaign-edit-web-page.png)
+        ![Edit web page button with the Visual editor option enabled](assets/web-campaign-edit-web-page.png)
 
     * Unselect the **[!UICONTROL Visual editor]** option to use the non-visual edition mode instead, and click **[!UICONTROL Add a modification]** to start editing your web content without loading the visual editor. [Learn more](web-non-visual-editor.md)
 
-        ![](assets/web-campaign-add-modification.png)
+        ![Add a modification button with the Visual editor option turned off](assets/web-campaign-add-modification.png)
 
 ## Test the web experience {#test-web-experience}
 
@@ -189,7 +191,7 @@ Once you [authored your web experience](web-visual-editor.md) using the web desi
 * Click **[!UICONTROL Simulate content]** to test content variations with sample input data or AI auto-generation. [Learn how to simulate content variations](../test-approve/simulate-sample-input.md)
 * Click **[!UICONTROL Simulate content]**, then select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown to preview with test profiles and add a test profile to check your web page.
 
-![](assets/web-designer-preview.png)
+![Simulate screen previewing the web experience for a test profile](assets/web-designer-preview.png)
 
 You can also open it in the default browser, or copy the test URL to paste it in any browser. This allows you to share the link with your team and stakeholders who will be able to preview the new web experience in any browser before the campaign goes live.
 
@@ -216,7 +218,7 @@ For example, create a web campaign with two treatments:
 
 * In **Treatment B**, select the **[!UICONTROL Redirect to URL]** option for the other half of the targeted population. Enter the URL of a page with an alternate design that you authored outside of [!DNL Journey Optimizer].
 
-    ![](assets/web-campaign-redirect-to-url.png)
+    ![Visitor redirection section with Redirect to URL enabled for Treatment B](assets/web-campaign-redirect-to-url.png)
 
     >[!NOTE]
     >
@@ -248,7 +250,7 @@ To make your web experience live from a journey, follow the steps below.
 
 1. From the journey, select the **[!UICONTROL Publish]** option, located in the top right drop-down menu.
 
-    ![](assets/web-journey-publish.png)
+    ![Publish button in the top right of the journey canvas](assets/web-journey-publish.png)
 
     >[!NOTE]
     >
@@ -270,7 +272,7 @@ Once you defined your web campaign settings and you edited your content as desir
 
 1. Select **[!UICONTROL Activate]**.
 
-    ![](assets/web-campaign-activate.png)
+    ![Activate button in the Review to activate screen of a web campaign](assets/web-campaign-activate.png)
 
     >[!NOTE]
     >
@@ -280,7 +282,7 @@ Your web campaign takes the **[!UICONTROL Live]** [status](../campaigns/manage-c
 
 >[!NOTE]
 >
->After you click **[!UICONTROL Activate]**, it can take up to 15 minutes for web campaigns changes to be available live on your website.
+>After you click **[!UICONTROL Activate]**, it can take up to 15 minutes for web campaign changes to be available live on your website.
 >
 >If you defined a schedule for your web campaign, it has the **[!UICONTROL Scheduled]** [status](../campaigns/manage-campaigns.md#statuses) until the start date and time are reached.
 
@@ -296,20 +298,22 @@ When a web journey or campaign is live, you can stop it to prevent your audience
 
     * From the campaign top menu, select **[!UICONTROL Stop campaign]**.
 
-        ![](assets/web-campaign-stop.png)
+        ![Stop campaign button in the top menu of a live web campaign](assets/web-campaign-stop.png)
 
     * From the journey top menu, click the **[!UICONTROL More]** button and select **[!UICONTROL Stop]**.
 
-        ![](assets/web-journey-stop.png)
+        ![Stop option in the More menu at the top of a live journey](assets/web-journey-stop.png)
 
-1. The modifications you added are not be visible anymore to the audience you defined.
+1. The modifications you added are not visible anymore to the audience you defined.
 
 >[!NOTE]
 >
 >Once a web journey or campaign is stopped, you cannot edit or activate it again. You can only duplicate it and activate the duplicated journey/campaign.
 
-## How-to video{#video}
+## How-to video {#video}
 
 The video below shows how to create a web campaign, configure its properties, review, and publish it.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3418800/?quality=12&learn=on)
+
+{{$include /help/_includes/do-not-localize/web/ai-augmented-create-web.md}}

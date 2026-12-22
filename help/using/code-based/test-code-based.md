@@ -6,7 +6,7 @@ topic: Content Management
 role: User
 level: Experienced
 exl-id: 9a1c148c-a6c3-406b-8f2e-1cf8b8239e75
-TQID: https://experienceleague.adobe.com/UnVcc0yZOYfzUlY6HB54YTb-CcCQ4GbGtBXGueCnjZ4
+TQID: 'https://experienceleague.adobe.com/UnVcc0yZOYfzUlY6HB54YTb-CcCQ4GbGtBXGueCnjZ4'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -15,12 +15,17 @@ feature_v2:
     internal-label: Communication channels
   - id: a984631b-2bae-4860-9b15-69c41a799dcb
     internal-label: APIs and SDKs
+  - id: 1210f62b-45d9-5d36-8d8d-0f9049ffa368
+    internal-label: Code-based Experiences
 subfeature_v2:
   - id: f88eedcc-cf3e-46b8-9e94-0293589325f3
     internal-label: Code based channel
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
@@ -51,7 +56,7 @@ From the journey or campaign edit content screen or personalization editor, use 
 * Click **[!UICONTROL Simulate content]** to test content variations with sample input data or AI auto-generation. [Learn how to simulate content variations](../test-approve/simulate-sample-input.md)
 * Click **[!UICONTROL Simulate content]**, then select **[!UICONTROL Simulate content (AEP profiles)]** from the dropdown to preview with test profiles.
 
-![](assets/code-based-campaign-simulate.png)
+![Simulate content button in the top bar of a code-based campaign](assets/code-based-campaign-simulate.png)
 
 **To preview with test profiles**, follow these steps:
 
@@ -99,7 +104,7 @@ When building code-based experiences for web pages or mobile apps, you can previ
 
 1. If you are using a [Web platform](code-based-configuration.md#web) in your code-based configuration, the **[!UICONTROL Device preview URL]** read-only field is pre-filled with the URL entered for the current channel configuration.
 
-    ![](assets/preview-on-device-web.png)
+    ![Preview on device dialog for a Web platform with the Device preview URL field](assets/preview-on-device-web.png)
 
     You can either:
 
@@ -113,7 +118,7 @@ When building code-based experiences for web pages or mobile apps, you can previ
 
     Toggle between the **[!UICONTROL iOS]** and **[!DNL Android]** tabs to preview your experience for the platform of your choice.
 
-    ![](assets/preview-on-device-mobile.png)
+    ![Preview on device dialog for mobile platforms with the Deeplink field](assets/preview-on-device-mobile.png)
 
     You can either:
 
@@ -127,7 +132,7 @@ When building code-based experiences for web pages or mobile apps, you can previ
 
 1. If you are using any [other platform](code-based-configuration.md#other) in your code-based configuration, choose the [surface URI](code-based-surface.md#surface-uri) that you want to preview from the drop-down list.
 
-    ![](assets/preview-on-device-other.png)
+    ![Preview on device dialog on the Other tab with the Surface URI drop-down](assets/preview-on-device-other.png)
 
     * Select the **[!UICONTROL Copy link]** button to paste the link into a browser tab or share the link with your team and stakeholders.
 
@@ -144,3 +149,5 @@ When building code-based experiences for web pages or mobile apps, you can previ
    <!--When creating a content experiment, you need to select a given treatment and click the **[!UICONTROL Simulate content]** button to obtain the link corresponding to that treatment, then select another treatment, click the **[!UICONTROL Simulate content]** button to obtain a new preview link, and so on.-->
 
     When updating the content, or selecting a different test profile or treatment, the preview link is automatically refreshed. You can copy the link into different browser tabs, and compare the experiences.
+
+{{$include /help/_includes/do-not-localize/code-based/ai-augmented-test-code-based.md}}

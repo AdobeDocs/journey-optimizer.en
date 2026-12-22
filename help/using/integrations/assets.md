@@ -9,16 +9,20 @@ role: User
 level: Beginner
 keywords: assets, experience manager, integration
 exl-id: d4fde14b-e2da-40bf-a387-ee9f2f7ff204
-TQID: https://experienceleague.adobe.com/Sy-GvPP4hQgCvYvwJX6mEodMLIuCmHsd4utqI33SjJ4
+TQID: 'https://experienceleague.adobe.com/Sy-GvPP4hQgCvYvwJX6mEodMLIuCmHsd4utqI33SjJ4'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: fe96aceb-8194-4a8a-a6b0-75302d02804d
     internal-label: Integrations
+  - id: dc22c819-3f29-4e91-8b7d-5c6719831141
+    internal-label: Content management
 subfeature_v2:
   - id: c7dc31c0-c4f7-42a7-8cf5-a8c5aeb0de74
     internal-label: Experience Manager Assets integration
+  - id: 76ce9c27-4cb0-5f07-ad92-959506fdee70
+    internal-label: Assets
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -84,33 +88,99 @@ Before using **[!DNL Adobe Experience Manager Assets as a Cloud Service]**, you 
 
 ## Upload and insert assets{#add-asset}
 
-To import files to **[!DNL Assets Essentials]** or **[!DNL Assets as a Cloud Service]**, you first need to browse or create the folder it will be stored into. You will then be able to insert them to your email content.
+To import files to **[!DNL Assets Essentials]** or **[!DNL Assets as a Cloud Service]**, you first need to browse or create the folder they will be stored into. You will then be able to insert them to your email content.
 
 1. From [!DNL Adobe Journey Optimizer] home page, select the **[!UICONTROL Assets]** tab under the **[!UICONTROL Content management]** menu to access **[!DNL Assets Essentials]** or **[!DNL Assets as a Cloud Service]**.
 
-    ![](assets/media_library_1.png)
+    ![Assets option under Content management in the Journey Optimizer menu](assets/media_library_1.png)
 
 1. Choose the repository for your Assets in Journey Optimizer. You can opt for either an **[!DNL Assets Essentials]** or **[!DNL Assets as a Cloud Service]** repository, provided you own this solution.
 
-    ![](assets/media_library_4.png)
+    ![Select Repository screen with a Select button for each Assets repository](assets/media_library_4.png)
 
     +++ Learn how to switch Assets repository.
 
     To change your Assets repository, select the Account icon in the upper right and click **[!UICONTROL Select Repository]**. 
 
-    ![](assets/media_library_3.png)
+    ![Select Repository option in the account menu of the Assets page](assets/media_library_3.png)
 
     +++
+
+  If your selected repository restricts incoming requests by source IP, complete the [network access setup](#assets-network-access) before browsing folders or uploading assets. Otherwise, continue to [browse folders and upload assets](#browse-upload-assets).
+
+## Allow access from Journey Optimizer {#assets-network-access}
+
+>[!AVAILABILITY]
+>
+>This capability is currently in Limited Availability. To gain access, contact your Adobe representative. 
+
+>[!IMPORTANT]
+>
+>Use the region that hosts your **Journey Optimizer instance**, not the region that hosts your Adobe Experience Manager repository. If the same Adobe Experience Manager endpoint is accessed by Journey Optimizer instances in multiple regions, allowlist every applicable Journey Optimizer regional value.
+
+You need the regional egress values only when **all of the following are true**:
+
+* You use an Adobe Experience Manager Assets repository from Journey Optimizer.
+* The Adobe Experience Manager endpoint restricts inbound traffic by source IP through a firewall, web application firewall (WAF), or IP allowlist.
+* Adobe has enabled the Adobe Experience Manager asset egress route for the relevant IMS organization or sandbox.
+
+**No action is required** when the Adobe Experience Manager endpoint is reachable without a source-IP restriction.
+
+| Journey Optimizer region | Source IP address or range to allowlist | Availability |
+| --- | --- | --- |
+| AUS5 | `20.248.239.95` | Regional egress proxy available |
+| CAN2 | `20.175.143.15` | Regional egress proxy available |
+| CHE2 | Not currently available | Contact Adobe Customer Care before proceeding. |
+| GBR9 | Not currently available | Contact Adobe Customer Care before proceeding. |
+| IND2 | `4.213.114.171` | Regional egress proxy available |
+| NLD2 | `20.103.167.103` | Regional egress proxy available |
+| VA6 | `66.117.18.0/24` | Regional Adobe range; the egress proxy is not used. Confirm with Adobe before changing the allowlist. |
+| VA7 | `20.88.123.53` | Regional egress proxy available |
+
+To set up access:
+
+1. Identify the region that hosts your Journey Optimizer instance.
+
+1. Contact Adobe Customer Care through [Experience League Support](https://experienceleague.adobe.com/home#support){target="_blank"} to obtain the applicable regional address or range and confirm or enable regional egress routing for your IMS organization and sandbox. Adding an allowlist entry alone does not enable this routing.
+
+    When contacting Adobe Customer Care, include:
+
+    * IMS Organization ID
+    * Sandbox name
+    * Journey Optimizer region
+    * AEM host name
+    * For an access failure, the approximate failure time with time zone and the HTTP status or error shown in Journey Optimizer
+
+1. Ask your network or Adobe Experience Manager administrator to allow the confirmed regional value on the AEM endpoint.
+
+1. In Journey Optimizer, open the Adobe Experience Manager Assets repository and verify that you can browse an asset and add it to content.
+
+**Troubleshoot access to an IP-restricted repository**
+
+If assets fail to load from an IP-restricted Adobe Experience Manager Assets repository, or a request returns an HTTP 403 response:
+
+* Confirm that the allowlisted value matches the **Journey Optimizer region**, not the Adobe Experience Manager Assets repository region.
+* Confirm that the allowlist rule applies to the exact Adobe Experience Manager Assets host used by the repository.
+* Confirm with Adobe Customer Care that regional egress routing is enabled for the correct IMS organization and sandbox.
+* If assets still fail to load, record the error message, Adobe Experience Manager Assets host name, sandbox name, and the time of the failure, including the time zone. Include these details when submitting a support ticket.
+
+>[!CAUTION]
+>
+>Keep existing allowlist entries until Adobe confirms that all relevant traffic for your organization and sandbox uses the regional egress path.
+
+## Browse folders and upload assets {#browse-upload-assets}
+
+To browse your asset folders and upload files, follow these steps:
 
 1. Double-click a folder from the central section or from the tree view to open it.
 
     You can also click **[!UICONTROL Create folder]** to create a new folder.
 
-    ![](assets/media_library_8.png)
+    ![Create Folder button at the top right of the Assets page](assets/media_library_8.png)
 
-1. Once in the selected or created folder, click **[!UICONTROL Add Assets]** to upload new asset to your folder.
+1. Once in the selected or created folder, click **[!UICONTROL Add Assets]** to upload a new asset to your folder.
 
-    ![](assets/media_library_2.png)
+    ![Add Assets button at the top right of an empty Assets folder](assets/media_library_2.png)
 
 1. From the **[!UICONTROL Upload files]**, click **[!UICONTROL Browse]** and choose if you want to **[!UICONTROL Browse files]** or **[!UICONTROL Browse folders]**.
 
@@ -118,31 +188,21 @@ To import files to **[!DNL Assets Essentials]** or **[!DNL Assets as a Cloud Ser
 
 1. To further edit your assets with Adobe Photoshop Express, double-click the assets. Then, from the right-hand menu, select the **[!UICONTROL Edit mode]** icon. [Learn more](https://experienceleague.adobe.com/docs/experience-manager-assets-essentials/help/edit-images.html){target="_blank"}.
 
-    ![](assets/media_library_12.png)
+    ![Edit Image button in the right-hand menu of an open asset](assets/media_library_12.png)
 
 1. From [!DNL Adobe Journey Optimizer], select the **[!UICONTROL Asset picker]** menu from the left pane of the Email Designer.
 
-    ![](assets/media_library_5.png)
+    ![Asset picker menu in the left pane of the Email Designer](assets/media_library_5.png)
 
 1. Select your previously created **[!UICONTROL Assets]** folder. You can also search for your asset or your folder in the search bar.
 
 1. Drag and drop your asset in your email content.
 
-    ![](assets/media_library_6.png)
+    ![Asset dragged from the Asset picker into the email content](assets/media_library_6.png)
 
 1. You can further customize your assets such as adding an external link or a text using the **[!UICONTROL Settings]** and **[!UICONTROL Styles]** tabs. [Learn more about components settings](../email/content-components.md)
 
-    ![](assets/media_library_13.png)
-
-    <!--
-    After adding your asset to your email, use the **[!UICONTROL Find similar Stock photos]** option to locate Stock photos that match the content, color, and composition of your image. [Learn more about Adobe Stock](stock.md).
-
-    Note that this option is available for licensed/unlicensed Stock images and images from your Assets folder. 
-
-    ![](assets/media_library_14.png)
-    
--->
-
+    ![Image component settings in the right pane of the Email Designer](assets/media_library_13.png)
 
 ## Frequently asked questions {#faq-assets}
 
@@ -152,7 +212,7 @@ Need more details? Use the feedback options at the bottom of this page to raise 
 
 +++ Can I continue using the Assets Essentials bundled repository within Journey Optimizer?
 
-If you are provisioned on **[!DNL Adobe Experience Manager Assets as a Cloud Service]**, you have access to both **[!DNL Adobe Experience Manager Assets Essentials]** and **[!DNL Adobe Experience Manager Assets as a Cloud Service]** repositories if user has the right permissions. These repositories are separate and not in sync. A user in Journey Optimizer will be able to see both of those repositories, including other environments that they are entitled to such as Stage, Dev, etc., and should be able to seamlessly switch between them with the repository selector.
+If you are provisioned on **[!DNL Adobe Experience Manager Assets as a Cloud Service]**, you have access to both **[!DNL Adobe Experience Manager Assets Essentials]** and **[!DNL Adobe Experience Manager Assets as a Cloud Service]** repositories if the user has the right permissions. These repositories are separate and not in sync. A user in Journey Optimizer will be able to see both of those repositories, including other environments that they are entitled to such as Stage, Dev, etc., and should be able to seamlessly switch between them with the repository selector.
 
 +++
 
@@ -168,7 +228,7 @@ Yes, you can use Dynamic Media URLs within Journey Optimizer email authoring. Si
 
 +++
 
-+++ Can Journey Optimizer user make changes to the Adobe Experience Manager Assets as a Cloud Service repository from Journey Optimizer interface?
++++ Can a Journey Optimizer user make changes to the Adobe Experience Manager Assets as a Cloud Service repository from Journey Optimizer interface?
 
 As long as the Journey Optimizer user is an entitled **[!DNL Adobe Experience Manager Assets as a Cloud Service]** standard user and has the Edit permission on the repository, the user is able to make edits to the **[!DNL Adobe Experience Manager Assets as a Cloud Service]** repository.
 
@@ -210,3 +270,5 @@ Yes, Adobe is actively working on enhancements to refine the asset expiration an
 For the latest updates, consult your Adobe account team or monitor the Adobe Journey Optimizer release notes.
 
 +++
+
+{{$include /help/_includes/do-not-localize/integrations/ai-augmented-assets.md}}

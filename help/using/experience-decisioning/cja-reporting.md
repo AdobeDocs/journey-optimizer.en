@@ -7,24 +7,29 @@ role: User
 level: Experienced
 exl-id: 7c45cd8a-8e86-4646-ba0a-db393e92d9da
 version: Journey Orchestration
-TQID: https://experienceleague.adobe.com/jbakmb7S9cFitmpa7ypVe8YrYvbZh0E0VogYi3KpNbo
+TQID: 'https://experienceleague.adobe.com/jbakmb7S9cFitmpa7ypVe8YrYvbZh0E0VogYi3KpNbo'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: a4cb03e1-327e-499d-9de8-e0c0db8a63a2
     internal-label: Decision capabilities
-role_v2:
-  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
-    internal-label: User
-topic_v2:
-  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
-    internal-label: Reporting
+  - id: a984631b-2bae-4860-9b15-69c41a799dcb
+    internal-label: APIs and SDKs
 subfeature_v2:
   - id: a7a194a0-75e2-4913-8a83-14714fbf68e6
     internal-label: Decisioning API
   - id: eb547372-2a95-4d13-b0fd-f720c9895880
     internal-label: Edge Decisioning
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
+topic_v2:
+  - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
+    internal-label: Reporting
 ---
 # Report on Decisioning {#decisioning-report}
 
@@ -44,11 +49,11 @@ Once code-based experiences are live, you can access dedicated reports to monito
 This encompasses details related to the decision items performances and how users interacted with them. [Learn how to work with Code-based experience reports](../reports/campaign-global-report-cja-code.md)
 -->
 
-![](../reports/assets/cja-decisioning-kpis.png)
+![Decisioning KPI tiles in a Customer Journey Analytics dashboard](../reports/assets/cja-decisioning-kpis.png)
 
 You can also access details related to the decision items performance and how users interacted with them, delivering an analysis of essential metrics associated with your campaign.
 
-![](../reports/assets/cja-decisioning-item-performance.png)
+![Decision Item Performance table with displays and clicks](../reports/assets/cja-decisioning-item-performance.png)
 
 Learn how to work with Code-based experience reports on Decisioning in [this section](../reports/campaign-global-report-cja-code.md#decisioning-reporting).
 

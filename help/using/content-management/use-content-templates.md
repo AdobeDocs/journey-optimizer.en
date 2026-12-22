@@ -18,14 +18,12 @@ feature_v2:
   - id: fe338112-e2ce-4876-8989-fc4d497613f1
     internal-label: Email
 subfeature_v2:
+  - id: ee5bb250-0884-4d71-86eb-d8489e8bcadd
+    internal-label: Email design
   - id: c6e980f5-2d4f-494f-beef-186b9ecf1513
     internal-label: Fragments
   - id: d595a60b-bcf5-4a63-a189-66a0be755cc7
     internal-label: Templates
-  - id: ee5bb250-0884-4d71-86eb-d8489e8bcadd
-    internal-label: Email design
-  - id: fb9a80eb-bebc-492f-a0e9-584595621ebb
-    internal-label: Publish
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -43,9 +41,9 @@ level_v2:
 
 When creating content for any channel (except Web) in [!DNL Journey Optimizer], you can use a custom template that you either:
  
-* Created from scratch using the **[!UICONTROL Content templates]** menu. [Learn more](#create-template-from-scratch)
+* Created from scratch using the **[!UICONTROL Content templates]** menu. [Learn more](create-content-templates.md#create-template-from-scratch)
 
-* Saved from an existing content in a journey or a campaign  using the **[!UICONTROL Save as content template]** option. [Learn more](#save-as-template)
+* Saved from an existing content in a journey or a campaign  using the **[!UICONTROL Save as content template]** option. [Learn more](create-content-templates.md#save-as-template)
 
 To start building your content with one of these templates, follow the steps below.
 
@@ -53,11 +51,11 @@ To start building your content with one of these templates, follow the steps bel
 
 1. Select **[!UICONTROL Apply content template]**.
 
-    ![](assets/content-template-button.png)
+    ![Content template menu with the Apply content template option in the content editor](assets/content-template-button.png)
 
 1. Select the template of your choice from the list. Only templates compatible with the selected channel and/or type are displayed.
 
-    ![](assets/content-template-select.png)
+    ![Content templates dialog with a template selected from the list](assets/content-template-select.png)
 
     >[!NOTE]
     >
@@ -70,3 +68,13 @@ To start building your content with one of these templates, follow the steps bel
 >[!NOTE]
 >
 >To start designing an email from a content template using the [Email Designer](../email/get-started-email-design.md), follow the steps described in [this section](../email/use-email-templates.md).
+
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also browse and select content templates for your journey messages with the **Channel Content Create** skill.
+
+Try this prompt: *Show me available email templates for my seasonal campaign journey.*
+
+[Explore Coworker skills for journeys](../building-journeys/journeys-coworker-skills.md#channel-content-create)
+
+>[!ENDSHADEBOX]

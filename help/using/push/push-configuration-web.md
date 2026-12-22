@@ -7,18 +7,26 @@ feature: Push, Channel Configuration
 role: Admin
 level: Intermediate
 exl-id: d8de1524-9d71-4978-86f5-1cd46f2e265c
-TQID: https://experienceleague.adobe.com/OKMsihU81BssIhueGFaWZUzUFIh-FDuo6sCnB9iwnxE
+TQID: 'https://experienceleague.adobe.com/OKMsihU81BssIhueGFaWZUzUFIh-FDuo6sCnB9iwnxE'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: d0a62d3c-b79e-47e4-929e-40ef3cffa037
     internal-label: Communication channels
+  - id: a984631b-2bae-4860-9b15-69c41a799dcb
+    internal-label: APIs and SDKs
+  - id: d556b755-390a-43f0-be32-a08cf6236126
+    internal-label: Configuration
+  - id: 66e1fd99-672d-5d64-aa58-eca107f0fbae
+    internal-label: Push
 subfeature_v2:
   - id: c96d2aa5-76a2-443d-8d23-5de95577c909
     internal-label: Mobile SDK
   - id: cf64c7f6-7428-4ae5-b158-8df9771f38f4
     internal-label: Channel configurations
+  - id: 3c5473a1-8c61-58ed-83fe-e928ccbe0743
+    internal-label: Channel Configuration
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
@@ -74,13 +82,13 @@ To assign **Property** and **Company** rights, follow the steps below:
 
 1. From the **[!UICONTROL Products]** tab, select the **[!UICONTROL Adobe Experience Platform Data Collection]** card.
 
-    ![](assets/push_product_1.png)
+    ![Adobe Experience Platform Data Collection card in the Admin Console Products tab](assets/push_product_1.png)
 
 1. Select an existing **[!UICONTROL Product Profile]** or create a new one with the **[!UICONTROL New profile]** button. Learn how to create a new **[!UICONTROL New profile]** in the [Admin console documentation](https://experienceleague.adobe.com/docs/experience-platform/access-control/ui/create-profile.html#ui){target="_blank"}.
 
 1. From the **[!UICONTROL Permissions]** tab, select **[!UICONTROL Property rights]**.
 
-    ![](assets/push_product_2.png)
+    ![Property Rights in the Permissions tab of a product profile](assets/push_product_2.png)
 
 1. Click **[!UICONTROL Add all]**. This will add the following right to your product profile:
     * **[!UICONTROL Approve]**
@@ -93,7 +101,7 @@ To assign **Property** and **Company** rights, follow the steps below:
 
 1. Then, select **[!UICONTROL Company rights]** in the left-hand menu.
 
-    ![](assets/push_product_4.png)
+    ![Company Rights in the left-hand menu of the Edit Permissions dialog](assets/push_product_4.png)
 
 1. Add the following rights:
 
@@ -102,7 +110,7 @@ To assign **Property** and **Company** rights, follow the steps below:
 
     These permissions are required for the mobile app developer to set up push credentials in **Adobe Experience Platform Data Collection** and define Push Notification channel configurations (i.e. message presets) in **Adobe Journey Optimizer**.
 
-    ![](assets/push_product_5.png)
+    ![Company Rights permission items in the Edit Permissions dialog](assets/push_product_5.png)
 
 1. Click **[!UICONTROL Save]**.
 
@@ -116,7 +124,7 @@ To assign this **[!UICONTROL Product profile]** to users, follow the steps below
 
 1. From the **[!UICONTROL Users]** tab, click **[!UICONTROL Add user]**.
 
-    ![](assets/push_product_6.png)
+    ![Add User button in the Users tab of a product profile](assets/push_product_6.png)
 
 1. Type in your user's name or email address and select the user. Then, click **[!UICONTROL Save]**.
 
@@ -124,7 +132,7 @@ To assign this **[!UICONTROL Product profile]** to users, follow the steps below
    >
    >If the user was not previously created in the Admin console, refer to the [Add users documentation](https://helpx.adobe.com/enterprise/admin-guide.html/enterprise/using/manage-users-individually.ug.html#add-users).
 
-    ![](assets/push_product_7.png)
+    ![Add User dialog with the user search field and a matching result](assets/push_product_7.png)
 
 
 ### Check your datasets {#push-datasets}
@@ -141,7 +149,7 @@ The following schemas and datasets are available with the push notification chan
 >
 >When push tracking events are ingested into the CJM Push Tracking Experience Event dataset, some failures can happen, even though data is partly ingested successfully. This can occur if some fields in your mapping do not exist in incoming events: the system logs warnings but does not prevent ingestion of valid portions of the data. These warnings appear in batch status as 'failed' but reflect partial ingestion success.
 >
->To view the complete list of fields and attributes for each schema, consult the [Journey Optimizer schema dictionary](https://experienceleague.adobe.com/tools/ajo-schemas/schema-dictionary.html){target="_blank"}.
+>To view the complete list of fields and attributes for each schema, consult the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}.
 
 ### Configure the pushNotification property {#push-property}
 
@@ -161,7 +169,7 @@ The mobile app push credential registration is required to authorize Adobe to se
 
 1. From the **[!UICONTROL Platform]** drop-don, select **[!UICONTROL Web]**.
 
-    ![](assets/add-app-config-web.png)
+    ![Create push credential page with Web selected as the platform](assets/add-app-config-web.png)
 
 1. Provide the **[!UICONTROL App ID]**.
 
@@ -175,7 +183,7 @@ Once creating your push credentials, you need to create a configuration to be ab
 
 1. Access the **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]** menu, then click **[!UICONTROL Create channel configuration]**.
 
-    ![](assets/push-config-9.png)
+    ![Channel configurations page with the Create channel configuration button](assets/push-config-9.png)
 
 1. Enter a name and a description (optional) for the configuration.
 
@@ -188,7 +196,7 @@ Once creating your push credentials, you need to create a configuration to be ab
 
 1. Select **Push** channel.
 
-    ![](assets/push-config-10.png)
+    ![Create channel configuration page with Push selected as the channel](assets/push-config-10.png)
 
 1. Select **[!UICONTROL Marketing action]**(s) to associate consent policies to the messages using this configuration. All consent policies associated with the marketing action are leveraged in order to respect the preferences of your customers. [Learn more](../action/consent.md#surface-marketing-actions)
 
@@ -209,3 +217,5 @@ Once your push credentials and channel configuration are set up, you need to imp
 After completing the web push configuration in both Adobe Experience Platform and [!DNL Adobe Experience Platform Data Collection], you can test your implementation before sending web push notifications to your profiles. Testing ensures that subscriptions are properly registered and that notifications are delivered correctly to your users' browsers.
 
 For detailed instructions on creating a test journey with events to validate your web push setup, refer to the [mobile app push notification configuration documentation](push-configuration.md), which provides a comprehensive testing workflow applicable to both mobile and web push channels.
+
+{{$include /help/_includes/do-not-localize/push/ai-augmented-push-configuration-web.md}}

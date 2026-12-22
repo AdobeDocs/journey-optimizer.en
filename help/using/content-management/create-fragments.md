@@ -18,14 +18,12 @@ feature_v2:
   - id: fe338112-e2ce-4876-8989-fc4d497613f1
     internal-label: Email
 subfeature_v2:
-  - id: c6e980f5-2d4f-494f-beef-186b9ecf1513
-    internal-label: Fragments
   - id: ee5bb250-0884-4d71-86eb-d8489e8bcadd
     internal-label: Email design
+  - id: c6e980f5-2d4f-494f-beef-186b9ecf1513
+    internal-label: Fragments
   - id: f8d2e9f0-69c9-40cd-890f-71336c8dfff7
     internal-label: Preview
-  - id: fb9a80eb-bebc-492f-a0e9-584595621ebb
-    internal-label: Publish
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -58,7 +56,7 @@ topic_v2:
 >abstract="Create a standalone expression fragment to make your content reusable across multiple journeys and campaigns. When using the personalization editor, you can leverage all the expression fragments that have been created on the current sandbox."
 >additional-url="https://experienceleague.adobe.com/en/docs/journey-optimizer/using/content-management/personalization/personalization-build-expressions" text="Work with the personalization editor"
 
-Fragments can be created from scratch from the **[!UICONTROL Fragments]** left menu. In addition, you can also save a portion of existing content as fragment when designing content. [Learn how](save-fragments.md#)
+Fragments can be created from scratch from the **[!UICONTROL Fragments]** left menu. In addition, you can also save a portion of existing content as a fragment when designing content. [Learn how](save-fragments.md)
 
 Once saved, your fragment is available for use in a journey, a campaign or a template. You can use this fragment when building any content within journeys and campaigns. See [Add visual fragments](../email/use-visual-fragments.md) and [Leverage expression fragments](../personalization/use-expression-fragments.md).
 
@@ -68,11 +66,13 @@ To create a fragment, follow the steps below.
 
 ## Define the fragment's properties {#properties}
 
+To create a fragment and define its properties, follow these steps:
+
 1. Access the fragment list through the **[!UICONTROL Content Management]** > **[!UICONTROL Fragments]** left menu.
 
 1. Select **[!UICONTROL Create fragment]** and fill in the fragment name and description (if needed).
 
-    ![](assets/fragment-details.png)
+    ![Create fragment screen with Visual fragment type selected](assets/fragment-details.png)
 
 1. Select or create Adobe Experience Platform tags from the **[!UICONTROL Tags]** field to categorize your fragment for improved search. [Learn how to work with Unified Tags](../start/search-filter-categorize.md#tags)
 
@@ -84,7 +84,7 @@ To create a fragment, follow the steps below.
 
 1. If you are creating an expression fragment, select the type of code you want to use: **[!UICONTROL HTML]**, **[!UICONTROL JSON]** or **[!UICONTROL Text]**.
 
-    ![](assets/fragment-expression-type.png)
+    ![Type dropdown for an expression fragment on the Create fragment screen](assets/fragment-expression-type.png)
 
 1. To assign custom or core data usage labels to the fragment, click the **[!UICONTROL Manage access]** button in the upper section of the screen. [Learn more about Object Level Access Control (OLAC)](../administration/object-based-access.md).
 
@@ -98,15 +98,15 @@ After you have configured the fragment's properties, the Email Designer or the p
 >
 >[Contextual attributes](../personalization/personalization-build-expressions.md) are not supported within fragments.
 >
->When tracking is enabled in a journey or a campaign, if you add links to a fragment and if this fragment is used in a message, these links are tracked such as all other links included in the message. [Learn more on links and tracking](../email/message-tracking.md)
+>When tracking is enabled in a journey or a campaign, if you add links to a fragment and if this fragment is used in a message, these links are tracked like all other links included in the message. [Learn more on links and tracking](../email/message-tracking.md)
 
 * For visual fragments, edit your content as needed, the same way you would do for any email inside a journey or a campaign. [Learn more](../email/get-started-email-design.md) 
 
-    ![](assets/fragment-designer.png)
+    ![Email Designer with a visual fragment open for editing](assets/fragment-designer.png)
 
     To quickly apply a specific styling that fits your brand and design, you can apply a [theme](../email/apply-email-themes.md) to your fragment.
 
-    ![](assets/fragment-themes.png)
+    ![Email theme pane in the visual fragment designer](assets/fragment-themes.png)
 
     >[!CAUTION]
     >
@@ -114,7 +114,7 @@ After you have configured the fragment's properties, the Email Designer or the p
 
 * For expression fragments, leverage the [!DNL Journey Optimizer] personalization editor with all its personalization and authoring capabilities to build your fragment content. [Learn more](../personalization/personalization-build-expressions.md)
 
-    ![](assets/fragment-expression-editor.png)
+    ![Personalization editor for an expression fragment](assets/fragment-expression-editor.png)
 
     >[!NOTE]
     >
@@ -146,7 +146,7 @@ To lock a visual fragment, follow the steps below.
     >
     >This setting can be updated at any time. However, changes apply to future usages only. Existing emails using this fragment are not modified.
 
-![](assets/fragment-lock.png){width="70%" align="center"}
+![Fragment inheritance setting with Prevent inheritance from being broken selected](assets/fragment-lock.png){width="70%" align="center"}
 
 Now when using this fragment in an email, it is locked and cannot be detached from the original fragment. [Learn more](../email/use-visual-fragments.md#locked-fragments)
 
@@ -158,19 +158,19 @@ New updates to the original locked fragment are automatically propagated to all 
 >
 >To publish a fragment, you must have the [Publish Fragment](../administration/ootb-product-profiles.md#content-library-manager) user permission.
 
-If your fragment is ready to go live, you can preview and publish it to make it available in your journeys and campaigns. To do so, follow the steps below.
+If your fragment is ready to go live, you can preview and publish it to make it available in your journeys and campaigns. To do so, follow the steps below. Before you publish a fragment, publish the fragments that it references.
 
 1. Go back to the fragment creation screen after designing its content, or open it from the list of fragments.
 
-1. A preview of the fragment is available under the **[!UICONTROL Tags]** field, allowing to check its rendering. If you need to make any change, click the **[!UICONTROL Edit]** button in the upper section of the screen to open the Email Designer or the personalization editor, depending on the fragment type. [Learn more](manage-fragments.md#edit-fragments)
+1. A preview of the fragment is available under the **[!UICONTROL Tags]** field, allowing you to check its rendering. If you need to make any change, click the **[!UICONTROL Edit]** button in the upper section of the screen to open the Email Designer or the personalization editor, depending on the fragment type. [Learn more](manage-fragments.md#edit-fragments)
 
-    ![](assets/fragment-preview.png)
+    ![Fragment details page with a preview of the fragment under the Tags field](assets/fragment-preview.png)
 
 1. Click the **[!UICONTROL Publish]** button in the upper-right corner to publish the fragment.
 
 1. If the fragment is being used in a live journey or campaign, a message opens to inform you. Click the **[!UICONTROL See more]** link to access the list of journeys and/or campaigns where it is referenced. [Learn how to explore references of a fragment](../content-management/manage-fragments.md#explore-references)
 
-    ![](assets/fragment-publish.png){width="70%" align="center"}
+    ![Publish fragment dialog showing where the fragment is used, with Confirm button](assets/fragment-publish.png){width="70%" align="center"}
 
     Click **[!UICONTROL Confirm]** to publish the fragment and update it in the live journeys/campaigns that are using it.
 
@@ -183,3 +183,14 @@ The fragment is now **[!UICONTROL Live]**, and becomes available when building a
 >
 >Once it has been published, you cannot add new personalized attributes to a live fragment. If you want to add personalization attributes, you must duplicate the fragment. [Learn more](manage-fragments.md#adding-new-attributes)
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also create and publish fragments with the **Content Management** skill.
+
+Try this prompt: *Create an HTML fragment named Promo Banner with this markup.*
+
+[Explore Coworker skills for content management](content-management-coworker-skills.md#content-management)
+
+>[!ENDSHADEBOX]
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-create-fragments.md}}

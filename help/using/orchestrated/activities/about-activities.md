@@ -12,6 +12,8 @@ product_v2:
 feature_v2:
   - id: b3538224-471e-4c63-a444-9b19d89ae29c
     internal-label: Activities
+  - id: b423a773-0a58-4a77-b65d-3dd4ae6ef841
+    internal-label: Campaign Orchestration
 topic_v2:
   - id: b5ce8718-c3af-4fdb-a1a9-fca32f83a87c
     internal-label: Implementation
@@ -42,7 +44,12 @@ Orchestrated campaign activities are grouped into several categories. Depending 
 
 ## Guardrails and limitations {#activity-guardrails}
 
-* **Channel activities limit** - An Orchestrated campaign supports a maximum of 10 channel activities at publication (Email, SMS, Push, or Direct mail). Targeting, Data Management, and flow control activities do not count toward this limit.
+* **Channel activities limit** - An Orchestrated campaign supports a maximum of 10 channel activities at publication (Email, Mobile message, Push, or Direct mail). Targeting, Data Management, and flow control activities do not count toward this limit.
+
+  >[!NOTE]
+  >
+  > Orchestrated campaigns now support up to **20 message actions** on a single canvas, up from the previous limit of 10. This allows complex cross-channel orchestrations, spanning email, push, SMS, and other channels, to be built and managed as a single campaign rather than split across multiple smaller ones. This capability is only available for a set of organizations (Limited Availability). To gain access, contact your Adobe representative.
+
 
 * **Canvas activities limit** - The number of activities on the canvas is limited to 500. For maintainability and performance, keep workflows under 100 activities in practice.
 
@@ -83,12 +90,12 @@ Learn how to [create a channel action in an Orchestrated campaign](channels.md).
 >[!CONTEXTUALHELP]
 >id="ajo_orchestration_end"
 >title="End activity"
->abstract="The **End** activity marks the end of a branch on the canvas. Optionally, use **External signal** to start a downstream Orchestrated campaign and pass parameters when the branch completes. [Learn more](../trigger-orchestrated-campaign.md#signal-end)"
+>abstract="The **End** activity marks the end of a branch on the canvas. Optionally, use **External signal** to start a downstream Orchestrated campaign and pass parameters when the branch completes."
 
 >[!CONTEXTUALHELP]
 >id="ajo_orchestration_signal"
 >title="External signal"
->abstract="Select the downstream Orchestrated campaign to start when this branch ends, and map parameter names and values to send in the signal. The downstream campaign must be set to **Triggered by a signal** and published before this campaign reaches the End activity. [Learn more](../trigger-orchestrated-campaign.md#signal-end)"
+>abstract="Select the downstream Orchestrated campaign to start when this branch ends, and map parameter names and values to send in the signal. The downstream campaign must be set to **Triggered by a signal** and published before this campaign reaches the End activity."
 
 The following activities are specific to organizing and executing Orchestrated campaigns. Their main task is to coordinate the other activities.
 
@@ -96,9 +103,12 @@ The following activities are specific to organizing and executing Orchestrated c
 
 Available flow control activities are:
 
+* [Alert](alert.md): Notify subscribers when execution reaches a specific point in an Orchestrated campaign.
 * [And-join](and-join.md): Synchronize multiple execution branches of an Orchestrated campaign.
 * [Fork](fork.md): Create outbound transitions to start several activities at the same time.
 * [Wait](wait.md): Momentarily pause execution of a part of an Orchestrated campaign.
 <!--* [Test](test.md): Enable transitions based on specified conditions.-->
 
 * **[!UICONTROL End]**: Marks the end of a branch on the canvas. You can optionally use it to send a signal to another Orchestrated campaign that starts on a signal. [Learn more](../trigger-orchestrated-campaign.md#signal-end)
+
+{{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-activities-about-activities.md}}

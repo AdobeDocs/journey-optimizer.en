@@ -6,13 +6,17 @@ topic: Content Management
 role: Admin
 level: Experienced
 exl-id: 2161baf0-38b7-4397-bffe-083929e8033a
-TQID: https://experienceleague.adobe.com/QtTkevbB9U3-Aad9mOZ6eI8ZMCjx-riEWyPaQ0eLqmc
+TQID: 'https://experienceleague.adobe.com/QtTkevbB9U3-Aad9mOZ6eI8ZMCjx-riEWyPaQ0eLqmc'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: d0a62d3c-b79e-47e4-929e-40ef3cffa037
     internal-label: Communication channels
+  - id: a984631b-2bae-4860-9b15-69c41a799dcb
+    internal-label: APIs and SDKs
+  - id: d556b755-390a-43f0-be32-a08cf6236126
+    internal-label: Configuration
 subfeature_v2:
   - id: c618a0dc-1818-4c6d-9916-0d92e6796f24
     internal-label: Web channel
@@ -20,9 +24,14 @@ subfeature_v2:
     internal-label: Web SDK
   - id: cf64c7f6-7428-4ae5-b158-8df9771f38f4
     internal-label: Channel configurations
+  - id: 3c5473a1-8c61-58ed-83fe-e928ccbe0743
+    internal-label: Channel Configuration
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: e9001ce2-5245-4a8e-8601-dd958009072f
     internal-label: Web experience
@@ -45,19 +54,19 @@ To create a web channel configuration, follow the steps below.
 
 1. Access the **[!UICONTROL Channels]** > **[!UICONTROL General settings]** > **[!UICONTROL Channel configurations]** menu, then click **[!UICONTROL Create channel configuration]**.
 
-    ![](assets/web_config_1.png)
+    ![Channel configurations page with the Create channel configuration button](assets/web_config_1.png)
 
 1. Enter a name and a description (optional) for the configuration.
 
     >[!NOTE]
     >
-    > Names must begin with a letter (A-Z). It can only contain alpha-numeric characters. You can also use underscore `_`, dot`.` and hyphen `-` characters.
+    > Names must begin with a letter (A-Z). They can only contain alpha-numeric characters. You can also use underscore `_`, dot `.` and hyphen `-` characters.
 
 1. To assign custom or core data usage labels to the configuration, you can select **[!UICONTROL Manage access]**. [Learn more about Object Level Access Control (OLAC)](../administration/object-based-access.md)
 
 1. Select the **Web** channel.
 
-    ![](assets/web_config_2.png)
+    ![Select channel field set to Web in the Create channel configuration screen](assets/web_config_2.png)
 
 1. Select **[!UICONTROL Marketing action]**(s) to associate consent policies to the messages using this configuration. All consent policies associated with the marketing action are leveraged in order to respect the preferences of your customers. [Learn more](../action/consent.md#surface-marketing-actions)
 
@@ -97,7 +106,7 @@ For example, you may want to apply the changes to a hero banner across a whole w
 
     For example, if you want to edit elements that are displayed on all the women product pages of your Luma website, select **[!UICONTROL Domain]** > **[!UICONTROL Starts with]** > `luma` and **[!UICONTROL Page]** > **[!UICONTROL Contains]** > `women`.
 
-    ![](assets/web_config_3.png)
+    ![Pages matching rule in the Web settings of a channel configuration](assets/web_config_3.png)
 
 1. If your use case cannot be modeled using one rule, you have the option to add multiple rules. Click **[!UICONTROL Add another page rule]** and repeat the step above.
 
@@ -109,9 +118,13 @@ For example, you may want to apply the changes to a hero banner across a whole w
 
    **[!UICONTROL Exclude]** is useful when one of the pages that match the rule defined should not be targeted. For example, you can target all `luma.com` pages that contain `product`, excluding the following page: `https://luma.com/blogs/productinfo`.
 
-    ![](assets/web_config_4.png)
+    ![Or and Exclude operators between two page rules in the Web settings](assets/web_config_4.png)
 
 1. Enter the **[!UICONTROL Default authoring and preview URL]**. This step ensures that the pages generated or matched by the rule have a designated URL for both content creation and preview purposes.
+
+    For the web channel, this URL can contain query parameters, for example `https://luma.com/products?category=women`. In the web designer, **[!UICONTROL Browse]** mode also lets you navigate to any URL that contains query parameters, as long as it matches the pages matching rule. [Learn more](web-visual-editor.md#browse-mode)
+
+    Query parameters are supported in the web designer only.
 
 ### Available operators for building page matching rules {#available-operators}
 
@@ -123,8 +136,8 @@ When creating a [rule that matches multiple pages](#web-page-matching-rule), you
     |---|---|---|
     | Equals  | Exact match of the domain.  | |
     | Starts with  | Matches all the domains (including sub-domains) which start with the string entered.  | Ex: "Starts with: dev" -> matches all the domains and subdomains that start with "dev", like: dev.example.com, dev.products.example.com, developer.example.com   |
-    | Ends with  | Matches all the domains (including sub-domains) which end with the string entered.  | Ex: "Ends with: example.com" -> matches all the domains and subdomains that ends with "example.com", like: stage.example.com, prod.example.com, myexample.com   |
-    | Wildcard matching  | "Wildcard matching" operator allows the user to define a wildcard match in the middle of the the string, like "dev.*.example.com". The validation rules are that the value must contain one and only one wildcard (asterisk) when the operator is "wildcard matching".  | Ex: "Wildcard matching: dev.*.example.com" -> matches domains like: dev.products.example.com, dev.mytest.products.example.com, dev.blog.example.com   |
+    | Ends with  | Matches all the domains (including sub-domains) which end with the string entered.  | Ex: "Ends with: example.com" -> matches all the domains and subdomains that end with "example.com", like: stage.example.com, prod.example.com, myexample.com   |
+    | Wildcard matching  | "Wildcard matching" operator allows the user to define a wildcard match in the middle of the string, like "dev.*.example.com". The validation rules are that the value must contain one and only one wildcard (asterisk) when the operator is "wildcard matching".  | Ex: "Wildcard matching: dev.*.example.com" -> matches domains like: dev.products.example.com, dev.mytest.products.example.com, dev.blog.example.com   |
     | Any  | Matches all the domains – useful when testing a particular path across domains  ||
 
 
@@ -133,9 +146,9 @@ When creating a [rule that matches multiple pages](#web-page-matching-rule), you
 <table>
     <thead>
     <tr>
-        <th><strong>Operator</th>
-        <th><strong>Description</th>
-        <th><strong>Examples</th>
+        <th><strong>Operator</strong></th>
+        <th><strong>Description</strong></th>
+        <th><strong>Examples</strong></th>
     </tr>
     </thead>
     <tbody>
@@ -171,3 +184,5 @@ When creating a [rule that matches multiple pages](#web-page-matching-rule), you
     </tr>
     </tbody>
 </table>
+
+{{$include /help/_includes/do-not-localize/web/ai-augmented-web-configuration.md}}

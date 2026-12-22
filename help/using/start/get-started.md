@@ -14,8 +14,8 @@ product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
-  - id: d998adac-2f81-400b-a669-d07bb196e4eb
-    internal-label: Journeys
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
 subfeature_v2:
   - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
     internal-label: Get started
@@ -59,7 +59,7 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-This page introduces Adobe Journey Optimizer: what it is, who it's for, its key capabilities, and how it fits into the Adobe Experience Platform architecture. It is the recommended starting point for new users.
+This page introduces Adobe Journey Optimizer: what it is, who it is for, its key capabilities, and how it fits into the Adobe Experience Platform architecture. It is the recommended starting point for new users.
 
 ## What is [!DNL Adobe Journey Optimizer]?{#about-ajo}
 
@@ -95,7 +95,7 @@ A single canvas on which to harmonize and optimize the customer journey for 1:1 
 
 ### Intelligent Decisioning & Personalization
 
-Brands can apply centralized decisioning and incorporate artificial intelligence and machine learning to configure predictive insights throughout the customer experience, making it easier to automate decisions and optimize the experience at scale. Decisioning powers centralized offers across channels at scale through [!DNL Adobe Journey Optimizer]. [Explore offer decisioning](../offers/get-started/starting-offer-decisioning.md) | [Discover AI features](ai-features.md)
+Brands can apply centralized decisioning and incorporate artificial intelligence and machine learning to configure predictive insights throughout the customer experience, making it easier to automate decisions and optimize the experience at scale. Decisioning powers centralized offers across channels at scale through [!DNL Adobe Journey Optimizer]. [Explore offer decisioning](../offers/get-started/starting-offer-decisioning.md) | [Discover Coworker](coworker.md)
 
 
 ## Common use cases {#use-cases}
@@ -126,7 +126,6 @@ Journey Optimizer is built natively on Adobe Experience Platform, sharing its da
 * [Design journeys and send messages](../building-journeys/journey-gs.md) — Build your first customer journey and configure channel actions.
 * [Live reports](../reports/live-report.md) — Monitor campaign and journey performance in real time.
 * [Introduction to Journey Optimizer tutorial](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/tutorials/introduction-to-journey-optimizer/introduction){target="_blank"} — A guided video walkthrough of core Journey Optimizer concepts.
-* [Journey Optimizer Security Overview](https://www.adobe.com/content/dam/cc/en/security/pdfs/AJO_SecurityOverview.pdf) (PDF) — Security architecture, data protection, and compliance details.
 * [Journey Optimizer Product Description](https://helpx.adobe.com/legal/product-descriptions/adobe-journey-optimizer.html){target="_blank"} — Official licensing terms and edition feature breakdown.
 
 ## Where to go next {#where-next}
@@ -138,3 +137,5 @@ Journey Optimizer is built natively on Adobe Experience Platform, sharing its da
 | Explore use cases | [Journey Optimizer use cases overview](ajo-use-case-guide.md) |
 | Decide between Journeys and Campaigns | [Journeys vs Campaigns](journeys-vs-campaigns.md) |
 | See key terminology | [Terminology](terminology.md) |
+
+{{$include /help/_includes/do-not-localize/start/ai-augmented-get-started.md}}

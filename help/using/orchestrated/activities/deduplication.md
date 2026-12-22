@@ -12,6 +12,8 @@ product_v2:
 feature_v2:
   - id: b3538224-471e-4c63-a444-9b19d89ae29c
     internal-label: Activities
+  - id: b423a773-0a58-4a77-b65d-3dd4ae6ef841
+    internal-label: Campaign Orchestration
 subfeature_v2:
   - id: b5e335a9-0e5f-4dda-8845-c4ac5dca2be4
     internal-label: Orchestration activities
@@ -55,7 +57,7 @@ Follow these steps to configure the **[!UICONTROL Deduplication]** activity:
 
 1. In the **[!UICONTROL Fields to identify duplicates]** section, click the **[!UICONTROL Add attribute]** button to specify the fields for which the identical values allow the duplicates to be identified, such as: email address, first name, last name, etc. The order of the fields allows you to specify those to process first. 
 
-    ![](../assets/deduplication-1.png)
+    ![Add attribute button in the Fields to identify duplicates section](../assets/deduplication-1.png)
 
 1. In the **[!UICONTROL Deduplication settings]** section, choose how many unique records to keep using the Duplicates to keep field. The default is 1, which keeps one record per duplicate group. Set it to 0 to keep all duplicates.
 
@@ -72,7 +74,7 @@ Follow these steps to configure the **[!UICONTROL Deduplication]** activity:
     * **[!UICONTROL Non-empty values]**: Keeps records where the selected field is not empty, e.g. keep only profiles with a phone number.
     * **[!UICONTROL Following a list of values]**: Allows you to prioritize specific values for one or more fields, e.g. you can give priority to records with "Country" set to France. Click **[!UICONTROL Attribute]** to choose a field or create a custom expression. Use the **[!UICONTROL Add button]** to enter preferred values in the priority order.
 
-    ![](../assets/deduplication-2.png)
+    ![Deduplication method drop-down in the Deduplication settings section](../assets/deduplication-2.png)
 
 1. Check the **[!UICONTROL Generate complement]** option if you wish to exploit the remaining population. The complement consists of all the duplicates. An additional transition will then be added to the activity.
 
@@ -80,4 +82,6 @@ Follow these steps to configure the **[!UICONTROL Deduplication]** activity:
 
 In the following example, a **[!UICONTROL Deduplication]** activity is used to remove duplicate records from the target audience before sending a delivery. The audience is first filtered to include only profiles with a non-empty Email field. Then, the **[!UICONTROL Deduplication]** activity uses the Email address to identify and exclude duplicates.
 
-![](../assets/deduplication-3.png)
+![Campaign flow with Build audience, Deduplication and Email activities](../assets/deduplication-3.png)
+
+{{$include /help/_includes/do-not-localize/orchestrated/ai-augmented-activities-deduplication.md}}

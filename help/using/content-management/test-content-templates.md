@@ -18,14 +18,12 @@ feature_v2:
   - id: fe338112-e2ce-4876-8989-fc4d497613f1
     internal-label: Email
 subfeature_v2:
-  - id: a5683ded-e5d5-4ec6-b9fd-e1b56a94ab96
-    internal-label: Proofs
   - id: d595a60b-bcf5-4a63-a189-66a0be755cc7
     internal-label: Templates
+  - id: a5683ded-e5d5-4ec6-b9fd-e1b56a94ab96
+    internal-label: Proofs
   - id: f8d2e9f0-69c9-40cd-890f-71336c8dfff7
     internal-label: Preview
-  - id: fb9a80eb-bebc-492f-a0e9-584595621ebb
-    internal-label: Publish
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -49,7 +47,7 @@ You can test the rendering of some of your email templates, whether created from
 
 1. Click **[!UICONTROL Simulate content]** to preview and test your content. [Learn how to preview and test content](../content-management/preview-test.md)
 
-    ![](assets/content-template-stimulate.png)
+    ![Simulate screen with a preview of an email template](assets/content-template-stimulate.png)
 
 1. You can send a proof to test your content and have it approved by some internal users before using it in a journey or a campaign.
 
@@ -57,7 +55,7 @@ You can test the rendering of some of your email templates, whether created from
     
     * Before sending the proof, you must select the [email configuration](../configuration/channel-surfaces.md) that will be used to test your content.
 
-        ![](assets/content-template-stimulate-proof-surface.png)
+        ![Email surface drop-down list in the Send proof dialog](assets/content-template-stimulate-proof-surface.png)
 
 >[!CAUTION]
 >

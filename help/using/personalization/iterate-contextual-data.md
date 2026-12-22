@@ -9,13 +9,15 @@ role: Developer
 level: Intermediate
 keywords: expression, editor, handlebars, iteration, arrays, context, personalization
 exl-id: 1a7c490f-6490-4785-a44d-bddd5482754d
-TQID: https://experienceleague.adobe.com/fOnI9VWpgrFCfUhnvkaiK-Ecsa-LOn8YJpdWZNnQilY
+TQID: 'https://experienceleague.adobe.com/fOnI9VWpgrFCfUhnvkaiK-Ecsa-LOn8YJpdWZNnQilY'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: fda7be7c-b81e-42c0-95a9-616e5b893c03
     internal-label: Build expressions
+  - id: e27fbada-1278-56f5-ac8f-e77b392cb15b
+    internal-label: Personalization
 subfeature_v2:
   - id: f0577040-fadd-46a1-b0ae-9c7f828bb2da
     internal-label: Collection management functions
@@ -45,7 +47,7 @@ Learn how to use Handlebars iteration syntax to display dynamic lists of data fr
 
 ## Overview {#overview}
 
-Journey Optimizer provides access to contextual data from multiple sources during [message personalization](personalize.md). You can iterate over arrays from these sources using Handlebars syntax in native channels ([email](../email/get-started-email-design.md), [push](../push/create-push.md), [SMS](../mobile/create-mobile-message.md)) to display dynamic content like product lists, recommendations, or other repeating elements.
+Journey Optimizer provides access to contextual data from multiple sources during [message personalization](personalize.md). You can iterate over arrays from these sources using Handlebars syntax in native channels ([email](../email/get-started-email-design.md), [push](../push/create-push.md), [mobile message](../mobile/create-mobile-message.md)) to display dynamic content like product lists, recommendations, or other repeating elements.
 
 **Available context sources:**
 
@@ -293,7 +295,7 @@ context.journey.datasetLookup.<activityID>.entities
 
 ### Example: Product details from a dataset
 
-If you're using a Dataset Lookup activity to retrieve product information based on SKUs, see sample below.
+If you are using a Dataset Lookup activity to retrieve product information based on SKUs, see sample below.
 
 +++ View example code
 
@@ -524,7 +526,7 @@ To combine multiple context sources (profile data, event data, custom actions, a
 
 ## Other context types {#other-contexts}
 
-While this guide focuses on iteration over arrays, other context types are available for personalization that typically don't require iteration. These are accessed directly rather than looped over:
+While this guide focuses on iteration over arrays, other context types are available for personalization that typically do not require iteration. These are accessed directly rather than looped over:
 
 * **[Profile attributes](https://experienceleague.adobe.com/docs/experience-platform/profile/home.html){target="_blank"}** (`profile.*`): Individual profile fields from Adobe Experience Platform
 * **[Audiences](../audience/about-audiences.md)** (`inAudience()`): Audience membership checks
@@ -744,7 +746,7 @@ Large arrays can impact journey performance:
 
 ### Complete example: Event array to custom action {#complete-example}
 
-Here's a complete workflow showing how to use an event array with a custom action.
+Here is a complete workflow showing how to use an event array with a custom action.
 
 **Scenario**: When a user abandons their cart, send cart data to an external recommendation API to get personalized suggestions, then display them in an email.
 
@@ -850,7 +852,7 @@ Follow these best practices when iterating over contextual data to create mainta
 
 ### Use descriptive variable names
 
-Choose variable names that clearly indicate what you're iterating over. This makes your code more readable and easier to maintain. Learn more about [personalization syntax](personalization-syntax.md):
+Choose variable names that clearly indicate what you are iterating over. This makes your code more readable and easier to maintain. Learn more about [personalization syntax](personalization-syntax.md):
 
 +++ View example code
 
@@ -886,7 +888,7 @@ When using [expression fragments](use-expression-fragments.md) within `{{#each}}
 {{/each}}
 ```
 
-The fragment can reference `globalDiscount` because it's defined globally in the message.
+The fragment can reference `globalDiscount` because it is defined globally in the message.
 
 **Not supported - Passing loop variables:**
 
@@ -990,7 +992,7 @@ Having issues with iteration? This section covers common problems and solutions.
 
 ### Array not displaying
 
-**Issue**: Your array iteration isn't showing any content.
+**Issue**: Your array iteration is not showing any content.
 
 +++ View possible causes and solutions
 
@@ -1009,7 +1011,7 @@ Having issues with iteration? This section covers common problems and solutions.
 
 ### Syntax errors
 
-**Issue**: Expression validation fails or message doesn't render.
+**Issue**: Expression validation fails or message does not render.
 
 +++ View common mistakes
 
@@ -1035,15 +1037,15 @@ Having issues with iteration? This section covers common problems and solutions.
    
    * Define global variables in your message that the fragment can access
    * Include the personalization logic directly in your loop instead of using a fragment
-   * Call the fragment outside of the loop if it doesn't need loop-specific data
+   * Call the fragment outside of the loop if it does not need loop-specific data
 
-2. **Fragment expects a parameter that isn't available**: If your fragment was designed to receive specific input parameters, it won't work correctly when those parameters can't be passed from within a loop.
+2. **Fragment expects a parameter that is not available**: If your fragment was designed to receive specific input parameters, it will not work correctly when those parameters can't be passed from within a loop.
 
    **Solution**: Restructure your approach to use global variables that the fragment can access. See [Best practices - Expression fragments in loops](#best-practices) for examples.
 
 3. **Incorrect variable scope**: The fragment might be trying to reference a variable that only exists within the loop scope.
 
-   **Solution**: Define any variables the fragment needs at the message level (outside the loop) so they're globally accessible.
+   **Solution**: Define any variables the fragment needs at the message level (outside the loop) so they are globally accessible.
 
 Learn more about [using expression fragments inside loops](use-expression-fragments.md#fragments-in-loops), including detailed explanations, examples, and recommended patterns.
 
@@ -1054,6 +1056,8 @@ Learn more about [using expression fragments inside loops](use-expression-fragme
 Use [journey test mode](../building-journeys/testing-the-journey.md) to verify your iterations. This is especially important when using [custom actions](#custom-action-responses) or [dataset lookups](#dataset-lookup):
 
 +++ View testing steps
+
+To test personalization that iterates over contextual data, follow these steps:
 
 1. Start your journey in [test mode](../building-journeys/testing-the-journey.md)
 2. Trigger the event or custom action with sample data
@@ -1072,81 +1076,6 @@ Use [journey test mode](../building-journeys/testing-the-journey.md) to verify y
 
 **Personalization use cases:** [Cart abandonment email](personalization-use-case-helper-functions.md) | [Order status notification](personalization-use-case.md)
 
-**Message design:** [Get started with email design](../email/get-started-email-design.md) | [Create push notifications](../push/create-push.md) | [Create SMS messages](../mobile/create-mobile-message.md) | [Preview and test your content](../content-management/preview-test.md)
+**Message design:** [Get started with email design](../email/get-started-email-design.md) | [Create push notifications](../push/create-push.md) | [Create mobile messages](../mobile/create-mobile-message.md) | [Preview and test your content](../content-management/preview-test.md)
 
-## Quick reference {#quick-reference}
-
-This section contains structured knowledge intended to support interpretation, retrieval, and question answering related to this topic.
-
-For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
-
->[!BEGINTABS]
-
->[!TAB Overview]
-
-**TL;DR**
-
-This page explains how to use Handlebars `{{#each}}` syntax to loop over arrays from contextual sources — events, custom action responses, dataset lookups, and technical properties — in message personalization, and how to work with arrays in journey expression syntax when configuring journey activities.
-
-**Intents**
-
-* Iterate over event array data (e.g., cart items, order items) in message personalization using `{{#each}}`
-* Iterate over custom action response arrays (e.g., product recommendations) in messages
-* Iterate over dataset lookup result arrays in messages
-* Combine data from multiple contextual sources in a single personalized message
-* Pass array values to custom action parameters using journey expression syntax
-* Use arrays as lookup keys in Dataset Lookup activities
-* Apply best practices for empty array fallbacks, variable naming, performance, and expression fragment scoping
-
->[!TAB Glossary]
-
-* **Handlebars**: A templating language used in Journey Optimizer message personalization for iteration (`{{#each}}`) and conditional rendering (`{{#if}}`). *(product-specific)*
-* **`{{#each}}` helper**: Handlebars syntax for iterating over an array; each iteration exposes the current item via a named variable (e.g., `|product|`). *(product-specific)*
-* **Contextual data**: Data available at message send time from journey sources — events, custom action responses, dataset lookups, and journey technical properties — as opposed to static profile attributes. *(product-specific)*
-* **`currentEventField`**: A reference used in journey expressions (not Handlebars) to refer to each item in an event array during filtering or mapping operations.
-* **`currentActionField`**: Used in journey expressions to refer to each item in a custom action response collection.
-* **`currentDataPackField`**: Used in journey expressions to refer to each item in a data source collection.
-* **`serializeList`**: A journey expression function that converts a list of values into a delimited string (e.g., comma-separated), suitable for use as a query parameter.
-* **Supplemental identifier**: A journey-level identifier that distinguishes concurrent journey instances triggered by the same profile; used to filter an array to the item relevant to the current instance.
-
->[!TAB Terminology]
-
-* **Canonical name:** Handlebars iteration — variants: `{{#each}}` loop, each loop, array iteration
-* **Do not confuse:** Handlebars `{{#each}}` syntax (used in message content for iteration and display) ≠ journey expression syntax (used in journey activity configuration — uses functions like `first`, `all`, `serializeList`)
-* **Do not confuse:** `currentEventField` (journey expressions over event arrays) ≠ `currentActionField` (custom action response collections) ≠ `currentDataPackField` (data source collections)
-* **Do not confuse:** `@index` / `@first` / `@last` (Handlebars special variables, only available within `{{#each}}` loops in message content) ≠ `first` / `head` functions (journey expression functions for extracting single items, used in journey activity configuration)
-
->[!TAB Guardrails & Limitations]
-
-* Journeys cannot create dynamic loops where one action node executes multiple times per array item — this is by design to prevent performance issues. Pass the entire array or a serialized list to a single custom action instead.
-* Keep event payloads under 50KB total.
-* Custom action response payloads should be under 100KB.
-* Limit the number of dataset lookup keys and returned entities for performance.
-* Expression fragments cannot receive loop-scoped variables (e.g., the current `{{#each}}` iteration item) as parameters — this is a known limitation. Use global variables or inline logic instead.
-* Numeric event IDs must be wrapped in backticks in expression paths (e.g., `` context.journey.events.`1697323153`.fieldName ``); without backticks, the PQL parser raises a syntax error.
-
->[!TAB FAQ]
-
-**Q: What is the difference between Handlebars syntax and journey expression syntax when working with arrays?**
-
-Handlebars `{{#each}}` is used in message content for iteration and display. Journey expression syntax — using functions like `first`, `all`, and `serializeList` — is used in journey activity configuration (e.g., custom action parameters, conditions). They are distinct syntaxes used in different contexts.
-
-**Q: Can I loop a journey action node so it executes once per array item?**
-
-No. Journeys cannot create dynamic loops that execute an action node multiple times per item. Instead, pass the entire array or a serialized list to a single custom action that processes all items, or use external aggregation.
-
-**Q: Can I pass the current loop item to an expression fragment inside a `{{#each}}` loop?**
-
-No. Expression fragments cannot receive loop-scoped variables as parameters. Use global variables defined outside the loop, or include the personalization logic directly within the loop instead of using a fragment.
-
-**Q: How do I display fallback content when an array is empty?**
-
-Use the `{{else}}` clause within the `{{#each}}` block. Content inside `{{else}}` is rendered when the array has no items.
-
-**Q: What do `@index`, `@first`, and `@last` mean inside a `{{#each}}` loop?**
-
-These are special Handlebars variables available only within `{{#each}}` loops in message content: `@index` is the 0-based current iteration index, `@first` is true for the first iteration, and `@last` is true for the last iteration.
-
->[!ENDTABS]
-
-<!-- ai-section-version: 1 | source-hash: f85f9dea -->
+{{$include /help/_includes/do-not-localize/personalization/ai-augmented-iterate-contextual-data.md}}

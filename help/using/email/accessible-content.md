@@ -19,14 +19,12 @@ feature_v2:
   - id: fe338112-e2ce-4876-8989-fc4d497613f1
     internal-label: Email
 subfeature_v2:
-  - id: b19d9237-76be-466d-a869-aacf2d72205f
-    internal-label: Landing pages
-  - id: b5cb2dff-e9ba-4e50-a3eb-6a50eef729b8
-    internal-label: Email rendering
   - id: ee5bb250-0884-4d71-86eb-d8489e8bcadd
     internal-label: Email design
-  - id: fb9a80eb-bebc-492f-a0e9-584595621ebb
-    internal-label: Publish
+  - id: b5cb2dff-e9ba-4e50-a3eb-6a50eef729b8
+    internal-label: Email rendering
+  - id: b19d9237-76be-466d-a869-aacf2d72205f
+    internal-label: Landing pages
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -65,7 +63,7 @@ In line with this, the best practices for designing accessible content with [!DN
 
 Leverage the **[!UICONTROL Styles]** tab of the **[!UICONTROL Text]** component to ensure your text is readable, such as using a proper color contrast and simple fonts. [Learn more](content-components.md#text)
 
-![](assets/accessible-text-styles.png){width="80%"}
+![Styles tab of the Text component in the Email Designer](assets/accessible-text-styles.png){width="80%"}
 
 For fonts and text, make sure you follow the guidelines below: 
 
@@ -106,11 +104,11 @@ In [!DNL Journey Optimizer], the size and spacing of the different elements in y
 
 For example, you can update the [background](backgrounds.md), or change the margins, padding and alignment to improve the visual accessibility of your content. [Learn more](alignment-and-padding.md)
 
-![](assets/accessible-styles.png){width="80%"}
+![Margin and Padding sections of the Styles tab for a Text component](assets/accessible-styles.png){width="80%"}
 
 Moreover, the [!DNL Journey Optimizer] Email Designer enables you to preview and optimize design for different devices and screen sizes. At any time you can **[!UICONTROL Switch to live view]** in order to check how your content might render on various device sizes.
 
-![](assets/accessible-live-view.png){width="80%"}
+![Switch to live view button and mobile device preview in the Email Designer](assets/accessible-live-view.png){width="80%"}
 
 >[!CAUTION]
 >
@@ -120,7 +118,7 @@ Moreover, the [!DNL Journey Optimizer] Email Designer enables you to preview and
 
 Use the **[!UICONTROL Image]** component to provide alternative text for images. [Learn how](content-components.md#image)
 
-![](assets/accessible-alt-text.png){width="90%"}
+![Alt text field in the Settings tab of the Image component](assets/accessible-alt-text.png){width="90%"}
 
 For effective alternative text in digital products, follow the guidelines below:
 
@@ -132,7 +130,7 @@ For effective alternative text in digital products, follow the guidelines below:
 
 Use the Email Designer relevant structure and [content components](content-components.md), as well as the options in the **[!UICONTROL Styles]** pane, to organize your content in a clear, logical and concise way that is accessible to all.
 
-![](assets/accessible-components.png){width="100%"}
+![Components pane and Text type options of the Styles tab in the Email Designer](assets/accessible-components.png){width="100%"}
 
 * Use structured, semantic HTML with proper headings, paragraphs, lists, and tables.
 * Ensure content follows a logical left-to-right, top-to-bottom flow.
@@ -163,7 +161,7 @@ To verify your content's accessibility, you can use the testing capabilities pro
 
 * Validate your content quality to assess readability, content cohesiveness, and overall effectiveness. [Learn how](../content-management/brands-score.md#validate-quality)
 
-![](assets/accessible-simulate.png){width="90%"}
+![Simulate screen with the Render email and Send proof buttons](assets/accessible-simulate.png){width="90%"}
 
 To check in a more consistent way if your content is reliably accessible, go for specific external tools such as:
 
@@ -171,13 +169,23 @@ To check in a more consistent way if your content is reliably accessible, go for
 
 * Assistive technologies like screen readers (for example: [NVDA](https://www.nvaccess.org/download/){target="_blank"}, or [VoiceOver](https://support.apple.com/en-ie/guide/iphone/iph3e2e415f/ios){target="_blank"} on iPhone) to experience emails from the perspective of visually impaired users.
  
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also check the accessibility of your content with the **Check Content Readiness** skill.
+
+Try this prompt: *Is this email copy ready to send? Check brand voice, clarity, accessibility, and compliance.*
+
+[Explore Coworker skills for content management](../content-management/content-management-coworker-skills.md#ce-channel-content)
+
+>[!ENDSHADEBOX]
+
 ## Use dark mode {#dark-mode}
 
 Dark mode enhances visual accessibility for users with light sensitivity or visual impairments, for an improved viewing experience.
 
 The Email Designer allows you to switch to the **[!UICONTROL Dark mode]** view and define specific custom settings which will be displayed by the supporting email clients. [Learn how](dark-mode.md)
 
-![](assets/accessible-dark-mode.png){width="90%"}
+![Dark mode toggle enabled in the Email Designer](assets/accessible-dark-mode.png){width="90%"}
 
 Amongst the best practices for designing content in dark mode, use transparent PNGs or SVGs, set appropriate meta tags and CSS, and provide accessible fallback styling if dark mode is not supported. Finally, make sure your emails render correctly in dark mode by testing all email content and UI elements in both light and dark modes.
 
@@ -309,11 +317,11 @@ The screen readers read:
 
 ### Text for links {#links}
 
-Screen readers read out links using their text. If a link is labeled only 'Click here' or 'Read more,' users of assistive technologies won't know the destination. To ensure accessibility, they need descriptive text that clearly indicates the target or action.
+Screen readers read out links using their text. If a link is labeled only 'Click here' or 'Read more,' users of assistive technologies will not know the destination. To ensure accessibility, they need descriptive text that clearly indicates the target or action.
 
 Use the Email Designer to [add a link](message-tracking.md#insert-links) to your content and edit the label to make it discernible (visible) and descriptive (clear about purpose). Avoid vague labels like 'here' or 'more'.
 
-![](assets/accessible-link.png){width="70%"}
+![Link dialog with the Label field in the Email Designer](assets/accessible-link.png){width="70%"}
 
 +++Example – Good link (descriptive): 
 
@@ -373,7 +381,7 @@ Providing keyboard navigation and focus support allows people who cannot use a m
 
         ```
 
-        [tabindex="0"] : focus { 
+        [tabindex="0"]:focus { 
 
         outline: 2px solid #00AEEF;  /* Cyan border */ 
 
@@ -400,3 +408,5 @@ Providing keyboard navigation and focus support allows people who cannot use a m
         * Enter or Space should toggle checkboxes.
 
         * Enter or Space should trigger buttons.
+
+{{$include /help/_includes/do-not-localize/email/ai-augmented-accessible-content.md}}

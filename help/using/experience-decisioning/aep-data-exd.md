@@ -11,13 +11,24 @@ level: Intermediate
 keywords: expression, editor
 exl-id: 46d868b3-01d2-49fa-852b-8c2e2f54292f
 version: Journey Orchestration
-TQID: https://experienceleague.adobe.com/PpKizv9cq9CzZkYL1CpTXgYJk8T3o4HRWLlncAmgqg8
+TQID: 'https://experienceleague.adobe.com/PpKizv9cq9CzZkYL1CpTXgYJk8T3o4HRWLlncAmgqg8'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: a4cb03e1-327e-499d-9de8-e0c0db8a63a2
     internal-label: Decision capabilities
+  - id: a984631b-2bae-4860-9b15-69c41a799dcb
+    internal-label: APIs and SDKs
+  - id: e27fbada-1278-56f5-ac8f-e77b392cb15b
+    internal-label: Personalization
+  - id: 736fce34-6237-51e6-acd3-371abb174feb
+    internal-label: Rules
+subfeature_v2:
+  - id: a7a194a0-75e2-4913-8a83-14714fbf68e6
+    internal-label: Decisioning API
+  - id: eb547372-2a95-4d13-b0fd-f720c9895880
+    internal-label: Edge Decisioning
 role_v2:
   - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
     internal-label: Developer
@@ -27,11 +38,6 @@ level_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-subfeature_v2:
-  - id: a7a194a0-75e2-4913-8a83-14714fbf68e6
-    internal-label: Decisioning API
-  - id: eb547372-2a95-4d13-b0fd-f720c9895880
-    internal-label: Edge Decisioning
 ---
 # Use Adobe Experience Platform data for Decisioning {#aep-data}
 
@@ -74,7 +80,7 @@ subfeature_v2:
 
 ## Guardrails & limitations {#guardrails}
 
-* **Supported channels** - Dataset lookup with Decisioning works for all channels where Decisioning is available: code-based experience (inbound), Email, Push, SMS, and the content decision node in journeys.
+* **Supported channels** - Dataset lookup with Decisioning works for all channels where Decisioning is available: code-based experience (inbound), Email, Push, Mobile message, and the content decision node in journeys.
 * **Attribute usage** - The dataset lookup functionality for decisioning extends decision item definitions with additional attributes — it does not extend attributes to profiles.
 * **Lookup limits**: [!DNL Journey Optimizer] supports up to 1,000 lookups per single decision policy.
 
@@ -90,7 +96,7 @@ In order to use attributes from Adobe Experience Platform for decisioning, you n
 
 1. Navigate to **[!UICONTROL Catalogs]** / **[!UICONTROL Dataset lookup]** then click **[!UICONTROL Create]**.
 
-    ![](assets/exd-lookup-mapping.png)
+    ![Dataset lookup page under Catalogs with the Create button](assets/exd-lookup-mapping.png)
 
 1. Configure the mapping: 
 
@@ -98,7 +104,7 @@ In order to use attributes from Adobe Experience Platform for decisioning, you n
 
     1. Click **[!UICONTROL Select key]** to choose a joining key (e.g., flight number or customer ID) that exists in both the decision item attributes and the dataset.
 
-    ![](assets/exd-lookup-mapping-create.png)
+    ![Create dataset lookup page with the Select key button](assets/exd-lookup-mapping-create.png)
 
 1. Click **[!UICONTROL Save]**.
 
@@ -110,7 +116,7 @@ Attributes from Adobe Experience Platform datasets can be used in two parts of d
 
 * **Decision rules**: Define whether a decision item is eligible to be shown.
 * **Ranking formulas**: Prioritize decision items based on external data.
-* **Capping rules**: Use external data to calculate the threhold for capping rules.
+* **Capping rules**: Use external data to calculate the threshold for capping rules.
 
 The next sections explain how to use Adobe Experience Platform data in these contexts.
 
@@ -118,29 +124,29 @@ The next sections explain how to use Adobe Experience Platform data in these con
 
 Using Adobe Experience Platform data in decision rules allows you to define eligibility criteria based on dynamic, external attributes, ensuring decision items are only shown when relevant.
 
-For example, let's say an online retailer wants to promote product recommendations based on local store inventory. A product should only be eligible for recommendation if it is in stock at the nearest location. A dataset containing daily inventory updates is uploaded to Adobe Experience Platform. The rule logic checks if the `inventory_count` for a given product is greater than 0 for the customer's preferred store. If so, the decision item is eligible.
+For example, let us say an online retailer wants to promote product recommendations based on local store inventory. A product should only be eligible for recommendation if it is in stock at the nearest location. A dataset containing daily inventory updates is uploaded to Adobe Experience Platform. The rule logic checks if the `inventory_count` for a given product is greater than 0 for the customer's preferred store. If so, the decision item is eligible.
 
-To use Adobe Experience Platform data into decision rules, follow these steps:
+To use Adobe Experience Platform data in decision rules, follow these steps:
 
 1. Go to **[!UICONTROL Strategy setup]** / **[!UICONTROL Decision rules]** menu and select **[!UICONTROL Create rule with dataset]**.
 
-    ![](assets/exd-lookup-rule.png)
+    ![Decision rules page with the Create rule with dataset button](assets/exd-lookup-rule.png)
 
 1. Click **[!UICONTROL Add dataset]** then select the dataset with the attributes you need.
     
-    ![](assets/exd-lookup-select-dataset.png)
+    ![Create rule dialog with a dataset selected](assets/exd-lookup-select-dataset.png)
 
 1. Click **[!UICONTROL Continue]**. You can now access the dataset attributes in the **[!UICONTROL Dataset Lookup]** menu and use them in your rule conditions. [Learn how to create a decision rule](../experience-decisioning/rules.md#create)
 
-    ![](assets/exd-lookup-menu.png)
+    ![Create rule page with the Dataset Lookup folder in Browse attributes](assets/exd-lookup-menu.png)
 
 ### Ranking formulas {#ranking-formulas}
 
 Ranking formulas define the priority of decision items. By using [!DNL Adobe Experience Platform] dataset attributes, you can dynamically adjust the ranking logic to reflect real-world conditions.
 
-For example, let's say an airline uses a ranking formula to prioritize upgrade offers. If a customer has a high loyalty tier and current seat availability is low (based on a dataset updated hourly), they are given higher priority. The dataset includes fields like `flight_number`, `available_seats`, and `loyalty_score`.
+For example, let us say an airline uses a ranking formula to prioritize upgrade offers. If a customer has a high loyalty tier and current seat availability is low (based on a dataset updated hourly), they are given higher priority. The dataset includes fields like `flight_number`, `available_seats`, and `loyalty_score`.
 
-To use Adobe Experience Platform data into ranking formulas, follow these steps:
+To use Adobe Experience Platform data in ranking formulas, follow these steps:
 
 1. Create or edit a ranking formula.
 
@@ -148,7 +154,7 @@ To use Adobe Experience Platform data into ranking formulas, follow these steps:
 
 1. Select the appropriate dataset.
 
-    ![](assets/exd-lookup-formula-dataset.png)
+    ![Ranking formula details page with the Dataset lookup section](assets/exd-lookup-formula-dataset.png)
 
     >[!NOTE]
     >
@@ -156,7 +162,7 @@ To use Adobe Experience Platform data into ranking formulas, follow these steps:
 
 1. Use the dataset fields to build your ranking formula as usual. [Learn how to create a ranking formula](ranking/ranking-formulas.md#create-ranking-formula)
 
-    ![](assets/exd-lookup-formula-criteria.png)
+    ![Select an attribute dialog with dataset fields for a ranking formula](assets/exd-lookup-formula-criteria.png)
 
 ### Capping rules {#capping-rules}
 
@@ -168,13 +174,13 @@ For example, a retailer may want to cap an offer based on real-time product inve
 >
 >Capping rule **expressions** are currently available as a Limited Availability capability to all users, and are supported only for the **[!UICONTROL In total]** capping type.
 
-To use Adobe Experience Platform data into capping rules expressions, follow these steps:
+To use Adobe Experience Platform data in capping rules expressions, follow these steps:
 
 1. Create or edit a decision item.
 
 1. When defining the item eligibility, click **[!UICONTROL Add dataset]** and select the appropriate dataset.
 
-    ![](assets/exd-lookup-capping.png)
+    ![Capping section of a decision item with a dataset selected](assets/exd-lookup-capping.png)
 
     >[!NOTE]
     >
@@ -182,7 +188,7 @@ To use Adobe Experience Platform data into capping rules expressions, follow the
 
 1. Select the **[!UICONTROL In total]** capping type then enable the **[!UICONTROL Expression]** option.
 
-    ![](assets/exd-lookup-capping-expression.png)
+    ![Capping rule form with In total and the Expression option](assets/exd-lookup-capping-expression.png)
 
     >[!NOTE]
     >
@@ -190,6 +196,8 @@ To use Adobe Experience Platform data into capping rules expressions, follow the
 
 1. Edit the expression and use the dataset fields to build your expression.
 
-    ![](assets/exd-lookup-capping-attribute.png)
+    ![Select an attribute dialog with dataset fields for a capping expression](assets/exd-lookup-capping-attribute.png)
 
 1. Complete the configuration of your capping and rule decision item as usual. [Learn how to set capping rules](../experience-decisioning/items.md#capping)
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-aep-data-exd.md}}

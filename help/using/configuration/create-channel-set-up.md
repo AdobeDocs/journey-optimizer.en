@@ -9,7 +9,7 @@ role: Admin
 level: Experienced
 keywords: channel, surface, technical, parameters, optimizer
 exl-id: 5a20911d-cc87-4fdc-9b4b-936c19258876
-TQID: https://experienceleague.adobe.com/Ji0NLpjn8Auv2wEbPfRNN0vf5ycq-vEk0cZxMBVt50s
+TQID: 'https://experienceleague.adobe.com/Ji0NLpjn8Auv2wEbPfRNN0vf5ycq-vEk0cZxMBVt50s'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -27,9 +27,14 @@ subfeature_v2:
     internal-label: Subdomains
   - id: cf64c7f6-7428-4ae5-b158-8df9771f38f4
     internal-label: Channel configurations
+  - id: 3c5473a1-8c61-58ed-83fe-e928ccbe0743
+    internal-label: Channel Configuration
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
@@ -84,15 +89,15 @@ This setup simplifies the rapid configuration of marketing channels, making all 
 
 1. From Journey Optimizer homepage, click **[!UICONTROL Begin]** from the **[!UICONTROL Set up mobile and web channels]** card.
 
-    ![](assets/guided-setup-config-1.png)
+    ![Begin button on the Set up mobile and web channels card of the Home page](assets/guided-setup-config-1.png)
 
 1. Create a **[!UICONTROL New]** configuration.
 
     If you already have existing configurations, you can choose to select one, or create a new configuration.
 
-    ![](assets/guided-setup-config-2.png)
+    ![Configuration Details step of Set up mobile and web channels with New selected](assets/guided-setup-config-2.png)
 
-1. Enter a **[!UICONTROL Name]** for your new configuration and select or create your **[!UICONTROL Datastream]**. This **[!UICONTROL Name]** will be used for every auto-created resources.
+1. Enter a **[!UICONTROL Name]** for your new configuration and select or create your **[!UICONTROL Datastream]**. This **[!UICONTROL Name]** will be used for every auto-created resource.
 
 1. If your organization has multiple datastreams, please select one from the existing options. If you do not have a Datastream, one will be auto-created for you.
 
@@ -102,32 +107,34 @@ This setup simplifies the rapid configuration of marketing channels, making all 
 
     [Learn more about the auto-generated resources](set-mobile-config.md#auto-create-resources)
 
-1. Once resources generation is done, follow the instructions in the user interface to set up and validate your SDKs and channels.
+1. Once resource generation is done, follow the instructions in the user interface to set up and validate your SDKs and channels.
 
 1. After completing the configuration, share the auto-generated **[!UICONTROL Channel Configuration]** with the team members responsible for creating Journeys and Campaigns. 
 
-    ![](assets/guided-setup-config-ios-8.png){zoomable="yes"}
+    ![Share Configuration Details dialog with a message to copy and send to teammates](assets/guided-setup-config-ios-8.png){zoomable="yes"}
 
 1. You can now reference the **[!UICONTROL Channel Configuration]** in the Campaigns or Journeys interface, enabling a seamless connection between your setup and the execution of targeted journeys and campaigns for your audience.
 
-## Modify a mobile existing configuration {#reconnect}
+## Modify an existing mobile configuration {#reconnect}
 
-After creating your configuration, you can easily revisit it at any time to add additional channels or make further adjustments to suit your needs
+After creating your configuration, you can easily revisit it at any time to add additional channels or make further adjustments to suit your needs.
 
 1. From Journey Optimizer homepage, click **[!UICONTROL Begin]** from the **[!UICONTROL Set up mobile and web channels]** card.
 
-    ![](assets/guided-setup-config-1.png)
+    ![Begin button on the Set up mobile and web channels card of the Home page](assets/guided-setup-config-1.png)
 
 1. Select **[!UICONTROL Existing]** and choose your existing **[!UICONTROL Tag property]** from the drop-down.
 
-    ![](assets/guided-setup-config-ios-9.png)
+    ![Configuration Details step with Existing selected and a Tag Property chosen](assets/guided-setup-config-ios-9.png)
 
 1. When accessing your existing configuration, you need to reconnect with Adobe Assurance. From the SDK Setup menu, click **[!UICONTROL Reconnect]**.
 
-    ![](assets/guided-setup-config-ios-10.png)
+    ![Reconnect button in the SDK Setup section for Swift by Apple](assets/guided-setup-config-ios-10.png)
 
 1. Select your device from the **[!UICONTROL Available devices]** drop-down and click **[!UICONTROL Connect]**.
 
-    ![](assets/guided-setup-config-ios-11.png){zoomable="yes"}
+    ![Reconnect to Adobe Experience Platform Assurance dialog with Connect button](assets/guided-setup-config-ios-11.png){zoomable="yes"}
 
 1. You can now update your configuration as needed.
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-create-channel-set-up.md}}

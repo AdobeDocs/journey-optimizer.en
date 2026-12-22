@@ -10,10 +10,25 @@ level: Intermediate
 keywords: subdomain, delegation, migration, CNAME, custom delegation
 badge: label="Limited availability" type="Informative"
 exl-id: f74139cf-640f-4b7b-a0b1-6eae9c75e7e4
-feature_v2: []
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
+feature_v2:
+  - id: d556b755-390a-43f0-be32-a08cf6236126
+    internal-label: Configuration
+  - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
+    internal-label: Track and monitor
 subfeature_v2:
   - id: e5329d1b-e590-4e24-a3fb-ef3fe0f2c721
     internal-label: Subdomains
+  - id: a7289281-9ae4-47b1-b8cf-4028b98af776
+    internal-label: Deliverability
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+level_v2:
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 ---
 # Migrate an email subdomain from CNAME to custom delegation {#migrate-cname-to-custom}
 
@@ -71,7 +86,7 @@ Follow the steps below to start migrating a given subdomain.
     >
     >The pre-migration steps are optional at this stage but strongly recommended. Completing them **before** starting the migration reduces downtime and helps ensure a smooth transition.
 
-    ![](assets/subdomain-migrate-pre-migration-csr.png){width="70%"}
+    ![Pre-migration CSR Generation section in the subdomain settings](assets/subdomain-migrate-pre-migration-csr.png){width="70%"}
 
 1. Select **[!UICONTROL Migrate now]** in the dedicated section.
 
@@ -87,7 +102,7 @@ Follow the steps below to start migrating a given subdomain.
 
 ## Generate and send the CSR to the certificate authority {#send-csr-to-ca}
 
-To complete the migration, you need a SSL certificate issued by a Certificate Authority (CA). To receive this SSL certificate, you must first generate a Certificate Signing Request (CSR) and send it to the CA.
+To complete the migration, you need an SSL certificate issued by a Certificate Authority (CA). To receive this SSL certificate, you must first generate a Certificate Signing Request (CSR) and send it to the CA.
 
 Whether you have already started the migration process or not, follow the steps below to generate and send your new CSR.
 
@@ -95,7 +110,7 @@ Whether you have already started the migration process or not, follow the steps 
 
 1. Fill the form that displays and regenerate the Certificate Signing Request (CSR).
 
-    ![](assets/subdomain-migrate-regenerate-csr.png){width="60%"}
+    ![Form to regenerate the Certificate Signing Request](assets/subdomain-migrate-regenerate-csr.png){width="60%"}
 
     >[!NOTE]
     >
@@ -103,20 +118,13 @@ Whether you have already started the migration process or not, follow the steps 
 
 1. Click **[!UICONTROL Download CSR]** and save the form to your local computer.
 
-1. Send it to the Certificate Authority (CA) to get your SSL certificate. Before submitting this CSR to your CA for signing, there are a few important points to consider:
+1. Send it to the Certificate Authority (CA) to get your SSL certificate.
 
-    * The downloaded CSR from step 3 is only for data.subdomain.com.
+    >[!NOTE]
+    >
+    >The downloaded CSR already includes both `data.subdomain.com` and `cdn.subdomain.com` as Subject Alternative Names (SANs) — no manual SAN additions are required before submitting to your CA. For instance, if you are delegating `example.adobe.com`, the CSR covers both `data.example.adobe.com` and `cdn.example.adobe.com`.
 
-    * However, the certificate should cover both data.subdomain.com and cdn.subdomain.com as Subject Alternative Names (SAN) entries within a single certificate. For instance, if you are delegating example.adobe.com, then data.subdomain.com corresponds to data.example.adobe.com, and cdn.subdomain.com corresponds to cdn.example.adobe.com.
-    
-    * Both Data (data.example.adobe.com) and CDN (cdn.example.adobe.com) subdomains need to be added as peer entries in the same certificate. No additional subdomains should be added to this certificate.
-
-    * Most CAs allow you to add additional SANs (such as the CDN subdomain) during the signing process
-
-        * Through the CA portal (recommended, if available), or
-        * By requesting it manually with their support team if the portal option is not available.
-
-    * Once signed, the CA will issue a single certificate covering both the Data domain and the CDN subdomain.
+    Once signed, the CA will issue a single certificate covering both the Data domain and the CDN subdomain.
 
 ## Delete existing DNS records {#delete-dns}
 
@@ -128,7 +136,7 @@ After starting the migration process, you need to delete the existing DNS record
 
 1. Make sure that all the DNS records have been deleted. Once done, check the box "I confirm that I have deleted the required records from hosting site".
 
-    ![](assets/subdomain-migrate-delete-dns.png){width="75%"}
+    ![Confirmation checkbox for deleting existing DNS records](assets/subdomain-migrate-delete-dns.png){width="75%"}
     
 ## Upload the SSL certificate {#upload-ssl-certificate}
 
@@ -138,7 +146,7 @@ Before that, verify the following:
 
 * If you have already sent your CSR to the Certificate Authority as part of the [pre-migration steps](#start-migration), make sure you have received your SSL certificate.
 
-* If you haven't already done so, follow the steps to [generate, download and send the CSR](#send-csr-to-ca).
+* If you have not already done so, follow the steps to [generate, download and send the CSR](#send-csr-to-ca).
 
 <!--
     * Click **[!UICONTROL Regenerate CSR]** and fill the form to generate the Certificate Signing Request.
@@ -150,7 +158,7 @@ Before that, verify the following:
 
 1. Once you have retrieved your SSL certificate, click **[!UICONTROL Upload certificate]**.
 
-    ![](assets/subdomain-migrate-ssl-certificate.png){width="75%"}
+    ![Upload certificate button in the SSL Certificate section](assets/subdomain-migrate-ssl-certificate.png){width="75%"}
 
 1. Upload the SSL certificate to [!DNL Journey Optimizer] in .pem format with the complete certificate chain. Here is a sample of a .pem file format:
 
@@ -166,7 +174,7 @@ Before that, verify the following:
 
 Then, complete the feedback loop steps to verify domain ownership and reporting email address.
 
-![](assets/subdomain-migrate-feedback-loop.png){width="75%"}
+![Feedback loop steps for domain ownership verification](assets/subdomain-migrate-feedback-loop.png){width="75%"}
 
 The process is the same as when setting up a new custom subdomain. Follow the steps detailed on the [Set up a custom subdomain](delegate-custom-subdomain.md#feedback-loop-steps) page.
 
@@ -181,7 +189,7 @@ To complete the migration process, create a new set of DNS records generated by 
 
 1. If all validations are successful, the **[!UICONTROL Records to be created]** section displays.
 
-    ![](assets/subdomain-migrate-records-to-create.png){width="100%"}
+    ![List of DNS records to be created in the hosting platform](assets/subdomain-migrate-records-to-create.png){width="75%"}
 
 1. Create all the required records in your hosting platform.
 
@@ -197,7 +205,7 @@ Once the subdomain is active again, no changes are needed to existing channel co
 
 ## Troubleshooting checklist {#troubleshooting}
 
-If errors occur while trying to submit your custom subdomain, perform the troubleshoothing actions listed below.
+If errors occur while trying to submit your custom subdomain, perform the troubleshooting actions listed below.
 
 * _Resource could not be validated. The DNS still exists and need to be deleted._ — Make sure to delete all the records from your hosting solution. [Learn how](#delete-dns)
 * _Resource could not be validated. Please upload your SSL certificate and try again._ — The SSL certificate was not uploaded. Make sure to upload it. [Learn how](#upload-ssl-certificate)
@@ -208,3 +216,5 @@ If errors occur while trying to submit your custom subdomain, perform the troubl
 
 * [Set up a custom subdomain](delegate-custom-subdomain.md)
 * [Subdomain delegation methods](about-subdomain-delegation.md#subdomain-delegation-methods)
+
+{{$include /help/_includes/do-not-localize/configuration/ai-augmented-custom-subdomain-migration.md}}

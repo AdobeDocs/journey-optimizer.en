@@ -9,24 +9,37 @@ level: Experienced
 hide: true
 exl-id: 96c1326f-be40-4738-8997-a67dc14872bb
 version: Journey Orchestration
-TQID: https://experienceleague.adobe.com/U-4AWTYWPOzBhtT3gxE6ORtMI8jNKOZGns-0P3t7-lE
+TQID: 'https://experienceleague.adobe.com/U-4AWTYWPOzBhtT3gxE6ORtMI8jNKOZGns-0P3t7-lE'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
-role_v2:
-  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
-    internal-label: Developer
-topic_v2:
-  - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
-    internal-label: Data management
 feature_v2:
   - id: a4cb03e1-327e-499d-9de8-e0c0db8a63a2
     internal-label: Decision capabilities
+  - id: a984631b-2bae-4860-9b15-69c41a799dcb
+    internal-label: APIs and SDKs
+  - id: 69102627-e6ba-56f5-ae85-9cc5357f529e
+    internal-label: Offers
+  - id: aeebb91a-f216-4d5f-8da1-3a7e6f696ed0
+    internal-label: Data management activity
 subfeature_v2:
   - id: a7a194a0-75e2-4913-8a83-14714fbf68e6
     internal-label: Decisioning API
   - id: eb547372-2a95-4d13-b0fd-f720c9895880
     internal-label: Edge Decisioning
+  - id: 687cafea-8a14-5656-a74f-20be1c58b419
+    internal-label: Ranking
+  - id: d6e5c7fd-c1d6-4137-98cd-138ccde6752f
+    internal-label: Datasets
+role_v2:
+  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
+    internal-label: Developer
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
+topic_v2:
+  - id: ebde5b41-29c9-4f5e-9ef6-1197e85409e3
+    internal-label: Data management
 ---
 # Create a dataset to collect events {#create-dataset}
 
@@ -44,24 +57,24 @@ Start by creating the schema that will be used in your dataset:
 
 1. Click **[!UICONTROL Create schema]**, in the top right, select **[!UICONTROL Experience Event]** and click **Next**.
 
-    ![](../../offers/assets/ai-ranking-xdm-event.png)
+    ![Create schema screen at the Select a class step with Experience Event](../../offers/assets/ai-ranking-xdm-event.png)
 
     >[!NOTE]
     >
     >Learn more about XDM schemas and fields groups in the [XDM System overview documentation](https://experienceleague.adobe.com/docs/experience-platform/xdm/home.html){target="_blank"}.
 
 1. Enter a name and description for your schema and click **Finish**.
-    ![](../../offers/assets/ai-ranking-xdm-event-2.png)
+    ![Create schema screen at the Name and review step](../../offers/assets/ai-ranking-xdm-event-2.png)
 
 1. From the **[!UICONTROL Field groups]** section on the left, select **[!UICONTROL Add]**.
 
-    ![](../../offers/assets/ai-ranking-fields-groups.png)
+    ![Schema composition screen with the Field groups section](../../offers/assets/ai-ranking-fields-groups.png)
 
 1. In the **[!UICONTROL Search]** field, type "proposition interaction".
 
 1. Select the **[!UICONTROL Experience Event - Proposition Interactions]** field group and click **[!UICONTROL Add field groups]**.
 
-    ![](../../offers/assets/ai-ranking-add-field-group.png)
+    ![Add field groups dialog with Experience Event - Proposition Interactions](../../offers/assets/ai-ranking-add-field-group.png)
 
     >[!CAUTION]
     >
@@ -79,13 +92,13 @@ You are now ready to create a dataset using this schema. To do this, follow the 
 
 1. Click **[!UICONTROL Create dataset]** and select **[!UICONTROL Create dataset from schema]**.
 
-    ![](../../offers/assets/ai-ranking-create-dataset-from-schema.png)
+    ![Create dataset screen with the Create dataset from schema card](../../offers/assets/ai-ranking-create-dataset-from-schema.png)
     
 1. Select the schema you just created from the list and click **[!UICONTROL Next]**.
 
 1. Provide a unique name for the dataset in the **[!UICONTROL Name]** field and click **[!UICONTROL Finish]**.
 
-    ![](../../offers/assets/ai-ranking-dataset-name.png)
+    ![Create dataset from schema screen with a dataset name entered](../../offers/assets/ai-ranking-dataset-name.png)
 
 >[!NOTE]
 >

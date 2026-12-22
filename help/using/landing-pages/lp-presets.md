@@ -8,21 +8,34 @@ role: Admin
 level: Experienced
 keywords: landing, landing page, configure, environment, subdomain, presets
 exl-id: 7cf1f083-bef0-40b5-8ddd-920a9d108eca
-TQID: https://experienceleague.adobe.com/BrNNR0ayMFPS-njxDgJwdNSkvlIuA2ZJdosqdmR2PfU
+TQID: 'https://experienceleague.adobe.com/BrNNR0ayMFPS-njxDgJwdNSkvlIuA2ZJdosqdmR2PfU'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: fe338112-e2ce-4876-8989-fc4d497613f1
     internal-label: Email
+  - id: d556b755-390a-43f0-be32-a08cf6236126
+    internal-label: Configuration
+  - id: dc22c819-3f29-4e91-8b7d-5c6719831141
+    internal-label: Content management
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
 subfeature_v2:
   - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
     internal-label: Get started
   - id: e5329d1b-e590-4e24-a3fb-ef3fe0f2c721
     internal-label: Subdomains
+  - id: b19d9237-76be-466d-a869-aacf2d72205f
+    internal-label: Landing pages
+  - id: 3c5473a1-8c61-58ed-83fe-e928ccbe0743
+    internal-label: Channel Configuration
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
@@ -54,11 +67,11 @@ To access landing page presets, follow the steps below:
 
 1. Select **[!UICONTROL Landing page settings]** > **[!UICONTROL Landing page presets]**.
 
-    ![](assets/lp_presets-access.png)
+    ![Landing page presets in the Landing page settings section of the Channels menu](assets/lp_presets-access.png)
 
 1. Click any preset label to access the landing page preset details.
 
-    ![](assets/lp_preset-details.png)
+    ![Landing page preset details screen](assets/lp_preset-details.png)
 
 ## Create a landing page preset {#lp-create-preset}
 
@@ -68,15 +81,15 @@ To create a landing page preset, follow the steps below:
 
 1. Select **[!UICONTROL Create landing page preset]**.
 
-    ![](assets/lp_create-preset-temp.png)
+    ![Empty Landing page presets list with the Create landing page preset button](assets/lp_create-preset-temp.png)
 
 1. Enter a name and a description for the preset.
     
-    Names must begin with a letter (A-Z), and only contain alpha-numeric characters, underscore `_`, dot`.` and hyphen `-` characters.
+    Names must begin with a letter (A-Z), and only contain alpha-numeric characters, underscore `_`, dot `.` and hyphen `-` characters.
 
 1. Select a landing page subdomain from the drop-down list.
 
-    ![](assets/lp_preset-subdomain.png)
+    ![Create landing page preset screen with the Subdomain drop-down list](assets/lp_preset-subdomain.png)
 
     >[!NOTE]
     >
@@ -86,7 +99,7 @@ To create a landing page preset, follow the steps below:
 
 1. You can select the landing page subdomain for the **[!UICONTROL Tracking URL]** by checking the **[!UICONTROL Same as landing page subdomain]** option. [Learn more about tracking](../email/message-tracking.md)
 
-    ![](assets/lp_preset-subdomain-settings-same.png)
+    ![Create landing page preset screen with Same as landing page subdomain checked](assets/lp_preset-subdomain-settings-same.png)
 
     For example, if the landing page URL is 'pages.mail.luma.com', and the tracking URL is 'data.mail.luma.com', you can choose 'pages.mail.luma.com' to be used as the tracking subdomain.
 
@@ -98,7 +111,7 @@ To create a landing page preset, follow the steps below:
 
 1. Click **[!UICONTROL Submit]** to confirm the landing page preset creation. <!--You can also save the preset as draft and resume its configuration later on.-->
 
-   <!--![](assets/lp_preset-subdomain-settings-submit.png)-->
+   <!--![Create landing page preset screen with the Submit button](assets/lp_preset-subdomain-settings-submit.png)-->
 
 1. Once the landing page preset has been created, it displays in the list with the **[!UICONTROL Active]** status. It is ready to be used for your landing pages.
 
@@ -113,3 +126,5 @@ You are now ready to [create landing pages](../landing-pages/create-lp.md) in [!
 
 * [Get started with landing pages](../landing-pages/get-started-lp.md)
 * [Create a landing page](../landing-pages/create-lp.md#create-lp)
+
+{{$include /help/_includes/do-not-localize/landing-pages/ai-augmented-lp-presets.md}}

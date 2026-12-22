@@ -10,15 +10,30 @@ role: User
 level: Intermediate
 exl-id: 659984cb-b232-47ba-9f5a-604bf97a5e92
 version: Journey Orchestration
-TQID: https://experienceleague.adobe.com/-drNPR5XmWbTe050ZO3s-tymLiQXjT4gjth7-QTv01c
+TQID: 'https://experienceleague.adobe.com/-drNPR5XmWbTe050ZO3s-tymLiQXjT4gjth7-QTv01c'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
+  - id: edbd1a0e-46c8-49da-8c10-dba9ec80bba9
+    internal-label: Experience Platform
 feature_v2:
-  - id: a4cb03e1-327e-499d-9de8-e0c0db8a63a2
-    internal-label: Decision capabilities
   - id: ad78185d-8f79-40ad-9bad-cbde74af74ee
     internal-label: Guardrails and limitations
+  - id: a4cb03e1-327e-499d-9de8-e0c0db8a63a2
+    internal-label: Decision capabilities
+  - id: a984631b-2bae-4860-9b15-69c41a799dcb
+    internal-label: APIs and SDKs
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
+subfeature_v2:
+  - id: a7a194a0-75e2-4913-8a83-14714fbf68e6
+    internal-label: Decisioning API
+  - id: eb547372-2a95-4d13-b0fd-f720c9895880
+    internal-label: Edge Decisioning
+  - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
+    internal-label: Get started
+  - id: b4e198c6-7f7a-437c-9abd-3255b73e0994
+    internal-label: Decision management limitations
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -30,26 +45,31 @@ topic_v2:
     internal-label: Personalization
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-subfeature_v2:
-  - id: a7a194a0-75e2-4913-8a83-14714fbf68e6
-    internal-label: Decisioning API
-  - id: eb547372-2a95-4d13-b0fd-f720c9895880
-    internal-label: Edge Decisioning
-  - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
-    internal-label: Get started
 ---
 # Get started with decision management {#about-decision-management}
+
+>[!IMPORTANT]
+>
+>This page covers getting started with the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Get started with Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
+>
+>Not sure which capability you are using? [Compare Decision management and Decisioning](../../experience-decisioning/gs-decision.md).
+>
+>Ready to move to Decisioning? Learn about the [benefits of migrating to Decisioning](../../experience-decisioning/migrate-to-decisioning.md).
+
+>[!NOTE]
+>
+>Decision management is not available with the Web and code-based experience channels. To personalize content in these channels with decision policies, use Decisioning. [Learn how to use decision policies](../../experience-decisioning/use-decision-policy.md)
 
 Use [!DNL Journey Optimizer] to deliver the best offer and experience to your customers across all touch points at the right time. Once designed, target your audiences with personalized offers.
 
 Decision management makes personalization easy with a central library of marketing offers and a decision engine that applies rules and constraints to rich, real-time profiles created by Adobe Experience Platform to help you send your customers the right offer at the right time.
 
-The Decision Management capability consists in two main components:
+The Decision Management capability consists of two main components:
 
 * The **Centralized Offer Library** which is the interface where you create and manage the different elements that compose your offers, and define their rules and constraints.
 * The **Offer Decision Engine** which leverages Adobe Experience Platform data and Real-time Customer profiles, along with the Offer Library, in order to select the right time, customers and channels to which offers will be delivered.
 
-![](../assets/architecture.png)
+![Decision management diagram with the decisioning engine and Offer Library](../assets/architecture.png)
 
 Benefits include:
 
@@ -69,7 +89,7 @@ An **Offer** is made up of content, eligibility rules and constraints that defin
 
 It is created using the **Offer Library**, which provides a central offer catalog where you can associate eligibility rules and constraints with multiple pieces of content to create and publish offers (see [Offer Library user interface](../get-started/user-interface.md)).
 
-![](../assets/offer_structure.png) 
+![Offer structure diagram with a sample offer](../assets/offer_structure.png) 
 
 Once the Offer Library has been enriched with offers, you can integrate your offers into **decisions**.
 
@@ -81,21 +101,21 @@ Decision Management capabilities and integration with Adobe Experience Platform 
 
 * Display on your website homepage offers that will match the visiting customer's point of interest, based on data from Adobe Experience Platform.
 
-    ![](../assets/website.png)
+    ![Example website homepage showing where offers can be displayed](../assets/website.png)
 
 * If customers walk near one of your stores, send them push notifications reminding them of available offers according to their attributes (loyalty level, gender, former purchases...).
 
-    ![](../assets/push_sample.png)
+    ![Push notification on a mobile device with a promotion](../assets/push_sample.png)
 
 * Decision Management also helps you enhance your customers' experience when contacting your support team. Decision Management APIs allow you to display in your call center agents' portal information about the customer's redeemed and next best offers.
 
-    ![](../../assets/do-not-localize/call-center.png)
+    ![Call center agent portal with a Next Best Offers section](../../assets/do-not-localize/call-center.png)
 
 ## Grant access to decision management {#granting-acess-to-decision-management}
 
 Permissions to access and use decisioning capabilities are managed using the [Adobe Admin Console](https://helpx.adobe.com/enterprise/managing/user-guide.html){target="_blank"}. 
 
-To grant access to the  Decision Management functionality, you need to create a **[!UICONTROL Product profile]** and assign the corresponding permissions to your users. Learn more about managing [!DNL Journey Optimizer] users and permissions in [this section](../../administration/permissions.md).
+To grant access to the Decision Management functionality, you need to create a **[!UICONTROL Product profile]** and assign the corresponding permissions to your users. Learn more about managing [!DNL Journey Optimizer] users and permissions in [this section](../../administration/permissions.md).
 
 The permissions specific to Decision Management are listed in [this section](../../administration/high-low-permissions.md#decisions-permissions).
 
@@ -123,13 +143,13 @@ You can find below the list of the main concepts you will work with when using D
 
 * **Personalized Offers**: A personalized offer is a customizable marketing message based on eligibility rules and constraints.
 
-* **Placements**: A placement is the location and or context in which an offer appears for an end-user.
+* **Placements**: A placement is the location and/or context in which an offer appears for an end-user.
 
 * **Priority**: Priority is used to rank offers that meet all constraints, such as eligibility, calendar, and capping.
 
 * **Representations**: A representation is information used by a channel, such as location or language to display an offer.
 
-## How-to videos{#video}
+## How-to videos {#video}
 
 ### What is decision management? {#what-is-offer-decisioning}
 
@@ -143,4 +163,4 @@ The video below shows how to use Decision Management to define and manage your o
 
 >[!VIDEO](https://video.tv.adobe.com/v/326841?quality=12&learn=on)
 
-
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-get-started-starting-offer-decisioning.md}}

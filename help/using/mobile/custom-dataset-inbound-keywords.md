@@ -6,9 +6,18 @@ description: Learn how to store inbound SMS keywords in a profile-enabled custom
 feature: SMS, Channel Configuration
 role: Admin
 level: Intermediate
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: d0a62d3c-b79e-47e4-929e-40ef3cffa037
     internal-label: Communication channels
+  - id: aeebb91a-f216-4d5f-8da1-3a7e6f696ed0
+    internal-label: Data management activity
+  - id: d556b755-390a-43f0-be32-a08cf6236126
+    internal-label: Configuration
+  - id: 6eb7d9ad-3477-58b3-957a-080ef7738a30
+    internal-label: SMS
 subfeature_v2:
   - id: b3b09fe1-10f1-4793-9f6b-1ca0269eebe7
     internal-label: SMS and MMS channel
@@ -16,6 +25,14 @@ subfeature_v2:
     internal-label: Datasets
   - id: cf64c7f6-7428-4ae5-b158-8df9771f38f4
     internal-label: Channel configurations
+  - id: 3c5473a1-8c61-58ed-83fe-e928ccbe0743
+    internal-label: Channel Configuration
+role_v2:
+  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
+    internal-label: Admin
+level_v2:
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 ---
 # Use a custom dataset for inbound keywords {#custom-dataset-inbound-keywords}
 
@@ -37,7 +54,7 @@ For background on schemas, field groups, and datasets, refer to the following Ad
 * [Basics of schema composition](https://experienceleague.adobe.com/docs/experience-platform/xdm/schema/composition.html){target="_blank"}
 * [Datasets overview](https://experienceleague.adobe.com/docs/experience-platform/catalog/datasets/overview.html){target="_blank"}
 
-To use a custom dataset for inbound keyword, you need to:
+To use a custom dataset for inbound keywords, you need to:
 
 1. [Create a schema](#create-schema)
 1. [Create a dataset](#create-dataset)
@@ -51,13 +68,13 @@ A schema defines the structure and validation rules that apply to ingested data.
 
 1. In Adobe Experience Platform, from **[!UICONTROL Data management]**, access **[!UICONTROL Schemas]** and select **[!UICONTROL Create schema]**.
 
-    ![](assets/schema-sms-1.png)
+    ![Schemas overview in Adobe Experience Platform with the Create schema button](assets/schema-sms-1.png)
 
 1. Choose **[!UICONTROL Standard schema]**.
 
 1. Select **[!UICONTROL Experience Event]**.
 
-    ![](assets/schema-sms-2.png)
+    ![Select a class step of Create schema with Experience Event selected](assets/schema-sms-2.png)
 
 1. Enter a **[!UICONTROL Display name]** for the schema and click **[!UICONTROL Finish]**.
 
@@ -65,7 +82,7 @@ A schema defines the structure and validation rules that apply to ingested data.
 
 1. Open **[!UICONTROL Schema properties]** and enable the schema for **[!UICONTROL Profile]**.
 
-    ![](assets/schema-sms-3.png)
+    ![Schema properties panel with the Profile toggle enabled](assets/schema-sms-3.png)
 
 1. In **[!UICONTROL Field groups]**, add these existing field groups:
 
@@ -81,13 +98,13 @@ A dataset is the storage container for ingested data. Each dataset is associated
 
 1. In Adobe Experience Platform, from **[!UICONTROL Data management]**, access **[!UICONTROL Datasets]** and select **[!UICONTROL Create dataset]**.
 
-    ![](assets/schema-sms-4.png)
+    ![Datasets overview in Adobe Experience Platform with the Create dataset button](assets/schema-sms-4.png)
 
 1. Choose **[!UICONTROL Create dataset from schema]**.
 
 1. Select the schema created in the previous section and click **[!UICONTROL Next]**.
 
-    ![](assets/schema-sms-5.png)
+    ![Select schema step of Create dataset from schema with a schema selected](assets/schema-sms-5.png)
 
 1. Enter a **[!UICONTROL Name]** and click **[!UICONTROL Finish]**.
 
@@ -95,7 +112,7 @@ A dataset is the storage container for ingested data. Each dataset is associated
     
     Select the **[!UICONTROL Data retention]** policy appropriate to organizational governance requirements.
 
-    ![](assets/schema-sms-6.png)
+    ![Dataset details panel with the Profile toggle enabled](assets/schema-sms-6.png)
 
 1. Click **[!UICONTROL Save]**.
 
@@ -103,7 +120,7 @@ A dataset is the storage container for ingested data. Each dataset is associated
 
 Configure credentials according to your SMS provider using [Get started with SMS / MMS / RCS configuration](mobile-configuration.md). Then complete the steps below to select the custom inbound dataset.
 
-1. In the left rail, browse to **[!UICONTROL Administration]** > **[!UICONTROL Channels]** `>` **[!UICONTROL SMS Settings]** and select the **[!UICONTROL API Credentials]** menu. Click the **[!UICONTROL Create new API credentials]** button.
+1. In the left rail, browse to **[!UICONTROL Administration]** > **[!UICONTROL Channels]** > **[!UICONTROL SMS Settings]** and select the **[!UICONTROL API Credentials]** menu. Click the **[!UICONTROL Create new API credentials]** button.
 
 1. Create or edit credentials depending on your provider.
 
@@ -111,7 +128,7 @@ Configure credentials according to your SMS provider using [Get started with SMS
 
 1. Select the **[!UICONTROL Dataset]** created in the previous section.
 
-    ![](assets/schema-sms-7.png)
+    ![Custom Dataset field in the SMS API credentials settings](assets/schema-sms-7.png)
 
 1. Complete any remaining required fields and click **[!UICONTROL Save]**.
 
@@ -120,3 +137,5 @@ Configure credentials according to your SMS provider using [Get started with SMS
     >Upon saving API credentials, Journey Optimizer validates that the inbound keyword dataset is configured correctly. If validation fails, an error message indicates the required correction.
 
 After the credentials are saved, outbound and inbound messaging behavior is unchanged; inbound keywords for that credential are recorded in the selected custom dataset.
+
+{{$include /help/_includes/do-not-localize/mobile/ai-augmented-custom-dataset-inbound-keywords.md}}

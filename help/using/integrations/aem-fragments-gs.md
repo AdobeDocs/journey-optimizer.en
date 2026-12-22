@@ -49,12 +49,14 @@ To learn more about AEM Content Fragments, refer to [Working with Content Fragme
 
 ## Content Fragment lifecycle
 
-![](assets/do-not-localize/AEM_CF.png)
+![Content Fragment lifecycle between Experience Manager and Journey Optimizer](assets/do-not-localize/AEM_CF.png)
 
-Content Fragments follow different lifecycle stages depending on the Adobe Experience Manager tier in which they exist. [Learn more in Adobe Experience Manager documentation](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/sites/authoring/author-publish)
+Content Fragments follow different lifecycle stages depending on the Adobe Experience Manager tier in which they exist. [Learn more in Adobe Experience Manager documentation](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/sites/authoring/author-publish).
 
 Content is created and managed on the **Author tier**, where fragments can have statuses such as New, Draft, Published, Modified, or Unpublished. These statuses apply only on the **Author tier** and support content creation and review.
 
 When a Content Fragment is published, a copy is created on the **Publish tier** and exposed through a public, unauthenticated endpoint. For **[!DNL Adobe Experience Manager as a Cloud Service]**, Journey Optimizer supports integration with both the **Author tier** and the **Publish tier**.
 
 As a result, Journey Optimizer surfaces only Published or Modified Content Fragments and always uses the latest published version. Any changes made after publication are not reflected in Journey Optimizer until the Content Fragment is republished.
+
+{{$include /help/_includes/do-not-localize/integrations/ai-augmented-aem-fragments-gs.md}}

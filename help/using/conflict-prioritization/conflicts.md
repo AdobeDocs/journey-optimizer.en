@@ -9,10 +9,10 @@ product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
-  - id: d998adac-2f81-400b-a669-d07bb196e4eb
-    internal-label: Journeys
   - id: fd59660e-de8a-4bfb-85dc-7fa546030c49
     internal-label: Conflict & prioritization
+  - id: d556b755-390a-43f0-be32-a08cf6236126
+    internal-label: Configuration
 subfeature_v2:
   - id: f3fe4813-f254-4f8f-99cc-24bd67f119e1
     internal-label: Rules set configuration
@@ -72,7 +72,7 @@ When authoring a journey or campaign, Journey Optimizer allows you to check when
 
 1. At the time of authoring a journey or campaign, click the **[!UICONTROL View Potential Conflicts]** button in the journey or campaign properties.
 
-    ![](assets/view-conflicts.png)
+    ![View potential conflicts button in the journey properties pane](assets/view-conflicts.png)
 
     >[!NOTE]
     >
@@ -82,13 +82,23 @@ When authoring a journey or campaign, Journey Optimizer allows you to check when
 
     You can open an overlapping journey or campaign directly from this screen by selecting its name.
 
-    ![](assets/potential-conflicts.png)
+    ![Potential conflicts window listing the elements that overlap a journey](assets/potential-conflicts.png)
 
     >[!NOTE]
     >
     >Newly published journeys and campaigns might take up to 3-7 minutes to show up in the conflict viewer, due to caching implemented.
 
 To further refine your search for potential overlaps, you can filter your list of campaigns and journeys based on whichever field(s) are relevant. To do this, select the filter icon in the inventory view. [Learn how to work with filters](../start/search-filter-categorize.md#filter-lists)
+
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also check audience and schedule overlaps between journeys with the **Journey Analyze** skill.
+
+Try this prompt: *Is journey [Journey Name] running in conflict with any other journey?*
+
+[Explore Coworker skills for journeys](../building-journeys/journeys-coworker-skills.md#journey-analyze)
+
+>[!ENDSHADEBOX]
 
 ## Resolve conflicts {#resolve}
 
@@ -105,3 +115,5 @@ By leveraging these capabilities, you can ensure your marketing efforts are alig
 ## How-to video {#video}
 
 >[!VIDEO](https://video.tv.adobe.com/v/3435528?quality=12)
+
+{{$include /help/_includes/do-not-localize/conflict-prioritization/ai-augmented-conflicts.md}}

@@ -8,15 +8,15 @@ topic: Content Management
 role: User
 level: Intermediate
 exl-id: b74d3137-2dd9-4302-a56e-73503d318d18
-TQID: https://experienceleague.adobe.com/-1IfHcdK07JLG54DYR1GNNN-sU0VyHjfBjCLbNdKA-8
+TQID: 'https://experienceleague.adobe.com/-1IfHcdK07JLG54DYR1GNNN-sU0VyHjfBjCLbNdKA-8'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
-  - id: a9f73820-6899-47c2-a597-3fec28ab756a
-    internal-label: Reporting
   - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
     internal-label: Track and monitor
+  - id: a9f73820-6899-47c2-a597-3fec28ab756a
+    internal-label: Reporting
 subfeature_v2:
   - id: d145add9-d5b9-481b-aa8a-e15e6bb7f813
     internal-label: Performance monitoring
@@ -50,13 +50,13 @@ topic_v2:
 
 You can access your Campaign report by clicking the **[!UICONTROL Reports]** button from your campaign, then selecting **[!UICONTROL View all time report]**. [Learn more](report-gs-cja.md)
 
-![](assets/report-access.png)
+![View all time report option in the Reports menu of a campaign](assets/report-access.png)
 
 >[!ENDSHADEBOX]
 
 ## Campaign KPIs {#campaign-kpis}
 
-![](assets/cja-email-kpis.png)
+![Campaign KPIs panel in the Campaign report](assets/cja-email-kpis.png)
 
 The **[!UICONTROL Campaign]** Key Performance Indicators (KPIs) function as an all-encompassing dashboard, delivering an analysis of essential metrics associated with your campaign. This encompasses details such as the count of clicks and number of delivered messages, offering a comprehensive insight into your campaign's effectiveness and level of engagement.
 
@@ -75,13 +75,13 @@ The KPIs will vary based on the channels used in your campaign.
 +++
 
 >[!AVAILABILITY]
->Orchestrated campaigns only support the SMS, Email, and Push channels. Other channels (In-app, Web, Direct mail, etc.) are not available in orchestrated campaigns and do not appear in reporting.
+>In-app and Web channels are not available in Orchestrated campaigns, so they do not appear in the reporting of these campaigns. For the channels that Orchestrated campaigns support, refer to [Channels in journeys & campaigns](../channels/gs-channels.md#channels).
 
 ### Campaign overview {#delivery-global}
 
-![](assets/cja-campaign-overview.png)
+![Campaign overview table in the Campaign report](assets/cja-campaign-overview.png)
 
-The **[!UICONTROL Campaign overview]** table serve as a comprehensive dashboard, offering a detailed breakdown of key metrics related to your campaign. This includes essential information such as the number of profiles and the actions delivered, providing a thorough understanding of your campaign's performance and engagement.
+The **[!UICONTROL Campaign overview]** table serves as a comprehensive dashboard, offering a detailed breakdown of key metrics related to your campaign. This includes essential information such as the number of profiles and the actions delivered, providing a thorough understanding of your campaign's performance and engagement.
 
 Note that metrics will vary based on the channels used in your campaign.
 
@@ -115,7 +115,7 @@ Note that metrics will vary based on the channels used in your campaign.
 
 ### Campaign funnel results {#campaign-funnel}
 
-![](assets/cja-campaign-funnel.png)
+![Campaign funnel results chart from delivered to clicks](assets/cja-campaign-funnel.png)
 
 The **[!UICONTROL Campaign funnel results]** graph presents a detailed analysis of your profiles' engagement with your messages, offering valuable insights into how various profiles interacted with your content.
 
@@ -128,7 +128,7 @@ The **[!UICONTROL Campaign funnel results]** graph presents a detailed analysis 
 
 ### Tracked link label {#campaign-track}
 
-![](assets/cja-campaign-tracked-link.png)
+![Tracked link label table in the Campaign report](assets/cja-campaign-tracked-link.png)
 
 The **[!UICONTROL Tracked link label]** table offers essential insights into your visitors' engagement with the URLs included in your messages, providing valuable information about which links attract the most interaction.
 
@@ -142,7 +142,7 @@ The **[!UICONTROL Tracked link label]** table offers essential insights into you
 
 ## Targeting overview {#targeting}
 
-![](assets/cja-journey-targeting-overview.png)
+![Targeting overview table in the Campaign report](assets/cja-journey-targeting-overview.png)
 
 If you set up **[!UICONTROL Targeting rules]** for your content, the **[!UICONTROL Targeting overview]** table provides a detailed view of key engagement metrics, showing how the targeted profiles for each rule interacted with your content.
 
@@ -157,3 +157,5 @@ If you set up **[!UICONTROL Targeting rules]** for your content, the **[!UICONTR
 * **[!UICONTROL Unique click rate]**: Percentage of targeted profiles who clicked at least once.
 
 +++
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-campaign-global-report-cja.md}}

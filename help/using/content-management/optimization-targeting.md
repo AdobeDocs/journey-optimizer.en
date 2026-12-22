@@ -11,7 +11,9 @@ TQID: https://experienceleague.adobe.com/TbxDXnkVruD3-kutQx5eA5IbF1XawoB40WgqLVZ
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
-feature_v2: []
+feature_v2:
+  - id: dc22c819-3f29-4e91-8b7d-5c6719831141
+    internal-label: Content management
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -25,7 +27,9 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-subfeature_v2: []
+subfeature_v2:
+  - id: f29a52db-c90c-4345-902e-b586d1406d8d
+    internal-label: Content experiment
 ---
 # Use targeting {#targeting}
 
@@ -46,9 +50,9 @@ Unlike experimentation, which is a random assignment of a message's content, tar
 
 With targeting, specific rules can be defined based on:
 
-* **User profile attributes** such as location (eg. geo-targeting), age, or preferences. For example, users in the US see a "Golden Gate" promotion, while users in France see an "Eiffel Tower" promotion.
+* **User profile attributes** such as location (e.g. geo-targeting), age, or preferences. For example, users in the US see a "Golden Gate" promotion, while users in France see an "Eiffel Tower" promotion.
 
-* **Contextual data** such as device type (eg. device-targeting), time of day, or session details. For example, desktop users receive desktop-optimized content, while mobile users receive mobile-optimized content.
+* **Contextual data** such as device type (e.g. device-targeting), time of day, or session details. For example, desktop users receive desktop-optimized content, while mobile users receive mobile-optimized content.
 
 * **Audiences** which can be used to include or exclude profiles that have a particular audience membership.
 
@@ -64,19 +68,19 @@ To set up targeting, follow the steps below.
 
 1. In the **[!UICONTROL Optimization]** section, select **[!UICONTROL Create targeting rule]**.
 
-    ![](../campaigns/assets/msg-optimization-select-targeting.png){width=85%}
+    ![Create targeting rule button in the Optimization section of the Actions tab](../campaigns/assets/msg-optimization-select-targeting.png){width=85%}
 
 1. Click **[!UICONTROL Create rule]** > **[!UICONTROL Create new]** and use the rule builder to define your criteria on the go.
 
-    ![](../campaigns/assets/msg-optimization-create-rule.png){width=100%}
+    ![Create rule menu with Create new option for a targeting rule](../campaigns/assets/msg-optimization-create-rule.png){width=100%}
 
     For example, define a rule for US residents, a rule for France residents, and a rule for India residents.
 
-    ![](../campaigns/assets/msg-optimization-create-targeting.png){width=85%}
+    ![Targeting rule settings screen with rules for US, France and India residents](../campaigns/assets/msg-optimization-create-targeting.png){width=85%}
 
 1. You can also click **[!UICONTROL Create rule]** > **[!UICONTROL Select rule]** to select an existing targeting rule created from the **[!UICONTROL Rules]** menu. [Learn more](../experience-decisioning/rules.md)
 
-    ![](../campaigns/assets/msg-optimization-select-rule.png){width=70%}
+    ![Create rule menu with Select rule option for a new targeting rule](../campaigns/assets/msg-optimization-select-rule.png){width=70%}
 
     In this case, the formula that makes up the rule is simply copied into the journey or campaign. Any subsequent changes to that rule from the **[!UICONTROL Rules]** menu will not affect the journey or campaign's copy.
 
@@ -86,15 +90,15 @@ To set up targeting, follow the steps below.
     >
     >This capacity will be progressively rolled out to all customers. In the meantime, contact your Adobe representative to gain access.
 
-1. After you added a rule, you can still modify it. Choose **[!UICONTROL Edit inline]** to update it on the go using the rule builder, or **[!UICONTROL Select rule]** to pick up another existing rule.
+1. After you have added a rule, you can still modify it. Choose **[!UICONTROL Edit inline]** to update it on the go using the rule builder, or **[!UICONTROL Select rule]** to pick up another existing rule.
 
-    ![](../campaigns/assets/msg-optimization-modify-rule.png){width=100%}
+    ![Modify rule menu in the Targeting rule settings screen](../campaigns/assets/msg-optimization-modify-rule.png){width=100%}
 
     >[!NOTE]
     >
     >Editing a rule inline does not affect the existing rule it originates from.
 
-1. Select the **[!UICONTROL Enable fallback content]** option as needed. Fallback content allows your audience to receive a default content when no targeting rules are qualified.
+1. Select the **[!UICONTROL Enable fallback content]** option as needed. Fallback content allows your audience to receive default content when no targeting rules are qualified.
 
     >[!NOTE]
     >
@@ -106,7 +110,7 @@ To set up targeting, follow the steps below.
 
 1. Design appropriate content for each group defined by your targeting rule settings.
 
-    ![](../campaigns/assets/msg-optimization-targeting-design.png){width=85%}
+    ![Content tab with one content group for each targeting rule](../campaigns/assets/msg-optimization-targeting-design.png){width=85%}
 
     In this example, design a specific content for US residents, a different content for French residents and another content for India residents.
 
@@ -121,3 +125,5 @@ Default content:
 
 * If default content is not enabled, passthrough behavior ensures lower-priority campaigns are evaluated.
 -->
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-optimization-targeting.md}}

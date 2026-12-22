@@ -56,7 +56,7 @@ Use the **[!UICONTROL About the brand]** tab to establish the core identity of y
 
     * **[!UICONTROL Default Tagline]**: Add the primary tagline associated with the brand.
 
-      ![](assets/brands-about-1.png)
+      ![Key details section of the About the brand tab](assets/brands-about-1.png)
 
 1. In the **[!UICONTROL Guiding principles]** category, clarify the core direction and philosophy of your brand:
 
@@ -66,9 +66,9 @@ Use the **[!UICONTROL About the brand]** tab to establish the core identity of y
 
     * **[!UICONTROL Market Positioning]**: Explain how your brand is positioned in the market.
 
-      ![](assets/brands-about-2.png)
+      ![Guiding principles section of the About the brand tab](assets/brands-about-2.png)
 
-1. From the **[!UICONTROL Core brand values]** category, click ![Dive image alt text](assets/do-not-localize/Smock_Add_18_N.svg "Add icon") to add brand's core values and fill in the details:
+1. From the **[!UICONTROL Core brand values]** category, click ![Add icon](assets/do-not-localize/Smock_Add_18_N.svg "Add icon") to add your brand's core values and fill in the details:
 
     * **[!UICONTROL Value]**: Name a core brand value.
 
@@ -78,11 +78,11 @@ Use the **[!UICONTROL About the brand]** tab to establish the core identity of y
 
     * **[!UICONTROL Manifestations]**: Give examples of how this value is expressed in real-world branding.
 
-      ![](assets/brands-12.png)
+      ![Add value dialog opened from the Core brand values section](assets/brands-12.png)
 
-1. If needed, click the ![Dive image alt text](assets/do-not-localize/Smock_Edit_18_N.svg "Edit")icon to update or delete one of your core brand value.
+1. If needed, click the ![Edit icon](assets/do-not-localize/Smock_Edit_18_N.svg "Edit") icon to update or delete one of your core brand values.
 
-    ![](assets/brands-10.png)
+    ![Update value dialog for a core brand value with the delete button](assets/brands-10.png)
 
 You can now further personalize your brand or [publish your brand](brands.md#create-brand-kit).
 
@@ -95,7 +95,7 @@ You can now further personalize your brand or [publish your brand](brands.md#cre
 
 The **[!UICONTROL Writing style]** section outlines the standards for writing content, detailing how language, formatting, and structure should be used to maintain clarity, coherence, and consistency across all materials.
 
-+++ Available category and examples
++++ Available categories and examples
 
 <table>
   <thead>
@@ -178,11 +178,11 @@ The **[!UICONTROL Writing style]** section outlines the standards for writing co
 
 To personalize your **[!UICONTROL Writing Style]**:
 
-1. From the **[!UICONTROL Writing Style]** tab, click ![](assets/do-not-localize/Smock_Add_18_N.svg) to add a guideline, exception or exclusion.
+1. From the **[!UICONTROL Writing Style]** tab, click ![Add](assets/do-not-localize/Smock_Add_18_N.svg) to add a guideline, exception or exclusion.
 
 1. Enter your guideline, exception or exclusion. You can also include **[!UICONTROL Examples]** to better illustrate how it should be applied.
 
-    ![](assets/brands-3.png)
+    ![Add guideline panel in the Writing style tab with a guideline entered](assets/brands-3.png)
 
 1. Specify the **Usage context** for your guideline, exception or exclusion:
 
@@ -190,15 +190,15 @@ To personalize your **[!UICONTROL Writing Style]**:
 
     * **[!UICONTROL Element type]**: Specify which content element the rule applies to. This could include elements such as Headings, Buttons, Links, or other components within your content.
 
-      ![](assets/brands-16.png)
+      ![Usage context options for channels and elements in the Add guideline panel](assets/brands-16.png)
 
 1. Once your guideline, exception, or exclusion is set up, click **[!UICONTROL Add]**. 
 
 1. If needed, select one of your guideline or exclusion to update or delete.
 
-1. Click the ![Dive image alt text](assets/do-not-localize/Smock_Edit_18_N.svg "Edit") to edit your example or the ![Dive image alt text](assets/do-not-localize/Smock_Delete_18_N.svg "Delete")icon to delete it. 
+1. Click the ![Edit icon](assets/do-not-localize/Smock_Edit_18_N.svg "Edit") icon to edit your example or the ![Delete icon](assets/do-not-localize/Smock_Delete_18_N.svg "Delete") icon to delete it. 
 
-    ![](assets/brands-11.png)
+    ![Edit and delete buttons next to an example in the Writing style tab](assets/brands-11.png)
 
 You can now further personalize your brand or [publish your brand](#create-brand-kit).
 
@@ -250,11 +250,11 @@ The **[!UICONTROL Visual Content]** section defines the standards for imagery an
 
 To personalize your **[!UICONTROL Visual content]**:
 
-1. From the **[!UICONTROL Visual content]** tab, click ![](assets/do-not-localize/Smock_Add_18_N.svg) to add a guideline, exclusion or example. 
+1. From the **[!UICONTROL Visual content]** tab, click ![Add](assets/do-not-localize/Smock_Add_18_N.svg) to add a guideline, exclusion or example. 
 
 1. Enter your guideline, exclusion or example.
 
-    ![](assets/brands-4.png)
+    ![Add guideline panel in the Visual content tab with a guideline entered](assets/brands-4.png)
 
 1. Specify the **Usage context** for your guideline or exclusion:
 
@@ -262,19 +262,19 @@ To personalize your **[!UICONTROL Visual content]**:
 
     * **[!UICONTROL Element type]**: Specify which content element the rule applies to. This could include elements such as Headings, Buttons, Links, or other components within your content.
 
-      ![](assets/brands-16.png)
+      ![Usage context options for channels and elements in the Add guideline panel](assets/brands-16.png)
 
 1. Once your guideline, exception, or exclusion is set up, click **[!UICONTROL Add]**. 
 
 1. To add an image showing correct usage, select **[!UICONTROL Example]** and click **[!UICONTROL Select image]**. You can also add an image showing incorrect usage as an exclusion example.
 
-    ![](assets/brands-13.png)
+    ![Add guideline panel with Example selected and the Select image button](assets/brands-13.png)
 
 1. If needed, select one of your guideline or exclusion to update or delete.
 
-1. Select one your example to update it, replace the image or click the ![Dive image alt text](assets/do-not-localize/Smock_Delete_18_N.svg "Delete")icon to delete it. 
+1. Select one of your examples to update it, replace the image or click the ![Delete icon](assets/do-not-localize/Smock_Delete_18_N.svg "Delete") icon to delete it. 
 
-    ![](assets/brands-14.png)
+    ![Edit example dialog with a Replace image button and a delete button](assets/brands-14.png)
 
 You can now further personalize your brand or [publish your brand](brands.md#create-brand-kit).
 
@@ -376,3 +376,5 @@ To personalize your **[!UICONTROL Colors]**:
 
 You can now further personalize your brand or [publish your brand](brands.md#create-brand-kit).
 -->
+
+{{$include /help/_includes/do-not-localize/content-management/ai-augmented-brands-personalize.md}}

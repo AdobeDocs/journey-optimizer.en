@@ -7,14 +7,25 @@ role: User
 level: Intermediate
 exl-id: 5c866814-d79a-4a49-bfcb-7a767d802e90
 version: Journey Orchestration
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 feature_v2:
   - id: a4cb03e1-327e-499d-9de8-e0c0db8a63a2
     internal-label: Decision capabilities
+  - id: a984631b-2bae-4860-9b15-69c41a799dcb
+    internal-label: APIs and SDKs
 subfeature_v2:
   - id: a7a194a0-75e2-4913-8a83-14714fbf68e6
     internal-label: Decisioning API
   - id: eb547372-2a95-4d13-b0fd-f720c9895880
     internal-label: Edge Decisioning
+role_v2:
+  - id: b69b2659-1057-424e-8fc5-ed9e016dc554
+    internal-label: User
+level_v2:
+  - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
+    internal-label: Intermediate
 ---
 # Create your first decision item {#items}
 
@@ -27,7 +38,7 @@ subfeature_v2:
 >[!CONTEXTUALHELP]
 >id="ajo_exd_items"
 >title="Manage decision items"
->abstract="Journey Optimizer allows you to create marketing offers, known as decision items, that you can create and organize into a centralized catalog and collections. Currently, all created decision items are consolidated within a single "Offers" catalog. From this screen, you can also access the catalog's schema using the **Edit schema** button and create custom attributes for your decision items."
+>abstract="Journey Optimizer allows you to create marketing offers, known as decision items, that you can create and organize into a centralized catalog and collections. Currently, all created decision items are consolidated within a single **Offers** catalog. From this screen, you can also access the catalog's schema using the **Edit schema** button and create custom attributes for your decision items."
 
 Journey Optimizer allows you to create marketing offers, known as decision items, that you can create and organize into a centralized catalog and collections. They are made up of standard and custom attributes designed to align precisely with your needs. Additionally, they incorporate profile constraints that allow you to define to whom a decision item can be shown.
 
@@ -54,7 +65,7 @@ To create a decision item, navigate to **[!UICONTROL Decisioning]** > **[!UICONT
 
 Start by defining the decision item's standard and custom attributes :
 
-![](assets/item-attributes.png)
+![Decision item creation form showing attribute fields including name, description, start and end dates, priority, and tags](assets/item-attributes.png)
 
 1. Provide a name and a description.
 1. Specify start and end dates. The item will only be considered by the decisioning engine within these dates.
@@ -80,7 +91,7 @@ Start by defining the decision item's standard and custom attributes :
 
 1. Add fragments to your decision item to enrich its content. Two types of fragments are supported:
 
-    * **Journey Optimizer content fragments** — Use reusable expression fragments created in Journey Optimizer to display different contents depending on context, for example across several mobile device models. You can leverage these fragments in your decision policies across all channels where Decisioning is available (code-based experience, Email, Push, SMS, and journeys). [Learn how](fragments-decision-policies.md#ajo-fragments)
+    * **Journey Optimizer content fragments** — Use reusable expression fragments created in Journey Optimizer to display different contents depending on context, for example across several mobile device models. You can leverage these fragments in your decision policies across all channels where Decisioning is available (code-based experience, Email, Push, Mobile message, and journeys). [Learn how](fragments-decision-policies.md#ajo-fragments)
 
         When using these fragments in your decision policies, you can make a fragment optional so that it is skipped if temporarily unavailable on Edge. [Learn how](fragments-decision-policies.md#temporary-unavailable-fragments)
 
@@ -89,6 +100,8 @@ Start by defining the decision item's standard and custom attributes :
         >[!AVAILABILITY]
         >
         >This feature is available for channels with Decisioning support.
+        >
+        >AEM Content Fragments in Decisioning are available to customers integrating Adobe Experience Manager **as a Cloud Service** or **Managed Services** with Adobe Journey Optimizer. [Learn more](../integrations/aem-fragments-gs.md)
 
         For prerequisites and guardrails, refer to [Use AEM Content Fragments with Experience Decisioning](../integrations/aem-fragments.md#aem-decisioning).
 
@@ -121,9 +134,9 @@ Basically, the output of an audience is a list of profiles, whereas a decision r
 
 * To limit the presentation of the decision item to the members of one or several Adobe Experience Platform audiences, select the **[!UICONTROL Visitors who fall into one or multiple audiences]** option, then add one or several audiences from the left pane and combine them using the **[!UICONTROL And]** / **[!UICONTROL Or]** logical operators. [Learn more about audiences](../audience/about-audiences.md)
 
-* To associate a specific decision rule to the decision item, select **[!UICONTROL By rule]**, then drag the desired rule from the left pane into the central area. [Learn more about decision rules](rules.md)
+    ![Decision item eligibility section showing audience selection options](assets/item-constraints.png)
 
-![](assets/item-constraints.png)
+* To associate a specific decision rule to the decision item, select **[!UICONTROL By rule]**, then drag the desired rule from the left pane into the central area. [Learn more about decision rules](rules.md)
 
 When you select audiences or decision rules, you can see information on the estimated qualified profiles. Click **[!UICONTROL Refresh]** to update data.
 
@@ -136,11 +149,16 @@ When you select audiences or decision rules, you can see information on the esti
 >[!CONTEXTUALHELP]
 >id="ajo_exd_item_capping_expression"
 >title="Expression"
->abstract="Rather that using a static value for the capping threshold, you can define your own expression. This allows you to calculate the threshold dynamically using decision attributes and/or external attributes from an Adobe Experience Platform dataset.<br/><br/>Capping rule **expressions** are currently available as a Limited Availability to all users. They are supported only for the **[!UICONTROL In total]** capping type."
+>abstract="Rather than using a static value for the capping threshold, you can define your own expression. This allows you to calculate the threshold dynamically using decision attributes and/or external attributes from an Adobe Experience Platform dataset.<br/><br/>Capping rule **expressions** are currently available as a Limited Availability to all users. They are supported only for the **[!UICONTROL In total]** capping type."
+
+>[!CONTEXTUALHELP]
+>id="ajo_exd_item_capping_scope"
+>title="Capping scope"
+>abstract="Define how the capping rule applies across placements. By default, a single cap is applied regardless of placement. Select **Each placement** to track capping independently per placement, or **Specific placement** to restrict capping to selected placements only. Note that **Specific placement** capping is only supported for the Web and Email channels."
 
 Capping is used as a constraint to define the maximum number of times an offer item can be presented. Limiting the number of times users get specific offers allows you to avoid over-solicitating your customers and thus to optimize each touchpoint with the best offer. You can create up to 10 cappings for a given decision item.
 
-![](assets/item-capping.png)
+![Decision item showing the capping rules panel with a Create capping button](assets/item-capping.png){width="80%"}
 
 >[!NOTE]
 >
@@ -149,13 +167,13 @@ Capping is used as a constraint to define the maximum number of times an offer i
 
 When configuring capping rules, you can reference attributes stored in Adobe Experience Platform datasets to define thresholds. To use a dataset, select it in the **[!UICONTROL Dataset]** section. [Learn how to use Adobe Experience Platform data for Decisioning](../experience-decisioning/aep-data-exd.md)
 
-![](assets/exd-lookup-capping.png)
+![Dataset selection field in the capping configuration for referencing Adobe Experience Platform attributes as thresholds](assets/exd-lookup-capping.png){width="80%"}
 
-To set capping rules for the decision item, click the **[!UICONTROL Create capping]** button then follow the steps detailed below.
-
-![](assets/item-capping-create.png)
+To set capping rules for the decision item, follow the steps detailed below.
 
 1. Define which **[!UICONTROL Capping event]** will be taken into account to increase the counter.
+
+    ![Create capping rule form showing capping event, scope, type, threshold, and reset frequency settings](assets/item-capping-event.png){width="80%"}
 
     * **[!UICONTROL Decision event]** (default value): Maximum number of times an offer can be presented.
     * **[!UICONTROL Impression]** (inbound channels only): Maximum number of times the offer can be displayed to a user.
@@ -168,7 +186,7 @@ To set capping rules for the decision item, click the **[!UICONTROL Create cappi
 
     For push notifications, tracking events from the mobile channel include the Experience Cloud ID (ECID). It is recommended to use ECID in the Campaign or Journey configuration to maintain identity consistency and ensure capping works as expected.
 
-    ![](assets/push-capping.png)
+    ![Push capping configuration showing Custom event option with Push Tracking event type selection](assets/push-capping.png)
 
     +++
 
@@ -178,8 +196,36 @@ To set capping rules for the decision item, click the **[!UICONTROL Create cappi
     * [Decision management data collection](data-collection/data-collection.md)
     * [Configure data collection](data-collection/schema-requirement.md)
 
+    Capping counters are keyed by the primary identity (namespace and value) that the Edge receives. Use the same primary identity for the experience events you send and for the decision requests, for example ECID for both. If they differ, separate counters are created and the capping rule is not enforced.
+
+    For a custom event capping rule, the event path must match the experience event as it is collected. If it does not match, the event is not counted, so the capping counter is not incremented and the decision item is not suppressed.
+
     +++
+
+    >[!IMPORTANT]
+    >
+    >If you use the Adobe Experience Platform Web SDK to render offers on your web pages, impression and click events are not collected automatically. Your implementation must send `decisioning.propositionDisplay` and `decisioning.propositionInteract` events. Include the tracking token in interaction events, and in display events if you display only some of the items. [Learn how to configure data collection](data-collection/schema-requirement.md)
+
+1. Use the **[!UICONTROL Capping scope]** section to define how the capping rule applies across placements. [Learn more about placements](placements.md#about)
+
+    ![Capping scope section showing Offer level, Each placement, and Specific placement radio options](assets/item-capping-scope.png){width="70%"}
+
+    * **[!UICONTROL Offer level]** (default): The cap applies per offer, regardless of the placement where it is displayed. The same offer shown in multiple placements counts once per decision event.
+    * **[!UICONTROL Each placement]**: The cap applies to every placement this offer appears in. Each placement maintains its own capping counter, and new placements are tracked automatically the first time they are seen. For example, if an offer appears in a Hero Banner and a Sidebar, each placement tracks impressions independently — capping the offer in one placement does not affect the other.
+    * **[!UICONTROL Specific placement]**: The cap applies only when the offer is displayed in selected placements.
     
+        >[!CAUTION]
+        >
+        >**Specific placement** capping is only supported for the **Web** and **Email** channels. It is not available for Code-based experience, Mobile message, Push, or Direct mail channels.
+    
+        Click **[!UICONTROL Select placement]** to pick which placement to cap. Other placements pass through uncapped. For example, if you select the Hero Banner placement with a cap of 3 impressions per day, the offer stops appearing in the Hero Banner after 3 impressions but remains eligible in all other placements.
+
+        ![Specific placement capping scope selected, showing the Select placements button and selected placement tags](assets/item-capping-scope-specific.png){width="75%"}
+
+    >[!NOTE]
+    >
+    >Placement-level capping does not apply to offers capped using rules based on Adobe Experience Platform data.
+
 1. Choose the capping type:
 
     * Select **[!UICONTROL In total]** to define how many times the item can be proposed across the combined target audience, meaning across all users. For example, if you are an electronics retailer having a 'TV doorbuster deal', you want the offer to be only returned 200 times across all profiles.
@@ -198,7 +244,7 @@ To set capping rules for the decision item, click the **[!UICONTROL Create cappi
 
     +++Expression threshold
 
-    Rather that using a static value for the capping threshold, you can define your own expression. This allows you to calculate the threshold dynamically using decision attributes and/or external attributes from an Adobe Experience Platform dataset.
+    Rather than using a static value for the capping threshold, you can define your own expression. This allows you to calculate the threshold dynamically using decision attributes and/or external attributes from an Adobe Experience Platform dataset.
 
     For example, a marketer may decide to add a multiplier to adjust exposure. For instance, they could multiply the available inventory by two, allowing the offer to be shown to twice as many customers as units available. This approach anticipates that not all customers will convert, ensuring better reach without overselling.
     
@@ -208,7 +254,7 @@ To set capping rules for the decision item, click the **[!UICONTROL Create cappi
     
     To use an expression, enable the **[!UICONTROL Expression]** option then edit the expression as desired.
 
-    ![](assets/exd-lookup-capping-expression.png)
+    ![Expression editor for defining a dynamic capping threshold using decision or dataset attributes](assets/exd-lookup-capping-expression.png)
 
     +++
 
@@ -220,22 +266,42 @@ To set capping rules for the decision item, click the **[!UICONTROL Create cappi
 
     * There may be a buffer time of up to 15 minutes before events are counted toward frequency capping constraints, either when the decision item is approved, or when the capping is created - whichever occurs last.
 
-1. Click **[!UICONTROL Create]** to confirm the capping rule creation. You can create up to 10 rules for a single decision item. To do so, click the **[!UICONTROL Create capping]** button and repeat the steps above.
+    * Capping is enforced only when the decision item is approved. A decision item in **[!UICONTROL Draft]** status is not capped.
 
-    ![](assets/item-capping-rules.png)
+    * Daily capping works only when the journey or campaign uses the highest priority identity namespace defined in the sandbox. With another namespace, profiles can receive the offer more often than the daily cap allows.
+
+1. Click **[!UICONTROL Create]** to confirm the capping rule creation.
+
+1. You can create up to 10 rules for a single decision item. To do so, click the **[!UICONTROL Create capping]** button and repeat the steps above.
+
+    ![Decision item showing multiple capping rules listed with a Create capping button to add more](assets/item-capping-rules.png)
+
+To follow an end-to-end example of impression-based capping on a web page, see the [frequency capping tutorial](https://experienceleague.adobe.com/en/docs/journey-optimizer-learn/frequency-capping-in-ajod/introduction){target="_blank"}.
 
 <!--
 * Identifying how many times a given customer has been shown a decision item. 
 If a marketer wants to determine how many times a specific customer has been shown an offer, they can do that. Go to Profiles menu, Attributes tab. You'll see all counter values. The alphanumeric string is associated to the offer. To make the map, go to an item, in the URL check the last alphanumeric strings. D stands for day, w stands for week, m for month. "Ce" custom event
 -->
 
-## Review and approved the decision item {#approve}
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also create frequency capping expressions with the **Decisioning Rule Workflow** skill.
+
+Try this prompt: *Create a capping rule that counts click events.*
+
+[Explore Coworker skills for Decisioning](experience-decisioning-coworker-skills.md#rules-ranking)
+
+>[!ENDSHADEBOX]
+
+## Review and approve the decision item {#approve}
+
+To review, save, and approve your decision item, follow these steps:
 
 1. Once the decision item's eligibility and capping rules are defined, click **[!UICONTROL Next]** to review and save the item.
 
 1. The decision item now appears in the list, with the **[!UICONTROL Draft]** status. When it is ready to be presented to profiles, click the ellipsis button and select **[!UICONTROL Approve]**. 
 
-    ![](assets/item-approve.png)
+    ![Decision items list with ellipsis menu open showing the Approve option](assets/item-approve.png)
 
 ## Manage decision items {#manage}
 
@@ -256,7 +322,18 @@ Selecting a decision item or clicking the ellipsis button enables the actions de
 
     Approved offer items cannot be deleted if they are used in a collection or a decision. To delete them, change their status to "Draft". To do so, click the ellipsis button and select **[!UICONTROL Undo approve]**.
 
-    ![](assets/item-undo.png)
+    ![Decision item ellipsis menu showing the Undo approve option](assets/item-undo.png)
 
 * **[!UICONTROL Archive]**: Sets the decision item status to **[!UICONTROL Archived]**. The decision item is still available from the list, but you cannot set its status back to **[!UICONTROL Draft]** or **[!UICONTROL Approved]**. You can only duplicate or delete it.
 
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also create, update, approve, archive, and delete decision items with the **Decisioning Offer Item Workflow** skill.
+
+Try this prompt: *Create a decision item for a 20% off summer sale offer.*
+
+[Explore Coworker skills for Decisioning](experience-decisioning-coworker-skills.md#decisioning-offer-item-workflow)
+
+>[!ENDSHADEBOX]
+
+{{$include /help/_includes/do-not-localize/experience-decisioning/ai-augmented-items.md}}

@@ -1,20 +1,24 @@
 ---
 solution: Journey Optimizer
 product: journey optimizer
-title: Check and test your WhatsApp messages
+title: Check and send your WhatsApp messages
 description: Learn how to check and send your WhatsApp messages in Journey Optimizer
 feature: Whatsapp
 topic: Content Management
 role: User
 level: Beginner
 exl-id: 31acb095-de90-495f-8e8c-43a78dedfa06
-TQID: https://experienceleague.adobe.com/u2OevVu38fPdytpuTmHeSdEx3Wvpih7ifk-j88rhDFI
+TQID: 'https://experienceleague.adobe.com/u2OevVu38fPdytpuTmHeSdEx3Wvpih7ifk-j88rhDFI'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
   - id: d0a62d3c-b79e-47e4-929e-40ef3cffa037
     internal-label: Communication channels
+  - id: dc22c819-3f29-4e91-8b7d-5c6719831141
+    internal-label: Content management
+  - id: d556b755-390a-43f0-be32-a08cf6236126
+    internal-label: Configuration
 subfeature_v2:
   - id: b3a93754-a8b8-46eb-9421-7eccaeeb3dff
     internal-label: Best practices
@@ -50,15 +54,15 @@ Detailed information on how to preview & test content is available in the [Conte
 
 You must check alerts in the upper section of the editor. Some of them are simple warnings, but others can prevent you from sending the message. Two types of alerts can happen: warnings and errors.
 
-* **Warnings** refer to recommendations and best practices. For example, a warning message is displayed if your text message is empty.
+* **Warnings** refer to recommendations and best practices. For example, a warning message is displayed if your message is empty.
 
-* **Errors** prevent you from testing or activating the journey, or publishing the campaign, as long as they are not resolved. For example, an error message warns you when the subject line is missing.
+* **Errors** prevent you from testing or activating the journey, or publishing the campaign, as long as they are not resolved. 
 
 ## Send your WhatsApp messages {#whatsapp-send}
 
 >[!IMPORTANT]
 >
-> If your campaign is subject to an approval policy, you will need to request approval in order to be able to send your text messages. [Learn more](../test-approve/gs-approval.md)
+> If your campaign is subject to an approval policy, you will need to request approval in order to be able to send your messages. [Learn more](../test-approve/gs-approval.md)
 
 When your WhatsApp message is ready, complete the configuration of your [journey](../building-journeys/publish-journey.md) or [campaign](../campaigns/review-activate-campaign.md) to send it.
 
@@ -73,7 +77,7 @@ The following fields are captured:
 | `messageType` | WhatsApp message type (for example, `templateBased`, `response`). |
 | `inboundMessage` | Inbound reply content (for example, `stop`, `start`, `subscribe`). |
 | `inboundNumber` | Sender ID where the inbound message was received. |
-| `channelType` | Channel category (`Utility`, `Marketing`, or `Promotional`). |
+| `channelType` | Channel category (`Utility` or `Marketing`). |
 | `profileNumber` | Phone number from which the inbound message was received. |
 | `origTimestamp` | Original timestamp from Meta / WhatsApp. |
 | `status` | Delivery status including standardized provider feedback (`sent`, `delivered`, `bounce`, `error`, `delay`, `duplicate`, `denylist`, `exclude`, or `unknown`) and the raw provider status message. |
@@ -86,3 +90,5 @@ The following fields are captured:
 | `interactiveSelectedID` | ID of the selected option from WhatsApp. |
 
 To query this dataset, use the `ajo_email_tracking_experience_event_dataset` table in Query Service. For query patterns and related use cases, see [Dataset query examples](../data/datasets-query-examples.md).
+
+{{$include /help/_includes/do-not-localize/whatsapp/ai-augmented-send-whatsapp.md}}

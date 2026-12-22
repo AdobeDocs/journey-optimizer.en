@@ -5,6 +5,9 @@ title: Decision capabilities
 description: Decision capabilities
 redpen-status: CREATED_||_2025-08-11_21-05-27
 exl-id: 07bdd927-059d-4000-a4dd-a9e455b26976
+product_v2:
+  - id: cb954087-f4fc-4456-afb9-e939cabcdc79
+    internal-label: Journey Optimizer
 ---
 # Decision capabilities{#section-overview}
 
@@ -30,7 +33,7 @@ Decisioning in Adobe Journey Optimizer
 
 Explore how to create, manage, and optimize personalized content delivery using Decisioning features, including decision rules, strategies, and AI-driven ranking methods.
 
-[Learn more about Decisioning](experience-decisioning-landing-page.md)
+[Learn more about Decisioning](../using/experience-decisioning/gs-experience-decisioning.md)
 :::
 
 :::
@@ -40,7 +43,7 @@ Decision Management in Adobe Journey Optimizer
 
 Discover how to create, configure, and optimize personalized decisions and offers across multiple channels using Decision Management tools and workflows.
 
-[Learn more about Decision Management](offer-decisioning-landing-page.md)
+[Learn more about Decision Management](../using/offers/get-started/starting-offer-decisioning.md)
 :::
 
 ::::

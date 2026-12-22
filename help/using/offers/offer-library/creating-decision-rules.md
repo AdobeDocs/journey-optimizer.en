@@ -10,22 +10,26 @@ role: User
 level: Intermediate
 exl-id: 401ce05b-412b-4fa0-a516-bf75727f6387
 version: Journey Orchestration
-TQID: https://experienceleague.adobe.com/TMWU9R07fDaJpqQHKLt2yOFAdu8dlJhtqXIgv7e8oaU
+TQID: 'https://experienceleague.adobe.com/TMWU9R07fDaJpqQHKLt2yOFAdu8dlJhtqXIgv7e8oaU'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
+  - id: edbd1a0e-46c8-49da-8c10-dba9ec80bba9
+    internal-label: Experience Platform
 feature_v2:
-  - id: a4cb03e1-327e-499d-9de8-e0c0db8a63a2
-    internal-label: Decision capabilities
   - id: ad78185d-8f79-40ad-9bad-cbde74af74ee
     internal-label: Guardrails and limitations
+  - id: a4cb03e1-327e-499d-9de8-e0c0db8a63a2
+    internal-label: Decision capabilities
+  - id: a984631b-2bae-4860-9b15-69c41a799dcb
+    internal-label: APIs and SDKs
 subfeature_v2:
-  - id: d1823595-9241-4128-8a33-e4ac3bf08773
-    internal-label: Audiences
   - id: a7a194a0-75e2-4913-8a83-14714fbf68e6
     internal-label: Decisioning API
   - id: eb547372-2a95-4d13-b0fd-f720c9895880
     internal-label: Edge Decisioning
+  - id: b4e198c6-7f7a-437c-9abd-3255b73e0994
+    internal-label: Decision management limitations
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -37,7 +41,7 @@ level_v2:
 
 >[!IMPORTANT]
 >
->This page covers decision rules for the legacy **Decision Management** capability. If you are using **Decisioning** — [!DNL Adobe Journey Optimizer]'s current decisioning capability available via code-based experience and email channels — refer to [Build rules](../../experience-decisioning/rules.md) instead.
+>This page covers decision rules for the legacy **Decision Management** capability. If you are using the new **Decisioning** capability, refer to [Build rules](../../experience-decisioning/rules.md).
 >
 >Not sure which capability you are using? [Learn about Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
@@ -52,6 +56,7 @@ For example, you can specify that you only want a 'Women's Winter Clothing Offer
 Here is a list of limitations to be aware of when working with decision rules:
 
 * Edge decisioning uses the edge profile which does not store events, so any rule used in an edge decision will be invalid.
+* Batch decisioning uses profile snapshot data, which does not include experience events. As a result, eligibility conditions that depend on experience events (xEvents) may not be met during batch processing, so offers that depend on those conditions may not qualify. Use profile attributes or audiences for batch decisioning. [Learn more about batch decisioning](../batch-delivery.md)
 * When creating a decision rule, looking back into a previous period of time is not supported. For instance, if you specify an experience event that occurred within the last month as a component of the rule. Any attempt to include a lookback period during rule creation will trigger an error when saving it.
 <!--* Decision requests that use the hub profile will look at the last 100 experience events on the profile to evaluate rules that reference historical experience events.-->
 
@@ -59,13 +64,13 @@ Here is a list of limitations to be aware of when working with decision rules:
 
 The list of created decision rules is accessible in the **[!UICONTROL Components]** menu.
 
-![](../assets/decision_rules_list.png)
+![Rules tab of the Components page listing decision rules](../assets/decision_rules_list.png)
 
 To create a decision rule, follow these steps:
 
 1. Go to the **[!UICONTROL Rules]** tab, then click **[!UICONTROL Create rule]**.
 
-    ![](../assets/offers_decision_rule_creation.png)
+    ![Rules tab of the Components page with the Create rule button](../assets/offers_decision_rule_creation.png)
 
 1. Name your rule and provide a description, then configure the rule according to your needs.
     
@@ -73,15 +78,15 @@ To create a decision rule, follow these steps:
     
     <!--In this example, the rule will target customers that have the "Gold" loyalty level.-->
 
-    ![](../assets/offers_decision_rule_creation_segment.png)
+    ![Create offer rule screen with a Country attribute condition](../assets/offers_decision_rule_creation_segment.png)
 
     >[!NOTE]
     >
-    >The Segment Builder provided to create decision rules presents some specificities compared to the one used with the **[!UICONTROL Segmentation]** service. However, the global process described in the [Segment Builder](../../audience/creating-a-segment-definition.md) documentation is still valid to build offers decisions rules. Learn more in the [Adobe Experience Platform Segmentation Service documentation](https://experienceleague.adobe.com/docs/experience-platform/segmentation/ui/segment-builder.html).
+    >The Segment Builder provided to create decision rules presents some specificities compared to the one used with the **[!UICONTROL Segmentation]** service. However, the global process described in the [Segment Builder](../../audience/creating-a-segment-definition.md) documentation is still valid to build offer decision rules. Learn more in the [Adobe Experience Platform Segmentation Service documentation](https://experienceleague.adobe.com/docs/experience-platform/segmentation/ui/segment-builder.html).
 
 1. As you are adding and configuring new fields in the workspace, the **[!UICONTROL Audience properties]** pane displays information on the estimated profiles belonging to the audience. Click **[!UICONTROL Refresh estimate]** to update data.
 
-    ![](../assets/offers_decision_rule_creation_estimate.png)
+    ![Audience properties pane showing estimated qualified profiles](../assets/offers_decision_rule_creation_estimate.png)
 
     >[!NOTE]
     >
@@ -91,7 +96,7 @@ To create a decision rule, follow these steps:
 
 1. Once the rule is created, it displays in the **[!UICONTROL Rules]** list. You can select it to display its properties, and edit or delete it.
 
-    ![](../assets/rule_created.png)
+    ![Rules list with the details pane of the selected rule](../assets/rule_created.png)
 
 >[!CAUTION]
 >
@@ -100,3 +105,5 @@ To create a decision rule, follow these steps:
 ## Tutorial video {#video}
 
 >[!VIDEO](https://video.tv.adobe.com/v/329373?quality=12)
+
+{{$include /help/_includes/do-not-localize/offers/ai-augmented-offer-library-creating-decision-rules.md}}

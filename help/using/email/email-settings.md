@@ -9,7 +9,7 @@ role: Admin
 level: Experienced
 keywords: settings, email, configuration
 exl-id: 13536962-7541-4eb6-9ccb-4f97e167734a
-TQID: https://experienceleague.adobe.com/09Be2OEwtY2-wAMaWDUZtwZCVBqzXPsPgvNZuc1UO2M
+TQID: 'https://experienceleague.adobe.com/09Be2OEwtY2-wAMaWDUZtwZCVBqzXPsPgvNZuc1UO2M'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -18,18 +18,23 @@ feature_v2:
     internal-label: Configuration
   - id: fe338112-e2ce-4876-8989-fc4d497613f1
     internal-label: Email
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
 subfeature_v2:
   - id: b3a93754-a8b8-46eb-9421-7eccaeeb3dff
     internal-label: Best practices
-  - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
-    internal-label: Get started
-  - id: e5329d1b-e590-4e24-a3fb-ef3fe0f2c721
-    internal-label: Subdomains
   - id: fae48155-b23f-40d2-a252-a25bce350b4d
     internal-label: Email configuration
+  - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
+    internal-label: Get started
+  - id: 3c5473a1-8c61-58ed-83fe-e928ccbe0743
+    internal-label: Channel Configuration
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
+level_v2:
+  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
+    internal-label: Experienced
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
@@ -54,7 +59,7 @@ To start creating an email, you need to set up email channel configurations that
 
 Define the email settings in the dedicated section of the channel configuration, as detailed below. 
 
-![](assets/surface-email-settings.png){width="50%"}
+![Email settings section of the channel surface configuration](assets/surface-email-settings.png){width="50%"}
 
 The email configuration gets picked up for sending communications following the logic below:
 
@@ -79,6 +84,10 @@ In the **Email Type** section, select the type of message for the configuration:
 
 * Select **Transactional** for non-commercial email, such as order confirmation, password reset notifications, or delivery information for example. These emails can be sent to profiles who **unsubscribed** from marketing communications. These messages can only be sent in specific contexts.
 
+    >[!NOTE]
+    >
+    >If you purchased the **High throughput transactional messaging** add-on, you can enable the corresponding option to create a dedicated configuration that allows sending large volumes of transactional emails efficiently through API-triggered campaigns. [Learn more](../campaigns/api-triggered-high-throughput.md)
+
 When creating a message, you must choose a valid channel configuration matching the category you selected for your email.
 
 ## Subdomain {#subdomains}
@@ -95,7 +104,7 @@ To preserve the reputation of your domain, speed up the IP warming process and i
 
 Select the IP pool to associate with the configuration. [Learn more](../configuration/ip-pools.md)
 
-![](assets/surface-subdomain-ip-pool.png){width="50%"}
+![IP pool details section of the email channel configuration](assets/surface-subdomain-ip-pool.png){width="50%"}
 
 You cannot proceed with configuration creation while the selected IP pool is under [edition](../configuration/ip-pools.md#edit-ip-pool) (**[!UICONTROL Processing]** status) and has never been associated with the selected subdomain. Otherwise, the oldest version of the IP pool/subdomain association will still be used. If this is the case, save the configuration as draft and retry once the IP pool has the **[!UICONTROL Success]** status.
 
@@ -127,9 +136,9 @@ Optionally, when the transmitting party should differ from the **From** author, 
 
 You can send an identical copy (or blind carbon copy) of emails sent by [!DNL Journey Optimizer] to a BCC inbox where they will be stored for compliance or archival purposes.
 
-To do this, enable the **[!UICONTROL BCC email]** optional feature at the channel configuration level. [Learn more](../configuration/archiving-support.md#bcc-email)
+To do this, enable the **[!UICONTROL BCC email]** optional feature at the channel configuration level. [Learn more](../configuration/archiving-support.md#enable-bcc)
 
-![](assets/preset-bcc.png)
+![Bcc email field in the email channel configuration](assets/preset-bcc.png)
 <!--replace screenshot-->
 
 Additionally, when defining the **[!UICONTROL Bcc email]** address, make sure to use a subdomain that has a valid MX record configuration, otherwise the email configuration processing will fail.
@@ -162,13 +171,17 @@ Indeed, transactional messages generally contain useful and expected information
 
 To include email addresses suppressed due to spam complaint in your transactional message audience, select the corresponding option from the **[!UICONTROL Send to suppressed email addresses]** section.
 
-![](assets/preset-suppressed-email-addresses.png)
+![Send to suppressed email addresses option in the email channel configuration](assets/preset-suppressed-email-addresses.png)
 
 >[!NOTE]
 >
 >This option is disabled by default.
 
 As a deliverability best practice, this option is disabled by default to ensure your customers who have opted out are not contacted. However, you may change this default option, which then permits you to send transactional messages to your customers.
+
+>[!NOTE]
+>
+>If you have a compliance requirement, a separate option at the email action level allows you to include all the addresses on your suppression list in a specific delivery, whatever the email type. This is not a recommended email practice, as it can damage your deliverability. This capability is available in Limited Availability. [Learn more](../reports/suppression-list.md#include-suppressed-addresses)
 
 Once this option is enabled, although a customer marked your marketing email as spam, such customer will be able to receive your transactional messages using the current configuration. Always make sure to manage opt-out preferences in accordance with deliverability best practices.
 
@@ -189,11 +202,11 @@ A seed list in [!DNL Journey Optimizer] enables you to automatically include spe
 
 Select the list that is relevant to you in the **[!UICONTROL Seed list]** section. Learn how to create a seed list in [this section](../configuration/seed-lists.md#create-seed-list).
 
-![](../configuration/assets/seed-list-surface.png){width="80%"}
+![Seed list section in the email channel configuration](../configuration/assets/seed-list-surface.png){width="80%"}
 
 When the current configuration is used in a campaign or journey, the email addresses on the selected seed list are included at the delivery execution time, meaning they will receive a copy of the delivery for assurance purposes.
 
-Learn how to use seed list in a campaign or a journey in [this section](../configuration/seed-lists.md#use-seed-list).
+Learn how to use a seed list in a campaign or a journey in [this section](../configuration/seed-lists.md#use-seed-list).
 
 ## Email retry parameters {#email-retry}
 
@@ -205,7 +218,7 @@ Learn how to use seed list in a campaign or a journey in [this section](../confi
 
 You can configure the **Email retry parameters**.
 
-![](assets/preset-retry-parameters.png)
+![Email retry parameters section in the email channel configuration](assets/preset-retry-parameters.png)
 
 By default, the [retry time period](../configuration/retries.md#retry-duration) is set to 84 hours, but you can adjust this setting to better suit your needs.
 
@@ -235,4 +248,16 @@ However, you can change this default execution field at the email channel config
 
 To do this, edit the **[!UICONTROL Delivery address]** field and select an item from the list of available email-type XDM fields. [Learn more](../configuration/primary-email-addresses.md#override-execution-address-channel-config)
 
-![](assets/email-config-delivery-address.png)
+![Delivery address dialog opened from the Execution Address section](assets/email-config-delivery-address.png)
+
+>[!BEGINSHADEBOX]
+
+![Coworker icon](../start/assets/coworker-icon.png){width="20"} **Ask Coworker** - If you have access to Coworker, you can also inspect the settings of your email configurations with the **Channel Operation** skill.
+
+Try this prompt: *What sender address and reply-to are configured for my marketing email configuration?*
+
+[Explore Coworker skills for channels](../channels/channels-coworker-skills.md#channel-operation)
+
+>[!ENDSHADEBOX]
+
+{{$include /help/_includes/do-not-localize/email/ai-augmented-email-settings.md}}

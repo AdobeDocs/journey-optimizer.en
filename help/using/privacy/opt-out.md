@@ -8,7 +8,7 @@ topic: Content Management
 role: User
 level: Intermediate
 exl-id: c5bae757-a109-45f8-bf8d-182044a73cca
-TQID: https://experienceleague.adobe.com/aZO-1xrS-34tIqadKDzZQBr-1x3W3tKgkQAM7q3FhLM
+TQID: 'https://experienceleague.adobe.com/aZO-1xrS-34tIqadKDzZQBr-1x3W3tKgkQAM7q3FhLM'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
@@ -17,11 +17,11 @@ feature_v2:
     internal-label: Data management activity
   - id: bb359667-ec7d-4d4b-8663-5850fc219d32
     internal-label: Administration
+  - id: 9bb0ff1a-29d5-5edf-a6a2-8ec9c30e28c8
+    internal-label: Privacy
 subfeature_v2:
   - id: a9cf78bf-e9e4-4836-85a5-b6b3cf93bf56
     internal-label: Consent management
-  - id: f365ec33-2b99-4b7f-b4ee-c743dd7f615f
-    internal-label: Data governance
   - id: c8d5f2ce-ba44-43e9-a2bf-94a3d7d85ec3
     internal-label: Data privacy requests
 role_v2:
@@ -54,7 +54,7 @@ Learn more about the applicable legislation in the [Experience Platform document
 
 When sending messages from journeys or campaigns, you must always ensure that customers can unsubscribe from future communications. Once unsubscribed, the profiles are automatically removed from the audience of future marketing messages. 
 
-While **[!DNL Journey Optimizer]** provides ways of managing opt-out in emails and SMS messages, push notifications do not require any action on your side, as recipients can unsubscribe through their devices themselves. For example, upon downloading or when using your app, they can select to stop notifications. Similarly, they can change the notification settings through the mobile operating system.
+While **[!DNL Journey Optimizer]** provides ways of managing opt-out in emails and mobile messages, push notifications do not require any action on your side, as recipients can unsubscribe through their devices themselves. For example, upon downloading or when using your app, they can select to stop notifications. Similarly, they can change the notification settings through the mobile operating system.
 
 >[!NOTE]
 >
@@ -74,23 +74,23 @@ To verify a profile's push consent status in Adobe Experience Platform:
 >
 >For compliance use cases requiring explicit push consent tracking, use the **`consents.marketing.push.val`** attribute from the [Consents and Preferences field group](https://experienceleague.adobe.com/docs/experience-platform/xdm/field-groups/profile/consents.html){target="_blank"}. A value of `y` indicates explicit opt-in; `n` indicates explicit opt-out.
 
-Learn how to manage opt-out in Journey Optimizer email and SMS messages in these sections: 
+Learn how to manage opt-out in Journey Optimizer email and mobile messages in these sections: 
 
 <table style="table-layout:fixed"><tr style="border: 0;">
 <td>
 <a href="../email/email-opt-out.md">
-<img alt="Lead" src="../assets/do-not-localize/privacy-email-optout.jpeg" width="50%">
+<img alt="Email opt-out management" src="../assets/do-not-localize/privacy-email-optout.jpeg" width="50%">
 </a>
-<div><a href="../email/email-opt-out.md"><strong>Email opt-out management</strong>
+<div><a href="../email/email-opt-out.md"><strong>Email opt-out management</strong></a>
 </div>
 <p>
 </td>
 <td>
 <a href="../mobile/mobile-opt-out.md">
-<img alt="Infrequent" src="../assets/do-not-localize/privacy-sms-opt-out.jpeg" width="50%">
+<img alt="Mobile opt-out management" src="../assets/do-not-localize/privacy-sms-opt-out.jpeg" width="50%">
 </a>
 <div>
-<a href="../mobile/mobile-opt-out.md"><strong>SMS opt-out management</strong></a>
+<a href="../mobile/mobile-opt-out.md"><strong>Mobile opt-out management</strong></a>
 </div>
 <p></td>
 </tr></table>
@@ -113,17 +113,17 @@ When leveraging offers, personalization preferences are not automatically implem
 
 1. Create an [Adobe Experience Platform audience](../audience/about-audiences.md) using the [Segmentation Service](https://experienceleague.adobe.com/docs/experience-platform/segmentation/ui/overview.html){target="_blank"} and use a profile attribute such as **[!UICONTROL Personalize Content = Yes (opt-in)]** to target users who have consented to personalization.
 
-    ![](assets/perso-consent-od-audience.png)
+    ![Audience rule builder with Personalize Content Choice Value equals Yes opt-in](assets/perso-consent-od-audience.png)
 
 1. When creating a [decision](../offers/offer-activities/create-offer-activities.md), add a decision scope and define an eligibility constraint based on this audience for each evaluation criteria collection that contains personalized offers.
 
-    ![](assets/perso-consent-od-audience-decision.png)
+    ![Decision scope eligibility showing the Consent for personalization audience](assets/perso-consent-od-audience-decision.png)
 
 1. Create a [fallback offer](../offers/offer-library/creating-fallback-offers.md) that does not include personalized content.
 
 1. [Assign](../offers/offer-activities/create-offer-activities.md#add-fallback) the non-personalized fallback offer to the decision.
 
-    ![](assets/perso-consent-od-audience-fallback.png)
+    ![Decision summary with the Non-personalized fallback offer assigned](assets/perso-consent-od-audience-fallback.png)
 
 1. [Review and save](../offers/offer-activities/create-offer-activities.md#review) the decision.
 
@@ -141,7 +141,7 @@ If a user has:
 
 The [personalization editor](../personalization/personalization-build-expressions.md) itself does not perform any consent checks or enforcement as it is not involved in the delivery of messages.
 
-However, the use of right-based acces control labels allows to restrict which fields can be used for personalization. The [message preview](../content-management/preview.md) and [email rendering service](../content-management/rendering.md) will mask the fields identified with sensitive information.
+However, the use of right-based access control labels allows to restrict which fields can be used for personalization. The [message preview](../content-management/preview.md) and [email rendering service](../content-management/rendering.md) will mask the fields identified with sensitive information.
 
 >[!NOTE]
 >
@@ -165,11 +165,11 @@ You can use the segment rule builder to create an audience containing opt-out pr
 
 1. Create an [Adobe Experience Platform audience](../audience/about-audiences.md) using the [Segmentation Service](https://experienceleague.adobe.com/docs/experience-platform/segmentation/ui/overview.html){target="_blank"}.
 
-    ![](assets/perso-consent-audience-build-rule.png)
+    ![Create audience dialog with the Build rule creation method selected](assets/perso-consent-audience-build-rule.png)
 
 1. Select a profile attribute such as **[!UICONTROL Personalize Content = No (opt-out)]** to exclude users who have not consented to personalization.
 
-    ![](assets/perso-consent-audience-no.png)
+    ![Audience rule builder with Personalize Content Choice Value equals No opt-out](assets/perso-consent-audience-no.png)
 
 1. Click **[!UICONTROL Save]**.
 
@@ -181,23 +181,23 @@ You can also add a personalization consent check to an audience by adding a spli
 
 1. Create an audience using the **[!UICONTROL Compose Audience]** option. [Learn more about creating a composition workflow](../audience/get-started-audience-orchestration.md)
 
-    ![](assets/perso-consent-audience-compose.png)
+    ![Create audience dialog with the Compose audience creation method selected](assets/perso-consent-audience-compose.png)
 
 1. Add your starting audience using the dedicated button on the right.
 
 1. Click the **+** icon and select a **[!UICONTROL Split]** activity to create a split audience.
 
-    ![](assets/perso-consent-audience-split.png)
+    ![Split option in the add activity menu of a composition workflow](assets/perso-consent-audience-split.png)
 
 1. In the right pane, select **[!UICONTROL Attribute split]** as the split type.
 
-    ![](assets/perso-consent-audience-attribute-split.png)
+    ![Split type dropdown in the right pane of the Split activity](assets/perso-consent-audience-attribute-split.png)
 
-1. Click the pencil icon next to the **[!UICONTROL Attribute]** field  to bring up the **[!UICONTROL Select a profile attribute]** window.
+1. Click the pencil icon next to the **[!UICONTROL Attribute]** field to bring up the **[!UICONTROL Select a profile attribute]** window.
 
 1. Search for the personalization consent attribute (`profile.consents.personalize.content.val`) and select it.
 
-    ![](assets/perso-consent-audience-consent-attribute.png)
+    ![Select a profile attribute window with the personalization consent attribute selected](assets/perso-consent-audience-consent-attribute.png)
 
 1. **[!UICONTROL Path 1]** will be the non-personalized audience. Choose a relevant label.
 
@@ -205,7 +205,7 @@ You can also add a personalization consent check to an audience by adding a spli
 
     In this case we will use `n` to signify that users do not consent to the use of their data for personalization.
 
-    ![](assets/perso-consent-audience-path-1-n.png)
+    ![Path 1 of the Attribute split with an opt-out label and the value n](assets/perso-consent-audience-path-1-n.png)
 
 1. You can create a separate path for other choice values. You can also choose to delete the remaining paths and turn on **[!UICONTROL Other profiles]** to include all other profiles that did not have a choice value of `n`.
 
@@ -218,3 +218,5 @@ You can now use this audience to filter out the profiles that have not given con
 >[!NOTE]
 >
 >If you create an audience that has not given consent for personalization and you then select this audience in a campaign, the personalization tools will remain available. It is up to your marketing users to understand that if they are working with an audience that should not receive personalization, they should not use personalization tools.
+
+{{$include /help/_includes/do-not-localize/privacy/ai-augmented-opt-out.md}}

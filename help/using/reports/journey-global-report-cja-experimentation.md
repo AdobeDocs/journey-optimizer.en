@@ -8,15 +8,15 @@ topic: Content Management
 role: User
 level: Intermediate
 exl-id: a2b4ef74-96a9-4907-ba70-7aee69e45f20
-TQID: https://experienceleague.adobe.com/oN7VFQvhQlwNa2U5CmcAYkGbKb0Vnxc7yA5rCLDjQw4
+TQID: 'https://experienceleague.adobe.com/oN7VFQvhQlwNa2U5CmcAYkGbKb0Vnxc7yA5rCLDjQw4'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
-  - id: a9f73820-6899-47c2-a597-3fec28ab756a
-    internal-label: Reporting
   - id: b49ca41f-eb7a-4f4b-abeb-a97c06fd0c04
     internal-label: Track and monitor
+  - id: a9f73820-6899-47c2-a597-3fec28ab756a
+    internal-label: Reporting
 subfeature_v2:
   - id: d145add9-d5b9-481b-aa8a-e15e6bb7f813
     internal-label: Performance monitoring
@@ -60,7 +60,7 @@ In Journey Optimizer, journey experimentation is divided into two types:
 
 ### Experimentation KPIs {#experimentation-kpis}
 
-![](assets/journey-report-experiment-1.png)
+![Experimentation summary cards for an inconclusive experiment](assets/journey-report-experiment-1.png)
 
 The **Experimentation summary** provides key insights into the performance of your experiment, and identifies the most successful one. Note that defining the best performer might take some time. If your experiment is not successful, it will be set to **Inconclusive**.
 
@@ -78,7 +78,7 @@ The **Experimentation Key Performance Indicators (KPIs)** function as an all-enc
 
 ### Variant by Success metrics {#variant-inbound}
 
-![](assets/cja-experimentation-variants.png)
+![Variants by Inbound Clicks table comparing each variant with the baseline](assets/cja-experimentation-variants.png)
 
 The **Variant by success metrics** table shows how each variant performs based on the success metric selected when setting up the experiment.
 For a deep-dive in these results and how to interpret them, refer to [this page](../content-management/get-started-experiment.md#interpret-results).
@@ -103,6 +103,8 @@ For a deep-dive in these results and how to interpret them, refer to [this page]
 
 ### Conversion rate for Success metric {#conversion-rate}
 
-![](assets/cja-experimentation-conversion.png)
+![Conversion rate chart for the success metric, comparing a variant with the baseline](assets/cja-experimentation-conversion.png)
 
 The **[!UICONTROL Confidence interval]** graph shows the range of possible improvement, comparing the baseline with the best-performing treatment for the chosen success metric. [Learn more](../content-management/experiment-calculations.md#adobes-statistical-methodology-any-time-valid-confidence-sequences).
+
+{{$include /help/_includes/do-not-localize/reports/ai-augmented-journey-global-report-cja-experimentation.md}}

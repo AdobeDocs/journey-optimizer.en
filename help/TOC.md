@@ -12,7 +12,8 @@ nudge: yes
 + [Journey Optimizer documentation](ajo-home.md)
 + What's new? {#whats-new} 
   + [Release cycle](using/rn/releases.md) 
-  + [Pre-release notes](using/rn/e-release-notes.md)
+  + {hide-from-toc}[Pre-release notes](using/rn/e-release-notes.md)
+  + {hide-from-toc}[Release notes v2 (review draft)](using/rn/release-notes-v2.md)
   + [Latest release notes](using/rn/release-notes.md)
   + Previous release notes {#previous-rn-new}
     + {hide-from-toc} [Previous release notes](/help/rp_landing_pages/previous-rn-new-landing-page.md)
@@ -22,6 +23,7 @@ nudge: yes
     + {hide-from-toc} [2023](using/rn/release-notes-2023.md)
     + {hide-from-toc} [2022](using/rn/release-notes-2022.md)
     + {hide-from-toc} [2021](using/rn/release-notes-2021.md)
+  + [Documentation highlights](using/rn/documentation-highlights.md)
   + [Documentation updates](using/rn/documentation-updates.md)
   + {hide-from-toc} [Improved journey canvas](using/rn/new-canvas.md)
   + {hide-from-toc} [Migrate batch audiences from Audience Qualification](using/building-journeys/aq-batch-audiences-migration.md)
@@ -33,11 +35,11 @@ nudge: yes
   + Essentials {#essentials}
     + [What is Journey Optimizer](using/start/get-started.md)
     + [Understanding how it works](using/start/understanding-ajo.md)
-    + [AI & intelligent features](using/start/ai-features.md)
-    + [Journey Optimizer skills in CX Coworker](using/start/ajo-coworker-skills.md)
     + [Key terminology](using/start/terminology.md)
     + [Start from your goal](using/start/ajo-use-case-guide.md)
     + [Guardrails & limitations](using/start/guardrails.md)
+    + [Journeys vs campaigns](using/start/journeys-vs-campaigns.md)
+    + {hide-from-toc} [Journeys vs Campaigns - 2](using/start/journeys-vs-campaigns-v2.md)
     + {hide-from-toc} [Packages and capabilities](using/start/ajo-packages.md)
     + {hide-from-toc} [Feature availability](using/start/ajo-features-availability.md)
   + Get started by role {#by-role}
@@ -49,10 +51,17 @@ nudge: yes
   + Work efficiently {#work-efficiently}
     + [Navigate the interface](using/start/user-interface.md)
     + [Search, filter & organize](using/start/search-filter-categorize.md)
-    + [Troubleshooting FAQ](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/monitor/troubleshooting/troubleshooting)
+    + [Use the Calendar](using/start/calendar.md)
     + [Accessibility](using/start/accessibility.md)
-    + [Journeys vs campaigns](using/start/journeys-vs-campaigns.md)
-    + {hide-from-toc} [Journeys vs Campaigns - 2](using/start/journeys-vs-campaigns-v2.md)
+    + [Troubleshooting FAQ](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/monitor/troubleshooting/troubleshooting)
++ Coworker {#coworker}
+  + [Use Coworker in Journey Optimizer](using/start/coworker.md)
+  + [Coworker for journeys](using/building-journeys/journeys-coworker-skills.md)
+  + [Coworker for loyalty](using/loyalty-challenges/loyalty-coworker-skills.md)
+  + [Coworker for content management](using/content-management/content-management-coworker-skills.md)
+  + [Coworker for Decisioning](using/experience-decisioning/experience-decisioning-coworker-skills.md)
+  + [Coworker for channels](using/channels/channels-coworker-skills.md)
+  + [Coworker for campaigns](using/campaigns/campaigns-coworker-skills.md)
 + Journeys {#orchestrate-journeys}
   + [Get started with journeys](using/building-journeys/journey.md)
   + {hide-from-toc} [Journey Get Started Guide](using/building-journeys/journey-get-started.md)
@@ -64,11 +73,13 @@ nudge: yes
     + [Set your journey properties](using/building-journeys/journey-properties.md)
     + [Configure and track your journey metrics](using/building-journeys/success-metrics.md)
     + [Design your journey](using/building-journeys/using-the-journey-designer.md)
-    + Simulation {#simulate-journey}
-      + [Get started with journey simulation](using/building-journeys/simulate-journey-gs.md) 
-      + [Simulate your journey](using/building-journeys/simulate-journey.md) 
-    + [Test your journey](using/building-journeys/testing-the-journey.md)
-    + [Journey Dry run](using/building-journeys/journey-dry-run.md)
+    + Validate your journey {#validate-journey}
+      + [Choose a validation method](using/building-journeys/choose-validation-method.md)
+      + Simulation {#simulate-journey}
+        + [Get started with journey simulation](using/building-journeys/simulate-journey-gs.md) 
+        + [Simulate your journey](using/building-journeys/simulate-journey.md) 
+      + [Test your journey](using/building-journeys/testing-the-journey.md)
+      + [Journey Dry run](using/building-journeys/journey-dry-run.md)
     + [Publish your journey](using/building-journeys/publish-journey.md)
     + [Pause a journey](using/building-journeys/journey-pause.md)
     + [Live report in your journey](using/building-journeys/report-journey.md)
@@ -98,6 +109,7 @@ nudge: yes
     + [Journey Fragments](using/building-journeys/journey-fragments.md)
     + [Content decision](using/building-journeys/content-decision.md)
     + [Dataset lookup](using/building-journeys/dataset-lookup.md)
+    + [Stop action](using/building-journeys/stop-action.md)
     + [Action](using/building-journeys/journey-action.md)
     + [Jump](using/building-journeys/jump.md)
     + [Update profile](using/building-journeys/update-profiles.md)
@@ -142,11 +154,12 @@ nudge: yes
     + [Use custom actions to write journey events in Experience Platform](using/building-journeys/custom-action-aep.md)
 + Loyalty challenges {#loyalty-challenges}
   + [Get started with Loyalty Challenges](using/loyalty-challenges/get-started.md)
+  + [Interactive demo](using/loyalty-challenges/loyalty-challenges-demo.md)
   + Create and manage challenges {#create-manage-challenges}
     + [Access & manage challenges and tasks](using/loyalty-challenges/access-loyalty-challenges.md)
     + [Create challenges](using/loyalty-challenges/create-challenges.md)
     + [Create tasks](using/loyalty-challenges/create-tasks.md)
-    + [Monitor loyalty challenge performance](using/loyalty-challenges/loyalty-reporting.md)
+    + [Explore loyalty performance](using/loyalty-challenges/loyalty-performance.md)
   + Configure and integrate {#configure-integrate-loyalty}
     + [Configure loyalty challenges](using/loyalty-challenges/loyalty-admin.md)
     + [Reward Definition guide](using/loyalty-challenges/reward-definition-guide.md)
@@ -211,6 +224,7 @@ nudge: yes
     + Orchestrated campaigns activities {#design-campaigns}
       + [Orchestrated campaigns activities](/help/rp_landing_pages/design-campaigns-landing-page.md)
       + [Get started with activities](using/orchestrated/activities/about-activities.md)
+      + [Alert](using/orchestrated/activities/alert.md)
       + [And-join](using/orchestrated/activities/and-join.md)
       + [Build audience](using/orchestrated/activities/build-audience.md)
       + [Change dimension](using/orchestrated/activities/change-dimension.md)
@@ -231,6 +245,7 @@ nudge: yes
       + [Send wishlist item updates](using/orchestrated/wishlist-uc.md)
       + [Engage customers by browsing activity](using/orchestrated/engage-customers-uc.md)
       + [Notify users about product availability](using/orchestrated/product-availability-uc.md)
+      + [Send one message per recipient from one-to-many data](using/orchestrated/one-to-many-uc.md)
     + Advanced operations {#orchestrated-advanced}
       + [Use variables in Orchestrated campaigns](using/orchestrated/variables-orchestrated-campaigns.md)
       + [Define global variables in Orchestrated campaigns](using/orchestrated/global-variables.md)
@@ -248,10 +263,11 @@ nudge: yes
   + Journey arbitration {#journey-arbitration}
     + [Use formulas to rank journeys](using/conflict-prioritization/journey-ranking-formulas.md)
     + [Use AI models to rank journeys](using/conflict-prioritization/journey-ai-models.md)
-+ Delivery settings {#delivery-settings}
++ Execution settings {#delivery-settings}
   + [Send using waves](using/delivery/send-using-waves.md)
   + [Send-Time optimization](using/building-journeys/send-time-optimization.md)
   + [Channel optimization](using/building-journeys/channel-optimization.md)
+  + [Add multiple inbound actions](using/delivery/multiple-inbound-actions.md)
 + Test & approve {#test}
   + [Test, validate & approve](/help/rp_landing_pages/test-landing-page.md)
   + Preview & test content {#preview-test}
@@ -261,9 +277,11 @@ nudge: yes
     + [Preview using test profiles](using/content-management/preview.md)
     + [Send proofs using test profile data](using/content-management/proofs.md)
     + [Test email rendering](using/content-management/rendering.md)
+    + {hide-from-toc} [Simulate inbound experiences](using/test-approve/simulate-inbound-experiences.md)
     + [Simulate content variations (classic experience)](using/test-approve/simulate-sample-input.md)
     + [Simulate content variations (new experience)](using/test-approve/simulate-content-variations.md)
     + [Email Spam report](using/content-management/spam-report.md)
+    + [Validate URLs in your content](using/content-management/url-validation.md)
   + Approve journeys & campaigns {#approve}
     + [Approve journeys & campaigns](/help/rp_landing_pages/approve-landing-page.md)
     + [Get started with approvals](using/test-approve/gs-approval.md)
@@ -271,24 +289,42 @@ nudge: yes
     + [Request approval](using/test-approve/request-approval.md)
     + [Approve a request](using/test-approve/review-approve-request.md)
 + Monitor & troubleshoot {#monitor}
-  + [Get started with monitoring & troubleshooting](/help/rp_landing_pages/troubleshoot-journey-landing-page.md)
+  + [Track, monitor and troubleshoot](/help/rp_landing_pages/troubleshoot-journey-landing-page.md)
   + [Tracking in Journey Optimizer](using/start/get-started-tracking.md)
   + Email deliverability {#deliverability}
     + [Get started with deliverability](using/reports/deliverability.md)
     + [Understand the suppression list](using/reports/suppression-list.md)
     + [New DMARC requirement](using/configuration/dmarc-record-update.md)
-  + Monitor alerts & error codes {#monitor-alerts-errors}
-    + [System alerts](using/reports/alerts.md)
-    + [Error codes reference](using/building-journeys/error-codes-reference.md)
+  + [System alerts](using/reports/alerts.md)
   + Troubleshooting {#troubleshooting}
-    + [Troubleshooting FAQ](using/start/troubleshooting.md)
+    + [Troubleshooting overview](/help/rp_landing_pages/troubleshooting-overview-landing-page.md)
+    + [Error codes reference](using/building-journeys/error-codes-reference.md)
     + Journeys troubleshooting {#troubleshoot-journey}
       + [Troubleshoot journey errors](using/building-journeys/troubleshooting.md)
+      + [Journey validation errors](using/building-journeys/journey-validation-errors.md)
       + [Troubleshoot journey execution](using/building-journeys/troubleshooting-execution.md)
       + [Troubleshoot inbound actions](using/building-journeys/troubleshooting-inbound.md)
       + [Troubleshoot custom actions](using/action/troubleshoot-custom-action.md)
-+ Communication channels {#channels}
-  + [Get started with communication channels](using/channels/gs-channels.md)
+    + Campaigns troubleshooting {#troubleshoot-campaigns}
+      + [Campaign errors](using/campaigns/campaign-errors.md)
+      + [Orchestrated campaign errors](using/orchestrated/orchestrated-campaign-errors.md)
+      + [Relational schema and dataset errors](using/orchestrated/relational-schema-errors.md)
+      + [Audience composition errors](using/audience/audience-composition-errors.md)
+    + Content troubleshooting {#troubleshoot-content}
+      + [Content authoring errors](using/content-management/content-authoring-errors.md)
+      + [Fragments and AEM content errors](using/content-management/fragments-errors.md)
+      + [Multilingual content errors](using/content-management/multilingual-errors.md)
+      + [Landing page errors](using/landing-pages/landing-page-errors.md)
+      + [Proof and simulation errors](using/content-management/proof-simulation-errors.md)
+      + [Personalization errors](using/personalization/personalization-errors.md)
+    + Configuration troubleshooting {#troubleshoot-configuration}
+      + [Subdomain delegation and DNS errors](using/configuration/subdomain-delegation-errors.md)
+      + [IP warmup plan errors](using/configuration/ip-warmup-plan-errors.md)
+      + [Custom channel, inbound action, and reporting dataset errors](using/configuration/channel-reporting-errors.md)
+    + [Troubleshooting FAQ](using/start/troubleshooting.md)
++ Channels {#channels}
+  + [Get started with channels](using/channels/gs-channels.md)
+  + {hide-from-toc} [Destinations channel](using/destinations/destinations.md)
   + Email channel {#email}
     + [Email channel](/help/rp_landing_pages/email-landing-page.md)
     + [Get started with emails](using/email/get-started-email.md)
@@ -297,15 +333,16 @@ nudge: yes
       + {hide-from-toc} [Design your email content](/help/rp_landing_pages/design-email-landing-page.md)
       + {hide-from-toc} [Design message content](using/start/message-content-design.md)
       + [Get started with email design](using/email/get-started-email-design.md)
-      + Start creating content {#start-creating-content}
+      + Choose a creation method {#start-creating-content}
         + {hide-from-toc} [Start creating content](/help/rp_landing_pages/start-creating-content-landing-page.md)
         + [Design content from scratch](using/email/content-from-scratch.md)
         + [Import your content](using/email/existing-content.md)
         + [Code your own content](using/email/code-content.md)
         + [Use email templates](using/email/use-email-templates.md)
         + [Leverage email themes](using/email/apply-email-themes.md)
+        + {hide-from-toc} [Choose between fragments, templates, and themes](using/email/fragments-templates-themes.md)
         + [Attach PDF files to your emails](using/email/pdf-attachments.md)
-      + Author your content {#add-content}
+      + Build and enhance your content {#add-content}
         + {hide-from-toc} [Design your content](/help/rp_landing_pages/add-content-landing-page.md)
         + [Use content components](using/email/content-components.md)
         + [Use modules](using/email/email-modules.md)
@@ -317,7 +354,7 @@ nudge: yes
         + [Manage the text version](using/email/text-version-email.md)
         + [Add metadata](using/email/email-metadata.md)
         + [Edit with the advanced HTML editor](using/email/email-expert-mode.md)
-      + Edit style {#edit-style}
+      + Edit style (advanced) {#edit-style}
         + {hide-from-toc} [Edit style](/help/rp_landing_pages/edit-style-landing-page.md)
         + [Get started with email style](using/email/get-started-email-style.md)
         + [Edit background settings](using/email/backgrounds.md)
@@ -327,16 +364,19 @@ nudge: yes
         + [Manage dark mode content](using/email/dark-mode.md)
       + [Create accessible content](using/email/accessible-content.md)
       + [Content check](using/email/content-check.md)
+      + [Collaborate on email content](using/email/email-collaboration.md)
     + Configure email channel {#configure-email}
       + {hide-from-toc} [Configure email channel](/help/rp_landing_pages/configure-email-landing-page.md)
       + [Get started with email configuration](using/email/get-started-email-config.md)
       + [Define email configuration settings](using/email/email-settings.md)
       + [Enable List unsubscribe](using/email/list-unsubscribe.md)
+      + [Honor email open tracking consent](using/email/open-tracking-consent.md)
       + [Header parameters](using/email/header-parameters.md)
       + [URL tracking](using/email/url-tracking.md)
       + [Personalize email configuration](using/email/surface-personalization.md)
     + [Use and configure deeplinks](using/email/deeplinks.md)
     + [Manage email opt-out](using/email/email-opt-out.md)
+    + [Choose a consent level for opt-outs](using/email/consent-level.md)
   + In-app channel {#in-app}
     + [In-app channel](/help/rp_landing_pages/in-app-landing-page.md)
     + [Get started with In-app](using/in-app/get-started-in-app.md)
@@ -451,7 +491,7 @@ nudge: yes
     + [Create a Live activity](using/mobile-live/create-mobile-live.md)
     + [Troubleshoot Live activities](using/mobile-live/troubleshoot-mobile-live.md)
     + [FAQ](using/mobile-live/mobile-live-faq.md)
-    + Configure Live activity channel {#configure}
+    + Configure Live activity channel {#configure-live-activity}
       + [Configure Live activity in Journey Optimizer](using/mobile-live/mobile-live-configuration.md)
       + [Configure Live activity SDK integration](using/mobile-live/mobile-live-configuration-sdk.md)
   + Custom channels {#custom-channel}
@@ -459,6 +499,7 @@ nudge: yes
     + Configure custom channels {#configure-custom-channel}
       + [Set up your custom channels](using/custom-channel/configure-custom-channel.md)
       + [Create a custom channel](using/custom-channel/create-custom-channel.md)
+      + [Configure OAuth 2.0 authentication](using/custom-channel/custom-channel-oauth2.md)
       + [Manage API credentials](using/custom-channel/custom-channel-api-credentials.md)
       + [Delegate a subdomain](using/custom-channel/custom-channel-subdomains.md)
       + [Create a channel configuration](using/custom-channel/custom-channel-configuration.md)
@@ -500,6 +541,7 @@ nudge: yes
   + Landing pages {#landing-pages}
     + [Get started with landing pages](using/landing-pages/get-started-lp.md)
     + [Create a landing page](using/landing-pages/create-lp.md)
+    + [Use public landing pages](using/landing-pages/lp-anonymous.md)
     + [Manage your landing pages](using/landing-pages/manage-lp.md)
     + Design content {#landing-pages-design}
       + [Design content](/help/rp_landing_pages/landing-pages-design-landing-page.md)
@@ -555,26 +597,14 @@ nudge: yes
     + [Integrate with Intelligent Services](using/integrations/intelligent-services.md)
     + Integrations {#integrations}
       + [Work with Integrations](using/integrations/integrations.md)
-      + [Using External integrations for personalization](using/integrations/integrations-personalization.md)
+      + [Create Standard integrations](using/integrations/integrations-create.md)
+      + [Create Browsing integrations](using/integrations/integrations-browsing.md)
+      + [Use External integrations for personalization](using/integrations/integrations-personalization.md)
       + [FAQ](using/integrations/vendor-integration-faq.md)
       + Sample Vendors {#vendors}
         + [Get started with Vendors integration](using/integrations/vendor-integration-gs.md)
         + [Sample Vendor configurations](using/integrations/vendor-integration.md)  
     + [Work with AI tools via MCP](/help/using/integrations/ajo-mcp.md)
-  + Generate content {#generate-content}
-    + [Get started with Generate content](using/content-management/gs-generative.md)
-    + [AI prompt best pratices](using/content-management/ai-assistant-prompting-guide.md)
-    + {hide-from-toc}[Content Credentials in AI Assistant](using/content-management/generative-c2pa-metadata.md)
-    + [Generate full content with AI](using/content-management/generative-full-content.md)
-    + [Generate text with AI](using/content-management/generative-text.md)
-    + [Generate images with AI](using/content-management/generative-image.md)
-    + [Generate content for personalization expressions](using/content-management/generative-personalization-expressions.md)
-    + [Generate content use cases](using/content-management/generative-uc.md)
-    + Brands {#brands}
-      + [Create & manage your Brands](using/content-management/brands.md)
-      + [Personalize your Brands](using/content-management/brands-personalize.md)
-      + [Create & manage generative models](using/content-management/generative-models.md)
-      + [Evaluate your content](using/content-management/brands-score.md)
   + Multilingual content {#content-multilingual}
     + [Multilingual content](/help/rp_landing_pages/content-multilingual-landing-page.md)
     + [Get started with multilingual content](using/content-management/multilingual-gs.md)
@@ -596,6 +626,22 @@ nudge: yes
       + [A/B test vs Multi-armed bandit](using/content-management/mab-vs-ab.md)
       + [Understand statistical calculations](using/content-management/experiment-calculations.md)
       + [Understand statistical calculations in Experimentation report](using/content-management/experiment-report-calculations.md)
++ Content generation {#generate-content}
+  + [Get started with Generate content](using/content-management/gs-generative.md)
+  + [AI prompt best pratices](using/content-management/ai-assistant-prompting-guide.md)
+  + C2PA metadata {#c2pa}
+    + [C2PA metadata in Generate content](using/content-management/generative-c2pa-metadata.md)
+    + [C2PA metadata in Email and Landing Page Designer](using/content-management/c2pa-metadata-email-designer.md)
+  + [Generate full content with AI](using/content-management/generative-full-content.md)
+  + [Generate text with AI](using/content-management/generative-text.md)
+  + [Generate images with AI](using/content-management/generative-image.md)
+  + [Generate content for personalization expressions](using/content-management/generative-personalization-expressions.md)
+  + [Generate content use cases](using/content-management/generative-uc.md)
+  + Brands {#brands}
+    + [Create & manage your Brands](using/content-management/brands.md)
+    + [Personalize your Brands](using/content-management/brands-personalize.md)
+    + [Create & manage generative models](using/content-management/generative-models.md)
+    + [Evaluate your content](using/content-management/brands-score.md)
 + Audiences, profiles & identity {#audiences-profiles-identities}
   + [Audiences, profiles & identity](/help/rp_landing_pages/audiences-profiles-identities-landing-page.md)
   + Audiences {#audiences}
@@ -619,6 +665,7 @@ nudge: yes
 + Reporting {#reporting}
   + [Reporting](/help/rp_landing_pages/reporting-landing-page.md)
   + [Get started with reports](using/reports/gs-reports.md)
+  + {hide-from-toc} [Business performance](using/reports/business-performance.md)
   + Live report {#live-report}
     + [Live report](/help/rp_landing_pages/live-report-landing-page.md)
     + [Get started with Live report](using/reports/live-report.md)
@@ -636,7 +683,6 @@ nudge: yes
     + [Reporting & experimentation prerequisites](using/reports/reporting-configuration.md)
     + [Exclusion reasons](using/reports/exclusion-list.md)
     + Campaign reports {#campaign-reporting}
-      + [Campaign reports](/help/rp_landing_pages/campaign-reporting-landing-page.md)
       + [Campaign report](using/reports/campaign-global-report-cja.md)
       + [Code-based campaign report](using/reports/campaign-global-report-cja-code.md)
       + [Content card campaign report](using/reports/campaign-global-report-cja-content.md)
@@ -647,7 +693,7 @@ nudge: yes
       + [In-app campaign report](using/reports/campaign-global-report-cja-inapp.md)
       + {hide-from-toc} [Live activity campaign report](using/reports/campaign-global-report-cja-activity.md)
       + [Push notification campaign report](using/reports/campaign-global-report-cja-push.md)
-      + [SMS campaign report](using/reports/campaign-global-report-cja-sms.md)
+      + [Mobile campaign report](using/reports/campaign-global-report-cja-sms.md)
       + [Web campaign report](using/reports/campaign-global-report-cja-web.md)
     + Journey reports {#journey-reporting}
       + [Journey reports](/help/rp_landing_pages/journey-reporting-landing-page.md)
@@ -678,16 +724,17 @@ nudge: yes
       + [Identity fields](using/reports/sharing-identity-fields.md)
     + [Examples of queries](using/reports/query-examples.md)
 + Decision capabilities {#decisioning}
-  + [Decision capabilities](/help/rp_landing_pages/decisioning-landing-page.md)
   + [Get started with decision capabilities](using/experience-decisioning/gs-decision.md)
   + Decisioning {#experience-decisioning}
-    + [Decisioning](/help/rp_landing_pages/experience-decisioning-landing-page.md)
     + [Get started with Decisioning](using/experience-decisioning/gs-experience-decisioning.md)
-    + [Decisioning guardrails & limitations](using/experience-decisioning/decisioning-guardrails.md)
-    + [Decisioning FAQ](using/experience-decisioning/decisioning-faq.md)
+    + [How Decisioning works](using/experience-decisioning/how-decisioning-works.md)
     + Migrate to Decisioning {#migrate-to-decisioning}
       + [Benefits of migrating to Decisioning](using/experience-decisioning/migrate-to-decisioning.md)
       + [Decisioning Migration API](using/experience-decisioning/decisioning-migration-api.md)
+    + [Decisioning guardrails & limitations](using/experience-decisioning/decisioning-guardrails.md)
+    + [Decisioning activation and runtime behavior](using/experience-decisioning/activation-runtime-behavior.md)
+    + [Decisioning FAQ](using/experience-decisioning/decisioning-faq.md)
+    + [Understand and troubleshoot item selection](using/experience-decisioning/decisioning-troubleshooting.md)
     + API reference {#experience-decisioning-api-reference}
       + {hide-from-toc} [API reference](/help/rp_landing_pages/experience-decisioning-api-reference-landing-page.md)
       + [Get started with Decisioning APIs](using/experience-decisioning/api-reference/getting-started.md)
@@ -762,9 +809,7 @@ nudge: yes
       + {hide-from-toc} [Create a dataset to collect events](using/experience-decisioning/data-collection/create-dataset.md)
       + [Configure events capture](using/experience-decisioning/data-collection/schema-requirement.md)
   + Decision management {#offer-decisioning}
-    + [Decision management](/help/rp_landing_pages/offer-decisioning-landing-page.md)
     + Get started with Decision management {#get-started-decision}
-      + [Get started with Decision management](/help/rp_landing_pages/get-started-decision-landing-page.md)
       + [About Decision management](using/offers/get-started/starting-offer-decisioning.md)
       + [Decision management guardrails & limitations](using/offers/decision-management-guardrails.md)
       + [User interface](using/offers/get-started/user-interface.md)
@@ -772,24 +817,19 @@ nudge: yes
       + [Leverage Custom upload audiences for decisioning](using/offers/custom-upload-decisioning.md)
       + [Use case: insert offers in an email](using/offers/offers-e2e.md)
     + Create components {#create-components}
-      + [Create components](/help/rp_landing_pages/create-components-landing-page.md)
       + [Create placements](using/offers/offer-library/creating-placements.md)
       + [Create decision rules](using/offers/offer-library/creating-decision-rules.md)
       + [Create collection qualifiers](using/offers/offer-library/creating-tags.md)
     + Create rankings {#rankings}
-      + [Create rankings](/help/rp_landing_pages/rankings-landing-page.md)
       + [Get started with rankings](using/offers/ranking/get-started-rankings.md)
       + [Ranking formulas](using/offers/ranking/create-ranking-formulas.md)
       + AI models {#ai-models}
-        + [AI models](/help/rp_landing_pages/ai-models-landing-page.md)
         + [About AI models](using/offers/ranking/ai-models.md)
         + [Auto-optimization model](using/offers/ranking/auto-optimization-model.md)
         + [Personalized optimization model](using/offers/ranking/personalized-optimization-model.md)
         + [Create AI models](using/offers/ranking/create-ranking-strategies.md)
     + Create & manage offers {#managing-offers-in-the-offer-library}
-      + [Create & manage offers](/help/rp_landing_pages/managing-offers-in-the-offer-library-landing-page.md)
       + Configure offers {#configure-offers}
-        + [Configure offers](/help/rp_landing_pages/configure-offers-landing-page.md)
         + [Create personalized offers](using/offers/offer-library/creating-personalized-offers.md)
         + [Add representations](using/offers/offer-library/add-representations.md)
         + [Supported functions in the personalization editor](using/offers/offer-library/personalization-editor-supported-functions.md)
@@ -797,27 +837,22 @@ nudge: yes
       + [Create fallback offers](using/offers/offer-library/creating-fallback-offers.md)
       + [Create collections](using/offers/offer-library/creating-collections.md)
     + Create & manage decisions {#create-manage-activities}
-      + [Create & manage decisions](/help/rp_landing_pages/create-manage-activities-landing-page.md)
       + [Create decisions](using/offers/offer-activities/create-offer-activities.md)
       + [Configure offers selection in decisions](using/offers/offer-activities/configure-offer-selection.md)
       + [Create simulations](using/offers/offer-activities/simulation.md)
     + [Use batch decisioning](using/offers/batch-delivery.md)
     + Collect event data {#collect-event-data}
-      + [Collect event data](/help/rp_landing_pages/collect-event-data-landing-page.md)
       + [Getting started with data collection](using/offers/data-collection/data-collection.md)
       + [Create a dataset to collect events](using/offers/data-collection/create-dataset.md)
       + [Configure events capture](using/offers/data-collection/schema-requirement.md)
     + Leverage context data {#context-data}
-      + [Leverage context data](/help/rp_landing_pages/context-data-landing-page.md)
       + [Get started with context data](using/offers/context-data.md)
       + [Context data & Edge Decisioning requests](using/offers/context-data-edge.md)
       + [Context data & Decisioning request](using/offers/context-data-decisioning.md)
     + Create Decision Management reports {#create-reports}
-      + [Create Decision Management reports](/help/rp_landing_pages/create-reports-landing-page.md)
       + [Work with Decision management events](using/offers/reports/get-started-events.md)
       + [Access events XDM fields](using/offers/reports/xdm-fields.md)
     + Export your offer catalog {#export-catalog}
-      + [Export your offer catalog](/help/rp_landing_pages/export-catalog-landing-page.md)
       + [Get started with offer catalog export](using/offers/export-catalog/get-started-export.md)
       + [Access the exported offer catalog](using/offers/export-catalog/access-dataset.md)
       + [Personalized offers dataset](using/offers/export-catalog/export-offers.md)
@@ -825,10 +860,9 @@ nudge: yes
       + [Placements dataset](using/offers/export-catalog/export-placements.md)
       + [Fallback dataset](using/offers/export-catalog/export-fallback.md)
     + API Reference {#api-reference}
-      + [API Reference](/help/rp_landing_pages/api-reference-landing-page.md)
       + [Getting started](using/offers/api-reference/getting-started.md)
       + Create & manage offers using APIs {#offers-api}
-        + Placements {#placements}
+        + Placements {#dm-placements}
           + [List placements](using/offers/api-reference/offers-api/placements/placements-list.md)
           + [Lookup a placement](using/offers/api-reference/offers-api/placements/lookup.md)
           + [Create a placement](using/offers/api-reference/offers-api/placements/create.md)
@@ -915,7 +949,6 @@ nudge: yes
             + [Update a decision](using/offers/api-reference/offers-api/legacy-apis/activities-api/update.md)
             + [Delete a decision](using/offers/api-reference/offers-api/legacy-apis/activities-api/delete.md)
       + Deliver offers using APIs {#offer-delivery-api}
-        + [Deliver offers using APIs](/help/rp_landing_pages/offer-delivery-api-landing-page.md)
         + [Get started with offer delivery APIs](using/offers/api-reference/offer-delivery-api/start-offer-delivery-apis.md)
         + [Decisioning API](using/offers/api-reference/offer-delivery-api/decisioning-api.md)
         + [Edge Decisioning API](using/offers/api-reference/offer-delivery-api/edge-decisioning-api.md)
@@ -923,6 +956,7 @@ nudge: yes
 + Data management {#data-management}
   + [Data management](/help/rp_landing_pages/data-management-landing-page.md)
   + [Get started with data management](using/data/gs-data.md)
+  + [Configure the Sources connector](using/data/get-started-sources.md)
   + [Work with schemas](using/data/get-started-schemas.md)
   + Journey Optimizer datasets {#datasets}
     + [Journey Optimizer datasets](/help/rp_landing_pages/datasets-landing-page.md)
@@ -931,19 +965,20 @@ nudge: yes
     + [Export Journey Optimizer datasets](using/data/export-datasets.md)
     + [Query examples](using/data/datasets-query-examples.md)
     + [Built-in schemas >](https://experienceleague.adobe.com/tools/ajo-schemas/schema-dictionary.html)
+  + [Use custom metadata in campaigns and journeys](using/administration/custom-metadata.md)
   + [Use Adobe Experience Platform data](using/data/lookup-aep-data.md)
   + [Queries](using/data/get-started-queries.md)
+  + Monitoring {#monitoring}
+    + [Monitor inbound data with Edge](using/data/monitoring.md)
+    + [Monitor data ingestion](using/data/monitor-data-ingestion.md)
 + Channel configuration {#configuration}
-  + [Channel configuration](/help/rp_landing_pages/configuration-landing-page.md)
   + [Get started with channels configuration](using/configuration/get-started-configuration.md)
   + [Set up channel configurations](using/configuration/channel-surfaces.md)
-  + [Export message content](using/configuration/message-export.md)
   + {hide-from-toc} [AJO Message Export schema](using/configuration/message-export-schema.md)
   + Guided channel setup {#guided-setup}
     + [Get started with Guided channel setup](using/configuration/set-mobile-config.md)
     + [Create a channel set up](using/configuration/create-channel-set-up.md)
   + Delegate email subdomains {#delegate-subdomains}
-    + [Delegate email subdomains](/help/rp_landing_pages/delegate-subdomains-landing-page.md)
     + [Get started with subdomain delegation](using/configuration/about-subdomain-delegation.md)
     + [Delegate a subdomain](using/configuration/delegate-subdomain.md)
     + [Set up a custom subdomain](using/configuration/delegate-custom-subdomain.md)
@@ -960,14 +995,16 @@ nudge: yes
     + [Run the IP warmup plan](using/configuration/ip-warmup-execution.md)
     + {hide-from-toc} [IP warmup plan files](using/configuration/ip-warmup-plan-files.md)
   + Monitor email addresses {#monitor-reputation}
-    + [Monitor email addresses](/help/rp_landing_pages/monitor-reputation-landing-page.md)
     + {hide-from-toc} [Email error types](using/configuration/email-error-types.md)
     + [Suppression list](using/configuration/manage-suppression-list.md)
     + [Retries](using/configuration/retries.md)
     + [Allowed list](using/configuration/allow-list.md)
-  + [Use seed lists](using/configuration/seed-lists.md)
-  + [Support for email archiving](using/configuration/archiving-support.md)
+  + Archiving {#archiving}
+    + [Get started with message archiving](using/configuration/archiving-overview.md)
+    + [Archive emails using BCC](using/configuration/archiving-support.md)
+    + [Export message content](using/configuration/message-export.md)
   + [Add a CC field to emails](using/configuration/cc-email-field.md)
+  + [Use seed lists](using/configuration/seed-lists.md)
   + [Manage execution fields](using/configuration/primary-email-addresses.md)
   + [Create feedback webhooks](using/configuration/feedback-webhooks.md)
   + [Manage allowed IPs](using/configuration/waf-ip-allowlist.md)
@@ -997,21 +1034,20 @@ nudge: yes
 + Connect your systems and environments {#connect-systems}
   + [Connect your systems and environments](/help/rp_landing_pages/connect-systems-landing-page.md)
   + [Integrate with other solutions](using/integrations/ajo-integrations.md)
-  + [Work with Journey Optimizer APIs](using/configuration/ajo-apis.md)
+  + Journey Optimizer APIs {#apis}
+    + [Journey Optimizer APIs](/help/rp_landing_pages/apis-landing-page.md)
+    + [Work with Journey Optimizer APIs](using/configuration/ajo-apis.md)
+    + [Make your first API call](using/configuration/first-api-call.md)
+    + [Capping API](using/configuration/capping.md)
+    + [Throttling API](using/configuration/throttling.md)
   + Integrate your journeys with external systems {#external-systems}
     + [Integrate your journeys with external systems](/help/rp_landing_pages/external-systems-landing-page.md)
     + [Journey integration with external systems](using/configuration/external-systems.md)
-    + [Capping API](using/configuration/capping.md)
-    + [Throttling API](using/configuration/throttling.md)
   + Send with Adobe solutions {#adobe-solutions}
     + [Send with Adobe solutions](/help/rp_landing_pages/adobe-solutions-landing-page.md)
     + [Campaign Standard action in journeys](using/action/acs-action.md)
     + [Campaign v7/v8 action in journeys](using/action/acc-action.md)
     + [Marketo Engage action in journeys](using/action/marketo-engage.md)
-  + Sandboxes management {#sandbox}
-    + [Use and assign sandboxes](using/administration/sandboxes.md)
-    + [Export objects to another sandbox](using/configuration/copy-objects-to-sandbox.md)
-  + [Configure the Sources connector](using/start/get-started-sources.md)
 + Access control {#access-control}
   + [Access control](/help/rp_landing_pages/access-control-landing-page.md)
   + [Get started with access control](using/administration/permissions-overview.md)
@@ -1021,6 +1057,9 @@ nudge: yes
   + [Permission levels](using/administration/high-low-permissions.md)
   + [Attribute-based access control](using/administration/attribute-based-access.md)
   + [Object-level access control](using/administration/object-based-access.md)
+  + Sandboxes management {#sandbox}
+    + [Use and assign sandboxes](using/administration/sandboxes.md)
+    + [Export objects to another sandbox](using/configuration/copy-objects-to-sandbox.md)
 + Privacy {#privacy}
   + [Privacy](/help/rp_landing_pages/privacy-landing-page.md)
   + [Get started with privacy](using/privacy/get-started-privacy.md)
@@ -1034,3 +1073,4 @@ nudge: yes
     + [Manage your customers' preferences](using/action/preference-center.md)
   + [Data Governance](using/action/action-privacy.md)
   + [Set up & manage Customer Managed Keys](using/privacy/cmk.md)
+

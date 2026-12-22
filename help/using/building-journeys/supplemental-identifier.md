@@ -12,6 +12,8 @@ feature_v2:
     internal-label: Activities
   - id: d998adac-2f81-400b-a669-d07bb196e4eb
     internal-label: Journeys
+  - id: d556b755-390a-43f0-be32-a08cf6236126
+    internal-label: Configuration
 subfeature_v2:
   - id: d08afb72-92f6-4856-88e3-11ec34313c2f
     internal-label: Event configuration
@@ -60,7 +62,7 @@ topic_v2:
 
 * **Concurrent instance limits**: Profiles cannot have more than 10 concurrent journey instances.
 
-* **Data type and schema structure**: The supplemental identifier must be of type `string`. It can be an independent string attribute or it can be a string attribute within an array of objects. The independent string attribute will result in a single journey instance, whereas the string attribute within an array of objects will result in a unique journey instance per iteration of the object array. String arrays and maps are not supported.
+* **Data type and schema structure**: The supplemental identifier must be of type `string`. It can be an independent string attribute, a string attribute within an array of objects, or an array of strings. The independent string attribute will result in a single journey instance, whereas the string attribute within an array of objects will result in a unique journey instance per iteration of the object array, and an array of strings will result in a unique journey instance per value. Maps are not supported.
 
 * **Journey reentrance**
 
@@ -112,9 +114,7 @@ To use a supplemental identifier in an event-triggered journey, follow these ste
 
     1. Use the expression editor to select the field you want to use as the supplemental ID (e.g., booking ID, subscription ID).
 
-        >[!NOTE]
-        >
-        >Make sure you are using the expression editor in **[!UICONTROL Advanced mode]** to select the attribute.
+      Make sure you are using the expression editor in **[!UICONTROL Advanced mode]** to select the attribute.
 
 1. **Add the event to the journey**
 
@@ -135,8 +135,8 @@ To use a supplemental identifier in a Read audience journey, follow these steps:
         ![Read Audience activity with supplemental identifier configuration](assets/supplemental-ID-read-audience.png)
 
     1. In the **[!UICONTROL Supplemental identifier]** field, use the expression editor to select the supplemental identifier attribute.
-    
-      For audiences [imported from a CSV file](https://experienceleague.adobe.com/docs/experience-platform/segmentation/ui/overview.html#import-audience){target="_blank"}, if your CSV audience contains multiple rows per profile ID, make sure Express Activation is enabled first — see [Supplemental identifiers with external audiences](#external-audiences).
+
+        For external audiences created via API (such as audiences [imported from a CSV file](https://experienceleague.adobe.com/docs/experience-platform/segmentation/ui/overview.html#import-audience){target="_blank"}), if your audience contains multiple rows per profile ID, make sure Express Activation is enabled first — see [Supplemental identifiers with external audiences](#external-audiences).
 
         >[!NOTE]
         >
@@ -147,6 +147,8 @@ To use a supplemental identifier in a Read audience journey, follow these steps:
 ## Leverage supplemental ID attributes
 
 Use the expression editor and personalization editor to reference attributes of the supplemental identifier for personalization or conditional logic. Attributes are accessible from the **[!UICONTROL Contextual attributes]** menu.
+
+The supplemental ID value of the current journey instance is available as the `context.journey.technicalProperties.supplementalId` contextual attribute, and as `${supplementalId}` in conditions. It identifies which record the current journey instance was created for, so you can use it to personalize a message or to choose a path. The other attributes of that record, such as the booking country in the example below, are read separately from the data that contains it. For more expression examples, see the examples below and [Use journey technical properties](../personalization/iterate-contextual-data.md#technical-properties).
 
 ![Personalization editor showing supplemental identifier fields for content](assets/supplemental-ID-perso.png)
 
@@ -211,7 +213,7 @@ Supplemental ID is supported for external audiences, including audiences [import
 
 * Use case 1: One row per unique profile + supplemental ID pair
 
-  This is the primary use case for CSV and Federated Audience Composition audiences. The audience contains multiple rows where each row represents a unique combination of a profile (e.g., a customer) and a supplemental ID (e.g., an account or order ID). Each row is treated as an independent activation record.
+  This is the primary use case for external audiences, including CSV and Federated Audience Composition audiences. The audience contains multiple rows where each row represents a unique combination of a profile (e.g., a customer) and a supplemental ID (e.g., an account or order ID). Each row is treated as an independent activation record.
 
   | profile_id | account_id *(Supplemental ID)* | other_attributes |
   | --- | --- | --- |
@@ -234,15 +236,17 @@ Supplemental ID is supported for external audiences, including audiences [import
 
 ### How to configure {#external-configuration}
 
-For CSV audiences using Use Case 1 (where the audience intentionally contains multiple rows for the same profile ID)you must enable Express Activation before configuring the journey. See the prerequisite below. For all other cases, configure the journey directly.
+For external audiences created via API that use Use Case 1 (where the audience intentionally contains multiple rows for the same profile ID), you must enable Express Activation before configuring the journey. See the prerequisite below. Federated Audience Composition audiences have Express Activation enabled automatically, so no manual step is needed. For all other cases, configure the journey directly.
 
-+++ Prerequisite: Enable Express Activation on CSV audiences via API
++++ Prerequisite: Enable Express Activation on external audiences via API
 
 >[!IMPORTANT]
 >
->This prerequisite applies only to CSV audiences where the audience intentionally contains multiple rows for the same profile ID (Use Case 1). Federated Audience Composition audiences have Express Activation enabled by default and do not require this step. The Audience Portal UI does not support setting `expressActivation` — you must use the External Audience API.
+>This prerequisite applies to all external audiences created via API (CSV or any other externally created audience) where the audience intentionally contains multiple rows for the same profile ID (Use Case 1). Federated Audience Composition audiences are always created with `expressActivation: true` automatically as part of the composition flow and do not require this step. The Audience Portal UI does not support setting `expressActivation` — you must use the External Audience API.
 
 You must enable `expressActivation` on the audience at creation time. This tells Journey Optimizer to activate every record independently, without deduplication by profile ID. This flag cannot be changed after the audience is created.
+
+If the audience is created without `expressActivation: true`, Journey Optimizer deduplicates records by profile ID. Only one row per profile is admitted, and the other rows, with their supplemental IDs, are not activated.
 
 Use the following API call when creating the audience:
 
@@ -277,7 +281,7 @@ Request body (set `expressActivation: true`):
 
 >[!NOTE]
 >
->`expressActivation` defaults to `false`. It must be set at audience creation time and cannot be changed after creation. All Federated Audience Composition audiences have Express Activation enabled by default and do not require this flag.
+>`expressActivation` defaults to `false`. It must be set at audience creation time and cannot be changed after creation. Federated Audience Composition audiences have Express Activation enabled automatically and do not require this flag.
 
 See the [create external audience API documentation](https://experienceleague.adobe.com/en/docs/experience-platform/segmentation/tutorials/create-external-audience#create){target="_blank"} for the full reference.
 
@@ -286,13 +290,15 @@ See the [create external audience API documentation](https://experienceleague.ad
 To configure the journey:
 
 1. Open or create a journey with a **[!UICONTROL Read audience]** node.
-1. In the **[!UICONTROL Read audience]** node settings, select your CSV or Federated Audience Composition audience.
+1. In the **[!UICONTROL Read audience]** node settings, select your external audience (for example, a CSV or Federated Audience Composition audience).
 1. Toggle on the **[!UICONTROL Use supplemental identifier]** option, then in the **[!UICONTROL Supplemental identifier]** field, use the expression editor in **[!UICONTROL Advanced mode]** to choose the attribute you want to use as the secondary identifier (e.g., `account_id`, `order_number`).
 1. The selected attribute is treated as the supplemental ID for the journey — no identity registration is required.
 
 ### Deduplication behavior {#external-dedup}
 
-When an audience has Express Activation enabled (always true for Federated Audience Composition - must be set explicitly for CSV), Journey Optimizer handles deduplication based on how the journey is configured:
+[Express Activation](#external-configuration) lets Journey Optimizer activate every record of an external audience independently, without deduplication by profile ID. An audience activated this way does not need a matching profile record in Profile Service for its records to enter the journey.
+
+When an audience has Express Activation enabled (set automatically for Federated Audience Composition; must be set explicitly in the API payload for other external audiences, such as CSV), Journey Optimizer handles deduplication based on how the journey is configured:
 
 | Scenario | Example audience rows | Behavior |
 | --- | --- | --- |
@@ -328,58 +334,19 @@ These examples show how supplemental identifiers support multiple related record
   * Supplemental IDs: `"productID1234", "productID5678"`.
   * Journey executes separately for each product, with personalized upsell opportunities.
 
+### Account notifications
+
+* **Scenario**: A bank sends a message for each account a customer holds.
+* **Data model**: The profile has an `accounts` object array. Each object contains a string `accountId` and other account attributes. Select `accountId` as the supplemental identifier. For the supported data types, see [Guardrails & limitations](#guardrails).
+* **Execution**:
+  * Profile: "Maria".
+  * Supplemental IDs: `"ACC-1001", "ACC-1002"`.
+  * Journey executes separately for each account. In each instance, use the current account ID to personalize the message or to select a path in a condition.
+
 ## How-to video {#video}
 
 Learn how to enable and apply a supplemental identifier in [!DNL Adobe Journey Optimizer]. 
 
 >[!VIDEO](https://video.tv.adobe.com/v/3464792?quality=12)
 
-+++ AI Knowledge Reference
-
-This section contains structured knowledge intended to support interpretation, retrieval, and question answering related to this topic.
-
-For complete understanding, this information should be combined with the documentation on this page. Neither source is intended to stand alone; the page describes the feature, while this section provides additional context that helps disambiguate terminology, intent, applicability, and constraints.
-
-* **TL;DR:** This page explains how to use supplemental identifiers in Adobe Journey Optimizer journeys to allow a single profile to have multiple concurrent journey instances, each scoped to a distinct secondary ID such as a booking, subscription, or policy ID.
-
-**Intents:**
-* Understand when and why to use a supplemental identifier instead of relying solely on a profile ID
-* Configure a supplemental identifier in an event-triggered journey by marking an attribute as an identity in the event schema
-* Configure a supplemental identifier in a Read audience journey by enabling the option in the Read audience activity
-* Reference supplemental identifier attributes for message personalization and conditional logic using the expression editor
-* Apply the correct expression syntax to iterate over object arrays keyed by a supplemental ID
-* Identify guardrails and limitations before implementing supplemental identifiers in a journey
-
-**Glossary:**
-* **Supplemental identifier**: A secondary identifier (e.g., order ID, booking ID, subscription ID) used alongside the profile ID to scope a journey instance to a specific record, enabling multiple concurrent instances per profile *(product-specific)*
-* **Profile ID**: The primary identifier used by default to execute journeys; a profile active in a journey cannot re-enter another journey without a supplemental ID
-* **Non-person identifier namespace**: An identity namespace that does not represent a person (required for supplemental IDs); must be distinct from the primary identity namespace
-* **joai namespace**: Not applicable to this page (see inbound actions troubleshooting)
-* **DULE**: Data Use Labelling and Enforcement — the data governance policy validation framework in Adobe Experience Platform; supplemental IDs are not subject to DULE checks
-
-**Guardrails:**
-* Supplemental identifiers are supported only for event-triggered and Read audience journeys; not supported for Audience qualification journeys
-* A profile cannot have more than 10 concurrent journey instances
-* Each journey instance counts toward frequency capping even when created via supplemental identifiers
-* The supplemental identifier must be of type `string`; string arrays and maps are not supported
-* The supplemental ID attribute must not be marked as Primary identity in the schema
-* The namespace used for the supplemental ID must be a non-person identifier namespace
-* After applying the non-person identity namespace to a schema, a new event or field group must be created; existing entities cannot be refreshed
-* For Read audience journeys with supplemental IDs: the reading rate is limited to 500 profiles per second per journey instance; only Unified Profile Service audiences are supported; supplemental ID must be a profile field (not an event/context field)
-* Downstream events in the same journey must use the same supplemental ID and namespace
-* Supplemental ID is disabled for Read audience journeys that use a business event
-
-**Terminology:**
-* Canonical name: Supplemental identifier — Acronym: none — variants: supplemental ID, secondary identifier
-* Synonyms: "supplemental identifier" = "supplemental ID" (used interchangeably in the UI and documentation)
-* Do not confuse: "supplemental identifier" ≠ "primary identity" — the supplemental ID must never be marked as the primary identity in the schema
-
-**FAQ:**
-* **Q: What is a supplemental identifier used for?** — It allows a single profile to enter and execute a journey multiple times simultaneously, with each instance scoped to a different secondary record such as a booking, subscription, or policy ID.
-* **Q: Which journey types support supplemental identifiers?** — Event-triggered journeys and Read audience journeys. Audience qualification journeys do not support supplemental identifiers.
-* **Q: How many concurrent journey instances can a profile have with supplemental identifiers?** — A maximum of 10 concurrent journey instances per profile.
-* **Q: Can I use the supplemental ID attributes for message personalization?** — Yes. Reference them via the Contextual attributes menu in the expression editor or personalization editor.
-* **Q: Does the supplemental ID need to be marked as a Primary identity in the schema?** — No. It must be marked as an Identity but must not be set as the Primary identity.
-* **Q: Are DULE governance policies applied to the supplemental identifier?** — No. DULE validation checks are not performed on the supplemental ID.
-
-+++
+{{$include /help/_includes/do-not-localize/building-journeys/ai-augmented-supplemental-identifier.md}}

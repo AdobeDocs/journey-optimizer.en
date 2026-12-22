@@ -7,22 +7,22 @@ level: Beginner
 feature: Get Started
 Role: User
 exl-id: 34304142-3ee8-4081-94b9-e914968c75ba
-TQID: https://experienceleague.adobe.com/IShBBUqM44JIe07teFasScDIa-a1D2j-gCRVBHGfAv4
+TQID: 'https://experienceleague.adobe.com/IShBBUqM44JIe07teFasScDIa-a1D2j-gCRVBHGfAv4'
 product_v2:
   - id: cb954087-f4fc-4456-afb9-e939cabcdc79
     internal-label: Journey Optimizer
 feature_v2:
-  - id: d998adac-2f81-400b-a669-d07bb196e4eb
-    internal-label: Journeys
+  - id: bb359667-ec7d-4d4b-8663-5850fc219d32
+    internal-label: Administration
+  - id: b3538224-471e-4c63-a444-9b19d89ae29c
+    internal-label: Activities
 subfeature_v2:
-  - id: b3a93754-a8b8-46eb-9421-7eccaeeb3dff
-    internal-label: Best practices
-  - id: b5cb2dff-e9ba-4e50-a3eb-6a50eef729b8
-    internal-label: Email rendering
   - id: cfba2953-2ce9-4b00-a00c-71cd338ae63f
     internal-label: Custom actions
   - id: ebd64fe4-362a-4a1c-9476-b2573ed12a95
     internal-label: Reaction events
+  - id: e30b0a1a-b594-47b8-af94-1e3a2be6df11
+    internal-label: Get started
 level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
@@ -70,7 +70,7 @@ Follow these core steps to start building experiences:
 
 1. **Create audiences**. Build audiences through segment definitions, upload CSV files, or use audience composition. Journey Optimizer offers multiple ways to target the right customers. Learn more about [audiences](../../audience/about-audiences.md) and [creating segment definitions](../../audience/creating-a-segment-definition.md).
 
-1. **Design content**. Create compelling messages across all channels including email, SMS, push, web push, in-app, web, direct mail, and content cards:
+1. **Design content**. Create compelling messages across all channels including email, mobile messages, push, web push, in-app, web, direct mail, and content cards:
    * Use AI to generate email content, subject lines, and images based on your brand guidelines. [Learn about AI content generation](../../content-management/gs-generative.md)
    * **Personalize messages** with customer data, dynamic content, and conditional logic. [Learn about personalization](../../personalization/personalize.md)
    * **Iterate over contextual data** to display dynamic lists from events, custom actions, and dataset lookups. [Learn about iterating contextual data](../../personalization/iterate-contextual-data.md)
@@ -78,11 +78,11 @@ Follow these core steps to start building experiences:
    * Deliver persistent, non-intrusive **content cards** within mobile apps and websites. Unlike push notifications, content cards remain visible until dismissed. [Learn about content cards](../../content-card/create-content-card.md)
    * Manage assets with **Adobe Experience Manager Assets** integration. [Learn about assets](../../integrations/assets.md)
 
-    ![](../assets/perso_ee2.png)
+    ![Edit Personalization screen with a conditional expression and an offer](../assets/perso_ee2.png)
     
-1. **Add offers and decisioning**. Deliver the best offer to each customer at the right time using AI-powered decisioning. Use Decisioning to personalize push, SMS, and other channels. Learn about [Decision Management](../../offers/get-started/starting-offer-decisioning.md) and [Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
+1. **Add offers and decisioning**. Deliver the best offer to each customer at the right time using AI-powered decisioning. Use Decisioning to personalize push, mobile messages, and other channels. Learn about [Decision Management](../../offers/get-started/starting-offer-decisioning.md) and [Decisioning](../../experience-decisioning/gs-experience-decisioning.md).
 
-    ![](../assets/offers-e2e-offers-displayed.png)
+    ![Offer decision component with its Offer preview in the Email Designer](../assets/offers-e2e-offers-displayed.png)
     
 1. **Test and validate**. Preview and test content before sending:
    * Use **test profiles** to preview personalization and check rendering across devices
@@ -93,11 +93,11 @@ Follow these core steps to start building experiences:
    
    Learn how to [test and validate messages](../../content-management/preview-test.md).
 
-1. **Build customer journeys**. Create real-time, personalized experiences using the journey canvas. Use **Journey Agent** in AI Assistant to create journeys from natural language prompts. [Learn about Journey Agent](../ai-features.md#journey-agent)
+1. **Build customer journeys**. Create real-time, personalized experiences using the journey canvas. Use **Coworker** to create journeys from natural language prompts. [Learn about Coworker for journeys](../../building-journeys/journeys-coworker-skills.md)
 
     * Trigger journeys with **events** (customer actions) or **audiences** (batch sends)
     * Add **conditions** to create personalized paths based on customer data
-    * Use the unified **Action activity** for all channel actions (email, push, SMS, and more). [Learn about the Action activity](../../building-journeys/journey-action.md)
+    * Use the unified **Action activity** for all channel actions (email, push, mobile messages, and more). [Learn about the Action activity](../../building-journeys/journey-action.md)
     * Add the **Content decision activity** to integrate personalized offers directly into your journey flow. [Learn about the Content decision activity](../../building-journeys/content-decision.md)
     * Use **wait activities** to create perfect timing between messages
     * Send messages across **multiple channels** within one journey
@@ -106,7 +106,7 @@ Follow these core steps to start building experiences:
     * Use **dataset lookup** to enrich journeys with real-time data from Adobe Experience Platform. [Learn about dataset lookup](../../building-journeys/dataset-lookup.md)
     * Leverage **supplemental identifiers** to allow the same profile to enter multiple journey instances (e.g., different orders or bookings). [Learn about supplemental identifiers](../../building-journeys/supplemental-identifier.md)
 
-    ![](../assets/journey-design.png)
+    ![Journey canvas with a condition splitting into email and SMS paths](../assets/journey-design.png)
 
     Learn how to [design and execute journeys](../../building-journeys/journey-gs.md) and explore [journey use cases](../../building-journeys/jo-use-cases.md). Understand [entry/exit criteria](../../building-journeys/entry-exit-criteria-guide.md) to control profile flow.
 
@@ -242,10 +242,12 @@ Collaborate with [Administrators](administrator.md) on access and configurations
 
 ## Next steps
 
-1. **Start small**: Create a simple welcome journey or single-message campaign to learn the platform
-2. **Leverage AI**: Use AI to ask questions and accelerate content creation
-3. **Join the community**: Connect with other Journey Optimizer users in the [Experience League Community](https://experienceleaguecommunities.adobe.com/t5/journey-optimizer/ct-p/journey-optimizer){target="_blank"}
-4. **Explore tutorials**: Watch step-by-step videos on [Experience League](https://experienceleague.adobe.com/docs/journey-optimizer-learn/tutorials/overview.html){target="_blank"}
+To continue building your Journey Optimizer skills as a marketer, explore these recommended next steps:
+
+* **Start small**: Create a simple welcome journey or single-message campaign to learn the platform
+* **Leverage AI**: Use AI to ask questions and accelerate content creation
+* **Join the community**: Connect with other Journey Optimizer users in the [Experience League Community](https://experienceleaguecommunities.adobe.com/t5/journey-optimizer/ct-p/journey-optimizer){target="_blank"}
+* **Explore tutorials**: Watch step-by-step videos on [Experience League](https://experienceleague.adobe.com/docs/journey-optimizer-learn/tutorials/overview.html){target="_blank"}
 
 ## Other role guides {#other-role-guides}
 
@@ -257,3 +259,5 @@ Collaborate with [Administrators](administrator.md) on access and configurations
 | Marketer | [Get started for marketers](marketer.md) |
 
 Back to [Roles and responsibilities overview](../quick-start.md) · Back to [Get started](../../../rp_landing_pages/get-started-landing-page.md)
+
+{{$include /help/_includes/do-not-localize/start/ai-augmented-path-marketer.md}}
