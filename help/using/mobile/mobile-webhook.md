@@ -73,7 +73,7 @@ When setting up a webhook, you can define its purpose based on the type of data 
 
 >[!NOTE]
 >
->Inbound keyword data is stored in the _AJO Email Tracking Dataset_ system dataset, unless a custom dataset is configured. A profile must have at least one message sent from [!DNL Journey Optimizer] before incoming messages are captured. [Learn more](../data/get-started-datasets.md#system-datasets)
+>Inbound keyword data is stored in the _AJO Email Tracking Experience Event Dataset_ system dataset, unless a custom dataset is configured. A profile must have at least one message sent from [!DNL Journey Optimizer] before incoming messages are captured. [Learn more](../data/get-started-datasets.md#system-datasets)
 
 {{$include /help/_includes/mobile-opt-out-keyword-override.md}}
 

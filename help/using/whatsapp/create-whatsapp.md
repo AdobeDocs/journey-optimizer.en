@@ -178,7 +178,7 @@ Note that your WhatsApp template must first be approved by Meta before using it 
 
     >[!NOTE]
     >
-    >You can select a **WhatsApp Flow** template to deliver interactive multi-screen experiences, such as surveys or lead capture forms, directly within the WhatsApp conversation. All inbound WhatsApp responses, including those submitted through WhatsApp Flow templates, are captured in the _AJO Channel Tracking Event Dataset_. [Learn more about system datasets](../data/get-started-datasets.md#system-datasets).
+    >You can select a **WhatsApp Flow** template to deliver interactive multi-screen experiences, such as surveys or lead capture forms, directly within the WhatsApp conversation. WhatsApp Flow submissions and other inbound WhatsApp interactions are captured in the _AJO Channel Tracking Event Dataset_ — **not** the _AJO Message Feedback Event Dataset_ (which only carries outbound delivery status). To query this dataset, use the `ajo_channel_tracking_event_dataset` table in Query Service. Note that the dataset ID is sandbox-specific; there is no stable product-level identifier. See [Analyze WhatsApp interactions](send-whatsapp.md#whatsapp-channel-context) for details. [Learn more about system datasets](../data/get-started-datasets.md#system-datasets).
 
 1. In the **[!UICONTROL Image URL]** field, add media URLs to replace any placeholders in your template. Meta's template media are only placeholders. To display images, audio, or video correctly, you must use external URLs from Adobe Experience Manager or other sources.
 

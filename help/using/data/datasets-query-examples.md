@@ -156,11 +156,13 @@ Join this dataset with the AJO Email Tracking Experience Event Dataset on `messa
 
 >[!NOTE]
 >
->* In Adobe Journey Optimizer, `sent` is the value used for successful message delivery outcomes; `delivered` is not used in Message Feedback Event datasets. 
+>* In Adobe Journey Optimizer, `sent` is the value used for successful message delivery outcomes; `delivered` is not used in Message Feedback Event datasets.
 >
->* This dataset uses batch ingestion, so data may be delayed by up to 2 hours. 
+>* This dataset uses batch ingestion, so data may be delayed by up to 2 hours.
 >
 >* Channel-specific context fields are not guaranteed to be populated on every event. Use message execution identifiers, feedback status, failure details, timestamps, and identity information as the primary correlation fields.
+>
+>* [!DNL Journey Optimizer] can append multiple records as delivery events are received for a message. A later event does not update or replace an earlier one in place. The raw status values available depend on the channel and provider, so a message can have multiple records, but not every message produces every status. [Learn more](get-started-datasets.md#system-datasets)
 
 For the complete list of fields, field paths, data types, and descriptions, see the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}.
 
@@ -382,6 +384,15 @@ _Internal name: Journey Step Events (system dataset)_
 Dataset for ingesting step events in the journey.     
 
 The related schema is Journey Step Event schema for Journey Orchestration.
+
+>[!NOTE]
+>
+>For certain reaction-activity records, the following fields can be empty by design:
+>
+>* `_experience.journeyOrchestration.stepEvents.profileID`
+>* `_experience.journeyOrchestration.stepEvents.nodeID`
+>
+>These reaction records do not require the full correlated details for subsequent journey progression. Empty values in these fields do not necessarily indicate missing or corrupted data.
 
 This query shows the breakdown of action success counts by action label for a given journey:
 

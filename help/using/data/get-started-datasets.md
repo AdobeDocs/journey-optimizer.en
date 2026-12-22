@@ -93,14 +93,19 @@ This sections lists system datasets used by [!DNL Journey Optimizer]. To view th
 
 * Reporting
 
+>[!NOTE]
+>
+>For event datasets, [!DNL Journey Optimizer] can append multiple records as delivery or interaction events are received. A later event does not update or replace an earlier event in place. The events and raw status values available depend on the channel, provider, and event type. Therefore, a message can have multiple records, but not every message produces every status.
+
     * _Reporting - Message Feedback Event Dataset_: Message delivery logs. Information on all message delivery from Journey Optimizer for reporting and audience creation purposes. Feedback from Email ISPs on bounces is also recorded in this dataset. **This dataset uses batch ingestion — expect a data latency of up to 2 hours.** Its events cannot qualify audiences in real time or trigger journeys. [Learn more](../event/about-events.md#data-cycle) For field-level definitions and paths, see the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}. For SQL reporting examples, see [Dataset query examples](../data/datasets-query-examples.md).
-    * _Reporting - Email Tracking Experience Event Dataset_: Interaction logs for the Email channel, and WhatsApp channel context data under the `whatsAppChannelContext` field group. Used for reporting and audience creation. Information stored includes actions performed by the end-user on email (opens, clicks, etc.) and WhatsApp interactions.
+    * _Reporting - Email Tracking Experience Event Dataset_: Interaction logs for the Email channel. Used for reporting and audience creation. Information stored includes actions performed by the end-user on email (opens, clicks, etc.).
     * _Reporting - Push Tracking Experience Event Dataset_: Interaction logs for Push channel which is used for reporting and audience creation purposes. Information stored informs on actions performed by the end-user on push notifications.
     * _Reporting - Journey Step Event_: Captures All Journey Step Experience Events generated from Journey Optimizer to be consumed by services like Reporting. Also critical for building reports in Customer Journey Analytics for YoY analysis. Tied to a Journey Metadata.
     * _Reporting - Journeys_: Metadata dataset housing information of each step in a journey.
     * _AJO Entity Dataset_: Metadata for messages sent to the end user. It is not a send or delivery log. [Learn more](../data/datasets-query-examples.md#entity-dataset)
     * _Reporting - BCC_: Feedback Event Dataset which stores the delivery logs for BCC emails. To be used for reporting purposes.
-    * _AJO Channel Tracking Event Dataset_: Captures all inbound WhatsApp responses, including those submitted through WhatsApp Flow templates.
+    * _AJO Entity Dataset_: Stores marketer-defined metadata for messages sent to the end user. Used to join and enrich reporting across the Message Feedback and Experience Event Tracking datasets. [Learn more](datasets-query-examples.md#entity-dataset)
+    * _AJO Channel Tracking Event Dataset_ (`ajo_channel_tracking_event_dataset` table in Query Service): Captures inbound WhatsApp interactions, including responses, reactions, quick replies, and WhatsApp Flow template submissions, under the `whatsAppChannelContext` field group.
 
 * Consent
 
@@ -121,6 +126,22 @@ This sections lists system datasets used by [!DNL Journey Optimizer]. To view th
 >[!NOTE]
 >
 >A profile must have at least one message sent from [!DNL Journey Optimizer] before incoming messages are captured in this dataset.
+
+### Event routing by channel {#event-routing}
+
+Use this table to see which dataset receives each type of event, per channel — helpful when an event doesn't appear where you expected it.
+
+| Channel | Event type | Dataset |
+|---|---|---|
+| Email | Delivery feedback (statuses depend on the channel and provider) | AJO Message Feedback Event Dataset |
+| Email | Interactions (opens, clicks) | AJO Email Tracking Experience Event Dataset |
+| SMS / RCS / MMS | Delivery status | AJO Message Feedback Event Dataset |
+| Push | Delivery feedback | AJO Message Feedback Event Dataset |
+| Push | Impressions, clicks, and opens | AJO Push Tracking Experience Event Dataset |
+| WhatsApp | Delivery feedback | AJO Message Feedback Event Dataset |
+| WhatsApp | Inbound interactions (responses, reactions, quick replies, and Flow template submissions) | AJO Channel Tracking Event Dataset (`whatsAppChannelContext` field group) — **not** the Message Feedback Event Dataset |
+| Direct Mail | Delivery status | AJO Message Feedback Event Dataset |
+| Web & in-app | Inbound activity (requires at least one prior sent message) | AJO Inbound Activity Event Dataset |
 
 ## Create datasets{#create-datasets}
 

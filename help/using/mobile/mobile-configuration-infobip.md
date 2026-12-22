@@ -85,12 +85,12 @@ To configure Infobip with Journey Optimizer, follow these steps:
 
     >[!NOTE]
     >
-    >The dataset schema must be **[!UICONTROL XDM ExperienceEvent]** and include at least these field groups:
-    >* Adobe CJM ExperienceEvent - Message interaction details
-    >* Adobe CJM ExperienceEvent - Message Execution Details
-    >* Adobe CJM ExperienceEvent - Message Profile Details
-    >
-    >The schema and dataset must be enabled for Profile.
+    >* For current SMS webhook configurations, SMS delivery feedback events are routed to the **AJO Message Feedback Event Dataset**. Unless a custom inbound dataset is configured, inbound SMS keyword events (for example opt-out replies) are stored in the **AJO Email Tracking Experience Event Dataset**. A custom dataset is optional — select one when you want inbound keyword events for this credential to be routed to a specific profile-enabled dataset.
+    >* If you select a custom dataset, its schema must be **[!UICONTROL XDM ExperienceEvent]** and include at least these field groups:
+    >    * Adobe CJM ExperienceEvent - Message interaction details
+    >    * Adobe CJM ExperienceEvent - Message Execution Details
+    >    * Adobe CJM ExperienceEvent - Message Profile Details
+    >* The schema and dataset must be enabled for Profile.
 
 1. Click **[!UICONTROL Submit]** when you have finished the configuration of your API credentials.
 
