@@ -55,19 +55,6 @@ topic_v2:
 
 >[!ENDSHADEBOX]
 
-In this page, you will find the list of Adobe Journey Optimizer datasets and related use cases:
-
-* [Email Tracking Experience Event Dataset](#email-tracking-experience-event-dataset)
-* [Message Feedback Event Dataset](#message-feedback-event-dataset)
-   * [Identify quarantined addresses after an ISP outage](#isp-outage-query)
-   * [Troubleshoot malformedNotification errors in push notifications](#malformed-notification-push)
-* [Push Tracking Experience Event Dataset](#push-tracking-experience-event-dataset)
-* [Journey Step Event](#journey-step-event)
-* [Decisioning Event Dataset](#ode-decisionevents)
-* [Secondary recipient feedback event dataset (BCC)](#bcc-feedback-event-dataset)
-* [Entity Dataset](#entity-dataset)
-* [Custom channel delivery data](#custom-channel-delivery-data)
-
 To view the complete list of fields and attributes for each schema, consult the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}.
 
 See also several commonly used [examples to query Journey Step Events](../reports/query-examples.md). 
