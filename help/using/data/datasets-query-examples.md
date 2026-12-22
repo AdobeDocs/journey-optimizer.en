@@ -164,7 +164,7 @@ Join this dataset with the AJO Email Tracking Experience Event Dataset on `messa
 >
 >* [!DNL Journey Optimizer] can append multiple records as delivery events are received for a message. A later event does not update or replace an earlier one in place. The raw status values available depend on the channel and provider, so a message can have multiple records, but not every message produces every status. [Learn more](get-started-datasets.md#system-datasets)
 >
->* Treat `messageProfileID` as an opaque string. Observed values can have different formats and lengths, including composite values. Do not infer the event type from a prefix in the value or rely on a UUID-only pattern, and do not truncate the value to fit a downstream column. Preserve the complete value when you export it, and use the applicable event fields and identifiers for reporting and correlation.
+>* The `messageProfileID` value is an opaque string. Its format and length can vary, and some values are composite. Store the complete value in a string column that can hold longer values in the future, and do not truncate it, parse it, or assume a UUID format.
 
 For the complete list of fields, field paths, data types, and descriptions, see the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}.
 
