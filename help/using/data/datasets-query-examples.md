@@ -163,7 +163,12 @@ order by
 limit 100;
 ```
 
-To find visits to a specific landing page, also filter `interactionType` to `visit` and `landingPageID` to the ID of that page.
+To find visits to a specific landing page, add conditions on the full field paths to the `where` clause. The column aliases from the `select` list cannot be used there.
+
+```sql
+and _experience.customerJourneyManagement.messageInteraction.interactionType = 'visit'
+and _experience.customerJourneyManagement.messageInteraction.landingpage.landingPageID = '<LANDING_PAGE_ID>'
+```
 
 Email opens and clicks can be recorded with a different `eventType` value, so do not use `message.tracked` to find all email tracking events. This is not a list of every `eventType` value. For the current field names and paths, see the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}.
 
