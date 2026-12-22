@@ -19,7 +19,6 @@ For complete understanding, this information should be combined with the documen
 * Define the Request, Response and Error Response payloads and their constant or variable parameters.
 * Understand the capping and throttling limits that apply to the endpoints targeted by custom actions.
 * Apply data governance and consent policies to custom actions.
-* Use typed JSON samples and map variable parameters, collections, and Journey Properties in a journey
 
 **Glossary:**
 
@@ -61,8 +60,6 @@ For complete understanding, this information should be combined with the documen
 * HMAC-signed JWT authentication is available in Limited Availability. For identity providers that accept `client_secret_jwt`, set the optional `alg` payload field to `HS256`, `HS384` or `HS512`. Any other value, including lowercase, is rejected when the authentication is tested or executed.
 * Omitting `alg` or setting it to `RS256` preserves the existing RSA flow.
 * JSON samples define payload structure and field types; expression placeholders in sample JSON are not evaluated automatically. Variable parameters are mapped in the journey.
-* Unfilled optional parameters are sent as Null when [!UICONTROL Allow NULL values] is enabled. Null entries in simple arrays are removed even when this option is enabled, and a null simple array is sent as an empty array.
-* In an object collection, the first sample object defines the fields. Setting the collection to [!UICONTROL Variable] also sets its object fields to variables.
 
 **Prerequisites and permissions:**
 
@@ -89,7 +86,6 @@ For complete understanding, this information should be combined with the documen
 * **Do I need to configure anything to use mTLS?** No. There is no additional configuration required in the custom action or journey; mTLS occurs automatically when an mTLS-enabled endpoint is detected.
 * **What is the capping limit for custom actions?** A capping limit of 300,000 calls over one minute is defined for all custom actions, performed per host and per sandbox by default.
 * **Does a custom action follow redirects?** Yes. Custom actions automatically follow HTTP 302 redirects on a per-request basis.
-* **How do I include journey metadata in a custom action?** Set the metadata parameters to [!UICONTROL Variable] and select the [!UICONTROL Journey Properties] fields in the journey. The examples map journeyUID, journeyVersionName, instanceUID, currentNodeId, and sandboxName.
 
 **Troubleshooting:**
 

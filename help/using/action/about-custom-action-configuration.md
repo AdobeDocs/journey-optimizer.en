@@ -280,112 +280,35 @@ In this field configuration, you must:
 >If you configure optional parameters while allowing Null values, parameters not filled in by a journey practitioner are sent as Null.
 >
 
-## JSON payload examples {#json-examples}
+## Configure a request payload: example {#json-examples}
 
-Use the configuration samples below in the **[!UICONTROL Request]** section of a POST or PUT custom action. They contain sample values to define the payload structure and field types, not expressions that retrieve data at runtime. Example 2 also shows an outgoing payload to illustrate Null handling; do not use that outgoing payload to define field types.
-
-After pasting a sample, check the field types and configure each parameter as **[!UICONTROL Constant]** or **[!UICONTROL Variable]**. When adding the action to a journey, map variable parameters to available event fields, data source fields, or **[!UICONTROL Journey Properties]** using the field selector or the [advanced expression editor](../building-journeys/expression/expressionadvanced.md). Do not paste expression placeholders into the sample JSON and expect them to be evaluated automatically.
-
-Payload field names below belong to the external API request; they are not XDM field paths. Choose source fields from your configured schema and data source field groups, and match their types to the destination parameters.
-
-### Example 1: Parameter types and constants {#json-example-types}
-
-This payload combines string, integer, boolean, and decimal values:
+The JSON you paste in the **[!UICONTROL Request]** section of a POST or PUT custom action is an example of the body that the external API expects. It is not a template that contains expression syntax. For example:
 
 ```json
 {
   "customerId": "CUSTOMER_001",
   "quantity": 2,
   "sendReceipt": true,
-  "orderTotal": 49.95,
   "apiVersion": "v1"
 }
 ```
 
-Configure the parameters as follows:
+After you paste the sample, check the field type detected for each parameter, then configure it:
 
-| Parameter | Type | Configuration | Value or journey mapping |
-| --- | --- | --- | --- |
-| `customerId` | String | Variable | Select a string customer identifier from the event or data source. |
-| `quantity` | Integer | Variable | Select an integer quantity field from the event. |
-| `sendReceipt` | Boolean | Constant | Set the value to `true`. |
-| `orderTotal` | Decimal | Variable | Select a decimal order-total field from the event. |
-| `apiVersion` | String | Constant | Enter `v1` as the value, without JSON quotation marks. |
-
-Keep numeric and boolean sample values unquoted. For example, `2` is a number, whereas `"2"` is a string. The sample values of variable parameters describe the structure; configure their runtime values in the journey.
-
-### Example 2: Optional parameters and Null values {#json-example-optional}
-
-This payload includes a required email parameter and an optional phone parameter:
-
-```json
-{
-  "customer": {
-    "email": "alex@example.com",
-    "phone": "+15555550100"
-  }
-}
-```
-
-Set both fields to **[!UICONTROL Variable]**. Leave **[!UICONTROL Is optional]** unchecked for `email`, and enable it for `phone`. In the journey, map `email` to the appropriate email field; practitioners can choose whether to fill the optional `phone` parameter.
-
-If **[!UICONTROL Allow NULL values]** is enabled and the practitioner leaves `phone` unfilled, the optional parameter is sent as Null:
-
-```json
-{
-  "customer": {
-    "email": "alex@example.com",
-    "phone": null
-  }
-}
-```
-
-This example illustrates an outgoing payload, not a sample for defining the phone field type. Use the string value in the first sample to configure that field. Check that the receiving API accepts Null values before enabling the option.
-
-The Null handling limitations for simple arrays still apply: `[1, null, 2, 3]` is sent as `[1, 2, 3]` even with **[!UICONTROL Allow NULL values]** enabled, and a null simple array is sent as an empty array.
-
-### Example 3: Nested objects, collections, and journey context {#json-example-context}
-
-This payload combines nested objects, a collection of products, and metadata for tracking the journey:
-
-```json
-{
-  "customer": {
-    "id": "CUSTOMER_001",
-    "email": "alex@example.com"
-  },
-  "products": [
-    {
-      "sku": "SKU_001",
-      "name": "Travel bag",
-      "price": 49.95
-    }
-  ],
-  "metadata": {
-    "journeyId": "JOURNEY_ID",
-    "journeyVersionName": "Order follow-up",
-    "instanceId": "INSTANCE_ID",
-    "nodeId": "NODE_ID",
-    "sandboxName": "prod"
-  }
-}
-```
-
-* Set the customer fields to **[!UICONTROL Variable]** and map them to fields available in your journey.
-* Set `products` to **[!UICONTROL Variable]** to populate the object collection dynamically. Its object fields become variables automatically. In the journey, define the `products` array parameter using the advanced expression editor. The first object in the sample defines the fields; match `sku`, `name`, and `price` to the corresponding source fields, using string values for `sku` and `name` and decimal values for `price`. Follow the [collection mapping procedure and limitations](../building-journeys/collections.md#general-procedure), including the restrictions on nested arrays in request payloads.
-* Set the metadata fields to **[!UICONTROL Variable]**. In the journey field selector, select the following **[!UICONTROL Journey Properties]** fields rather than entering the sample identifiers as constants:
-
-| Payload parameter | Journey Properties field | Label |
+| Parameter | Type | Configuration |
 | --- | --- | --- |
-| `metadata.journeyId` | `journeyUID` | Journey Identifier |
-| `metadata.journeyVersionName` | `journeyVersionName` | Journey Version Name |
-| `metadata.instanceId` | `instanceUID` | Journey Instance Identifier |
-| `metadata.nodeId` | `currentNodeId` | Current Node Identifier |
-| `metadata.sandboxName` | `sandboxName` | Sandbox name |
+| `customerId` | String | **[!UICONTROL Variable]** |
+| `quantity` | Integer | **[!UICONTROL Variable]** |
+| `sendReceipt` | Boolean | **[!UICONTROL Constant]**, with the value `true` |
+| `apiVersion` | String | **[!UICONTROL Constant]**, with the value `v1` entered without JSON quotation marks |
 
-The dotted paths in this table identify nested fields; do not use dots in the JSON field names themselves. For the full list of technical fields, see [Journey Properties attributes](../building-journeys/expression/journey-properties.md#journey-properties-fields).
+When you add the action to a journey, map the two variable parameters to the event or data source fields available in your journey. The constants keep the values configured in the action. The receiving API determines the field names, the required fields, and the types.
 
-Before using these examples in a live journey, verify the mappings and the payload received by your external service using [journey test mode](../building-journeys/testing-the-journey.md). Configure authentication in the **[!UICONTROL Authentication]** section, rather than adding credentials to these example payloads.
+To learn more about the other options, see:
+
+* [Define the payload parameters](#define-the-message-parameters) for optional parameters and Null values
+* [Pass collections into custom action parameters](../building-journeys/collections.md#general-procedure) for collections
+* [Journey Properties attributes](../building-journeys/expression/journey-properties.md#journey-properties-fields) for journey metadata
 
 ## Additional resources
 
