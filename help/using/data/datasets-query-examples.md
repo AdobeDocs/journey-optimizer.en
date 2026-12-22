@@ -69,6 +69,10 @@ To view the complete list of fields and attributes for each schema, consult the 
 
 See also several commonly used [examples to query Journey Step Events](../reports/query-examples.md). 
 
+>[!CAUTION]
+>
+>Do not ingest customer data into Journey Optimizer system datasets.
+
 ## Choose the correct dataset {#choose-the-correct-dataset}
 
 Before running a query, confirm which dataset matches the type of action you want to analyze in your journey.
@@ -145,7 +149,7 @@ The AJO Message Feedback Event Dataset stores message delivery feedback generate
 
 The related schema is `AJO Message Feedback Event` Schema.
 
-Join this dataset with the AJO Email Tracking Experience Event Dataset on `messageID`, the correlation ID shared by feedback and tracking events. For example, you can measure opens and clicks for successfully sent messages only, check whether a message without engagement failed to be sent, or align both datasets in an external reporting tool. Do not ingest customer data into system datasets such as this one.
+Join this dataset with the AJO Email Tracking Experience Event Dataset on `messageID`, the correlation ID shared by feedback and tracking events. For example, you can measure opens and clicks for successfully sent messages only, check whether a message without engagement failed to be sent, or align both datasets in an external reporting tool.
 
 >[!NOTE]
 >
