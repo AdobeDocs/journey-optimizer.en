@@ -118,10 +118,10 @@ Understand from the table below which Journey Optimizer datasets you can export.
 
 |Dataset|Description|
 | ------- | ------- |
-| AJO Channel Tracking Event Dataset | Captures WhatsApp Flow template submissions. |
+| AJO Channel Tracking Event Dataset | Captures inbound WhatsApp interactions, including responses, reactions, quick replies, and Flow template submissions. |
 | AJO Classification Dataset | Dataset for ingesting email and push application feedback events from Journey Optimizer. Created through SDK. |
 | AJO Consent Service Dataset | Stores consent information of a profile. |
-| AJO Email Tracking Experience Event Dataset | Interaction logs for the Email channel, and WhatsApp channel context data (whatsAppChannelContext field group), used for reporting and audience creation purposes. |
+| AJO Email Tracking Experience Event Dataset | Interaction logs for the Email channel, used for reporting and audience creation purposes. |
 | AJO Entity Dataset | Dataset to store entity metadata for messages sent to the end user. [Learn more](datasets-query-examples.md#entity-dataset) |
 | AJO Inbound Activity Event Dataset | Dataset for Journey Optimizer web & inApp channels for delivery & interaction events. |
 | AJO Interactive Messaging Profile Dataset | Stores profiles created to support API-triggered campaigns |

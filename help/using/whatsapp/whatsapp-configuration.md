@@ -147,8 +147,7 @@ Once your WhatsApp API credentials have been successfully created, you can now c
 >[!NOTE]
 >
 >* Delivery feedback (the statuses available depend on the provider and event) is captured in the **AJO Message Feedback Event Dataset**.
->* Quick replies and other button-tap interactions are captured in the **AJO Email Tracking Experience Event Dataset**, under the `whatsAppChannelContext` field group.
->* WhatsApp Flow template submissions are captured in the **AJO Channel Tracking Event Dataset**.
+>* Inbound interactions (responses, reactions, quick replies, and WhatsApp Flow template submissions) are captured in the **AJO Channel Tracking Event Dataset**, under the `whatsAppChannelContext` field group.
 >
 >A profile must have at least one message sent from [!DNL Journey Optimizer] before incoming messages are captured. [Learn more](../data/get-started-datasets.md#system-datasets)
 
