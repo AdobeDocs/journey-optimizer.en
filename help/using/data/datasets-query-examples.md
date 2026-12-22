@@ -542,7 +542,7 @@ The Entity Dataset is a metadata dataset, not a send or delivery log. It does no
 
 **Important notes**
 
-* An entry for a message is created after the journey or campaign is published. For journeys, message-related metadata requires an action activity that sends a message.
+* An entry for a message is created after the journey or campaign is published. For journeys, journey tag metadata requires an action activity that sends a message.
 
 * You may see the entry 30 minutes after the publication of the campaign/journey.
 
