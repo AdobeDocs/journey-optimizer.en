@@ -242,7 +242,7 @@ For the full payload structure, field descriptions, and configuration guardrails
 
 You can define the payload parameter as detailed below:
 
-1. In the **[!UICONTROL Request]** section, paste an example of the JSON payload to send to the external service. This field is optional and only available for POST and PUT calling methods. 
+1. In the **[!UICONTROL Request]** section, paste an example of the JSON payload to send to the external service. This field is optional and only available for POST and PUT calling methods. For an example showing how the sample becomes Constant and Variable fields, see [Configure a request payload: example](#json-examples).
 
     Enable the **[!UICONTROL Allow NULL values]** option to keep Null values in the external call. Note that sending arrays of int, string, etc. with Null values within is not fully supported. For example, the following array of integers `[1, null, 2, 3]` is sent as `[1, 2, 3]` even if this option is checked. In addition to that, if such an array is null, it is sent as an empty array.
 
@@ -280,207 +280,35 @@ In this field configuration, you must:
 >If you configure optional parameters while allowing Null values, parameters not filled in by a journey practitioner are sent as Null.
 >
 
-<!--
-## Comprehensive JSON examples {#json-examples}
+## Configure a request payload: example {#json-examples}
 
-This section provides complete JSON examples demonstrating all supported parameter types and configurations for custom actions.
-
-### Example 1: Basic parameter types
-
-This example shows how to use different data types in your custom action payload:
+The JSON you paste in the **[!UICONTROL Request]** section of a POST or PUT custom action is an example of the body that the external API expects. It is not a template that contains expression syntax. For example:
 
 ```json
 {
-  "requestData": {
-    "userId": "@{profile.person.name.firstName}",
-    "accountId": "ABC123",
-    "age": "@{profile.person.age}",
-    "isActive": true,
-    "loyaltyScore": "@{profile.customField.score}"
-  }
+  "customerId": "CUSTOMER_001",
+  "quantity": 2,
+  "sendReceipt": true,
+  "apiVersion": "v1"
 }
 ```
 
-In the action configuration:
-* `userId` - Variable parameter (String) - Maps to profile firstName
-* `accountId` - Constant parameter (String) - Always sends "ABC123"
-* `age` - Variable parameter (Integer) - Maps to profile age
-* `isActive` - Constant parameter (Boolean) - Always sends true
-* `loyaltyScore` - Variable parameter (Decimal) - Maps to custom profile field
+After you paste the sample, check the field type detected for each parameter, then configure it:
 
-### Example 2: Using system constants and journey context
+| Parameter | Type | Configuration |
+| --- | --- | --- |
+| `customerId` | String | **[!UICONTROL Variable]** |
+| `quantity` | Integer | **[!UICONTROL Variable]** |
+| `sendReceipt` | Boolean | **[!UICONTROL Constant]**, with the value `true` |
+| `apiVersion` | String | **[!UICONTROL Constant]**, with the value `v1` entered without JSON quotation marks |
 
-You can reference journey-specific information and system values:
+When you add the action to a journey, map the two variable parameters to the event or data source fields available in your journey. The constants keep the values configured in the action. The receiving API determines the field names, the required fields, and the types.
 
-```json
-{
-  "metadata": {
-    "sandboxName": "prod",
-    "executionTimestamp": "@{journey.startTime}",
-    "journeyId": "@{journey.id}",
-    "journeyName": "@{journey.name}",
-    "journeyVersion": "@{journey.version}",
-    "stepId": "@{journey.stepId}",
-    "profileId": "@{profile.identityMap.ECID[0].id}"
-  }
-}
-```
+To learn more about the other options, see:
 
-**Available journey context variables:**
-
->[!NOTE]
->
->Journey context variables syntax is being verified with Product team. The actual field names may be: journeyUID, journeyVersionName, journeyVersion, currentNodeId, currentNodeName based on Journey Properties documentation.
-
-* `@{journey.id}` - Unique identifier of the journey
-* `@{journey.name}` - Name of the journey
-* `@{journey.version}` - Version number of the journey
-* `@{journey.startTime}` - Timestamp when the journey started for this profile (verification needed)
-* `@{journey.stepId}` - Current step identifier
-* `@{journey.stepName}` - Name of the current step
-
-### Example 3: Optional and required parameters
-
-Configure parameters that journey practitioners can optionally fill:
-
-```json
-{
-  "customer": {
-    "email": "@{profile.personalEmail.address}",
-    "mobilePhone": "@{profile.mobilePhone.number}",
-    "preferredLanguage": "@{profile.preferredLanguage}"
-  }
-}
-```
-
-In the action configuration UI:
-* Set `email` as **required** (do not check "Is optional")
-* Set `mobilePhone` as **optional** (check "Is optional")
-* Set `preferredLanguage` as **optional** with default value
-
->[!TIP]
->
->When a parameter is marked as optional and not filled by the journey practitioner, it will either be omitted from the payload or sent as null (if "Allow NULL values" is enabled).
-
-### Example 4: Working with arrays and collections
-
-Pass collections of data to your custom actions:
-
-```json
-{
-  "products": [
-    {
-      "id": "@{product1.id}",
-      "name": "@{product1.name}",
-      "price": "@{product1.price}"
-    },
-    {
-      "id": "@{product2.id}",
-      "name": "@{product2.name}",
-      "price": "@{product2.price}"
-    }
-  ],
-  "tags": ["premium", "loyalty", "vip"],
-  "categoryIds": ["CAT001", "CAT002"]
-}
-```
-
->[!NOTE]
->
->Learn more about passing collections in custom actions on [this page](../building-journeys/collections.md).
-
-### Example 5: Nested objects and complex structures
-
-Build hierarchical data structures:
-
-```json
-{
-  "customer": {
-    "personalInfo": {
-      "firstName": "@{profile.person.name.firstName}",
-      "lastName": "@{profile.person.name.lastName}",
-      "email": "@{profile.personalEmail.address}"
-    },
-    "address": {
-      "street": "@{profile.homeAddress.street1}",
-      "city": "@{profile.homeAddress.city}",
-      "postalCode": "@{profile.homeAddress.postalCode}",
-      "country": "@{profile.homeAddress.country}"
-    },
-    "preferences": {
-      "language": "@{profile.preferredLanguage}",
-      "timezone": "@{profile.timeZone}",
-      "emailOptIn": "@{profile.consents.marketing.email.val}"
-    }
-  },
-  "context": {
-    "channel": "email",
-    "campaignId": "CAMPAIGN_2025_Q1",
-    "segment": "@{segmentMembership.status}"
-  }
-}
-```
-
-### Example 6: Complete real-world custom action
-
-A comprehensive example integrating multiple concepts:
-
-```json
-{
-  "event": {
-    "eventType": "journey.action.triggered",
-    "eventId": "@{journey.stepId}",
-    "timestamp": "@{journey.stepTimestamp}",
-    "eventSource": "Adobe Journey Optimizer"
-  },
-  "profile": {
-    "id": "@{profile.identityMap.ECID[0].id}",
-    "email": "@{profile.personalEmail.address}",
-    "firstName": "@{profile.person.name.firstName}",
-    "lastName": "@{profile.person.name.lastName}",
-    "loyaltyTier": "@{profile.loyaltyTier}",
-    "lifetimeValue": "@{profile.lifetimeValue}"
-  },
-  "journey": {
-    "id": "@{journey.id}",
-    "name": "@{journey.name}",
-    "version": "@{journey.version}",
-    "step": "@{journey.stepName}"
-  },
-  "customData": {
-    "offerName": "@{decisioning.offerName}",
-    "offerPlacement": "@{decisioning.placementName}",
-    "specialPromotion": "WINTER2025"
-  },
-  "system": {
-    "sandbox": "prod",
-    "dataStreamId": "YOUR_DATASTREAM_ID",
-    "imsOrgId": "@{imsOrgId}"
-  }
-}
-```
-
-**Configuration tips for this example:**
-* Mix of constant values (`eventSource`, `specialPromotion`, `sandbox`) and variable parameters
-* Uses journey context for tracking and debugging
-* Includes profile data for personalization in the third-party system
-* Adds decisioning context when using offers
-* System metadata for routing and organization-level tracking
-
-### Tips for configuring constants
-
-**Sandbox name:** Use a constant parameter set to your environment name (e.g., "prod", "dev", "stage")
-
-**Execution timestamp:** Use `@{journey.startTime}` or create a variable parameter that journey practitioners can map to `#{nowWithDelta()}` function
-
-**API version:** Use a constant for API version numbers to ensure consistency across journeys
-
-**Authentication tokens:** Never put authentication tokens in the payload - use the Authentication section of the custom action configuration instead
-
->[!CAUTION]
->
->Field names in the payload cannot contain a dot `.` character, nor start with a `$` character. Ensure your JSON structure follows these naming conventions.
--->
+* [Define the payload parameters](#define-the-message-parameters) for optional parameters and Null values
+* [Pass collections into custom action parameters](../building-journeys/collections.md#general-procedure) for collections
+* [Journey Properties attributes](../building-journeys/expression/journey-properties.md#journey-properties-fields) for journey metadata
 
 ## Additional resources
 

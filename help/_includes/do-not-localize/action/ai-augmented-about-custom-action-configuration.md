@@ -59,6 +59,7 @@ For complete understanding, this information should be combined with the documen
 * Adobe does not currently send proactive notifications when a certificate is rotated. It is your responsibility to monitor for certificate updates and keep your trust store current.
 * HMAC-signed JWT authentication is available in Limited Availability. For identity providers that accept `client_secret_jwt`, set the optional `alg` payload field to `HS256`, `HS384` or `HS512`. Any other value, including lowercase, is rejected when the authentication is tested or executed.
 * Omitting `alg` or setting it to `RS256` preserves the existing RSA flow.
+* JSON samples define payload structure and field types; expression placeholders in sample JSON are not evaluated automatically. Variable parameters are mapped in the journey.
 
 **Prerequisites and permissions:**
 
@@ -75,6 +76,7 @@ For complete understanding, this information should be combined with the documen
 * Do not confuse: `"tokenInResponse": "json://access_token"` (the access token, default for OAuth 2.0) ≠ `"tokenInResponse": "json://id_token"` (the ID token, common in OpenID Connect flows).
 * Do not confuse: the default Certificate-Based Custom Authentication flow, which signs a JWT client assertion with `RS256` using Adobe's managed certificate and requires no client secret, ≠ HMAC-signed JWT authentication with `HS256`, `HS384` or `HS512`, which uses your OAuth `client_secret`.
 * Do not confuse: TLS ≠ mTLS. mTLS includes an additional step in which the server also asks for the client's certificate and verifies it.
+* Do not confuse: Sample JSON values (define structure and field types) ≠ journey mappings (supply runtime values for variable parameters)
 
 **FAQ:**
 
