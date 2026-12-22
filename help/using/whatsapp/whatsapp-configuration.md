@@ -151,9 +151,9 @@ Once your WhatsApp API credentials have been successfully created, you can now c
 >
 >A profile must have at least one message sent from [!DNL Journey Optimizer] before incoming messages are captured. [Learn more](../data/get-started-datasets.md#system-datasets)
 
-For WhatsApp delivery analysis, use the normalized `messageDeliveryfeedback.feedbackStatus` field in the AJO Message Feedback Event Dataset. Depending on the provider and event, this field can contain values such as `sent`, `delivered`, `read`, or `error`.
+For WhatsApp delivery analysis, use the normalized `messageDeliveryfeedback.feedbackStatus` field in the AJO Message Feedback Event Dataset. The statuses available depend on the provider and event. For the field paths and values, see the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}.
 
-The WhatsApp-specific `whatsAppChannelContext.status.feedbackStatus` field represents send-level status and does not include `read`. Provider-specific values such as `read` can be available in `whatsAppChannelContext.status.providerFeedbackStatus`.
+The WhatsApp-specific `whatsAppChannelContext.status.feedbackStatus` field represents send-level status. Provider-specific statuses can be available in `whatsAppChannelContext.status.providerFeedbackStatus`.
 
 Webhooks act as the communication bridge between Meta's WhatsApp Business Platform and Adobe Journey Optimizer, allowing you to receive real-time notifications about message events and user interactions.
 
