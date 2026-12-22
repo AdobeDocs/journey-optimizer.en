@@ -107,7 +107,7 @@ Learn more: [Get started with data sources](../datasource/about-data-sources.md)
 
 **Events** tell [!DNL Journey Optimizer] **when** to start a journey or advance a person through a path.
 
-Events are based on **Experience Events** ingested into Adobe Experience Platform through sources such as the Adobe Experience Platform Web SDK, Adobe Mobile SDK, Streaming Ingestion APIs, and Adobe Analytics source connectors.
+Events are based on **Experience Events** ingested into Adobe Experience Platform through sources such as the Adobe Experience Platform Web SDK, Adobe Mobile SDK, Streaming Ingestion APIs, and Adobe Analytics source connectors. To use Adobe Analytics data as a unitary event trigger, see [Work with Adobe Analytics data](../event/about-analytics.md).
 
 ### Event types
 
