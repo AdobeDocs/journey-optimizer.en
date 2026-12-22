@@ -57,15 +57,11 @@ topic_v2:
 
 To view the complete list of fields and attributes for each schema, consult the [Adobe Journey Optimizer Schema Reference](https://experienceleague.adobe.com/en/tools/ajo-schemas){target="_blank"}.
 
-See also several commonly used [examples to query Journey Step Events](../reports/query-examples.md). 
-
->[!CAUTION]
->
->Do not ingest customer data into Journey Optimizer system datasets.
+See also several commonly used [examples to query Journey Step Events](../reports/query-examples.md).
 
 ## Choose the correct dataset {#choose-the-correct-dataset}
 
-Before running a query, confirm which dataset matches the type of action you want to analyze in your journey.
+Before running a query, confirm which dataset matches the type of action you want to analyze in your journey. Do not ingest customer data into Journey Optimizer system datasets.
 
 1. To check message-delivery feedback for native Journey Optimizer channel actions (such as `sent` or `bounce` statuses), use the [Message Feedback Event Dataset](#message-feedback-event-dataset).
 1. To check email interaction events such as opens and clicks, use the [Email Tracking Experience Event Dataset](#email-tracking-experience-event-dataset).
