@@ -75,10 +75,10 @@ Functions are organized into three categories for easy navigation:
         <td><a href="aggregation.md#count">Count</a></td><td>This function returns the number of elements within the given array</td>
     </tr>
     <tr>
-        <td><a href="aggregation.md#count-only-null">Count Only Null</a></td><td>This function counts the number of null values in the list.</td>
+        <td><a href="arrays-list.md#count-only-null">Count Only Null</a></td><td>This function counts the number of null values in the list.</td>
     </tr>
     <tr>
-        <td><a href="aggregation.md#count-with-null">Count With Null</a></td><td>This function counts all the elements of the list including null values</td>
+        <td><a href="arrays-list.md#count-with-null">Count With Null</a></td><td>This function counts all the elements of the list including null values</td>
     </tr>
     <tr>
         <td><a href="arrays-list.md#distinct">Distinct</a></td><td>This function gets values from an array or a list with duplicate values removed</td>
@@ -90,7 +90,7 @@ Functions are organized into three categories for easy navigation:
         <td><a href="arrays-list.md#head">First item</a></td><td>This function returns the first item in an array or a list</td>
     </tr>
     <tr>
-        <td><a href="arrays-list.md#first-n">First n in array</a></td><td>This function returns the first `N` items in an array, when sorted in ascending order based on the given numerical expression</td>
+        <td><a href="arrays-list.md#first-n">First n in array</a></td><td>This function returns the first `N` items in an array, when sorted in descending order based on the given numerical expression</td>
     </tr>
     <tr>
         <td><a href="arrays-list.md#in">In</a></td><td>This function is used to determine if an item is a member of an array or list</td>
@@ -102,7 +102,10 @@ Functions are organized into three categories for easy navigation:
         <td><a href="arrays-list.md#intersects">Intersects</a></td><td>This function determines if two arrays or lists have at least one common member</td>
     </tr>
     <tr>
-        <td><a href="arrays-list.md#last-n">Last n in array</a></td><td>This function returns the last `N` items in an array, when sorted in ascending order based on the given numerical expression</td>
+        <td><a href="arrays-list.md#each-loop">Iterate over an array</a></td><td>This block helper loops over an array and renders content for each item</td>
+    </tr>
+    <tr>
+        <td><a href="arrays-list.md#last-n">Last n in array</a></td><td>This function returns the first `N` items in an array, when sorted in ascending order based on the given numerical expression</td>
     </tr>
     <tr>
         <td><a href="aggregation.md#max">Maximum</a></td><td>This function returns the largest of all the selected values within an array</td>
@@ -161,13 +164,13 @@ Functions are organized into three categories for easy navigation:
         <td><a href="dates.md#convert-zoned-date-time">Convert ZonedDateTime</a></td><td>This function converts a date-time to a given timezone.</td>
     </tr>
     <tr>
-        <td><a href="dates.md#current">Current time in milliseconds</a></td><td>This function retrieves current time in epoch milliseconds.</td>
-    </tr>
-    <tr>
-        <td><a href="dates.md#date-diff">Date difference</a></td><td>This function retrieves the difference between two dates in number of days.</td>
+        <td><a href="dates.md#current-time">Current time in milliseconds</a></td><td>This function retrieves current time in epoch milliseconds.</td>
     </tr>
     <tr>
         <td><a href="dates.md#date-between">Date between</a></td><td>This function checks whether a given date falls between a start date and an end date, inclusive on both bounds.</td>
+    </tr>
+    <tr>
+        <td><a href="dates.md#date-diff">Date difference</a></td><td>This function retrieves the difference between two dates in number of days.</td>
     </tr>
     <tr>
         <td><a href="dates.md#day-month">Day of month</a></td><td>This function returns the number representing the day of the month.</td>
@@ -262,7 +265,7 @@ Functions are organized into three categories for easy navigation:
 
 <table>
     <tr>
-        <td><a href="math.md#absolute">Absolute</a></td><td>This function formats any number into its language-sensitive representation.</td>
+        <td><a href="math.md#absolute">Absolute</a></td><td>This function converts a number to its absolute value.</td>
     </tr>
     <tr>
         <td><a href="math.md#format-number">Format number</a></td><td>This function formats any number into its language-sensitive representation.</td>
@@ -280,9 +283,6 @@ Functions are organized into three categories for easy navigation:
     <td><a href="math.md#to-hex-string">To hex string</a></td><td>Converts any number into its hexadecimal string.</td>
     </tr>
     <tr>
-    <td><a href="math.md#to-int">ToInt</a></td><td>Converts any of these types (number, double, int, long, float, short, byte, boolean, string) into an integer.</td>
-    </tr>
-    <tr>
         <td><a href="math.md#to-percentage">To percentage</a></td><td>This function converts a number to percentage</td>
     </tr>
     <tr>
@@ -290,6 +290,9 @@ Functions are organized into three categories for easy navigation:
     </tr>
     <tr>
         <td><a href="math.md#to-string">To string</a></td><td>This function converts any number into its string representation. </td>
+    </tr>
+    <tr>
+    <td><a href="math.md#to-int">ToInt</a></td><td>Converts any of these types (number, double, int, long, float, short, byte, boolean, string) into an integer.</td>
     </tr>
 </table>
 
@@ -308,6 +311,9 @@ Functions are organized into three categories for easy navigation:
 
 <table>
     <tr>
+        <td><a href="string.md#append-query-params">Append query params</a></td><td>This function appends or replaces a query parameter in a URL.</td>
+    </tr>
+    <tr>
         <td><a href="string.md#camelCase">Camel Case</a></td><td>This function is used to capitalize the first letter of each word of a string</td>
     </tr>
     <tr>
@@ -315,9 +321,6 @@ Functions are organized into three categories for easy navigation:
     </tr>
     <tr>
         <td><a href="string.md#concate">Concat</a></td><td>This function concatenates two or more strings into one.</td>
-    </tr>
-    <tr>
-        <td><a href="string.md#append-query-params">Append query params</a></td><td>This function appends or replaces a query parameter in a URL.</td>
     </tr>
     <tr>
         <td><a href="string.md#contains">Contains</a></td><td>This function is used to determine if a string contains a specified substring</td>
@@ -340,21 +343,23 @@ Functions are organized into three categories for easy navigation:
     <tr>
         <td><a href="string.md#endsWith">Ends with</a></td><td>This function is used to determine if a string ends with a specified substring</td>
     </tr>
-        </tr>
     <tr>
-        <td><a href="string.md#equals">Equals</a></td><td>This function is used to determine if a string does not start with a specified substring, with case sensitivity</td>
-    </tr>
-    <tr>
-        <td><a href="string.md#equalsIgnoreCase">Equals Ignore Case</a></td><td>This function is used to determine if a string does not start with a specified substring, without case sensitivity</td>
+        <td><a href="string.md#equals">Equals</a></td><td>This function is used to determine if a string is equal to the specified string, with case sensitivity</td>
     </tr>
     <tr>
         <td><a href="string.md#equals-any-ignore-case">Equals any ignore case</a></td><td>This function checks whether a string equals any of the provided comparison values, ignoring letter case.</td>
+    </tr>
+    <tr>
+        <td><a href="string.md#equalsIgnoreCase">Equals Ignore Case</a></td><td>This function is used to determine if a string is equal to the specified string, without case sensitivity</td>
     </tr>
     <tr>
         <td><a href="string.md#extractEmailDomain">Extract Email Domain</a></td><td>This function is used to extract the domain of an email address</td>
     </tr>
     <tr>
         <td><a href="string.md#format-currency">Format currency</a></td><td>This function converts any number into its corresponding language-sensitive currency representation depending on the locale passed as a string in the second argument</td>
+    </tr>
+    <tr>
+        <td><a href="string.md#get-url-fragment">Get url fragment</a></td><td>This function is used to get url fragment</td>
     </tr>
     <tr>
         <td><a href="string.md#get-url-host">Get url host</a></td><td>This function is used to get url host.</td>
@@ -366,16 +371,13 @@ Functions are organized into three categories for easy navigation:
         <td><a href="string.md#get-url-protocol">Get url protocol</a></td><td>This function is used to get url protocol</td>
     </tr>
     <tr>
-        <td><a href="string.md#get-url-fragment">Get url fragment</a></td><td>This function is used to get url fragment</td>
-    </tr>
-    <tr>
         <td><a href="string.md#index-of">Index Of</a></td><td>This function returns the position (in the first argument) of the first occurrence of the second parameter. Returns -1 if there is no match</td>
     </tr>
     <tr>
-        <td><a href="string.md#isEmpty">IsEmpty</a></td><td>This function is used to check if a string or expression is empty.</td>
+        <td><a href="string.md#is-not-empty">Is Not Empty</a></td><td>This function returns true if the string in the parameter is not empty.</td>
     </tr>
     <tr>
-        <td><a href="string.md#is-not-empty">Is Not Empty</a></td><td>This function returns true if the string in the parameter is not empty.</td>
+        <td><a href="string.md#isEmpty">IsEmpty</a></td><td>This function is used to check if a string or expression is empty.</td>
     </tr>
     <tr>
         <td><a href="string.md#join">Join</a></td><td>This function concatenates array elements into a single string using a separator.</td>
@@ -477,16 +479,19 @@ Helpers are detailed on [this page](helpers.md).
 
 <table>
     <tr>
-        <td><a href="helpers.md#default">Default fallback value</a></td><td>This function is used to render a variable with default</td>
+        <td><a href="helpers.md#abort">Abort</a></td><td>This helper stops message delivery when invoked during rendering (Limited Availability)</td>
     </tr>
     <tr>
-        <td><a href="helpers.md#abort">Abort</a></td><td>This helper stops message delivery when invoked during rendering (Limited Availability)</td>
+        <td><a href="helpers.md#dataset-lookup">Dataset lookup</a></td><td>This helper retrieves fields from Adobe Experience Platform record datasets at render time using a lookup key</td>
+    </tr>
+    <tr>
+        <td><a href="helpers.md#default-value">Default fallback value</a></td><td>This function is used to render a variable with default</td>
     </tr>
     <tr>
         <td><a href="helpers.md#each">Each</a></td><td>This function is used to iterate over an array</td>
     </tr>
     <tr>
-        <td><a href="helpers.md#dataset-lookup">Dataset lookup</a></td><td>This helper retrieves fields from Adobe Experience Platform record datasets at render time using a lookup key</td>
+        <td><a href="helpers.md#url-parameter-encryption-helper">Encrypt</a></td><td>Encrypts expression values for URL query parameters at render time using an active key from the sandbox registry </td>
     </tr>
     <tr>
         <td><a href="helpers.md#execution-metadata">Execution Metadata</a></td><td>This helper captures custom key–value metadata during message rendering so that it can be stored in the runtime execution metadata object</td>
@@ -504,13 +509,10 @@ Helpers are detailed on [this page](helpers.md).
         <td><a href="helpers.md#unless">Unless</a></td><td>This function is used to define a conditional block - if the expression evaluation returns false, the block is rendered</td>
     </tr>
     <tr>
-        <td><a href="helpers.md#url-parameter-encryption-helper">Encrypt</a></td><td>Encrypts expression values for URL query parameters at render time using an active key from the sandbox registry </td>
+        <td><a href="helpers.md#url">Url</a></td><td>This function handles URLs in mobile message content; use it with <code>originalUrl</code> to shorten URL and <code>type='DEEPLINK'</code> to insert deep links</td>
     </tr>
     <tr>
         <td><a href="helpers.md#value-at-path">Value at path</a></td><td>This helper assigns a value from a data path to a template variable, with optional array indexing</td>
-    </tr>
-    <tr>
-        <td><a href="helpers.md#url-function">Url</a></td><td>This function handles URLs in mobile message content; use it with <code>originalUrl</code> to shorten URL and <code>type='DEEPLINK'</code> to insert deep links</td>
     </tr>
     <tr>
         <td><a href="helpers.md#with">With</a></td><td>This function is used to change the evaluation token of template-part</td>
@@ -568,13 +570,16 @@ Comparison functions are used to compare between different expressions and value
         <td><a href="operators.md#greaterthan">Greater than</a></td><td>This operator checks if first value is greater than the second value</td>
     </tr>
     <tr>
-        <td><a href="operators.md#greaterthanorequal">Greater or equals to</a></td><td>This operator checks if first value is greater than or equal to the second value</td>
+        <td><a href="operators.md#greaterthanorequal">Greater than or equal to</a></td><td>This operator checks if first value is greater than or equal to the second value</td>
     </tr>
     <tr>
-        <td><a href="operators.md#lessthanorequal">Less than or equals to</a> </td><td>This operator checks if first value is smaller than or equal to the second value</td>
+        <td><a href="operators.md#lessthan">Less than</a></td><td>This operator checks if the first value is less than the second value</td>
     </tr>
     <tr>
-        <td><a href="operators.md#notequal">Not equals to</a></td><td>This operator checks if given expression not equal to give value</td>
+        <td><a href="operators.md#lessthanorequal">Less than or equal to</a> </td><td>This operator checks if first value is smaller than or equal to the second value</td>
+    </tr>
+    <tr>
+        <td><a href="operators.md#notequal">Not equal to</a></td><td>This operator checks if given expression not equal to give value</td>
     </tr>
 </table>
 
@@ -585,13 +590,13 @@ Template Migration Functions are available to assist with migrating existing tem
 
 <table>
     <tr>
+        <td><a href="operators.md#compare-to">Compare To</a></td><td>This function compares two strings lexicographically</td>
+    </tr>
+    <tr>
         <td><a href="operators.md#amp-compare">Compare via operator</a></td><td>This function compares two values using the specified comparison operator</td>
     </tr>
     <tr>
         <td><a href="operators.md#amp-substr">Substring range</a></td><td>This function returns a portion of a string between the specified start and end indices</td>
-    </tr>
-    <tr>
-        <td><a href="operators.md#compare-to">Compare To</a></td><td>This function compares two strings lexicographically</td>
     </tr>
 </table>
 

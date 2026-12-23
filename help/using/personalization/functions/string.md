@@ -727,7 +727,7 @@ The following query determines if the person's name is not "john", with no case 
 
 ## Regular expression group{#regexGroup}
 
-The `Group` function is used to extract specific information, based on the regular expression provided.
+The `regexGroup` function is used to extract specific information, based on the regular expression provided.
 
 **Syntax**
 
@@ -916,7 +916,7 @@ The `stringToNumber` function is used to convert a string into number. It return
 
 ## Sub string {#sub-string}
 
-The `Count string` function is used to return the sub-string of the string expression between the begin index and the end index.
+The `substr` function is used to return the sub-string of the string expression between the begin index and the end index.
 **Syntax**
 
 ```sql
@@ -1011,7 +1011,7 @@ The `urlDecode` function is used to decode a url encoded string.
 
 ## Url encode {#url-encode}
 
-The `Count only null` function is used to url encode a string.
+The `urlEncode` function is used to url encode a string.
 
 **Syntax**
 

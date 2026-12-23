@@ -123,7 +123,8 @@ The following operation returns the first of the top five orders with the highes
 
 The `topN` function sorts an array in descending order based on the given numerical expression and returns the first `N` items. If the array size is less than `N`, it returns the entire sorted array.
 
-This function 
+This function accepts an array, a numerical expression and an integer, and returns an array.
+
 **Syntax**
 
 ```sql
@@ -138,7 +139,7 @@ This function
 
 **Example**
 
-The following operation returns the first five orders with the lowest price.
+The following operation returns the first five orders with the highest price.
 
 ```sql
 {%= topN(orders,price, 5) %}
@@ -237,7 +238,7 @@ The `bottomN` function sorts an array in ascending order based on the given nume
 
 **Example**
 
-The following operation returns the last five orders with the highest price.
+The following operation returns the first five orders with the lowest price.
 
 ```sql
 {%= bottomN(orders,price, 5) %}
